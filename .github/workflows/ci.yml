@@ -52,14 +52,18 @@ jobs:
       - name: Check
         run: npm run check
 
-      # The checkout has no tags; the released changelog sections are compared with the newest release tag.
-      - name: Fetch the newest release tag
+      - name: Check released changelog sections against Pi
+        env:
+          PI_BASELINE_TAG: v1.8.0
+          PI_BASELINE_COMMIT: 867444aa64f64a5dd69efe74a620530fa5fd37ea
         run: |
-          tag=$(git ls-remote --tags --sort=-v:refname origin 'v*.*.*' | grep -v '\^{}' | head -1 | sed 's#.*refs/tags/##')
-          git fetch --depth=1 origin "refs/tags/$tag:refs/tags/$tag"
-
-      - name: Check released changelog sections
-        run: npm run check:released-changelogs
+          git fetch --no-tags --depth=1 https://github.com/earendil-works/pi.git "refs/tags/$PI_BASELINE_TAG"
+          baseline=$(git rev-parse --verify 'FETCH_HEAD^{commit}')
+          if [ "$baseline" != "$PI_BASELINE_COMMIT" ]; then
+            echo "Pi $PI_BASELINE_TAG resolved to $baseline, expected $PI_BASELINE_COMMIT." >&2
+            exit 1
+          fi
+          npm run check:released-changelogs -- "$baseline"
 
   # Tests are split across parallel jobs so the slowest suites do not run back to back.
   test:

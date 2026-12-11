@@ -1,12 +1,12 @@
 #!/usr/bin/env node
 
 /**
- * Fails when a released section of a published package's CHANGELOG.md differs from the newest release tag.
+ * Fails when a released section of a published package's CHANGELOG.md differs from the comparison ref.
  *
  * A branch that adds an entry under `## [Unreleased]` and is merged after a release lands the entry under the release's
  * heading: the diff anchors on the lines around it, which the release left under `## [x.y.z]`. The newest tag's file
  * holds every released section as released, so one comparison per changelog covers them all.
- * CI runs this after fetching the newest tag; `npm run check` does not.
+ * Pass a ref to compare against it. With no argument, the newest local release tag is used.
  */
 
 import { execFileSync } from "node:child_process";
@@ -16,24 +16,25 @@ import { getPublicWorkspacePackages } from "./release-packages.mjs";
 
 const RELEASED_HEADING = /^## \[\d+\.\d+\.\d+\]/m;
 
-const tag = git(["tag", "--list", "v*.*.*", "--sort=-v:refname"]).split("\n")[0];
-if (!tag) {
+const ref = process.argv[2] ?? git(["tag", "--list", "v*.*.*", "--sort=-v:refname"]).split("\n")[0];
+if (!ref) {
 	console.error("No release tag found. Fetch the newest one: git fetch --depth=1 origin refs/tags/<tag>:refs/tags/<tag>");
 	process.exit(1);
 }
+const baseline = git(["rev-parse", "--verify", "--end-of-options", `${ref}^{commit}`]);
 
 let failed = false;
 for (const { directory } of getPublicWorkspacePackages()) {
 	const path = join(directory, "CHANGELOG.md").replaceAll("\\", "/");
 	if (!existsSync(path)) continue;
-	const tagged = gitFileAt(tag, path);
+	const tagged = gitFileAt(baseline, path);
 	// A package first published after the tag has no released sections to compare.
 	if (tagged === undefined) continue;
 	const current = releasedPart(readFileSync(path, "utf8"));
 	const released = releasedPart(tagged);
 	if (current === released) continue;
 	failed = true;
-	console.error(`${path}: released sections differ from ${tag}:`);
+	console.error(`${path}: released sections differ from ${ref}:`);
 	for (const line of changedLines(released, current)) console.error(`  ${line}`);
 }
 
@@ -41,7 +42,7 @@ if (failed) {
 	console.error("\nReleased sections are fixed. Move new entries to ## [Unreleased] and restore the rest as in the tag.");
 	process.exit(1);
 }
-console.log(`Released changelog sections match ${tag}.`);
+console.log(`Released changelog sections match ${ref}.`);
 
 function git(args) {
 	return execFileSync("git", args, { encoding: "utf8" }).trim();
