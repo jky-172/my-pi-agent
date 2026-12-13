@@ -16,7 +16,8 @@ const commit = git("rev-parse", "HEAD");
 const tree = git("rev-parse", `HEAD:${source}`);
 const changes = git("status", "--porcelain", "--untracked-files=all", "--", source);
 
-console.log({ node: process.version, commit, durable: durable.version, entry, tree });
+export const baseline = { node: process.version, commit, durable: durable.version, entry, tree };
+console.log(baseline);
 assert.equal(app.dependencies["@earendil-works/pi-durable"], version, "Personal Agent must pin Durable 1.8.0");
 assert.equal(durable.version, version, "Installed Durable version differs from D-008");
 assert.equal(

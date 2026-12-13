@@ -1,0 +1,2250 @@
+{
+  "environment": {
+    "node": "v24.23.0",
+    "commit": "540c29af3721a5a1a382405f3a25ccd9ca2c3a0d",
+    "durable": "1.8.0",
+    "entry": "<repo>\\packages\\durable\\src\\index.ts",
+    "tree": "b20f3f2b9571f2aeadb931a5757940ab31f26b45",
+    "started": "2026-12-13T08:50:24.432Z",
+    "os": "Windows_NT 10.0.26300 x64",
+    "sqlite": "3.54.1",
+    "termination": "Windows child.kill('SIGKILL') 强制终止",
+    "rounds": 3
+  },
+  "updated": "2026-12-13T08:50:49.686Z",
+  "complete": true,
+  "successRate": 1,
+  "metrics": {
+    "正常启动次数（完成业务提交）": 18,
+    "重复启动拒绝次数": 5,
+    "强制终止次数": 5,
+    "竞争接管计划轮数": 3,
+    "竞争尝试轮数": 3,
+    "成功接管次数": 3,
+    "接管失败次数": 0,
+    "未完成竞争轮数": 0,
+    "双持有轮数": 0,
+    "双写次数（D 中两位竞争者均提交）": 0,
+    "重复业务记录数": 0,
+    "遗漏业务记录数": 0,
+    "数据完整性检查通过次数": 15,
+    "超时次数": 0
+  },
+  "times": {
+    "获取守卫": {
+      "n": 21,
+      "mean": 7.093252380952371,
+      "p50": 6.108100000000036,
+      "p95": 10.266599999999926,
+      "max": 15.721199999999953
+    },
+    "拒绝启动": {
+      "n": 5
+    },
+    "D 退出至守卫": {
+      "n": 3
+    },
+    "D 退出至 Harness": {
+      "n": 3
+    }
+  },
+  "rows": [
+    {
+      "id": "A",
+      "status": "passed",
+      "acquire": [
+        5.8998000000000275,
+        5.379800000000046
+      ],
+      "reject": []
+    },
+    {
+      "id": "B",
+      "status": "passed",
+      "acquire": [
+        5.146699999999896
+      ],
+      "reject": [
+        4.340100000000007
+      ]
+    },
+    {
+      "id": "C",
+      "status": "passed",
+      "acquire": [
+        7.491799999999898,
+        8.508699999999976
+      ],
+      "reject": [],
+      "winner": "C-B",
+      "guardMs": 1012.2946000000002,
+      "readyMs": 1049.4782999999998
+    },
+    {
+      "id": "D-1",
+      "status": "passed",
+      "acquire": [
+        10.266599999999926,
+        8.1481
+      ],
+      "reject": [
+        6.078500000000076
+      ],
+      "winner": "D-1-B",
+      "guardMs": 1027.4784999999993,
+      "readyMs": 1048.0830999999998
+    },
+    {
+      "id": "D-2",
+      "status": "passed",
+      "acquire": [
+        6.108100000000036,
+        7.994199999999978
+      ],
+      "reject": [
+        5.634199999999964
+      ],
+      "winner": "D-2-B",
+      "guardMs": 1002.3293000000012,
+      "readyMs": 1026.0935000000009
+    },
+    {
+      "id": "D-3",
+      "status": "passed",
+      "acquire": [
+        5.78959999999995,
+        8.702800000000025
+      ],
+      "reject": [
+        8.872600000000034
+      ],
+      "winner": "D-3-C",
+      "guardMs": 1005.5401000000002,
+      "readyMs": 1030.6432999999997
+    },
+    {
+      "id": "E",
+      "status": "passed",
+      "acquire": [
+        6.806500000000028,
+        5.597600000000057
+      ],
+      "reject": []
+    },
+    {
+      "id": "F1",
+      "status": "passed",
+      "acquire": [
+        5.611699999999928,
+        4.740199999999959
+      ],
+      "reject": []
+    },
+    {
+      "id": "F2",
+      "status": "passed",
+      "acquire": [
+        5.531500000000051,
+        15.721199999999953
+      ],
+      "reject": []
+    },
+    {
+      "id": "F3",
+      "status": "passed",
+      "acquire": [
+        7.900800000000004,
+        5.152600000000007
+      ],
+      "reject": []
+    },
+    {
+      "id": "G",
+      "status": "passed",
+      "acquire": [
+        5.3209000000000515,
+        7.139099999999985
+      ],
+      "reject": [
+        4.222100000000069
+      ],
+      "winner": "G-C",
+      "guardMs": 937.5396999999975,
+      "readyMs": 960.8776999999973
+    }
+  ],
+  "trials": [
+    {
+      "scenario": "A",
+      "id": "A",
+      "status": "passed",
+      "started": "2026-12-13T08:50:24.443Z",
+      "events": [
+        {
+          "seq": 1,
+          "ms": 974.6114000000002,
+          "pid": 2556,
+          "directory": "<temp>\\personal-guard-vel6zH\\测试 数据",
+          "releaseId": "A-A",
+          "kind": "process_started"
+        },
+        {
+          "seq": 2,
+          "ms": 976.7157000000002,
+          "pid": 2556,
+          "directory": "<temp>\\personal-guard-vel6zH\\测试 数据",
+          "releaseId": "A-A",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 3,
+          "ms": 982.7039,
+          "pid": 2556,
+          "directory": "<temp>\\personal-guard-vel6zH\\测试 数据",
+          "releaseId": "A-A",
+          "kind": "guard_acquired",
+          "elapsedMs": 5.8998000000000275
+        },
+        {
+          "seq": 4,
+          "ms": 1030.1693,
+          "pid": 2556,
+          "directory": "<temp>\\personal-guard-vel6zH\\测试 数据",
+          "releaseId": "A-A",
+          "kind": "storage_opened"
+        },
+        {
+          "seq": 5,
+          "ms": 1036.2062,
+          "pid": 2556,
+          "directory": "<temp>\\personal-guard-vel6zH\\测试 数据",
+          "releaseId": "A-A",
+          "kind": "harness_ready"
+        },
+        {
+          "seq": 6,
+          "ms": 1068.3789000000002,
+          "pid": 2556,
+          "directory": "<temp>\\personal-guard-vel6zH\\测试 数据",
+          "releaseId": "A-A",
+          "kind": "business_committed",
+          "previous": [],
+          "taskId": 8
+        },
+        {
+          "seq": 7,
+          "ms": 1081.5039000000002,
+          "pid": 2556,
+          "directory": "<temp>\\personal-guard-vel6zH\\测试 数据",
+          "releaseId": "A-A",
+          "kind": "harness_closed"
+        },
+        {
+          "seq": 8,
+          "ms": 1082.9430000000002,
+          "pid": 2556,
+          "directory": "<temp>\\personal-guard-vel6zH\\测试 数据",
+          "releaseId": "A-A",
+          "kind": "guard_released"
+        },
+        {
+          "seq": 9,
+          "ms": 1101.3034000000002,
+          "pid": 2556,
+          "directory": "<temp>\\personal-guard-vel6zH\\测试 数据",
+          "releaseId": "A-A",
+          "kind": "process_exited",
+          "code": 0,
+          "signal": null
+        },
+        {
+          "seq": 10,
+          "ms": 2114.5190000000002,
+          "pid": 2016,
+          "directory": "<temp>\\personal-guard-vel6zH\\测试 数据",
+          "releaseId": "A-B",
+          "kind": "process_started"
+        },
+        {
+          "seq": 11,
+          "ms": 2115.7245000000003,
+          "pid": 2016,
+          "directory": "<temp>\\personal-guard-vel6zH\\测试 数据",
+          "releaseId": "A-B",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 12,
+          "ms": 2121.1944,
+          "pid": 2016,
+          "directory": "<temp>\\personal-guard-vel6zH\\测试 数据",
+          "releaseId": "A-B",
+          "kind": "guard_acquired",
+          "elapsedMs": 5.379800000000046
+        },
+        {
+          "seq": 13,
+          "ms": 2133.697,
+          "pid": 2016,
+          "directory": "<temp>\\personal-guard-vel6zH\\测试 数据",
+          "releaseId": "A-B",
+          "kind": "storage_opened"
+        },
+        {
+          "seq": 14,
+          "ms": 2139.4502,
+          "pid": 2016,
+          "directory": "<temp>\\personal-guard-vel6zH\\测试 数据",
+          "releaseId": "A-B",
+          "kind": "harness_ready"
+        },
+        {
+          "seq": 15,
+          "ms": 2174.6034,
+          "pid": 2016,
+          "directory": "<temp>\\personal-guard-vel6zH\\测试 数据",
+          "releaseId": "A-B",
+          "kind": "business_committed",
+          "previous": [
+            "A-A"
+          ],
+          "taskId": 11
+        },
+        {
+          "seq": 16,
+          "ms": 2187.995,
+          "pid": 2016,
+          "directory": "<temp>\\personal-guard-vel6zH\\测试 数据",
+          "releaseId": "A-B",
+          "kind": "harness_closed"
+        },
+        {
+          "seq": 17,
+          "ms": 2189.5509,
+          "pid": 2016,
+          "directory": "<temp>\\personal-guard-vel6zH\\测试 数据",
+          "releaseId": "A-B",
+          "kind": "guard_released"
+        },
+        {
+          "seq": 18,
+          "ms": 2210.1157,
+          "pid": 2016,
+          "directory": "<temp>\\personal-guard-vel6zH\\测试 数据",
+          "releaseId": "A-B",
+          "kind": "process_exited",
+          "code": 0,
+          "signal": null
+        }
+      ],
+      "checks": [
+        {
+          "directory": "<temp>\\personal-guard-vel6zH\\测试 数据",
+          "expected": [
+            "A-A",
+            "A-B"
+          ],
+          "actual": [
+            "A-A",
+            "A-B"
+          ],
+          "duplicates": 0,
+          "missing": 0,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "scenario": "B",
+      "id": "B",
+      "status": "passed",
+      "started": "2026-12-13T08:50:26.697Z",
+      "events": [
+        {
+          "seq": 1,
+          "ms": 959.1917999999996,
+          "pid": 6684,
+          "directory": "<temp>\\personal-guard-3f3dPj\\测试 数据",
+          "releaseId": "B-A",
+          "kind": "process_started"
+        },
+        {
+          "seq": 2,
+          "ms": 960.1719999999996,
+          "pid": 6684,
+          "directory": "<temp>\\personal-guard-3f3dPj\\测试 数据",
+          "releaseId": "B-A",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 3,
+          "ms": 965.4256999999998,
+          "pid": 6684,
+          "directory": "<temp>\\personal-guard-3f3dPj\\测试 数据",
+          "releaseId": "B-A",
+          "kind": "guard_acquired",
+          "elapsedMs": 5.146699999999896
+        },
+        {
+          "seq": 4,
+          "ms": 1013.6089000000002,
+          "pid": 6684,
+          "directory": "<temp>\\personal-guard-3f3dPj\\测试 数据",
+          "releaseId": "B-A",
+          "kind": "storage_opened"
+        },
+        {
+          "seq": 5,
+          "ms": 1019.6614,
+          "pid": 6684,
+          "directory": "<temp>\\personal-guard-3f3dPj\\测试 数据",
+          "releaseId": "B-A",
+          "kind": "harness_ready"
+        },
+        {
+          "seq": 6,
+          "ms": 1051.6801999999998,
+          "pid": 6684,
+          "directory": "<temp>\\personal-guard-3f3dPj\\测试 数据",
+          "releaseId": "B-A",
+          "kind": "business_committed",
+          "previous": [],
+          "taskId": 8
+        },
+        {
+          "seq": 7,
+          "ms": 2006.8832000000002,
+          "pid": 9588,
+          "directory": "<temp>\\personal-guard-3f3dPj\\测试 数据",
+          "releaseId": "B-B",
+          "kind": "process_started"
+        },
+        {
+          "seq": 8,
+          "ms": 2008.3464999999997,
+          "pid": 9588,
+          "directory": "<temp>\\personal-guard-3f3dPj\\测试 数据",
+          "releaseId": "B-B",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 9,
+          "ms": 2012.7840999999999,
+          "pid": 9588,
+          "directory": "<temp>\\personal-guard-3f3dPj\\测试 数据",
+          "releaseId": "B-B",
+          "kind": "guard_rejected",
+          "elapsedMs": 4.340100000000007
+        },
+        {
+          "seq": 10,
+          "ms": 2012.844,
+          "pid": 9588,
+          "directory": "<temp>\\personal-guard-3f3dPj\\测试 数据",
+          "releaseId": "B-B",
+          "kind": "startup_failed",
+          "reason": "已有 Personal Agent 实例占用数据目录 <temp>\\personal-guard-3f3dPj\\测试 数据 (SQLITE_BUSY)"
+        },
+        {
+          "seq": 11,
+          "ms": 2029.6454999999996,
+          "pid": 9588,
+          "directory": "<temp>\\personal-guard-3f3dPj\\测试 数据",
+          "releaseId": "B-B",
+          "kind": "process_exited",
+          "code": 2,
+          "signal": null
+        },
+        {
+          "seq": 12,
+          "ms": 2056.9007999999994,
+          "pid": 6684,
+          "directory": "<temp>\\personal-guard-3f3dPj\\测试 数据",
+          "releaseId": "B-A",
+          "kind": "harness_closed"
+        },
+        {
+          "seq": 13,
+          "ms": 2064.4425,
+          "pid": 6684,
+          "directory": "<temp>\\personal-guard-3f3dPj\\测试 数据",
+          "releaseId": "B-A",
+          "kind": "guard_released"
+        },
+        {
+          "seq": 14,
+          "ms": 2086.8745,
+          "pid": 6684,
+          "directory": "<temp>\\personal-guard-3f3dPj\\测试 数据",
+          "releaseId": "B-A",
+          "kind": "process_exited",
+          "code": 0,
+          "signal": null
+        }
+      ],
+      "checks": [
+        {
+          "directory": "<temp>\\personal-guard-3f3dPj\\测试 数据",
+          "expected": [
+            "B-A"
+          ],
+          "actual": [
+            "B-A"
+          ],
+          "duplicates": 0,
+          "missing": 0,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "scenario": "C",
+      "id": "C",
+      "status": "passed",
+      "started": "2026-12-13T08:50:28.828Z",
+      "events": [
+        {
+          "seq": 1,
+          "ms": 984.8593000000001,
+          "pid": 29480,
+          "directory": "<temp>\\personal-guard-80EjCp\\测试 数据",
+          "releaseId": "C-A",
+          "kind": "process_started"
+        },
+        {
+          "seq": 2,
+          "ms": 986.0162,
+          "pid": 29480,
+          "directory": "<temp>\\personal-guard-80EjCp\\测试 数据",
+          "releaseId": "C-A",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 3,
+          "ms": 993.7145,
+          "pid": 29480,
+          "directory": "<temp>\\personal-guard-80EjCp\\测试 数据",
+          "releaseId": "C-A",
+          "kind": "guard_acquired",
+          "elapsedMs": 7.491799999999898
+        },
+        {
+          "seq": 4,
+          "ms": 1049.4008999999996,
+          "pid": 29480,
+          "directory": "<temp>\\personal-guard-80EjCp\\测试 数据",
+          "releaseId": "C-A",
+          "kind": "storage_opened"
+        },
+        {
+          "seq": 5,
+          "ms": 1056.9867000000004,
+          "pid": 29480,
+          "directory": "<temp>\\personal-guard-80EjCp\\测试 数据",
+          "releaseId": "C-A",
+          "kind": "harness_ready"
+        },
+        {
+          "seq": 6,
+          "ms": 1096.6822000000002,
+          "pid": 29480,
+          "directory": "<temp>\\personal-guard-80EjCp\\测试 数据",
+          "releaseId": "C-A",
+          "kind": "business_committed",
+          "previous": [],
+          "taskId": 8
+        },
+        {
+          "seq": 7,
+          "ms": 1096.8401999999996,
+          "pid": 29480,
+          "directory": "<temp>\\personal-guard-80EjCp\\测试 数据",
+          "releaseId": "C-A",
+          "kind": "kill_requested"
+        },
+        {
+          "seq": 8,
+          "ms": 1111.8975,
+          "pid": 29480,
+          "directory": "<temp>\\personal-guard-80EjCp\\测试 数据",
+          "releaseId": "C-A",
+          "kind": "process_exited",
+          "code": null,
+          "signal": "SIGKILL"
+        },
+        {
+          "seq": 9,
+          "ms": 2114.0151000000005,
+          "pid": 6352,
+          "directory": "<temp>\\personal-guard-80EjCp\\测试 数据",
+          "releaseId": "C-B",
+          "kind": "process_started"
+        },
+        {
+          "seq": 10,
+          "ms": 2115.5699999999997,
+          "pid": 6352,
+          "directory": "<temp>\\personal-guard-80EjCp\\测试 数据",
+          "releaseId": "C-B",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 11,
+          "ms": 2124.1921,
+          "pid": 6352,
+          "directory": "<temp>\\personal-guard-80EjCp\\测试 数据",
+          "releaseId": "C-B",
+          "kind": "guard_acquired",
+          "elapsedMs": 8.508699999999976
+        },
+        {
+          "seq": 12,
+          "ms": 2149.8788000000004,
+          "pid": 6352,
+          "directory": "<temp>\\personal-guard-80EjCp\\测试 数据",
+          "releaseId": "C-B",
+          "kind": "storage_opened"
+        },
+        {
+          "seq": 13,
+          "ms": 2161.3758,
+          "pid": 6352,
+          "directory": "<temp>\\personal-guard-80EjCp\\测试 数据",
+          "releaseId": "C-B",
+          "kind": "harness_ready"
+        },
+        {
+          "seq": 14,
+          "ms": 2195.4804999999997,
+          "pid": 6352,
+          "directory": "<temp>\\personal-guard-80EjCp\\测试 数据",
+          "releaseId": "C-B",
+          "kind": "business_committed",
+          "previous": [
+            "C-A"
+          ],
+          "taskId": 11
+        },
+        {
+          "seq": 15,
+          "ms": 2218.2302,
+          "pid": 6352,
+          "directory": "<temp>\\personal-guard-80EjCp\\测试 数据",
+          "releaseId": "C-B",
+          "kind": "harness_closed"
+        },
+        {
+          "seq": 16,
+          "ms": 2219.3585000000003,
+          "pid": 6352,
+          "directory": "<temp>\\personal-guard-80EjCp\\测试 数据",
+          "releaseId": "C-B",
+          "kind": "guard_released"
+        },
+        {
+          "seq": 17,
+          "ms": 2234.3729000000003,
+          "pid": 6352,
+          "directory": "<temp>\\personal-guard-80EjCp\\测试 数据",
+          "releaseId": "C-B",
+          "kind": "process_exited",
+          "code": 0,
+          "signal": null
+        }
+      ],
+      "checks": [
+        {
+          "directory": "<temp>\\personal-guard-80EjCp\\测试 数据",
+          "expected": [
+            "C-A",
+            "C-B"
+          ],
+          "actual": [
+            "C-A",
+            "C-B"
+          ],
+          "duplicates": 0,
+          "missing": 0,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "scenario": "D",
+      "id": "D-1",
+      "status": "passed",
+      "started": "2026-12-13T08:50:31.100Z",
+      "events": [
+        {
+          "seq": 1,
+          "ms": 988.9518000000007,
+          "pid": 6696,
+          "directory": "<temp>\\personal-guard-HiLZpj\\测试 数据",
+          "releaseId": "D-1-A",
+          "kind": "process_started"
+        },
+        {
+          "seq": 2,
+          "ms": 990.4516999999996,
+          "pid": 6696,
+          "directory": "<temp>\\personal-guard-HiLZpj\\测试 数据",
+          "releaseId": "D-1-A",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 3,
+          "ms": 1000.8768999999993,
+          "pid": 6696,
+          "directory": "<temp>\\personal-guard-HiLZpj\\测试 数据",
+          "releaseId": "D-1-A",
+          "kind": "guard_acquired",
+          "elapsedMs": 10.266599999999926
+        },
+        {
+          "seq": 4,
+          "ms": 1078.2137000000002,
+          "pid": 6696,
+          "directory": "<temp>\\personal-guard-HiLZpj\\测试 数据",
+          "releaseId": "D-1-A",
+          "kind": "storage_opened"
+        },
+        {
+          "seq": 5,
+          "ms": 1084.5141000000003,
+          "pid": 6696,
+          "directory": "<temp>\\personal-guard-HiLZpj\\测试 数据",
+          "releaseId": "D-1-A",
+          "kind": "harness_ready"
+        },
+        {
+          "seq": 6,
+          "ms": 1123.3274000000001,
+          "pid": 6696,
+          "directory": "<temp>\\personal-guard-HiLZpj\\测试 数据",
+          "releaseId": "D-1-A",
+          "kind": "business_committed",
+          "previous": [],
+          "taskId": 8
+        },
+        {
+          "seq": 7,
+          "ms": 1123.4110999999994,
+          "pid": 6696,
+          "directory": "<temp>\\personal-guard-HiLZpj\\测试 数据",
+          "releaseId": "D-1-A",
+          "kind": "kill_requested"
+        },
+        {
+          "seq": 8,
+          "ms": 1138.5900000000001,
+          "pid": 6696,
+          "directory": "<temp>\\personal-guard-HiLZpj\\测试 数据",
+          "releaseId": "D-1-A",
+          "kind": "process_exited",
+          "code": null,
+          "signal": "SIGKILL"
+        },
+        {
+          "seq": 9,
+          "ms": 2150.5167,
+          "pid": 17844,
+          "directory": "<temp>\\personal-guard-HiLZpj\\测试 数据",
+          "releaseId": "D-1-C",
+          "kind": "process_started"
+        },
+        {
+          "seq": 10,
+          "ms": 2156.6934,
+          "pid": 12784,
+          "directory": "<temp>\\personal-guard-HiLZpj\\测试 数据",
+          "releaseId": "D-1-B",
+          "kind": "process_started"
+        },
+        {
+          "seq": 11,
+          "ms": 2157.8333999999995,
+          "pid": 17844,
+          "directory": "<temp>\\personal-guard-HiLZpj\\测试 数据",
+          "releaseId": "D-1-C",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 12,
+          "ms": 2157.8719999999994,
+          "pid": 12784,
+          "directory": "<temp>\\personal-guard-HiLZpj\\测试 数据",
+          "releaseId": "D-1-B",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 13,
+          "ms": 2164.0676999999996,
+          "pid": 17844,
+          "directory": "<temp>\\personal-guard-HiLZpj\\测试 数据",
+          "releaseId": "D-1-C",
+          "kind": "guard_rejected",
+          "elapsedMs": 6.078500000000076
+        },
+        {
+          "seq": 14,
+          "ms": 2164.1265000000003,
+          "pid": 17844,
+          "directory": "<temp>\\personal-guard-HiLZpj\\测试 数据",
+          "releaseId": "D-1-C",
+          "kind": "startup_failed",
+          "reason": "已有 Personal Agent 实例占用数据目录 <temp>\\personal-guard-HiLZpj\\测试 数据 (SQLITE_BUSY)"
+        },
+        {
+          "seq": 15,
+          "ms": 2166.0684999999994,
+          "pid": 12784,
+          "directory": "<temp>\\personal-guard-HiLZpj\\测试 数据",
+          "releaseId": "D-1-B",
+          "kind": "guard_acquired",
+          "elapsedMs": 8.1481
+        },
+        {
+          "seq": 16,
+          "ms": 2181.4506,
+          "pid": 12784,
+          "directory": "<temp>\\personal-guard-HiLZpj\\测试 数据",
+          "releaseId": "D-1-B",
+          "kind": "storage_opened"
+        },
+        {
+          "seq": 17,
+          "ms": 2182.0956000000006,
+          "pid": 17844,
+          "directory": "<temp>\\personal-guard-HiLZpj\\测试 数据",
+          "releaseId": "D-1-C",
+          "kind": "process_exited",
+          "code": 2,
+          "signal": null
+        },
+        {
+          "seq": 18,
+          "ms": 2186.6731,
+          "pid": 12784,
+          "directory": "<temp>\\personal-guard-HiLZpj\\测试 数据",
+          "releaseId": "D-1-B",
+          "kind": "harness_ready"
+        },
+        {
+          "seq": 19,
+          "ms": 2212.9377999999997,
+          "pid": 12784,
+          "directory": "<temp>\\personal-guard-HiLZpj\\测试 数据",
+          "releaseId": "D-1-B",
+          "kind": "business_committed",
+          "previous": [
+            "D-1-A"
+          ],
+          "taskId": 11
+        },
+        {
+          "seq": 20,
+          "ms": 2234.6088,
+          "pid": 12784,
+          "directory": "<temp>\\personal-guard-HiLZpj\\测试 数据",
+          "releaseId": "D-1-B",
+          "kind": "harness_closed"
+        },
+        {
+          "seq": 21,
+          "ms": 2236.5139,
+          "pid": 12784,
+          "directory": "<temp>\\personal-guard-HiLZpj\\测试 数据",
+          "releaseId": "D-1-B",
+          "kind": "guard_released"
+        },
+        {
+          "seq": 22,
+          "ms": 2255.3505000000005,
+          "pid": 12784,
+          "directory": "<temp>\\personal-guard-HiLZpj\\测试 数据",
+          "releaseId": "D-1-B",
+          "kind": "process_exited",
+          "code": 0,
+          "signal": null
+        }
+      ],
+      "checks": [
+        {
+          "directory": "<temp>\\personal-guard-HiLZpj\\测试 数据",
+          "expected": [
+            "D-1-A",
+            "D-1-B"
+          ],
+          "actual": [
+            "D-1-A",
+            "D-1-B"
+          ],
+          "duplicates": 0,
+          "missing": 0,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "scenario": "D",
+      "id": "D-2",
+      "status": "passed",
+      "started": "2026-12-13T08:50:33.389Z",
+      "events": [
+        {
+          "seq": 1,
+          "ms": 992.399800000001,
+          "pid": 13540,
+          "directory": "<temp>\\personal-guard-ItUsGj\\测试 数据",
+          "releaseId": "D-2-A",
+          "kind": "process_started"
+        },
+        {
+          "seq": 2,
+          "ms": 993.5676000000003,
+          "pid": 13540,
+          "directory": "<temp>\\personal-guard-ItUsGj\\测试 数据",
+          "releaseId": "D-2-A",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 3,
+          "ms": 999.7633999999998,
+          "pid": 13540,
+          "directory": "<temp>\\personal-guard-ItUsGj\\测试 数据",
+          "releaseId": "D-2-A",
+          "kind": "guard_acquired",
+          "elapsedMs": 6.108100000000036
+        },
+        {
+          "seq": 4,
+          "ms": 1046.1545000000006,
+          "pid": 13540,
+          "directory": "<temp>\\personal-guard-ItUsGj\\测试 数据",
+          "releaseId": "D-2-A",
+          "kind": "storage_opened"
+        },
+        {
+          "seq": 5,
+          "ms": 1052.5097999999998,
+          "pid": 13540,
+          "directory": "<temp>\\personal-guard-ItUsGj\\测试 数据",
+          "releaseId": "D-2-A",
+          "kind": "harness_ready"
+        },
+        {
+          "seq": 6,
+          "ms": 1088.9390000000003,
+          "pid": 13540,
+          "directory": "<temp>\\personal-guard-ItUsGj\\测试 数据",
+          "releaseId": "D-2-A",
+          "kind": "business_committed",
+          "previous": [],
+          "taskId": 8
+        },
+        {
+          "seq": 7,
+          "ms": 1088.9910999999993,
+          "pid": 13540,
+          "directory": "<temp>\\personal-guard-ItUsGj\\测试 数据",
+          "releaseId": "D-2-A",
+          "kind": "kill_requested"
+        },
+        {
+          "seq": 8,
+          "ms": 1106.7065999999995,
+          "pid": 13540,
+          "directory": "<temp>\\personal-guard-ItUsGj\\测试 数据",
+          "releaseId": "D-2-A",
+          "kind": "process_exited",
+          "code": null,
+          "signal": "SIGKILL"
+        },
+        {
+          "seq": 9,
+          "ms": 2085.9632999999994,
+          "pid": 24416,
+          "directory": "<temp>\\personal-guard-ItUsGj\\测试 数据",
+          "releaseId": "D-2-B",
+          "kind": "process_started"
+        },
+        {
+          "seq": 10,
+          "ms": 2100.0545999999995,
+          "pid": 35048,
+          "directory": "<temp>\\personal-guard-ItUsGj\\测试 数据",
+          "releaseId": "D-2-C",
+          "kind": "process_started"
+        },
+        {
+          "seq": 11,
+          "ms": 2100.931200000001,
+          "pid": 35048,
+          "directory": "<temp>\\personal-guard-ItUsGj\\测试 数据",
+          "releaseId": "D-2-C",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 12,
+          "ms": 2100.965,
+          "pid": 24416,
+          "directory": "<temp>\\personal-guard-ItUsGj\\测试 数据",
+          "releaseId": "D-2-B",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 13,
+          "ms": 2106.7088999999996,
+          "pid": 35048,
+          "directory": "<temp>\\personal-guard-ItUsGj\\测试 数据",
+          "releaseId": "D-2-C",
+          "kind": "guard_rejected",
+          "elapsedMs": 5.634199999999964
+        },
+        {
+          "seq": 14,
+          "ms": 2106.7600999999995,
+          "pid": 35048,
+          "directory": "<temp>\\personal-guard-ItUsGj\\测试 数据",
+          "releaseId": "D-2-C",
+          "kind": "startup_failed",
+          "reason": "已有 Personal Agent 实例占用数据目录 <temp>\\personal-guard-ItUsGj\\测试 数据 (SQLITE_BUSY)"
+        },
+        {
+          "seq": 15,
+          "ms": 2109.0359000000008,
+          "pid": 24416,
+          "directory": "<temp>\\personal-guard-ItUsGj\\测试 数据",
+          "releaseId": "D-2-B",
+          "kind": "guard_acquired",
+          "elapsedMs": 7.994199999999978
+        },
+        {
+          "seq": 16,
+          "ms": 2126.777900000001,
+          "pid": 35048,
+          "directory": "<temp>\\personal-guard-ItUsGj\\测试 数据",
+          "releaseId": "D-2-C",
+          "kind": "process_exited",
+          "code": 2,
+          "signal": null
+        },
+        {
+          "seq": 17,
+          "ms": 2127.048500000001,
+          "pid": 24416,
+          "directory": "<temp>\\personal-guard-ItUsGj\\测试 数据",
+          "releaseId": "D-2-B",
+          "kind": "storage_opened"
+        },
+        {
+          "seq": 18,
+          "ms": 2132.8001000000004,
+          "pid": 24416,
+          "directory": "<temp>\\personal-guard-ItUsGj\\测试 数据",
+          "releaseId": "D-2-B",
+          "kind": "harness_ready"
+        },
+        {
+          "seq": 19,
+          "ms": 2160.1474,
+          "pid": 24416,
+          "directory": "<temp>\\personal-guard-ItUsGj\\测试 数据",
+          "releaseId": "D-2-B",
+          "kind": "business_committed",
+          "previous": [
+            "D-2-A"
+          ],
+          "taskId": 11
+        },
+        {
+          "seq": 20,
+          "ms": 2175.115600000001,
+          "pid": 24416,
+          "directory": "<temp>\\personal-guard-ItUsGj\\测试 数据",
+          "releaseId": "D-2-B",
+          "kind": "harness_closed"
+        },
+        {
+          "seq": 21,
+          "ms": 2176.4514,
+          "pid": 24416,
+          "directory": "<temp>\\personal-guard-ItUsGj\\测试 数据",
+          "releaseId": "D-2-B",
+          "kind": "guard_released"
+        },
+        {
+          "seq": 22,
+          "ms": 2191.9231,
+          "pid": 24416,
+          "directory": "<temp>\\personal-guard-ItUsGj\\测试 数据",
+          "releaseId": "D-2-B",
+          "kind": "process_exited",
+          "code": 0,
+          "signal": null
+        }
+      ],
+      "checks": [
+        {
+          "directory": "<temp>\\personal-guard-ItUsGj\\测试 数据",
+          "expected": [
+            "D-2-A",
+            "D-2-B"
+          ],
+          "actual": [
+            "D-2-A",
+            "D-2-B"
+          ],
+          "duplicates": 0,
+          "missing": 0,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "scenario": "D",
+      "id": "D-3",
+      "status": "passed",
+      "started": "2026-12-13T08:50:35.610Z",
+      "events": [
+        {
+          "seq": 1,
+          "ms": 915.7186999999994,
+          "pid": 15632,
+          "directory": "<temp>\\personal-guard-lhepj9\\测试 数据",
+          "releaseId": "D-3-A",
+          "kind": "process_started"
+        },
+        {
+          "seq": 2,
+          "ms": 916.9092,
+          "pid": 15632,
+          "directory": "<temp>\\personal-guard-lhepj9\\测试 数据",
+          "releaseId": "D-3-A",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 3,
+          "ms": 922.7838999999985,
+          "pid": 15632,
+          "directory": "<temp>\\personal-guard-lhepj9\\测试 数据",
+          "releaseId": "D-3-A",
+          "kind": "guard_acquired",
+          "elapsedMs": 5.78959999999995
+        },
+        {
+          "seq": 4,
+          "ms": 994.1750999999986,
+          "pid": 15632,
+          "directory": "<temp>\\personal-guard-lhepj9\\测试 数据",
+          "releaseId": "D-3-A",
+          "kind": "storage_opened"
+        },
+        {
+          "seq": 5,
+          "ms": 1004.2173999999995,
+          "pid": 15632,
+          "directory": "<temp>\\personal-guard-lhepj9\\测试 数据",
+          "releaseId": "D-3-A",
+          "kind": "harness_ready"
+        },
+        {
+          "seq": 6,
+          "ms": 1053.9076999999997,
+          "pid": 15632,
+          "directory": "<temp>\\personal-guard-lhepj9\\测试 数据",
+          "releaseId": "D-3-A",
+          "kind": "business_committed",
+          "previous": [],
+          "taskId": 8
+        },
+        {
+          "seq": 7,
+          "ms": 1053.9753,
+          "pid": 15632,
+          "directory": "<temp>\\personal-guard-lhepj9\\测试 数据",
+          "releaseId": "D-3-A",
+          "kind": "kill_requested"
+        },
+        {
+          "seq": 8,
+          "ms": 1068.1495999999988,
+          "pid": 15632,
+          "directory": "<temp>\\personal-guard-lhepj9\\测试 数据",
+          "releaseId": "D-3-A",
+          "kind": "process_exited",
+          "code": null,
+          "signal": "SIGKILL"
+        },
+        {
+          "seq": 9,
+          "ms": 2030.7052999999996,
+          "pid": 32532,
+          "directory": "<temp>\\personal-guard-lhepj9\\测试 数据",
+          "releaseId": "D-3-B",
+          "kind": "process_started"
+        },
+        {
+          "seq": 10,
+          "ms": 2063.3428999999996,
+          "pid": 28868,
+          "directory": "<temp>\\personal-guard-lhepj9\\测试 数据",
+          "releaseId": "D-3-C",
+          "kind": "process_started"
+        },
+        {
+          "seq": 11,
+          "ms": 2064.3469999999998,
+          "pid": 32532,
+          "directory": "<temp>\\personal-guard-lhepj9\\测试 数据",
+          "releaseId": "D-3-B",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 12,
+          "ms": 2065.2209999999995,
+          "pid": 28868,
+          "directory": "<temp>\\personal-guard-lhepj9\\测试 数据",
+          "releaseId": "D-3-C",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 13,
+          "ms": 2073.350199999999,
+          "pid": 32532,
+          "directory": "<temp>\\personal-guard-lhepj9\\测试 数据",
+          "releaseId": "D-3-B",
+          "kind": "guard_rejected",
+          "elapsedMs": 8.872600000000034
+        },
+        {
+          "seq": 14,
+          "ms": 2073.3935,
+          "pid": 32532,
+          "directory": "<temp>\\personal-guard-lhepj9\\测试 数据",
+          "releaseId": "D-3-B",
+          "kind": "startup_failed",
+          "reason": "已有 Personal Agent 实例占用数据目录 <temp>\\personal-guard-lhepj9\\测试 数据 (SQLITE_BUSY)"
+        },
+        {
+          "seq": 15,
+          "ms": 2073.689699999999,
+          "pid": 28868,
+          "directory": "<temp>\\personal-guard-lhepj9\\测试 数据",
+          "releaseId": "D-3-C",
+          "kind": "guard_acquired",
+          "elapsedMs": 8.702800000000025
+        },
+        {
+          "seq": 16,
+          "ms": 2091.644199999999,
+          "pid": 32532,
+          "directory": "<temp>\\personal-guard-lhepj9\\测试 数据",
+          "releaseId": "D-3-B",
+          "kind": "process_exited",
+          "code": 2,
+          "signal": null
+        },
+        {
+          "seq": 17,
+          "ms": 2093.289999999999,
+          "pid": 28868,
+          "directory": "<temp>\\personal-guard-lhepj9\\测试 数据",
+          "releaseId": "D-3-C",
+          "kind": "storage_opened"
+        },
+        {
+          "seq": 18,
+          "ms": 2098.7928999999986,
+          "pid": 28868,
+          "directory": "<temp>\\personal-guard-lhepj9\\测试 数据",
+          "releaseId": "D-3-C",
+          "kind": "harness_ready"
+        },
+        {
+          "seq": 19,
+          "ms": 2125.2536,
+          "pid": 28868,
+          "directory": "<temp>\\personal-guard-lhepj9\\测试 数据",
+          "releaseId": "D-3-C",
+          "kind": "business_committed",
+          "previous": [
+            "D-3-A"
+          ],
+          "taskId": 11
+        },
+        {
+          "seq": 20,
+          "ms": 2140.814199999999,
+          "pid": 28868,
+          "directory": "<temp>\\personal-guard-lhepj9\\测试 数据",
+          "releaseId": "D-3-C",
+          "kind": "harness_closed"
+        },
+        {
+          "seq": 21,
+          "ms": 2142.4898999999987,
+          "pid": 28868,
+          "directory": "<temp>\\personal-guard-lhepj9\\测试 数据",
+          "releaseId": "D-3-C",
+          "kind": "guard_released"
+        },
+        {
+          "seq": 22,
+          "ms": 2158.6913999999997,
+          "pid": 28868,
+          "directory": "<temp>\\personal-guard-lhepj9\\测试 数据",
+          "releaseId": "D-3-C",
+          "kind": "process_exited",
+          "code": 0,
+          "signal": null
+        }
+      ],
+      "checks": [
+        {
+          "directory": "<temp>\\personal-guard-lhepj9\\测试 数据",
+          "expected": [
+            "D-3-A",
+            "D-3-C"
+          ],
+          "actual": [
+            "D-3-A",
+            "D-3-C"
+          ],
+          "duplicates": 0,
+          "missing": 0,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "scenario": "E",
+      "id": "E",
+      "status": "passed",
+      "started": "2026-12-13T08:50:37.800Z",
+      "events": [
+        {
+          "seq": 1,
+          "ms": 992.8875000000007,
+          "pid": 17492,
+          "directory": "<temp>\\personal-guard-dWs0wi\\测试 数据",
+          "releaseId": "E-A",
+          "kind": "process_started"
+        },
+        {
+          "seq": 2,
+          "ms": 994.4850000000006,
+          "pid": 17492,
+          "directory": "<temp>\\personal-guard-dWs0wi\\测试 数据",
+          "releaseId": "E-A",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 3,
+          "ms": 1001.3689000000013,
+          "pid": 17492,
+          "directory": "<temp>\\personal-guard-dWs0wi\\测试 数据",
+          "releaseId": "E-A",
+          "kind": "guard_acquired",
+          "elapsedMs": 6.806500000000028
+        },
+        {
+          "seq": 4,
+          "ms": 1056.241,
+          "pid": 17492,
+          "directory": "<temp>\\personal-guard-dWs0wi\\测试 数据",
+          "releaseId": "E-A",
+          "kind": "storage_opened"
+        },
+        {
+          "seq": 5,
+          "ms": 1062.1131000000005,
+          "pid": 17492,
+          "directory": "<temp>\\personal-guard-dWs0wi\\测试 数据",
+          "releaseId": "E-A",
+          "kind": "harness_ready"
+        },
+        {
+          "seq": 6,
+          "ms": 1096.2368999999999,
+          "pid": 17492,
+          "directory": "<temp>\\personal-guard-dWs0wi\\测试 数据",
+          "releaseId": "E-A",
+          "kind": "business_committed",
+          "previous": [],
+          "taskId": 8
+        },
+        {
+          "seq": 7,
+          "ms": 2039.7863000000016,
+          "pid": 32420,
+          "directory": "<temp>\\personal-guard-dWs0wi\\测试 数据\\independent",
+          "releaseId": "E-B",
+          "kind": "process_started"
+        },
+        {
+          "seq": 8,
+          "ms": 2040.7592999999997,
+          "pid": 32420,
+          "directory": "<temp>\\personal-guard-dWs0wi\\测试 数据\\independent",
+          "releaseId": "E-B",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 9,
+          "ms": 2046.5133000000005,
+          "pid": 32420,
+          "directory": "<temp>\\personal-guard-dWs0wi\\测试 数据\\independent",
+          "releaseId": "E-B",
+          "kind": "guard_acquired",
+          "elapsedMs": 5.597600000000057
+        },
+        {
+          "seq": 10,
+          "ms": 2088.5098000000016,
+          "pid": 32420,
+          "directory": "<temp>\\personal-guard-dWs0wi\\测试 数据\\independent",
+          "releaseId": "E-B",
+          "kind": "storage_opened"
+        },
+        {
+          "seq": 11,
+          "ms": 2096.329599999999,
+          "pid": 32420,
+          "directory": "<temp>\\personal-guard-dWs0wi\\测试 数据\\independent",
+          "releaseId": "E-B",
+          "kind": "harness_ready"
+        },
+        {
+          "seq": 12,
+          "ms": 2131.681200000001,
+          "pid": 32420,
+          "directory": "<temp>\\personal-guard-dWs0wi\\测试 数据\\independent",
+          "releaseId": "E-B",
+          "kind": "business_committed",
+          "previous": [],
+          "taskId": 8
+        },
+        {
+          "seq": 13,
+          "ms": 2146.4604000000018,
+          "pid": 17492,
+          "directory": "<temp>\\personal-guard-dWs0wi\\测试 数据",
+          "releaseId": "E-A",
+          "kind": "harness_closed"
+        },
+        {
+          "seq": 14,
+          "ms": 2147.077800000001,
+          "pid": 32420,
+          "directory": "<temp>\\personal-guard-dWs0wi\\测试 数据\\independent",
+          "releaseId": "E-B",
+          "kind": "harness_closed"
+        },
+        {
+          "seq": 15,
+          "ms": 2148.043200000002,
+          "pid": 17492,
+          "directory": "<temp>\\personal-guard-dWs0wi\\测试 数据",
+          "releaseId": "E-A",
+          "kind": "guard_released"
+        },
+        {
+          "seq": 16,
+          "ms": 2148.6070999999993,
+          "pid": 32420,
+          "directory": "<temp>\\personal-guard-dWs0wi\\测试 数据\\independent",
+          "releaseId": "E-B",
+          "kind": "guard_released"
+        },
+        {
+          "seq": 17,
+          "ms": 2164.9678000000004,
+          "pid": 32420,
+          "directory": "<temp>\\personal-guard-dWs0wi\\测试 数据\\independent",
+          "releaseId": "E-B",
+          "kind": "process_exited",
+          "code": 0,
+          "signal": null
+        },
+        {
+          "seq": 18,
+          "ms": 2165.2610000000004,
+          "pid": 17492,
+          "directory": "<temp>\\personal-guard-dWs0wi\\测试 数据",
+          "releaseId": "E-A",
+          "kind": "process_exited",
+          "code": 0,
+          "signal": null
+        }
+      ],
+      "checks": [
+        {
+          "directory": "<temp>\\personal-guard-dWs0wi\\测试 数据\\independent",
+          "expected": [
+            "E-B"
+          ],
+          "actual": [
+            "E-B"
+          ],
+          "duplicates": 0,
+          "missing": 0,
+          "passed": true
+        },
+        {
+          "directory": "<temp>\\personal-guard-dWs0wi\\测试 数据",
+          "expected": [
+            "E-A"
+          ],
+          "actual": [
+            "E-A"
+          ],
+          "duplicates": 0,
+          "missing": 0,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "scenario": "F1",
+      "id": "F1",
+      "status": "passed",
+      "started": "2026-12-13T08:50:40.016Z",
+      "events": [
+        {
+          "seq": 1,
+          "ms": 924.1587,
+          "pid": 23428,
+          "directory": "<temp>\\personal-guard-QpjGyT\\测试 数据",
+          "releaseId": "F1-A",
+          "kind": "process_started"
+        },
+        {
+          "seq": 2,
+          "ms": 925.1624000000011,
+          "pid": 23428,
+          "directory": "<temp>\\personal-guard-QpjGyT\\测试 数据",
+          "releaseId": "F1-A",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 3,
+          "ms": 930.9356000000007,
+          "pid": 23428,
+          "directory": "<temp>\\personal-guard-QpjGyT\\测试 数据",
+          "releaseId": "F1-A",
+          "kind": "guard_acquired",
+          "elapsedMs": 5.611699999999928
+        },
+        {
+          "seq": 4,
+          "ms": 933.9796999999999,
+          "pid": 23428,
+          "directory": "<temp>\\personal-guard-QpjGyT\\测试 数据",
+          "releaseId": "F1-A",
+          "kind": "guard_released"
+        },
+        {
+          "seq": 5,
+          "ms": 934.025999999998,
+          "pid": 23428,
+          "directory": "<temp>\\personal-guard-QpjGyT\\测试 数据",
+          "releaseId": "F1-A",
+          "kind": "startup_failed",
+          "reason": "before-storage"
+        },
+        {
+          "seq": 6,
+          "ms": 951.7713999999978,
+          "pid": 23428,
+          "directory": "<temp>\\personal-guard-QpjGyT\\测试 数据",
+          "releaseId": "F1-A",
+          "kind": "process_exited",
+          "code": 1,
+          "signal": null
+        },
+        {
+          "seq": 7,
+          "ms": 1943.6144999999997,
+          "pid": 29600,
+          "directory": "<temp>\\personal-guard-QpjGyT\\测试 数据",
+          "releaseId": "F1-B",
+          "kind": "process_started"
+        },
+        {
+          "seq": 8,
+          "ms": 1944.4844000000012,
+          "pid": 29600,
+          "directory": "<temp>\\personal-guard-QpjGyT\\测试 数据",
+          "releaseId": "F1-B",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 9,
+          "ms": 1949.398699999998,
+          "pid": 29600,
+          "directory": "<temp>\\personal-guard-QpjGyT\\测试 数据",
+          "releaseId": "F1-B",
+          "kind": "guard_acquired",
+          "elapsedMs": 4.740199999999959
+        },
+        {
+          "seq": 10,
+          "ms": 1964.0295000000006,
+          "pid": 29600,
+          "directory": "<temp>\\personal-guard-QpjGyT\\测试 数据",
+          "releaseId": "F1-B",
+          "kind": "storage_opened"
+        },
+        {
+          "seq": 11,
+          "ms": 1969.938399999999,
+          "pid": 29600,
+          "directory": "<temp>\\personal-guard-QpjGyT\\测试 数据",
+          "releaseId": "F1-B",
+          "kind": "harness_ready"
+        },
+        {
+          "seq": 12,
+          "ms": 2042.2475000000013,
+          "pid": 29600,
+          "directory": "<temp>\\personal-guard-QpjGyT\\测试 数据",
+          "releaseId": "F1-B",
+          "kind": "business_committed",
+          "previous": [],
+          "taskId": 8
+        },
+        {
+          "seq": 13,
+          "ms": 2057.8395999999993,
+          "pid": 29600,
+          "directory": "<temp>\\personal-guard-QpjGyT\\测试 数据",
+          "releaseId": "F1-B",
+          "kind": "harness_closed"
+        },
+        {
+          "seq": 14,
+          "ms": 2059.6901,
+          "pid": 29600,
+          "directory": "<temp>\\personal-guard-QpjGyT\\测试 数据",
+          "releaseId": "F1-B",
+          "kind": "guard_released"
+        },
+        {
+          "seq": 15,
+          "ms": 2074.6327999999994,
+          "pid": 29600,
+          "directory": "<temp>\\personal-guard-QpjGyT\\测试 数据",
+          "releaseId": "F1-B",
+          "kind": "process_exited",
+          "code": 0,
+          "signal": null
+        }
+      ],
+      "checks": [
+        {
+          "directory": "<temp>\\personal-guard-QpjGyT\\测试 数据",
+          "expected": [],
+          "actual": [],
+          "duplicates": 0,
+          "missing": 0,
+          "passed": true
+        },
+        {
+          "directory": "<temp>\\personal-guard-QpjGyT\\测试 数据",
+          "expected": [
+            "F1-B"
+          ],
+          "actual": [
+            "F1-B"
+          ],
+          "duplicates": 0,
+          "missing": 0,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "scenario": "F2",
+      "id": "F2",
+      "status": "passed",
+      "started": "2026-12-13T08:50:42.119Z",
+      "events": [
+        {
+          "seq": 1,
+          "ms": 940.5838000000003,
+          "pid": 25184,
+          "directory": "<temp>\\personal-guard-Vj91y9\\测试 数据",
+          "releaseId": "F2-A",
+          "kind": "process_started"
+        },
+        {
+          "seq": 2,
+          "ms": 941.5931000000019,
+          "pid": 25184,
+          "directory": "<temp>\\personal-guard-Vj91y9\\测试 数据",
+          "releaseId": "F2-A",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 3,
+          "ms": 947.9989999999998,
+          "pid": 25184,
+          "directory": "<temp>\\personal-guard-Vj91y9\\测试 数据",
+          "releaseId": "F2-A",
+          "kind": "guard_acquired",
+          "elapsedMs": 5.531500000000051
+        },
+        {
+          "seq": 4,
+          "ms": 1008.2059000000008,
+          "pid": 25184,
+          "directory": "<temp>\\personal-guard-Vj91y9\\测试 数据",
+          "releaseId": "F2-A",
+          "kind": "storage_opened"
+        },
+        {
+          "seq": 5,
+          "ms": 1025.7263999999996,
+          "pid": 25184,
+          "directory": "<temp>\\personal-guard-Vj91y9\\测试 数据",
+          "releaseId": "F2-A",
+          "kind": "storage_closed"
+        },
+        {
+          "seq": 6,
+          "ms": 1030.214,
+          "pid": 25184,
+          "directory": "<temp>\\personal-guard-Vj91y9\\测试 数据",
+          "releaseId": "F2-A",
+          "kind": "guard_released"
+        },
+        {
+          "seq": 7,
+          "ms": 1030.261699999999,
+          "pid": 25184,
+          "directory": "<temp>\\personal-guard-Vj91y9\\测试 数据",
+          "releaseId": "F2-A",
+          "kind": "startup_failed",
+          "reason": "during-open"
+        },
+        {
+          "seq": 8,
+          "ms": 1044.8892000000014,
+          "pid": 25184,
+          "directory": "<temp>\\personal-guard-Vj91y9\\测试 数据",
+          "releaseId": "F2-A",
+          "kind": "process_exited",
+          "code": 1,
+          "signal": null
+        },
+        {
+          "seq": 9,
+          "ms": 2192.354900000002,
+          "pid": 22128,
+          "directory": "<temp>\\personal-guard-Vj91y9\\测试 数据",
+          "releaseId": "F2-B",
+          "kind": "process_started"
+        },
+        {
+          "seq": 10,
+          "ms": 2194.062600000001,
+          "pid": 22128,
+          "directory": "<temp>\\personal-guard-Vj91y9\\测试 数据",
+          "releaseId": "F2-B",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 11,
+          "ms": 2210.149300000001,
+          "pid": 22128,
+          "directory": "<temp>\\personal-guard-Vj91y9\\测试 数据",
+          "releaseId": "F2-B",
+          "kind": "guard_acquired",
+          "elapsedMs": 15.721199999999953
+        },
+        {
+          "seq": 12,
+          "ms": 2231.8623000000007,
+          "pid": 22128,
+          "directory": "<temp>\\personal-guard-Vj91y9\\测试 数据",
+          "releaseId": "F2-B",
+          "kind": "storage_opened"
+        },
+        {
+          "seq": 13,
+          "ms": 2237.8243,
+          "pid": 22128,
+          "directory": "<temp>\\personal-guard-Vj91y9\\测试 数据",
+          "releaseId": "F2-B",
+          "kind": "harness_ready"
+        },
+        {
+          "seq": 14,
+          "ms": 2295.487400000002,
+          "pid": 22128,
+          "directory": "<temp>\\personal-guard-Vj91y9\\测试 数据",
+          "releaseId": "F2-B",
+          "kind": "business_committed",
+          "previous": [],
+          "taskId": 8
+        },
+        {
+          "seq": 15,
+          "ms": 2309.6977000000006,
+          "pid": 22128,
+          "directory": "<temp>\\personal-guard-Vj91y9\\测试 数据",
+          "releaseId": "F2-B",
+          "kind": "harness_closed"
+        },
+        {
+          "seq": 16,
+          "ms": 2311.8983000000007,
+          "pid": 22128,
+          "directory": "<temp>\\personal-guard-Vj91y9\\测试 数据",
+          "releaseId": "F2-B",
+          "kind": "guard_released"
+        },
+        {
+          "seq": 17,
+          "ms": 2329.4179000000004,
+          "pid": 22128,
+          "directory": "<temp>\\personal-guard-Vj91y9\\测试 数据",
+          "releaseId": "F2-B",
+          "kind": "process_exited",
+          "code": 0,
+          "signal": null
+        }
+      ],
+      "checks": [
+        {
+          "directory": "<temp>\\personal-guard-Vj91y9\\测试 数据",
+          "expected": [],
+          "actual": [],
+          "duplicates": 0,
+          "missing": 0,
+          "passed": true
+        },
+        {
+          "directory": "<temp>\\personal-guard-Vj91y9\\测试 数据",
+          "expected": [
+            "F2-B"
+          ],
+          "actual": [
+            "F2-B"
+          ],
+          "duplicates": 0,
+          "missing": 0,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "scenario": "F3",
+      "id": "F3",
+      "status": "passed",
+      "started": "2026-12-13T08:50:44.483Z",
+      "events": [
+        {
+          "seq": 1,
+          "ms": 946.3396999999968,
+          "pid": 34208,
+          "directory": "<temp>\\personal-guard-lsyfWU\\测试 数据",
+          "releaseId": "F3-A",
+          "kind": "process_started"
+        },
+        {
+          "seq": 2,
+          "ms": 948.3582999999999,
+          "pid": 34208,
+          "directory": "<temp>\\personal-guard-lsyfWU\\测试 数据",
+          "releaseId": "F3-A",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 3,
+          "ms": 956.4184999999998,
+          "pid": 34208,
+          "directory": "<temp>\\personal-guard-lsyfWU\\测试 数据",
+          "releaseId": "F3-A",
+          "kind": "guard_acquired",
+          "elapsedMs": 7.900800000000004
+        },
+        {
+          "seq": 4,
+          "ms": 1017.7302999999993,
+          "pid": 34208,
+          "directory": "<temp>\\personal-guard-lsyfWU\\测试 数据",
+          "releaseId": "F3-A",
+          "kind": "storage_opened"
+        },
+        {
+          "seq": 5,
+          "ms": 1023.8247999999985,
+          "pid": 34208,
+          "directory": "<temp>\\personal-guard-lsyfWU\\测试 数据",
+          "releaseId": "F3-A",
+          "kind": "harness_ready"
+        },
+        {
+          "seq": 6,
+          "ms": 1039.4743999999992,
+          "pid": 34208,
+          "directory": "<temp>\\personal-guard-lsyfWU\\测试 数据",
+          "releaseId": "F3-A",
+          "kind": "harness_closed"
+        },
+        {
+          "seq": 7,
+          "ms": 1042.5450999999994,
+          "pid": 34208,
+          "directory": "<temp>\\personal-guard-lsyfWU\\测试 数据",
+          "releaseId": "F3-A",
+          "kind": "guard_released"
+        },
+        {
+          "seq": 8,
+          "ms": 1042.5747999999985,
+          "pid": 34208,
+          "directory": "<temp>\\personal-guard-lsyfWU\\测试 数据",
+          "releaseId": "F3-A",
+          "kind": "startup_failed",
+          "reason": "before-service"
+        },
+        {
+          "seq": 9,
+          "ms": 1064.0100999999995,
+          "pid": 34208,
+          "directory": "<temp>\\personal-guard-lsyfWU\\测试 数据",
+          "releaseId": "F3-A",
+          "kind": "process_exited",
+          "code": 1,
+          "signal": null
+        },
+        {
+          "seq": 10,
+          "ms": 2051.3165999999983,
+          "pid": 17100,
+          "directory": "<temp>\\personal-guard-lsyfWU\\测试 数据",
+          "releaseId": "F3-B",
+          "kind": "process_started"
+        },
+        {
+          "seq": 11,
+          "ms": 2052.3629,
+          "pid": 17100,
+          "directory": "<temp>\\personal-guard-lsyfWU\\测试 数据",
+          "releaseId": "F3-B",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 12,
+          "ms": 2057.627999999997,
+          "pid": 17100,
+          "directory": "<temp>\\personal-guard-lsyfWU\\测试 数据",
+          "releaseId": "F3-B",
+          "kind": "guard_acquired",
+          "elapsedMs": 5.152600000000007
+        },
+        {
+          "seq": 13,
+          "ms": 2069.806199999999,
+          "pid": 17100,
+          "directory": "<temp>\\personal-guard-lsyfWU\\测试 数据",
+          "releaseId": "F3-B",
+          "kind": "storage_opened"
+        },
+        {
+          "seq": 14,
+          "ms": 2075.3413,
+          "pid": 17100,
+          "directory": "<temp>\\personal-guard-lsyfWU\\测试 数据",
+          "releaseId": "F3-B",
+          "kind": "harness_ready"
+        },
+        {
+          "seq": 15,
+          "ms": 2118.627999999997,
+          "pid": 17100,
+          "directory": "<temp>\\personal-guard-lsyfWU\\测试 数据",
+          "releaseId": "F3-B",
+          "kind": "business_committed",
+          "previous": [],
+          "taskId": 8
+        },
+        {
+          "seq": 16,
+          "ms": 2133.951499999999,
+          "pid": 17100,
+          "directory": "<temp>\\personal-guard-lsyfWU\\测试 数据",
+          "releaseId": "F3-B",
+          "kind": "harness_closed"
+        },
+        {
+          "seq": 17,
+          "ms": 2135.4788999999982,
+          "pid": 17100,
+          "directory": "<temp>\\personal-guard-lsyfWU\\测试 数据",
+          "releaseId": "F3-B",
+          "kind": "guard_released"
+        },
+        {
+          "seq": 18,
+          "ms": 2154.5743,
+          "pid": 17100,
+          "directory": "<temp>\\personal-guard-lsyfWU\\测试 数据",
+          "releaseId": "F3-B",
+          "kind": "process_exited",
+          "code": 0,
+          "signal": null
+        }
+      ],
+      "checks": [
+        {
+          "directory": "<temp>\\personal-guard-lsyfWU\\测试 数据",
+          "expected": [],
+          "actual": [],
+          "duplicates": 0,
+          "missing": 0,
+          "passed": true
+        },
+        {
+          "directory": "<temp>\\personal-guard-lsyfWU\\测试 数据",
+          "expected": [
+            "F3-B"
+          ],
+          "actual": [
+            "F3-B"
+          ],
+          "duplicates": 0,
+          "missing": 0,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "scenario": "G",
+      "id": "G",
+      "status": "passed",
+      "started": "2026-12-13T08:50:46.666Z",
+      "events": [
+        {
+          "seq": 1,
+          "ms": 924.3132000000005,
+          "pid": 12016,
+          "directory": "<temp>\\personal-guard-mOJHIx\\测试 数据",
+          "releaseId": "G-A",
+          "kind": "process_started"
+        },
+        {
+          "seq": 2,
+          "ms": 925.2555000000029,
+          "pid": 12016,
+          "directory": "<temp>\\personal-guard-mOJHIx\\测试 数据",
+          "releaseId": "G-A",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 3,
+          "ms": 930.7460000000028,
+          "pid": 12016,
+          "directory": "<temp>\\personal-guard-mOJHIx\\测试 数据",
+          "releaseId": "G-A",
+          "kind": "guard_acquired",
+          "elapsedMs": 5.3209000000000515
+        },
+        {
+          "seq": 4,
+          "ms": 974.5413000000008,
+          "pid": 12016,
+          "directory": "<temp>\\personal-guard-mOJHIx\\测试 数据",
+          "releaseId": "G-A",
+          "kind": "storage_opened"
+        },
+        {
+          "seq": 5,
+          "ms": 980.1369000000013,
+          "pid": 12016,
+          "directory": "<temp>\\personal-guard-mOJHIx\\测试 数据",
+          "releaseId": "G-A",
+          "kind": "harness_ready"
+        },
+        {
+          "seq": 6,
+          "ms": 1021.668700000002,
+          "pid": 12016,
+          "directory": "<temp>\\personal-guard-mOJHIx\\测试 数据",
+          "releaseId": "G-A",
+          "kind": "business_committed",
+          "previous": [],
+          "taskId": 8
+        },
+        {
+          "seq": 7,
+          "ms": 1021.696600000003,
+          "pid": 12016,
+          "directory": "<temp>\\personal-guard-mOJHIx\\测试 数据",
+          "releaseId": "G-A",
+          "kind": "blocked"
+        },
+        {
+          "seq": 8,
+          "ms": 1935.7820000000029,
+          "pid": 7000,
+          "directory": "<temp>\\personal-guard-mOJHIx\\测试 数据",
+          "releaseId": "G-B",
+          "kind": "process_started"
+        },
+        {
+          "seq": 9,
+          "ms": 1936.6054000000004,
+          "pid": 7000,
+          "directory": "<temp>\\personal-guard-mOJHIx\\测试 数据",
+          "releaseId": "G-B",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 10,
+          "ms": 1940.9733000000015,
+          "pid": 7000,
+          "directory": "<temp>\\personal-guard-mOJHIx\\测试 数据",
+          "releaseId": "G-B",
+          "kind": "guard_rejected",
+          "elapsedMs": 4.222100000000069
+        },
+        {
+          "seq": 11,
+          "ms": 1941.1619000000028,
+          "pid": 7000,
+          "directory": "<temp>\\personal-guard-mOJHIx\\测试 数据",
+          "releaseId": "G-B",
+          "kind": "startup_failed",
+          "reason": "已有 Personal Agent 实例占用数据目录 <temp>\\personal-guard-mOJHIx\\测试 数据 (SQLITE_BUSY)"
+        },
+        {
+          "seq": 12,
+          "ms": 1959.5159999999996,
+          "pid": 7000,
+          "directory": "<temp>\\personal-guard-mOJHIx\\测试 数据",
+          "releaseId": "G-B",
+          "kind": "process_exited",
+          "code": 2,
+          "signal": null
+        },
+        {
+          "seq": 13,
+          "ms": 1959.6065000000017,
+          "pid": 12016,
+          "directory": "<temp>\\personal-guard-mOJHIx\\测试 数据",
+          "releaseId": "G-A",
+          "kind": "kill_requested"
+        },
+        {
+          "seq": 14,
+          "ms": 1971.6390000000029,
+          "pid": 12016,
+          "directory": "<temp>\\personal-guard-mOJHIx\\测试 数据",
+          "releaseId": "G-A",
+          "kind": "process_exited",
+          "code": null,
+          "signal": "SIGKILL"
+        },
+        {
+          "seq": 15,
+          "ms": 2900.9386000000013,
+          "pid": 20388,
+          "directory": "<temp>\\personal-guard-mOJHIx\\测试 数据",
+          "releaseId": "G-C",
+          "kind": "process_started"
+        },
+        {
+          "seq": 16,
+          "ms": 2901.8672000000006,
+          "pid": 20388,
+          "directory": "<temp>\\personal-guard-mOJHIx\\测试 数据",
+          "releaseId": "G-C",
+          "kind": "guard_acquiring"
+        },
+        {
+          "seq": 17,
+          "ms": 2909.1787000000004,
+          "pid": 20388,
+          "directory": "<temp>\\personal-guard-mOJHIx\\测试 数据",
+          "releaseId": "G-C",
+          "kind": "guard_acquired",
+          "elapsedMs": 7.139099999999985
+        },
+        {
+          "seq": 18,
+          "ms": 2927.480200000002,
+          "pid": 20388,
+          "directory": "<temp>\\personal-guard-mOJHIx\\测试 数据",
+          "releaseId": "G-C",
+          "kind": "storage_opened"
+        },
+        {
+          "seq": 19,
+          "ms": 2932.5167,
+          "pid": 20388,
+          "directory": "<temp>\\personal-guard-mOJHIx\\测试 数据",
+          "releaseId": "G-C",
+          "kind": "harness_ready"
+        },
+        {
+          "seq": 20,
+          "ms": 2959.1280000000006,
+          "pid": 20388,
+          "directory": "<temp>\\personal-guard-mOJHIx\\测试 数据",
+          "releaseId": "G-C",
+          "kind": "business_committed",
+          "previous": [
+            "G-A"
+          ],
+          "taskId": 11
+        },
+        {
+          "seq": 21,
+          "ms": 2971.993200000001,
+          "pid": 20388,
+          "directory": "<temp>\\personal-guard-mOJHIx\\测试 数据",
+          "releaseId": "G-C",
+          "kind": "harness_closed"
+        },
+        {
+          "seq": 22,
+          "ms": 2973.827000000001,
+          "pid": 20388,
+          "directory": "<temp>\\personal-guard-mOJHIx\\测试 数据",
+          "releaseId": "G-C",
+          "kind": "guard_released"
+        },
+        {
+          "seq": 23,
+          "ms": 2990.4540000000015,
+          "pid": 20388,
+          "directory": "<temp>\\personal-guard-mOJHIx\\测试 数据",
+          "releaseId": "G-C",
+          "kind": "process_exited",
+          "code": 0,
+          "signal": null
+        }
+      ],
+      "checks": [
+        {
+          "directory": "<temp>\\personal-guard-mOJHIx\\测试 数据",
+          "expected": [
+            "G-A",
+            "G-C"
+          ],
+          "actual": [
+            "G-A",
+            "G-C"
+          ],
+          "duplicates": 0,
+          "missing": 0,
+          "passed": true
+        }
+      ]
+    }
+  ]
+}

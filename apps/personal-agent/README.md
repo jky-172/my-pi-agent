@@ -1,4 +1,8 @@
-# Personal Agent · 第 1 周
+# Personal Agent
+
+阶段 2.2 的[单任务持久化分析](experiments/analysis/README.md)包含 PowerShell 分步操作、状态图、源码断点、故障恢复实测和四组成对对照。运行 `npm run test:analysis --workspace apps/personal-agent` 验证冻结输入、原子提交、重复请求和真实进程重启。
+
+阶段 2.1 的[单实例守卫与强杀接管](experiments/guard/README.md)包含 PowerShell 启动命令、原理图、测试和两批实测报告。常驻服务与下方恢复实验都接收数据目录，先持有 `owner.sqlite` 的写事务，再打开同目录中的 `session.sqlite`。
 
 阶段 1.3 的 [A/B 夹具与开发集](dataset/README.md)包含离线数据校验和人工复核入口。运行 `npm run check:dataset --workspace apps/personal-agent` 查看准备情况。
 
@@ -45,7 +49,7 @@ npm run test:recovery --workspace apps/personal-agent
 
 ## 观察一次提交前退出
 
-1. [子进程](scripts/attempt.ts)注册任务定义，打开临时 SQLite 库。在一次 `root.commit` 中按订阅 ID 和 Release ID 查找旧任务。首次收到事件时创建任务并保存对应 ID。重复收到时返回原 ID。
+1. [子进程](scripts/attempt.ts)通过[统一入口](src/runtime/startup.ts)取得守卫，注册任务定义，打开临时 SQLite 库。在一次 `root.commit` 中按订阅 ID 和 Release ID 查找旧任务。首次收到事件时创建任务并保存对应 ID。重复收到时返回原 ID。
 2. [任务](src/reminder.ts)从 `read` 开始。第一次提交保存 `{ phase: "analyze", release }`，第二次提交保存 `{ phase: "publish", analysis }`。检查点里的阶段表示下一次要执行的代码。
 3. `publish` 在一次 `runtime.commit` 中修改两个文档草稿并返回任务终态。故障点 71 在两次修改之后、回调返回之前。此时草稿还没有交给 SQLite。故障点 72 在整个提交成功返回后。两处都直接退出，跳过正常关闭。
 4. [父进程](scripts/recovery.ts)等待子进程退出，重新注册相同定义，打开同一个库。先用 `tx.scanTasks` 和 `harness.snapshot` 读取已保存的任务和文档，再重复提交事件并启用调度。最后关闭并再次打开库，[测试](test/recovery.test.ts)核对任务数量、ID、输入、状态、文档内容及实际执行的阶段。每个场景结束后删除自己的临时目录。
@@ -74,22 +78,18 @@ npm run test:recovery --workspace apps/personal-agent
 
 ## 断点顺序
 
-在支持 Node.js 子进程自动附加的调试器中运行演示。要逐步调试子进程且避开父进程的 30 秒超时，可以在仓库根目录单独运行下列命令。第二次运行沿用同一个临时文件。
+在支持 Node.js 子进程自动附加的调试器中运行演示。要逐步调试子进程且避开父进程的 30 秒超时，可以在仓库根目录单独运行下列命令。第二次运行沿用同一个临时目录。
 
 ```powershell
-$db = Join-Path $env:TEMP ("personal-" + [guid]::NewGuid() + ".sqlite")
-node --conditions=source --inspect-brk apps/personal-agent/scripts/attempt.ts $db before-commit
+$data = Join-Path $env:TEMP ("personal-" + [guid]::NewGuid())
+node --conditions=source --inspect-brk apps/personal-agent/scripts/attempt.ts $data before-commit
 $LASTEXITCODE  # 预期 71
-node --conditions=source --inspect-brk apps/personal-agent/scripts/attempt.ts $db normal
+node --conditions=source --inspect-brk apps/personal-agent/scripts/attempt.ts $data normal
 ```
 
-1. 在 [enqueue](src/reminder.ts#L83) 看第一次创建的 `taskId`，第二次是否命中 `existing`。
+1. 在 [enqueue](src/reminder.ts#L76) 看第一次创建的 `taskId`，第二次是否命中 `existing`。
 2. 在 [阶段分派](../../packages/durable/src/harness/scheduler.ts#L2344) 看 `checkpoint.phase` 依次变为 `read → analyze → publish`。
-3. 在 [最终回调](src/reminder.ts#L66) 看两个草稿，在下一行返回前进程退出。第二次启动在 [open](../../packages/durable/src/harness/scheduler.ts#L509) 观察 `running → pending` 和 `restarts` 增加，检查点仍含 `analysis`。
-4. 第二次只应进入 `publish`。在 [提交返回后](src/reminder.ts#L69) 停下，再看 [等待结果](scripts/attempt.ts#L18) 的 `task.state.outcome.status`。若要单步观察提交后退出，换一个新的临时文件，把第一条 Node 命令的场景换成 `after-commit`，预期退出码为 72。
+3. 在 [最终回调](src/reminder.ts#L63) 看两个草稿，在下一行返回前进程退出。第二次启动在 [open](../../packages/durable/src/harness/scheduler.ts#L509) 观察 `running → pending` 和 `restarts` 增加，检查点仍含 `analysis`。
+4. 第二次只应进入 `publish`。在 [提交返回后](src/reminder.ts#L66) 停下，再看 [等待结果](scripts/attempt.ts#L15) 的 `task.state.outcome.status`。若要单步观察提交后退出，换一个新的临时目录，把第一条 Node 命令的场景换成 `after-commit`，预期退出码为 72。
 
-手动调试会保留文件。两个进程都退出后，可用 PowerShell 清理本次生成的数据库。
-
-```powershell
-Remove-Item -LiteralPath $db, "$db-wal", "$db-shm" -ErrorAction SilentlyContinue
-```
+手动调试保留临时目录。重启时直接复用原目录，不要删除或替换守卫文件。

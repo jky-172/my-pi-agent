@@ -82,7 +82,7 @@ export type DatasetManifest = Static<typeof manifest>;
 export const manifestValidator = compile(manifest);
 
 const projectFiles = { sourceFile: file, lockfile: lit("package-lock.json") };
-const projectValidator = compile(
+export const projectValidator = compile(
 	union([
 		obj({ sourceType: lit("synthetic"), ...projectFiles }),
 		obj({
@@ -98,10 +98,10 @@ const projectValidator = compile(
 		}),
 	]),
 );
-const releaseValidator = compile(
+export const releaseValidator = compile(
 	obj({ sourceType, packageName: text, release: obj({ ...releaseFields, repository, releaseUrl: text }) }),
 );
-const lockValidator = compile(
+export const lockValidator = compile(
 	obj({ lockfileVersion: lit(3), packages: map(obj({ version: text }, { open: true })) }, { open: true }),
 );
 const packageValidator = compile(obj({ sourceType: lit("synthetic"), dependencies: map(text) }, { open: true }));

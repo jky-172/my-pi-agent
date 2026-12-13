@@ -1,18 +1,15 @@
 // Fixed-input reminder experiment. Only the child process decides whether to exit at a step.
 import { BACKGROUND_CONTEXT as context } from "@earendil-works/chord/context";
-import { createModels } from "@earendil-works/pi-ai/models";
 import {
 	createRegistry,
 	defineDoc,
 	defineExtension,
 	defineTask,
-	Harness,
+	type Harness,
 	type TaskId,
 } from "@earendil-works/pi-durable";
-import { openNodeSqliteStorage } from "@earendil-works/pi-durable/storage/sqlite/node";
 
-type Event = { subscriptionId: string; releaseId: string };
-type Experiment = { harness: Harness; enqueue(input: Event): Promise<TaskId> };
+export type Event = { subscriptionId: string; releaseId: string };
 type Analysis = { evidence: string; impact: "high" };
 type Checkpoint = { phase: "read" } | { phase: "analyze"; release: string } | { phase: "publish"; analysis: Analysis };
 
@@ -37,7 +34,7 @@ export const Notifications = defineDoc<{ items: { taskId: TaskId; message: strin
 	initial: () => ({ items: [] }),
 });
 
-export async function openExperiment(path: string, onStep: (step: Step) => void): Promise<Experiment> {
+export function createReminder(onStep: (step: Step) => void) {
 	const reminder = defineTask<Event, Checkpoint, null>({
 		name: "personal.reminder",
 		version: 1,
@@ -75,9 +72,8 @@ export async function openExperiment(path: string, onStep: (step: Step) => void)
 
 	const registry = createRegistry();
 	registry.install(defineExtension({ name: "personal", tasks: [reminder] }));
-	const harness = await Harness.open(await openNodeSqliteStorage(path), { models: createModels(), registry }, context);
 
-	async function enqueue(input: Event) {
+	async function enqueue(harness: Harness, input: Event) {
 		const root = await harness.root(context);
 		return root.commit(async (tx) => {
 			const { items } = await tx.doc(Events);
@@ -91,5 +87,5 @@ export async function openExperiment(path: string, onStep: (step: Step) => void)
 		}, context);
 	}
 
-	return { harness, enqueue };
+	return { registry, enqueue };
 }

@@ -6,6 +6,12 @@
 	"scripts": {
 		"check": "node ../../scripts/biome-check.mjs && tsc --noEmit && npm run check:baseline",
 		"check:baseline": "node --conditions=source scripts/check-durable-baseline.ts",
+		"start": "node --conditions=source scripts/start.ts",
+		"test:guard": "npm run check:baseline && node --conditions=source --test test/instance-guard.test.ts",
+		"demo:guard": "node --conditions=source scripts/guard-report.ts",
+		"analysis": "node --conditions=source scripts/analysis.ts",
+		"test:analysis": "npm run check:baseline && node --conditions=source --test test/analysis-input.test.ts test/analysis.test.ts test/analysis-recovery.test.ts",
+		"demo:analysis": "node --conditions=source scripts/analysis-report.ts",
 		"demo:recovery": "npm run check:baseline && node --conditions=source scripts/recovery.ts",
 		"test:recovery": "npm run check:baseline && node --conditions=source --test test/recovery.test.ts",
 		"collect:releases": "node --conditions=source scripts/collect-releases.ts",
