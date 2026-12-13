@@ -3,8 +3,7 @@ name: CI
 on:
   push:
     branches: [main]
-    # The release commit is pushed together with the next commit, so a push to main never builds it; the tag run does,
-    # and preview-packages.yml releases its packages on pkg.earendil.com.
+    # Build tagged releases even when main advances past the release commit in the same push.
     tags: ['v*.*.*']
   pull_request:
     branches: [main]
@@ -35,7 +34,7 @@ jobs:
       - name: Build
         run: npm run build:offline
 
-      # Previews are published for main, release tags and PRs from branches of this repo only (see preview-packages.yml).
+      # Keep preview packages as downloadable artifacts of this CI run.
       - name: Pack preview packages
         if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository
         env:
