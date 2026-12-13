@@ -1,0 +1,13 @@
+{
+	"sourceType": "synthetic",
+	"packageName": "example-sdk",
+	"release": {
+		"repository": "synthetic/example-sdk",
+		"releaseId": 200,
+		"tagName": "v2.0.0",
+		"publishedAt": "2026-01-20T00:00:00Z",
+		"releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v2.0.0",
+		"rawBody": "Removed `parse` from `example-sdk/legacy`.",
+		"collectedAt": "2026-12-13T07:08:09Z"
+	}
+}

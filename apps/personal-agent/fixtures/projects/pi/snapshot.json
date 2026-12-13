@@ -1,0 +1,12 @@
+{
+	"sourceType": "real",
+	"repository": "earendil-works/pi",
+	"commit": "867444aa64f64a5dd69efe74a620530fa5fd37ea",
+	"collectedAt": "2026-12-13T07:08:09Z",
+	"lockfile": "package-lock.json",
+	"lockBlob": "03235e81a904ca71618b37caa8e1115d7e7adff2",
+	"lockLine": 6349,
+	"sourceFile": "packages/coding-agent/src/utils/frontmatter.ts",
+	"sourceBlob": "544810737639169c71555a04c3d1c645468296ad",
+	"scope": "excerpt"
+}

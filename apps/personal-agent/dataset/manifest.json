@@ -1,0 +1,490 @@
+{
+	"schemaVersion": 1,
+	"datasetVersion": "0.1.0",
+	"annotationSpec": "0.2",
+	"holdoutPlan": {
+		"real": 3,
+		"synthetic": 1
+	},
+	"cases": [
+		{
+			"schemaVersion": 1,
+			"caseId": "D01",
+			"datasetVersion": "0.1.0",
+			"scenario": "同名导出来自主入口",
+			"sourceType": "synthetic",
+			"groupId": "synthetic/example-sdk",
+			"split": "dev",
+			"packageName": "example-sdk",
+			"installedVersion": "1.0.0",
+			"targetVersion": "2.0.0",
+			"projectSnapshotRef": "project-a",
+			"releaseSnapshotRefs": [
+				"legacy-2"
+			],
+			"rule": "high-breaking-removal-v1",
+			"expectedOutcome": {
+				"kind": "not_found",
+				"impactLevel": "none",
+				"notification": "skip",
+				"changes": [
+					{
+						"releaseId": 200,
+						"changeType": "removal",
+						"exportName": "parse",
+						"importPath": "example-sdk/legacy",
+						"evidenceLevel": "path_verified",
+						"reason": "explicit_import_path",
+						"evidenceSnippet": "Removed `parse` from `example-sdk/legacy`.",
+						"sourceLocation": {
+							"line": 1,
+							"column": 1
+						}
+					}
+				],
+				"location": {
+					"kind": "named",
+					"file": "src/index.ts",
+					"line": 1,
+					"importPath": "example-sdk",
+					"exportName": "parse",
+					"localName": "parse"
+				}
+			},
+			"annotationStatus": "specified",
+			"annotationReason": "只移除 legacy 的 parse。唯一静态导入位于主入口，扫描范围内未发现影响。"
+		},
+		{
+			"schemaVersion": 1,
+			"caseId": "D02",
+			"datasetVersion": "0.1.0",
+			"scenario": "别名命中 legacy 入口",
+			"sourceType": "synthetic",
+			"groupId": "synthetic/example-sdk",
+			"split": "dev",
+			"packageName": "example-sdk",
+			"installedVersion": "1.0.0",
+			"targetVersion": "2.0.0",
+			"projectSnapshotRef": "project-b",
+			"releaseSnapshotRefs": [
+				"legacy-2"
+			],
+			"rule": "high-breaking-removal-v1",
+			"expectedOutcome": {
+				"kind": "affected",
+				"impactLevel": "high",
+				"notification": "send",
+				"changes": [
+					{
+						"releaseId": 200,
+						"changeType": "removal",
+						"exportName": "parse",
+						"importPath": "example-sdk/legacy",
+						"evidenceLevel": "path_verified",
+						"reason": "explicit_import_path",
+						"evidenceSnippet": "Removed `parse` from `example-sdk/legacy`.",
+						"sourceLocation": {
+							"line": 1,
+							"column": 1
+						}
+					}
+				],
+				"location": {
+					"kind": "named",
+					"file": "src/index.ts",
+					"line": 1,
+					"importPath": "example-sdk/legacy",
+					"exportName": "parse",
+					"localName": "parseLegacy"
+				}
+			},
+			"annotationStatus": "specified",
+			"annotationReason": "原始导出与完整路径均命中，移除符合高影响提醒规则。"
+		},
+		{
+			"schemaVersion": 1,
+			"caseId": "D03",
+			"datasetVersion": "0.1.0",
+			"scenario": "直接命中，无别名",
+			"sourceType": "synthetic",
+			"groupId": "synthetic/example-sdk",
+			"split": "dev",
+			"packageName": "example-sdk",
+			"installedVersion": "1.0.0",
+			"targetVersion": "2.0.0",
+			"projectSnapshotRef": "direct",
+			"releaseSnapshotRefs": [
+				"legacy-2"
+			],
+			"rule": "high-breaking-removal-v1",
+			"expectedOutcome": {
+				"kind": "affected",
+				"impactLevel": "high",
+				"notification": "send",
+				"changes": [
+					{
+						"releaseId": 200,
+						"changeType": "removal",
+						"exportName": "parse",
+						"importPath": "example-sdk/legacy",
+						"evidenceLevel": "path_verified",
+						"reason": "explicit_import_path",
+						"evidenceSnippet": "Removed `parse` from `example-sdk/legacy`.",
+						"sourceLocation": {
+							"line": 1,
+							"column": 1
+						}
+					}
+				],
+				"location": {
+					"kind": "named",
+					"file": "src/index.ts",
+					"line": 1,
+					"importPath": "example-sdk/legacy",
+					"exportName": "parse",
+					"localName": "parse"
+				}
+			},
+			"annotationStatus": "confirmed",
+			"annotationReason": "静态命名导入与被移除的路径和导出名一致，默认规则应提醒。"
+		},
+		{
+			"schemaVersion": 1,
+			"caseId": "D04",
+			"datasetVersion": "0.1.0",
+			"scenario": "只给出符号",
+			"sourceType": "synthetic",
+			"groupId": "synthetic/example-sdk",
+			"split": "dev",
+			"packageName": "example-sdk",
+			"installedVersion": "1.0.0",
+			"targetVersion": "1.1.0",
+			"projectSnapshotRef": "direct",
+			"releaseSnapshotRefs": [
+				"symbol"
+			],
+			"rule": "high-breaking-removal-v1",
+			"expectedOutcome": {
+				"kind": "uncertain",
+				"impactLevel": "unknown",
+				"notification": "review",
+				"reason": "missing_import_path",
+				"changes": [
+					{
+						"releaseId": 110,
+						"changeType": "removal",
+						"exportName": "parse",
+						"evidenceLevel": "symbol_only",
+						"reason": "missing_import_path",
+						"evidenceSnippet": "Removed `parse`.",
+						"sourceLocation": {
+							"line": 1,
+							"column": 1
+						}
+					}
+				],
+				"location": {
+					"kind": "named",
+					"file": "src/index.ts",
+					"line": 1,
+					"importPath": "example-sdk/legacy",
+					"exportName": "parse",
+					"localName": "parse"
+				}
+			},
+			"annotationStatus": "confirmed",
+			"annotationReason": "上游只给出 parse。下游同名导入只能作为候选。"
+		},
+		{
+			"schemaVersion": 1,
+			"caseId": "D05",
+			"datasetVersion": "0.1.0",
+			"scenario": "孤立 PR 链接",
+			"sourceType": "synthetic",
+			"groupId": "synthetic/example-sdk",
+			"split": "dev",
+			"packageName": "example-sdk",
+			"installedVersion": "1.0.0",
+			"targetVersion": "1.2.0",
+			"projectSnapshotRef": "project-a",
+			"releaseSnapshotRefs": [
+				"pr"
+			],
+			"rule": "high-breaking-removal-v1",
+			"expectedOutcome": {
+				"kind": "uncertain",
+				"impactLevel": "unknown",
+				"notification": "review",
+				"reason": "missing_change",
+				"changes": [
+					{
+						"releaseId": 120,
+						"changeType": "other",
+						"evidenceLevel": "insufficient",
+						"reason": "missing_change",
+						"evidenceSnippet": "https://github.com/synthetic/example-sdk/pull/123",
+						"sourceLocation": {
+							"line": 1,
+							"column": 1
+						}
+					}
+				],
+				"location": {
+					"kind": "named",
+					"file": "src/index.ts",
+					"line": 1,
+					"importPath": "example-sdk",
+					"exportName": "parse",
+					"localName": "parse"
+				}
+			},
+			"annotationStatus": "confirmed",
+			"annotationReason": "只有 PR 链接，缺少可核验的变更描述。expectedOutcome.location 仅标识输入快照范围，不表示受影响位置，也不应据此查询项目用法。"
+		},
+		{
+			"schemaVersion": 1,
+			"caseId": "D06",
+			"datasetVersion": "0.1.0",
+			"scenario": "排除目标版本之后的移除",
+			"sourceType": "synthetic",
+			"groupId": "synthetic/example-sdk",
+			"split": "dev",
+			"packageName": "example-sdk",
+			"installedVersion": "1.0.0",
+			"targetVersion": "1.5.0",
+			"projectSnapshotRef": "direct",
+			"releaseSnapshotRefs": [
+				"docs",
+				"legacy-2"
+			],
+			"rule": "high-breaking-removal-v1",
+			"expectedOutcome": {
+				"kind": "excluded",
+				"impactLevel": "none",
+				"notification": "skip",
+				"changes": [
+					{
+						"releaseId": 200,
+						"changeType": "removal",
+						"exportName": "parse",
+						"importPath": "example-sdk/legacy",
+						"evidenceLevel": "path_verified",
+						"reason": "explicit_import_path",
+						"evidenceSnippet": "Removed `parse` from `example-sdk/legacy`.",
+						"sourceLocation": {
+							"line": 1,
+							"column": 1
+						}
+					}
+				],
+				"location": {
+					"kind": "named",
+					"file": "src/index.ts",
+					"line": 1,
+					"importPath": "example-sdk/legacy",
+					"exportName": "parse",
+					"localName": "parse"
+				}
+			},
+			"annotationStatus": "confirmed",
+			"annotationReason": "目标 1.5.0 仅更正文档。2.0.0 的移除超出区间，即便导入相同也应排除。"
+		},
+		{
+			"schemaVersion": 1,
+			"caseId": "D07",
+			"datasetVersion": "0.1.0",
+			"scenario": "入口相同但导出不同",
+			"sourceType": "synthetic",
+			"groupId": "synthetic/example-sdk",
+			"split": "dev",
+			"packageName": "example-sdk",
+			"installedVersion": "1.0.0",
+			"targetVersion": "2.0.0",
+			"projectSnapshotRef": "other",
+			"releaseSnapshotRefs": [
+				"legacy-2"
+			],
+			"rule": "high-breaking-removal-v1",
+			"expectedOutcome": {
+				"kind": "not_found",
+				"impactLevel": "none",
+				"notification": "skip",
+				"changes": [
+					{
+						"releaseId": 200,
+						"changeType": "removal",
+						"exportName": "parse",
+						"importPath": "example-sdk/legacy",
+						"evidenceLevel": "path_verified",
+						"reason": "explicit_import_path",
+						"evidenceSnippet": "Removed `parse` from `example-sdk/legacy`.",
+						"sourceLocation": {
+							"line": 1,
+							"column": 1
+						}
+					}
+				],
+				"location": {
+					"kind": "named",
+					"file": "src/index.ts",
+					"line": 1,
+					"importPath": "example-sdk/legacy",
+					"exportName": "stringify",
+					"localName": "stringify"
+				}
+			},
+			"annotationStatus": "confirmed",
+			"annotationReason": "唯一导入是 stringify，完整静态命名导入范围内未发现 parse。"
+		},
+		{
+			"schemaVersion": 1,
+			"caseId": "D08",
+			"datasetVersion": "0.1.0",
+			"scenario": "转导出造成扫描缺口",
+			"sourceType": "synthetic",
+			"groupId": "synthetic/example-sdk",
+			"split": "dev",
+			"packageName": "example-sdk",
+			"installedVersion": "1.0.0",
+			"targetVersion": "2.0.0",
+			"projectSnapshotRef": "barrel",
+			"releaseSnapshotRefs": [
+				"legacy-2"
+			],
+			"rule": "high-breaking-removal-v1",
+			"expectedOutcome": {
+				"kind": "uncertain",
+				"impactLevel": "unknown",
+				"notification": "review",
+				"reason": "incomplete_scan",
+				"changes": [
+					{
+						"releaseId": 200,
+						"changeType": "removal",
+						"exportName": "parse",
+						"importPath": "example-sdk/legacy",
+						"evidenceLevel": "path_verified",
+						"reason": "explicit_import_path",
+						"evidenceSnippet": "Removed `parse` from `example-sdk/legacy`.",
+						"sourceLocation": {
+							"line": 1,
+							"column": 1
+						}
+					}
+				],
+				"location": {
+					"kind": "reexport",
+					"file": "src/index.ts",
+					"line": 1,
+					"snippet": "export { parse } from \"example-sdk/legacy\";"
+				}
+			},
+			"annotationStatus": "confirmed",
+			"annotationReason": "上游路径和导出名均明确，但当前静态命名导入扫描不支持转导出（re-export）。因此标记为 incomplete_scan，保留 uncertain，不能确认无影响。"
+		},
+		{
+			"schemaVersion": 1,
+			"caseId": "D09",
+			"datasetVersion": "0.1.0",
+			"scenario": "真实 YAML 修复未指定上游导出",
+			"sourceType": "real",
+			"groupId": "eemeli/yaml",
+			"split": "dev",
+			"packageName": "yaml",
+			"installedVersion": "2.9.0",
+			"targetVersion": "2.9.1",
+			"projectSnapshotRef": "pi",
+			"releaseSnapshotRefs": [
+				"yaml-291"
+			],
+			"rule": "high-breaking-removal-v1",
+			"expectedOutcome": {
+				"kind": "uncertain",
+				"impactLevel": "unknown",
+				"notification": "review",
+				"reason": "missing_export_name",
+				"changes": [
+					{
+						"releaseId": 387316667,
+						"changeType": "other",
+						"evidenceLevel": "insufficient",
+						"reason": "missing_export_name",
+						"evidenceSnippet": "Limit recursive merge aliases (#685, #713)",
+						"sourceLocation": {
+							"line": 1,
+							"column": 3
+						}
+					},
+					{
+						"releaseId": 387316667,
+						"changeType": "other",
+						"evidenceLevel": "insufficient",
+						"reason": "missing_export_name",
+						"evidenceSnippet": "Simplify line unfolding during quoted string parsing (#714)",
+						"sourceLocation": {
+							"line": 2,
+							"column": 3
+						}
+					}
+				],
+				"location": {
+					"kind": "named",
+					"file": "packages/coding-agent/src/utils/frontmatter.ts",
+					"line": 1,
+					"importPath": "yaml",
+					"exportName": "parse",
+					"localName": "parse"
+				}
+			},
+			"annotationStatus": "confirmed",
+			"annotationReason": "两条修复均未指明导出或入口。仅保留下游首行，不能由 parse 反推上游作用域。"
+		},
+		{
+			"schemaVersion": 1,
+			"caseId": "D10",
+			"datasetVersion": "0.1.0",
+			"scenario": "只订阅 breaking 类别",
+			"sourceType": "synthetic",
+			"groupId": "synthetic/example-sdk",
+			"split": "dev",
+			"packageName": "example-sdk",
+			"installedVersion": "1.0.0",
+			"targetVersion": "2.0.0",
+			"projectSnapshotRef": "direct",
+			"releaseSnapshotRefs": [
+				"legacy-2"
+			],
+			"rule": "high-breaking-v1",
+			"expectedOutcome": {
+				"kind": "affected",
+				"impactLevel": "high",
+				"notification": "skip",
+				"changes": [
+					{
+						"releaseId": 200,
+						"changeType": "removal",
+						"exportName": "parse",
+						"importPath": "example-sdk/legacy",
+						"evidenceLevel": "path_verified",
+						"reason": "explicit_import_path",
+						"evidenceSnippet": "Removed `parse` from `example-sdk/legacy`.",
+						"sourceLocation": {
+							"line": 1,
+							"column": 1
+						}
+					}
+				],
+				"location": {
+					"kind": "named",
+					"file": "src/index.ts",
+					"line": 1,
+					"importPath": "example-sdk/legacy",
+					"exportName": "parse",
+					"localName": "parse"
+				}
+			},
+			"annotationStatus": "confirmed",
+			"annotationReason": "与 D03 仅订阅规则不同。该订阅只接收 changeType=breaking。removal 的影响等级为 high，但不匹配订阅条件，因此 notification=skip。"
+		}
+	]
+}

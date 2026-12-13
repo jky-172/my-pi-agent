@@ -1,0 +1,52 @@
+{
+  "cutoff": "2026-12-12T00:00:00Z",
+  "collectedAt": "2026-12-12T13:07:37.301Z",
+  "pages": 1,
+  "releases": [
+    {
+      "repository": "sindresorhus/execa",
+      "releaseId": 421647517,
+      "tagName": "v10.2.1",
+      "publishedAt": "2026-10-23T09:14:25Z",
+      "releaseUrl": "https://github.com/sindresorhus/execa/releases/tag/v10.2.1",
+      "rawBody": "- Fix types compatibility with `exactOptionalPropertyTypes`  2b6988b1\r\n\r\n---\r\n\r\nhttps://github.com/sindresorhus/execa/compare/v10.2.0...v10.2.1",
+      "collectedAt": "2026-12-12T13:07:37.301Z"
+    },
+    {
+      "repository": "sindresorhus/execa",
+      "releaseId": 416260671,
+      "tagName": "v10.2.0",
+      "publishedAt": "2026-10-18T05:44:48Z",
+      "releaseUrl": "https://github.com/sindresorhus/execa/releases/tag/v10.2.0",
+      "rawBody": "### Behavior changes\r\n\r\nThese are bug fixes, but they might affect code that relied on the previous incorrect behavior.\r\n\r\n- Exceeding [`maxBuffer`](docs/api.md#optionsmaxbuffer) now terminates the subprocess with [`killSignal`](docs/api.md#optionskillsignal), instead of leaving it running and the promise pending  f6de9be\r\n- `maxBuffer: 0` now limits the output of synchronous methods, like asynchronous methods  224dd20\r\n- Options of `$` set to `undefined` now use `$`'s defaults, such as inheriting `stdin`  f61a6e9\r\n\r\n### Fixes\r\n\r\n- Fix invalid file descriptor objects, such as closed file handles, crashing the current process instead of throwing  d0a5968\r\n- Fix synchronous transforms: errors being hidden, filtered output being returned on failure, mixed text and byte chunks being reordered, and `final()` being skipped without input  0ba2b6e ed80079 9c54833\r\n- Fix `result.all` changing objects when only `stdout` or `stderr` is buffered  8629132\r\n- Fix writing objects to a web `WritableStream`  5ea2900\r\n- Fix an invalid `subprocess.duplex()` option making later stream conversions hang  5e4345b\r\n- Fix `execaNode()` not running its file when the current process uses `--print`  e747872\r\n\r\n### Types\r\n\r\n- Fix result and subprocess types when the options are a union, including IPC  f5772f3 355d917 cb8aaf6\r\n- Fix result types when options bound with `execa(options)` are overridden or reset with `undefined`  708fed7\r\n- Fix `subprocess.stdin` types with the `input` and `inputFile` options  236c831\r\n- Fix chunk types of `subprocess.iterable()` with object-mode transforms  a2912e5\r\n- Fix fd-specific option types, and `execaNode()` types with `node: undefined`  80b01e9 523cf9b\r\n\r\n---\r\n\r\nhttps://github.com/sindresorhus/execa/compare/v10.1.1...v10.2.0",
+      "collectedAt": "2026-12-12T13:07:37.301Z"
+    },
+    {
+      "repository": "sindresorhus/execa",
+      "releaseId": 411379008,
+      "tagName": "v10.1.1",
+      "publishedAt": "2026-10-13T06:57:57Z",
+      "releaseUrl": "https://github.com/sindresorhus/execa/releases/tag/v10.1.1",
+      "rawBody": "- Fix `execaNode()` and the `node` option missing IPC in their types  2633abb\r\n- Fix `escapedCommand` and `verbose` quoting arguments when using the `shell` option  b2c3a54\r\n- Fix wrong-typed options and arguments being silently ignored or coerced  b57d643\r\n- Fix the `verbose` option printing colors when `stderr` is not a terminal  a2eda67\r\n- Fix `stdin` iterables and input transforms edge cases  6925cc3\r\n- Fix IPC edge cases  5f80cde\r\n- Fix `.pipe()` and stream conversion edge cases  d3ec10d\r\n- Fix template strings, `parseCommandString()` and `execaNode()` edge cases  fb92da1\r\n- Fix invalid `timeout` and `forceKillAfterDelay` values  d9a5689\r\n- Fix errors, early errors and `result.all` edge cases  c4262ff\r\n\r\n---\r\n\r\nhttps://github.com/sindresorhus/execa/compare/v10.1.0...v10.1.1",
+      "collectedAt": "2026-12-12T13:07:37.301Z"
+    },
+    {
+      "repository": "sindresorhus/execa",
+      "releaseId": 404917083,
+      "tagName": "v10.1.0",
+      "publishedAt": "2026-10-06T16:08:09Z",
+      "releaseUrl": "https://github.com/sindresorhus/execa/releases/tag/v10.1.0",
+      "rawBody": "### Behavior changes\r\n\r\nThese are bug fixes, but they might affect code that relied on the previous incorrect behavior.\r\n\r\n- [`extendEnv: false`](docs/api.md#optionsextendenv) without the [`env`](docs/api.md#optionsenv) option no longer inherits `process.env`, per docs  67acf60\r\n- Windows: Arguments of `.cmd` and `.bat` files are now escaped like Rust does, which fixes batch files reading `%~1` (#1261)  93bddc4\r\n- Invalid [`stdio`](docs/api.md#optionsstdio) values, such as negative file descriptors, now throw  c6bd387\r\n- Using the same file as input and output now throws, even when the paths are written differently  587045a\r\n- Synchronous methods now enforce per-file-descriptor [`maxBuffer`](docs/api.md#optionsmaxbuffer) values  9547e51\r\n- Synchronous methods now throw on the `signal` option, like asynchronous methods  59de065\r\n- Synchronous methods now write the raw output bytes to files, like asynchronous methods  af6264a\r\n\r\n### Fixes\r\n\r\n- Fix `subprocess.kill()` signaling the current process group when the subprocess failed to spawn  5464d43\r\n- Fix crashes when spawning fails with `EMFILE`/`ENFILE` (#1262), or when a file target cannot be opened  15c46cd 1cee524\r\n- Fix `error.stdout` and `error.stderr` being `undefined` when synchronous methods fail to spawn (#1263)  bfe4633\r\n- Fix the subprocess promise hanging until an output stream is read  004f3b3\r\n- Fix `subprocess.pipe()` with the `stdio` option, and destination subprocesses left running  8d3f0a9 ecda56b\r\n- Fix `result.all` when only some file descriptors are buffered or split into lines  758768f\r\n- Fix the `encoding` option and line splitting in transforms  6adb3c3\r\n- Fix input and output transforms with synchronous methods  516a5e2 e0b5dbc\r\n- Fix template strings with emojis and line continuations  b67f199\r\n- Fix `killDescendants` signaling unrelated processes on Windows  9c5c71c\r\n- Fix IPC with `serialization: 'json'`, `strict: true` and the `verbose` option  9842f1a 698a1b8 b548d8b\r\n- Fix the subprocess error being hidden when the current directory was deleted  91d9ded\r\n- Fix shebang scripts on Windows when the file is small  7c1a631\r\n\r\n---\r\n\r\nhttps://github.com/sindresorhus/execa/compare/v10.0.1...v10.1.0\r\n",
+      "collectedAt": "2026-12-12T13:07:37.301Z"
+    },
+    {
+      "repository": "sindresorhus/execa",
+      "releaseId": 362814140,
+      "tagName": "v10.0.1",
+      "publishedAt": "2026-07-31T02:10:27Z",
+      "releaseUrl": "https://github.com/sindresorhus/execa/releases/tag/v10.0.1",
+      "rawBody": "- Fix `preferLocal` argument escaping edge-case on Windows (#1259)  e771733\r\n\r\n---\r\n\r\nhttps://github.com/sindresorhus/execa/compare/v10.0.0...v10.0.1",
+      "collectedAt": "2026-12-12T13:07:37.301Z"
+    }
+  ]
+}

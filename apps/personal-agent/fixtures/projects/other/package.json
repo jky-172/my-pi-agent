@@ -1,0 +1,10 @@
+{
+	"name": "other",
+	"version": "1.0.0",
+	"dependencies": {
+		"example-sdk": "1.0.0"
+	},
+	"private": true,
+	"type": "module",
+	"sourceType": "synthetic"
+}

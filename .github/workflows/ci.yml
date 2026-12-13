@@ -52,6 +52,20 @@ jobs:
       - name: Check
         run: npm run check
 
+      - name: Check Personal Agent and Durable baseline
+        run: npm run check --workspace apps/personal-agent
+
+      - name: Test Personal Agent recovery
+        run: npm run test:recovery --workspace apps/personal-agent
+
+      - name: Test offline Release extraction
+        run: npm run test:releases --workspace apps/personal-agent
+
+      - name: Check offline Personal Agent fixtures
+        run: |
+          npm run check:dataset --workspace apps/personal-agent
+          npm run test:dataset --workspace apps/personal-agent
+
       - name: Check released changelog sections against Pi
         env:
           PI_BASELINE_TAG: v1.8.0

@@ -1,0 +1,95 @@
+# Personal Agent · 第 1 周
+
+阶段 1.3 的 [A/B 夹具与开发集](dataset/README.md)包含离线数据校验和人工复核入口。运行 `npm run check:dataset --workspace apps/personal-agent` 查看准备情况。
+
+阶段 1.2 的 [Release 提取实验](experiments/releases/README.md)可独立离线运行。可直接查看[实测报告](experiments/releases/report.md)和[待复核清单](experiments/releases/review.md)。
+
+## 阶段 1.1 恢复实验
+
+模拟订阅 `demo` 收到 `example-sdk@2.0.0`。固定发布说明为「从 example-sdk/legacy 移除 parse」，假设项目确实用到了这个入口，分析阶段固定返回高影响。实验只验证进程退出时的持久化行为，不评估分析准确性。
+
+## 在 Windows PowerShell 运行
+
+从仓库根目录执行。需要 Git 和 Node.js 22.19.0 及以上，本地验证使用 Node.js 24.23.0。首次安装和构建执行以下命令。
+
+```powershell
+npm install --ignore-scripts
+npm run build
+```
+
+Durable 使用工作区源码，但它依赖的 `pi-ai/utils/*` 仍从构建产物加载。完整构建会下载公开模型目录。已有有效目录数据时可执行 `npm run build:offline`。实验不需要密钥，不调用模型或 GitHub API。
+
+如果完整构建后根目录的类型检查提示缺少 `gemini-4-argon` 或 `balanced`，可按仓库 [Nix 构建](../../nix/package.nix) 的方式使用[固定目录](../../nix/model-catalog.json)。这会替换本地生成的模型数据，不改源码。
+
+```powershell
+$revision = (Get-Content -Raw nix/model-catalog.json | ConvertFrom-Json).revision
+$catalog = New-TemporaryFile
+try {
+    curl.exe --fail --silent --show-error "https://pi.dev/api/models/revisions/${revision}?types=chat,image,classifier" --output $catalog.FullName
+    if ("sha256-" + (Get-FileHash $catalog.FullName -Algorithm SHA256).Hash -ne $revision) { throw "目录校验失败" }
+    node packages/ai/scripts/hydrate-model-catalog.ts $catalog.FullName
+    if ($LASTEXITCODE -ne 0) { throw "目录加载失败" }
+    npm run build:offline
+} finally {
+    Remove-Item -LiteralPath $catalog.FullName
+}
+```
+
+```powershell
+npm run check --workspace apps/personal-agent
+npm run demo:recovery --workspace apps/personal-agent
+npm run test:recovery --workspace apps/personal-agent
+```
+
+三个命令都执行 [D-008 基线检查](scripts/check-durable-baseline.ts)。它输出当前提交、Node 版本、Durable 版本、入口和源码树，核对 `1.8.0`、工作区 `packages/durable/src/index.ts`、源码树 `b20f3f2b9571f2aeadb931a5757940ab31f26b45` 以及该目录的未提交改动。基准提交为 `ec9b917483419b56818a044cad5e25eb4a86ef79`。其他目录的提交可以继续变化。
+
+## 观察一次提交前退出
+
+1. [子进程](scripts/attempt.ts)注册任务定义，打开临时 SQLite 库。在一次 `root.commit` 中按订阅 ID 和 Release ID 查找旧任务。首次收到事件时创建任务并保存对应 ID。重复收到时返回原 ID。
+2. [任务](src/reminder.ts)从 `read` 开始。第一次提交保存 `{ phase: "analyze", release }`，第二次提交保存 `{ phase: "publish", analysis }`。检查点里的阶段表示下一次要执行的代码。
+3. `publish` 在一次 `runtime.commit` 中修改两个文档草稿并返回任务终态。故障点 71 在两次修改之后、回调返回之前。此时草稿还没有交给 SQLite。故障点 72 在整个提交成功返回后。两处都直接退出，跳过正常关闭。
+4. [父进程](scripts/recovery.ts)等待子进程退出，重新注册相同定义，打开同一个库。先用 `tx.scanTasks` 和 `harness.snapshot` 读取已保存的任务和文档，再重复提交事件并启用调度。最后关闭并再次打开库，[测试](test/recovery.test.ts)核对任务数量、ID、输入、状态、文档内容及实际执行的阶段。每个场景结束后删除自己的临时目录。
+
+| 子进程退出点 | 重开后、调度前 | 报告 / 提醒 | 恢复执行的阶段 | 再次重开 |
+| --- | --- | --- | --- | --- |
+| 正常关闭，0 | terminal / completed | 1 / 1 | 无 | 1 / 1 |
+| 最终提交前，71 | pending / publish，含分析结果 | 0 / 0 | publish | 1 / 1 |
+| 最终提交后，72 | terminal / completed | 1 / 1 | 无 | 1 / 1 |
+
+每个场景使用单独的数据库。跨库任务 ID 可能相同，去重只在同一库内验证。子进程超时 30 秒或退出码不符会使实验失败。
+
+## 对照 Pi 源码
+
+| 概念 | 在实验中的作用 |
+| --- | --- |
+| [Harness](../../packages/durable/src/harness/harness.ts#L304) | 管理一个已打开的存储、任务注册表和调度器。每个进程都要重新注册代码。 |
+| [Task](../../packages/durable/src/types.ts#L372) | `defineTask` 定义任务类型和版本，`tx.createTask` 才产生带 ID、输入和状态的任务记录。 |
+| [Phase](../../packages/durable/src/types.ts#L245) | 一个阶段函数。调度器按检查点的 `phase` 选择函数，函数必须提交进度或结果。 |
+| [Checkpoint](../../packages/durable/src/types.ts#L686) | 下次运行所需的数据。中断后从该阶段入口重跑，函数局部变量不会恢复。 |
+| [Document](../../packages/durable/src/types.ts#L85) | 通过 `defineDoc` 定义的 JSON 数据。三个 session 级文档分别保留任务映射、报告、站内提醒，任务结束后仍可读。文档的 `checkpointWhen` 控制增量存储，与任务的阶段选择无关。 |
+| [runtime.commit()](../../packages/durable/src/harness/scheduler.ts#L2849) | 回调使用 `tx.doc` 修改草稿，返回值指定下一检查点或终态。两者同一次提交生效。回调内只通过 `tx` 读写，避免排队等待自己。 |
+| [harness.resume()](../../packages/durable/src/harness/scheduler.ts#L529) | 启用调度，返回时任务可能还没完成。`waitForTask` 也会启用调度，并等待指定任务结束。 |
+
+后续接入 Agent Core 时，模型和工具调用放在分析阶段的提交外，再将结果保存到检查点。业务收件箱与 Pi 用于排队对话输入的 `pi.inbox` 分开。这个实验覆盖单个固定事件和顺序打开的进程，不覆盖多实例竞争、主机断电、模型计费或外部消息去重。
+
+## 断点顺序
+
+在支持 Node.js 子进程自动附加的调试器中运行演示。要逐步调试子进程且避开父进程的 30 秒超时，可以在仓库根目录单独运行下列命令。第二次运行沿用同一个临时文件。
+
+```powershell
+$db = Join-Path $env:TEMP ("personal-" + [guid]::NewGuid() + ".sqlite")
+node --conditions=source --inspect-brk apps/personal-agent/scripts/attempt.ts $db before-commit
+$LASTEXITCODE  # 预期 71
+node --conditions=source --inspect-brk apps/personal-agent/scripts/attempt.ts $db normal
+```
+
+1. 在 [enqueue](src/reminder.ts#L83) 看第一次创建的 `taskId`，第二次是否命中 `existing`。
+2. 在 [阶段分派](../../packages/durable/src/harness/scheduler.ts#L2344) 看 `checkpoint.phase` 依次变为 `read → analyze → publish`。
+3. 在 [最终回调](src/reminder.ts#L66) 看两个草稿，在下一行返回前进程退出。第二次启动在 [open](../../packages/durable/src/harness/scheduler.ts#L509) 观察 `running → pending` 和 `restarts` 增加，检查点仍含 `analysis`。
+4. 第二次只应进入 `publish`。在 [提交返回后](src/reminder.ts#L69) 停下，再看 [等待结果](scripts/attempt.ts#L18) 的 `task.state.outcome.status`。若要单步观察提交后退出，换一个新的临时文件，把第一条 Node 命令的场景换成 `after-commit`，预期退出码为 72。
+
+手动调试会保留文件。两个进程都退出后，可用 PowerShell 清理本次生成的数据库。
+
+```powershell
+Remove-Item -LiteralPath $db, "$db-wal", "$db-shm" -ErrorAction SilentlyContinue
+```

@@ -1,0 +1,122 @@
+[
+  {
+    "releaseId": 416260671,
+    "sourceLocation": {
+      "line": 5,
+      "column": 3,
+      "sectionLine": 1
+    },
+    "evidenceSnippet": "Exceeding [`maxBuffer`](docs/api.md#optionsmaxbuffer) now terminates the subprocess with [`killSignal`](docs/api.md#optionskillsignal), instead of leaving it running and the promise pending  f6de9be",
+    "evidenceLevel": "insufficient",
+    "reason": "missing_export_name",
+    "changeType": "other"
+  },
+  {
+    "releaseId": 416260671,
+    "sourceLocation": {
+      "line": 6,
+      "column": 3,
+      "sectionLine": 1
+    },
+    "evidenceSnippet": "`maxBuffer: 0` now limits the output of synchronous methods, like asynchronous methods  224dd20",
+    "evidenceLevel": "insufficient",
+    "reason": "missing_export_name",
+    "changeType": "other"
+  },
+  {
+    "releaseId": 416260671,
+    "sourceLocation": {
+      "line": 7,
+      "column": 3,
+      "sectionLine": 1
+    },
+    "evidenceSnippet": "Options of `$` set to `undefined` now use `$`'s defaults, such as inheriting `stdin`  f61a6e9",
+    "evidenceLevel": "insufficient",
+    "reason": "missing_export_name",
+    "changeType": "other"
+  },
+  {
+    "releaseId": 404917083,
+    "sourceLocation": {
+      "line": 5,
+      "column": 3,
+      "sectionLine": 1
+    },
+    "evidenceSnippet": "[`extendEnv: false`](docs/api.md#optionsextendenv) without the [`env`](docs/api.md#optionsenv) option no longer inherits `process.env`, per docs  67acf60",
+    "evidenceLevel": "insufficient",
+    "reason": "missing_export_name",
+    "changeType": "other"
+  },
+  {
+    "releaseId": 404917083,
+    "sourceLocation": {
+      "line": 6,
+      "column": 3,
+      "sectionLine": 1
+    },
+    "evidenceSnippet": "Windows: Arguments of `.cmd` and `.bat` files are now escaped like Rust does, which fixes batch files reading `%~1` (#1261)  93bddc4",
+    "evidenceLevel": "insufficient",
+    "reason": "missing_export_name",
+    "changeType": "other"
+  },
+  {
+    "releaseId": 404917083,
+    "sourceLocation": {
+      "line": 7,
+      "column": 3,
+      "sectionLine": 1
+    },
+    "evidenceSnippet": "Invalid [`stdio`](docs/api.md#optionsstdio) values, such as negative file descriptors, now throw  c6bd387",
+    "evidenceLevel": "insufficient",
+    "reason": "missing_export_name",
+    "changeType": "other"
+  },
+  {
+    "releaseId": 404917083,
+    "sourceLocation": {
+      "line": 8,
+      "column": 3,
+      "sectionLine": 1
+    },
+    "evidenceSnippet": "Using the same file as input and output now throws, even when the paths are written differently  587045a",
+    "evidenceLevel": "insufficient",
+    "reason": "missing_export_name",
+    "changeType": "other"
+  },
+  {
+    "releaseId": 404917083,
+    "sourceLocation": {
+      "line": 9,
+      "column": 3,
+      "sectionLine": 1
+    },
+    "evidenceSnippet": "Synchronous methods now enforce per-file-descriptor [`maxBuffer`](docs/api.md#optionsmaxbuffer) values  9547e51",
+    "evidenceLevel": "insufficient",
+    "reason": "missing_export_name",
+    "changeType": "other"
+  },
+  {
+    "releaseId": 404917083,
+    "sourceLocation": {
+      "line": 10,
+      "column": 3,
+      "sectionLine": 1
+    },
+    "evidenceSnippet": "Synchronous methods now throw on the `signal` option, like asynchronous methods  59de065",
+    "evidenceLevel": "insufficient",
+    "reason": "missing_export_name",
+    "changeType": "other"
+  },
+  {
+    "releaseId": 404917083,
+    "sourceLocation": {
+      "line": 11,
+      "column": 3,
+      "sectionLine": 1
+    },
+    "evidenceSnippet": "Synchronous methods now write the raw output bytes to files, like asynchronous methods  af6264a",
+    "evidenceLevel": "insufficient",
+    "reason": "missing_export_name",
+    "changeType": "other"
+  }
+]

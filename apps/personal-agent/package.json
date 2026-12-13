@@ -1,0 +1,30 @@
+{
+	"name": "personal-agent",
+	"version": "0.0.1",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"check": "node ../../scripts/biome-check.mjs && tsc --noEmit && npm run check:baseline",
+		"check:baseline": "node --conditions=source scripts/check-durable-baseline.ts",
+		"demo:recovery": "npm run check:baseline && node --conditions=source scripts/recovery.ts",
+		"test:recovery": "npm run check:baseline && node --conditions=source --test test/recovery.test.ts",
+		"collect:releases": "node --conditions=source scripts/collect-releases.ts",
+		"report:releases": "node --conditions=source scripts/report-releases.ts",
+		"test:releases": "node --conditions=source --test test/extraction.test.ts test/releases.test.ts",
+		"check:dataset": "node --conditions=source scripts/check-dataset.ts",
+		"test:dataset": "node --conditions=source --test test/dataset.test.ts"
+	},
+	"engines": {
+		"node": ">=22.19.0"
+	},
+	"dependencies": {
+		"@earendil-works/chord": "1.8.0",
+		"@earendil-works/pi-ai": "1.8.0",
+		"@earendil-works/pi-durable": "1.8.0",
+		"@earendil-works/pi-schema": "1.8.0"
+	},
+	"devDependencies": {
+		"@types/semver": "7.7.1",
+		"semver": "7.8.5"
+	}
+}

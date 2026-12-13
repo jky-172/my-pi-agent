@@ -1,0 +1,13 @@
+{
+	"sourceType": "synthetic",
+	"packageName": "example-sdk",
+	"release": {
+		"repository": "synthetic/example-sdk",
+		"releaseId": 150,
+		"tagName": "v1.5.0",
+		"publishedAt": "2026-01-15T00:00:00Z",
+		"releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v1.5.0",
+		"rawBody": "Docs: correct examples.",
+		"collectedAt": "2026-12-13T07:08:09Z"
+	}
+}
