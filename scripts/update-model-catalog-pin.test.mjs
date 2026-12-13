@@ -4,7 +4,7 @@ import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "nod
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, beforeEach, mock, test } from "node:test";
-import { updateModelCatalogPin } from "./update-model-catalog-pin.mjs";
+import { hydratePinnedModelCatalog, updateModelCatalogPin } from "./update-model-catalog-pin.mjs";
 
 const model = {
 	type: "chat",
@@ -90,6 +90,29 @@ function mockPiDev({ live = liveRevision, failure } = {}) {
 	});
 	return requests;
 }
+
+test("hydrates only the committed revision even when the live catalog has changed", async () => {
+	const requests = mockPiDev();
+	assert.equal(await hydratePinnedModelCatalog(root), currentRevision);
+	assert.deepEqual(requests, [`https://pi.dev/api/models/revisions/${currentRevision}?${typed}`]);
+	const data = readFileSync(join(root, "packages/ai/src/providers/data/test-provider.json"), "utf8");
+	assert.deepEqual(JSON.parse(data), { "openai-completions": { "chat:model-a": model } });
+	assert.equal(readPin(), pinFile(currentRevision));
+});
+
+test("rejects a corrupted pinned catalog without falling back to live data", async () => {
+	const requests = mockPiDev({ failure: "revision-hash" });
+	await assert.rejects(hydratePinnedModelCatalog(root), /does not match its content/);
+	assert.deepEqual(requests, [`https://pi.dev/api/models/revisions/${currentRevision}?${typed}`]);
+	assert.equal(readPin(), pinFile(currentRevision));
+});
+
+test("rejects a malformed pin before requesting a catalog", async () => {
+	writeFileSync(join(root, "nix/model-catalog.json"), pinFile("latest"));
+	const requests = mockPiDev();
+	await assert.rejects(hydratePinnedModelCatalog(root), /Invalid model catalog revision/);
+	assert.deepEqual(requests, []);
+});
 
 test("pins the newest typed catalog after verifying its immutable URL", async () => {
 	const requests = mockPiDev();
