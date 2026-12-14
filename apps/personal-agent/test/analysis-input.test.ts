@@ -4,14 +4,12 @@ import { cpSync, mkdtempSync, readFileSync, rmSync, unlinkSync, writeFileSync } 
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { type TestContext, test } from "node:test";
-import { assessImpact, findUsage } from "../src/analysis/impact.ts";
+import { assessImpact, findUsage, toolError } from "../src/analysis/impact.ts";
 import {
 	type AnalysisInput,
 	demoRequest,
 	extractChangesFromReleases,
 	freezeInput,
-	loadReleases,
-	readDependency,
 	sameInput,
 	snapshotPath,
 	validateInput,
@@ -20,6 +18,8 @@ import {
 import { fixtures } from "../src/dataset.ts";
 import { extractChanges } from "../src/extraction.ts";
 import { readSnapshot } from "../src/releases.ts";
+import { fetchReleaseRange } from "../src/tools/fetch-release-range.ts";
+import { readDependency } from "../src/tools/read-dependency.ts";
 
 function temporary(t: TestContext) {
 	const directory = mkdtempSync(join(tmpdir(), "analysis-input-"));
@@ -27,15 +27,29 @@ function temporary(t: TestContext) {
 	return directory;
 }
 
-function analyze(directory: string, input: AnalysisInput) {
-	const dependency = readDependency(directory, input);
-	const releases = loadReleases(directory, input, dependency);
-	const changes = extractChangesFromReleases(directory, input, releases);
-	const usage = findUsage(directory, input, changes);
-	return { dependency, releases, changes, usage, impact: assessImpact(changes, usage) };
+async function analyze(directory: string, input: AnalysisInput) {
+	const ctx = { directory, input, authorize: () => true };
+	const { packageName, targetVersion } = input;
+	const dependency = readDependency({ packageName }, ctx);
+	if (dependency.kind !== "ok") throw toolError(dependency);
+	const range = await fetchReleaseRange({ packageName, targetVersion }, ctx, dependency, {
+		kind: "offline",
+		refs: input.releaseSnapshotRefs,
+	});
+	if (range.kind !== "ok") throw toolError(range);
+	const changes = extractChangesFromReleases(directory, input, range);
+	const usage = await findUsage(ctx, changes);
+	return {
+		dependency,
+		releases: range.releases,
+		changes,
+		usage,
+		impact: assessImpact(changes, usage, range),
+		coverage: range.coverage,
+	};
 }
 
-test("reject invalid request fields, paths, extra answers and unsupported input versions", (t) => {
+test("reject invalid request fields, paths, extra answers and unsupported input versions", async (t) => {
 	const directory = temporary(t);
 	const request = demoRequest("example");
 	for (const change of [
@@ -53,7 +67,7 @@ test("reject invalid request fields, paths, extra answers and unsupported input 
 		assert.throws(() => freezeInput(directory, { ...request, ...change }), { code: "invalid_input" });
 	const input = freezeInput(directory, request);
 	for (const change of [
-		{ inputVersion: 2 },
+		{ inputVersion: 1 },
 		{ skillVersion: "later" },
 		{ extractorVersion: "later" },
 		{ releaseSnapshotRefs: [] },
@@ -66,19 +80,22 @@ test("reject invalid request fields, paths, extra answers and unsupported input 
 	assert(!sameInput(input, { ...input, releaseSnapshotRefs: [input.projectSnapshotRef] }));
 });
 
-test("match full import path and upstream export, preserving the local alias and location", (t) => {
+test("match full import path and upstream export, preserving the local alias and location", async (t) => {
 	const directory = temporary(t);
 	const a = freezeInput(directory, demoRequest("left", "project-a"));
 	const b = freezeInput(directory, demoRequest("right"));
 	assert.deepEqual(a.releaseSnapshotRefs, b.releaseSnapshotRefs);
 	assert.notEqual(a.projectSnapshotRef, b.projectSnapshotRef);
-	assert.equal(analyze(directory, a).impact.kind, "not_found");
-	const result = analyze(directory, b);
+	assert.equal((await analyze(directory, a)).impact.kind, "not_found");
+	const result = await analyze(directory, b);
 	assert.equal(result.dependency.installedVersion, "1.0.0");
 	assert.equal(result.changes[0].evidenceLevel, "path_verified");
 	assert.equal(result.impact.kind, "affected");
 	assert.equal(result.impact.releaseId, result.releases[0].releaseId);
 	assert.deepEqual(result.impact.location, {
+		packageName: "example-sdk",
+		column: 10,
+		evidenceRef: `${b.projectSnapshotRef}/src/index.ts#L1C10`,
 		kind: "named",
 		file: "src/index.ts",
 		line: 1,
@@ -86,11 +103,17 @@ test("match full import path and upstream export, preserving the local alias and
 		localName: "parseLegacy",
 		importPath: "example-sdk/legacy",
 	});
-	assert.equal(analyze(directory, freezeInput(directory, demoRequest("other", "other"))).impact.kind, "not_found");
-	assert.equal(analyze(directory, freezeInput(directory, demoRequest("direct", "direct"))).impact.kind, "affected");
+	assert.equal(
+		(await analyze(directory, freezeInput(directory, demoRequest("other", "other")))).impact.kind,
+		"not_found",
+	);
+	assert.equal(
+		(await analyze(directory, freezeInput(directory, demoRequest("direct", "direct")))).impact.kind,
+		"affected",
+	);
 });
 
-test("weak release evidence and incomplete scans remain uncertain", (t) => {
+test("weak release evidence and incomplete scans remain uncertain", async (t) => {
 	const directory = temporary(t);
 	for (const [projectId, release, targetVersion, reason] of [
 		["barrel", "legacy-2", "2.0.0", "incomplete_scan"],
@@ -100,7 +123,7 @@ test("weak release evidence and incomplete scans remain uncertain", (t) => {
 		["project-b", "docs", "1.5.0", "missing_change"],
 	]) {
 		const input = freezeInput(directory, { ...demoRequest("weak", projectId), releaseIds: [release], targetVersion });
-		const { usage, impact } = analyze(directory, input);
+		const { usage, impact } = await analyze(directory, input);
 		assert.equal(impact.kind, "uncertain");
 		assert.equal(impact.impactLevel, "unknown");
 		assert.equal(impact.reason, reason);
@@ -115,16 +138,20 @@ test("weak release evidence and incomplete scans remain uncertain", (t) => {
 
 test("the original five execa releases lack verified import paths and cannot establish project impact", async () => {
 	const { releases } = await readSnapshot();
+	const baseline = releases.flatMap((release) => extractChanges(release, "execa", "rules-1"));
+	assert.equal(baseline.length, 10);
+	assert(baseline.every((change) => change.evidenceLevel === "insufficient"));
 	const changes = releases.flatMap((release) => extractChanges(release, "execa"));
-	assert.equal(changes.length, 10);
-	assert(changes.every((change) => change.evidenceLevel === "insufficient"));
+	assert.equal(changes.length, 11);
+	assert.equal(changes.filter((c) => c.evidenceLevel === "symbol_only").length, 2);
+	assert(!changes.some((c) => c.evidenceLevel === "path_verified"));
 	// There is no matching downstream project fixture for execa.
 	const impact = assessImpact(changes, { complete: false, imports: [] });
 	assert.equal(impact.kind, "uncertain");
 	assert.equal(impact.reason, "missing_export_name");
 });
 
-test("the real yaml excerpt preserves its published source and never proves absence", (t) => {
+test("the real yaml excerpt preserves its published source and never proves absence", async (t) => {
 	const directory = temporary(t);
 	const input = freezeInput(directory, {
 		...demoRequest("excerpt", "pi"),
@@ -132,16 +159,26 @@ test("the real yaml excerpt preserves its published source and never proves abse
 		targetVersion: "2.9.1",
 		releaseIds: ["yaml-291"],
 	});
-	const result = analyze(directory, input);
+	const result = await analyze(directory, input);
 	assert.equal(result.dependency.installedVersion, "2.9.0");
 	assert.equal(result.releases[0].repository, "eemeli/yaml");
 	assert.equal(result.impact.kind, "uncertain");
+	assert.equal(result.impact.evidenceLevel, "insufficient");
+	assert.equal(result.impact.reason, "missing_change");
 });
 
-test("use only release records above installed and up to the target, requiring its evidence", (t) => {
+test("a known path does not settle an unclassified intermediate release", async (t) => {
+	const directory = temporary(t);
+	const input = freezeInput(directory, { ...demoRequest("multiple", "project-a"), releaseIds: ["docs", "legacy-2"] });
+	const { impact } = await analyze(directory, input);
+	assert.equal(impact.kind, "uncertain");
+	assert.equal(impact.reason, "unclassified_release");
+});
+
+test("use only release records above installed and up to the target, requiring its evidence", async (t) => {
 	const directory = temporary(t);
 	const request = { ...demoRequest("range"), targetVersion: "1.1.0", releaseIds: ["symbol", "legacy-2"] };
-	const { releases, changes } = analyze(directory, freezeInput(directory, request));
+	const { releases, changes } = await analyze(directory, freezeInput(directory, request));
 	assert.deepEqual(
 		releases.map((release) => release.tagName),
 		["v1.1.0"],
@@ -150,24 +187,27 @@ test("use only release records above installed and up to the target, requiring i
 		changes.map((change) => change.evidenceLevel),
 		["symbol_only"],
 	);
-	for (const releaseIds of [["legacy-2"], ["yaml-291"]]) {
-		const input = freezeInput(directory, { ...request, releaseIds });
-		assert.throws(() => analyze(directory, input), { code: "snapshot_invalid" });
-	}
+	const missing = await analyze(directory, freezeInput(directory, { ...request, releaseIds: ["legacy-2"] }));
+	assert.deepEqual(missing.releases, []);
+	assert.equal(missing.coverage.status, "incomplete");
+	assert(missing.coverage.gaps.includes("missing_target"));
+	assert.equal(missing.impact.kind, "uncertain");
+	const wrong = freezeInput(directory, { ...request, releaseIds: ["yaml-291"] });
+	await assert.rejects(analyze(directory, wrong), { code: "snapshot_invalid" });
 });
 
-test("distinguish missing dependency, unsupported direction, mismatched references and missing files", (t) => {
+test("distinguish missing dependency, unsupported direction, mismatched references and missing files", async (t) => {
 	const directory = temporary(t);
 	const input = freezeInput(directory, demoRequest("invalid"));
-	assert.throws(() => readDependency(directory, { ...input, packageName: "missing" }), {
+	await assert.rejects(analyze(directory, { ...input, packageName: "missing" }), {
 		code: "dependency_not_found",
 	});
-	assert.throws(() => readDependency(directory, { ...input, targetVersion: "1.0.0" }), { code: "invalid_input" });
-	assert.throws(() => readDependency(directory, { ...input, projectId: "project-a" }), { code: "snapshot_invalid" });
+	await assert.rejects(analyze(directory, { ...input, targetVersion: "1.0.0" }), { code: "invalid_input" });
+	await assert.rejects(analyze(directory, { ...input, projectId: "project-a" }), { code: "snapshot_invalid" });
 	assert.throws(() => freezeInput(directory, demoRequest("missing", "missing")), { code: "snapshot_missing" });
 });
 
-test("keep the captured source and releases after edits, reject tampering and never repair on read", (t) => {
+test("keep the captured source and releases after edits, reject tampering and never repair on read", async (t) => {
 	const directory = temporary(t);
 	const source = join(directory, "fixtures");
 	cpSync(fixtures, source, { recursive: true });
@@ -177,16 +217,16 @@ test("keep the captured source and releases after edits, reject tampering and ne
 	writeFileSync(path, readFileSync(path, "utf8").replace("example-sdk/legacy", "example-sdk"));
 	const updated = freezeInput(directory, request, source);
 	assert(!sameInput(input, updated));
-	assert.equal(analyze(directory, input).impact.kind, "affected");
-	assert.equal(analyze(directory, updated).impact.kind, "not_found");
+	assert.equal((await analyze(directory, input)).impact.kind, "affected");
+	assert.equal((await analyze(directory, updated)).impact.kind, "not_found");
 	writeFileSync(snapshotPath(directory, input.releaseSnapshotRefs[0]), "{}");
-	assert.throws(() => analyze(directory, input), { code: "snapshot_invalid" });
+	await assert.rejects(analyze(directory, input), { code: "snapshot_invalid" });
 	assert.throws(() => verifySnapshots(directory, input), { code: "snapshot_invalid" });
 	unlinkSync(snapshotPath(directory, input.projectSnapshotRef));
-	assert.throws(() => readDependency(directory, input), { code: "snapshot_missing" });
+	await assert.rejects(analyze(directory, input), { code: "snapshot_missing" });
 });
 
-test("a valid digest does not excuse malformed JSON, invalid lockfile or wrong release provenance", (t) => {
+test("a valid digest does not excuse malformed JSON, invalid lockfile or wrong release provenance", async (t) => {
 	const directory = temporary(t);
 	const source = join(directory, "fixtures");
 	cpSync(fixtures, source, { recursive: true });
@@ -200,9 +240,9 @@ test("a valid digest does not excuse malformed JSON, invalid lockfile or wrong r
 	]) {
 		writeFileSync(path, content);
 		const input = freezeInput(directory, demoRequest("broken"), source);
-		assert.throws(() => analyze(directory, input), { code: "snapshot_invalid" });
+		await assert.rejects(analyze(directory, input), { code: "snapshot_invalid" });
 	}
 	writeFileSync(join(source, "projects/project-b/package-lock.json"), "{}");
 	const input = freezeInput(directory, demoRequest("invalid-lock"), source);
-	assert.throws(() => readDependency(directory, input), { code: "snapshot_invalid" });
+	await assert.rejects(analyze(directory, input), { code: "snapshot_invalid" });
 });

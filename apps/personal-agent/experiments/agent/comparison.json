@@ -1,0 +1,394 @@
+[
+	{
+		"provider": "siliconflow",
+		"modelId": "Qwen/Qwen3-8B",
+		"promptVersion": "execa-1",
+		"maxOutputTokens": 2048,
+		"requestTimeoutMs": 120000,
+		"maxModelAttempts": 1,
+		"attempts": 1,
+		"status": "failed",
+		"startedAt": "2026-12-14T07:05:51.996Z",
+		"durationMs": 69431.8669,
+		"usage": {
+			"input": 2126,
+			"output": 2048,
+			"total": 4174
+		},
+		"sample": {
+			"packageName": "execa",
+			"installedVersion": "10.0.0",
+			"targetVersion": "10.2.1",
+			"repository": "sindresorhus/execa",
+			"snapshotHash": "6fcb4a66bc29b5ec3ce2998b09de975f7d39bca94f7865288a45ec82b0e03ac2",
+			"releases": [
+				{
+					"ref": "r1",
+					"version": "10.2.1",
+					"snapshotRef": "a39ab84627a314cdd8c5645a2ba8dc2884be98813141a5d1d141dbb5c212793a",
+					"releaseId": 421647517
+				},
+				{
+					"ref": "r2",
+					"version": "10.2.0",
+					"snapshotRef": "1a37c3812fdf56b858ba5129d51c91193b4c9b8d12999caeb22e625428ffdc83",
+					"releaseId": 416260671
+				},
+				{
+					"ref": "r3",
+					"version": "10.1.1",
+					"snapshotRef": "0acd328ac5d8364cb41f169b15c8141e94f8e9801d662959c923a31061fd8bf9",
+					"releaseId": 411379008
+				},
+				{
+					"ref": "r4",
+					"version": "10.1.0",
+					"snapshotRef": "e5e63c4952558c663dfd8f7eede1e5e236bb7311b9a72650200f3f944042022d",
+					"releaseId": 404917083
+				},
+				{
+					"ref": "r5",
+					"version": "10.0.1",
+					"snapshotRef": "48bd0ab62aa8c00d4e0a21fc0df0cb411ecaec58e23dc43c1d0368d55bf6de37",
+					"releaseId": 362814140
+				}
+			]
+		},
+		"review": "pending",
+		"A": {
+			"extractorVersion": "rules-1",
+			"changes": [
+				{
+					"releaseId": 416260671,
+					"sourceLocation": {
+						"line": 5,
+						"column": 3,
+						"sectionLine": 1
+					},
+					"evidenceSnippet": "Exceeding [`maxBuffer`](docs/api.md#optionsmaxbuffer) now terminates the subprocess with [`killSignal`](docs/api.md#optionskillsignal), instead of leaving it running and the promise pending  f6de9be",
+					"evidenceLevel": "insufficient",
+					"reason": "missing_export_name",
+					"changeType": "other"
+				},
+				{
+					"releaseId": 416260671,
+					"sourceLocation": {
+						"line": 6,
+						"column": 3,
+						"sectionLine": 1
+					},
+					"evidenceSnippet": "`maxBuffer: 0` now limits the output of synchronous methods, like asynchronous methods  224dd20",
+					"evidenceLevel": "insufficient",
+					"reason": "missing_export_name",
+					"changeType": "other"
+				},
+				{
+					"releaseId": 416260671,
+					"sourceLocation": {
+						"line": 7,
+						"column": 3,
+						"sectionLine": 1
+					},
+					"evidenceSnippet": "Options of `$` set to `undefined` now use `$`'s defaults, such as inheriting `stdin`  f61a6e9",
+					"evidenceLevel": "insufficient",
+					"reason": "missing_export_name",
+					"changeType": "other"
+				},
+				{
+					"releaseId": 404917083,
+					"sourceLocation": {
+						"line": 5,
+						"column": 3,
+						"sectionLine": 1
+					},
+					"evidenceSnippet": "[`extendEnv: false`](docs/api.md#optionsextendenv) without the [`env`](docs/api.md#optionsenv) option no longer inherits `process.env`, per docs  67acf60",
+					"evidenceLevel": "insufficient",
+					"reason": "missing_export_name",
+					"changeType": "other"
+				},
+				{
+					"releaseId": 404917083,
+					"sourceLocation": {
+						"line": 6,
+						"column": 3,
+						"sectionLine": 1
+					},
+					"evidenceSnippet": "Windows: Arguments of `.cmd` and `.bat` files are now escaped like Rust does, which fixes batch files reading `%~1` (#1261)  93bddc4",
+					"evidenceLevel": "insufficient",
+					"reason": "missing_export_name",
+					"changeType": "other"
+				},
+				{
+					"releaseId": 404917083,
+					"sourceLocation": {
+						"line": 7,
+						"column": 3,
+						"sectionLine": 1
+					},
+					"evidenceSnippet": "Invalid [`stdio`](docs/api.md#optionsstdio) values, such as negative file descriptors, now throw  c6bd387",
+					"evidenceLevel": "insufficient",
+					"reason": "missing_export_name",
+					"changeType": "other"
+				},
+				{
+					"releaseId": 404917083,
+					"sourceLocation": {
+						"line": 8,
+						"column": 3,
+						"sectionLine": 1
+					},
+					"evidenceSnippet": "Using the same file as input and output now throws, even when the paths are written differently  587045a",
+					"evidenceLevel": "insufficient",
+					"reason": "missing_export_name",
+					"changeType": "other"
+				},
+				{
+					"releaseId": 404917083,
+					"sourceLocation": {
+						"line": 9,
+						"column": 3,
+						"sectionLine": 1
+					},
+					"evidenceSnippet": "Synchronous methods now enforce per-file-descriptor [`maxBuffer`](docs/api.md#optionsmaxbuffer) values  9547e51",
+					"evidenceLevel": "insufficient",
+					"reason": "missing_export_name",
+					"changeType": "other"
+				},
+				{
+					"releaseId": 404917083,
+					"sourceLocation": {
+						"line": 10,
+						"column": 3,
+						"sectionLine": 1
+					},
+					"evidenceSnippet": "Synchronous methods now throw on the `signal` option, like asynchronous methods  59de065",
+					"evidenceLevel": "insufficient",
+					"reason": "missing_export_name",
+					"changeType": "other"
+				},
+				{
+					"releaseId": 404917083,
+					"sourceLocation": {
+						"line": 11,
+						"column": 3,
+						"sectionLine": 1
+					},
+					"evidenceSnippet": "Synchronous methods now write the raw output bytes to files, like asynchronous methods  af6264a",
+					"evidenceLevel": "insufficient",
+					"reason": "missing_export_name",
+					"changeType": "other"
+				}
+			],
+			"durationMs": 5.603799999999865
+		},
+		"B": null,
+		"C": null,
+		"httpStatus": 200,
+		"reason": "output_truncated",
+		"reused": false
+	},
+	{
+		"provider": "siliconflow",
+		"modelId": "Qwen/Qwen3-8B",
+		"promptVersion": "execa-2",
+		"maxOutputTokens": 2048,
+		"requestTimeoutMs": 120000,
+		"maxModelAttempts": 1,
+		"attempts": 1,
+		"status": "completed",
+		"startedAt": "2026-12-14T07:08:59.157Z",
+		"durationMs": 1198.9804999999997,
+		"usage": {
+			"input": 2126,
+			"output": 13,
+			"total": 2139
+		},
+		"sample": {
+			"packageName": "execa",
+			"installedVersion": "10.0.0",
+			"targetVersion": "10.2.1",
+			"repository": "sindresorhus/execa",
+			"snapshotHash": "6fcb4a66bc29b5ec3ce2998b09de975f7d39bca94f7865288a45ec82b0e03ac2",
+			"releases": [
+				{
+					"ref": "r1",
+					"version": "10.2.1",
+					"snapshotRef": "a39ab84627a314cdd8c5645a2ba8dc2884be98813141a5d1d141dbb5c212793a",
+					"releaseId": 421647517
+				},
+				{
+					"ref": "r2",
+					"version": "10.2.0",
+					"snapshotRef": "1a37c3812fdf56b858ba5129d51c91193b4c9b8d12999caeb22e625428ffdc83",
+					"releaseId": 416260671
+				},
+				{
+					"ref": "r3",
+					"version": "10.1.1",
+					"snapshotRef": "0acd328ac5d8364cb41f169b15c8141e94f8e9801d662959c923a31061fd8bf9",
+					"releaseId": 411379008
+				},
+				{
+					"ref": "r4",
+					"version": "10.1.0",
+					"snapshotRef": "e5e63c4952558c663dfd8f7eede1e5e236bb7311b9a72650200f3f944042022d",
+					"releaseId": 404917083
+				},
+				{
+					"ref": "r5",
+					"version": "10.0.1",
+					"snapshotRef": "48bd0ab62aa8c00d4e0a21fc0df0cb411ecaec58e23dc43c1d0368d55bf6de37",
+					"releaseId": 362814140
+				}
+			]
+		},
+		"review": "pending",
+		"A": {
+			"extractorVersion": "rules-1",
+			"changes": [
+				{
+					"releaseId": 416260671,
+					"sourceLocation": {
+						"line": 5,
+						"column": 3,
+						"sectionLine": 1
+					},
+					"evidenceSnippet": "Exceeding [`maxBuffer`](docs/api.md#optionsmaxbuffer) now terminates the subprocess with [`killSignal`](docs/api.md#optionskillsignal), instead of leaving it running and the promise pending  f6de9be",
+					"evidenceLevel": "insufficient",
+					"reason": "missing_export_name",
+					"changeType": "other"
+				},
+				{
+					"releaseId": 416260671,
+					"sourceLocation": {
+						"line": 6,
+						"column": 3,
+						"sectionLine": 1
+					},
+					"evidenceSnippet": "`maxBuffer: 0` now limits the output of synchronous methods, like asynchronous methods  224dd20",
+					"evidenceLevel": "insufficient",
+					"reason": "missing_export_name",
+					"changeType": "other"
+				},
+				{
+					"releaseId": 416260671,
+					"sourceLocation": {
+						"line": 7,
+						"column": 3,
+						"sectionLine": 1
+					},
+					"evidenceSnippet": "Options of `$` set to `undefined` now use `$`'s defaults, such as inheriting `stdin`  f61a6e9",
+					"evidenceLevel": "insufficient",
+					"reason": "missing_export_name",
+					"changeType": "other"
+				},
+				{
+					"releaseId": 404917083,
+					"sourceLocation": {
+						"line": 5,
+						"column": 3,
+						"sectionLine": 1
+					},
+					"evidenceSnippet": "[`extendEnv: false`](docs/api.md#optionsextendenv) without the [`env`](docs/api.md#optionsenv) option no longer inherits `process.env`, per docs  67acf60",
+					"evidenceLevel": "insufficient",
+					"reason": "missing_export_name",
+					"changeType": "other"
+				},
+				{
+					"releaseId": 404917083,
+					"sourceLocation": {
+						"line": 6,
+						"column": 3,
+						"sectionLine": 1
+					},
+					"evidenceSnippet": "Windows: Arguments of `.cmd` and `.bat` files are now escaped like Rust does, which fixes batch files reading `%~1` (#1261)  93bddc4",
+					"evidenceLevel": "insufficient",
+					"reason": "missing_export_name",
+					"changeType": "other"
+				},
+				{
+					"releaseId": 404917083,
+					"sourceLocation": {
+						"line": 7,
+						"column": 3,
+						"sectionLine": 1
+					},
+					"evidenceSnippet": "Invalid [`stdio`](docs/api.md#optionsstdio) values, such as negative file descriptors, now throw  c6bd387",
+					"evidenceLevel": "insufficient",
+					"reason": "missing_export_name",
+					"changeType": "other"
+				},
+				{
+					"releaseId": 404917083,
+					"sourceLocation": {
+						"line": 8,
+						"column": 3,
+						"sectionLine": 1
+					},
+					"evidenceSnippet": "Using the same file as input and output now throws, even when the paths are written differently  587045a",
+					"evidenceLevel": "insufficient",
+					"reason": "missing_export_name",
+					"changeType": "other"
+				},
+				{
+					"releaseId": 404917083,
+					"sourceLocation": {
+						"line": 9,
+						"column": 3,
+						"sectionLine": 1
+					},
+					"evidenceSnippet": "Synchronous methods now enforce per-file-descriptor [`maxBuffer`](docs/api.md#optionsmaxbuffer) values  9547e51",
+					"evidenceLevel": "insufficient",
+					"reason": "missing_export_name",
+					"changeType": "other"
+				},
+				{
+					"releaseId": 404917083,
+					"sourceLocation": {
+						"line": 10,
+						"column": 3,
+						"sectionLine": 1
+					},
+					"evidenceSnippet": "Synchronous methods now throw on the `signal` option, like asynchronous methods  59de065",
+					"evidenceLevel": "insufficient",
+					"reason": "missing_export_name",
+					"changeType": "other"
+				},
+				{
+					"releaseId": 404917083,
+					"sourceLocation": {
+						"line": 11,
+						"column": 3,
+						"sectionLine": 1
+					},
+					"evidenceSnippet": "Synchronous methods now write the raw output bytes to files, like asynchronous methods  af6264a",
+					"evidenceLevel": "insufficient",
+					"reason": "missing_export_name",
+					"changeType": "other"
+				}
+			],
+			"durationMs": 7.954000000000178
+		},
+		"B": {
+			"changes": [],
+			"locations": [],
+			"reviewed": [
+				"r1"
+			]
+		},
+		"C": {
+			"changes": [],
+			"issues": [
+				"missing_release_review",
+				"missing_release_review",
+				"missing_release_review",
+				"missing_release_review",
+				"omitted_change",
+				"omitted_change"
+			],
+			"durationMs": 2.202600000000075
+		},
+		"httpStatus": 200,
+		"reused": false
+	}
+]

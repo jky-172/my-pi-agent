@@ -2,7 +2,9 @@
 import { int, lit, obj, oneOf, opt, type Static, str, union } from "@earendil-works/pi-schema";
 import type { Release } from "./releases.ts";
 
-export const extractorVersion = "rules-1";
+export const baselineVersion = "rules-1";
+export const extractorVersion = "rules-2";
+export type ExtractorVersion = typeof baselineVersion | typeof extractorVersion;
 const actions = ["removal", "breaking", "deprecation", "rename"] as const;
 const symbol = str({ pattern: "^[A-Za-z_$][A-Za-z0-9_$]*$" });
 const position = int({ minimum: 1 });
@@ -19,10 +21,15 @@ export const changeSchema = union([
 		importPath: str({ minLength: 1 }),
 		reason: lit("explicit_import_path"),
 	}),
-	obj({ ...named, evidenceLevel: lit("symbol_only"), reason: lit("missing_import_path") }),
+	obj({
+		...named,
+		changeType: oneOf([...actions, "behavior"]),
+		evidenceLevel: lit("symbol_only"),
+		reason: lit("missing_import_path"),
+	}),
 	obj({
 		...source,
-		changeType: oneOf([...actions, "other"]),
+		changeType: oneOf([...actions, "behavior", "other"]),
 		evidenceLevel: lit("insufficient"),
 		reason: oneOf(["missing_export_name", "ambiguous_scope", "missing_change"]),
 	}),
@@ -31,12 +38,17 @@ export type Change = Static<typeof changeSchema>;
 
 const verbs = { remove: "removal", deprecate: "deprecation", rename: "rename", breaking: "breaking" } as const;
 
-export function extractChanges(release: Pick<Release, "releaseId" | "rawBody">, packageName: string): Change[] {
+export function extractChanges(
+	release: Pick<Release, "releaseId" | "rawBody">,
+	packageName: string,
+	version: ExtractorVersion = extractorVersion,
+): Change[] {
 	const lines = (release.rawBody ?? "").split(/\r\n?|\n/);
 	const changes: Change[] = [];
 	const disputed = new Set<string>();
 	let fence = "";
 	let sectionLine: number | undefined;
+	let descriptiveSection = false;
 	let breakingHeading: Change | undefined;
 	for (const [index, line] of lines.entries()) {
 		const marker = line.match(/^\s*(`{3,}|~{3,})/)?.[1];
@@ -53,11 +65,20 @@ export function extractChanges(release: Pick<Release, "releaseId" | "rawBody">, 
 			if (breakingHeading) changes.push(breakingHeading);
 			breakingHeading = undefined;
 			sectionLine = /^#+\s+behaviou?r changes?\s*$/i.test(line) ? index + 1 : undefined;
+			descriptiveSection = /\b(?:docs?|documentation|examples?|types?|planned|upcoming|future|proposed)\b/i.test(
+				line,
+			);
 		}
 		// A denial can veto a claim, never supply a path for another sentence.
 		const denials =
 			/`([a-z_$][\w$]*)`(?: function| export)? (?:is |was |has |has been )?(?:not |still |never )(?:been )?(?:removed|deprecated|renamed|available|exported|supported)\b/gi;
 		for (const denial of line.matchAll(denials)) disputed.add(denial[1]);
+		if (version === extractorVersion) {
+			for (const denial of line.matchAll(
+				/(?:behaviou?r of )?`([a-z_$][\w$]*)(?:\(\))?`(?:'s behaviou?r)? (?:has not changed|is unchanged|does not change|remains unchanged)\b/gi,
+			))
+				disputed.add(denial[1]);
+		}
 		const bullet = /^\s*(?:[-*+]|\d+\.)\s+/.exec(line);
 		const content = line.slice(bullet?.[0].length ?? 0);
 		let offset = line.length - content.length;
@@ -69,7 +90,17 @@ export function extractChanges(release: Pick<Release, "releaseId" | "rawBody">, 
 			const behavior = bullet && sectionLine ? sectionLine : undefined;
 			const location = { line: index + 1, column, ...(behavior && { sectionLine: behavior }) };
 			const origin = { releaseId: release.releaseId, sourceLocation: location, evidenceSnippet };
-			const change = classify(origin, packageName);
+			const subject =
+				version === extractorVersion && !descriptiveSection ? behaviorSubject(evidenceSnippet) : undefined;
+			const change: Change | undefined = subject
+				? {
+						...origin,
+						changeType: "behavior",
+						exportName: subject,
+						evidenceLevel: "symbol_only",
+						reason: "missing_import_path",
+					}
+				: classify(origin, packageName);
 			if (!change) continue;
 			// A heading on its own is evidence of an unspecified change, not an extra item over a list.
 			if (/^#+\s+breaking changes?:?$/i.test(evidenceSnippet)) {
@@ -96,6 +127,25 @@ export function extractChanges(release: Pick<Release, "releaseId" | "rawBody">, 
 }
 
 type Origin = Pick<Change, "releaseId" | "sourceLocation" | "evidenceSnippet">;
+
+// Require the owner of the defaults or an explicit standalone call with a concrete effect.
+// This grammar cannot establish an entry point, even if a file or link occurs later in the line.
+function behaviorSubject(text: string) {
+	if (/\b(?:no change|unchanged|edge cases?|documentation|would|might)\b|https?:\/\/|\]\(/i.test(text)) return;
+	const defaults =
+		/^options (?:of|for) `([a-z_$][\w$]*)`(?: (?:set to|with value) `[^`]+`)? now (?:use|fall back to) (?:`([a-z_$][\w$]*)`'s|its) defaults?\b/i.exec(
+			text,
+		);
+	if (defaults) return !defaults[2] || defaults[2] === defaults[1] ? defaults[1] : undefined;
+	const fixed =
+		/^fix(?:ed)? `([a-z_$][\w$]*)\(\)` (?:not (?:running|reading|writing|returning|opening|sending|executing)|failing to (?:run|read|write|return|open|send|execute)) \S/i.exec(
+			text,
+		);
+	const changed = /^`([a-z_$][\w$]*)\(\)` now (?:returns|throws|writes|reads|runs|rejects|accepts|uses) \S/i.exec(
+		text,
+	);
+	return (fixed ?? changed)?.[1];
+}
 
 function classify(origin: Origin, packageName: string): Change | undefined {
 	const text = origin.evidenceSnippet.replace(/^#+\s+/, "").replace(/[.;]$/, "");

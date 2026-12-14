@@ -1,12 +1,27 @@
 # Personal Agent
 
+阶段 3.4 修复旧任务扩权，分开统计规则、模型原始候选及宿主校验。先看[第三周 Review](docs/week-3-review.md)、[修复与验收报告](experiments/quality/report.md)、[上游复核清单](experiments/quality/review-v1.json)与[逐项结果](experiments/quality/results.json)。在仓库根目录执行以下离线命令，不需要密钥。
+
+```powershell
+npm run quality:score --workspace apps/personal-agent
+npm run test:quality --workspace apps/personal-agent
+```
+
+第一条重写 `experiments/quality/results.json`，只读首周公开快照、独立复核清单和两份历史响应。第二条验证授权变化、强杀恢复、计分、行为证据及两种调用链的 Faux 边界。新分析使用 `rules-2` 与 `upgrade-4`，五条公开发布的单请求对照使用 `execa-3`。没有权限快照的在途任务会停止，保留原库，核准后用新请求 ID 重建。真实模型改善尚未复测。
+
+阶段 3.3 为依赖分析增加实时授权、持久化执行预算和可查询的运行轨迹。先看[设计、断点和复现步骤](docs/governance.md)、[Pi 源码 15 问](docs/pi-governance.md)、[教学与面试问答](docs/governance-study.md)及[治理实测](experiments/governance/report.md)。在仓库根目录运行 `npm run test:governance --workspace apps/personal-agent`。运行 `npm run demo:governance --workspace apps/personal-agent` 重新生成报告。两者都不需要密钥。新实验请使用独立目录。
+
+阶段 3.2 已接入 Pi Agent Core。先看[从自然语言到报告的开发指南](docs/agent.md)、[Agent Loop 源码导读](docs/agent-core.md)和[真实模型、离线与强杀实验](experiments/agent/report.md)。在仓库根目录运行 `npm run test:agent --workspace apps/personal-agent` 复验，不需要密钥。真实调用必须显式选择 `siliconflow`。
+
+阶段 3.1 实现三个只读工具。先看[工具设计与 PowerShell 命令](docs/tools.md)、[Pi Tool Calling 源码导读](docs/pi-tool-calling.md)和[实测报告](experiments/tools/report.md)。从仓库根目录运行 `npm run tools --workspace apps/personal-agent -- ab` 查看 A/B 的实际证据。在线验证使用单独的 `github` 子命令。应用输入已更新为版本 2，请使用新的实验目录。
+
 阶段 2.2 的[单任务持久化分析](experiments/analysis/README.md)包含 PowerShell 分步操作、状态图、源码断点、故障恢复实测和四组成对对照。运行 `npm run test:analysis --workspace apps/personal-agent` 验证冻结输入、原子提交、重复请求和真实进程重启。
 
 阶段 2.1 的[单实例守卫与强杀接管](experiments/guard/README.md)包含 PowerShell 启动命令、原理图、测试和两批实测报告。常驻服务与下方恢复实验都接收数据目录，先持有 `owner.sqlite` 的写事务，再打开同目录中的 `session.sqlite`。
 
 阶段 1.3 的 [A/B 夹具与开发集](dataset/README.md)包含离线数据校验和人工复核入口。运行 `npm run check:dataset --workspace apps/personal-agent` 查看准备情况。
 
-阶段 1.2 的 [Release 提取实验](experiments/releases/README.md)可独立离线运行。可直接查看[实测报告](experiments/releases/report.md)和[待复核清单](experiments/releases/review.md)。
+阶段 1.2 的 [Release 提取实验](experiments/releases/README.md)保留 `rules-1` 基线。可直接查看[实测报告](experiments/releases/report.md)和[人工复核清单](experiments/releases/review.md)。
 
 ## 阶段 1.1 恢复实验
 

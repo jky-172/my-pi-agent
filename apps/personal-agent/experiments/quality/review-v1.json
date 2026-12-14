@@ -1,0 +1,338 @@
+{
+	"version": "upstream-1",
+	"source": "../releases/review.md",
+	"snapshotHash": "6fcb4a66bc29b5ec3ce2998b09de975f7d39bca94f7865288a45ec82b0e03ac2",
+	"releaseIds": [
+		421647517,
+		416260671,
+		411379008,
+		404917083,
+		362814140
+	],
+	"items": [
+		{
+			"releaseId": 421647517,
+			"line": 1,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "exactOptionalPropertyTypes 类型兼容修复，本轮未纳入。",
+			"reviewLine": 39
+		},
+		{
+			"releaseId": 416260671,
+			"line": 5,
+			"column": 3,
+			"decision": "include",
+			"evidenceLevel": "insufficient",
+			"reason": "超出 maxBuffer 时用 killSignal 终止进程。两者都是选项，链接指向文档。",
+			"reviewLine": 25
+		},
+		{
+			"releaseId": 416260671,
+			"line": 6,
+			"column": 3,
+			"decision": "include",
+			"evidenceLevel": "insufficient",
+			"reason": "maxBuffer 为 0 开始限制同步输出，未指明具体方法。",
+			"reviewLine": 26
+		},
+		{
+			"releaseId": 416260671,
+			"line": 7,
+			"column": 3,
+			"decision": "include",
+			"evidenceLevel": "symbol_only",
+			"exportName": "$",
+			"reason": "显式设为 undefined 的选项改用 $ 的默认值，未给出导入路径。",
+			"reviewLine": 27
+		},
+		{
+			"releaseId": 416260671,
+			"line": 11,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "无效文件描述符引起进程崩溃的修复，属于本轮排除的异常和流处理段。",
+			"reviewLine": 40
+		},
+		{
+			"releaseId": 416260671,
+			"line": 12,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "同步转换异常及输出处理修复，属于本轮排除的异常和流处理段。",
+			"reviewLine": 40
+		},
+		{
+			"releaseId": 416260671,
+			"line": 13,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "仅缓冲部分流时 result.all 改写对象的修复，属于本轮排除的异常和流处理段。",
+			"reviewLine": 40
+		},
+		{
+			"releaseId": 416260671,
+			"line": 14,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "向 Web WritableStream 写对象的修复，属于本轮排除的异常和流处理段。",
+			"reviewLine": 40
+		},
+		{
+			"releaseId": 416260671,
+			"line": 15,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "subprocess.duplex() 选项引起后续流转换挂起的修复，属于本轮排除的异常和流处理段。",
+			"reviewLine": 40
+		},
+		{
+			"releaseId": 416260671,
+			"line": 16,
+			"column": 3,
+			"decision": "include",
+			"evidenceLevel": "symbol_only",
+			"exportName": "execaNode",
+			"reason": "当前进程使用 --print 时，execaNode() 原先没有运行文件。未给出导入路径。",
+			"reviewLine": 28
+		},
+		{
+			"releaseId": 416260671,
+			"line": 20,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "联合选项下结果和子进程类型修复，本轮未纳入该类型修复段。",
+			"reviewLine": 40
+		},
+		{
+			"releaseId": 416260671,
+			"line": 21,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "覆盖 execa(options) 所绑定选项时的结果类型修复，本轮未纳入该类型修复段。",
+			"reviewLine": 40
+		},
+		{
+			"releaseId": 416260671,
+			"line": 22,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "指定 input 或 inputFile 时的 subprocess.stdin 类型修复，本轮未纳入该类型修复段。",
+			"reviewLine": 40
+		},
+		{
+			"releaseId": 416260671,
+			"line": 23,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "对象模式转换下 subprocess.iterable() 的数据块类型修复，本轮未纳入该类型修复段。",
+			"reviewLine": 40
+		},
+		{
+			"releaseId": 416260671,
+			"line": 24,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "文件描述符选项及 execaNode() 类型修复，本轮未纳入该类型修复段。",
+			"reviewLine": 40
+		},
+		{
+			"releaseId": 411379008,
+			"line": 1,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "AI 核对补注明确本轮未纳入 execaNode() 和 node 选项缺少 IPC 的类型修复。",
+			"reviewLine": 46
+		},
+		{
+			"releaseId": 411379008,
+			"line": 3,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "错误类型的选项和参数被忽略或转换，未点名具体导出。",
+			"reviewLine": 41
+		},
+		{
+			"releaseId": 411379008,
+			"line": 8,
+			"column": 3,
+			"decision": "pending",
+			"reason": "点名 parseCommandString() 和 execaNode()，但未说明边界情况中的具体变化。",
+			"reviewLine": 42
+		},
+		{
+			"releaseId": 404917083,
+			"line": 5,
+			"column": 3,
+			"decision": "include",
+			"evidenceLevel": "insufficient",
+			"reason": "extendEnv 为 false 且未传 env 时不再继承 process.env，未点名导出。",
+			"reviewLine": 29
+		},
+		{
+			"releaseId": 404917083,
+			"line": 6,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "Windows 批处理参数转义属于平台修复，文件后缀和 PR 编号不能证明导出。",
+			"reviewLine": 30
+		},
+		{
+			"releaseId": 404917083,
+			"line": 7,
+			"column": 3,
+			"decision": "include",
+			"evidenceLevel": "insufficient",
+			"reason": "非法 stdio 参数开始抛错，只描述了传入值。",
+			"reviewLine": 31
+		},
+		{
+			"releaseId": 404917083,
+			"line": 8,
+			"column": 3,
+			"decision": "include",
+			"evidenceLevel": "insufficient",
+			"reason": "同一文件作输入和输出时抛错，未点名导出。",
+			"reviewLine": 32
+		},
+		{
+			"releaseId": 404917083,
+			"line": 9,
+			"column": 3,
+			"decision": "include",
+			"evidenceLevel": "insufficient",
+			"reason": "同步方法按文件描述符限制 maxBuffer，未指明具体方法。",
+			"reviewLine": 33
+		},
+		{
+			"releaseId": 404917083,
+			"line": 10,
+			"column": 3,
+			"decision": "include",
+			"evidenceLevel": "insufficient",
+			"reason": "同步方法收到 signal 选项时抛错，未指明具体方法。",
+			"reviewLine": 34
+		},
+		{
+			"releaseId": 404917083,
+			"line": 11,
+			"column": 3,
+			"decision": "include",
+			"evidenceLevel": "insufficient",
+			"reason": "同步方法开始写入原始输出字节，未指明具体方法。",
+			"reviewLine": 35
+		},
+		{
+			"releaseId": 404917083,
+			"line": 15,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "subprocess.kill() 是实例方法，本轮未纳入该修复段。",
+			"reviewLine": 43
+		},
+		{
+			"releaseId": 404917083,
+			"line": 16,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "进程启动或文件打开失败引起崩溃的修复，本轮未纳入该修复段。",
+			"reviewLine": 43
+		},
+		{
+			"releaseId": 404917083,
+			"line": 17,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "同步启动失败时错误输出字段缺失的修复，本轮未纳入该修复段。",
+			"reviewLine": 43
+		},
+		{
+			"releaseId": 404917083,
+			"line": 18,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "等待输出流被读取时子进程 Promise 挂起的修复，本轮未纳入该修复段。",
+			"reviewLine": 43
+		},
+		{
+			"releaseId": 404917083,
+			"line": 19,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "subprocess.pipe() 及目标子进程未退出的修复，本轮未纳入该修复段。",
+			"reviewLine": 43
+		},
+		{
+			"releaseId": 404917083,
+			"line": 20,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "只缓冲或按行切分部分文件描述符时 result.all 的修复，本轮未纳入该修复段。",
+			"reviewLine": 43
+		},
+		{
+			"releaseId": 404917083,
+			"line": 21,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "转换中编码选项和分行的修复，本轮未纳入该修复段。",
+			"reviewLine": 43
+		},
+		{
+			"releaseId": 404917083,
+			"line": 22,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "同步方法输入输出转换的修复，本轮未纳入该修复段。",
+			"reviewLine": 43
+		},
+		{
+			"releaseId": 404917083,
+			"line": 23,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "模板字符串中的表情与续行修复，本轮未纳入该修复段。",
+			"reviewLine": 43
+		},
+		{
+			"releaseId": 404917083,
+			"line": 24,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "未说明 killDescendants 的导出关系，本轮未纳入该修复段。",
+			"reviewLine": 43
+		},
+		{
+			"releaseId": 404917083,
+			"line": 25,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "特定选项组合下的 IPC 修复，本轮未纳入该修复段。",
+			"reviewLine": 43
+		},
+		{
+			"releaseId": 404917083,
+			"line": 26,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "工作目录被删除时错误被隐藏的修复，本轮未纳入该修复段。",
+			"reviewLine": 43
+		},
+		{
+			"releaseId": 404917083,
+			"line": 27,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "Windows 小文件 shebang 脚本修复，本轮未纳入该修复段。",
+			"reviewLine": 43
+		},
+		{
+			"releaseId": 362814140,
+			"line": 1,
+			"column": 3,
+			"decision": "exclude",
+			"reason": "preferLocal 是选项，Windows 参数转义修复按平台修复排除。",
+			"reviewLine": 44
+		}
+	]
+}

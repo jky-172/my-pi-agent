@@ -1,0 +1,1271 @@
+[
+	{
+		"analysisId": "offline-a",
+		"taskId": 8,
+		"status": "completed",
+		"restarts": 0,
+		"input": {
+			"analysisId": "offline-a",
+			"ownerId": "demo",
+			"projectId": "project-a",
+			"packageName": "example-sdk",
+			"targetVersion": "2.0.0",
+			"inputVersion": 2,
+			"skillVersion": "static-imports-2",
+			"extractorVersion": "rules-1",
+			"source": "offline",
+			"maxPages": 0,
+			"projectSnapshotRef": "de5b8f1fd1a90048aec9bcdf66b148d7aaa2cca7dc426a2fdc0a776cbceb1006",
+			"releaseSnapshotRefs": [
+				"c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+			],
+			"agent": {
+				"provider": "faux",
+				"start": "discover",
+				"promptVersion": "upgrade-1",
+				"modelId": "faux-1",
+				"maxModelAttempts": 4,
+				"maxToolCalls": 8,
+				"maxOutputTokens": 2048,
+				"requestTimeoutMs": 45000
+			}
+		},
+		"journal": {
+			"startedAt": "2026-12-14T07:12:23.096Z",
+			"endedAt": "2026-12-14T07:12:23.200Z",
+			"runs": 1,
+			"preparation": [],
+			"lock": {
+				"manifestPath": "package.json",
+				"lockfilePath": "package-lock.json",
+				"lockfileVersion": 3,
+				"packageEntry": "node_modules/example-sdk",
+				"collectedAt": "2026-12-14T07:12:23.127Z",
+				"coverage": "direct"
+			},
+			"releases": [
+				{
+					"version": "2.0.0",
+					"releaseId": 200,
+					"tagName": "v2.0.0",
+					"releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v2.0.0",
+					"snapshotRef": "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc",
+					"repository": "synthetic/example-sdk",
+					"collectedAt": "2026-12-13T07:08:09Z"
+				}
+			],
+			"attempts": [
+				{
+					"run": 1,
+					"number": 1,
+					"startedAt": "2026-12-14T07:12:23.108Z",
+					"inputBytes": 4546,
+					"injected": {
+						"locks": 0,
+						"releases": 0,
+						"queries": 0,
+						"truncated": false,
+						"omitted": 0,
+						"usagePreviewLimited": false
+					},
+					"status": "toolUse",
+					"httpStatus": 200,
+					"firstResponseMs": 2.7498999999997977,
+					"durationMs": 2.942699999999604
+				},
+				{
+					"run": 1,
+					"number": 2,
+					"startedAt": "2026-12-14T07:12:23.130Z",
+					"inputBytes": 5397,
+					"injected": {
+						"locks": 1,
+						"releases": 0,
+						"queries": 0,
+						"truncated": false,
+						"omitted": 0,
+						"usagePreviewLimited": false
+					},
+					"status": "toolUse",
+					"httpStatus": 200,
+					"firstResponseMs": 0.8152000000000044,
+					"durationMs": 0.9101000000000568
+				},
+				{
+					"run": 1,
+					"number": 3,
+					"startedAt": "2026-12-14T07:12:23.148Z",
+					"inputBytes": 6513,
+					"injected": {
+						"locks": 1,
+						"releases": 1,
+						"queries": 0,
+						"truncated": false,
+						"omitted": 0,
+						"usagePreviewLimited": false
+					},
+					"status": "toolUse",
+					"httpStatus": 200,
+					"firstResponseMs": 0.9976999999998952,
+					"durationMs": 1.3040999999998348
+				},
+				{
+					"run": 1,
+					"number": 4,
+					"startedAt": "2026-12-14T07:12:23.195Z",
+					"inputBytes": 7566,
+					"injected": {
+						"locks": 1,
+						"releases": 1,
+						"queries": 1,
+						"truncated": false,
+						"omitted": 0,
+						"usagePreviewLimited": false
+					},
+					"status": "stop",
+					"httpStatus": 200,
+					"firstResponseMs": 0.7894999999998618,
+					"durationMs": 1.060699999999997
+				}
+			],
+			"calls": [
+				{
+					"attempt": 1,
+					"tool": "read_dependency",
+					"id": "call-1",
+					"source": "executed",
+					"status": "ok",
+					"durationMs": 9.433700000000044,
+					"requests": 0,
+					"evidenceCount": 1,
+					"returned": true
+				},
+				{
+					"attempt": 2,
+					"tool": "fetch_release_range",
+					"id": "call-2",
+					"source": "executed",
+					"status": "ok",
+					"durationMs": 5.285100000000057,
+					"requests": 0,
+					"evidenceCount": 1,
+					"returned": true
+				},
+				{
+					"attempt": 3,
+					"tool": "find_symbol_usage",
+					"id": "call-3",
+					"source": "executed",
+					"status": "ok",
+					"durationMs": 33.86680000000024,
+					"requests": 0,
+					"evidenceCount": 0,
+					"returned": true
+				}
+			],
+			"issues": [],
+			"queries": [
+				{
+					"query": {
+						"packageName": "example-sdk",
+						"exportName": "parse",
+						"importPath": "example-sdk/legacy"
+					},
+					"coverage": {
+						"status": "complete",
+						"filesScanned": 1,
+						"filesSkipped": 0,
+						"gaps": []
+					},
+					"total": 0,
+					"evidenceRefs": []
+				}
+			]
+		},
+		"report": {
+			"ownerId": "demo",
+			"analysisId": "offline-a",
+			"taskId": 8,
+			"reportId": "report-8",
+			"impact": {
+				"kind": "not_found",
+				"impactLevel": "none",
+				"reason": "no_matching_import"
+			},
+			"evidenceRefs": [
+				"8/read_dependency",
+				"8/load_releases",
+				"8/extract_changes",
+				"8/find_usage",
+				"8/assess_impact"
+			],
+			"skillVersion": "static-imports-2",
+			"projectId": "project-a",
+			"packageName": "example-sdk",
+			"installedVersion": "1.0.0",
+			"targetVersion": "2.0.0",
+			"projectSnapshotRef": "de5b8f1fd1a90048aec9bcdf66b148d7aaa2cca7dc426a2fdc0a776cbceb1006",
+			"releaseSnapshotRefs": [
+				"c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+			],
+			"extractorVersion": "rules-1",
+			"analysis": {
+				"provider": "faux",
+				"modelId": "faux-1",
+				"promptVersion": "upgrade-1",
+				"range": "(1.0.0, 2.0.0]",
+				"issues": [],
+				"attempts": 4,
+				"toolCalls": 3,
+				"programToolCalls": 0,
+				"modelToolCalls": 3,
+				"releases": [
+					{
+						"version": "2.0.0",
+						"releaseId": 200,
+						"tagName": "v2.0.0",
+						"releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v2.0.0",
+						"snapshotRef": "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc",
+						"repository": "synthetic/example-sdk",
+						"collectedAt": "2026-12-13T07:08:09Z"
+					}
+				],
+				"releaseCoverage": {
+					"status": "complete",
+					"source": "offline",
+					"requests": 0,
+					"pagesFetched": 0,
+					"records": 1,
+					"gaps": [],
+					"versionHistory": "fixture",
+					"skipped": {
+						"draft": 0,
+						"prerelease": 0,
+						"otherPackage": 0,
+						"invalidTag": 0,
+						"outside": 0
+					}
+				},
+				"changes": [
+					{
+						"releaseId": 200,
+						"sourceLocation": {
+							"line": 1,
+							"column": 1
+						},
+						"evidenceSnippet": "Removed `parse` from `example-sdk/legacy`.",
+						"changeType": "removal",
+						"exportName": "parse",
+						"importPath": "example-sdk/legacy",
+						"evidenceLevel": "path_verified",
+						"reason": "explicit_import_path"
+					}
+				],
+				"changeSource": "verified_candidate",
+				"locations": [],
+				"scans": [
+					{
+						"status": "complete",
+						"filesScanned": 1,
+						"filesSkipped": 0,
+						"gaps": []
+					}
+				],
+				"advice": "已扫描的静态命名导入未命中，升级前仍需运行项目测试。"
+			}
+		},
+		"rawCandidate": "{\"reviewed\":[\"r1\"],\"changes\":[{\"releaseId\":200,\"evidenceRef\":\"r1\",\"changeType\":\"removal\",\"exportName\":\"parse\",\"importPath\":\"example-sdk/legacy\",\"evidenceSnippet\":\"Removed `parse` from `example-sdk/legacy`.\"}],\"locations\":[]}",
+		"events": [
+			{
+				"kind": "phase_started",
+				"phase": "agent_analysis",
+				"at": "2026-12-14T07:12:23.093Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "agent_start",
+				"at": "2026-12-14T07:12:23.106Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "reserved",
+				"at": "2026-12-14T07:12:23.110Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "settled",
+				"at": "2026-12-14T07:12:23.113Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "tool_execution_start",
+				"at": "2026-12-14T07:12:23.115Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "tool_execution_end",
+				"at": "2026-12-14T07:12:23.129Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "reserved",
+				"at": "2026-12-14T07:12:23.132Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "settled",
+				"at": "2026-12-14T07:12:23.134Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "tool_execution_start",
+				"at": "2026-12-14T07:12:23.136Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "tool_execution_end",
+				"at": "2026-12-14T07:12:23.143Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "reserved",
+				"at": "2026-12-14T07:12:23.150Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "settled",
+				"at": "2026-12-14T07:12:23.152Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "tool_execution_start",
+				"at": "2026-12-14T07:12:23.153Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "tool_execution_end",
+				"at": "2026-12-14T07:12:23.190Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "reserved",
+				"at": "2026-12-14T07:12:23.197Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "settled",
+				"at": "2026-12-14T07:12:23.200Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "agent_end",
+				"at": "2026-12-14T07:12:23.201Z"
+			},
+			{
+				"kind": "computed",
+				"phase": "agent_analysis",
+				"at": "2026-12-14T07:12:23.211Z"
+			},
+			{
+				"kind": "committed",
+				"phase": "agent_analysis",
+				"at": "2026-12-14T07:12:23.215Z",
+				"next": "assess_impact"
+			},
+			{
+				"kind": "phase_started",
+				"phase": "assess_impact",
+				"at": "2026-12-14T07:12:23.216Z"
+			},
+			{
+				"kind": "computed",
+				"phase": "assess_impact",
+				"at": "2026-12-14T07:12:23.217Z"
+			},
+			{
+				"kind": "committed",
+				"phase": "assess_impact",
+				"at": "2026-12-14T07:12:23.223Z",
+				"next": "finalize"
+			},
+			{
+				"kind": "phase_started",
+				"phase": "finalize",
+				"at": "2026-12-14T07:12:23.223Z"
+			},
+			{
+				"kind": "computed",
+				"phase": "finalize",
+				"at": "2026-12-14T07:12:23.232Z"
+			},
+			{
+				"kind": "report_drafted",
+				"phase": "finalize",
+				"at": "2026-12-14T07:12:23.233Z"
+			},
+			{
+				"kind": "committed",
+				"phase": "finalize",
+				"at": "2026-12-14T07:12:23.237Z",
+				"impact": "not_found"
+			}
+		],
+		"elapsedMs": 295.1513
+	},
+	{
+		"analysisId": "offline-b",
+		"taskId": 8,
+		"status": "completed",
+		"restarts": 0,
+		"input": {
+			"analysisId": "offline-b",
+			"ownerId": "demo",
+			"projectId": "project-b",
+			"packageName": "example-sdk",
+			"targetVersion": "2.0.0",
+			"inputVersion": 2,
+			"skillVersion": "static-imports-2",
+			"extractorVersion": "rules-1",
+			"source": "offline",
+			"maxPages": 0,
+			"projectSnapshotRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+			"releaseSnapshotRefs": [
+				"c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+			],
+			"agent": {
+				"provider": "faux",
+				"start": "prepared",
+				"promptVersion": "upgrade-1",
+				"modelId": "faux-1",
+				"maxModelAttempts": 4,
+				"maxToolCalls": 8,
+				"maxOutputTokens": 2048,
+				"requestTimeoutMs": 45000
+			}
+		},
+		"journal": {
+			"startedAt": "2026-12-14T07:12:28.013Z",
+			"endedAt": "2026-12-14T07:12:28.092Z",
+			"runs": 1,
+			"preparation": [
+				{
+					"tool": "read_dependency",
+					"status": "ok",
+					"trace": {
+						"toolName": "read_dependency",
+						"startedAt": "2026-12-14T07:12:28.016Z",
+						"endedAt": "2026-12-14T07:12:28.022Z",
+						"durationMs": 6.038300000000163,
+						"kind": "ok",
+						"evidenceCount": 1,
+						"filesScanned": 0,
+						"requests": 0
+					}
+				},
+				{
+					"tool": "fetch_release_range",
+					"status": "ok",
+					"trace": {
+						"toolName": "fetch_release_range",
+						"startedAt": "2026-12-14T07:12:28.029Z",
+						"endedAt": "2026-12-14T07:12:28.032Z",
+						"durationMs": 3.3859999999999673,
+						"kind": "ok",
+						"evidenceCount": 1,
+						"filesScanned": 0,
+						"requests": 0
+					}
+				}
+			],
+			"lock": {
+				"manifestPath": "package.json",
+				"lockfilePath": "package-lock.json",
+				"lockfileVersion": 3,
+				"packageEntry": "node_modules/example-sdk",
+				"collectedAt": "2026-12-14T07:12:28.022Z",
+				"coverage": "direct"
+			},
+			"releases": [
+				{
+					"version": "2.0.0",
+					"releaseId": 200,
+					"tagName": "v2.0.0",
+					"releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v2.0.0",
+					"snapshotRef": "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc",
+					"repository": "synthetic/example-sdk",
+					"collectedAt": "2026-12-13T07:08:09Z"
+				}
+			],
+			"attempts": [
+				{
+					"run": 1,
+					"number": 1,
+					"startedAt": "2026-12-14T07:12:28.048Z",
+					"inputBytes": 4946,
+					"injected": {
+						"locks": 1,
+						"releases": 1,
+						"queries": 0,
+						"truncated": false,
+						"omitted": 0,
+						"usagePreviewLimited": false
+					},
+					"status": "toolUse",
+					"httpStatus": 200,
+					"firstResponseMs": 2.459700000000339,
+					"durationMs": 2.9806000000003223
+				},
+				{
+					"run": 1,
+					"number": 2,
+					"startedAt": "2026-12-14T07:12:28.089Z",
+					"inputBytes": 6144,
+					"injected": {
+						"locks": 1,
+						"releases": 1,
+						"queries": 1,
+						"truncated": false,
+						"omitted": 0,
+						"usagePreviewLimited": false
+					},
+					"status": "stop",
+					"httpStatus": 200,
+					"firstResponseMs": 0.41800000000012005,
+					"durationMs": 0.6109000000001288
+				}
+			],
+			"calls": [
+				{
+					"attempt": 1,
+					"tool": "find_symbol_usage",
+					"id": "call-1",
+					"source": "executed",
+					"status": "ok",
+					"durationMs": 24.582499999999982,
+					"requests": 0,
+					"evidenceCount": 1,
+					"returned": true
+				}
+			],
+			"issues": [],
+			"queries": [
+				{
+					"query": {
+						"packageName": "example-sdk",
+						"exportName": "parse",
+						"importPath": "example-sdk/legacy"
+					},
+					"coverage": {
+						"status": "complete",
+						"filesScanned": 1,
+						"filesSkipped": 0,
+						"gaps": []
+					},
+					"total": 1,
+					"evidenceRefs": [
+						"56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6/src/index.ts#L1C10"
+					]
+				}
+			]
+		},
+		"report": {
+			"ownerId": "demo",
+			"analysisId": "offline-b",
+			"taskId": 8,
+			"reportId": "report-8",
+			"impact": {
+				"kind": "affected",
+				"impactLevel": "high",
+				"reason": "exact_match",
+				"location": {
+					"kind": "named",
+					"file": "src/index.ts",
+					"line": 1,
+					"column": 10,
+					"packageName": "example-sdk",
+					"importPath": "example-sdk/legacy",
+					"exportName": "parse",
+					"localName": "parseLegacy",
+					"evidenceRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6/src/index.ts#L1C10"
+				},
+				"releaseId": 200
+			},
+			"evidenceRefs": [
+				"8/read_dependency",
+				"8/load_releases",
+				"8/extract_changes",
+				"8/find_usage",
+				"8/assess_impact"
+			],
+			"skillVersion": "static-imports-2",
+			"projectId": "project-b",
+			"packageName": "example-sdk",
+			"installedVersion": "1.0.0",
+			"targetVersion": "2.0.0",
+			"projectSnapshotRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+			"releaseSnapshotRefs": [
+				"c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+			],
+			"extractorVersion": "rules-1",
+			"analysis": {
+				"provider": "faux",
+				"modelId": "faux-1",
+				"promptVersion": "upgrade-1",
+				"range": "(1.0.0, 2.0.0]",
+				"issues": [],
+				"attempts": 2,
+				"toolCalls": 3,
+				"programToolCalls": 2,
+				"modelToolCalls": 1,
+				"releases": [
+					{
+						"version": "2.0.0",
+						"releaseId": 200,
+						"tagName": "v2.0.0",
+						"releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v2.0.0",
+						"snapshotRef": "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc",
+						"repository": "synthetic/example-sdk",
+						"collectedAt": "2026-12-13T07:08:09Z"
+					}
+				],
+				"releaseCoverage": {
+					"status": "complete",
+					"source": "offline",
+					"requests": 0,
+					"pagesFetched": 0,
+					"records": 1,
+					"gaps": [],
+					"versionHistory": "fixture",
+					"skipped": {
+						"draft": 0,
+						"prerelease": 0,
+						"otherPackage": 0,
+						"invalidTag": 0,
+						"outside": 0
+					}
+				},
+				"changes": [
+					{
+						"releaseId": 200,
+						"sourceLocation": {
+							"line": 1,
+							"column": 1
+						},
+						"evidenceSnippet": "Removed `parse` from `example-sdk/legacy`.",
+						"changeType": "removal",
+						"exportName": "parse",
+						"importPath": "example-sdk/legacy",
+						"evidenceLevel": "path_verified",
+						"reason": "explicit_import_path"
+					}
+				],
+				"changeSource": "verified_candidate",
+				"locations": [
+					{
+						"kind": "named",
+						"file": "src/index.ts",
+						"line": 1,
+						"column": 10,
+						"packageName": "example-sdk",
+						"importPath": "example-sdk/legacy",
+						"exportName": "parse",
+						"localName": "parseLegacy",
+						"evidenceRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6/src/index.ts#L1C10"
+					}
+				],
+				"scans": [
+					{
+						"status": "complete",
+						"filesScanned": 1,
+						"filesSkipped": 0,
+						"gaps": []
+					}
+				],
+				"advice": "升级前核对上游迁移说明，确认替代入口，再修改列出的导入。"
+			}
+		},
+		"rawCandidate": "{\"reviewed\":[\"r1\"],\"changes\":[{\"releaseId\":200,\"evidenceRef\":\"r1\",\"changeType\":\"removal\",\"exportName\":\"parse\",\"importPath\":\"example-sdk/legacy\",\"evidenceSnippet\":\"Removed `parse` from `example-sdk/legacy`.\"}],\"locations\":[]}",
+		"events": [
+			{
+				"kind": "phase_started",
+				"phase": "read_dependency",
+				"at": "2026-12-14T07:12:28.009Z"
+			},
+			{
+				"kind": "tool",
+				"phase": "read_dependency",
+				"at": "2026-12-14T07:12:28.022Z"
+			},
+			{
+				"kind": "computed",
+				"phase": "read_dependency",
+				"at": "2026-12-14T07:12:28.022Z"
+			},
+			{
+				"kind": "committed",
+				"phase": "read_dependency",
+				"at": "2026-12-14T07:12:28.027Z",
+				"next": "load_releases"
+			},
+			{
+				"kind": "phase_started",
+				"phase": "load_releases",
+				"at": "2026-12-14T07:12:28.027Z"
+			},
+			{
+				"kind": "tool",
+				"phase": "load_releases",
+				"at": "2026-12-14T07:12:28.032Z"
+			},
+			{
+				"kind": "computed",
+				"phase": "load_releases",
+				"at": "2026-12-14T07:12:28.032Z"
+			},
+			{
+				"kind": "committed",
+				"phase": "load_releases",
+				"at": "2026-12-14T07:12:28.034Z",
+				"next": "agent_analysis"
+			},
+			{
+				"kind": "phase_started",
+				"phase": "agent_analysis",
+				"at": "2026-12-14T07:12:28.034Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "agent_start",
+				"at": "2026-12-14T07:12:28.042Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "reserved",
+				"at": "2026-12-14T07:12:28.050Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "settled",
+				"at": "2026-12-14T07:12:28.054Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "tool_execution_start",
+				"at": "2026-12-14T07:12:28.056Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "tool_execution_end",
+				"at": "2026-12-14T07:12:28.084Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "reserved",
+				"at": "2026-12-14T07:12:28.090Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "settled",
+				"at": "2026-12-14T07:12:28.092Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "agent_end",
+				"at": "2026-12-14T07:12:28.093Z"
+			},
+			{
+				"kind": "computed",
+				"phase": "agent_analysis",
+				"at": "2026-12-14T07:12:28.101Z"
+			},
+			{
+				"kind": "committed",
+				"phase": "agent_analysis",
+				"at": "2026-12-14T07:12:28.103Z",
+				"next": "assess_impact"
+			},
+			{
+				"kind": "phase_started",
+				"phase": "assess_impact",
+				"at": "2026-12-14T07:12:28.103Z"
+			},
+			{
+				"kind": "computed",
+				"phase": "assess_impact",
+				"at": "2026-12-14T07:12:28.103Z"
+			},
+			{
+				"kind": "committed",
+				"phase": "assess_impact",
+				"at": "2026-12-14T07:12:28.105Z",
+				"next": "finalize"
+			},
+			{
+				"kind": "phase_started",
+				"phase": "finalize",
+				"at": "2026-12-14T07:12:28.105Z"
+			},
+			{
+				"kind": "computed",
+				"phase": "finalize",
+				"at": "2026-12-14T07:12:28.112Z"
+			},
+			{
+				"kind": "report_drafted",
+				"phase": "finalize",
+				"at": "2026-12-14T07:12:28.112Z"
+			},
+			{
+				"kind": "committed",
+				"phase": "finalize",
+				"at": "2026-12-14T07:12:28.115Z",
+				"impact": "affected"
+			}
+		],
+		"elapsedMs": 250.6504
+	},
+	{
+		"analysisId": "offline-symbol",
+		"taskId": 8,
+		"status": "completed",
+		"restarts": 0,
+		"input": {
+			"analysisId": "offline-symbol",
+			"ownerId": "demo",
+			"projectId": "project-b",
+			"packageName": "example-sdk",
+			"targetVersion": "1.1.1",
+			"inputVersion": 2,
+			"skillVersion": "static-imports-2",
+			"extractorVersion": "rules-1",
+			"source": "offline",
+			"maxPages": 0,
+			"projectSnapshotRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+			"releaseSnapshotRefs": [
+				"f08a7611cdb30cd9ff0f65615664f6178be21b4a49d5e07cf21d293b85647cb2"
+			],
+			"agent": {
+				"provider": "faux",
+				"start": "prepared",
+				"promptVersion": "upgrade-1",
+				"modelId": "faux-1",
+				"maxModelAttempts": 4,
+				"maxToolCalls": 8,
+				"maxOutputTokens": 2048,
+				"requestTimeoutMs": 45000
+			}
+		},
+		"journal": {
+			"startedAt": "2026-12-14T07:12:33.307Z",
+			"endedAt": "2026-12-14T07:12:33.383Z",
+			"runs": 1,
+			"preparation": [
+				{
+					"tool": "read_dependency",
+					"status": "ok",
+					"trace": {
+						"toolName": "read_dependency",
+						"startedAt": "2026-12-14T07:12:33.309Z",
+						"endedAt": "2026-12-14T07:12:33.316Z",
+						"durationMs": 6.350500000000011,
+						"kind": "ok",
+						"evidenceCount": 1,
+						"filesScanned": 0,
+						"requests": 0
+					}
+				},
+				{
+					"tool": "fetch_release_range",
+					"status": "ok",
+					"trace": {
+						"toolName": "fetch_release_range",
+						"startedAt": "2026-12-14T07:12:33.322Z",
+						"endedAt": "2026-12-14T07:12:33.326Z",
+						"durationMs": 4.0896999999999935,
+						"kind": "ok",
+						"evidenceCount": 1,
+						"filesScanned": 0,
+						"requests": 0
+					}
+				}
+			],
+			"lock": {
+				"manifestPath": "package.json",
+				"lockfilePath": "package-lock.json",
+				"lockfileVersion": 3,
+				"packageEntry": "node_modules/example-sdk",
+				"collectedAt": "2026-12-14T07:12:33.315Z",
+				"coverage": "direct"
+			},
+			"releases": [
+				{
+					"version": "1.1.1",
+					"releaseId": 111,
+					"tagName": "v1.1.1",
+					"releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v1.1.1",
+					"snapshotRef": "f08a7611cdb30cd9ff0f65615664f6178be21b4a49d5e07cf21d293b85647cb2",
+					"repository": "synthetic/example-sdk",
+					"collectedAt": "2026-12-14T00:00:00Z"
+				}
+			],
+			"attempts": [
+				{
+					"run": 1,
+					"number": 1,
+					"startedAt": "2026-12-14T07:12:33.342Z",
+					"inputBytes": 4942,
+					"injected": {
+						"locks": 1,
+						"releases": 1,
+						"queries": 0,
+						"truncated": false,
+						"omitted": 0,
+						"usagePreviewLimited": false
+					},
+					"status": "toolUse",
+					"httpStatus": 200,
+					"firstResponseMs": 2.9783000000002176,
+					"durationMs": 3.2186000000001513
+				},
+				{
+					"run": 1,
+					"number": 2,
+					"startedAt": "2026-12-14T07:12:33.380Z",
+					"inputBytes": 6066,
+					"injected": {
+						"locks": 1,
+						"releases": 1,
+						"queries": 1,
+						"truncated": false,
+						"omitted": 0,
+						"usagePreviewLimited": false
+					},
+					"status": "stop",
+					"httpStatus": 200,
+					"firstResponseMs": 0.4115999999999076,
+					"durationMs": 0.6152999999999338
+				}
+			],
+			"calls": [
+				{
+					"attempt": 1,
+					"tool": "find_symbol_usage",
+					"id": "call-1",
+					"source": "executed",
+					"status": "ok",
+					"durationMs": 23.13090000000011,
+					"requests": 0,
+					"evidenceCount": 1,
+					"returned": true
+				}
+			],
+			"issues": [],
+			"queries": [
+				{
+					"query": {
+						"packageName": "example-sdk",
+						"exportName": "parse"
+					},
+					"coverage": {
+						"status": "complete",
+						"filesScanned": 1,
+						"filesSkipped": 0,
+						"gaps": []
+					},
+					"total": 1,
+					"evidenceRefs": [
+						"56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6/src/index.ts#L1C10"
+					]
+				}
+			]
+		},
+		"report": {
+			"ownerId": "demo",
+			"analysisId": "offline-symbol",
+			"taskId": 8,
+			"reportId": "report-8",
+			"impact": {
+				"kind": "uncertain",
+				"impactLevel": "unknown",
+				"evidenceLevel": "symbol_only",
+				"reason": "missing_import_path",
+				"candidates": [
+					{
+						"kind": "named",
+						"file": "src/index.ts",
+						"line": 1,
+						"column": 10,
+						"packageName": "example-sdk",
+						"importPath": "example-sdk/legacy",
+						"exportName": "parse",
+						"localName": "parseLegacy",
+						"evidenceRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6/src/index.ts#L1C10"
+					}
+				]
+			},
+			"evidenceRefs": [
+				"8/read_dependency",
+				"8/load_releases",
+				"8/extract_changes",
+				"8/find_usage",
+				"8/assess_impact"
+			],
+			"skillVersion": "static-imports-2",
+			"projectId": "project-b",
+			"packageName": "example-sdk",
+			"installedVersion": "1.0.0",
+			"targetVersion": "1.1.1",
+			"projectSnapshotRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+			"releaseSnapshotRefs": [
+				"f08a7611cdb30cd9ff0f65615664f6178be21b4a49d5e07cf21d293b85647cb2"
+			],
+			"extractorVersion": "rules-1",
+			"analysis": {
+				"provider": "faux",
+				"modelId": "faux-1",
+				"promptVersion": "upgrade-1",
+				"range": "(1.0.0, 1.1.1]",
+				"issues": [],
+				"attempts": 2,
+				"toolCalls": 3,
+				"programToolCalls": 2,
+				"modelToolCalls": 1,
+				"releases": [
+					{
+						"version": "1.1.1",
+						"releaseId": 111,
+						"tagName": "v1.1.1",
+						"releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v1.1.1",
+						"snapshotRef": "f08a7611cdb30cd9ff0f65615664f6178be21b4a49d5e07cf21d293b85647cb2",
+						"repository": "synthetic/example-sdk",
+						"collectedAt": "2026-12-14T00:00:00Z"
+					}
+				],
+				"releaseCoverage": {
+					"status": "complete",
+					"source": "offline",
+					"requests": 0,
+					"pagesFetched": 0,
+					"records": 1,
+					"gaps": [],
+					"versionHistory": "fixture",
+					"skipped": {
+						"draft": 0,
+						"prerelease": 0,
+						"otherPackage": 0,
+						"invalidTag": 0,
+						"outside": 0
+					}
+				},
+				"changes": [
+					{
+						"releaseId": 111,
+						"sourceLocation": {
+							"line": 1,
+							"column": 1
+						},
+						"evidenceSnippet": "The `parse` function has been removed.",
+						"changeType": "removal",
+						"exportName": "parse",
+						"evidenceLevel": "symbol_only",
+						"reason": "missing_import_path"
+					}
+				],
+				"changeSource": "verified_candidate",
+				"locations": [
+					{
+						"kind": "named",
+						"file": "src/index.ts",
+						"line": 1,
+						"column": 10,
+						"packageName": "example-sdk",
+						"importPath": "example-sdk/legacy",
+						"exportName": "parse",
+						"localName": "parseLegacy",
+						"evidenceRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6/src/index.ts#L1C10"
+					}
+				],
+				"scans": [
+					{
+						"status": "complete",
+						"filesScanned": 1,
+						"filesSkipped": 0,
+						"gaps": []
+					}
+				],
+				"advice": "证据不足，请核对上游变更、发布覆盖和项目导入后再决定。"
+			}
+		},
+		"rawCandidate": "{\"reviewed\":[\"r1\"],\"changes\":[{\"releaseId\":111,\"evidenceRef\":\"r1\",\"changeType\":\"removal\",\"exportName\":\"parse\",\"importPath\":null,\"evidenceSnippet\":\"The `parse` function has been removed.\"}],\"locations\":[]}",
+		"events": [
+			{
+				"kind": "phase_started",
+				"phase": "read_dependency",
+				"at": "2026-12-14T07:12:33.304Z"
+			},
+			{
+				"kind": "tool",
+				"phase": "read_dependency",
+				"at": "2026-12-14T07:12:33.316Z"
+			},
+			{
+				"kind": "computed",
+				"phase": "read_dependency",
+				"at": "2026-12-14T07:12:33.316Z"
+			},
+			{
+				"kind": "committed",
+				"phase": "read_dependency",
+				"at": "2026-12-14T07:12:33.320Z",
+				"next": "load_releases"
+			},
+			{
+				"kind": "phase_started",
+				"phase": "load_releases",
+				"at": "2026-12-14T07:12:33.320Z"
+			},
+			{
+				"kind": "tool",
+				"phase": "load_releases",
+				"at": "2026-12-14T07:12:33.326Z"
+			},
+			{
+				"kind": "computed",
+				"phase": "load_releases",
+				"at": "2026-12-14T07:12:33.326Z"
+			},
+			{
+				"kind": "committed",
+				"phase": "load_releases",
+				"at": "2026-12-14T07:12:33.328Z",
+				"next": "agent_analysis"
+			},
+			{
+				"kind": "phase_started",
+				"phase": "agent_analysis",
+				"at": "2026-12-14T07:12:33.328Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "agent_start",
+				"at": "2026-12-14T07:12:33.336Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "reserved",
+				"at": "2026-12-14T07:12:33.344Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "settled",
+				"at": "2026-12-14T07:12:33.348Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "tool_execution_start",
+				"at": "2026-12-14T07:12:33.350Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "tool_execution_end",
+				"at": "2026-12-14T07:12:33.376Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "reserved",
+				"at": "2026-12-14T07:12:33.381Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "settled",
+				"at": "2026-12-14T07:12:33.383Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "agent_end",
+				"at": "2026-12-14T07:12:33.384Z"
+			},
+			{
+				"kind": "computed",
+				"phase": "agent_analysis",
+				"at": "2026-12-14T07:12:33.391Z"
+			},
+			{
+				"kind": "committed",
+				"phase": "agent_analysis",
+				"at": "2026-12-14T07:12:33.393Z",
+				"next": "assess_impact"
+			},
+			{
+				"kind": "phase_started",
+				"phase": "assess_impact",
+				"at": "2026-12-14T07:12:33.393Z"
+			},
+			{
+				"kind": "computed",
+				"phase": "assess_impact",
+				"at": "2026-12-14T07:12:33.394Z"
+			},
+			{
+				"kind": "committed",
+				"phase": "assess_impact",
+				"at": "2026-12-14T07:12:33.395Z",
+				"next": "finalize"
+			},
+			{
+				"kind": "phase_started",
+				"phase": "finalize",
+				"at": "2026-12-14T07:12:33.395Z"
+			},
+			{
+				"kind": "computed",
+				"phase": "finalize",
+				"at": "2026-12-14T07:12:33.401Z"
+			},
+			{
+				"kind": "report_drafted",
+				"phase": "finalize",
+				"at": "2026-12-14T07:12:33.401Z"
+			},
+			{
+				"kind": "committed",
+				"phase": "finalize",
+				"at": "2026-12-14T07:12:33.404Z",
+				"impact": "uncertain"
+			}
+		],
+		"elapsedMs": 245.27670000000035
+	}
+]

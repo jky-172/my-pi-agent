@@ -1,68 +1,41 @@
 // Anonymous public requests only. A failed page invalidates the whole selection.
 import { mkdir, writeFile } from "node:fs/promises";
-import { arr, bool, compile, int, nullable, obj, str } from "@earendil-works/pi-schema";
+import { githubReleases } from "../src/connectors/github-releases.ts";
 import { cutoff, experiment, type Release, repository, sampleSize } from "../src/releases.ts";
 
-const pageSchema = compile(
-	arr(
-		obj(
-			{
-				id: int({ minimum: 1 }),
-				tag_name: str({ minLength: 1 }),
-				html_url: str(),
-				draft: bool(),
-				prerelease: bool(),
-				published_at: nullable(str()),
-				body: nullable(str()),
-			},
-			{ open: true },
-		),
-	),
-);
-
 export async function collect(request: typeof fetch) {
-	const selected = new Map<number, Release>();
 	const collectedAt = new Date().toISOString();
-	let pages = 0;
-	for (;;) {
-		const page = pages + 1;
-		const response = await request(`https://api.github.com/repos/${repository}/releases?per_page=100&page=${page}`, {
-			headers: {
-				Accept: "application/vnd.github+json",
-				"X-GitHub-Api-Version": "2026-03-10",
-				"User-Agent": "personal-agent-release-study",
-			},
-			signal: AbortSignal.timeout(30000),
-			redirect: "error",
-		}).catch(() => {
-			throw new Error(`Network failure on page ${page}`);
-		});
-		if (!response.ok) throw new Error(`HTTP ${response.status} on page ${page}`);
-		const parsed = pageSchema.validate(await response.json().catch(() => null));
-		if (!parsed.ok) throw new Error(`Invalid GitHub response on page ${page}`);
-		for (const item of parsed.value) {
-			if (item.draft || item.prerelease || item.published_at === null) continue;
-			const date = Date.parse(item.published_at);
-			if (!Number.isFinite(date)) throw new Error(`Invalid timestamp on page ${page}`);
-			if (date >= Date.parse(cutoff)) continue;
-			selected.set(item.id, {
-				repository,
-				releaseId: item.id,
-				tagName: item.tag_name,
-				publishedAt: item.published_at,
-				releaseUrl: item.html_url,
-				rawBody: item.body,
-				collectedAt,
-			});
-		}
-		pages++;
-		// Follow the pagination relation without accepting a different origin from the header.
-		if (!response.headers.get("link")?.includes('rel="next"')) break;
+	const result = await githubReleases(repository, { request, maxPages: 60, timeoutMs: 30000, authorize: () => true });
+	if (result.reason) {
+		const page = result.pagesFetched + 1;
+		if (result.statusCode) throw new Error(`HTTP ${result.statusCode} on page ${page}`);
+		if (result.reason === "invalid_response") throw new Error(`Invalid GitHub response on page ${page}`);
+		if (result.reason === "page_limit") throw new Error("GitHub page limit reached");
+		throw new Error(`Network failure on page ${page}`);
 	}
-	const releases = [...selected.values()]
+	const selected: Release[] = [];
+	for (const item of result.items) {
+		if (
+			item.draft ||
+			item.prerelease ||
+			item.published_at === null ||
+			Date.parse(item.published_at) >= Date.parse(cutoff)
+		)
+			continue;
+		selected.push({
+			repository,
+			releaseId: item.id,
+			tagName: item.tag_name,
+			publishedAt: item.published_at,
+			releaseUrl: item.html_url,
+			rawBody: item.body,
+			collectedAt,
+		});
+	}
+	const releases = selected
 		.sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt) || b.releaseId - a.releaseId)
 		.slice(0, sampleSize);
-	return { cutoff, collectedAt, pages, releases };
+	return { cutoff, collectedAt, pages: result.pagesFetched, releases };
 }
 
 if (import.meta.main) {

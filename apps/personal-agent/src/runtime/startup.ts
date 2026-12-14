@@ -1,15 +1,16 @@
 // The only writable Durable entry point, including the recovery experiments.
 import { writeSync } from "node:fs";
 import { join } from "node:path";
-import { inspect } from "node:util";
 import { BACKGROUND_CONTEXT as context, withAbortSignal } from "@earendil-works/chord/context";
 import { createModels } from "@earendil-works/pi-ai/models";
 import { defineExtension, Harness, type Storage, type TaskId } from "@earendil-works/pi-durable";
 import { openNodeSqliteStorage } from "@earendil-works/pi-durable/storage/sqlite/node";
 import { analysisRequests } from "../analysis/requests.ts";
-import { type AnalysisTrace, createDependencyAnalysisTask } from "../analysis/task.ts";
+import { demoAccess } from "../analysis/snapshots.ts";
+import { type AnalysisTrace, createDependencyAnalysisTask, type ToolPolicy } from "../analysis/task.ts";
 import { createReminder, type Event, type Step } from "../reminder.ts";
 import { acquireGuard, InstanceBusyError } from "./instance-guard.ts";
+import { openAnalysisTelemetry } from "./telemetry.ts";
 
 export type Lifecycle =
 	| "guard_acquiring"
@@ -22,12 +23,14 @@ export type Lifecycle =
 	| "guard_released";
 
 type Options = {
+	tools?: ToolPolicy;
 	signal?: AbortSignal;
 	onStep?: (step: Step) => void;
 	onTrace?: (event: AnalysisTrace) => void;
 	observe?: (event: Lifecycle, elapsedMs?: number) => void;
 };
 export type Agent = ReturnType<typeof analysisRequests> & {
+	authorize: NonNullable<ToolPolicy["authorize"]>;
 	directory: string;
 	harness: Harness;
 	enqueue(input: Event): Promise<TaskId>;
@@ -63,10 +66,19 @@ export async function withAgent<T>(
 
 	let storage: Storage | undefined;
 	let harness: Harness | undefined;
+	let observation: Awaited<ReturnType<typeof openAnalysisTelemetry>>;
 	try {
 		observe?.("guard_acquired", performance.now() - start);
 		const reminder = createReminder(options.onStep ?? (() => {}));
-		const analysis = createDependencyAnalysisTask(guard.directory, options.onTrace);
+		observation = await openAnalysisTelemetry(guard.directory);
+		const analysis = createDependencyAnalysisTask(
+			guard.directory,
+			(event) => {
+				observation?.record(event);
+				options.onTrace?.(event);
+			},
+			options.tools,
+		);
 		reminder.registry.install(defineExtension({ name: "dependency-analysis", tasks: [analysis] }));
 		storage = await openNodeSqliteStorage(join(guard.directory, "session.sqlite"));
 		observe?.("storage_opened");
@@ -79,24 +91,27 @@ export async function withAgent<T>(
 		observe?.("harness_ready");
 		signal?.throwIfAborted();
 		return await use({
+			authorize: options.tools?.authorize ?? demoAccess,
 			directory: guard.directory,
 			harness,
 			enqueue: (input) => reminder.enqueue(opened, input),
-			...analysisRequests(opened, analysis),
+			...analysisRequests(opened, analysis, guard.directory, options.tools, observation),
 		});
 	} finally {
 		try {
 			// Once open succeeds the Harness owns Storage, including the final writes at close.
+			observation?.closing();
 			await (harness ?? storage)?.close(context);
-		} catch (error) {
+		} catch {
 			// No safe handoff. Keep the guard reachable until the OS tears down this process.
 			try {
-				writeSync(2, `Personal Agent shutdown failed: ${inspect(error)}\n`);
+				writeSync(2, "Personal Agent shutdown failed\n");
 			} finally {
 				process.exit(1);
 			}
 		}
 		try {
+			await observation?.close();
 			if (harness) observe?.("harness_closed");
 			else if (storage) observe?.("storage_closed");
 		} finally {
