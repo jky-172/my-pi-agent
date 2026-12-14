@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import { BACKGROUND_CONTEXT as context } from "@earendil-works/chord/context";
 import { event } from "../src/reminder.ts";
-import { withAgent } from "../src/runtime/startup.ts";
+import { requireManualSession, withAgent } from "../src/runtime/startup.ts";
 
 const [, , directory, scenario] = process.argv;
 assert(directory && (scenario === "normal" || scenario === "before-commit" || scenario === "after-commit"));
@@ -10,6 +10,7 @@ assert(directory && (scenario === "normal" || scenario === "before-commit" || sc
 await withAgent(
 	directory,
 	async ({ harness, enqueue }) => {
+		await requireManualSession(harness);
 		const id = await enqueue(event);
 		harness.resume();
 		const task = await harness.waitForTask(id, context);

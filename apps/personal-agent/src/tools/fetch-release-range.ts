@@ -2,7 +2,7 @@
 import { arr, compile, int, lit, obj, oneOf, opt, type Static, str, union } from "@earendil-works/pi-schema";
 import semver from "semver";
 import { load, save } from "../analysis/store.ts";
-import { githubReleases } from "../connectors/github-releases.ts";
+import { type GithubRelease, githubReleases } from "../connectors/github-releases.ts";
 import { releaseValidator } from "../dataset.ts";
 import {
 	AnalysisError,
@@ -14,6 +14,7 @@ import {
 	stable,
 	stableVersion,
 	type ToolContext,
+	type Upstream,
 	upstreams,
 } from "./protocol.ts";
 import type { Dependency } from "./read-dependency.ts";
@@ -21,7 +22,7 @@ import type { Dependency } from "./read-dependency.ts";
 export { type Upstream, upstreams } from "./protocol.ts";
 
 export type ReleaseSource =
-	| { kind: "offline"; refs: string[] }
+	| { kind: "offline"; refs: string[]; origin?: "github" }
 	| { kind: "github"; request: typeof fetch; maxPages: number };
 
 export const releaseParams = obj({ packageName: packageNameSchema, targetVersion: stableVersion });
@@ -67,6 +68,53 @@ export type ReleaseRange = Static<typeof success>;
 type Snapshot = ReturnType<typeof readRelease>;
 type Coverage = Static<typeof coverageSchema>;
 
+// Discovery and analysis must agree about which tags address the configured package.
+export function classifyTag(tagName: string, { packageName, tag }: Upstream) {
+	const prefix = `${packageName}@`;
+	if (tag === "package" && !tagName.startsWith(prefix) && tagName.includes("@"))
+		return { kind: "otherPackage" } as const;
+	const version =
+		tag === "package" ? (tagName.startsWith(prefix) ? tagName.slice(prefix.length) : "") : tagName.replace(/^v/, "");
+	if (semver.valid(version) && semver.prerelease(version)) return { kind: "prerelease" } as const;
+	if (!stable.check(version)) return { kind: "invalidTag" } as const;
+	return { kind: "stable", version } as const;
+}
+
+export function releaseSnapshot(
+	item: GithubRelease,
+	{ packageName, repository }: Upstream,
+	collectedAt: string,
+): Snapshot {
+	if (!item.published_at) throw new AnalysisError("snapshot_invalid", "Missing publication date");
+	return {
+		sourceType: repository.startsWith("synthetic/") ? "synthetic" : "real",
+		packageName,
+		release: {
+			repository,
+			releaseId: item.id,
+			tagName: item.tag_name,
+			releaseUrl: item.html_url,
+			collectedAt,
+			publishedAt: item.published_at,
+			rawBody: item.body,
+		},
+	};
+}
+
+export function verifyReleaseOrigin({ sourceType, release }: Snapshot) {
+	const { repository, tagName, releaseUrl, collectedAt, publishedAt } = release;
+	const host = sourceType === "synthetic" ? "https://example.invalid" : "https://github.com";
+	const base = `${host}/${repository}/releases/tag/`;
+	if (
+		(releaseUrl !== base + tagName &&
+			releaseUrl !== base + encodeURIComponent(tagName) &&
+			releaseUrl !== base + tagName.replaceAll("/", "%2F")) ||
+		!Number.isFinite(Date.parse(collectedAt)) ||
+		!Number.isFinite(Date.parse(publishedAt))
+	)
+		throw new AnalysisError("snapshot_invalid", "Invalid release provenance");
+}
+
 export function readRelease(directory: string, ref: string) {
 	const text = load(directory, ref);
 	try {
@@ -97,23 +145,25 @@ export async function fetchReleaseRange(
 	const accessFailure = () => checkAccess(ctx, packageName, "fetch_release_range", upstream);
 	const denied = accessFailure();
 	if (denied) return denied;
+	// Scheduled GitHub tasks retain their original scope even when replaying frozen files.
+	const origin = source.kind === "offline" ? (source.origin ?? source.kind) : source.kind;
 	if (
 		dependency.projectSnapshotRef !== ctx.input.projectSnapshotRef ||
 		dependency.packageName !== packageName ||
 		!upstream ||
-		(ctx.input.source && source.kind !== ctx.input.source) ||
+		(ctx.input.source && origin !== ctx.input.source) ||
 		upstream.packageName !== packageName ||
 		!/^[\w-]+\/[\w.-]+$/.test(upstream.repository) ||
 		/^\.+$/.test(upstream.repository.split("/")[1]) ||
 		upstream.repository.startsWith("synthetic/") !== (dependency.sourceType === "synthetic") ||
-		(source.kind === "github" && dependency.sourceType !== "real")
+		(origin === "github" && dependency.sourceType !== "real")
 	)
 		return { kind: "scope_denied", reason: "upstream_denied" };
 	const { repository } = upstream;
 	const { installedVersion, sourceType } = dependency;
 	const coverage: Coverage = {
 		status: "complete",
-		source: source.kind,
+		source: origin,
 		requests: 0,
 		pagesFetched: 0,
 		records: 0,
@@ -134,9 +184,9 @@ export async function fetchReleaseRange(
 		return { ...failure, coverage };
 	}
 
-	function select(snapshot: Snapshot, tag: "version" | "package", ref?: string) {
+	function select(snapshot: Snapshot, registration: Upstream, ref?: string) {
 		const { release } = snapshot;
-		const { releaseId, tagName, releaseUrl, collectedAt, publishedAt } = release;
+		const { releaseId, tagName, releaseUrl, collectedAt } = release;
 		if (
 			snapshot.packageName !== packageName ||
 			snapshot.sourceType !== sourceType ||
@@ -145,40 +195,18 @@ export async function fetchReleaseRange(
 		)
 			throw new AnalysisError("snapshot_invalid", "Invalid release provenance");
 		seen.add(releaseId);
-		const prefix = `${packageName}@`;
-		if (tag === "package" && !tagName.startsWith(prefix) && tagName.includes("@")) {
-			coverage.skipped.otherPackage++;
+		const parsed = classifyTag(tagName, registration);
+		if (parsed.kind !== "stable") {
+			coverage.skipped[parsed.kind]++;
+			if (parsed.kind === "invalidTag") gaps.add("unrecognized_tag");
 			return;
 		}
-		const version =
-			tag === "package"
-				? tagName.startsWith(prefix)
-					? tagName.slice(prefix.length)
-					: ""
-				: tagName.replace(/^v/, "");
-		if (semver.valid(version) && semver.prerelease(version)) {
-			coverage.skipped.prerelease++;
-			return;
-		}
-		if (!stable.check(version)) {
-			coverage.skipped.invalidTag++;
-			gaps.add("unrecognized_tag");
-			return;
-		}
+		const { version } = parsed;
 		if (!semver.gt(version, installedVersion) || semver.gt(version, targetVersion)) {
 			coverage.skipped.outside++;
 			return;
 		}
-		const host = sourceType === "synthetic" ? "https://example.invalid" : "https://github.com";
-		const base = `${host}/${repository}/releases/tag/`;
-		if (
-			(releaseUrl !== base + tagName &&
-				releaseUrl !== base + encodeURIComponent(tagName) &&
-				releaseUrl !== base + tagName.replaceAll("/", "%2F")) ||
-			!Number.isFinite(Date.parse(collectedAt)) ||
-			!Number.isFinite(Date.parse(publishedAt))
-		)
-			throw new AnalysisError("snapshot_invalid", "Invalid release provenance");
+		verifyReleaseOrigin(snapshot);
 		if (!release.rawBody?.trim()) gaps.add("empty_release_body");
 		const snapshotRef = ref ?? save(ctx.directory, JSON.stringify(snapshot));
 		releases.push({ version, releaseId, tagName, releaseUrl, snapshotRef, repository, collectedAt });
@@ -213,22 +241,7 @@ export async function fetchReleaseRange(
 					coverage.skipped.prerelease++;
 					continue;
 				}
-				select(
-					{
-						sourceType,
-						packageName,
-						release: {
-							repository,
-							releaseId: item.id,
-							tagName: item.tag_name,
-							releaseUrl: item.html_url,
-							collectedAt,
-							publishedAt: item.published_at,
-							rawBody: item.body,
-						},
-					},
-					upstream.tag,
-				);
+				select(releaseSnapshot(item, upstream, collectedAt), upstream);
 			}
 		} else {
 			coverage.records = source.refs.length;
@@ -237,7 +250,7 @@ export async function fetchReleaseRange(
 			for (const ref of source.refs) {
 				const failure = stopped();
 				if (failure) return failure;
-				select(readRelease(ctx.directory, ref), upstream.tag, ref);
+				select(readRelease(ctx.directory, ref), upstream, ref);
 			}
 		}
 	} catch (error) {

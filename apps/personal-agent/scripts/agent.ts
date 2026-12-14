@@ -16,11 +16,12 @@ import {
 	demoRequest,
 	freezeInput,
 	sameInput,
+	subscriptionAnalysisId,
 	verifySnapshots,
 } from "../src/analysis/snapshots.ts";
 import type { AnalysisTrace } from "../src/analysis/task.ts";
 import { InstanceBusyError } from "../src/runtime/instance-guard.ts";
-import { withAgent } from "../src/runtime/startup.ts";
+import { requireManualSession, withAgent } from "../src/runtime/startup.ts";
 import { exportTrace, inspectSessions } from "./trace.ts";
 
 const [, , root, command, analysisId, projectId, question, start, experiment] = process.argv;
@@ -43,6 +44,7 @@ async function main() {
 			"invalid_input",
 			"agent <目录> <faux|siliconflow|trace|trace-task|recent|export|report|resume-faux|resume-siliconflow> [ID] [项目 问题 [prepared|discover] [--experiment]]",
 		);
+	if (subscriptionAnalysisId.test(analysisId)) throw new AnalysisError("scope_denied", "unauthorized_task");
 	let request: ReturnType<typeof demoRequest> | undefined;
 	let selected: AnalysisInput | undefined;
 	let config: ModelSettings | undefined;
@@ -61,6 +63,7 @@ async function main() {
 	return withAgent(
 		join(root, `analysis-${analysisId}`),
 		async (host) => {
+			if (!inspect) await requireManualSession(host.harness);
 			const saved = await host.lookupAnalysis("demo", analysisId);
 			if (saved && !demoAccess(saved.input)) throw new AnalysisError("scope_denied", "unauthorized_task");
 			if (request && config) {
@@ -141,7 +144,9 @@ async function main() {
 			};
 		},
 		{
-			onTrace: (e) => events.push(e),
+			onTrace(e) {
+				if (e.ownerId === "demo" && e.analysisId === analysisId) events.push(e);
+			},
 			tools: {
 				resolveModel(config, input) {
 					if (

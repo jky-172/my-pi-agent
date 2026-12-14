@@ -1,0 +1,1546 @@
+{
+	"startedAt": "2026-12-14T12:17:53.041Z",
+	"endedAt": "2026-12-14T12:17:59.772Z",
+	"baseline": {
+		"node": "v24.23.0",
+		"commit": "2d278b489f6ea51a8c1ec94d4c46871b18ba3345",
+		"durable": "1.8.0",
+		"entry": "<repo>\\packages\\durable\\src\\index.ts",
+		"tree": "b20f3f2b9571f2aeadb931a5757940ab31f26b45"
+	},
+	"request": "帮我持续关注这个项目的 example-sdk，以后只有新版移除了我正在使用的 API 时才提醒我，并告诉我需要修改哪一行代码。",
+	"summary": {
+		"persistence": {
+			"matched": 3,
+			"total": 3
+		},
+		"isolation": {
+			"matched": 3,
+			"total": 3
+		},
+		"frozenRules": {
+			"matched": 2,
+			"total": 2
+		},
+		"withoutClient": 1,
+		"redelivery": {
+			"inputs": 10,
+			"unique": 1,
+			"tasks": 1,
+			"reports": 1,
+			"notifications": 1,
+			"tools": 3,
+			"fauxRequests": 2,
+			"remaining": 2
+		},
+		"events": 18,
+		"failed": 2,
+		"reports": 16,
+		"expectedNotifications": 8,
+		"notifications": 8,
+		"duplicates": 0,
+		"missing": 0,
+		"unexpected": 0,
+		"review": {
+			"matched": 5,
+			"total": 5
+		},
+		"recovery": {
+			"offline": 2,
+			"admitted": 2
+		},
+		"revocation": {
+			"points": 6,
+			"unauthorized": 0
+		},
+		"latencyMs": {
+			"samples": 1,
+			"scheduledToAdmission": 46,
+			"admissionToPublished": 74
+		},
+		"byProvider": [
+			{
+				"provider": "rules",
+				"events": 14,
+				"attempts": 0,
+				"notifications": 7
+			},
+			{
+				"provider": "faux",
+				"events": 4,
+				"attempts": 9,
+				"notifications": 1
+			}
+		]
+	},
+	"A": {
+		"initial": [
+			{
+				"ownerId": "demo",
+				"projectId": "project-b",
+				"packageName": "example-sdk",
+				"source": "offline",
+				"projectSnapshotRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+				"repository": "synthetic/example-sdk",
+				"installedVersion": "1.0.0",
+				"intervalMs": 100,
+				"status": "active",
+				"ruleVersion": 2,
+				"rule": {
+					"minimumImpact": "high",
+					"changeTypes": [
+						"breaking"
+					]
+				},
+				"subscriptionId": "a287d904-37b7-43c9-91e8-f64955ca577e",
+				"revision": 2,
+				"createdAt": 1767225600000,
+				"updatedAt": 1767225600000,
+				"confirmedAt": 1767225600000,
+				"confirmationSource": "explicit_user",
+				"ruleOperationId": "01285425-78e4-4086-8073-861c003f4470",
+				"startAt": 1767225600000,
+				"skipped": [],
+				"schedule": {
+					"nextCheckAt": 1767225600000,
+					"attempts": 0,
+					"failures": 0
+				}
+			},
+			{
+				"ownerId": "demo",
+				"projectId": "project-a",
+				"packageName": "example-sdk",
+				"source": "offline",
+				"projectSnapshotRef": "de5b8f1fd1a90048aec9bcdf66b148d7aaa2cca7dc426a2fdc0a776cbceb1006",
+				"repository": "synthetic/example-sdk",
+				"installedVersion": "1.0.0",
+				"intervalMs": 100,
+				"status": "active",
+				"ruleVersion": 1,
+				"rule": {
+					"minimumImpact": "high",
+					"changeTypes": [
+						"removal"
+					]
+				},
+				"subscriptionId": "e1c3dad3-14d6-4b23-9400-9c5cdda98b69",
+				"revision": 1,
+				"createdAt": 1767225600000,
+				"updatedAt": 1767225600000,
+				"confirmedAt": 1767225600000,
+				"confirmationSource": "explicit_user",
+				"ruleOperationId": "bbe1c03f-a7f0-4126-b861-7c72d6d4cfcc",
+				"startAt": 1767225600000,
+				"skipped": [],
+				"schedule": {
+					"nextCheckAt": 1767225600000,
+					"attempts": 0,
+					"failures": 0
+				}
+			},
+			{
+				"ownerId": "second",
+				"projectId": "project-b",
+				"packageName": "example-sdk",
+				"source": "offline",
+				"projectSnapshotRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+				"repository": "synthetic/example-sdk",
+				"installedVersion": "1.0.0",
+				"intervalMs": 100,
+				"status": "active",
+				"ruleVersion": 1,
+				"rule": {
+					"minimumImpact": "high",
+					"changeTypes": [
+						"removal"
+					]
+				},
+				"subscriptionId": "39a20095-57fd-4561-81b7-23144c1bead7",
+				"revision": 1,
+				"createdAt": 1767225600000,
+				"updatedAt": 1767225600000,
+				"confirmedAt": 1767225600000,
+				"confirmationSource": "explicit_user",
+				"ruleOperationId": "7e0a6666-a96a-463c-af5d-759708a7a880",
+				"startAt": 1767225600000,
+				"skipped": [],
+				"schedule": {
+					"nextCheckAt": 1767225600000,
+					"attempts": 0,
+					"failures": 0
+				}
+			}
+		],
+		"restored": [
+			{
+				"ownerId": "demo",
+				"projectId": "project-b",
+				"packageName": "example-sdk",
+				"source": "offline",
+				"projectSnapshotRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+				"repository": "synthetic/example-sdk",
+				"installedVersion": "1.0.0",
+				"intervalMs": 100,
+				"status": "active",
+				"ruleVersion": 2,
+				"rule": {
+					"minimumImpact": "high",
+					"changeTypes": [
+						"breaking"
+					]
+				},
+				"subscriptionId": "a287d904-37b7-43c9-91e8-f64955ca577e",
+				"revision": 2,
+				"createdAt": 1767225600000,
+				"updatedAt": 1767225600000,
+				"confirmedAt": 1767225600000,
+				"confirmationSource": "explicit_user",
+				"ruleOperationId": "01285425-78e4-4086-8073-861c003f4470",
+				"startAt": 1767225600000,
+				"skipped": [],
+				"schedule": {
+					"nextCheckAt": 1767225600000,
+					"attempts": 0,
+					"failures": 0
+				}
+			},
+			{
+				"ownerId": "demo",
+				"projectId": "project-a",
+				"packageName": "example-sdk",
+				"source": "offline",
+				"projectSnapshotRef": "de5b8f1fd1a90048aec9bcdf66b148d7aaa2cca7dc426a2fdc0a776cbceb1006",
+				"repository": "synthetic/example-sdk",
+				"installedVersion": "1.0.0",
+				"intervalMs": 100,
+				"status": "active",
+				"ruleVersion": 1,
+				"rule": {
+					"minimumImpact": "high",
+					"changeTypes": [
+						"removal"
+					]
+				},
+				"subscriptionId": "e1c3dad3-14d6-4b23-9400-9c5cdda98b69",
+				"revision": 1,
+				"createdAt": 1767225600000,
+				"updatedAt": 1767225600000,
+				"confirmedAt": 1767225600000,
+				"confirmationSource": "explicit_user",
+				"ruleOperationId": "bbe1c03f-a7f0-4126-b861-7c72d6d4cfcc",
+				"startAt": 1767225600000,
+				"skipped": [],
+				"schedule": {
+					"nextCheckAt": 1767225600000,
+					"attempts": 0,
+					"failures": 0
+				}
+			},
+			{
+				"ownerId": "second",
+				"projectId": "project-b",
+				"packageName": "example-sdk",
+				"source": "offline",
+				"projectSnapshotRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+				"repository": "synthetic/example-sdk",
+				"installedVersion": "1.0.0",
+				"intervalMs": 100,
+				"status": "active",
+				"ruleVersion": 1,
+				"rule": {
+					"minimumImpact": "high",
+					"changeTypes": [
+						"removal"
+					]
+				},
+				"subscriptionId": "39a20095-57fd-4561-81b7-23144c1bead7",
+				"revision": 1,
+				"createdAt": 1767225600000,
+				"updatedAt": 1767225600000,
+				"confirmedAt": 1767225600000,
+				"confirmationSource": "explicit_user",
+				"ruleOperationId": "7e0a6666-a96a-463c-af5d-759708a7a880",
+				"startAt": 1767225600000,
+				"skipped": [],
+				"schedule": {
+					"nextCheckAt": 1767225600000,
+					"attempts": 0,
+					"failures": 0
+				}
+			}
+		],
+		"isolation": {
+			"otherProject": true,
+			"otherOwner": true,
+			"foreignReadDenied": true
+		}
+	},
+	"B": {
+		"rows": [
+			{
+				"releaseId": 200,
+				"analysisId": "event_7abd77bd-0425-4732-90c7-5c9cdb5725f1_200",
+				"taskId": 11,
+				"subscriptionId": "7abd77bd-0425-4732-90c7-5c9cdb5725f1",
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2",
+				"extractorVersion": "rules-2",
+				"provider": "rules",
+				"promptVersion": null,
+				"status": "completed",
+				"impact": "affected",
+				"reason": "exact_match",
+				"decision": {
+					"kind": "notify",
+					"reason": "rule_matched",
+					"notificationId": "notification-11"
+				},
+				"reportId": "report-11",
+				"tools": 3,
+				"modelAttempts": 0,
+				"remaining": 0,
+				"expected": "notify",
+				"notifications": 1,
+				"pending": 0,
+				"reports": 1
+			}
+		],
+		"message": "project-b 的依赖 example-sdk 2.0.0 存在高影响变更。\nexample-sdk/legacy 不再导出 parse。\n请核对 src/index.ts:1 的导入。\nimport { parse as parseLegacy } from \"example-sdk/legacy\"\n命中已确认的规则 V1，最低影响等级为高，变更类型为API 移除。\nRemoved `parse` from `example-sdk/legacy`.\nhttps://example.invalid/synthetic/example-sdk/releases/tag/v2.0.0",
+		"scan": {
+			"subscriptionId": "7abd77bd-0425-4732-90c7-5c9cdb5725f1",
+			"kind": "checked",
+			"scheduledAt": 1797250673531,
+			"startedAt": 1797250673539,
+			"endedAt": 1797250673578,
+			"before": null,
+			"after": {
+				"publishedAt": 1797250673533,
+				"releaseId": 200
+			},
+			"fetched": 1,
+			"pages": 1,
+			"duplicates": 0,
+			"created": [
+				{
+					"releaseId": 200,
+					"analysisId": "event_7abd77bd-0425-4732-90c7-5c9cdb5725f1_200",
+					"taskId": 11
+				}
+			],
+			"ruleVersion": 1,
+			"skillVersion": "static-imports-2"
+		},
+		"admittedAt": 1797250673577,
+		"completedAt": 1797250673651,
+		"scheduleMs": 46,
+		"executionMs": 74
+	},
+	"C": {
+		"rows": [
+			{
+				"releaseId": 200,
+				"analysisId": "event_0039afd3-075c-4d82-aca7-e5a8c7ec65c4_200",
+				"taskId": 12,
+				"subscriptionId": "0039afd3-075c-4d82-aca7-e5a8c7ec65c4",
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2",
+				"extractorVersion": "rules-2",
+				"provider": "rules",
+				"promptVersion": null,
+				"status": "completed",
+				"impact": "affected",
+				"reason": "exact_match",
+				"decision": {
+					"kind": "notify",
+					"reason": "rule_matched",
+					"notificationId": "notification-12"
+				},
+				"reportId": "report-12",
+				"tools": 3,
+				"modelAttempts": 0,
+				"remaining": 0,
+				"expected": "notify",
+				"notifications": 1,
+				"pending": 0,
+				"reports": 1
+			},
+			{
+				"releaseId": 200,
+				"analysisId": "event_64d47a9a-8694-4aa6-a06f-022776ad7c1f_200",
+				"taskId": 16,
+				"subscriptionId": "64d47a9a-8694-4aa6-a06f-022776ad7c1f",
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2",
+				"extractorVersion": "rules-2",
+				"provider": "rules",
+				"promptVersion": null,
+				"status": "completed",
+				"impact": "affected",
+				"reason": "exact_match",
+				"decision": {
+					"kind": "skip",
+					"reason": "rule_not_matched"
+				},
+				"reportId": "report-16",
+				"tools": 3,
+				"modelAttempts": 0,
+				"remaining": 0,
+				"expected": "skip",
+				"notifications": 0,
+				"pending": 0,
+				"reports": 1
+			}
+		],
+		"scans": [
+			{
+				"subscriptionId": "0039afd3-075c-4d82-aca7-e5a8c7ec65c4",
+				"kind": "checked",
+				"scheduledAt": 1767225600000,
+				"startedAt": 1767225600000,
+				"endedAt": 1767225600000,
+				"before": null,
+				"after": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"fetched": 1,
+				"pages": 1,
+				"duplicates": 0,
+				"created": [
+					{
+						"releaseId": 200,
+						"analysisId": "event_0039afd3-075c-4d82-aca7-e5a8c7ec65c4_200",
+						"taskId": 12
+					}
+				],
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2"
+			},
+			{
+				"subscriptionId": "64d47a9a-8694-4aa6-a06f-022776ad7c1f",
+				"kind": "checked",
+				"scheduledAt": 1767225600000,
+				"startedAt": 1767225600000,
+				"endedAt": 1767225600000,
+				"before": null,
+				"after": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"fetched": 1,
+				"pages": 1,
+				"duplicates": 0,
+				"created": [
+					{
+						"releaseId": 200,
+						"analysisId": "event_64d47a9a-8694-4aa6-a06f-022776ad7c1f_200",
+						"taskId": 16
+					}
+				],
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2"
+			}
+		],
+		"rules": [
+			{
+				"minimumImpact": "high",
+				"changeTypes": [
+					"removal"
+				]
+			},
+			{
+				"minimumImpact": "high",
+				"changeTypes": [
+					"breaking"
+				]
+			}
+		]
+	},
+	"D": {
+		"rows": [
+			{
+				"releaseId": 200,
+				"analysisId": "event_cb530d7a-5135-4b14-bc1f-997dbb7a8548_200",
+				"taskId": 11,
+				"subscriptionId": "cb530d7a-5135-4b14-bc1f-997dbb7a8548",
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2",
+				"extractorVersion": "rules-2",
+				"provider": "faux",
+				"promptVersion": "upgrade-4",
+				"status": "completed",
+				"impact": "affected",
+				"reason": "exact_match",
+				"decision": {
+					"kind": "notify",
+					"reason": "rule_matched",
+					"notificationId": "notification-11"
+				},
+				"reportId": "report-11",
+				"tools": 3,
+				"modelAttempts": 2,
+				"remaining": 2,
+				"coverage": {
+					"reviewed": [
+						"r1"
+					],
+					"missing": [],
+					"unknown": [],
+					"duplicate": [],
+					"complete": true,
+					"omitted": [],
+					"outcome": "candidates"
+				},
+				"expected": "notify",
+				"notifications": 1,
+				"pending": 0,
+				"reports": 1
+			}
+		],
+		"scans": [
+			{
+				"subscriptionId": "cb530d7a-5135-4b14-bc1f-997dbb7a8548",
+				"kind": "checked",
+				"scheduledAt": 1767225600000,
+				"startedAt": 1767225600100,
+				"endedAt": 1767225600100,
+				"before": null,
+				"after": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"fetched": 1,
+				"pages": 1,
+				"duplicates": 0,
+				"created": [
+					{
+						"releaseId": 200,
+						"analysisId": "event_cb530d7a-5135-4b14-bc1f-997dbb7a8548_200",
+						"taskId": 11
+					}
+				],
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2"
+			},
+			{
+				"subscriptionId": "cb530d7a-5135-4b14-bc1f-997dbb7a8548",
+				"kind": "checked",
+				"scheduledAt": 1767225600200,
+				"startedAt": 1767225600200,
+				"endedAt": 1767225600200,
+				"before": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"after": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"fetched": 1,
+				"pages": 1,
+				"duplicates": 1,
+				"created": [],
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2"
+			},
+			{
+				"subscriptionId": "cb530d7a-5135-4b14-bc1f-997dbb7a8548",
+				"kind": "checked",
+				"scheduledAt": 1767225600300,
+				"startedAt": 1767225600300,
+				"endedAt": 1767225600300,
+				"before": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"after": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"fetched": 1,
+				"pages": 1,
+				"duplicates": 1,
+				"created": [],
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2"
+			},
+			{
+				"subscriptionId": "cb530d7a-5135-4b14-bc1f-997dbb7a8548",
+				"kind": "checked",
+				"scheduledAt": 1767225600400,
+				"startedAt": 1767225600400,
+				"endedAt": 1767225600400,
+				"before": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"after": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"fetched": 1,
+				"pages": 1,
+				"duplicates": 1,
+				"created": [],
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2"
+			},
+			{
+				"subscriptionId": "cb530d7a-5135-4b14-bc1f-997dbb7a8548",
+				"kind": "checked",
+				"scheduledAt": 1767225600500,
+				"startedAt": 1767225600500,
+				"endedAt": 1767225600500,
+				"before": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"after": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"fetched": 1,
+				"pages": 1,
+				"duplicates": 1,
+				"created": [],
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2"
+			},
+			{
+				"subscriptionId": "cb530d7a-5135-4b14-bc1f-997dbb7a8548",
+				"kind": "checked",
+				"scheduledAt": 1767225600600,
+				"startedAt": 1767225600600,
+				"endedAt": 1767225600600,
+				"before": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"after": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"fetched": 1,
+				"pages": 1,
+				"duplicates": 1,
+				"created": [],
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2"
+			},
+			{
+				"subscriptionId": "cb530d7a-5135-4b14-bc1f-997dbb7a8548",
+				"kind": "checked",
+				"scheduledAt": 1767225600700,
+				"startedAt": 1767225600700,
+				"endedAt": 1767225600700,
+				"before": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"after": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"fetched": 1,
+				"pages": 1,
+				"duplicates": 1,
+				"created": [],
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2"
+			},
+			{
+				"subscriptionId": "cb530d7a-5135-4b14-bc1f-997dbb7a8548",
+				"kind": "checked",
+				"scheduledAt": 1767225600800,
+				"startedAt": 1767225600800,
+				"endedAt": 1767225600800,
+				"before": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"after": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"fetched": 1,
+				"pages": 1,
+				"duplicates": 1,
+				"created": [],
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2"
+			},
+			{
+				"subscriptionId": "cb530d7a-5135-4b14-bc1f-997dbb7a8548",
+				"kind": "checked",
+				"scheduledAt": 1767225600900,
+				"startedAt": 1767225600900,
+				"endedAt": 1767225600900,
+				"before": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"after": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"fetched": 1,
+				"pages": 1,
+				"duplicates": 1,
+				"created": [],
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2"
+			},
+			{
+				"subscriptionId": "cb530d7a-5135-4b14-bc1f-997dbb7a8548",
+				"kind": "checked",
+				"scheduledAt": 1767225601000,
+				"startedAt": 1767225601000,
+				"endedAt": 1767225601000,
+				"before": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"after": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"fetched": 1,
+				"pages": 1,
+				"duplicates": 1,
+				"created": [],
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2"
+			}
+		],
+		"inputs": 10,
+		"unique": 1,
+		"tasks": 1,
+		"calls": {
+			"http": 10,
+			"model": 2
+		},
+		"tools": [
+			"read_dependency",
+			"fetch_release_range",
+			"find_symbol_usage"
+		],
+		"allowedTools": [
+			"read_dependency",
+			"fetch_release_range",
+			"find_symbol_usage"
+		],
+		"deadline": 1797250974194
+	},
+	"E": {
+		"rows": [
+			{
+				"releaseId": 200,
+				"analysisId": "event_2416f1e9-687c-46d7-accf-4866c646c83d_200",
+				"taskId": 11,
+				"subscriptionId": "2416f1e9-687c-46d7-accf-4866c646c83d",
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2",
+				"extractorVersion": "rules-2",
+				"provider": "rules",
+				"promptVersion": null,
+				"status": "completed",
+				"impact": "affected",
+				"reason": "exact_match",
+				"decision": {
+					"kind": "notify",
+					"reason": "rule_matched",
+					"notificationId": "notification-11"
+				},
+				"reportId": "report-11",
+				"tools": 3,
+				"modelAttempts": 0,
+				"remaining": 0,
+				"expected": "notify",
+				"notifications": 1,
+				"pending": 0,
+				"reports": 1
+			},
+			{
+				"releaseId": 210,
+				"analysisId": "event_2416f1e9-687c-46d7-accf-4866c646c83d_210",
+				"taskId": 15,
+				"subscriptionId": "2416f1e9-687c-46d7-accf-4866c646c83d",
+				"ruleVersion": 2,
+				"skillVersion": "static-imports-2",
+				"extractorVersion": "rules-2",
+				"provider": "rules",
+				"promptVersion": null,
+				"status": "completed",
+				"impact": "affected",
+				"reason": "exact_match",
+				"decision": {
+					"kind": "notify",
+					"reason": "rule_matched",
+					"notificationId": "notification-15"
+				},
+				"reportId": "report-15",
+				"tools": 3,
+				"modelAttempts": 0,
+				"remaining": 0,
+				"expected": "notify",
+				"notifications": 1,
+				"pending": 0,
+				"reports": 1
+			}
+		],
+		"expected": [
+			{
+				"id": 200,
+				"version": 1,
+				"type": "removal"
+			},
+			{
+				"id": 210,
+				"version": 2,
+				"type": "breaking"
+			}
+		],
+		"actual": [
+			{
+				"id": 200,
+				"version": 1,
+				"type": "removal"
+			},
+			{
+				"id": 210,
+				"version": 2,
+				"type": "breaking"
+			}
+		]
+	},
+	"F": [
+		{
+			"rows": [
+				{
+					"releaseId": 200,
+					"analysisId": "event_0b532b96-c5df-4f26-8248-9ddd556baf0a_200",
+					"taskId": 13,
+					"subscriptionId": "0b532b96-c5df-4f26-8248-9ddd556baf0a",
+					"ruleVersion": 1,
+					"skillVersion": "static-imports-2",
+					"extractorVersion": "rules-2",
+					"provider": "rules",
+					"promptVersion": null,
+					"status": "completed",
+					"impact": "affected",
+					"reason": "exact_match",
+					"decision": {
+						"kind": "notify",
+						"reason": "rule_matched",
+						"notificationId": "notification-13"
+					},
+					"reportId": "report-13",
+					"tools": 3,
+					"modelAttempts": 0,
+					"remaining": 0,
+					"expected": "notify",
+					"notifications": 1,
+					"pending": 0,
+					"reports": 1
+				}
+			],
+			"scans": [
+				{
+					"subscriptionId": "0b532b96-c5df-4f26-8248-9ddd556baf0a",
+					"kind": "checked",
+					"scheduledAt": 1767225602000,
+					"startedAt": 1767225602000,
+					"endedAt": 1767225602000,
+					"before": null,
+					"after": {
+						"publishedAt": 1767225601000,
+						"releaseId": 200
+					},
+					"fetched": 1,
+					"pages": 1,
+					"duplicates": 0,
+					"created": [
+						{
+							"releaseId": 200,
+							"analysisId": "event_0b532b96-c5df-4f26-8248-9ddd556baf0a_200",
+							"taskId": 13
+						}
+					],
+					"ruleVersion": 1,
+					"skillVersion": "static-imports-2"
+				}
+			],
+			"during": 0,
+			"lastResume": {
+				"mode": "catchUp",
+				"at": 1767225602000,
+				"operationId": "d2cb45a1-356d-4f2e-bb48-490eff8c90ae"
+			},
+			"skipped": []
+		},
+		{
+			"rows": [],
+			"scans": [
+				{
+					"subscriptionId": "6cb6784d-8341-4bdd-add4-d6b1923ec599",
+					"kind": "checked",
+					"scheduledAt": 1767225602000,
+					"startedAt": 1767225602000,
+					"endedAt": 1767225602000,
+					"before": null,
+					"after": null,
+					"fetched": 1,
+					"pages": 1,
+					"duplicates": 0,
+					"created": [],
+					"ruleVersion": 1,
+					"skillVersion": "static-imports-2"
+				}
+			],
+			"during": 0,
+			"lastResume": {
+				"mode": "skip",
+				"at": 1767225602000,
+				"operationId": "5bfd1aaf-e5f9-410a-abbb-30ed9509bb28"
+			},
+			"skipped": [
+				{
+					"from": 1767225600000,
+					"to": 1767225602000
+				}
+			]
+		}
+	],
+	"G": {
+		"rows": [
+			{
+				"releaseId": 200,
+				"analysisId": "event_12d08372-65fe-4418-9e16-7c63df11f61a_200",
+				"taskId": 12,
+				"subscriptionId": "12d08372-65fe-4418-9e16-7c63df11f61a",
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2",
+				"extractorVersion": "rules-2",
+				"provider": "rules",
+				"promptVersion": null,
+				"status": "completed",
+				"impact": "not_found",
+				"reason": "no_matching_import",
+				"decision": {
+					"kind": "skip",
+					"reason": "no_matching_import"
+				},
+				"reportId": "report-12",
+				"tools": 3,
+				"modelAttempts": 0,
+				"remaining": 0,
+				"expected": "skip",
+				"notifications": 0,
+				"pending": 0,
+				"reports": 1
+			},
+			{
+				"releaseId": 200,
+				"analysisId": "event_54f44312-6646-4c43-b2e0-3382d74f9ec8_200",
+				"taskId": 16,
+				"subscriptionId": "54f44312-6646-4c43-b2e0-3382d74f9ec8",
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2",
+				"extractorVersion": "rules-2",
+				"provider": "rules",
+				"promptVersion": null,
+				"status": "completed",
+				"impact": "affected",
+				"reason": "exact_match",
+				"decision": {
+					"kind": "notify",
+					"reason": "rule_matched",
+					"notificationId": "notification-16"
+				},
+				"reportId": "report-16",
+				"tools": 3,
+				"modelAttempts": 0,
+				"remaining": 0,
+				"expected": "notify",
+				"notifications": 1,
+				"pending": 0,
+				"reports": 1
+			}
+		],
+		"scans": [
+			{
+				"subscriptionId": "12d08372-65fe-4418-9e16-7c63df11f61a",
+				"kind": "checked",
+				"scheduledAt": 1767225600000,
+				"startedAt": 1767225600000,
+				"endedAt": 1767225600000,
+				"before": null,
+				"after": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"fetched": 1,
+				"pages": 1,
+				"duplicates": 0,
+				"created": [
+					{
+						"releaseId": 200,
+						"analysisId": "event_12d08372-65fe-4418-9e16-7c63df11f61a_200",
+						"taskId": 12
+					}
+				],
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2"
+			},
+			{
+				"subscriptionId": "54f44312-6646-4c43-b2e0-3382d74f9ec8",
+				"kind": "checked",
+				"scheduledAt": 1767225600000,
+				"startedAt": 1767225600000,
+				"endedAt": 1767225600000,
+				"before": null,
+				"after": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"fetched": 1,
+				"pages": 1,
+				"duplicates": 0,
+				"created": [
+					{
+						"releaseId": 200,
+						"analysisId": "event_54f44312-6646-4c43-b2e0-3382d74f9ec8_200",
+						"taskId": 16
+					}
+				],
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2"
+			}
+		],
+		"notice": {
+			"subscriptionId": "54f44312-6646-4c43-b2e0-3382d74f9ec8",
+			"releaseId": 200,
+			"ruleVersion": 1,
+			"rule": {
+				"minimumImpact": "high",
+				"changeTypes": [
+					"removal"
+				]
+			},
+			"ownerId": "demo",
+			"projectId": "project-b",
+			"packageName": "example-sdk",
+			"targetVersion": "2.0.0",
+			"skillVersion": "static-imports-2",
+			"analysisId": "event_54f44312-6646-4c43-b2e0-3382d74f9ec8_200",
+			"taskId": 16,
+			"reportId": "report-16",
+			"createdAt": 1797250675486,
+			"kind": "notify",
+			"reason": "rule_matched",
+			"notificationId": "notification-16",
+			"impactLevel": "high",
+			"changeType": "removal",
+			"location": {
+				"kind": "named",
+				"file": "src/index.ts",
+				"line": 1,
+				"column": 10,
+				"packageName": "example-sdk",
+				"importPath": "example-sdk/legacy",
+				"exportName": "parse",
+				"localName": "parseLegacy",
+				"evidenceRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6/src/index.ts#L1C10"
+			},
+			"evidenceSnippet": "Removed `parse` from `example-sdk/legacy`.",
+			"releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v2.0.0",
+			"read": false
+		},
+		"message": "project-b 的依赖 example-sdk 2.0.0 存在高影响变更。\nexample-sdk/legacy 不再导出 parse。\n请核对 src/index.ts:1 的导入。\nimport { parse as parseLegacy } from \"example-sdk/legacy\"\n命中已确认的规则 V1，最低影响等级为高，变更类型为API 移除。\nRemoved `parse` from `example-sdk/legacy`.\nhttps://example.invalid/synthetic/example-sdk/releases/tag/v2.0.0"
+	},
+	"H": [
+		{
+			"scenario": "symbol",
+			"rows": [
+				{
+					"releaseId": 110,
+					"analysisId": "event_7f257c6a-2ffc-4e70-8fdb-6b2bfe959a88_110",
+					"taskId": 11,
+					"subscriptionId": "7f257c6a-2ffc-4e70-8fdb-6b2bfe959a88",
+					"ruleVersion": 1,
+					"skillVersion": "static-imports-2",
+					"extractorVersion": "rules-2",
+					"provider": "rules",
+					"promptVersion": null,
+					"status": "completed",
+					"impact": "uncertain",
+					"reason": "missing_import_path",
+					"decision": {
+						"kind": "review",
+						"reason": "missing_import_path"
+					},
+					"reportId": "report-11",
+					"tools": 3,
+					"modelAttempts": 0,
+					"remaining": 0,
+					"expected": "review",
+					"notifications": 0,
+					"pending": 1,
+					"reports": 1
+				}
+			],
+			"calls": {
+				"http": 1,
+				"model": 0
+			}
+		},
+		{
+			"scenario": "pr",
+			"rows": [
+				{
+					"releaseId": 120,
+					"analysisId": "event_08469fb7-f26f-41e1-8e4b-61986eb745dc_120",
+					"taskId": 11,
+					"subscriptionId": "08469fb7-f26f-41e1-8e4b-61986eb745dc",
+					"ruleVersion": 1,
+					"skillVersion": "static-imports-2",
+					"extractorVersion": "rules-2",
+					"provider": "rules",
+					"promptVersion": null,
+					"status": "completed",
+					"impact": "uncertain",
+					"reason": "missing_change",
+					"decision": {
+						"kind": "review",
+						"reason": "missing_change"
+					},
+					"reportId": "report-11",
+					"tools": 2,
+					"modelAttempts": 0,
+					"remaining": 0,
+					"expected": "review",
+					"notifications": 0,
+					"pending": 1,
+					"reports": 1
+				}
+			],
+			"calls": {
+				"http": 1,
+				"model": 0
+			}
+		},
+		{
+			"scenario": "barrel",
+			"rows": [
+				{
+					"releaseId": 200,
+					"analysisId": "event_311d5a34-6508-4762-b7cf-2b1ce5c18e16_200",
+					"taskId": 11,
+					"subscriptionId": "311d5a34-6508-4762-b7cf-2b1ce5c18e16",
+					"ruleVersion": 1,
+					"skillVersion": "static-imports-2",
+					"extractorVersion": "rules-2",
+					"provider": "rules",
+					"promptVersion": null,
+					"status": "completed",
+					"impact": "uncertain",
+					"reason": "incomplete_scan",
+					"decision": {
+						"kind": "review",
+						"reason": "incomplete_scan"
+					},
+					"reportId": "report-11",
+					"tools": 3,
+					"modelAttempts": 0,
+					"remaining": 0,
+					"expected": "review",
+					"notifications": 0,
+					"pending": 1,
+					"reports": 1
+				}
+			],
+			"calls": {
+				"http": 1,
+				"model": 0
+			}
+		},
+		{
+			"scenario": "omit",
+			"rows": [
+				{
+					"releaseId": 210,
+					"analysisId": "event_a1a108cd-7a1b-40a9-8e5e-ba5a109c8520_210",
+					"taskId": 11,
+					"subscriptionId": "a1a108cd-7a1b-40a9-8e5e-ba5a109c8520",
+					"ruleVersion": 1,
+					"skillVersion": "static-imports-2",
+					"extractorVersion": "rules-2",
+					"provider": "faux",
+					"promptVersion": "upgrade-4",
+					"status": "completed",
+					"impact": "uncertain",
+					"reason": "missing_release_review",
+					"decision": {
+						"kind": "review",
+						"reason": "missing_release_review"
+					},
+					"reportId": "report-11",
+					"tools": 3,
+					"modelAttempts": 2,
+					"remaining": 2,
+					"coverage": {
+						"reviewed": [
+							"r1"
+						],
+						"missing": [
+							"r2"
+						],
+						"unknown": [],
+						"duplicate": [],
+						"complete": false,
+						"omitted": [
+							"r2"
+						],
+						"outcome": "uncovered"
+					},
+					"expected": "review",
+					"notifications": 0,
+					"pending": 1,
+					"reports": 1
+				}
+			],
+			"calls": {
+				"http": 1,
+				"model": 2
+			}
+		},
+		{
+			"scenario": "truncate",
+			"rows": [
+				{
+					"releaseId": 200,
+					"analysisId": "event_27b15de4-4994-42d4-b936-452c6dbb053c_200",
+					"taskId": 11,
+					"subscriptionId": "27b15de4-4994-42d4-b936-452c6dbb053c",
+					"ruleVersion": 1,
+					"skillVersion": "static-imports-2",
+					"extractorVersion": "rules-2",
+					"provider": "faux",
+					"promptVersion": "upgrade-4",
+					"status": "failed",
+					"reason": "output_truncated",
+					"tools": 2,
+					"modelAttempts": 1,
+					"remaining": 3,
+					"expected": "failed",
+					"notifications": 0,
+					"pending": 0,
+					"reports": 0
+				}
+			],
+			"calls": {
+				"http": 1,
+				"model": 1
+			}
+		},
+		{
+			"scenario": "exhaust",
+			"rows": [
+				{
+					"releaseId": 200,
+					"analysisId": "event_2538760f-9f6b-41ee-a0c7-3008dfa894a2_200",
+					"taskId": 11,
+					"subscriptionId": "2538760f-9f6b-41ee-a0c7-3008dfa894a2",
+					"ruleVersion": 1,
+					"skillVersion": "static-imports-2",
+					"extractorVersion": "rules-2",
+					"provider": "faux",
+					"promptVersion": "upgrade-4",
+					"status": "failed",
+					"reason": "model_budget_exhausted",
+					"tools": 3,
+					"modelAttempts": 4,
+					"remaining": 0,
+					"expected": "failed",
+					"notifications": 0,
+					"pending": 0,
+					"reports": 0
+				}
+			],
+			"calls": {
+				"http": 1,
+				"model": 4
+			}
+		}
+	],
+	"I": [
+		{
+			"point": "before_scan",
+			"baseline": {
+				"http": 0,
+				"model": 0,
+				"files": 2
+			},
+			"after": {
+				"http": 0,
+				"files": 0,
+				"model": 0,
+				"exposed": 0
+			},
+			"tasks": 0,
+			"outcome": "not_admitted"
+		},
+		{
+			"point": "after_fetch",
+			"baseline": {
+				"http": 1,
+				"model": 0,
+				"files": 2
+			},
+			"after": {
+				"http": 0,
+				"files": 0,
+				"model": 0,
+				"exposed": 0
+			},
+			"tasks": 0,
+			"outcome": "not_admitted"
+		},
+		{
+			"point": "before_resume",
+			"baseline": {
+				"http": 1,
+				"model": 0,
+				"files": 3
+			},
+			"after": {
+				"http": 0,
+				"files": 0,
+				"model": 0,
+				"exposed": 0
+			},
+			"tasks": 1,
+			"outcome": "scope_denied"
+		},
+		{
+			"point": "report_drafted",
+			"baseline": {
+				"http": 1,
+				"model": 2,
+				"files": 13
+			},
+			"after": {
+				"http": 0,
+				"files": 0,
+				"model": 0,
+				"exposed": 0
+			},
+			"tasks": 1,
+			"outcome": "scope_denied"
+		},
+		{
+			"point": "inbox_drafted",
+			"baseline": {
+				"http": 1,
+				"model": 2,
+				"files": 13
+			},
+			"after": {
+				"http": 0,
+				"files": 0,
+				"model": 0,
+				"exposed": 0
+			},
+			"tasks": 1,
+			"outcome": "scope_denied"
+		},
+		{
+			"point": "before_detail",
+			"baseline": {
+				"http": 1,
+				"model": 2,
+				"files": 13
+			},
+			"after": {
+				"http": 0,
+				"files": 0,
+				"model": 0,
+				"exposed": 0
+			},
+			"tasks": 1,
+			"outcome": "stored_before_revocation"
+		}
+	],
+	"J": {
+		"rows": [
+			{
+				"releaseId": 200,
+				"analysisId": "event_21f44d01-72e4-46d3-8a73-f0f13e2085a2_200",
+				"taskId": 11,
+				"subscriptionId": "21f44d01-72e4-46d3-8a73-f0f13e2085a2",
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2",
+				"extractorVersion": "rules-2",
+				"provider": "rules",
+				"promptVersion": null,
+				"status": "completed",
+				"impact": "affected",
+				"reason": "exact_match",
+				"decision": {
+					"kind": "notify",
+					"reason": "rule_matched",
+					"notificationId": "notification-11"
+				},
+				"reportId": "report-11",
+				"tools": 3,
+				"modelAttempts": 0,
+				"remaining": 0,
+				"expected": "notify",
+				"notifications": 1,
+				"pending": 0,
+				"reports": 1
+			},
+			{
+				"releaseId": 210,
+				"analysisId": "event_21f44d01-72e4-46d3-8a73-f0f13e2085a2_210",
+				"taskId": 15,
+				"subscriptionId": "21f44d01-72e4-46d3-8a73-f0f13e2085a2",
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2",
+				"extractorVersion": "rules-2",
+				"provider": "rules",
+				"promptVersion": null,
+				"status": "completed",
+				"impact": "affected",
+				"reason": "exact_match",
+				"decision": {
+					"kind": "skip",
+					"reason": "rule_not_matched"
+				},
+				"reportId": "report-15",
+				"tools": 3,
+				"modelAttempts": 0,
+				"remaining": 0,
+				"expected": "skip",
+				"notifications": 0,
+				"pending": 0,
+				"reports": 1
+			},
+			{
+				"releaseId": 220,
+				"analysisId": "event_21f44d01-72e4-46d3-8a73-f0f13e2085a2_220",
+				"taskId": 18,
+				"subscriptionId": "21f44d01-72e4-46d3-8a73-f0f13e2085a2",
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2",
+				"extractorVersion": "rules-2",
+				"provider": "rules",
+				"promptVersion": null,
+				"status": "completed",
+				"impact": "uncertain",
+				"reason": "unclassified_release",
+				"decision": {
+					"kind": "review",
+					"reason": "unclassified_release"
+				},
+				"reportId": "report-18",
+				"tools": 3,
+				"modelAttempts": 0,
+				"remaining": 0,
+				"expected": "review",
+				"notifications": 0,
+				"pending": 1,
+				"reports": 1
+			}
+		],
+		"scans": [
+			{
+				"subscriptionId": "21f44d01-72e4-46d3-8a73-f0f13e2085a2",
+				"kind": "checked",
+				"scheduledAt": 1767225600000,
+				"startedAt": 1767225600000,
+				"endedAt": 1767225600000,
+				"before": null,
+				"after": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"fetched": 1,
+				"pages": 1,
+				"duplicates": 0,
+				"created": [
+					{
+						"releaseId": 200,
+						"analysisId": "event_21f44d01-72e4-46d3-8a73-f0f13e2085a2_200",
+						"taskId": 11
+					}
+				],
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2"
+			},
+			{
+				"subscriptionId": "21f44d01-72e4-46d3-8a73-f0f13e2085a2",
+				"kind": "checked",
+				"scheduledAt": 1767225600100,
+				"startedAt": 1767225601000,
+				"endedAt": 1767225601000,
+				"before": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"after": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"fetched": 1,
+				"pages": 1,
+				"duplicates": 1,
+				"created": [],
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2"
+			},
+			{
+				"subscriptionId": "21f44d01-72e4-46d3-8a73-f0f13e2085a2",
+				"kind": "checked",
+				"scheduledAt": 1767225601100,
+				"startedAt": 1767225603000,
+				"endedAt": 1767225603000,
+				"before": {
+					"publishedAt": 1767225600000,
+					"releaseId": 200
+				},
+				"after": {
+					"publishedAt": 1767225602001,
+					"releaseId": 220
+				},
+				"fetched": 3,
+				"pages": 1,
+				"duplicates": 1,
+				"created": [
+					{
+						"releaseId": 210,
+						"analysisId": "event_21f44d01-72e4-46d3-8a73-f0f13e2085a2_210",
+						"taskId": 15
+					},
+					{
+						"releaseId": 220,
+						"analysisId": "event_21f44d01-72e4-46d3-8a73-f0f13e2085a2_220",
+						"taskId": 18
+					}
+				],
+				"ruleVersion": 1,
+				"skillVersion": "static-imports-2"
+			}
+		],
+		"offline": [
+			210,
+			220
+		],
+		"recovered": [
+			210,
+			220
+		],
+		"notificationId": "notification-11"
+	}
+}

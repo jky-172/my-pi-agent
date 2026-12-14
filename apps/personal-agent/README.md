@@ -1,5 +1,29 @@
 # Personal Agent
 
+## 第 4 周 · 从长期委托到站内提醒
+
+用户确认一次「持续关注 example-sdk，只有移除我正在使用的 API 才提醒」。服务定时检查，发现新发布后创建持久任务，按入队时的偏好决定是否提醒。先看[订阅、确认与偏好](docs/subscriptions.md)、[检查、入队与恢复](docs/proactive-execution.md)、[验收报告](experiments/proactive/report.md)和[逐项数据](experiments/proactive/results.json)。
+
+在仓库根目录运行以下命令。首次安装和构建见下方 [Windows PowerShell 说明](#在-windows-powershell-运行)。演示用临时 SQLite 库、公开开发夹具、本地 Release 响应和 Faux 模型，无需密钥或网络。
+
+```powershell
+npm run demo:proactive --workspace apps/personal-agent
+npm run test:subscriptions --workspace apps/personal-agent
+npm run test:scheduler --workspace apps/personal-agent
+npm run test:inbox --workspace apps/personal-agent
+npm run test:proactive --workspace apps/personal-agent
+```
+
+演示跑完 A–J 后打印项目 B 的实际提醒和汇总。实验 B 在 [runService](src/runtime/startup.ts) 中模拟用户明确确认，再由真实定时器触发后台工作。第一次查询收件箱发生在终态提交后。要另存本次数据，可以在演示命令末尾追加 `-- experiments/proactive-rerun`。相对路径从应用目录算起，已有的 `results.json` 不会被覆盖。
+
+宿主负责认证、提供授权项目快照和获取发布的函数。确认操作要由用户发起，离线脚本模拟了这个步骤。普通 `start` 不注入网络请求函数。真实 GitHub 来源保留原鉴权，尚未开放自动确认影响或外部投递。交互式 Web 工作台留到第 5 周。
+
+阶段 4.6 的[回归与复验记录](experiments/proactive/revalidation-4.6.md)覆盖在途撤权、混合会话恢复、失败批次写盘、撤权后取消委托、重复事件游标、异常终态和同秒发布。有过已确认订阅的目录须由显式提供 `tools.authorize` 的 `runService` 恢复。默认 `start` 和手动演示命令无法接管该目录的待执行任务。旧快照已撤权时，宿主可按[本人取消流程](docs/subscriptions.md#旧快照撤权后怎样终止委托)终止旧委托，再对新快照申请订阅。
+
+学习时从[第 4 周技术复盘](docs/week-4-retrospective.md)开始。跟着 Release 200 判断改偏好、暂停、撤权和重启各会留下什么，再用两个提交断点和三道面试题自测。
+
+## 前期阶段
+
 阶段 3.4 修复旧任务扩权，分开统计规则、模型原始候选及宿主校验。先看[第三周 Review](docs/week-3-review.md)、[修复与验收报告](experiments/quality/report.md)、[上游复核清单](experiments/quality/review-v1.json)与[逐项结果](experiments/quality/results.json)。在仓库根目录执行以下离线命令，不需要密钥。
 
 ```powershell
@@ -105,6 +129,6 @@ node --conditions=source --inspect-brk apps/personal-agent/scripts/attempt.ts $d
 1. 在 [enqueue](src/reminder.ts#L76) 看第一次创建的 `taskId`，第二次是否命中 `existing`。
 2. 在 [阶段分派](../../packages/durable/src/harness/scheduler.ts#L2344) 看 `checkpoint.phase` 依次变为 `read → analyze → publish`。
 3. 在 [最终回调](src/reminder.ts#L63) 看两个草稿，在下一行返回前进程退出。第二次启动在 [open](../../packages/durable/src/harness/scheduler.ts#L509) 观察 `running → pending` 和 `restarts` 增加，检查点仍含 `analysis`。
-4. 第二次只应进入 `publish`。在 [提交返回后](src/reminder.ts#L66) 停下，再看 [等待结果](scripts/attempt.ts#L15) 的 `task.state.outcome.status`。若要单步观察提交后退出，换一个新的临时目录，把第一条 Node 命令的场景换成 `after-commit`，预期退出码为 72。
+4. 第二次只应进入 `publish`。在 [提交返回后](src/reminder.ts#L66) 停下，再看 [等待结果](scripts/attempt.ts#L16) 的 `task.state.outcome.status`。若要单步观察提交后退出，换一个新的临时目录，把第一条 Node 命令的场景换成 `after-commit`，预期退出码为 72。
 
 手动调试保留临时目录。重启时直接复用原目录，不要删除或替换守卫文件。

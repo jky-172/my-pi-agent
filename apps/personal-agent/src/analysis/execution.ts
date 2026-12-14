@@ -5,11 +5,12 @@ import {
 	AnalysisError,
 	checkAccess,
 	checkTaskAccess,
+	type ProjectScope,
 	type ToolContext,
 	type ToolName,
 	toolNames,
 } from "../tools/protocol.ts";
-import { type AnalysisInput, demoAccess } from "./snapshots.ts";
+import { demoAccess } from "./snapshots.ts";
 import type { Phase, ToolPolicy } from "./task.ts";
 
 export type ExecutionState = {
@@ -22,7 +23,7 @@ export type ExecutionState = {
 
 export function taskContext(
 	directory: string,
-	input: AnalysisInput,
+	input: ProjectScope & { agent?: ModelSettings },
 	policy: ToolPolicy,
 	execution?: ExecutionState,
 	signal?: AbortSignal,
@@ -33,8 +34,9 @@ export function taskContext(
 		signal,
 		deadline: execution?.deadline,
 		timeoutMs: input.agent?.toolTimeoutMs,
-		authorize: policy.authorize ?? demoAccess,
-		allowRepository: policy.allowRepository,
+		// A copied context must still see callbacks replaced while a request or commit was pending.
+		authorize: (scope) => (policy.authorize ?? demoAccess)(scope),
+		allowRepository: (scope, repository) => policy.allowRepository?.(scope, repository) ?? true,
 		allowTool(scope, name) {
 			return (
 				(!execution || execution.allowedTools.includes(name)) &&
@@ -55,6 +57,17 @@ export function requireAccess(ctx: ToolContext, hasQueries = false) {
 		(hasQueries ? checkAccess(ctx, name, "find_symbol_usage") : undefined);
 	if (denied?.reason === "task_timeout") throw new AnalysisError("timeout", "task_timeout");
 	if (denied) throw new AnalysisError(denied.kind === "cancelled" ? "cancelled" : "scope_denied", denied.reason);
+}
+
+// Historical reads recheck the same grants without imposing a completed task's execution deadline.
+export function canReadEvidence(ctx: ToolContext, usesQueries: boolean) {
+	try {
+		requireAccess(ctx, usesQueries);
+		return true;
+	} catch (error) {
+		if (error instanceof AnalysisError && error.code === "scope_denied") return false;
+		throw error;
+	}
 }
 
 export function createExecution(ctx: ToolContext, settings?: ModelSettings): ExecutionState {

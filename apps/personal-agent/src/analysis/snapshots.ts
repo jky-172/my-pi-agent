@@ -13,6 +13,7 @@ export { AnalysisError } from "../tools/protocol.ts";
 export { snapshotPath } from "./store.ts";
 
 const id = str({ pattern: "^[A-Za-z0-9_-]+$", maxLength: 128 });
+export const subscriptionAnalysisId = /^event_[\da-f-]{36}_\d+$/;
 const fixture = str({ pattern: "^[a-z0-9][a-z0-9-]*$", maxLength: 128 });
 const fields = {
 	ownerId: id,
@@ -25,7 +26,7 @@ const requestValidator = compile(
 	obj({ ...fields, releaseIds: arr(fixture, { minItems: 1, maxItems: 100, uniqueItems: true }) }),
 );
 const githubRequest = compile(obj(fields));
-const versions = { inputVersion: 2, skillVersion: "static-imports-2", extractorVersion } as const;
+export const versions = { inputVersion: 2, skillVersion: "static-imports-2", extractorVersion } as const;
 const inputSchema = obj({
 	...fields,
 	inputVersion: lit(versions.inputVersion),
@@ -64,17 +65,21 @@ export function freezeInput(directory: string, request: unknown, root = fixtures
 	if (!requestValidator.check(request)) throw new AnalysisError("invalid_input", "Invalid analysis request");
 	const { releaseIds, ...identity } = request;
 	if (identity.ownerId !== "demo") throw new AnalysisError("scope_denied", "Demo owner required");
-	const project = join(root, "projects", identity.projectId);
-	const metadata = safeRead(root, `projects/${identity.projectId}/snapshot.json`);
-	const snapshot = captureProject(project, identity.projectId, { metadata });
 	return validateInput({
 		...identity,
 		...versions,
 		source: "offline",
 		maxPages: 0,
-		projectSnapshotRef: save(directory, JSON.stringify(snapshot)),
+		projectSnapshotRef: freezeDemoProject(directory, identity.projectId, root),
 		releaseSnapshotRefs: releaseIds.map((name) => save(directory, safeRead(root, `releases/${name}.json`))),
 	});
+}
+
+// Subscriptions can be confirmed before any target version exists.
+export function freezeDemoProject(directory: string, projectId: string, root = fixtures) {
+	const metadata = safeRead(root, `projects/${projectId}/snapshot.json`);
+	const snapshot = captureProject(join(root, "projects", projectId), projectId, { metadata });
+	return save(directory, JSON.stringify(snapshot));
 }
 
 // Only trusted host code supplies the root. A fixture excerpt is a distinct, explicit acquisition mode.
@@ -101,9 +106,11 @@ export function freezeGithubInput(
 export function validateInput(value: unknown): AnalysisInput {
 	if (
 		!inputValidator.check(value) ||
-		(value.source === "offline"
-			? !value.releaseSnapshotRefs.length || value.maxPages !== 0
-			: value.releaseSnapshotRefs.length !== 0 || value.maxPages !== 10)
+		// Scheduled GitHub analyses keep the original grant but consume the already published page snapshots.
+		(value.maxPages === 0
+			? !value.releaseSnapshotRefs.length ||
+				(value.source === "github" && !subscriptionAnalysisId.test(value.analysisId))
+			: value.source !== "github" || value.releaseSnapshotRefs.length !== 0)
 	)
 		throw new AnalysisError("invalid_input", "Invalid analysis input or unsupported version");
 	return value;
@@ -140,7 +147,7 @@ export function sameInput(a: AnalysisInput, b: AnalysisInput): boolean {
 export function verifySnapshots(directory: string, input: AnalysisInput, range?: ReleaseRange) {
 	load(directory, input.projectSnapshotRef);
 	for (const ref of input.releaseSnapshotRefs) load(directory, ref);
-	if (range && input.source === "github") for (const release of range.releases) load(directory, release.snapshotRef);
+	if (range && input.maxPages > 0) for (const release of range.releases) load(directory, release.snapshotRef);
 }
 
 export function extractChangesFromReleases(directory: string, input: AnalysisInput, range: ReleaseRange) {
