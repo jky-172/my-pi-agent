@@ -1,0 +1,753 @@
+[
+	{
+		"analysisId": "sf-b",
+		"taskId": 8,
+		"status": "failed",
+		"restarts": 0,
+		"input": {
+			"analysisId": "sf-b",
+			"ownerId": "demo",
+			"projectId": "project-b",
+			"packageName": "example-sdk",
+			"targetVersion": "2.0.0",
+			"inputVersion": 2,
+			"skillVersion": "static-imports-2",
+			"extractorVersion": "rules-1",
+			"source": "offline",
+			"maxPages": 0,
+			"projectSnapshotRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+			"releaseSnapshotRefs": [
+				"c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+			],
+			"agent": {
+				"provider": "siliconflow",
+				"start": "prepared",
+				"promptVersion": "upgrade-1",
+				"modelId": "Qwen/Qwen3.5-4B",
+				"maxModelAttempts": 4,
+				"maxToolCalls": 8,
+				"maxOutputTokens": 2048,
+				"requestTimeoutMs": 45000
+			}
+		},
+		"error": "timeout",
+		"journal": {
+			"startedAt": "2026-12-14T06:57:25.070Z",
+			"endedAt": "2026-12-14T06:58:10.113Z",
+			"runs": 1,
+			"attempts": [
+				{
+					"run": 1,
+					"number": 1,
+					"startedAt": "2026-12-14T06:57:25.086Z",
+					"inputBytes": 4946,
+					"injected": {
+						"locks": 1,
+						"releases": 1,
+						"queries": 0,
+						"truncated": false,
+						"omitted": 0,
+						"usagePreviewLimited": false
+					},
+					"status": "timeout",
+					"durationMs": 45023.1864
+				}
+			],
+			"calls": [],
+			"stop": "timeout",
+			"issues": [],
+			"queries": []
+		},
+		"events": [
+			{
+				"kind": "phase_started",
+				"phase": "read_dependency",
+				"at": "2026-12-14T06:57:25.044Z"
+			},
+			{
+				"kind": "tool",
+				"phase": "read_dependency",
+				"at": "2026-12-14T06:57:25.057Z",
+				"tool": {
+					"toolName": "read_dependency",
+					"startedAt": "2026-12-14T06:57:25.049Z",
+					"endedAt": "2026-12-14T06:57:25.056Z",
+					"durationMs": 7.519800000000032,
+					"kind": "ok",
+					"evidenceCount": 1,
+					"filesScanned": 0,
+					"requests": 0
+				}
+			},
+			{
+				"kind": "computed",
+				"phase": "read_dependency",
+				"at": "2026-12-14T06:57:25.057Z"
+			},
+			{
+				"kind": "committed",
+				"phase": "read_dependency",
+				"at": "2026-12-14T06:57:25.062Z",
+				"next": "load_releases"
+			},
+			{
+				"kind": "phase_started",
+				"phase": "load_releases",
+				"at": "2026-12-14T06:57:25.063Z"
+			},
+			{
+				"kind": "tool",
+				"phase": "load_releases",
+				"at": "2026-12-14T06:57:25.067Z",
+				"tool": {
+					"toolName": "fetch_release_range",
+					"startedAt": "2026-12-14T06:57:25.063Z",
+					"endedAt": "2026-12-14T06:57:25.067Z",
+					"durationMs": 4.303199999999833,
+					"kind": "ok",
+					"evidenceCount": 1,
+					"filesScanned": 0,
+					"requests": 0
+				}
+			},
+			{
+				"kind": "computed",
+				"phase": "load_releases",
+				"at": "2026-12-14T06:57:25.067Z"
+			},
+			{
+				"kind": "committed",
+				"phase": "load_releases",
+				"at": "2026-12-14T06:57:25.069Z",
+				"next": "agent_analysis"
+			},
+			{
+				"kind": "phase_started",
+				"phase": "agent_analysis",
+				"at": "2026-12-14T06:57:25.070Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "agent_start",
+				"at": "2026-12-14T06:57:25.078Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "reserved",
+				"at": "2026-12-14T06:57:25.087Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "settled",
+				"at": "2026-12-14T06:58:10.113Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "agent_end",
+				"at": "2026-12-14T06:58:10.115Z"
+			},
+			{
+				"kind": "failed",
+				"phase": "agent_analysis",
+				"at": "2026-12-14T06:58:10.117Z",
+				"error": "timeout"
+			}
+		],
+		"elapsedMs": 45212.8932
+	},
+	{
+		"analysisId": "sf-b2",
+		"taskId": 8,
+		"status": "pending",
+		"restarts": 1,
+		"input": {
+			"analysisId": "sf-b2",
+			"ownerId": "demo",
+			"projectId": "project-b",
+			"packageName": "example-sdk",
+			"targetVersion": "2.0.0",
+			"inputVersion": 2,
+			"skillVersion": "static-imports-2",
+			"extractorVersion": "rules-1",
+			"source": "offline",
+			"maxPages": 0,
+			"projectSnapshotRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+			"releaseSnapshotRefs": [
+				"c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+			],
+			"agent": {
+				"provider": "siliconflow",
+				"start": "prepared",
+				"promptVersion": "upgrade-1",
+				"modelId": "Qwen/Qwen3.5-4B",
+				"maxModelAttempts": 4,
+				"maxToolCalls": 8,
+				"maxOutputTokens": 2048,
+				"requestTimeoutMs": 120000
+			}
+		},
+		"checkpoint": {
+			"phase": "agent_analysis"
+		},
+		"journal": {
+			"startedAt": "2026-12-14T06:59:40.443Z",
+			"runs": 1,
+			"lock": {
+				"manifestPath": "package.json",
+				"lockfilePath": "package-lock.json",
+				"lockfileVersion": 3,
+				"packageEntry": "node_modules/example-sdk",
+				"collectedAt": "2026-12-14T06:59:40.434Z",
+				"coverage": "direct"
+			},
+			"releases": [
+				{
+					"version": "2.0.0",
+					"releaseId": 200,
+					"tagName": "v2.0.0",
+					"releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v2.0.0",
+					"snapshotRef": "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc",
+					"repository": "synthetic/example-sdk",
+					"collectedAt": "2026-12-13T07:08:09Z"
+				}
+			],
+			"attempts": [
+				{
+					"run": 1,
+					"number": 1,
+					"startedAt": "2026-12-14T06:59:40.452Z",
+					"inputBytes": 4946,
+					"injected": {
+						"locks": 1,
+						"releases": 1,
+						"queries": 0,
+						"truncated": false,
+						"omitted": 0,
+						"usagePreviewLimited": false
+					},
+					"status": "toolUse",
+					"httpStatus": 200,
+					"usage": {
+						"input": 1513,
+						"output": 26,
+						"total": 1539
+					},
+					"firstResponseMs": 97230.9248,
+					"durationMs": 98050.3181
+				},
+				{
+					"run": 1,
+					"number": 2,
+					"startedAt": "2026-12-14T07:01:18.513Z",
+					"inputBytes": 5846,
+					"injected": {
+						"locks": 1,
+						"releases": 1,
+						"queries": 0,
+						"truncated": false,
+						"omitted": 0,
+						"usagePreviewLimited": false
+					},
+					"status": "toolUse",
+					"httpStatus": 200,
+					"usage": {
+						"input": 1576,
+						"output": 44,
+						"total": 1620
+					},
+					"firstResponseMs": 82765.12619999998,
+					"durationMs": 84127.72679999999
+				},
+				{
+					"run": 1,
+					"number": 3,
+					"startedAt": "2026-12-14T07:02:42.652Z",
+					"inputBytes": 6778,
+					"injected": {
+						"locks": 1,
+						"releases": 1,
+						"queries": 0,
+						"truncated": false,
+						"omitted": 0,
+						"usagePreviewLimited": false
+					},
+					"status": "reserved"
+				}
+			],
+			"calls": [
+				{
+					"attempt": 1,
+					"tool": "read_dependency",
+					"id": "call-1",
+					"source": "reused",
+					"status": "ok",
+					"returned": true
+				},
+				{
+					"attempt": 2,
+					"tool": "fetch_release_range",
+					"id": "call-2",
+					"source": "reused",
+					"status": "ok",
+					"returned": true
+				}
+			],
+			"issues": [],
+			"queries": []
+		},
+		"events": [],
+		"elapsedMs": 27.61080000000038
+	},
+	{
+		"analysisId": "sf-a",
+		"taskId": 8,
+		"status": "completed",
+		"restarts": 0,
+		"input": {
+			"analysisId": "sf-a",
+			"ownerId": "demo",
+			"projectId": "project-a",
+			"packageName": "example-sdk",
+			"targetVersion": "2.0.0",
+			"inputVersion": 2,
+			"skillVersion": "static-imports-2",
+			"extractorVersion": "rules-1",
+			"source": "offline",
+			"maxPages": 0,
+			"projectSnapshotRef": "de5b8f1fd1a90048aec9bcdf66b148d7aaa2cca7dc426a2fdc0a776cbceb1006",
+			"releaseSnapshotRefs": [
+				"c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+			],
+			"agent": {
+				"provider": "siliconflow",
+				"start": "discover",
+				"promptVersion": "upgrade-1",
+				"modelId": "Qwen/Qwen3-8B",
+				"maxModelAttempts": 4,
+				"maxToolCalls": 8,
+				"maxOutputTokens": 2048,
+				"requestTimeoutMs": 120000
+			}
+		},
+		"journal": {
+			"startedAt": "2026-12-14T07:03:09.428Z",
+			"endedAt": "2026-12-14T07:03:17.661Z",
+			"runs": 1,
+			"preparation": [],
+			"lock": {
+				"manifestPath": "package.json",
+				"lockfilePath": "package-lock.json",
+				"lockfileVersion": 3,
+				"packageEntry": "node_modules/example-sdk",
+				"collectedAt": "2026-12-14T07:03:11.241Z",
+				"coverage": "direct"
+			},
+			"releases": [
+				{
+					"version": "2.0.0",
+					"releaseId": 200,
+					"tagName": "v2.0.0",
+					"releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v2.0.0",
+					"snapshotRef": "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc",
+					"repository": "synthetic/example-sdk",
+					"collectedAt": "2026-12-13T07:08:09Z"
+				}
+			],
+			"attempts": [
+				{
+					"run": 1,
+					"number": 1,
+					"startedAt": "2026-12-14T07:03:09.437Z",
+					"inputBytes": 4546,
+					"injected": {
+						"locks": 0,
+						"releases": 0,
+						"queries": 0,
+						"truncated": false,
+						"omitted": 0,
+						"usagePreviewLimited": false
+					},
+					"status": "toolUse",
+					"httpStatus": 200,
+					"usage": {
+						"input": 1328,
+						"output": 20,
+						"total": 1348
+					},
+					"firstResponseMs": 1344.5751,
+					"durationMs": 1787.3928999999998
+				},
+				{
+					"run": 1,
+					"number": 2,
+					"startedAt": "2026-12-14T07:03:11.244Z",
+					"inputBytes": 5526,
+					"injected": {
+						"locks": 1,
+						"releases": 0,
+						"queries": 0,
+						"truncated": false,
+						"omitted": 0,
+						"usagePreviewLimited": false
+					},
+					"status": "toolUse",
+					"httpStatus": 200,
+					"usage": {
+						"input": 1400,
+						"output": 32,
+						"total": 1432
+					},
+					"firstResponseMs": 811.8095000000003,
+					"durationMs": 1632.8302000000003
+				},
+				{
+					"run": 1,
+					"number": 3,
+					"startedAt": "2026-12-14T07:03:12.899Z",
+					"inputBytes": 6772,
+					"injected": {
+						"locks": 1,
+						"releases": 1,
+						"queries": 0,
+						"truncated": false,
+						"omitted": 0,
+						"usagePreviewLimited": false
+					},
+					"status": "toolUse",
+					"httpStatus": 200,
+					"usage": {
+						"input": 1545,
+						"output": 38,
+						"total": 1583
+					},
+					"firstResponseMs": 746.2141000000001,
+					"durationMs": 2078.2954
+				},
+				{
+					"run": 1,
+					"number": 4,
+					"startedAt": "2026-12-14T07:03:15.048Z",
+					"inputBytes": 7955,
+					"injected": {
+						"locks": 1,
+						"releases": 1,
+						"queries": 1,
+						"truncated": false,
+						"omitted": 0,
+						"usagePreviewLimited": false
+					},
+					"status": "stop",
+					"httpStatus": 200,
+					"usage": {
+						"input": 1666,
+						"output": 62,
+						"total": 1728
+					},
+					"firstResponseMs": 549.4458999999997,
+					"durationMs": 2607.5357000000004
+				}
+			],
+			"calls": [
+				{
+					"attempt": 1,
+					"tool": "read_dependency",
+					"id": "call-1",
+					"source": "executed",
+					"status": "ok",
+					"durationMs": 8.827800000000025,
+					"requests": 0,
+					"evidenceCount": 1,
+					"returned": true
+				},
+				{
+					"attempt": 2,
+					"tool": "fetch_release_range",
+					"id": "call-2",
+					"source": "executed",
+					"status": "ok",
+					"durationMs": 7.113500000000386,
+					"requests": 0,
+					"evidenceCount": 1,
+					"returned": true
+				},
+				{
+					"attempt": 3,
+					"tool": "find_symbol_usage",
+					"id": "call-3",
+					"source": "executed",
+					"status": "ok",
+					"durationMs": 51.64270000000033,
+					"requests": 0,
+					"evidenceCount": 0,
+					"returned": true
+				}
+			],
+			"issues": [],
+			"queries": [
+				{
+					"query": {
+						"packageName": "example-sdk",
+						"exportName": "parse",
+						"importPath": "example-sdk/legacy"
+					},
+					"coverage": {
+						"status": "complete",
+						"filesScanned": 1,
+						"filesSkipped": 0,
+						"gaps": []
+					},
+					"total": 0,
+					"evidenceRefs": []
+				}
+			]
+		},
+		"report": {
+			"ownerId": "demo",
+			"analysisId": "sf-a",
+			"taskId": 8,
+			"reportId": "report-8",
+			"impact": {
+				"kind": "not_found",
+				"impactLevel": "none",
+				"reason": "no_matching_import"
+			},
+			"evidenceRefs": [
+				"8/read_dependency",
+				"8/load_releases",
+				"8/extract_changes",
+				"8/find_usage",
+				"8/assess_impact"
+			],
+			"skillVersion": "static-imports-2",
+			"projectId": "project-a",
+			"packageName": "example-sdk",
+			"installedVersion": "1.0.0",
+			"targetVersion": "2.0.0",
+			"projectSnapshotRef": "de5b8f1fd1a90048aec9bcdf66b148d7aaa2cca7dc426a2fdc0a776cbceb1006",
+			"releaseSnapshotRefs": [
+				"c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+			],
+			"extractorVersion": "rules-1",
+			"analysis": {
+				"provider": "siliconflow",
+				"modelId": "Qwen/Qwen3-8B",
+				"promptVersion": "upgrade-1",
+				"range": "(1.0.0, 2.0.0]",
+				"issues": [],
+				"attempts": 4,
+				"toolCalls": 3,
+				"programToolCalls": 0,
+				"modelToolCalls": 3,
+				"releases": [
+					{
+						"version": "2.0.0",
+						"releaseId": 200,
+						"tagName": "v2.0.0",
+						"releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v2.0.0",
+						"snapshotRef": "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc",
+						"repository": "synthetic/example-sdk",
+						"collectedAt": "2026-12-13T07:08:09Z"
+					}
+				],
+				"releaseCoverage": {
+					"status": "complete",
+					"source": "offline",
+					"requests": 0,
+					"pagesFetched": 0,
+					"records": 1,
+					"gaps": [],
+					"versionHistory": "fixture",
+					"skipped": {
+						"draft": 0,
+						"prerelease": 0,
+						"otherPackage": 0,
+						"invalidTag": 0,
+						"outside": 0
+					}
+				},
+				"changes": [
+					{
+						"releaseId": 200,
+						"sourceLocation": {
+							"line": 1,
+							"column": 1
+						},
+						"evidenceSnippet": "Removed `parse` from `example-sdk/legacy`.",
+						"changeType": "removal",
+						"exportName": "parse",
+						"importPath": "example-sdk/legacy",
+						"evidenceLevel": "path_verified",
+						"reason": "explicit_import_path"
+					}
+				],
+				"locations": [],
+				"scans": [
+					{
+						"status": "complete",
+						"filesScanned": 1,
+						"filesSkipped": 0,
+						"gaps": []
+					}
+				],
+				"advice": "已扫描的静态命名导入未命中，升级前仍需运行项目测试。"
+			}
+		},
+		"rawCandidate": "{\"reviewed\":[\"r1\"],\"changes\":[{\"releaseId\":200,\"evidenceRef\":\"r1\",\"evidenceSnippet\":\"Removed `parse` from `example-sdk/legacy`.\",\"changeType\":\"removal\",\"exportName\":\"parse\",\"importPath\":\"example-sdk/legacy\"}],\"locations\":[]}",
+		"events": [
+			{
+				"kind": "phase_started",
+				"phase": "agent_analysis",
+				"at": "2026-12-14T07:03:09.426Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "agent_start",
+				"at": "2026-12-14T07:03:09.435Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "reserved",
+				"at": "2026-12-14T07:03:09.439Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "settled",
+				"at": "2026-12-14T07:03:11.229Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "tool_execution_start",
+				"at": "2026-12-14T07:03:11.230Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "tool_execution_end",
+				"at": "2026-12-14T07:03:11.243Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "reserved",
+				"at": "2026-12-14T07:03:11.246Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "settled",
+				"at": "2026-12-14T07:03:12.881Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "tool_execution_start",
+				"at": "2026-12-14T07:03:12.884Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "tool_execution_end",
+				"at": "2026-12-14T07:03:12.894Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "reserved",
+				"at": "2026-12-14T07:03:12.901Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "settled",
+				"at": "2026-12-14T07:03:14.982Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "tool_execution_start",
+				"at": "2026-12-14T07:03:14.984Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "tool_execution_end",
+				"at": "2026-12-14T07:03:15.041Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "reserved",
+				"at": "2026-12-14T07:03:15.051Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "settled",
+				"at": "2026-12-14T07:03:17.661Z"
+			},
+			{
+				"kind": "agent",
+				"phase": "agent_analysis",
+				"point": "agent_end",
+				"at": "2026-12-14T07:03:17.662Z"
+			},
+			{
+				"kind": "computed",
+				"phase": "agent_analysis",
+				"at": "2026-12-14T07:03:17.671Z"
+			},
+			{
+				"kind": "committed",
+				"phase": "agent_analysis",
+				"at": "2026-12-14T07:03:17.684Z",
+				"next": "assess_impact"
+			},
+			{
+				"kind": "phase_started",
+				"phase": "assess_impact",
+				"at": "2026-12-14T07:03:17.684Z"
+			},
+			{
+				"kind": "computed",
+				"phase": "assess_impact",
+				"at": "2026-12-14T07:03:17.685Z"
+			},
+			{
+				"kind": "committed",
+				"phase": "assess_impact",
+				"at": "2026-12-14T07:03:17.690Z",
+				"next": "finalize"
+			},
+			{
+				"kind": "phase_started",
+				"phase": "finalize",
+				"at": "2026-12-14T07:03:17.690Z"
+			},
+			{
+				"kind": "computed",
+				"phase": "finalize",
+				"at": "2026-12-14T07:03:17.694Z"
+			},
+			{
+				"kind": "report_drafted",
+				"phase": "finalize",
+				"at": "2026-12-14T07:03:17.695Z"
+			},
+			{
+				"kind": "committed",
+				"phase": "finalize",
+				"at": "2026-12-14T07:03:17.698Z",
+				"impact": "not_found"
+			}
+		],
+		"elapsedMs": 8395.0429
+	}
+]

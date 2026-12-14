@@ -1,51 +1,41 @@
-// Pin only raw fixture files. A running task never reopens the source directory.
-import { isUtf8 } from "node:buffer";
-import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
+// Freeze a host-selected project and release source before enqueueing the request.
 import { join } from "node:path";
-import { arr, compile, lit, obj, type Static, str, type Validator } from "@earendil-works/pi-schema";
-import { fixtures, lockValidator, projectValidator, releaseValidator } from "../dataset.ts";
-import { type Change, extractChanges, extractorVersion } from "../extraction.ts";
+import { arr, compile, lit, obj, oneOf, opt, type Static, str } from "@earendil-works/pi-schema";
+import { modelSettings } from "../agent/model.ts";
+import { fixtures } from "../dataset.ts";
+import { baselineVersion, extractChanges, extractorVersion } from "../extraction.ts";
+import { type ReleaseRange, readRelease } from "../tools/fetch-release-range.ts";
+import { captureProject, safeRead } from "../tools/project.ts";
+import { AnalysisError, digest, type ProjectScope, packageNameSchema, stableVersion } from "../tools/protocol.ts";
+import { load, save } from "./store.ts";
 
-type ErrorCode =
-	| "invalid_input"
-	| "snapshot_missing"
-	| "snapshot_invalid"
-	| "dependency_not_found"
-	| "evidence_missing"
-	| "request_conflict";
-
-export class AnalysisError extends Error {
-	readonly code: ErrorCode;
-
-	constructor(code: ErrorCode, message: string) {
-		super(message);
-		this.code = code;
-	}
-}
+export { AnalysisError } from "../tools/protocol.ts";
+export { snapshotPath } from "./store.ts";
 
 const id = str({ pattern: "^[A-Za-z0-9_-]+$", maxLength: 128 });
-const fixture = str({ pattern: "^[a-z0-9][a-z0-9-]*$" });
-const digestPattern = /^[a-f0-9]{64}$/;
-const digest = str({ pattern: digestPattern.source });
-const part = "(?:0|[1-9][0-9]{0,14})";
-const version = str({ pattern: `^${part}\\.${part}\\.${part}$` });
+const fixture = str({ pattern: "^[a-z0-9][a-z0-9-]*$", maxLength: 128 });
 const fields = {
 	ownerId: id,
 	analysisId: id,
 	projectId: fixture,
-	packageName: str({ pattern: "^(?:@[a-z0-9_-]+/)?[a-z0-9][a-z0-9._-]*$" }),
-	targetVersion: version,
+	packageName: packageNameSchema,
+	targetVersion: stableVersion,
 };
-const requestValidator = compile(obj({ ...fields, releaseIds: arr(fixture, { minItems: 1, uniqueItems: true }) }));
-const skillVersion = "static-imports-1";
+const requestValidator = compile(
+	obj({ ...fields, releaseIds: arr(fixture, { minItems: 1, maxItems: 100, uniqueItems: true }) }),
+);
+const githubRequest = compile(obj(fields));
+const versions = { inputVersion: 2, skillVersion: "static-imports-2", extractorVersion } as const;
 const inputSchema = obj({
 	...fields,
-	inputVersion: lit(1),
-	skillVersion: lit(skillVersion),
-	extractorVersion: lit(extractorVersion),
+	inputVersion: lit(versions.inputVersion),
+	skillVersion: lit(versions.skillVersion),
+	extractorVersion: oneOf([baselineVersion, extractorVersion]),
 	projectSnapshotRef: digest,
-	releaseSnapshotRefs: arr(digest, { minItems: 1, uniqueItems: true }),
+	releaseSnapshotRefs: arr(digest, { maxItems: 100, uniqueItems: true }),
+	source: oneOf(["offline", "github"]),
+	maxPages: oneOf([0, 10]),
+	agent: opt(modelSettings),
 });
 const inputValidator = compile(inputSchema);
 export type AnalysisInput = Static<typeof inputSchema>;
@@ -61,37 +51,78 @@ export function demoRequest(analysisId: string, projectId = "project-b") {
 	};
 }
 
+// The shipped demo fixtures are public. Private snapshots require a host grant on every tool invocation.
+export function demoAccess(scope: ProjectScope) {
+	return (
+		scope.source === "offline" &&
+		scope.ownerId === "demo" &&
+		["project-a", "project-b", "direct", "barrel", "other", "pi"].includes(scope.projectId)
+	);
+}
+
 export function freezeInput(directory: string, request: unknown, root = fixtures): AnalysisInput {
 	if (!requestValidator.check(request)) throw new AnalysisError("invalid_input", "Invalid analysis request");
 	const { releaseIds, ...identity } = request;
+	if (identity.ownerId !== "demo") throw new AnalysisError("scope_denied", "Demo owner required");
 	const project = join(root, "projects", identity.projectId);
-	const metadata = read(join(project, "snapshot.json"));
-	const meta = parse(metadata, projectValidator);
-	const content = JSON.stringify({
-		projectId: identity.projectId,
-		metadata,
-		lock: read(join(project, meta.lockfile)),
-		source: read(join(project, meta.sourceFile)),
-	});
-	mkdirSync(join(directory, "snapshots"), { recursive: true });
+	const metadata = safeRead(root, `projects/${identity.projectId}/snapshot.json`);
+	const snapshot = captureProject(project, identity.projectId, { metadata });
 	return validateInput({
 		...identity,
-		inputVersion: 1,
-		skillVersion,
-		extractorVersion,
-		projectSnapshotRef: save(directory, content),
-		releaseSnapshotRefs: releaseIds.map((name) => save(directory, read(join(root, "releases", `${name}.json`)))),
+		...versions,
+		source: "offline",
+		maxPages: 0,
+		projectSnapshotRef: save(directory, JSON.stringify(snapshot)),
+		releaseSnapshotRefs: releaseIds.map((name) => save(directory, safeRead(root, `releases/${name}.json`))),
+	});
+}
+
+// Only trusted host code supplies the root. A fixture excerpt is a distinct, explicit acquisition mode.
+export function freezeGithubInput(
+	directory: string,
+	request: unknown,
+	grant: { ownerId: string; projectId: string; root: string; kind: "project" | "excerpt" },
+): AnalysisInput {
+	if (!githubRequest.check(request)) throw new AnalysisError("invalid_input", "Invalid GitHub analysis request");
+	if (request.ownerId !== grant.ownerId || request.projectId !== grant.projectId)
+		throw new AnalysisError("scope_denied", "Project access denied");
+	const metadata = grant.kind === "excerpt" ? safeRead(grant.root, "snapshot.json") : undefined;
+	const snapshot = captureProject(grant.root, grant.projectId, { metadata });
+	return validateInput({
+		...request,
+		...versions,
+		source: "github",
+		maxPages: 10,
+		projectSnapshotRef: save(directory, JSON.stringify(snapshot)),
+		releaseSnapshotRefs: [],
 	});
 }
 
 export function validateInput(value: unknown): AnalysisInput {
-	if (!inputValidator.check(value))
+	if (
+		!inputValidator.check(value) ||
+		(value.source === "offline"
+			? !value.releaseSnapshotRefs.length || value.maxPages !== 0
+			: value.releaseSnapshotRefs.length !== 0 || value.maxPages !== 10)
+	)
 		throw new AnalysisError("invalid_input", "Invalid analysis input or unsupported version");
 	return value;
 }
 
 export function sameInput(a: AnalysisInput, b: AnalysisInput): boolean {
 	return (
+		a.agent?.provider === b.agent?.provider &&
+		a.agent?.modelId === b.agent?.modelId &&
+		a.agent?.start === b.agent?.start &&
+		a.agent?.promptVersion === b.agent?.promptVersion &&
+		a.agent?.maxModelAttempts === b.agent?.maxModelAttempts &&
+		a.agent?.maxOutputTokens === b.agent?.maxOutputTokens &&
+		a.agent?.requestTimeoutMs === b.agent?.requestTimeoutMs &&
+		a.agent?.toolTimeoutMs === b.agent?.toolTimeoutMs &&
+		a.agent?.taskTimeoutMs === b.agent?.taskTimeoutMs &&
+		a.agent?.maxToolCalls === b.agent?.maxToolCalls &&
+		a.source === b.source &&
+		a.maxPages === b.maxPages &&
 		a.analysisId === b.analysisId &&
 		a.ownerId === b.ownerId &&
 		a.projectId === b.projectId &&
@@ -106,138 +137,22 @@ export function sameInput(a: AnalysisInput, b: AnalysisInput): boolean {
 	);
 }
 
-export function snapshotPath(directory: string, ref: string) {
-	if (!digestPattern.test(ref)) throw new AnalysisError("invalid_input", "Invalid snapshot reference");
-	return join(directory, "snapshots", `${ref}.json`);
-}
-
-function read(path: string) {
-	let content: Buffer;
-	try {
-		content = readFileSync(path);
-	} catch (error) {
-		if (error instanceof Error && "code" in error && (error.code === "ENOENT" || error.code === "ENOTDIR"))
-			throw new AnalysisError("snapshot_missing", `Missing snapshot ${path}`);
-		throw new AnalysisError("snapshot_invalid", `Unreadable snapshot ${path}`);
-	}
-	// Reject bad bytes before decoding, so the digest never hashes replacement characters.
-	if (!isUtf8(content)) throw new AnalysisError("snapshot_invalid", `Invalid UTF-8 in snapshot ${path}`);
-	return content.toString("utf8");
-}
-
-function save(directory: string, content: string) {
-	const ref = createHash("sha256").update(content).digest("hex");
-	const path = snapshotPath(directory, ref);
-	if (existsSync(path)) load(directory, ref);
-	else {
-		// Only the guarded writer publishes these files. A crash before rename leaves no partial snapshot at ref.
-		const temp = `${path}.tmp`;
-		writeFileSync(temp, content);
-		renameSync(temp, path);
-	}
-	return ref;
-}
-
-function load(directory: string, ref: string) {
-	const content = read(snapshotPath(directory, ref));
-	if (createHash("sha256").update(content).digest("hex") !== ref)
-		throw new AnalysisError("snapshot_invalid", `Snapshot digest mismatch ${ref}`);
-	return content;
-}
-
-export function verifySnapshots(directory: string, input: AnalysisInput) {
+export function verifySnapshots(directory: string, input: AnalysisInput, range?: ReleaseRange) {
 	load(directory, input.projectSnapshotRef);
 	for (const ref of input.releaseSnapshotRefs) load(directory, ref);
+	if (range && input.source === "github") for (const release of range.releases) load(directory, release.snapshotRef);
 }
 
-function parse<T>(content: string, validator: Validator<T>): T {
-	let raw: unknown;
-	try {
-		raw = JSON.parse(content);
-	} catch {
-		throw new AnalysisError("snapshot_invalid", "Malformed snapshot JSON");
-	}
-	if (!validator.check(raw)) throw new AnalysisError("snapshot_invalid", "Invalid snapshot structure");
-	return raw;
-}
-
-const projectValidatorV1 = compile(obj({ projectId: fixture, metadata: str(), source: str(), lock: str() }));
-
-export function readProject(directory: string, input: AnalysisInput) {
-	const project = parse(load(directory, input.projectSnapshotRef), projectValidatorV1);
-	if (project.projectId !== input.projectId) throw new AnalysisError("snapshot_invalid", "Project reference mismatch");
-	const meta = parse(project.metadata, projectValidator);
-	if (meta.sourceType === "real" && !Number.isFinite(Date.parse(meta.collectedAt)))
-		throw new AnalysisError("snapshot_invalid", "Invalid project timestamp");
-	return { sourceFile: meta.sourceFile, sourceType: meta.sourceType, source: project.source, lock: project.lock };
-}
-
-// The offline fixtures use stable X.Y.Z only, with an optional v on release tags.
-const versionValidator = compile(version);
-function compareVersions(a: string, b: string) {
-	const [major, minor, patch] = a.split(".").map(Number);
-	const [otherMajor, otherMinor, otherPatch] = b.split(".").map(Number);
-	return major - otherMajor || minor - otherMinor || patch - otherPatch;
-}
-
-export function readDependency(directory: string, input: AnalysisInput) {
-	const { packageName, targetVersion, projectSnapshotRef } = input;
-	const { lock, sourceType } = readProject(directory, input);
-	const installedVersion = parse(lock, lockValidator).packages[`node_modules/${packageName}`]?.version;
-	if (!installedVersion) throw new AnalysisError("dependency_not_found", `Missing locked dependency ${packageName}`);
-	if (!versionValidator.check(installedVersion)) throw new AnalysisError("snapshot_invalid", "Invalid locked version");
-	if (compareVersions(installedVersion, targetVersion) >= 0)
-		throw new AnalysisError("invalid_input", "Target must exceed installed version");
-	return { packageName, installedVersion, targetVersion, projectSnapshotRef, sourceType };
-}
-
-type ReleaseEvidence = {
-	releaseId: number;
-	tagName: string;
-	repository: string;
-	releaseUrl: string;
-	snapshotRef: string;
-};
-
-export function loadReleases(directory: string, input: AnalysisInput, dependency: ReturnType<typeof readDependency>) {
-	const { packageName, installedVersion, targetVersion, sourceType } = dependency;
-	const selected: ReleaseEvidence[] = [];
-	const seen = new Set<number>();
-	const host = sourceType === "synthetic" ? "https://example.invalid" : "https://github.com";
-	// The only real fixture pair with a locked downstream excerpt is yaml from eemeli/yaml.
-	const expectedRepo =
-		sourceType === "synthetic" ? `synthetic/${packageName}` : packageName === "yaml" ? "eemeli/yaml" : undefined;
-	for (const snapshotRef of input.releaseSnapshotRefs) {
-		const snapshot = parse(load(directory, snapshotRef), releaseValidator);
-		const { repository, releaseId, tagName, releaseUrl, collectedAt, publishedAt } = snapshot.release;
-		const tag = tagName.replace(/^v/, "");
+export function extractChangesFromReleases(directory: string, input: AnalysisInput, range: ReleaseRange) {
+	return range.releases.flatMap((item) => {
+		const { release, packageName } = readRelease(directory, item.snapshotRef);
 		if (
-			snapshot.packageName !== packageName ||
-			sourceType !== snapshot.sourceType ||
-			repository !== expectedRepo ||
-			releaseUrl !== `${host}/${repository}/releases/tag/${tagName}` ||
-			!Number.isFinite(Date.parse(collectedAt)) ||
-			!Number.isFinite(Date.parse(publishedAt)) ||
-			!versionValidator.check(tag) ||
-			seen.has(releaseId)
+			release.releaseId !== item.releaseId ||
+			release.repository !== item.repository ||
+			release.tagName !== item.tagName ||
+			packageName !== input.packageName
 		)
-			throw new AnalysisError("snapshot_invalid", `Invalid release provenance or tag ${snapshotRef}`);
-		seen.add(releaseId);
-		if (compareVersions(tag, installedVersion) > 0 && compareVersions(tag, targetVersion) <= 0)
-			selected.push({ repository, releaseId, tagName, releaseUrl, snapshotRef });
-	}
-	if (!selected.some((r) => r.tagName.replace(/^v/, "") === targetVersion))
-		throw new AnalysisError("snapshot_invalid", "Missing target release");
-	return selected;
-}
-
-export function extractChangesFromReleases(
-	directory: string,
-	input: AnalysisInput,
-	releases: ReleaseEvidence[],
-): Change[] {
-	return releases.flatMap(({ snapshotRef }) => {
-		const { release } = parse(load(directory, snapshotRef), releaseValidator);
-		return extractChanges(release, input.packageName);
+			throw new AnalysisError("snapshot_invalid", "Mismatched release citation");
+		return extractChanges(release, input.packageName, input.extractorVersion);
 	});
 }

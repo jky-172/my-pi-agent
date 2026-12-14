@@ -1,0 +1,856 @@
+{
+	"ab": [
+		{
+			"report": {
+				"ownerId": "demo",
+				"analysisId": "demo-project-a",
+				"taskId": 8,
+				"reportId": "report-8",
+				"impact": {
+					"kind": "not_found",
+					"impactLevel": "none",
+					"reason": "no_matching_import"
+				},
+				"evidenceRefs": [
+					"8/read_dependency",
+					"8/load_releases",
+					"8/extract_changes",
+					"8/find_usage",
+					"8/assess_impact"
+				],
+				"skillVersion": "static-imports-2",
+				"projectId": "project-a",
+				"packageName": "example-sdk",
+				"installedVersion": "1.0.0",
+				"targetVersion": "2.0.0",
+				"projectSnapshotRef": "de5b8f1fd1a90048aec9bcdf66b148d7aaa2cca7dc426a2fdc0a776cbceb1006",
+				"releaseSnapshotRefs": [
+					"c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+				],
+				"extractorVersion": "rules-1"
+			},
+			"evidence": [
+				{
+					"kind": "read_dependency",
+					"value": {
+						"kind": "ok",
+						"packageName": "example-sdk",
+						"installedVersion": "1.0.0",
+						"dependencyType": "dependencies",
+						"declaredVersion": "1.0.0",
+						"projectSnapshotRef": "de5b8f1fd1a90048aec9bcdf66b148d7aaa2cca7dc426a2fdc0a776cbceb1006",
+						"sourceType": "synthetic",
+						"evidence": {
+							"manifestPath": "package.json",
+							"lockfilePath": "package-lock.json",
+							"lockfileVersion": 3,
+							"packageEntry": "node_modules/example-sdk",
+							"collectedAt": "2026-12-13T12:46:11.522Z",
+							"coverage": "direct"
+						}
+					}
+				},
+				{
+					"kind": "load_releases",
+					"value": {
+						"kind": "ok",
+						"packageName": "example-sdk",
+						"installedVersion": "1.0.0",
+						"targetVersion": "2.0.0",
+						"repository": "synthetic/example-sdk",
+						"coverage": {
+							"status": "complete",
+							"source": "offline",
+							"requests": 0,
+							"pagesFetched": 0,
+							"records": 1,
+							"gaps": [],
+							"versionHistory": "fixture",
+							"skipped": {
+								"draft": 0,
+								"prerelease": 0,
+								"otherPackage": 0,
+								"invalidTag": 0,
+								"outside": 0
+							}
+						},
+						"releases": [
+							{
+								"version": "2.0.0",
+								"releaseId": 200,
+								"tagName": "v2.0.0",
+								"releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v2.0.0",
+								"snapshotRef": "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc",
+								"repository": "synthetic/example-sdk",
+								"collectedAt": "2026-12-13T07:08:09Z"
+							}
+						]
+					}
+				},
+				{
+					"kind": "extract_changes",
+					"value": [
+						{
+							"releaseId": 200,
+							"sourceLocation": {
+								"line": 1,
+								"column": 1
+							},
+							"evidenceSnippet": "Removed `parse` from `example-sdk/legacy`.",
+							"changeType": "removal",
+							"exportName": "parse",
+							"importPath": "example-sdk/legacy",
+							"evidenceLevel": "path_verified",
+							"reason": "explicit_import_path"
+						}
+					]
+				},
+				{
+					"kind": "find_usage",
+					"value": {
+						"complete": true,
+						"imports": [],
+						"queries": [
+							{
+								"kind": "ok",
+								"query": {
+									"packageName": "example-sdk",
+									"exportName": "parse",
+									"importPath": "example-sdk/legacy"
+								},
+								"projectSnapshotRef": "de5b8f1fd1a90048aec9bcdf66b148d7aaa2cca7dc426a2fdc0a776cbceb1006",
+								"matches": [],
+								"collectedAt": "2026-12-13T12:46:11.544Z",
+								"coverage": {
+									"status": "complete",
+									"filesScanned": 1,
+									"filesSkipped": 0,
+									"gaps": []
+								}
+							}
+						]
+					}
+				},
+				{
+					"kind": "assess_impact",
+					"value": {
+						"kind": "not_found",
+						"impactLevel": "none",
+						"reason": "no_matching_import"
+					}
+				}
+			],
+			"control": {
+				"matches": [
+					{
+						"kind": "named",
+						"file": "src/index.ts",
+						"line": 1,
+						"column": 10,
+						"packageName": "example-sdk",
+						"importPath": "example-sdk",
+						"exportName": "parse",
+						"localName": "parse",
+						"evidenceRef": "de5b8f1fd1a90048aec9bcdf66b148d7aaa2cca7dc426a2fdc0a776cbceb1006/src/index.ts#L1C10"
+					}
+				],
+				"coverage": {
+					"status": "complete",
+					"filesScanned": 1,
+					"filesSkipped": 0,
+					"gaps": []
+				},
+				"packageHits": 1,
+				"legacyHits": 0,
+				"parses": 1
+			}
+		},
+		{
+			"report": {
+				"ownerId": "demo",
+				"analysisId": "demo-project-b",
+				"taskId": 11,
+				"reportId": "report-11",
+				"impact": {
+					"kind": "affected",
+					"impactLevel": "high",
+					"reason": "exact_match",
+					"location": {
+						"kind": "named",
+						"file": "src/index.ts",
+						"line": 1,
+						"column": 10,
+						"packageName": "example-sdk",
+						"importPath": "example-sdk/legacy",
+						"exportName": "parse",
+						"localName": "parseLegacy",
+						"evidenceRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6/src/index.ts#L1C10"
+					},
+					"releaseId": 200
+				},
+				"evidenceRefs": [
+					"11/read_dependency",
+					"11/load_releases",
+					"11/extract_changes",
+					"11/find_usage",
+					"11/assess_impact"
+				],
+				"skillVersion": "static-imports-2",
+				"projectId": "project-b",
+				"packageName": "example-sdk",
+				"installedVersion": "1.0.0",
+				"targetVersion": "2.0.0",
+				"projectSnapshotRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+				"releaseSnapshotRefs": [
+					"c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+				],
+				"extractorVersion": "rules-1"
+			},
+			"evidence": [
+				{
+					"kind": "read_dependency",
+					"value": {
+						"kind": "ok",
+						"packageName": "example-sdk",
+						"installedVersion": "1.0.0",
+						"dependencyType": "dependencies",
+						"declaredVersion": "1.0.0",
+						"projectSnapshotRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+						"sourceType": "synthetic",
+						"evidence": {
+							"manifestPath": "package.json",
+							"lockfilePath": "package-lock.json",
+							"lockfileVersion": 3,
+							"packageEntry": "node_modules/example-sdk",
+							"collectedAt": "2026-12-13T12:46:11.628Z",
+							"coverage": "direct"
+						}
+					}
+				},
+				{
+					"kind": "load_releases",
+					"value": {
+						"kind": "ok",
+						"packageName": "example-sdk",
+						"installedVersion": "1.0.0",
+						"targetVersion": "2.0.0",
+						"repository": "synthetic/example-sdk",
+						"coverage": {
+							"status": "complete",
+							"source": "offline",
+							"requests": 0,
+							"pagesFetched": 0,
+							"records": 1,
+							"gaps": [],
+							"versionHistory": "fixture",
+							"skipped": {
+								"draft": 0,
+								"prerelease": 0,
+								"otherPackage": 0,
+								"invalidTag": 0,
+								"outside": 0
+							}
+						},
+						"releases": [
+							{
+								"version": "2.0.0",
+								"releaseId": 200,
+								"tagName": "v2.0.0",
+								"releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v2.0.0",
+								"snapshotRef": "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc",
+								"repository": "synthetic/example-sdk",
+								"collectedAt": "2026-12-13T07:08:09Z"
+							}
+						]
+					}
+				},
+				{
+					"kind": "extract_changes",
+					"value": [
+						{
+							"releaseId": 200,
+							"sourceLocation": {
+								"line": 1,
+								"column": 1
+							},
+							"evidenceSnippet": "Removed `parse` from `example-sdk/legacy`.",
+							"changeType": "removal",
+							"exportName": "parse",
+							"importPath": "example-sdk/legacy",
+							"evidenceLevel": "path_verified",
+							"reason": "explicit_import_path"
+						}
+					]
+				},
+				{
+					"kind": "find_usage",
+					"value": {
+						"complete": true,
+						"imports": [
+							{
+								"kind": "named",
+								"file": "src/index.ts",
+								"line": 1,
+								"column": 10,
+								"packageName": "example-sdk",
+								"importPath": "example-sdk/legacy",
+								"exportName": "parse",
+								"localName": "parseLegacy",
+								"evidenceRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6/src/index.ts#L1C10"
+							}
+						],
+						"queries": [
+							{
+								"kind": "ok",
+								"query": {
+									"packageName": "example-sdk",
+									"exportName": "parse",
+									"importPath": "example-sdk/legacy"
+								},
+								"projectSnapshotRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+								"matches": [
+									{
+										"kind": "named",
+										"file": "src/index.ts",
+										"line": 1,
+										"column": 10,
+										"packageName": "example-sdk",
+										"importPath": "example-sdk/legacy",
+										"exportName": "parse",
+										"localName": "parseLegacy",
+										"evidenceRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6/src/index.ts#L1C10"
+									}
+								],
+								"collectedAt": "2026-12-13T12:46:11.643Z",
+								"coverage": {
+									"status": "complete",
+									"filesScanned": 1,
+									"filesSkipped": 0,
+									"gaps": []
+								}
+							}
+						]
+					}
+				},
+				{
+					"kind": "assess_impact",
+					"value": {
+						"kind": "affected",
+						"impactLevel": "high",
+						"reason": "exact_match",
+						"location": {
+							"kind": "named",
+							"file": "src/index.ts",
+							"line": 1,
+							"column": 10,
+							"packageName": "example-sdk",
+							"importPath": "example-sdk/legacy",
+							"exportName": "parse",
+							"localName": "parseLegacy",
+							"evidenceRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6/src/index.ts#L1C10"
+						},
+						"releaseId": 200
+					}
+				}
+			],
+			"control": {
+				"matches": [
+					{
+						"kind": "named",
+						"file": "src/index.ts",
+						"line": 1,
+						"column": 10,
+						"packageName": "example-sdk",
+						"importPath": "example-sdk/legacy",
+						"exportName": "parse",
+						"localName": "parseLegacy",
+						"evidenceRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6/src/index.ts#L1C10"
+					}
+				],
+				"coverage": {
+					"status": "complete",
+					"filesScanned": 1,
+					"filesSkipped": 0,
+					"gaps": []
+				},
+				"packageHits": 1,
+				"legacyHits": 1,
+				"parses": 1
+			}
+		}
+	],
+	"index": {
+		"kind": "ok",
+		"index": {
+			"imports": [
+				{
+					"kind": "named",
+					"file": "src/index.ts",
+					"line": 1,
+					"column": 10,
+					"packageName": "example-sdk",
+					"importPath": "example-sdk/legacy",
+					"exportName": "parse",
+					"localName": "parseLegacy",
+					"evidenceRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6/src/index.ts#L1C10"
+				}
+			],
+			"gaps": [],
+			"filesScanned": 1,
+			"filesSkipped": 0,
+			"collectedAt": "2026-12-13T12:43:34.969Z"
+		}
+	},
+	"offlinePi": {
+		"report": {
+			"ownerId": "demo",
+			"analysisId": "yaml-291",
+			"taskId": 8,
+			"reportId": "report-8",
+			"impact": {
+				"kind": "uncertain",
+				"impactLevel": "unknown",
+				"evidenceLevel": "insufficient",
+				"reason": "missing_change"
+			},
+			"evidenceRefs": [
+				"8/read_dependency",
+				"8/load_releases",
+				"8/extract_changes",
+				"8/find_usage",
+				"8/assess_impact"
+			],
+			"skillVersion": "static-imports-2",
+			"projectId": "pi",
+			"packageName": "yaml",
+			"installedVersion": "2.9.0",
+			"targetVersion": "2.9.1",
+			"projectSnapshotRef": "c59a6cc4d3acbac3cf2a3bc678c2626fc60b3db41f3f0f7f9bd5dcb35c62f4be",
+			"releaseSnapshotRefs": [
+				"3ddc2c80822693d63b617acfd9354b41aed7820a69637f9413f2fa23aca0ec09"
+			],
+			"extractorVersion": "rules-1"
+		},
+		"evidence": [
+			{
+				"kind": "read_dependency",
+				"value": {
+					"kind": "ok",
+					"packageName": "yaml",
+					"installedVersion": "2.9.0",
+					"dependencyType": null,
+					"declaredVersion": null,
+					"projectSnapshotRef": "c59a6cc4d3acbac3cf2a3bc678c2626fc60b3db41f3f0f7f9bd5dcb35c62f4be",
+					"sourceType": "real",
+					"evidence": {
+						"manifestPath": null,
+						"lockfilePath": "package-lock.json",
+						"lockfileVersion": 3,
+						"packageEntry": "node_modules/yaml",
+						"collectedAt": "2026-12-13T12:51:41.677Z",
+						"coverage": "lock_excerpt"
+					}
+				}
+			},
+			{
+				"kind": "load_releases",
+				"value": {
+					"kind": "ok",
+					"packageName": "yaml",
+					"installedVersion": "2.9.0",
+					"targetVersion": "2.9.1",
+					"repository": "eemeli/yaml",
+					"coverage": {
+						"status": "incomplete",
+						"source": "offline",
+						"requests": 0,
+						"pagesFetched": 0,
+						"records": 1,
+						"gaps": [
+							"unverified_collection"
+						],
+						"versionHistory": "unverified",
+						"skipped": {
+							"draft": 0,
+							"prerelease": 0,
+							"otherPackage": 0,
+							"invalidTag": 0,
+							"outside": 0
+						}
+					},
+					"releases": [
+						{
+							"version": "2.9.1",
+							"releaseId": 387316667,
+							"tagName": "v2.9.1",
+							"releaseUrl": "https://github.com/eemeli/yaml/releases/tag/v2.9.1",
+							"snapshotRef": "3ddc2c80822693d63b617acfd9354b41aed7820a69637f9413f2fa23aca0ec09",
+							"repository": "eemeli/yaml",
+							"collectedAt": "2026-12-13T07:08:09Z"
+						}
+					]
+				}
+			},
+			{
+				"kind": "extract_changes",
+				"value": []
+			},
+			{
+				"kind": "find_usage",
+				"value": {
+					"complete": false,
+					"imports": [],
+					"queries": []
+				}
+			},
+			{
+				"kind": "assess_impact",
+				"value": {
+					"kind": "uncertain",
+					"impactLevel": "unknown",
+					"evidenceLevel": "insufficient",
+					"reason": "missing_change"
+				}
+			}
+		],
+		"control": {
+			"matches": [
+				{
+					"kind": "named",
+					"file": "packages/coding-agent/src/utils/frontmatter.ts",
+					"line": 1,
+					"column": 10,
+					"packageName": "yaml",
+					"importPath": "yaml",
+					"exportName": "parse",
+					"localName": "parse",
+					"evidenceRef": "c59a6cc4d3acbac3cf2a3bc678c2626fc60b3db41f3f0f7f9bd5dcb35c62f4be/packages/coding-agent/src/utils/frontmatter.ts#L1C10"
+				}
+			],
+			"coverage": {
+				"status": "incomplete",
+				"filesScanned": 1,
+				"filesSkipped": 0,
+				"gaps": [
+					"excerpt"
+				]
+			},
+			"packageHits": 1,
+			"legacyHits": 0,
+			"parses": 1
+		}
+	},
+	"github": {
+		"report": {
+			"ownerId": "demo",
+			"analysisId": "yaml-291",
+			"taskId": 8,
+			"reportId": "report-8",
+			"impact": {
+				"kind": "uncertain",
+				"impactLevel": "unknown",
+				"evidenceLevel": "insufficient",
+				"reason": "missing_change"
+			},
+			"evidenceRefs": [
+				"8/read_dependency",
+				"8/load_releases",
+				"8/extract_changes",
+				"8/find_usage",
+				"8/assess_impact"
+			],
+			"skillVersion": "static-imports-2",
+			"projectId": "pi",
+			"packageName": "yaml",
+			"installedVersion": "2.9.0",
+			"targetVersion": "2.9.1",
+			"projectSnapshotRef": "c59a6cc4d3acbac3cf2a3bc678c2626fc60b3db41f3f0f7f9bd5dcb35c62f4be",
+			"releaseSnapshotRefs": [
+				"54ce7fed4c41323d11ce9d2d0f67d95b586232e64a9ed8f1098096d63cded332"
+			],
+			"extractorVersion": "rules-1"
+		},
+		"evidence": [
+			{
+				"kind": "read_dependency",
+				"value": {
+					"kind": "ok",
+					"packageName": "yaml",
+					"installedVersion": "2.9.0",
+					"dependencyType": null,
+					"declaredVersion": null,
+					"projectSnapshotRef": "c59a6cc4d3acbac3cf2a3bc678c2626fc60b3db41f3f0f7f9bd5dcb35c62f4be",
+					"sourceType": "real",
+					"evidence": {
+						"manifestPath": null,
+						"lockfilePath": "package-lock.json",
+						"lockfileVersion": 3,
+						"packageEntry": "node_modules/yaml",
+						"collectedAt": "2026-12-13T12:48:15.034Z",
+						"coverage": "lock_excerpt"
+					}
+				}
+			},
+			{
+				"kind": "load_releases",
+				"value": {
+					"kind": "ok",
+					"packageName": "yaml",
+					"installedVersion": "2.9.0",
+					"targetVersion": "2.9.1",
+					"repository": "eemeli/yaml",
+					"coverage": {
+						"status": "complete",
+						"source": "github",
+						"requests": 1,
+						"pagesFetched": 1,
+						"records": 91,
+						"gaps": [],
+						"versionHistory": "unverified",
+						"skipped": {
+							"draft": 0,
+							"prerelease": 32,
+							"otherPackage": 0,
+							"invalidTag": 0,
+							"outside": 58
+						}
+					},
+					"releases": [
+						{
+							"version": "2.9.1",
+							"releaseId": 387316667,
+							"tagName": "v2.9.1",
+							"releaseUrl": "https://github.com/eemeli/yaml/releases/tag/v2.9.1",
+							"snapshotRef": "54ce7fed4c41323d11ce9d2d0f67d95b586232e64a9ed8f1098096d63cded332",
+							"repository": "eemeli/yaml",
+							"collectedAt": "2026-12-13T12:48:16.149Z"
+						}
+					]
+				}
+			},
+			{
+				"kind": "extract_changes",
+				"value": []
+			},
+			{
+				"kind": "find_usage",
+				"value": {
+					"complete": false,
+					"imports": [],
+					"queries": []
+				}
+			},
+			{
+				"kind": "assess_impact",
+				"value": {
+					"kind": "uncertain",
+					"impactLevel": "unknown",
+					"evidenceLevel": "insufficient",
+					"reason": "missing_change"
+				}
+			}
+		],
+		"control": {
+			"matches": [
+				{
+					"kind": "named",
+					"file": "packages/coding-agent/src/utils/frontmatter.ts",
+					"line": 1,
+					"column": 10,
+					"packageName": "yaml",
+					"importPath": "yaml",
+					"exportName": "parse",
+					"localName": "parse",
+					"evidenceRef": "c59a6cc4d3acbac3cf2a3bc678c2626fc60b3db41f3f0f7f9bd5dcb35c62f4be/packages/coding-agent/src/utils/frontmatter.ts#L1C10"
+				}
+			],
+			"coverage": {
+				"status": "incomplete",
+				"filesScanned": 1,
+				"filesSkipped": 0,
+				"gaps": [
+					"excerpt"
+				]
+			},
+			"packageHits": 1,
+			"legacyHits": 0,
+			"parses": 1
+		},
+		"selected": [
+			{
+				"repository": "eemeli/yaml",
+				"releaseId": 387316667,
+				"tagName": "v2.9.1",
+				"releaseUrl": "https://github.com/eemeli/yaml/releases/tag/v2.9.1",
+				"collectedAt": "2026-12-13T12:48:16.149Z",
+				"publishedAt": "2026-09-11T20:29:18Z",
+				"rawBody": "- Limit recursive merge aliases (#685, #713)\r\n- Simplify line unfolding during quoted string parsing (#714)"
+			}
+		],
+		"tools": [
+			{
+				"toolName": "read_dependency",
+				"startedAt": "2026-12-13T12:48:15.031Z",
+				"endedAt": "2026-12-13T12:48:15.034Z",
+				"durationMs": 3.654199999999946,
+				"kind": "ok",
+				"evidenceCount": 1,
+				"filesScanned": 0,
+				"requests": 0
+			},
+			{
+				"toolName": "fetch_release_range",
+				"startedAt": "2026-12-13T12:48:15.042Z",
+				"endedAt": "2026-12-13T12:48:16.161Z",
+				"durationMs": 1118.6288,
+				"kind": "ok",
+				"evidenceCount": 1,
+				"filesScanned": 0,
+				"requests": 1
+			}
+		],
+		"reused": false
+	},
+	"replay": {
+		"report": {
+			"ownerId": "demo",
+			"analysisId": "yaml-291",
+			"taskId": 8,
+			"reportId": "report-8",
+			"impact": {
+				"kind": "uncertain",
+				"impactLevel": "unknown",
+				"evidenceLevel": "insufficient",
+				"reason": "missing_change"
+			},
+			"evidenceRefs": [
+				"8/read_dependency",
+				"8/load_releases",
+				"8/extract_changes",
+				"8/find_usage",
+				"8/assess_impact"
+			],
+			"skillVersion": "static-imports-2",
+			"projectId": "pi",
+			"packageName": "yaml",
+			"installedVersion": "2.9.0",
+			"targetVersion": "2.9.1",
+			"projectSnapshotRef": "c59a6cc4d3acbac3cf2a3bc678c2626fc60b3db41f3f0f7f9bd5dcb35c62f4be",
+			"releaseSnapshotRefs": [
+				"54ce7fed4c41323d11ce9d2d0f67d95b586232e64a9ed8f1098096d63cded332"
+			],
+			"extractorVersion": "rules-1"
+		},
+		"tools": [],
+		"reused": true
+	},
+	"metrics": {
+		"projectB": {
+			"projectSnapshotRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+			"queries": 24,
+			"identical": true,
+			"hits": 16,
+			"rebuild": {
+				"reads": 24,
+				"parses": 24,
+				"buildMs": 100.21259999999961,
+				"queryMs": 0.11850000000004002,
+				"totalMs": 101.76559999999995
+			},
+			"reuse": {
+				"reads": 1,
+				"parses": 1,
+				"buildMs": 3.726199999999835,
+				"queryMs": 0.037299999999959255,
+				"totalMs": 4.110999999999876
+			},
+			"utf8": {
+				"read_dependency": {
+					"rawBytes": 437,
+					"contentBytes": 230,
+					"references": 1,
+					"requiredFieldsPresent": true
+				},
+				"fetch_release_range": {
+					"rawBytes": 389,
+					"bodyBytes": 42,
+					"contentBytes": 291,
+					"references": 1,
+					"requiredFieldsPresent": true
+				},
+				"find_symbol_usage": {
+					"rawBytes": 94,
+					"contentBytes": 319,
+					"references": 1,
+					"requiredFieldsPresent": true
+				}
+			}
+		},
+		"pi": {
+			"projectSnapshotRef": "c59a6cc4d3acbac3cf2a3bc678c2626fc60b3db41f3f0f7f9bd5dcb35c62f4be",
+			"queries": 24,
+			"identical": true,
+			"hits": 16,
+			"rebuild": {
+				"reads": 24,
+				"parses": 24,
+				"buildMs": 122.77140000000031,
+				"queryMs": 0.1340999999995347,
+				"totalMs": 124.41200000000003
+			},
+			"reuse": {
+				"reads": 1,
+				"parses": 1,
+				"buildMs": 7.193199999999933,
+				"queryMs": 0.05950000000007094,
+				"totalMs": 7.6978999999998905
+			},
+			"utf8": {
+				"read_dependency": {
+					"rawBytes": 498,
+					"contentBytes": 219,
+					"references": 1,
+					"requiredFieldsPresent": true
+				},
+				"fetch_release_range": {
+					"rawBytes": 425,
+					"bodyBytes": 107,
+					"contentBytes": 318,
+					"references": 1,
+					"requiredFieldsPresent": true
+				},
+				"find_symbol_usage": {
+					"rawBytes": 30,
+					"contentBytes": 344,
+					"references": 1,
+					"requiredFieldsPresent": true
+				}
+			}
+		}
+	},
+	"recovery": {
+		"before": {
+			"read_dependency": 1,
+			"fetch_release_range": 1,
+			"find_symbol_usage": 0
+		},
+		"after": {
+			"read_dependency": 0,
+			"fetch_release_range": 0,
+			"find_symbol_usage": 1
+		},
+		"repeated": 0,
+		"releaseSnapshotRefs": [
+			"c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+		],
+		"evidenceRefs": [
+			"8/read_dependency",
+			"8/load_releases",
+			"8/extract_changes",
+			"8/find_usage",
+			"8/assess_impact"
+		],
+		"sameReport": true,
+		"impact": "affected"
+	}
+}

@@ -8,6 +8,7 @@ import { demoRequest, freezeInput, snapshotPath } from "../src/analysis/snapshot
 import { AnalysisRecords, type Phase } from "../src/analysis/task.ts";
 import { fixtures } from "../src/dataset.ts";
 import { withAgent } from "../src/runtime/startup.ts";
+import { readRelease } from "../src/tools/fetch-release-range.ts";
 import type { Message, Stored } from "./analysis-attempt.ts";
 import { spawnExperiment } from "./experiment-child.ts";
 
@@ -23,6 +24,7 @@ const phases: Phase[] = [
 const points = {
 	created: ["created", "", "read_dependency"],
 	dependency: ["committed", "read_dependency", "load_releases"],
+	released: ["committed", "load_releases", "extract_changes"],
 	computed: ["computed", "extract_changes", "extract_changes"],
 	extracted: ["committed", "extract_changes", "find_usage"],
 	usage: ["phase_started", "find_usage", "find_usage"],
@@ -53,6 +55,7 @@ export type Trial = {
 	reports?: number;
 	final?: Stored;
 	changedInputImpact?: string;
+	toolCounts?: ReturnType<typeof checkToolCounts>;
 };
 
 export function plan(pairs = 0) {
@@ -71,6 +74,7 @@ export function plan(pairs = 0) {
 	add("H2", "expected_failure", "extracted");
 	add("I", "concurrent");
 	add("J", "recovery", "usage");
+	add("K", "recovery", "released");
 	for (let i = 1; i <= pairs; i++) {
 		add(`A-${i}`, "restart", "extracted");
 		add(`B-${i}`, "checkpoint", "extracted");
@@ -94,8 +98,9 @@ export async function runTrial(trial: Trial) {
 }
 
 async function exercise(root: string, trial: Trial) {
-	const source = trial.id === "H" ? join(root, "fixtures") : fixtures;
-	if (trial.id === "H") await cp(fixtures, source, { recursive: true });
+	const copySource = trial.id === "H" || trial.id === "K";
+	const source = copySource ? join(root, "fixtures") : fixtures;
+	if (copySource) await cp(fixtures, source, { recursive: true });
 	const directory = join(root, "data");
 	let first: Stored | undefined;
 	let previous: Point | undefined;
@@ -132,6 +137,8 @@ async function exercise(root: string, trial: Trial) {
 				);
 			}
 			if (trial.id === "H2") await unlink(snapshotPath(directory, first.input.projectSnapshotRef));
+			// Prove recovery does not reopen the input source. The pinned release remains intact.
+			if (trial.id === "K") await unlink(join(source, "releases/legacy-2.json"));
 		} else {
 			await verifyFinal(trial, path, first, source);
 		}
@@ -277,5 +284,82 @@ async function verifyFinal(trial: Trial, directory: string, first: Stored, sourc
 			trial.changedInputImpact = (await agent.lookupAnalysis(ownerId, "changed"))?.report?.impact.kind;
 			assert.equal(trial.changedInputImpact, "not_found");
 		}
+		if (trial.id === "K") {
+			const prefix = trial.attempts[1].message?.observation.before;
+			assert(prefix && saved.report);
+			const release = prefix.evidence.find((e) => e.kind === "load_releases");
+			assert(release);
+			const refs = release.value.releases.map((r) => r.snapshotRef);
+			assert.deepEqual(refs, saved.report.releaseSnapshotRefs);
+			assert.equal(refs.length, 1);
+			const { release: original } = readRelease(agent.directory, refs[0]);
+			assert.equal(original.releaseId, release.value.releases[0].releaseId);
+			assert.equal(original.rawBody, "Removed `parse` from `example-sdk/legacy`.");
+			const extracted = saved.evidence.find((e) => e.kind === "extract_changes");
+			assert(extracted);
+			assert.equal(extracted.value[0].releaseId, original.releaseId);
+			assert.equal(extracted.value[0].evidenceSnippet, original.rawBody);
+			assert.deepEqual(trial.reused, ["read_dependency", "load_releases"]);
+			trial.toolCounts = checkToolCounts(trial);
+		}
 	});
+}
+
+function checkToolCounts(trial: Trial) {
+	function count(attempt: Attempt) {
+		const calls = { read_dependency: 0, fetch_release_range: 0, find_symbol_usage: 0 };
+		assert(attempt.message);
+		for (const event of attempt.message.observation.trace) {
+			if (event.kind !== "tool") continue;
+			assert(event.tool);
+			assert.equal(event.tool.kind, "ok");
+			assert.equal(event.tool.evidenceCount, 1);
+			assert.equal(event.tool.requests, 0);
+			if (event.tool.toolName === "find_symbol_usage") assert.equal(event.tool.filesScanned, 1);
+			calls[event.tool.toolName]++;
+		}
+		return calls;
+	}
+	const before = count(trial.attempts[0]);
+	const after = count(trial.attempts[1]);
+	assert.deepEqual(before, { read_dependency: 1, fetch_release_range: 1, find_symbol_usage: 0 });
+	assert.deepEqual(after, { read_dependency: 0, fetch_release_range: 0, find_symbol_usage: 1 });
+	return { before, after, repeated: after.read_dependency + after.fetch_release_range };
+}
+
+// Across independent runs only the collection times and session-local identifiers may differ.
+export function compareAnalyses(baseline: Stored, recovered: Stored) {
+	function facts(stored: Stored) {
+		assert(stored.report);
+		const { taskId, reportId, evidenceRefs, ...report } = stored.report;
+		assert.equal(reportId, `report-${taskId}`);
+		assert.deepEqual(
+			evidenceRefs,
+			stored.evidence.map((e) => `${taskId}/${e.kind}`),
+		);
+		const evidence = structuredClone(stored.evidence);
+		for (const entry of evidence) {
+			if (entry.kind === "read_dependency") entry.value.evidence.collectedAt = "";
+			if (entry.kind === "find_usage") {
+				for (const query of entry.value.queries) query.collectedAt = "";
+			}
+		}
+		return { report, evidence, input: stored.input };
+	}
+	assert.deepEqual(facts(recovered), facts(baseline));
+}
+
+export async function runToolRecovery() {
+	const trials = plan();
+	const baseline = trials.find((t) => t.id === "A");
+	const recovered = trials.find((t) => t.id === "K");
+	assert(baseline && recovered);
+	for (const trial of [baseline, recovered]) {
+		await runTrial(trial);
+		assert.equal(trial.status, "passed", trial.error);
+	}
+	assert(baseline.final && recovered.final?.report && recovered.toolCounts);
+	compareAnalyses(baseline.final, recovered.final);
+	const { releaseSnapshotRefs, evidenceRefs, impact } = recovered.final.report;
+	return { ...recovered.toolCounts, releaseSnapshotRefs, evidenceRefs, sameReport: true, impact: impact.kind };
 }

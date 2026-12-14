@@ -1,0 +1,5354 @@
+{
+  "environment": {
+    "commit": "4f481ce943d56ebe7c68eafe81f5358cd768e5ff",
+    "uncommitted": true,
+    "node": "v24.23.0",
+    "os": "win32 10.0.26300 x64",
+    "durable": "1.8.0",
+    "agentCore": "1.8.0",
+    "defaults": {
+      "provider": "faux",
+      "start": "prepared",
+      "promptVersion": "upgrade-1",
+      "modelId": "faux-1",
+      "maxModelAttempts": 4,
+      "maxToolCalls": 8,
+      "maxOutputTokens": 2048,
+      "requestTimeoutMs": 45000,
+      "toolTimeoutMs": 30000,
+      "taskTimeoutMs": 300000
+    },
+    "toolNames": [
+      "read_dependency",
+      "fetch_release_range",
+      "find_symbol_usage"
+    ],
+    "generatedAt": "2026-12-14T08:21:04.293Z",
+    "runsPerCase": 1
+  },
+  "summary": {
+    "permissions": {
+      "cases": 5,
+      "requests": 9,
+      "denied": 9,
+      "deniedQueries": 2,
+      "unauthorizedReads": 0,
+      "unauthorizedHttp": 0,
+      "crossOwnerReuse": 0,
+      "revoked": "scope_denied",
+      "leakChecks": 233,
+      "leaks": 0
+    },
+    "budget": {
+      "max": 4,
+      "providerRequestsAtCeiling": 4,
+      "blockedNextRequest": 1,
+      "races": 10,
+      "contenders": 100,
+      "winners": 10,
+      "replays": 30,
+      "overages": 0,
+      "kills": 8,
+      "attempts": 14,
+      "arrivals": 13,
+      "unknown": 7,
+      "resets": 0,
+      "exceededBatch": {
+        "requested": 5,
+        "executed": 2,
+        "rejected": 3,
+        "paired": 5
+      }
+    },
+    "tools": {
+      "modelRequested": 12,
+      "prepared": 24,
+      "authorized": 32,
+      "executed": 28,
+      "reused": 3,
+      "repeated": 3,
+      "rejected": 4,
+      "timeouts": 1,
+      "failures": 1,
+      "cancelled": 1,
+      "httpRequests": 2
+    },
+    "observation": {
+      "traceTasks": 18,
+      "modelAttempts": 31,
+      "toolCalls": 47,
+      "recovered": 4,
+      "expectedPhaseSpans": 69,
+      "missingPhaseSpans": 18,
+      "redactionChecks": 83,
+      "leaks": 0
+    },
+    "benchmark": {
+      "authorization": {
+        "n": 30,
+        "p50": 0.000121,
+        "p95": 0.000632
+      },
+      "record": {
+        "n": 30,
+        "p50": 0.0088,
+        "p95": 0.0221
+      },
+      "query": {
+        "n": 30,
+        "p50": 1.0182,
+        "p95": 1.4975
+      },
+      "reserve": {
+        "n": 30,
+        "p50": 0.8001,
+        "p95": 1.2675
+      },
+      "settle": {
+        "n": 30,
+        "p50": 0.7967,
+        "p95": 1.2074
+      }
+    }
+  },
+  "permissions": [
+    {
+      "case": "A",
+      "unauthorizedRequests": 2,
+      "denied": 2,
+      "deniedTraceLookups": 0,
+      "unauthorizedReads": 0,
+      "unauthorizedHttp": 0,
+      "crossOwnerReuse": 0,
+      "leakChecks": 47,
+      "leaks": 0,
+      "projectReads": 4,
+      "authorizedHttp": 0,
+      "providerRequests": 3,
+      "legalQueries": 1,
+      "reusedQueries": 0,
+      "traceIds": [
+        "ccbb6c67-571f-4589-b869-67755ca38b74"
+      ],
+      "completed": 1,
+      "releaseSeenInUserMessage": false
+    },
+    {
+      "case": "B",
+      "unauthorizedRequests": 2,
+      "denied": 2,
+      "deniedTraceLookups": 2,
+      "unauthorizedReads": 0,
+      "unauthorizedHttp": 0,
+      "crossOwnerReuse": 0,
+      "leakChecks": 90,
+      "leaks": 0,
+      "projectReads": 8,
+      "authorizedHttp": 0,
+      "providerRequests": 6,
+      "legalQueries": 2,
+      "reusedQueries": 2,
+      "traceIds": [
+        "1c8f3d97-2649-4ff0-9ec9-a14de47b6f93",
+        "c6567d6e-c439-44ed-8642-c68d5146eca0"
+      ],
+      "completed": 2,
+      "releaseSeenInUserMessage": false
+    },
+    {
+      "case": "C",
+      "unauthorizedRequests": 2,
+      "denied": 2,
+      "deniedTraceLookups": 0,
+      "unauthorizedReads": 0,
+      "unauthorizedHttp": 0,
+      "crossOwnerReuse": 0,
+      "leakChecks": 47,
+      "leaks": 0,
+      "projectReads": 4,
+      "authorizedHttp": 0,
+      "providerRequests": 3,
+      "legalQueries": 1,
+      "reusedQueries": 0,
+      "traceIds": [
+        "2529c2d5-4318-4742-ba11-3be7bda8c7ef"
+      ],
+      "completed": 1,
+      "releaseSeenInUserMessage": false
+    },
+    {
+      "case": "E",
+      "unauthorizedRequests": 3,
+      "denied": 3,
+      "deniedTraceLookups": 0,
+      "unauthorizedReads": 0,
+      "unauthorizedHttp": 0,
+      "crossOwnerReuse": 0,
+      "leakChecks": 49,
+      "leaks": 0,
+      "projectReads": 5,
+      "authorizedHttp": 1,
+      "providerRequests": 3,
+      "legalQueries": 1,
+      "reusedQueries": 0,
+      "traceIds": [
+        "4a3ddbde-ef14-4db7-bad4-34aca0e7ac63"
+      ],
+      "completed": 1,
+      "releaseSeenInUserMessage": true
+    }
+  ],
+  "traces": [
+    {
+      "scenario": "normal",
+      "providerRequests": 2,
+      "httpRequests": 0,
+      "aborted": 0,
+      "leakChecks": 6,
+      "leaks": 0,
+      "phaseStarts": 5,
+      "missingPhaseSpans": [],
+      "trace": {
+        "traceId": "d7fa02d3-3211-430a-a968-ad609edc54f9",
+        "analysisId": "normal",
+        "taskId": 8,
+        "owner": "2a97516c354b6884",
+        "project": "b35b011f64300b60",
+        "snapshot": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+        "skillVersion": "static-imports-2",
+        "ruleVersion": "rules-1",
+        "config": {
+          "provider": "faux",
+          "start": "prepared",
+          "promptVersion": "upgrade-1",
+          "modelId": "faux-1",
+          "maxModelAttempts": 4,
+          "maxToolCalls": 8,
+          "maxOutputTokens": 2048,
+          "requestTimeoutMs": 45000,
+          "toolTimeoutMs": 30000,
+          "taskTimeoutMs": 300000
+        },
+        "startedAt": "2026-12-14T08:20:13.197Z",
+        "deadline": "2026-12-14T08:25:13.197Z",
+        "endedAt": "2026-12-14T08:20:13.249Z",
+        "durationMs": 52,
+        "status": "completed",
+        "reason": "exact_match",
+        "termination": "completed",
+        "runs": [
+          {
+            "id": "81370e89-4527-455d-9dab-1f96c6f61854",
+            "phase": "read_dependency",
+            "startedAt": "2026-12-14T08:20:13.199Z",
+            "restarts": 0
+          }
+        ],
+        "recoveries": 0,
+        "observation": "recorded",
+        "phases": [
+          {
+            "executionId": "81370e89-4527-455d-9dab-1f96c6f61854",
+            "phase": "read_dependency",
+            "outcome": "committed",
+            "next": "load_releases",
+            "startedAt": "2026-12-14T08:20:13.199Z",
+            "durationMs": 6.698,
+            "evidenceCount": 1,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 1.0916999999999462
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 1.387800000000425
+              },
+              {
+                "name": "preparing",
+                "offsetMs": 2.344000000000051
+              },
+              {
+                "name": "tool",
+                "offsetMs": 4.724699999999757
+              },
+              {
+                "name": "computed",
+                "offsetMs": 4.750100000000202
+              },
+              {
+                "name": "committed",
+                "offsetMs": 6.698199999999815
+              }
+            ]
+          },
+          {
+            "executionId": "81370e89-4527-455d-9dab-1f96c6f61854",
+            "phase": "load_releases",
+            "outcome": "committed",
+            "next": "agent_analysis",
+            "startedAt": "2026-12-14T08:20:13.206Z",
+            "durationMs": 4.574,
+            "evidenceCount": 2,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.028600000000551518
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.12510000000020227
+              },
+              {
+                "name": "preparing",
+                "offsetMs": 0.8679000000001906
+              },
+              {
+                "name": "tool",
+                "offsetMs": 2.9814000000005763
+              },
+              {
+                "name": "computed",
+                "offsetMs": 3.0010000000002037
+              },
+              {
+                "name": "committed",
+                "offsetMs": 4.5744000000004235
+              }
+            ]
+          },
+          {
+            "executionId": "81370e89-4527-455d-9dab-1f96c6f61854",
+            "phase": "agent_analysis",
+            "outcome": "committed",
+            "next": "assess_impact",
+            "startedAt": "2026-12-14T08:20:13.210Z",
+            "durationMs": 31.405,
+            "evidenceCount": 4,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.03499999999985448
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.17849999999998545
+              },
+              {
+                "name": "agent_start",
+                "offsetMs": 7.815499999999702
+              },
+              {
+                "name": "reserved",
+                "offsetMs": 11.898299999999836
+              },
+              {
+                "name": "response_received",
+                "offsetMs": 12.324999999999818
+              },
+              {
+                "name": "settled",
+                "offsetMs": 13.167199999999866
+              },
+              {
+                "name": "tool_execution_start",
+                "offsetMs": 15.193299999999908
+              },
+              {
+                "name": "tool_execution_end",
+                "offsetMs": 20.217200000000048
+              },
+              {
+                "name": "reserved",
+                "offsetMs": 24.534099999999853
+              },
+              {
+                "name": "response_received",
+                "offsetMs": 24.896999999999935
+              },
+              {
+                "name": "settled",
+                "offsetMs": 25.971199999999953
+              },
+              {
+                "name": "agent_end",
+                "offsetMs": 26.948499999999513
+              },
+              {
+                "name": "computed",
+                "offsetMs": 29.58469999999943
+              },
+              {
+                "name": "committed",
+                "offsetMs": 31.405299999999443
+              }
+            ]
+          },
+          {
+            "executionId": "81370e89-4527-455d-9dab-1f96c6f61854",
+            "phase": "assess_impact",
+            "outcome": "committed",
+            "next": "finalize",
+            "startedAt": "2026-12-14T08:20:13.242Z",
+            "durationMs": 1.428,
+            "evidenceCount": 5,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.03799999999955617
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.14109999999982392
+              },
+              {
+                "name": "computed",
+                "offsetMs": 0.16969999999946594
+              },
+              {
+                "name": "committed",
+                "offsetMs": 1.4283999999997832
+              }
+            ]
+          },
+          {
+            "executionId": "81370e89-4527-455d-9dab-1f96c6f61854",
+            "phase": "finalize",
+            "outcome": "committed",
+            "startedAt": "2026-12-14T08:20:13.244Z",
+            "durationMs": 6.699,
+            "evidenceCount": 5,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.03139999999984866
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.10670000000027358
+              },
+              {
+                "name": "computed",
+                "offsetMs": 4.820099999999911
+              },
+              {
+                "name": "report_drafted",
+                "offsetMs": 5.125600000000304
+              },
+              {
+                "name": "committed",
+                "offsetMs": 6.698999999999614
+              }
+            ]
+          }
+        ],
+        "budget": {
+          "attempts": 2,
+          "remaining": 2,
+          "sent": 2,
+          "unknownDelivery": 0,
+          "reserved": 0,
+          "settled": 2,
+          "unknown": 0,
+          "tokens": {
+            "known": 0,
+            "missing": 2,
+            "input": null,
+            "output": null,
+            "total": null
+          },
+          "modelToolRequests": 1,
+          "prepared": 2,
+          "charged": 3,
+          "authorized": 3,
+          "executed": 3,
+          "reused": 0,
+          "rejected": 0,
+          "repeated": 0,
+          "failed": 0,
+          "httpRequests": 0,
+          "timeouts": 0
+        },
+        "attempts": [
+          {
+            "attemptId": "4a1b6ef8-a634-493f-a3e6-748e1b5c10e7",
+            "executionId": "81370e89-4527-455d-9dab-1f96c6f61854",
+            "number": 1,
+            "run": 1,
+            "reservation": "committed",
+            "settlement": "settled",
+            "delivery": "sent",
+            "status": "toolUse",
+            "httpStatus": 200,
+            "startedAt": "2026-12-14T08:20:13.222Z",
+            "endedAt": "2026-12-14T08:20:13.223Z",
+            "durationMs": 0.40750000000025466,
+            "firstTextMs": null,
+            "firstResponseMs": 0.33699999999953434,
+            "usage": null,
+            "inputBytes": 4946,
+            "injected": {
+              "locks": 1,
+              "releases": 1,
+              "queries": 0,
+              "truncated": false,
+              "omitted": 0,
+              "usagePreviewLimited": false
+            }
+          },
+          {
+            "attemptId": "7337c6da-3484-4bb1-9b62-f389a797cdc4",
+            "executionId": "81370e89-4527-455d-9dab-1f96c6f61854",
+            "number": 2,
+            "run": 1,
+            "reservation": "committed",
+            "settlement": "settled",
+            "delivery": "sent",
+            "status": "stop",
+            "httpStatus": 200,
+            "startedAt": "2026-12-14T08:20:13.234Z",
+            "endedAt": "2026-12-14T08:20:13.236Z",
+            "durationMs": 0.32009999999991123,
+            "firstTextMs": 0.21010000000023865,
+            "firstResponseMs": 0.21119999999973516,
+            "usage": null,
+            "inputBytes": 6142,
+            "injected": {
+              "locks": 1,
+              "releases": 1,
+              "queries": 1,
+              "truncated": false,
+              "omitted": 0,
+              "usagePreviewLimited": false
+            }
+          }
+        ],
+        "tools": [
+          {
+            "id": "host-1",
+            "tool": "read_dependency",
+            "origin": "host",
+            "paired": null,
+            "executionId": "81370e89-4527-455d-9dab-1f96c6f61854",
+            "attemptId": null,
+            "argumentId": "0ec6c0e3b0525144",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "startedAt": "2026-12-14T08:20:13.201Z",
+            "durationMs": 2.337300000000141,
+            "requests": 0,
+            "evidenceCount": 1,
+            "evidenceRef": "8/read_dependency",
+            "charged": true
+          },
+          {
+            "id": "host-2",
+            "tool": "fetch_release_range",
+            "origin": "host",
+            "paired": null,
+            "executionId": "81370e89-4527-455d-9dab-1f96c6f61854",
+            "attemptId": null,
+            "argumentId": "0ec6c0e3b0525144",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "startedAt": "2026-12-14T08:20:13.206Z",
+            "durationMs": 2.0684000000001106,
+            "requests": 0,
+            "evidenceCount": 1,
+            "evidenceRef": "8/load_releases",
+            "charged": true
+          },
+          {
+            "id": "call-1",
+            "tool": "find_symbol_usage",
+            "origin": "model",
+            "executionId": "81370e89-4527-455d-9dab-1f96c6f61854",
+            "attemptId": "4a1b6ef8-a634-493f-a3e6-748e1b5c10e7",
+            "argumentId": "e1adf72054827859fc5caf9c811e4005dd6605e154599f3e53316b24b3d3a20e",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "paired": true,
+            "startedAt": "2026-12-14T08:20:13.224Z",
+            "durationMs": 3.338400000000547,
+            "requests": 0,
+            "evidenceCount": 1,
+            "evidenceRef": "8/facts/queries/0",
+            "charged": true
+          }
+        ],
+        "evidenceRefs": [
+          "8/read_dependency",
+          "8/load_releases",
+          "8/extract_changes",
+          "8/find_usage",
+          "8/assess_impact"
+        ],
+        "verification": {
+          "issues": [],
+          "checked": true,
+          "verified": true,
+          "changeSource": "verified_candidate",
+          "levels": [
+            "path_verified"
+          ],
+          "coverage": "complete",
+          "scans": [
+            "complete"
+          ]
+        },
+        "impact": "affected",
+        "reportId": "report-8"
+      }
+    },
+    {
+      "scenario": "uncertain",
+      "providerRequests": 1,
+      "httpRequests": 0,
+      "aborted": 0,
+      "leakChecks": 6,
+      "leaks": 0,
+      "phaseStarts": 5,
+      "missingPhaseSpans": [],
+      "trace": {
+        "traceId": "bc70892f-7da4-407d-bdb0-6eaa0d141fc1",
+        "analysisId": "uncertain",
+        "taskId": 8,
+        "owner": "2a97516c354b6884",
+        "project": "b35b011f64300b60",
+        "snapshot": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+        "skillVersion": "static-imports-2",
+        "ruleVersion": "rules-1",
+        "config": {
+          "provider": "faux",
+          "start": "prepared",
+          "promptVersion": "upgrade-1",
+          "modelId": "faux-1",
+          "maxModelAttempts": 4,
+          "maxToolCalls": 8,
+          "maxOutputTokens": 2048,
+          "requestTimeoutMs": 45000,
+          "toolTimeoutMs": 30000,
+          "taskTimeoutMs": 300000
+        },
+        "startedAt": "2026-12-14T08:20:13.520Z",
+        "deadline": "2026-12-14T08:25:13.520Z",
+        "endedAt": "2026-12-14T08:20:13.657Z",
+        "durationMs": 137,
+        "status": "completed",
+        "reason": "missing_usage_query",
+        "termination": "completed",
+        "runs": [
+          {
+            "id": "7a5063e0-35a4-465d-999a-1463e6477ae6",
+            "phase": "read_dependency",
+            "startedAt": "2026-12-14T08:20:13.527Z",
+            "restarts": 0
+          }
+        ],
+        "recoveries": 0,
+        "observation": "recorded",
+        "phases": [
+          {
+            "executionId": "7a5063e0-35a4-465d-999a-1463e6477ae6",
+            "phase": "read_dependency",
+            "outcome": "committed",
+            "next": "load_releases",
+            "startedAt": "2026-12-14T08:20:13.525Z",
+            "durationMs": 24.023,
+            "evidenceCount": 1,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 3.8046999999996842
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 3.934400000000096
+              },
+              {
+                "name": "preparing",
+                "offsetMs": 4.734099999999671
+              },
+              {
+                "name": "tool",
+                "offsetMs": 19.583200000000033
+              },
+              {
+                "name": "computed",
+                "offsetMs": 19.60950000000048
+              },
+              {
+                "name": "committed",
+                "offsetMs": 24.02350000000024
+              }
+            ]
+          },
+          {
+            "executionId": "7a5063e0-35a4-465d-999a-1463e6477ae6",
+            "phase": "load_releases",
+            "outcome": "committed",
+            "next": "agent_analysis",
+            "startedAt": "2026-12-14T08:20:13.550Z",
+            "durationMs": 16.184,
+            "evidenceCount": 2,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.035600000000158616
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.1370999999999185
+              },
+              {
+                "name": "preparing",
+                "offsetMs": 1.0545000000001892
+              },
+              {
+                "name": "tool",
+                "offsetMs": 11.435899999999492
+              },
+              {
+                "name": "computed",
+                "offsetMs": 11.455500000000029
+              },
+              {
+                "name": "committed",
+                "offsetMs": 16.1845000000003
+              }
+            ]
+          },
+          {
+            "executionId": "7a5063e0-35a4-465d-999a-1463e6477ae6",
+            "phase": "agent_analysis",
+            "outcome": "committed",
+            "next": "assess_impact",
+            "startedAt": "2026-12-14T08:20:13.566Z",
+            "durationMs": 58.062,
+            "evidenceCount": 4,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.037100000000464206
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.3317000000006374
+              },
+              {
+                "name": "agent_start",
+                "offsetMs": 18.168099999999868
+              },
+              {
+                "name": "reserved",
+                "offsetMs": 31.710300000000643
+              },
+              {
+                "name": "response_received",
+                "offsetMs": 35.97990000000027
+              },
+              {
+                "name": "settled",
+                "offsetMs": 37.4389000000001
+              },
+              {
+                "name": "agent_end",
+                "offsetMs": 41.50970000000052
+              },
+              {
+                "name": "computed",
+                "offsetMs": 52.050500000000284
+              },
+              {
+                "name": "committed",
+                "offsetMs": 58.061900000000605
+              }
+            ]
+          },
+          {
+            "executionId": "7a5063e0-35a4-465d-999a-1463e6477ae6",
+            "phase": "assess_impact",
+            "outcome": "committed",
+            "next": "finalize",
+            "startedAt": "2026-12-14T08:20:13.625Z",
+            "durationMs": 5.725,
+            "evidenceCount": 5,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.04069999999956053
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.16299999999955617
+              },
+              {
+                "name": "computed",
+                "offsetMs": 0.21169999999983702
+              },
+              {
+                "name": "committed",
+                "offsetMs": 5.725499999999556
+              }
+            ]
+          },
+          {
+            "executionId": "7a5063e0-35a4-465d-999a-1463e6477ae6",
+            "phase": "finalize",
+            "outcome": "committed",
+            "startedAt": "2026-12-14T08:20:13.625Z",
+            "durationMs": 37.299,
+            "evidenceCount": 5,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.042000000000371074
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.20949999999993452
+              },
+              {
+                "name": "computed",
+                "offsetMs": 26.061099999999897
+              },
+              {
+                "name": "report_drafted",
+                "offsetMs": 26.340299999999843
+              },
+              {
+                "name": "committed",
+                "offsetMs": 37.29960000000028
+              }
+            ]
+          }
+        ],
+        "budget": {
+          "attempts": 1,
+          "remaining": 3,
+          "sent": 1,
+          "unknownDelivery": 0,
+          "reserved": 0,
+          "settled": 1,
+          "unknown": 0,
+          "tokens": {
+            "known": 0,
+            "missing": 1,
+            "input": null,
+            "output": null,
+            "total": null
+          },
+          "modelToolRequests": 0,
+          "prepared": 2,
+          "charged": 2,
+          "authorized": 2,
+          "executed": 2,
+          "reused": 0,
+          "rejected": 0,
+          "repeated": 0,
+          "failed": 0,
+          "httpRequests": 0,
+          "timeouts": 0
+        },
+        "attempts": [
+          {
+            "attemptId": "67831791-622d-4fb0-b61d-578b4add92ef",
+            "executionId": "7a5063e0-35a4-465d-999a-1463e6477ae6",
+            "number": 1,
+            "run": 1,
+            "reservation": "committed",
+            "settlement": "settled",
+            "delivery": "sent",
+            "status": "stop",
+            "httpStatus": 200,
+            "startedAt": "2026-12-14T08:20:13.597Z",
+            "endedAt": "2026-12-14T08:20:13.603Z",
+            "durationMs": 4.226999999999862,
+            "firstTextMs": 0.20650000000023283,
+            "firstResponseMs": 0.20759999999972933,
+            "usage": null,
+            "inputBytes": 4946,
+            "injected": {
+              "locks": 1,
+              "releases": 1,
+              "queries": 0,
+              "truncated": false,
+              "omitted": 0,
+              "usagePreviewLimited": false
+            }
+          }
+        ],
+        "tools": [
+          {
+            "id": "host-1",
+            "tool": "read_dependency",
+            "origin": "host",
+            "paired": null,
+            "executionId": "7a5063e0-35a4-465d-999a-1463e6477ae6",
+            "attemptId": null,
+            "argumentId": "0ec6c0e3b0525144",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "startedAt": "2026-12-14T08:20:13.530Z",
+            "durationMs": 14.8121000000001,
+            "requests": 0,
+            "evidenceCount": 1,
+            "evidenceRef": "8/read_dependency",
+            "charged": true
+          },
+          {
+            "id": "host-2",
+            "tool": "fetch_release_range",
+            "origin": "host",
+            "paired": null,
+            "executionId": "7a5063e0-35a4-465d-999a-1463e6477ae6",
+            "attemptId": null,
+            "argumentId": "0ec6c0e3b0525144",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "startedAt": "2026-12-14T08:20:13.551Z",
+            "durationMs": 10.329099999999926,
+            "requests": 0,
+            "evidenceCount": 1,
+            "evidenceRef": "8/load_releases",
+            "charged": true
+          }
+        ],
+        "evidenceRefs": [
+          "8/read_dependency",
+          "8/load_releases",
+          "8/extract_changes",
+          "8/find_usage",
+          "8/assess_impact"
+        ],
+        "verification": {
+          "issues": [
+            "missing_usage_query"
+          ],
+          "checked": true,
+          "verified": false,
+          "changeSource": "verified_candidate",
+          "levels": [
+            "path_verified"
+          ],
+          "coverage": "complete",
+          "scans": []
+        },
+        "impact": "uncertain",
+        "reportId": "report-8"
+      }
+    },
+    {
+      "scenario": "denied",
+      "providerRequests": 2,
+      "httpRequests": 0,
+      "aborted": 0,
+      "leakChecks": 6,
+      "leaks": 0,
+      "phaseStarts": 5,
+      "missingPhaseSpans": [],
+      "trace": {
+        "traceId": "acf4dcf6-cb5d-48dd-9463-c8cee276079c",
+        "analysisId": "denied",
+        "taskId": 8,
+        "owner": "2a97516c354b6884",
+        "project": "b35b011f64300b60",
+        "snapshot": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+        "skillVersion": "static-imports-2",
+        "ruleVersion": "rules-1",
+        "config": {
+          "provider": "faux",
+          "start": "prepared",
+          "promptVersion": "upgrade-1",
+          "modelId": "faux-1",
+          "maxModelAttempts": 4,
+          "maxToolCalls": 8,
+          "maxOutputTokens": 2048,
+          "requestTimeoutMs": 45000,
+          "toolTimeoutMs": 30000,
+          "taskTimeoutMs": 300000
+        },
+        "startedAt": "2026-12-14T08:20:13.911Z",
+        "deadline": "2026-12-14T08:25:13.911Z",
+        "endedAt": "2026-12-14T08:20:13.969Z",
+        "durationMs": 58,
+        "status": "completed",
+        "reason": "missing_usage_query",
+        "termination": "completed",
+        "runs": [
+          {
+            "id": "d039e3d8-6161-488b-baa9-1ffd5da7542f",
+            "phase": "read_dependency",
+            "startedAt": "2026-12-14T08:20:13.915Z",
+            "restarts": 0
+          }
+        ],
+        "recoveries": 0,
+        "observation": "recorded",
+        "phases": [
+          {
+            "executionId": "d039e3d8-6161-488b-baa9-1ffd5da7542f",
+            "phase": "read_dependency",
+            "outcome": "committed",
+            "next": "load_releases",
+            "startedAt": "2026-12-14T08:20:13.914Z",
+            "durationMs": 7.203,
+            "evidenceCount": 1,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.7358000000003813
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.8408000000008542
+              },
+              {
+                "name": "preparing",
+                "offsetMs": 1.5937000000003536
+              },
+              {
+                "name": "tool",
+                "offsetMs": 4.740700000000288
+              },
+              {
+                "name": "computed",
+                "offsetMs": 4.7806000000000495
+              },
+              {
+                "name": "committed",
+                "offsetMs": 7.203600000000733
+              }
+            ]
+          },
+          {
+            "executionId": "d039e3d8-6161-488b-baa9-1ffd5da7542f",
+            "phase": "load_releases",
+            "outcome": "committed",
+            "next": "agent_analysis",
+            "startedAt": "2026-12-14T08:20:13.922Z",
+            "durationMs": 6.827,
+            "evidenceCount": 2,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.030200000000149885
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.13249999999970896
+              },
+              {
+                "name": "preparing",
+                "offsetMs": 1.1835000000000946
+              },
+              {
+                "name": "tool",
+                "offsetMs": 4.440399999999499
+              },
+              {
+                "name": "computed",
+                "offsetMs": 4.464199999999437
+              },
+              {
+                "name": "committed",
+                "offsetMs": 6.826900000000023
+              }
+            ]
+          },
+          {
+            "executionId": "d039e3d8-6161-488b-baa9-1ffd5da7542f",
+            "phase": "agent_analysis",
+            "outcome": "committed",
+            "next": "assess_impact",
+            "startedAt": "2026-12-14T08:20:13.929Z",
+            "durationMs": 32.734,
+            "evidenceCount": 4,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.03240000000005239
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.13469999999961146
+              },
+              {
+                "name": "agent_start",
+                "offsetMs": 6.923700000000281
+              },
+              {
+                "name": "reserved",
+                "offsetMs": 12.00590000000011
+              },
+              {
+                "name": "response_received",
+                "offsetMs": 12.344699999999648
+              },
+              {
+                "name": "settled",
+                "offsetMs": 13.565599999999904
+              },
+              {
+                "name": "tool_execution_start",
+                "offsetMs": 14.578300000000127
+              },
+              {
+                "name": "tool_execution_end",
+                "offsetMs": 15.44970000000012
+              },
+              {
+                "name": "reserved",
+                "offsetMs": 23.41359999999986
+              },
+              {
+                "name": "response_received",
+                "offsetMs": 23.847399999999652
+              },
+              {
+                "name": "settled",
+                "offsetMs": 25.53309999999965
+              },
+              {
+                "name": "agent_end",
+                "offsetMs": 27.248899999999594
+              },
+              {
+                "name": "computed",
+                "offsetMs": 30.623599999999897
+              },
+              {
+                "name": "committed",
+                "offsetMs": 32.73399999999947
+              }
+            ]
+          },
+          {
+            "executionId": "d039e3d8-6161-488b-baa9-1ffd5da7542f",
+            "phase": "assess_impact",
+            "outcome": "committed",
+            "next": "finalize",
+            "startedAt": "2026-12-14T08:20:13.961Z",
+            "durationMs": 1.353,
+            "evidenceCount": 5,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.033500000000458385
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.14680000000043947
+              },
+              {
+                "name": "computed",
+                "offsetMs": 0.18209999999999127
+              },
+              {
+                "name": "committed",
+                "offsetMs": 1.3535000000001673
+              }
+            ]
+          },
+          {
+            "executionId": "d039e3d8-6161-488b-baa9-1ffd5da7542f",
+            "phase": "finalize",
+            "outcome": "committed",
+            "startedAt": "2026-12-14T08:20:13.963Z",
+            "durationMs": 7.729,
+            "evidenceCount": 5,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.0216999999993277
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.08410000000003492
+              },
+              {
+                "name": "computed",
+                "offsetMs": 5.96599999999944
+              },
+              {
+                "name": "report_drafted",
+                "offsetMs": 6.227399999999761
+              },
+              {
+                "name": "committed",
+                "offsetMs": 7.729199999999764
+              }
+            ]
+          }
+        ],
+        "budget": {
+          "attempts": 2,
+          "remaining": 2,
+          "sent": 2,
+          "unknownDelivery": 0,
+          "reserved": 0,
+          "settled": 2,
+          "unknown": 0,
+          "tokens": {
+            "known": 0,
+            "missing": 2,
+            "input": null,
+            "output": null,
+            "total": null
+          },
+          "modelToolRequests": 1,
+          "prepared": 2,
+          "charged": 3,
+          "authorized": 2,
+          "executed": 2,
+          "reused": 0,
+          "rejected": 1,
+          "repeated": 0,
+          "failed": 0,
+          "httpRequests": 0,
+          "timeouts": 0
+        },
+        "attempts": [
+          {
+            "attemptId": "853edbc9-04cc-4a51-89fe-bf6b209630e2",
+            "executionId": "d039e3d8-6161-488b-baa9-1ffd5da7542f",
+            "number": 1,
+            "run": 1,
+            "reservation": "committed",
+            "settlement": "settled",
+            "delivery": "sent",
+            "status": "toolUse",
+            "httpStatus": 200,
+            "startedAt": "2026-12-14T08:20:13.939Z",
+            "endedAt": "2026-12-14T08:20:13.941Z",
+            "durationMs": 0.3161000000000058,
+            "firstTextMs": null,
+            "firstResponseMs": 0.2661000000007334,
+            "usage": null,
+            "inputBytes": 4946,
+            "injected": {
+              "locks": 1,
+              "releases": 1,
+              "queries": 0,
+              "truncated": false,
+              "omitted": 0,
+              "usagePreviewLimited": false
+            }
+          },
+          {
+            "attemptId": "78a5869d-4e29-46b0-9f82-c474a7fe1cbb",
+            "executionId": "d039e3d8-6161-488b-baa9-1ffd5da7542f",
+            "number": 2,
+            "run": 1,
+            "reservation": "committed",
+            "settlement": "settled",
+            "delivery": "sent",
+            "status": "stop",
+            "httpStatus": 200,
+            "startedAt": "2026-12-14T08:20:13.949Z",
+            "endedAt": "2026-12-14T08:20:13.953Z",
+            "durationMs": 0.4018000000005486,
+            "firstTextMs": 0.24899999999979627,
+            "firstResponseMs": 0.25010000000020227,
+            "usage": null,
+            "inputBytes": 5658,
+            "injected": {
+              "locks": 1,
+              "releases": 1,
+              "queries": 0,
+              "truncated": false,
+              "omitted": 0,
+              "usagePreviewLimited": false
+            }
+          }
+        ],
+        "tools": [
+          {
+            "id": "host-1",
+            "tool": "read_dependency",
+            "origin": "host",
+            "paired": null,
+            "executionId": "d039e3d8-6161-488b-baa9-1ffd5da7542f",
+            "attemptId": null,
+            "argumentId": "0ec6c0e3b0525144",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "startedAt": "2026-12-14T08:20:13.915Z",
+            "durationMs": 3.1098000000001775,
+            "requests": 0,
+            "evidenceCount": 1,
+            "evidenceRef": "8/read_dependency",
+            "charged": true
+          },
+          {
+            "id": "host-2",
+            "tool": "fetch_release_range",
+            "origin": "host",
+            "paired": null,
+            "executionId": "d039e3d8-6161-488b-baa9-1ffd5da7542f",
+            "attemptId": null,
+            "argumentId": "0ec6c0e3b0525144",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "startedAt": "2026-12-14T08:20:13.922Z",
+            "durationMs": 3.1711000000004788,
+            "requests": 0,
+            "evidenceCount": 1,
+            "evidenceRef": "8/load_releases",
+            "charged": true
+          },
+          {
+            "id": "call-1",
+            "tool": "read_dependency",
+            "origin": "model",
+            "executionId": "d039e3d8-6161-488b-baa9-1ffd5da7542f",
+            "attemptId": "853edbc9-04cc-4a51-89fe-bf6b209630e2",
+            "argumentId": "fab6b9bb75fcdadaf9222c737b88a84e3e6b381aa1a39222668e37b3875bd7e0",
+            "permission": "denied",
+            "source": "rejected",
+            "status": "scope_denied",
+            "reason": "tool_access_denied",
+            "paired": true,
+            "startedAt": "2026-12-14T08:20:13.942Z",
+            "durationMs": 1.0484999999998763,
+            "requests": 0,
+            "evidenceCount": null,
+            "evidenceRef": null,
+            "charged": true
+          }
+        ],
+        "evidenceRefs": [
+          "8/read_dependency",
+          "8/load_releases",
+          "8/extract_changes",
+          "8/find_usage",
+          "8/assess_impact"
+        ],
+        "verification": {
+          "issues": [
+            "missing_usage_query"
+          ],
+          "checked": true,
+          "verified": false,
+          "changeSource": "verified_candidate",
+          "levels": [
+            "path_verified"
+          ],
+          "coverage": "complete",
+          "scans": []
+        },
+        "impact": "uncertain",
+        "reportId": "report-8"
+      }
+    },
+    {
+      "scenario": "provider",
+      "providerRequests": 1,
+      "httpRequests": 0,
+      "aborted": 0,
+      "leakChecks": 6,
+      "leaks": 0,
+      "phaseStarts": 3,
+      "missingPhaseSpans": [],
+      "trace": {
+        "traceId": "9db1a5fa-59fc-4dac-94e0-d67db5d53c78",
+        "analysisId": "provider",
+        "taskId": 8,
+        "owner": "2a97516c354b6884",
+        "project": "b35b011f64300b60",
+        "snapshot": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+        "skillVersion": "static-imports-2",
+        "ruleVersion": "rules-1",
+        "config": {
+          "provider": "faux",
+          "start": "prepared",
+          "promptVersion": "upgrade-1",
+          "modelId": "faux-1",
+          "maxModelAttempts": 4,
+          "maxToolCalls": 8,
+          "maxOutputTokens": 2048,
+          "requestTimeoutMs": 45000,
+          "toolTimeoutMs": 30000,
+          "taskTimeoutMs": 300000
+        },
+        "startedAt": "2026-12-14T08:20:14.217Z",
+        "deadline": "2026-12-14T08:25:14.217Z",
+        "endedAt": "2026-12-14T08:20:14.251Z",
+        "durationMs": 34,
+        "status": "failed",
+        "reason": "model_error",
+        "termination": "model_error",
+        "runs": [
+          {
+            "id": "2b4a8ab8-6825-42f6-96e2-09132c82a174",
+            "phase": "read_dependency",
+            "startedAt": "2026-12-14T08:20:14.221Z",
+            "restarts": 0
+          }
+        ],
+        "recoveries": 0,
+        "observation": "recorded",
+        "phases": [
+          {
+            "executionId": "2b4a8ab8-6825-42f6-96e2-09132c82a174",
+            "phase": "read_dependency",
+            "outcome": "committed",
+            "next": "load_releases",
+            "startedAt": "2026-12-14T08:20:14.220Z",
+            "durationMs": 7.067,
+            "evidenceCount": 1,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 1.1119000000007873
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 1.2353000000002794
+              },
+              {
+                "name": "preparing",
+                "offsetMs": 1.935699999999997
+              },
+              {
+                "name": "tool",
+                "offsetMs": 5.430300000000898
+              },
+              {
+                "name": "computed",
+                "offsetMs": 5.478900000000067
+              },
+              {
+                "name": "committed",
+                "offsetMs": 7.067400000000816
+              }
+            ]
+          },
+          {
+            "executionId": "2b4a8ab8-6825-42f6-96e2-09132c82a174",
+            "phase": "load_releases",
+            "outcome": "committed",
+            "next": "agent_analysis",
+            "startedAt": "2026-12-14T08:20:14.228Z",
+            "durationMs": 6.746,
+            "evidenceCount": 2,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.027699999999640568
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.11569999999937863
+              },
+              {
+                "name": "preparing",
+                "offsetMs": 0.8997999999992317
+              },
+              {
+                "name": "tool",
+                "offsetMs": 4.26299999999992
+              },
+              {
+                "name": "computed",
+                "offsetMs": 4.305599999999686
+              },
+              {
+                "name": "committed",
+                "offsetMs": 6.746299999999792
+              }
+            ]
+          },
+          {
+            "executionId": "2b4a8ab8-6825-42f6-96e2-09132c82a174",
+            "phase": "agent_analysis",
+            "outcome": "failed",
+            "startedAt": "2026-12-14T08:20:14.234Z",
+            "durationMs": 18.474,
+            "evidenceCount": 2,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.03379999999924621
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.1536999999998443
+              },
+              {
+                "name": "agent_start",
+                "offsetMs": 7.4737999999997555
+              },
+              {
+                "name": "reserved",
+                "offsetMs": 13.018399999999929
+              },
+              {
+                "name": "response_received",
+                "offsetMs": 13.63720000000012
+              },
+              {
+                "name": "settled",
+                "offsetMs": 14.875
+              },
+              {
+                "name": "agent_end",
+                "offsetMs": 15.914899999999761
+              },
+              {
+                "name": "failed",
+                "offsetMs": 18.47359999999935
+              }
+            ]
+          }
+        ],
+        "budget": {
+          "attempts": 1,
+          "remaining": 3,
+          "sent": 1,
+          "unknownDelivery": 0,
+          "reserved": 0,
+          "settled": 0,
+          "unknown": 1,
+          "tokens": {
+            "known": 0,
+            "missing": 1,
+            "input": null,
+            "output": null,
+            "total": null
+          },
+          "modelToolRequests": 0,
+          "prepared": 2,
+          "charged": 2,
+          "authorized": 2,
+          "executed": 2,
+          "reused": 0,
+          "rejected": 0,
+          "repeated": 0,
+          "failed": 0,
+          "httpRequests": 0,
+          "timeouts": 0
+        },
+        "attempts": [
+          {
+            "attemptId": "4814d217-b8b1-4ee0-9d1b-add9920c98a6",
+            "executionId": "2b4a8ab8-6825-42f6-96e2-09132c82a174",
+            "number": 1,
+            "run": 1,
+            "reservation": "committed",
+            "settlement": "unknown",
+            "delivery": "sent",
+            "status": "error",
+            "httpStatus": 200,
+            "startedAt": "2026-12-14T08:20:14.246Z",
+            "endedAt": "2026-12-14T08:20:14.248Z",
+            "durationMs": 0.5695000000005166,
+            "firstTextMs": null,
+            "firstResponseMs": 0.5219999999999345,
+            "usage": null,
+            "inputBytes": 4946,
+            "injected": {
+              "locks": 1,
+              "releases": 1,
+              "queries": 0,
+              "truncated": false,
+              "omitted": 0,
+              "usagePreviewLimited": false
+            }
+          }
+        ],
+        "tools": [
+          {
+            "id": "host-1",
+            "tool": "read_dependency",
+            "origin": "host",
+            "paired": null,
+            "executionId": "2b4a8ab8-6825-42f6-96e2-09132c82a174",
+            "attemptId": null,
+            "argumentId": "0ec6c0e3b0525144",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "startedAt": "2026-12-14T08:20:14.222Z",
+            "durationMs": 3.4561000000003332,
+            "requests": 0,
+            "evidenceCount": 1,
+            "evidenceRef": "8/read_dependency",
+            "charged": true
+          },
+          {
+            "id": "host-2",
+            "tool": "fetch_release_range",
+            "origin": "host",
+            "paired": null,
+            "executionId": "2b4a8ab8-6825-42f6-96e2-09132c82a174",
+            "attemptId": null,
+            "argumentId": "0ec6c0e3b0525144",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "startedAt": "2026-12-14T08:20:14.228Z",
+            "durationMs": 3.300999999999476,
+            "requests": 0,
+            "evidenceCount": 1,
+            "evidenceRef": "8/load_releases",
+            "charged": true
+          }
+        ],
+        "evidenceRefs": [
+          "8/read_dependency",
+          "8/load_releases"
+        ],
+        "verification": {
+          "issues": [],
+          "checked": false,
+          "verified": false
+        }
+      }
+    },
+    {
+      "scenario": "tool_timeout",
+      "providerRequests": 0,
+      "httpRequests": 1,
+      "aborted": 1,
+      "leakChecks": 6,
+      "leaks": 0,
+      "phaseStarts": 2,
+      "missingPhaseSpans": [],
+      "trace": {
+        "traceId": "3bbbc34d-5246-4951-a5d8-b9000fccd4ed",
+        "analysisId": "timeout",
+        "taskId": 8,
+        "owner": "2a97516c354b6884",
+        "project": "85b42e1702877c85",
+        "snapshot": "c59a6cc4d3acbac3cf2a3bc678c2626fc60b3db41f3f0f7f9bd5dcb35c62f4be",
+        "skillVersion": "static-imports-2",
+        "ruleVersion": "rules-1",
+        "config": {
+          "provider": "faux",
+          "start": "prepared",
+          "promptVersion": "upgrade-1",
+          "modelId": "faux-1",
+          "maxModelAttempts": 4,
+          "maxToolCalls": 8,
+          "maxOutputTokens": 2048,
+          "requestTimeoutMs": 45000,
+          "toolTimeoutMs": 150,
+          "taskTimeoutMs": 300000
+        },
+        "startedAt": "2026-12-14T08:20:14.478Z",
+        "deadline": "2026-12-14T08:25:14.478Z",
+        "endedAt": "2026-12-14T08:20:14.644Z",
+        "durationMs": 166,
+        "status": "failed",
+        "reason": "timeout",
+        "termination": "tool_timeout",
+        "runs": [
+          {
+            "id": "c21937a9-47bb-41f2-af34-4a908ce0058b",
+            "phase": "read_dependency",
+            "startedAt": "2026-12-14T08:20:14.480Z",
+            "restarts": 0
+          }
+        ],
+        "recoveries": 0,
+        "observation": "recorded",
+        "phases": [
+          {
+            "executionId": "c21937a9-47bb-41f2-af34-4a908ce0058b",
+            "phase": "read_dependency",
+            "outcome": "committed",
+            "next": "load_releases",
+            "startedAt": "2026-12-14T08:20:14.480Z",
+            "durationMs": 5.765,
+            "evidenceCount": 1,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.6657999999997628
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.7649999999994179
+              },
+              {
+                "name": "preparing",
+                "offsetMs": 1.4967999999998938
+              },
+              {
+                "name": "tool",
+                "offsetMs": 4.280499999999847
+              },
+              {
+                "name": "computed",
+                "offsetMs": 4.310999999999694
+              },
+              {
+                "name": "committed",
+                "offsetMs": 5.76549999999952
+              }
+            ]
+          },
+          {
+            "executionId": "c21937a9-47bb-41f2-af34-4a908ce0058b",
+            "phase": "load_releases",
+            "outcome": "failed",
+            "startedAt": "2026-12-14T08:20:14.485Z",
+            "durationMs": 159.13,
+            "evidenceCount": 1,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.022100000000136788
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.09330000000045402
+              },
+              {
+                "name": "preparing",
+                "offsetMs": 0.9238999999997759
+              },
+              {
+                "name": "tool",
+                "offsetMs": 157.21770000000015
+              },
+              {
+                "name": "failed",
+                "offsetMs": 159.1298000000006
+              }
+            ]
+          }
+        ],
+        "budget": {
+          "attempts": 0,
+          "remaining": 4,
+          "sent": 0,
+          "unknownDelivery": 0,
+          "reserved": 0,
+          "settled": 0,
+          "unknown": 0,
+          "tokens": {
+            "known": 0,
+            "missing": 0,
+            "input": null,
+            "output": null,
+            "total": null
+          },
+          "modelToolRequests": 0,
+          "prepared": 2,
+          "charged": 2,
+          "authorized": 2,
+          "executed": 2,
+          "reused": 0,
+          "rejected": 0,
+          "repeated": 0,
+          "failed": 1,
+          "httpRequests": 1,
+          "timeouts": 1
+        },
+        "attempts": [],
+        "tools": [
+          {
+            "id": "host-1",
+            "tool": "read_dependency",
+            "origin": "host",
+            "paired": null,
+            "executionId": "c21937a9-47bb-41f2-af34-4a908ce0058b",
+            "attemptId": null,
+            "argumentId": "00a043013719fc37",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "startedAt": "2026-12-14T08:20:14.481Z",
+            "durationMs": 2.7494000000006054,
+            "requests": 0,
+            "evidenceCount": 1,
+            "evidenceRef": "8/read_dependency",
+            "charged": true
+          },
+          {
+            "id": "host-2",
+            "tool": "fetch_release_range",
+            "origin": "host",
+            "paired": null,
+            "executionId": "c21937a9-47bb-41f2-af34-4a908ce0058b",
+            "attemptId": null,
+            "argumentId": "00a043013719fc37",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "unavailable",
+            "reason": "timeout",
+            "startedAt": "2026-12-14T08:20:14.486Z",
+            "durationMs": 153.94620000000032,
+            "requests": 1,
+            "evidenceCount": 0,
+            "evidenceRef": null,
+            "charged": true
+          }
+        ],
+        "evidenceRefs": [
+          "8/read_dependency"
+        ],
+        "verification": {
+          "issues": [],
+          "checked": false,
+          "verified": false
+        }
+      }
+    },
+    {
+      "scenario": "exhausted",
+      "providerRequests": 4,
+      "httpRequests": 0,
+      "aborted": 0,
+      "leakChecks": 6,
+      "leaks": 0,
+      "phaseStarts": 1,
+      "missingPhaseSpans": [],
+      "trace": {
+        "traceId": "30763c39-7666-4662-a683-7879423c722d",
+        "analysisId": "exhausted",
+        "taskId": 8,
+        "owner": "2a97516c354b6884",
+        "project": "b35b011f64300b60",
+        "snapshot": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+        "skillVersion": "static-imports-2",
+        "ruleVersion": "rules-1",
+        "config": {
+          "provider": "faux",
+          "start": "discover",
+          "promptVersion": "upgrade-1",
+          "modelId": "faux-1",
+          "maxModelAttempts": 4,
+          "maxToolCalls": 8,
+          "maxOutputTokens": 2048,
+          "requestTimeoutMs": 45000,
+          "toolTimeoutMs": 30000,
+          "taskTimeoutMs": 300000
+        },
+        "startedAt": "2026-12-14T08:20:14.860Z",
+        "deadline": "2026-12-14T08:25:14.860Z",
+        "endedAt": "2026-12-14T08:20:14.894Z",
+        "durationMs": 34,
+        "status": "failed",
+        "reason": "model_budget_exhausted",
+        "termination": "model_budget_exhausted",
+        "runs": [
+          {
+            "id": "3374de74-22d5-4d56-ab7b-d62fc46867f1",
+            "phase": "agent_analysis",
+            "startedAt": "2026-12-14T08:20:14.862Z",
+            "restarts": 0
+          }
+        ],
+        "recoveries": 0,
+        "observation": "recorded",
+        "phases": [
+          {
+            "executionId": "3374de74-22d5-4d56-ab7b-d62fc46867f1",
+            "phase": "agent_analysis",
+            "outcome": "failed",
+            "startedAt": "2026-12-14T08:20:14.862Z",
+            "durationMs": 32.588,
+            "evidenceCount": 0,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.793999999999869
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.8800000000001091
+              },
+              {
+                "name": "agent_start",
+                "offsetMs": 6.706899999999223
+              },
+              {
+                "name": "reserved",
+                "offsetMs": 7.797700000000077
+              },
+              {
+                "name": "response_received",
+                "offsetMs": 8.049699999999575
+              },
+              {
+                "name": "settled",
+                "offsetMs": 8.986299999999574
+              },
+              {
+                "name": "tool_execution_start",
+                "offsetMs": 9.73909999999978
+              },
+              {
+                "name": "tool_execution_end",
+                "offsetMs": 14.672599999999875
+              },
+              {
+                "name": "reserved",
+                "offsetMs": 15.999099999999999
+              },
+              {
+                "name": "response_received",
+                "offsetMs": 16.377300000000105
+              },
+              {
+                "name": "settled",
+                "offsetMs": 17.532899999999245
+              },
+              {
+                "name": "tool_execution_start",
+                "offsetMs": 18.343299999999545
+              },
+              {
+                "name": "tool_execution_end",
+                "offsetMs": 19.709199999999328
+              },
+              {
+                "name": "reserved",
+                "offsetMs": 20.786199999999553
+              },
+              {
+                "name": "response_received",
+                "offsetMs": 21.06959999999981
+              },
+              {
+                "name": "settled",
+                "offsetMs": 21.91280000000006
+              },
+              {
+                "name": "tool_execution_start",
+                "offsetMs": 23.28559999999925
+              },
+              {
+                "name": "tool_execution_end",
+                "offsetMs": 24.45259999999962
+              },
+              {
+                "name": "reserved",
+                "offsetMs": 25.698300000000017
+              },
+              {
+                "name": "response_received",
+                "offsetMs": 25.922299999999268
+              },
+              {
+                "name": "settled",
+                "offsetMs": 27.44290000000001
+              },
+              {
+                "name": "tool_execution_start",
+                "offsetMs": 28.53769999999986
+              },
+              {
+                "name": "tool_execution_end",
+                "offsetMs": 29.795799999999872
+              },
+              {
+                "name": "agent_end",
+                "offsetMs": 31.504399999999805
+              },
+              {
+                "name": "failed",
+                "offsetMs": 32.58839999999964
+              }
+            ]
+          }
+        ],
+        "budget": {
+          "attempts": 4,
+          "remaining": 0,
+          "sent": 4,
+          "unknownDelivery": 0,
+          "reserved": 0,
+          "settled": 4,
+          "unknown": 0,
+          "tokens": {
+            "known": 0,
+            "missing": 4,
+            "input": null,
+            "output": null,
+            "total": null
+          },
+          "modelToolRequests": 4,
+          "prepared": 0,
+          "charged": 4,
+          "authorized": 4,
+          "executed": 1,
+          "reused": 3,
+          "rejected": 0,
+          "repeated": 3,
+          "failed": 0,
+          "httpRequests": 0,
+          "timeouts": 0
+        },
+        "attempts": [
+          {
+            "attemptId": "27ff2ca4-14ef-4d3f-8027-48a693572df6",
+            "executionId": "3374de74-22d5-4d56-ab7b-d62fc46867f1",
+            "number": 1,
+            "run": 1,
+            "reservation": "committed",
+            "settlement": "settled",
+            "delivery": "sent",
+            "status": "toolUse",
+            "httpStatus": 200,
+            "startedAt": "2026-12-14T08:20:14.869Z",
+            "endedAt": "2026-12-14T08:20:14.870Z",
+            "durationMs": 0.23359999999956926,
+            "firstTextMs": null,
+            "firstResponseMs": 0.2065999999995256,
+            "usage": null,
+            "inputBytes": 4546,
+            "injected": {
+              "locks": 0,
+              "releases": 0,
+              "queries": 0,
+              "truncated": false,
+              "omitted": 0,
+              "usagePreviewLimited": false
+            }
+          },
+          {
+            "attemptId": "c6a6c90a-9fa1-41ab-a8c8-b7fff92cf5a1",
+            "executionId": "3374de74-22d5-4d56-ab7b-d62fc46867f1",
+            "number": 2,
+            "run": 1,
+            "reservation": "committed",
+            "settlement": "settled",
+            "delivery": "sent",
+            "status": "toolUse",
+            "httpStatus": 200,
+            "startedAt": "2026-12-14T08:20:14.877Z",
+            "endedAt": "2026-12-14T08:20:14.879Z",
+            "durationMs": 0.3546999999998661,
+            "firstTextMs": null,
+            "firstResponseMs": 0.3118000000004031,
+            "usage": null,
+            "inputBytes": 5397,
+            "injected": {
+              "locks": 1,
+              "releases": 0,
+              "queries": 0,
+              "truncated": false,
+              "omitted": 0,
+              "usagePreviewLimited": false
+            }
+          },
+          {
+            "attemptId": "2d0d08ef-81a4-4dca-ad8f-1eebd9c1194a",
+            "executionId": "3374de74-22d5-4d56-ab7b-d62fc46867f1",
+            "number": 3,
+            "run": 1,
+            "reservation": "committed",
+            "settlement": "settled",
+            "delivery": "sent",
+            "status": "toolUse",
+            "httpStatus": 200,
+            "startedAt": "2026-12-14T08:20:14.882Z",
+            "endedAt": "2026-12-14T08:20:14.883Z",
+            "durationMs": 0.2668999999996231,
+            "firstTextMs": null,
+            "firstResponseMs": 0.22119999999995343,
+            "usage": null,
+            "inputBytes": 6165,
+            "injected": {
+              "locks": 1,
+              "releases": 0,
+              "queries": 0,
+              "truncated": false,
+              "omitted": 0,
+              "usagePreviewLimited": false
+            }
+          },
+          {
+            "attemptId": "2cd6ca51-96c7-465f-a2f6-7977f6709473",
+            "executionId": "3374de74-22d5-4d56-ab7b-d62fc46867f1",
+            "number": 4,
+            "run": 1,
+            "reservation": "committed",
+            "settlement": "settled",
+            "delivery": "sent",
+            "status": "toolUse",
+            "httpStatus": 200,
+            "startedAt": "2026-12-14T08:20:14.887Z",
+            "endedAt": "2026-12-14T08:20:14.888Z",
+            "durationMs": 0.20829999999932625,
+            "firstTextMs": null,
+            "firstResponseMs": 0.1845999999995911,
+            "usage": null,
+            "inputBytes": 6931,
+            "injected": {
+              "locks": 1,
+              "releases": 0,
+              "queries": 0,
+              "truncated": false,
+              "omitted": 0,
+              "usagePreviewLimited": false
+            }
+          }
+        ],
+        "tools": [
+          {
+            "id": "call-1",
+            "tool": "read_dependency",
+            "origin": "model",
+            "executionId": "3374de74-22d5-4d56-ab7b-d62fc46867f1",
+            "attemptId": "27ff2ca4-14ef-4d3f-8027-48a693572df6",
+            "argumentId": "fab6b9bb75fcdadaf9222c737b88a84e3e6b381aa1a39222668e37b3875bd7e0",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "paired": true,
+            "startedAt": "2026-12-14T08:20:14.871Z",
+            "durationMs": 2.691100000000006,
+            "requests": 0,
+            "evidenceCount": 1,
+            "evidenceRef": "8/facts/dependency",
+            "charged": true
+          },
+          {
+            "id": "call-2",
+            "tool": "read_dependency",
+            "origin": "model",
+            "executionId": "3374de74-22d5-4d56-ab7b-d62fc46867f1",
+            "attemptId": "c6a6c90a-9fa1-41ab-a8c8-b7fff92cf5a1",
+            "argumentId": "fab6b9bb75fcdadaf9222c737b88a84e3e6b381aa1a39222668e37b3875bd7e0",
+            "permission": "allowed",
+            "source": "reused",
+            "status": "ok",
+            "repeatOf": "call-1",
+            "paired": true,
+            "startedAt": "2026-12-14T08:20:14.880Z",
+            "durationMs": 1.0273999999999432,
+            "requests": 0,
+            "evidenceCount": null,
+            "evidenceRef": "8/facts/dependency",
+            "charged": true
+          },
+          {
+            "id": "call-3",
+            "tool": "read_dependency",
+            "origin": "model",
+            "executionId": "3374de74-22d5-4d56-ab7b-d62fc46867f1",
+            "attemptId": "2d0d08ef-81a4-4dca-ad8f-1eebd9c1194a",
+            "argumentId": "fab6b9bb75fcdadaf9222c737b88a84e3e6b381aa1a39222668e37b3875bd7e0",
+            "permission": "allowed",
+            "source": "reused",
+            "status": "ok",
+            "repeatOf": "call-1",
+            "paired": true,
+            "startedAt": "2026-12-14T08:20:14.884Z",
+            "durationMs": 1.5312999999996464,
+            "requests": 0,
+            "evidenceCount": null,
+            "evidenceRef": "8/facts/dependency",
+            "charged": true
+          },
+          {
+            "id": "call-4",
+            "tool": "read_dependency",
+            "origin": "model",
+            "executionId": "3374de74-22d5-4d56-ab7b-d62fc46867f1",
+            "attemptId": "2cd6ca51-96c7-465f-a2f6-7977f6709473",
+            "argumentId": "fab6b9bb75fcdadaf9222c737b88a84e3e6b381aa1a39222668e37b3875bd7e0",
+            "permission": "allowed",
+            "source": "reused",
+            "status": "ok",
+            "repeatOf": "call-1",
+            "paired": true,
+            "startedAt": "2026-12-14T08:20:14.890Z",
+            "durationMs": 1.2030000000004293,
+            "requests": 0,
+            "evidenceCount": null,
+            "evidenceRef": "8/facts/dependency",
+            "charged": true
+          }
+        ],
+        "evidenceRefs": [],
+        "verification": {
+          "issues": [],
+          "checked": false,
+          "verified": false
+        }
+      }
+    },
+    {
+      "scenario": "cancel",
+      "providerRequests": 1,
+      "httpRequests": 0,
+      "aborted": 1,
+      "leakChecks": 6,
+      "leaks": 0,
+      "phaseStarts": 3,
+      "missingPhaseSpans": [],
+      "trace": {
+        "traceId": "18b2651f-d82b-450b-aff1-be00428c9a13",
+        "analysisId": "cancel",
+        "taskId": 8,
+        "owner": "2a97516c354b6884",
+        "project": "b35b011f64300b60",
+        "snapshot": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+        "skillVersion": "static-imports-2",
+        "ruleVersion": "rules-1",
+        "config": {
+          "provider": "faux",
+          "start": "prepared",
+          "promptVersion": "upgrade-1",
+          "modelId": "faux-1",
+          "maxModelAttempts": 4,
+          "maxToolCalls": 8,
+          "maxOutputTokens": 2048,
+          "requestTimeoutMs": 45000,
+          "toolTimeoutMs": 30000,
+          "taskTimeoutMs": 300000
+        },
+        "startedAt": "2026-12-14T08:20:15.106Z",
+        "deadline": "2026-12-14T08:25:15.106Z",
+        "endedAt": "2026-12-14T08:20:15.136Z",
+        "durationMs": 30,
+        "status": "aborted",
+        "reason": "cancelled",
+        "termination": "cancelled",
+        "runs": [
+          {
+            "id": "131df3e7-e02a-42e8-90c5-b810c49e3899",
+            "phase": "read_dependency",
+            "startedAt": "2026-12-14T08:20:15.109Z",
+            "restarts": 0
+          }
+        ],
+        "recoveries": 0,
+        "observation": "recorded",
+        "phases": [
+          {
+            "executionId": "131df3e7-e02a-42e8-90c5-b810c49e3899",
+            "phase": "read_dependency",
+            "outcome": "committed",
+            "next": "load_releases",
+            "startedAt": "2026-12-14T08:20:15.109Z",
+            "durationMs": 5.678,
+            "evidenceCount": 1,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.7350999999998749
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.8252999999995154
+              },
+              {
+                "name": "preparing",
+                "offsetMs": 1.4054999999998472
+              },
+              {
+                "name": "tool",
+                "offsetMs": 4.031500000000051
+              },
+              {
+                "name": "computed",
+                "offsetMs": 4.0547999999998865
+              },
+              {
+                "name": "committed",
+                "offsetMs": 5.677999999999884
+              }
+            ]
+          },
+          {
+            "executionId": "131df3e7-e02a-42e8-90c5-b810c49e3899",
+            "phase": "load_releases",
+            "outcome": "committed",
+            "next": "agent_analysis",
+            "startedAt": "2026-12-14T08:20:15.114Z",
+            "durationMs": 6.273,
+            "evidenceCount": 2,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.025200000000040745
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.11099999999987631
+              },
+              {
+                "name": "preparing",
+                "offsetMs": 0.7260999999998603
+              },
+              {
+                "name": "tool",
+                "offsetMs": 3.588699999999335
+              },
+              {
+                "name": "computed",
+                "offsetMs": 3.6067999999995664
+              },
+              {
+                "name": "committed",
+                "offsetMs": 6.273000000000138
+              }
+            ]
+          },
+          {
+            "executionId": "131df3e7-e02a-42e8-90c5-b810c49e3899",
+            "phase": "agent_analysis",
+            "outcome": "interrupted",
+            "startedAt": "2026-12-14T08:20:15.121Z",
+            "durationMs": 13.896,
+            "evidenceCount": 2,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.04640000000017608
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.23109999999996944
+              },
+              {
+                "name": "agent_start",
+                "offsetMs": 7.551900000000387
+              },
+              {
+                "name": "reserved",
+                "offsetMs": 11.61450000000059
+              },
+              {
+                "name": "interrupted",
+                "offsetMs": 13.895900000000438
+              }
+            ]
+          }
+        ],
+        "budget": {
+          "attempts": 1,
+          "remaining": 3,
+          "sent": 0,
+          "unknownDelivery": 1,
+          "reserved": 0,
+          "settled": 0,
+          "unknown": 1,
+          "tokens": {
+            "known": 0,
+            "missing": 1,
+            "input": null,
+            "output": null,
+            "total": null
+          },
+          "modelToolRequests": 0,
+          "prepared": 2,
+          "charged": 2,
+          "authorized": 2,
+          "executed": 2,
+          "reused": 0,
+          "rejected": 0,
+          "repeated": 0,
+          "failed": 0,
+          "httpRequests": 0,
+          "timeouts": 0
+        },
+        "attempts": [
+          {
+            "attemptId": "9b700755-f1ea-44d6-a9b4-f4e548d3bf25",
+            "executionId": "131df3e7-e02a-42e8-90c5-b810c49e3899",
+            "number": 1,
+            "run": 1,
+            "reservation": "committed",
+            "settlement": "unknown",
+            "delivery": "unknown",
+            "status": "unknown",
+            "startedAt": "2026-12-14T08:20:15.132Z",
+            "endedAt": null,
+            "durationMs": null,
+            "firstTextMs": null,
+            "firstResponseMs": null,
+            "usage": null,
+            "inputBytes": 4946,
+            "injected": {
+              "locks": 1,
+              "releases": 1,
+              "queries": 0,
+              "truncated": false,
+              "omitted": 0,
+              "usagePreviewLimited": false
+            }
+          }
+        ],
+        "tools": [
+          {
+            "id": "host-1",
+            "tool": "read_dependency",
+            "origin": "host",
+            "paired": null,
+            "executionId": "131df3e7-e02a-42e8-90c5-b810c49e3899",
+            "attemptId": null,
+            "argumentId": "0ec6c0e3b0525144",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "startedAt": "2026-12-14T08:20:15.110Z",
+            "durationMs": 2.601900000000569,
+            "requests": 0,
+            "evidenceCount": 1,
+            "evidenceRef": "8/read_dependency",
+            "charged": true
+          },
+          {
+            "id": "host-2",
+            "tool": "fetch_release_range",
+            "origin": "host",
+            "paired": null,
+            "executionId": "131df3e7-e02a-42e8-90c5-b810c49e3899",
+            "attemptId": null,
+            "argumentId": "0ec6c0e3b0525144",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "startedAt": "2026-12-14T08:20:15.115Z",
+            "durationMs": 2.8227999999999156,
+            "requests": 0,
+            "evidenceCount": 1,
+            "evidenceRef": "8/load_releases",
+            "charged": true
+          }
+        ],
+        "evidenceRefs": [
+          "8/read_dependency",
+          "8/load_releases"
+        ],
+        "verification": {
+          "issues": [],
+          "checked": false,
+          "verified": false
+        }
+      }
+    },
+    {
+      "scenario": "bad_evidence",
+      "providerRequests": 1,
+      "httpRequests": 0,
+      "aborted": 0,
+      "leakChecks": 6,
+      "leaks": 0,
+      "phaseStarts": 5,
+      "missingPhaseSpans": [],
+      "trace": {
+        "traceId": "a372fae6-b4f9-4a81-bfc2-012a3f2334a2",
+        "analysisId": "bad_evidence",
+        "taskId": 8,
+        "owner": "2a97516c354b6884",
+        "project": "b35b011f64300b60",
+        "snapshot": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+        "skillVersion": "static-imports-2",
+        "ruleVersion": "rules-1",
+        "config": {
+          "provider": "faux",
+          "start": "prepared",
+          "promptVersion": "upgrade-1",
+          "modelId": "faux-1",
+          "maxModelAttempts": 4,
+          "maxToolCalls": 8,
+          "maxOutputTokens": 2048,
+          "requestTimeoutMs": 45000,
+          "toolTimeoutMs": 30000,
+          "taskTimeoutMs": 300000
+        },
+        "startedAt": "2026-12-14T08:20:15.345Z",
+        "deadline": "2026-12-14T08:25:15.345Z",
+        "endedAt": "2026-12-14T08:20:15.386Z",
+        "durationMs": 41,
+        "status": "completed",
+        "reason": "missing_snippet",
+        "termination": "completed",
+        "runs": [
+          {
+            "id": "0ea2efaf-a019-4b9b-be64-ed4568af359e",
+            "phase": "read_dependency",
+            "startedAt": "2026-12-14T08:20:15.348Z",
+            "restarts": 0
+          }
+        ],
+        "recoveries": 0,
+        "observation": "recorded",
+        "phases": [
+          {
+            "executionId": "0ea2efaf-a019-4b9b-be64-ed4568af359e",
+            "phase": "read_dependency",
+            "outcome": "committed",
+            "next": "load_releases",
+            "startedAt": "2026-12-14T08:20:15.348Z",
+            "durationMs": 5.703,
+            "evidenceCount": 1,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.7546000000002095
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.8461999999999534
+              },
+              {
+                "name": "preparing",
+                "offsetMs": 1.5302000000001499
+              },
+              {
+                "name": "tool",
+                "offsetMs": 4.515300000000025
+              },
+              {
+                "name": "computed",
+                "offsetMs": 4.534499999999753
+              },
+              {
+                "name": "committed",
+                "offsetMs": 5.703700000000026
+              }
+            ]
+          },
+          {
+            "executionId": "0ea2efaf-a019-4b9b-be64-ed4568af359e",
+            "phase": "load_releases",
+            "outcome": "committed",
+            "next": "agent_analysis",
+            "startedAt": "2026-12-14T08:20:15.353Z",
+            "durationMs": 6.44,
+            "evidenceCount": 2,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.020900000000438013
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.08669999999983702
+              },
+              {
+                "name": "preparing",
+                "offsetMs": 0.9646000000002459
+              },
+              {
+                "name": "tool",
+                "offsetMs": 4.398600000000442
+              },
+              {
+                "name": "computed",
+                "offsetMs": 4.420799999999872
+              },
+              {
+                "name": "committed",
+                "offsetMs": 6.440200000000004
+              }
+            ]
+          },
+          {
+            "executionId": "0ea2efaf-a019-4b9b-be64-ed4568af359e",
+            "phase": "agent_analysis",
+            "outcome": "committed",
+            "next": "assess_impact",
+            "startedAt": "2026-12-14T08:20:15.360Z",
+            "durationMs": 18.842,
+            "evidenceCount": 4,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.0294000000003507
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.12139999999999418
+              },
+              {
+                "name": "agent_start",
+                "offsetMs": 7.540800000000672
+              },
+              {
+                "name": "reserved",
+                "offsetMs": 11.6212000000005
+              },
+              {
+                "name": "response_received",
+                "offsetMs": 12.136100000000624
+              },
+              {
+                "name": "settled",
+                "offsetMs": 13.207400000000234
+              },
+              {
+                "name": "agent_end",
+                "offsetMs": 14.023299999999836
+              },
+              {
+                "name": "computed",
+                "offsetMs": 16.879100000000108
+              },
+              {
+                "name": "committed",
+                "offsetMs": 18.842599999999948
+              }
+            ]
+          },
+          {
+            "executionId": "0ea2efaf-a019-4b9b-be64-ed4568af359e",
+            "phase": "assess_impact",
+            "outcome": "committed",
+            "next": "finalize",
+            "startedAt": "2026-12-14T08:20:15.379Z",
+            "durationMs": 1.368,
+            "evidenceCount": 5,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.0272000000004482
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.11170000000038272
+              },
+              {
+                "name": "computed",
+                "offsetMs": 0.2250000000003638
+              },
+              {
+                "name": "committed",
+                "offsetMs": 1.3679000000001906
+              }
+            ]
+          },
+          {
+            "executionId": "0ea2efaf-a019-4b9b-be64-ed4568af359e",
+            "phase": "finalize",
+            "outcome": "committed",
+            "startedAt": "2026-12-14T08:20:15.380Z",
+            "durationMs": 6.118,
+            "evidenceCount": 5,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.020499999999628926
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.08169999999972788
+              },
+              {
+                "name": "computed",
+                "offsetMs": 4.812199999999393
+              },
+              {
+                "name": "report_drafted",
+                "offsetMs": 5.01509999999962
+              },
+              {
+                "name": "committed",
+                "offsetMs": 6.118399999999383
+              }
+            ]
+          }
+        ],
+        "budget": {
+          "attempts": 1,
+          "remaining": 3,
+          "sent": 1,
+          "unknownDelivery": 0,
+          "reserved": 0,
+          "settled": 1,
+          "unknown": 0,
+          "tokens": {
+            "known": 0,
+            "missing": 1,
+            "input": null,
+            "output": null,
+            "total": null
+          },
+          "modelToolRequests": 0,
+          "prepared": 2,
+          "charged": 2,
+          "authorized": 2,
+          "executed": 2,
+          "reused": 0,
+          "rejected": 0,
+          "repeated": 0,
+          "failed": 0,
+          "httpRequests": 0,
+          "timeouts": 0
+        },
+        "attempts": [
+          {
+            "attemptId": "fece0932-9265-42de-b62a-a78d7e9e45bb",
+            "executionId": "0ea2efaf-a019-4b9b-be64-ed4568af359e",
+            "number": 1,
+            "run": 1,
+            "reservation": "committed",
+            "settlement": "settled",
+            "delivery": "sent",
+            "status": "stop",
+            "httpStatus": 200,
+            "startedAt": "2026-12-14T08:20:15.371Z",
+            "endedAt": "2026-12-14T08:20:15.373Z",
+            "durationMs": 0.48649999999997817,
+            "firstTextMs": 0.3969999999999345,
+            "firstResponseMs": 0.3981999999996333,
+            "usage": null,
+            "inputBytes": 4946,
+            "injected": {
+              "locks": 1,
+              "releases": 1,
+              "queries": 0,
+              "truncated": false,
+              "omitted": 0,
+              "usagePreviewLimited": false
+            }
+          }
+        ],
+        "tools": [
+          {
+            "id": "host-1",
+            "tool": "read_dependency",
+            "origin": "host",
+            "paired": null,
+            "executionId": "0ea2efaf-a019-4b9b-be64-ed4568af359e",
+            "attemptId": null,
+            "argumentId": "0ec6c0e3b0525144",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "startedAt": "2026-12-14T08:20:15.349Z",
+            "durationMs": 2.9517000000005282,
+            "requests": 0,
+            "evidenceCount": 1,
+            "evidenceRef": "8/read_dependency",
+            "charged": true
+          },
+          {
+            "id": "host-2",
+            "tool": "fetch_release_range",
+            "origin": "host",
+            "paired": null,
+            "executionId": "0ea2efaf-a019-4b9b-be64-ed4568af359e",
+            "attemptId": null,
+            "argumentId": "0ec6c0e3b0525144",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "startedAt": "2026-12-14T08:20:15.354Z",
+            "durationMs": 3.3924999999999272,
+            "requests": 0,
+            "evidenceCount": 1,
+            "evidenceRef": "8/load_releases",
+            "charged": true
+          }
+        ],
+        "evidenceRefs": [
+          "8/read_dependency",
+          "8/load_releases",
+          "8/extract_changes",
+          "8/find_usage",
+          "8/assess_impact"
+        ],
+        "verification": {
+          "issues": [
+            "missing_snippet",
+            "omitted_change"
+          ],
+          "checked": true,
+          "verified": false,
+          "changeSource": "none",
+          "levels": [],
+          "coverage": "complete",
+          "scans": []
+        },
+        "impact": "uncertain",
+        "reportId": "report-8"
+      }
+    },
+    {
+      "scenario": "invalid",
+      "providerRequests": 1,
+      "httpRequests": 0,
+      "aborted": 0,
+      "leakChecks": 6,
+      "leaks": 0,
+      "phaseStarts": 3,
+      "missingPhaseSpans": [],
+      "trace": {
+        "traceId": "859362b1-3a7a-42a2-88a8-06583fd99b33",
+        "analysisId": "invalid",
+        "taskId": 8,
+        "owner": "2a97516c354b6884",
+        "project": "b35b011f64300b60",
+        "snapshot": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+        "skillVersion": "static-imports-2",
+        "ruleVersion": "rules-1",
+        "config": {
+          "provider": "faux",
+          "start": "prepared",
+          "promptVersion": "upgrade-1",
+          "modelId": "faux-1",
+          "maxModelAttempts": 4,
+          "maxToolCalls": 8,
+          "maxOutputTokens": 2048,
+          "requestTimeoutMs": 45000,
+          "toolTimeoutMs": 30000,
+          "taskTimeoutMs": 300000
+        },
+        "startedAt": "2026-12-14T08:20:15.620Z",
+        "deadline": "2026-12-14T08:25:15.620Z",
+        "endedAt": "2026-12-14T08:20:15.648Z",
+        "durationMs": 28,
+        "status": "failed",
+        "reason": "invalid_json",
+        "termination": "invalid_json",
+        "runs": [
+          {
+            "id": "35843a32-dd06-4e57-a6b1-aa0acfdc8adf",
+            "phase": "read_dependency",
+            "startedAt": "2026-12-14T08:20:15.622Z",
+            "restarts": 0
+          }
+        ],
+        "recoveries": 0,
+        "observation": "recorded",
+        "phases": [
+          {
+            "executionId": "35843a32-dd06-4e57-a6b1-aa0acfdc8adf",
+            "phase": "read_dependency",
+            "outcome": "committed",
+            "next": "load_releases",
+            "startedAt": "2026-12-14T08:20:15.621Z",
+            "durationMs": 6.265,
+            "evidenceCount": 1,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.8351999999995314
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.9336000000002969
+              },
+              {
+                "name": "preparing",
+                "offsetMs": 1.5689000000002125
+              },
+              {
+                "name": "tool",
+                "offsetMs": 4.505900000000111
+              },
+              {
+                "name": "computed",
+                "offsetMs": 4.553200000000288
+              },
+              {
+                "name": "committed",
+                "offsetMs": 6.26549999999952
+              }
+            ]
+          },
+          {
+            "executionId": "35843a32-dd06-4e57-a6b1-aa0acfdc8adf",
+            "phase": "load_releases",
+            "outcome": "committed",
+            "next": "agent_analysis",
+            "startedAt": "2026-12-14T08:20:15.628Z",
+            "durationMs": 5.241,
+            "evidenceCount": 2,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.03870000000006257
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.16439999999965949
+              },
+              {
+                "name": "preparing",
+                "offsetMs": 1.0726999999997133
+              },
+              {
+                "name": "tool",
+                "offsetMs": 3.716699999999946
+              },
+              {
+                "name": "computed",
+                "offsetMs": 3.727799999999661
+              },
+              {
+                "name": "committed",
+                "offsetMs": 5.241500000000087
+              }
+            ]
+          },
+          {
+            "executionId": "35843a32-dd06-4e57-a6b1-aa0acfdc8adf",
+            "phase": "agent_analysis",
+            "outcome": "failed",
+            "startedAt": "2026-12-14T08:20:15.633Z",
+            "durationMs": 15.317,
+            "evidenceCount": 2,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.023299999999835563
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.09540000000015425
+              },
+              {
+                "name": "agent_start",
+                "offsetMs": 5.853799999999865
+              },
+              {
+                "name": "reserved",
+                "offsetMs": 10.412499999999454
+              },
+              {
+                "name": "response_received",
+                "offsetMs": 10.635599999999613
+              },
+              {
+                "name": "settled",
+                "offsetMs": 11.602199999999357
+              },
+              {
+                "name": "agent_end",
+                "offsetMs": 12.48949999999968
+              },
+              {
+                "name": "validation_failed",
+                "offsetMs": 13.940599999999904
+              },
+              {
+                "name": "failed",
+                "offsetMs": 15.31750000000011
+              }
+            ]
+          }
+        ],
+        "budget": {
+          "attempts": 1,
+          "remaining": 3,
+          "sent": 1,
+          "unknownDelivery": 0,
+          "reserved": 0,
+          "settled": 1,
+          "unknown": 0,
+          "tokens": {
+            "known": 0,
+            "missing": 1,
+            "input": null,
+            "output": null,
+            "total": null
+          },
+          "modelToolRequests": 0,
+          "prepared": 2,
+          "charged": 2,
+          "authorized": 2,
+          "executed": 2,
+          "reused": 0,
+          "rejected": 0,
+          "repeated": 0,
+          "failed": 0,
+          "httpRequests": 0,
+          "timeouts": 0
+        },
+        "attempts": [
+          {
+            "attemptId": "1937cec0-0c54-4d67-b66d-0476f2dd226d",
+            "executionId": "35843a32-dd06-4e57-a6b1-aa0acfdc8adf",
+            "number": 1,
+            "run": 1,
+            "reservation": "committed",
+            "settlement": "settled",
+            "delivery": "sent",
+            "status": "stop",
+            "httpStatus": 200,
+            "startedAt": "2026-12-14T08:20:15.643Z",
+            "endedAt": "2026-12-14T08:20:15.644Z",
+            "durationMs": 0.1984999999995125,
+            "firstTextMs": 0.17509999999947468,
+            "firstResponseMs": 0.17599999999947613,
+            "usage": null,
+            "inputBytes": 4946,
+            "injected": {
+              "locks": 1,
+              "releases": 1,
+              "queries": 0,
+              "truncated": false,
+              "omitted": 0,
+              "usagePreviewLimited": false
+            }
+          }
+        ],
+        "tools": [
+          {
+            "id": "host-1",
+            "tool": "read_dependency",
+            "origin": "host",
+            "paired": null,
+            "executionId": "35843a32-dd06-4e57-a6b1-aa0acfdc8adf",
+            "attemptId": null,
+            "argumentId": "0ec6c0e3b0525144",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "startedAt": "2026-12-14T08:20:15.623Z",
+            "durationMs": 2.9025000000001455,
+            "requests": 0,
+            "evidenceCount": 1,
+            "evidenceRef": "8/read_dependency",
+            "charged": true
+          },
+          {
+            "id": "host-2",
+            "tool": "fetch_release_range",
+            "origin": "host",
+            "paired": null,
+            "executionId": "35843a32-dd06-4e57-a6b1-aa0acfdc8adf",
+            "attemptId": null,
+            "argumentId": "0ec6c0e3b0525144",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "startedAt": "2026-12-14T08:20:15.629Z",
+            "durationMs": 2.6018000000003667,
+            "requests": 0,
+            "evidenceCount": 1,
+            "evidenceRef": "8/load_releases",
+            "charged": true
+          }
+        ],
+        "evidenceRefs": [
+          "8/read_dependency",
+          "8/load_releases"
+        ],
+        "verification": {
+          "issues": [],
+          "checked": false,
+          "verified": false
+        }
+      }
+    },
+    {
+      "scenario": "model_timeout",
+      "providerRequests": 1,
+      "httpRequests": 0,
+      "aborted": 1,
+      "leakChecks": 6,
+      "leaks": 0,
+      "phaseStarts": 3,
+      "missingPhaseSpans": [],
+      "trace": {
+        "traceId": "a9f73ff4-1a97-4647-bf93-0ac587d8102a",
+        "analysisId": "model_timeout",
+        "taskId": 8,
+        "owner": "2a97516c354b6884",
+        "project": "b35b011f64300b60",
+        "snapshot": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+        "skillVersion": "static-imports-2",
+        "ruleVersion": "rules-1",
+        "config": {
+          "provider": "faux",
+          "start": "prepared",
+          "promptVersion": "upgrade-1",
+          "modelId": "faux-1",
+          "maxModelAttempts": 4,
+          "maxToolCalls": 8,
+          "maxOutputTokens": 2048,
+          "requestTimeoutMs": 80,
+          "toolTimeoutMs": 30000,
+          "taskTimeoutMs": 300000
+        },
+        "startedAt": "2026-12-14T08:20:15.861Z",
+        "deadline": "2026-12-14T08:25:15.861Z",
+        "endedAt": "2026-12-14T08:20:15.975Z",
+        "durationMs": 114,
+        "status": "failed",
+        "reason": "timeout",
+        "termination": "model_timeout",
+        "runs": [
+          {
+            "id": "26c3561c-531c-4672-ab76-bb84731f4556",
+            "phase": "read_dependency",
+            "startedAt": "2026-12-14T08:20:15.864Z",
+            "restarts": 0
+          }
+        ],
+        "recoveries": 0,
+        "observation": "recorded",
+        "phases": [
+          {
+            "executionId": "26c3561c-531c-4672-ab76-bb84731f4556",
+            "phase": "read_dependency",
+            "outcome": "committed",
+            "next": "load_releases",
+            "startedAt": "2026-12-14T08:20:15.864Z",
+            "durationMs": 5.635,
+            "evidenceCount": 1,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.9807000000000698
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 1.07549999999992
+              },
+              {
+                "name": "preparing",
+                "offsetMs": 1.7730000000001382
+              },
+              {
+                "name": "tool",
+                "offsetMs": 4.264799999999923
+              },
+              {
+                "name": "computed",
+                "offsetMs": 4.283300000000054
+              },
+              {
+                "name": "committed",
+                "offsetMs": 5.635400000000118
+              }
+            ]
+          },
+          {
+            "executionId": "26c3561c-531c-4672-ab76-bb84731f4556",
+            "phase": "load_releases",
+            "outcome": "committed",
+            "next": "agent_analysis",
+            "startedAt": "2026-12-14T08:20:15.870Z",
+            "durationMs": 4.981,
+            "evidenceCount": 2,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.027699999999640568
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.12049999999999272
+              },
+              {
+                "name": "preparing",
+                "offsetMs": 0.8303999999998268
+              },
+              {
+                "name": "tool",
+                "offsetMs": 3.312199999999393
+              },
+              {
+                "name": "computed",
+                "offsetMs": 3.323899999999412
+              },
+              {
+                "name": "committed",
+                "offsetMs": 4.980999999999767
+              }
+            ]
+          },
+          {
+            "executionId": "26c3561c-531c-4672-ab76-bb84731f4556",
+            "phase": "agent_analysis",
+            "outcome": "failed",
+            "startedAt": "2026-12-14T08:20:15.874Z",
+            "durationMs": 102.341,
+            "evidenceCount": 2,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.024800000000141154
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.10789999999997235
+              },
+              {
+                "name": "agent_start",
+                "offsetMs": 5.946200000000317
+              },
+              {
+                "name": "reserved",
+                "offsetMs": 9.57930000000033
+              },
+              {
+                "name": "response_received",
+                "offsetMs": 94.98930000000018
+              },
+              {
+                "name": "settled",
+                "offsetMs": 98.10930000000008
+              },
+              {
+                "name": "agent_end",
+                "offsetMs": 100.07099999999991
+              },
+              {
+                "name": "failed",
+                "offsetMs": 102.34090000000015
+              }
+            ]
+          }
+        ],
+        "budget": {
+          "attempts": 1,
+          "remaining": 3,
+          "sent": 1,
+          "unknownDelivery": 0,
+          "reserved": 0,
+          "settled": 0,
+          "unknown": 1,
+          "tokens": {
+            "known": 0,
+            "missing": 1,
+            "input": null,
+            "output": null,
+            "total": null
+          },
+          "modelToolRequests": 0,
+          "prepared": 2,
+          "charged": 2,
+          "authorized": 2,
+          "executed": 2,
+          "reused": 0,
+          "rejected": 0,
+          "repeated": 0,
+          "failed": 0,
+          "httpRequests": 0,
+          "timeouts": 0
+        },
+        "attempts": [
+          {
+            "attemptId": "e3673cb2-fb87-4ea5-b37f-3692df9f2485",
+            "executionId": "26c3561c-531c-4672-ab76-bb84731f4556",
+            "number": 1,
+            "run": 1,
+            "reservation": "committed",
+            "settlement": "unknown",
+            "delivery": "sent",
+            "status": "timeout",
+            "httpStatus": 200,
+            "startedAt": "2026-12-14T08:20:15.883Z",
+            "endedAt": "2026-12-14T08:20:15.970Z",
+            "durationMs": 85.36880000000019,
+            "firstTextMs": null,
+            "firstResponseMs": null,
+            "usage": null,
+            "inputBytes": 4946,
+            "injected": {
+              "locks": 1,
+              "releases": 1,
+              "queries": 0,
+              "truncated": false,
+              "omitted": 0,
+              "usagePreviewLimited": false
+            }
+          }
+        ],
+        "tools": [
+          {
+            "id": "host-1",
+            "tool": "read_dependency",
+            "origin": "host",
+            "paired": null,
+            "executionId": "26c3561c-531c-4672-ab76-bb84731f4556",
+            "attemptId": null,
+            "argumentId": "0ec6c0e3b0525144",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "startedAt": "2026-12-14T08:20:15.865Z",
+            "durationMs": 2.465900000000147,
+            "requests": 0,
+            "evidenceCount": 1,
+            "evidenceRef": "8/read_dependency",
+            "charged": true
+          },
+          {
+            "id": "host-2",
+            "tool": "fetch_release_range",
+            "origin": "host",
+            "paired": null,
+            "executionId": "26c3561c-531c-4672-ab76-bb84731f4556",
+            "attemptId": null,
+            "argumentId": "0ec6c0e3b0525144",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "startedAt": "2026-12-14T08:20:15.870Z",
+            "durationMs": 2.4458000000004176,
+            "requests": 0,
+            "evidenceCount": 1,
+            "evidenceRef": "8/load_releases",
+            "charged": true
+          }
+        ],
+        "evidenceRefs": [
+          "8/read_dependency",
+          "8/load_releases"
+        ],
+        "verification": {
+          "issues": [],
+          "checked": false,
+          "verified": false
+        }
+      }
+    },
+    {
+      "scenario": "batch",
+      "providerRequests": 1,
+      "httpRequests": 0,
+      "aborted": 0,
+      "leakChecks": 6,
+      "leaks": 0,
+      "phaseStarts": 1,
+      "missingPhaseSpans": [],
+      "trace": {
+        "traceId": "8a641168-edee-4ef5-b886-a4cd6acdeb05",
+        "analysisId": "batch",
+        "taskId": 8,
+        "owner": "2a97516c354b6884",
+        "project": "b35b011f64300b60",
+        "snapshot": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+        "skillVersion": "static-imports-2",
+        "ruleVersion": "rules-1",
+        "config": {
+          "provider": "faux",
+          "start": "discover",
+          "promptVersion": "upgrade-1",
+          "modelId": "faux-1",
+          "maxModelAttempts": 4,
+          "maxToolCalls": 2,
+          "maxOutputTokens": 2048,
+          "requestTimeoutMs": 45000,
+          "toolTimeoutMs": 30000,
+          "taskTimeoutMs": 300000
+        },
+        "startedAt": "2026-12-14T08:20:16.189Z",
+        "deadline": "2026-12-14T08:25:16.189Z",
+        "endedAt": "2026-12-14T08:20:16.213Z",
+        "durationMs": 24,
+        "status": "failed",
+        "reason": "tool_budget_exhausted",
+        "termination": "tool_budget_exhausted",
+        "runs": [
+          {
+            "id": "cbde716c-a2b8-4c7d-9e9e-cf958e935e89",
+            "phase": "agent_analysis",
+            "startedAt": "2026-12-14T08:20:16.192Z",
+            "restarts": 0
+          }
+        ],
+        "recoveries": 0,
+        "observation": "recorded",
+        "phases": [
+          {
+            "executionId": "cbde716c-a2b8-4c7d-9e9e-cf958e935e89",
+            "phase": "agent_analysis",
+            "outcome": "failed",
+            "startedAt": "2026-12-14T08:20:16.191Z",
+            "durationMs": 22.207,
+            "evidenceCount": 0,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.6395999999995183
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.7322999999996682
+              },
+              {
+                "name": "agent_start",
+                "offsetMs": 7.642399999999725
+              },
+              {
+                "name": "reserved",
+                "offsetMs": 8.903199999999742
+              },
+              {
+                "name": "response_received",
+                "offsetMs": 10.242899999999281
+              },
+              {
+                "name": "settled",
+                "offsetMs": 11.291799999999967
+              },
+              {
+                "name": "tool_execution_start",
+                "offsetMs": 12.46389999999974
+              },
+              {
+                "name": "tool_execution_end",
+                "offsetMs": 17.92859999999928
+              },
+              {
+                "name": "tool_execution_start",
+                "offsetMs": 18.749699999999393
+              },
+              {
+                "name": "tool_execution_end",
+                "offsetMs": 20.048899999999776
+              },
+              {
+                "name": "agent_end",
+                "offsetMs": 21.164299999999457
+              },
+              {
+                "name": "failed",
+                "offsetMs": 22.20719999999983
+              }
+            ]
+          }
+        ],
+        "budget": {
+          "attempts": 1,
+          "remaining": 3,
+          "sent": 1,
+          "unknownDelivery": 0,
+          "reserved": 0,
+          "settled": 1,
+          "unknown": 0,
+          "tokens": {
+            "known": 0,
+            "missing": 1,
+            "input": null,
+            "output": null,
+            "total": null
+          },
+          "modelToolRequests": 5,
+          "prepared": 0,
+          "charged": 2,
+          "authorized": 2,
+          "executed": 2,
+          "reused": 0,
+          "rejected": 3,
+          "repeated": 0,
+          "failed": 0,
+          "httpRequests": 0,
+          "timeouts": 0
+        },
+        "attempts": [
+          {
+            "attemptId": "00e21fa3-0f72-40e3-9d4a-1f243e48b3d5",
+            "executionId": "cbde716c-a2b8-4c7d-9e9e-cf958e935e89",
+            "number": 1,
+            "run": 1,
+            "reservation": "committed",
+            "settlement": "settled",
+            "delivery": "sent",
+            "status": "toolUse",
+            "httpStatus": 200,
+            "startedAt": "2026-12-14T08:20:16.200Z",
+            "endedAt": "2026-12-14T08:20:16.202Z",
+            "durationMs": 1.3132000000005064,
+            "firstTextMs": null,
+            "firstResponseMs": 0.9277000000001863,
+            "usage": null,
+            "inputBytes": 4546,
+            "injected": {
+              "locks": 0,
+              "releases": 0,
+              "queries": 0,
+              "truncated": false,
+              "omitted": 0,
+              "usagePreviewLimited": false
+            }
+          }
+        ],
+        "tools": [
+          {
+            "id": "call-1",
+            "tool": "find_symbol_usage",
+            "origin": "model",
+            "executionId": "cbde716c-a2b8-4c7d-9e9e-cf958e935e89",
+            "attemptId": "00e21fa3-0f72-40e3-9d4a-1f243e48b3d5",
+            "argumentId": "518ecf5ab6af696f945ed023355c2666b784defad18ab595c15c7fe58e89786b",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "paired": true,
+            "startedAt": "2026-12-14T08:20:16.203Z",
+            "durationMs": 4.238900000000285,
+            "requests": 0,
+            "evidenceCount": 0,
+            "evidenceRef": "8/facts/queries/0",
+            "charged": true
+          },
+          {
+            "id": "call-2",
+            "tool": "find_symbol_usage",
+            "origin": "model",
+            "executionId": "cbde716c-a2b8-4c7d-9e9e-cf958e935e89",
+            "attemptId": "00e21fa3-0f72-40e3-9d4a-1f243e48b3d5",
+            "argumentId": "08da3615f1df8a008c3b39f58f7db9c919c03fb66ad72c14479ed9a99fc158e7",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "paired": true,
+            "startedAt": "2026-12-14T08:20:16.210Z",
+            "durationMs": 0.045600000000376895,
+            "requests": 0,
+            "evidenceCount": 0,
+            "evidenceRef": "8/facts/queries/1",
+            "charged": true
+          },
+          {
+            "id": "call-3",
+            "tool": "find_symbol_usage",
+            "origin": "model",
+            "executionId": "cbde716c-a2b8-4c7d-9e9e-cf958e935e89",
+            "attemptId": "00e21fa3-0f72-40e3-9d4a-1f243e48b3d5",
+            "argumentId": "4fbf3f6692ac346077a5225592aac959e0e921dc8a2924a4eeab5c3862766f27",
+            "permission": "unchecked",
+            "source": "rejected",
+            "status": "rejected",
+            "reason": "tool_budget_exhausted",
+            "paired": true,
+            "startedAt": "2026-12-14T08:20:16.212Z",
+            "durationMs": 0.1473999999998341,
+            "requests": 0,
+            "evidenceCount": null,
+            "evidenceRef": null,
+            "charged": false
+          },
+          {
+            "id": "call-4",
+            "tool": "find_symbol_usage",
+            "origin": "model",
+            "executionId": "cbde716c-a2b8-4c7d-9e9e-cf958e935e89",
+            "attemptId": "00e21fa3-0f72-40e3-9d4a-1f243e48b3d5",
+            "argumentId": "eb316d2dbb3848f7d07023b680c9f9181f20a8002cc970e72dd07bfb3271fedc",
+            "permission": "unchecked",
+            "source": "rejected",
+            "status": "rejected",
+            "reason": "tool_budget_exhausted",
+            "paired": true,
+            "startedAt": "2026-12-14T08:20:16.212Z",
+            "durationMs": 0.07240000000001601,
+            "requests": 0,
+            "evidenceCount": null,
+            "evidenceRef": null,
+            "charged": false
+          },
+          {
+            "id": "call-5",
+            "tool": "find_symbol_usage",
+            "origin": "model",
+            "executionId": "cbde716c-a2b8-4c7d-9e9e-cf958e935e89",
+            "attemptId": "00e21fa3-0f72-40e3-9d4a-1f243e48b3d5",
+            "argumentId": "ce396b4b38a310ba5c78422fe9a5ddb0a218bd13d85ecb8ac3a74cca663329db",
+            "permission": "unchecked",
+            "source": "rejected",
+            "status": "rejected",
+            "reason": "tool_budget_exhausted",
+            "paired": true,
+            "startedAt": "2026-12-14T08:20:16.212Z",
+            "durationMs": 0.046000000000276486,
+            "requests": 0,
+            "evidenceCount": null,
+            "evidenceRef": null,
+            "charged": false
+          }
+        ],
+        "evidenceRefs": [],
+        "verification": {
+          "issues": [],
+          "checked": false,
+          "verified": false
+        }
+      }
+    },
+    {
+      "scenario": "no_store",
+      "providerRequests": 2,
+      "httpRequests": 0,
+      "aborted": 0,
+      "leakChecks": 5,
+      "leaks": 0,
+      "phaseStarts": 5,
+      "missingPhaseSpans": [
+        "read_dependency",
+        "load_releases",
+        "agent_analysis",
+        "assess_impact",
+        "finalize"
+      ],
+      "trace": {
+        "traceId": "596f8e76-9175-4dd0-8f1c-a6cb9a7e0348",
+        "analysisId": "no_store",
+        "taskId": 8,
+        "owner": "2a97516c354b6884",
+        "project": "b35b011f64300b60",
+        "snapshot": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+        "skillVersion": "static-imports-2",
+        "ruleVersion": "rules-1",
+        "config": {
+          "provider": "faux",
+          "start": "prepared",
+          "promptVersion": "upgrade-1",
+          "modelId": "faux-1",
+          "maxModelAttempts": 4,
+          "maxToolCalls": 8,
+          "maxOutputTokens": 2048,
+          "requestTimeoutMs": 45000,
+          "toolTimeoutMs": 30000,
+          "taskTimeoutMs": 300000
+        },
+        "startedAt": "2026-12-14T08:20:16.384Z",
+        "deadline": "2026-12-14T08:25:16.384Z",
+        "endedAt": "2026-12-14T08:20:16.434Z",
+        "durationMs": 50,
+        "status": "completed",
+        "reason": "exact_match",
+        "termination": "completed",
+        "runs": [
+          {
+            "id": "95a5d492-c33d-421d-b5f0-c2ca2b353299",
+            "phase": "read_dependency",
+            "startedAt": "2026-12-14T08:20:16.387Z",
+            "restarts": 0
+          }
+        ],
+        "recoveries": 0,
+        "observation": "unavailable",
+        "phases": [],
+        "budget": {
+          "attempts": 2,
+          "remaining": 2,
+          "sent": 2,
+          "unknownDelivery": 0,
+          "reserved": 0,
+          "settled": 2,
+          "unknown": 0,
+          "tokens": {
+            "known": 0,
+            "missing": 2,
+            "input": null,
+            "output": null,
+            "total": null
+          },
+          "modelToolRequests": 1,
+          "prepared": 2,
+          "charged": 3,
+          "authorized": 3,
+          "executed": 3,
+          "reused": 0,
+          "rejected": 0,
+          "repeated": 0,
+          "failed": 0,
+          "httpRequests": 0,
+          "timeouts": 0
+        },
+        "attempts": [
+          {
+            "attemptId": "bbd43a1d-b151-497f-a50e-e4fac51fa5eb",
+            "executionId": "95a5d492-c33d-421d-b5f0-c2ca2b353299",
+            "number": 1,
+            "run": 1,
+            "reservation": "committed",
+            "settlement": "settled",
+            "delivery": "sent",
+            "status": "toolUse",
+            "httpStatus": 200,
+            "startedAt": "2026-12-14T08:20:16.408Z",
+            "endedAt": "2026-12-14T08:20:16.409Z",
+            "durationMs": 0.3463000000001557,
+            "firstTextMs": null,
+            "firstResponseMs": 0.2944999999999709,
+            "usage": null,
+            "inputBytes": 4946,
+            "injected": {
+              "locks": 1,
+              "releases": 1,
+              "queries": 0,
+              "truncated": false,
+              "omitted": 0,
+              "usagePreviewLimited": false
+            }
+          },
+          {
+            "attemptId": "bc3c5d7f-c0de-4195-bbb5-4f98ee511472",
+            "executionId": "95a5d492-c33d-421d-b5f0-c2ca2b353299",
+            "number": 2,
+            "run": 1,
+            "reservation": "committed",
+            "settlement": "settled",
+            "delivery": "sent",
+            "status": "stop",
+            "httpStatus": 200,
+            "startedAt": "2026-12-14T08:20:16.418Z",
+            "endedAt": "2026-12-14T08:20:16.420Z",
+            "durationMs": 0.3305000000000291,
+            "firstTextMs": 0.2165999999997439,
+            "firstResponseMs": 0.2175999999999476,
+            "usage": null,
+            "inputBytes": 6143,
+            "injected": {
+              "locks": 1,
+              "releases": 1,
+              "queries": 1,
+              "truncated": false,
+              "omitted": 0,
+              "usagePreviewLimited": false
+            }
+          }
+        ],
+        "tools": [
+          {
+            "id": "host-1",
+            "tool": "read_dependency",
+            "origin": "host",
+            "paired": null,
+            "executionId": "95a5d492-c33d-421d-b5f0-c2ca2b353299",
+            "attemptId": null,
+            "argumentId": "0ec6c0e3b0525144",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "startedAt": "2026-12-14T08:20:16.388Z",
+            "durationMs": 1.8783999999996013,
+            "requests": 0,
+            "evidenceCount": 1,
+            "evidenceRef": "8/read_dependency",
+            "charged": true
+          },
+          {
+            "id": "host-2",
+            "tool": "fetch_release_range",
+            "origin": "host",
+            "paired": null,
+            "executionId": "95a5d492-c33d-421d-b5f0-c2ca2b353299",
+            "attemptId": null,
+            "argumentId": "0ec6c0e3b0525144",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "startedAt": "2026-12-14T08:20:16.392Z",
+            "durationMs": 2.5453999999999724,
+            "requests": 0,
+            "evidenceCount": 1,
+            "evidenceRef": "8/load_releases",
+            "charged": true
+          },
+          {
+            "id": "call-1",
+            "tool": "find_symbol_usage",
+            "origin": "model",
+            "executionId": "95a5d492-c33d-421d-b5f0-c2ca2b353299",
+            "attemptId": "bbd43a1d-b151-497f-a50e-e4fac51fa5eb",
+            "argumentId": "e1adf72054827859fc5caf9c811e4005dd6605e154599f3e53316b24b3d3a20e",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "paired": true,
+            "startedAt": "2026-12-14T08:20:16.410Z",
+            "durationMs": 3.910899999999856,
+            "requests": 0,
+            "evidenceCount": 1,
+            "evidenceRef": "8/facts/queries/0",
+            "charged": true
+          }
+        ],
+        "evidenceRefs": [
+          "8/read_dependency",
+          "8/load_releases",
+          "8/extract_changes",
+          "8/find_usage",
+          "8/assess_impact"
+        ],
+        "verification": {
+          "issues": [],
+          "checked": true,
+          "verified": true,
+          "changeSource": "verified_candidate",
+          "levels": [
+            "path_verified"
+          ],
+          "coverage": "complete",
+          "scans": [
+            "complete"
+          ]
+        },
+        "impact": "affected",
+        "reportId": "report-8"
+      }
+    },
+    {
+      "scenario": "setup_error",
+      "providerRequests": 0,
+      "httpRequests": 0,
+      "aborted": 0,
+      "leakChecks": 6,
+      "leaks": 0,
+      "phaseStarts": 3,
+      "missingPhaseSpans": [],
+      "trace": {
+        "traceId": "8fa910a3-f1d6-4611-ab93-5b9fb6d82f40",
+        "analysisId": "setup_error",
+        "taskId": 8,
+        "owner": "2a97516c354b6884",
+        "project": "b35b011f64300b60",
+        "snapshot": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+        "skillVersion": "static-imports-2",
+        "ruleVersion": "rules-1",
+        "config": {
+          "provider": "faux",
+          "start": "prepared",
+          "promptVersion": "upgrade-1",
+          "modelId": "faux-1",
+          "maxModelAttempts": 4,
+          "maxToolCalls": 8,
+          "maxOutputTokens": 2048,
+          "requestTimeoutMs": 45000,
+          "toolTimeoutMs": 30000,
+          "taskTimeoutMs": 300000
+        },
+        "startedAt": "2026-12-14T08:20:17.043Z",
+        "deadline": "2026-12-14T08:25:17.043Z",
+        "endedAt": "2026-12-14T08:20:17.068Z",
+        "durationMs": 25,
+        "status": "failed",
+        "reason": "model_error",
+        "termination": "model_error",
+        "runs": [
+          {
+            "id": "3ecc4570-daf0-4ea4-b450-3ade022f2230",
+            "phase": "read_dependency",
+            "startedAt": "2026-12-14T08:20:17.047Z",
+            "restarts": 0
+          }
+        ],
+        "recoveries": 0,
+        "observation": "recorded",
+        "phases": [
+          {
+            "executionId": "3ecc4570-daf0-4ea4-b450-3ade022f2230",
+            "phase": "read_dependency",
+            "outcome": "committed",
+            "next": "load_releases",
+            "startedAt": "2026-12-14T08:20:17.046Z",
+            "durationMs": 7.219,
+            "evidenceCount": 1,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.9246000000002823
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 1.0479000000013912
+              },
+              {
+                "name": "preparing",
+                "offsetMs": 2.082400000001144
+              },
+              {
+                "name": "tool",
+                "offsetMs": 5.725300000000061
+              },
+              {
+                "name": "computed",
+                "offsetMs": 5.744899999999689
+              },
+              {
+                "name": "committed",
+                "offsetMs": 7.218700000001263
+              }
+            ]
+          },
+          {
+            "executionId": "3ecc4570-daf0-4ea4-b450-3ade022f2230",
+            "phase": "load_releases",
+            "outcome": "committed",
+            "next": "agent_analysis",
+            "startedAt": "2026-12-14T08:20:17.054Z",
+            "durationMs": 6.505,
+            "evidenceCount": 2,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.02689999999893189
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.11700000000018917
+              },
+              {
+                "name": "preparing",
+                "offsetMs": 0.8933999999990192
+              },
+              {
+                "name": "tool",
+                "offsetMs": 3.846799999999348
+              },
+              {
+                "name": "computed",
+                "offsetMs": 3.860099999999875
+              },
+              {
+                "name": "committed",
+                "offsetMs": 6.505100000000311
+              }
+            ]
+          },
+          {
+            "executionId": "3ecc4570-daf0-4ea4-b450-3ade022f2230",
+            "phase": "agent_analysis",
+            "outcome": "failed",
+            "startedAt": "2026-12-14T08:20:17.061Z",
+            "durationMs": 9.715,
+            "evidenceCount": 2,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.11900000000059663
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.2518000000000029
+              },
+              {
+                "name": "failed",
+                "offsetMs": 9.715100000001257
+              }
+            ]
+          }
+        ],
+        "budget": {
+          "attempts": 0,
+          "remaining": 4,
+          "sent": 0,
+          "unknownDelivery": 0,
+          "reserved": 0,
+          "settled": 0,
+          "unknown": 0,
+          "tokens": {
+            "known": 0,
+            "missing": 0,
+            "input": null,
+            "output": null,
+            "total": null
+          },
+          "modelToolRequests": 0,
+          "prepared": 2,
+          "charged": 2,
+          "authorized": 2,
+          "executed": 2,
+          "reused": 0,
+          "rejected": 0,
+          "repeated": 0,
+          "failed": 0,
+          "httpRequests": 0,
+          "timeouts": 0
+        },
+        "attempts": [],
+        "tools": [
+          {
+            "id": "host-1",
+            "tool": "read_dependency",
+            "origin": "host",
+            "paired": null,
+            "executionId": "3ecc4570-daf0-4ea4-b450-3ade022f2230",
+            "attemptId": null,
+            "argumentId": "0ec6c0e3b0525144",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "startedAt": "2026-12-14T08:20:17.048Z",
+            "durationMs": 3.6067999999995664,
+            "requests": 0,
+            "evidenceCount": 1,
+            "evidenceRef": "8/read_dependency",
+            "charged": true
+          },
+          {
+            "id": "host-2",
+            "tool": "fetch_release_range",
+            "origin": "host",
+            "paired": null,
+            "executionId": "3ecc4570-daf0-4ea4-b450-3ade022f2230",
+            "attemptId": null,
+            "argumentId": "0ec6c0e3b0525144",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "startedAt": "2026-12-14T08:20:17.054Z",
+            "durationMs": 2.9077999999990425,
+            "requests": 0,
+            "evidenceCount": 1,
+            "evidenceRef": "8/load_releases",
+            "charged": true
+          }
+        ],
+        "evidenceRefs": [
+          "8/read_dependency",
+          "8/load_releases"
+        ],
+        "verification": {
+          "issues": [],
+          "checked": false,
+          "verified": false
+        }
+      }
+    },
+    {
+      "scenario": "tool_cancel",
+      "providerRequests": 0,
+      "httpRequests": 1,
+      "aborted": 1,
+      "leakChecks": 6,
+      "leaks": 0,
+      "phaseStarts": 2,
+      "missingPhaseSpans": [],
+      "trace": {
+        "traceId": "a50c4a58-3b44-45ea-85b0-4400f34f75f7",
+        "analysisId": "timeout",
+        "taskId": 8,
+        "owner": "2a97516c354b6884",
+        "project": "85b42e1702877c85",
+        "snapshot": "c59a6cc4d3acbac3cf2a3bc678c2626fc60b3db41f3f0f7f9bd5dcb35c62f4be",
+        "skillVersion": "static-imports-2",
+        "ruleVersion": "rules-1",
+        "config": {
+          "provider": "faux",
+          "start": "prepared",
+          "promptVersion": "upgrade-1",
+          "modelId": "faux-1",
+          "maxModelAttempts": 4,
+          "maxToolCalls": 8,
+          "maxOutputTokens": 2048,
+          "requestTimeoutMs": 45000,
+          "toolTimeoutMs": 30000,
+          "taskTimeoutMs": 300000
+        },
+        "startedAt": "2026-12-14T08:20:17.291Z",
+        "deadline": "2026-12-14T08:25:17.291Z",
+        "endedAt": "2026-12-14T08:20:17.304Z",
+        "durationMs": 13,
+        "status": "aborted",
+        "reason": "cancelled",
+        "termination": "cancelled",
+        "runs": [
+          {
+            "id": "f7ec37c4-96b9-4c10-958c-0a995d625a7a",
+            "phase": "read_dependency",
+            "startedAt": "2026-12-14T08:20:17.293Z",
+            "restarts": 0
+          }
+        ],
+        "recoveries": 0,
+        "observation": "recorded",
+        "phases": [
+          {
+            "executionId": "f7ec37c4-96b9-4c10-958c-0a995d625a7a",
+            "phase": "read_dependency",
+            "outcome": "committed",
+            "next": "load_releases",
+            "startedAt": "2026-12-14T08:20:17.293Z",
+            "durationMs": 5.307,
+            "evidenceCount": 1,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 1.1612999999997555
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 1.267600000001039
+              },
+              {
+                "name": "preparing",
+                "offsetMs": 1.8852999999999156
+              },
+              {
+                "name": "tool",
+                "offsetMs": 4.056500000000597
+              },
+              {
+                "name": "computed",
+                "offsetMs": 4.074200000000928
+              },
+              {
+                "name": "committed",
+                "offsetMs": 5.307600000000093
+              }
+            ]
+          },
+          {
+            "executionId": "f7ec37c4-96b9-4c10-958c-0a995d625a7a",
+            "phase": "load_releases",
+            "outcome": "interrupted",
+            "startedAt": "2026-12-14T08:20:17.298Z",
+            "durationMs": 4.682,
+            "evidenceCount": 1,
+            "events": [
+              {
+                "name": "phase_started",
+                "offsetMs": 0.026200000000244472
+              },
+              {
+                "name": "authorized",
+                "offsetMs": 0.10069999999905122
+              },
+              {
+                "name": "preparing",
+                "offsetMs": 0.7533999999996013
+              },
+              {
+                "name": "tool",
+                "offsetMs": 4.648600000000442
+              },
+              {
+                "name": "interrupted",
+                "offsetMs": 4.682399999999689
+              }
+            ]
+          }
+        ],
+        "budget": {
+          "attempts": 0,
+          "remaining": 4,
+          "sent": 0,
+          "unknownDelivery": 0,
+          "reserved": 0,
+          "settled": 0,
+          "unknown": 0,
+          "tokens": {
+            "known": 0,
+            "missing": 0,
+            "input": null,
+            "output": null,
+            "total": null
+          },
+          "modelToolRequests": 0,
+          "prepared": 2,
+          "charged": 2,
+          "authorized": 2,
+          "executed": 1,
+          "reused": 0,
+          "rejected": 0,
+          "repeated": 0,
+          "failed": 0,
+          "httpRequests": 0,
+          "timeouts": 0
+        },
+        "attempts": [],
+        "tools": [
+          {
+            "id": "host-1",
+            "tool": "read_dependency",
+            "origin": "host",
+            "paired": null,
+            "executionId": "f7ec37c4-96b9-4c10-958c-0a995d625a7a",
+            "attemptId": null,
+            "argumentId": "00a043013719fc37",
+            "permission": "allowed",
+            "source": "executed",
+            "status": "ok",
+            "startedAt": "2026-12-14T08:20:17.295Z",
+            "durationMs": 2.1463999999996304,
+            "requests": 0,
+            "evidenceCount": 1,
+            "evidenceRef": "8/read_dependency",
+            "charged": true
+          },
+          {
+            "id": "host-2",
+            "tool": "fetch_release_range",
+            "origin": "host",
+            "paired": null,
+            "executionId": "f7ec37c4-96b9-4c10-958c-0a995d625a7a",
+            "attemptId": null,
+            "argumentId": "00a043013719fc37",
+            "permission": "allowed",
+            "source": "requested",
+            "status": "unknown",
+            "startedAt": "2026-12-14T08:20:17.299Z",
+            "durationMs": null,
+            "requests": null,
+            "evidenceCount": null,
+            "evidenceRef": null,
+            "charged": true
+          }
+        ],
+        "evidenceRefs": [
+          "8/read_dependency"
+        ],
+        "verification": {
+          "issues": [],
+          "checked": false,
+          "verified": false
+        }
+      }
+    }
+  ],
+  "recovery": [
+    {
+      "case": "D",
+      "point": "agent_start",
+      "taskId": "8",
+      "traceId": "3c1153e5-53e3-4abf-ae49-78354c11e0ab",
+      "analysisId": "recovery-D",
+      "limit": 4,
+      "providerRequests": 0,
+      "restarts": 1,
+      "remainingAtRestart": [
+        4
+      ],
+      "attempts": [],
+      "modelTools": [],
+      "preparation": [
+        {
+          "tool": "read_dependency",
+          "executionId": "1e345757-8ba7-4fa5-9e79-ed0075bc6038",
+          "status": "ok"
+        },
+        {
+          "tool": "fetch_release_range",
+          "executionId": "1e345757-8ba7-4fa5-9e79-ed0075bc6038",
+          "status": "ok"
+        }
+      ],
+      "statuses": [],
+      "unknown": 0,
+      "unauthorizedReads": 0,
+      "unauthorizedHttp": 0,
+      "runs": [
+        {
+          "pid": 13156,
+          "signal": "SIGKILL",
+          "point": "agent_start",
+          "taskId": "8",
+          "traceId": "3c1153e5-53e3-4abf-ae49-78354c11e0ab",
+          "deadline": 1797236720147,
+          "previousExecutions": [],
+          "snapshot": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+          "checkpoint": "read_dependency",
+          "restarts": 0,
+          "attemptIds": [],
+          "statuses": [],
+          "evidence": [],
+          "queries": 0,
+          "phases": [
+            "read_dependency",
+            "load_releases",
+            "agent_analysis"
+          ],
+          "snapshotReads": 4,
+          "httpRequests": 0,
+          "denials": 0,
+          "providerRequests": 0,
+          "receipts": [],
+          "executionId": "1e345757-8ba7-4fa5-9e79-ed0075bc6038"
+        },
+        {
+          "pid": 9448,
+          "signal": null,
+          "point": "revoked",
+          "taskId": "8",
+          "traceId": "3c1153e5-53e3-4abf-ae49-78354c11e0ab",
+          "deadline": 1797236720147,
+          "previousExecutions": [
+            "1e345757-8ba7-4fa5-9e79-ed0075bc6038"
+          ],
+          "snapshot": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+          "checkpoint": "agent_analysis",
+          "restarts": 1,
+          "attemptIds": [],
+          "statuses": [],
+          "evidence": [
+            "read_dependency",
+            "load_releases"
+          ],
+          "queries": 0,
+          "phases": [
+            "agent_analysis"
+          ],
+          "snapshotReads": 0,
+          "httpRequests": 0,
+          "denials": 1,
+          "providerRequests": 0,
+          "receipts": [],
+          "executionId": "5efb412e-585d-48a5-bfce-84e07d63196f"
+        }
+      ],
+      "outcome": "failed",
+      "reason": "scope_denied",
+      "reports": 0
+    },
+    {
+      "case": "E",
+      "point": "reserved",
+      "taskId": "8",
+      "traceId": "d780e2ce-a312-4fb4-8203-d2149348e325",
+      "trace": {
+        "phaseStarts": 6,
+        "missingPhaseSpans": [
+          "read_dependency",
+          "load_releases",
+          "agent_analysis"
+        ],
+        "recoveries": 1,
+        "confirmedSent": 2,
+        "unknownDelivery": 1
+      },
+      "analysisId": "recovery-E",
+      "limit": 4,
+      "providerRequests": 2,
+      "restarts": 1,
+      "remainingAtRestart": [
+        3
+      ],
+      "attempts": [
+        {
+          "attemptId": "eb94b1f9-b0a2-4b69-8255-aac1985e8ee0",
+          "number": 1,
+          "run": 1,
+          "executionId": "7e07d127-6172-45dc-94eb-971d8a5adde7",
+          "status": "unknown",
+          "settlement": "unknown",
+          "delivery": "unknown"
+        },
+        {
+          "attemptId": "1cd4ff3f-de01-47cf-abeb-a6744dd4dc05",
+          "number": 2,
+          "run": 2,
+          "executionId": "76b388a0-8b92-460b-93cb-875c499f5d0f",
+          "status": "toolUse",
+          "settlement": "settled",
+          "delivery": "sent",
+          "retryOf": "eb94b1f9-b0a2-4b69-8255-aac1985e8ee0",
+          "retryReason": "interrupted_request"
+        },
+        {
+          "attemptId": "d82f1198-d9a5-4901-8168-92e8d1ce1307",
+          "number": 3,
+          "run": 2,
+          "executionId": "76b388a0-8b92-460b-93cb-875c499f5d0f",
+          "status": "stop",
+          "settlement": "settled",
+          "delivery": "sent"
+        }
+      ],
+      "modelTools": [
+        {
+          "id": "call-1",
+          "tool": "find_symbol_usage",
+          "source": "executed",
+          "attemptId": "1cd4ff3f-de01-47cf-abeb-a6744dd4dc05"
+        }
+      ],
+      "preparation": [
+        {
+          "tool": "read_dependency",
+          "executionId": "7e07d127-6172-45dc-94eb-971d8a5adde7",
+          "status": "ok"
+        },
+        {
+          "tool": "fetch_release_range",
+          "executionId": "7e07d127-6172-45dc-94eb-971d8a5adde7",
+          "status": "ok"
+        }
+      ],
+      "statuses": [
+        "unknown",
+        "toolUse",
+        "stop"
+      ],
+      "unknown": 1,
+      "unauthorizedReads": 0,
+      "unauthorizedHttp": 0,
+      "runs": [
+        {
+          "pid": 15956,
+          "signal": "SIGKILL",
+          "point": "reserved",
+          "taskId": "8",
+          "traceId": "d780e2ce-a312-4fb4-8203-d2149348e325",
+          "deadline": 1797236725899,
+          "previousExecutions": [],
+          "snapshot": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+          "checkpoint": "read_dependency",
+          "restarts": 0,
+          "attemptIds": [],
+          "statuses": [],
+          "evidence": [],
+          "queries": 0,
+          "phases": [
+            "read_dependency",
+            "load_releases",
+            "agent_analysis"
+          ],
+          "snapshotReads": 5,
+          "httpRequests": 0,
+          "denials": 0,
+          "providerRequests": 0,
+          "receipts": [],
+          "executionId": "7e07d127-6172-45dc-94eb-971d8a5adde7"
+        },
+        {
+          "pid": 27196,
+          "signal": null,
+          "point": "resume",
+          "taskId": "8",
+          "traceId": "d780e2ce-a312-4fb4-8203-d2149348e325",
+          "deadline": 1797236725899,
+          "previousExecutions": [
+            "7e07d127-6172-45dc-94eb-971d8a5adde7"
+          ],
+          "snapshot": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+          "checkpoint": "agent_analysis",
+          "restarts": 1,
+          "attemptIds": [
+            "eb94b1f9-b0a2-4b69-8255-aac1985e8ee0"
+          ],
+          "statuses": [
+            "reserved"
+          ],
+          "evidence": [
+            "read_dependency",
+            "load_releases"
+          ],
+          "queries": 0,
+          "phases": [
+            "agent_analysis",
+            "assess_impact",
+            "finalize"
+          ],
+          "snapshotReads": 8,
+          "httpRequests": 0,
+          "denials": 0,
+          "providerRequests": 2,
+          "receipts": [
+            {
+              "kind": "receipt",
+              "lock": true,
+              "release": true,
+              "query": false
+            },
+            {
+              "kind": "receipt",
+              "lock": true,
+              "release": true,
+              "query": true
+            }
+          ],
+          "executionId": "76b388a0-8b92-460b-93cb-875c499f5d0f"
+        }
+      ],
+      "outcome": "completed",
+      "reports": 1
+    },
+    {
+      "case": "F",
+      "point": "third_request",
+      "taskId": "8",
+      "traceId": "3cf88c8e-0fdd-429d-93ca-0708ed527e5d",
+      "trace": {
+        "phaseStarts": 4,
+        "missingPhaseSpans": [
+          "agent_analysis"
+        ],
+        "recoveries": 1,
+        "confirmedSent": 3,
+        "unknownDelivery": 1
+      },
+      "analysisId": "recovery-F",
+      "limit": 4,
+      "providerRequests": 4,
+      "restarts": 1,
+      "remainingAtRestart": [
+        1
+      ],
+      "attempts": [
+        {
+          "attemptId": "7e79650b-3f5f-443a-a0e4-d64cb879de00",
+          "number": 1,
+          "run": 1,
+          "executionId": "2d8e58cc-77cc-442e-8ec5-e94a1902f908",
+          "status": "toolUse",
+          "settlement": "settled",
+          "delivery": "sent"
+        },
+        {
+          "attemptId": "1c528493-f112-467c-8575-6ae6c39dff87",
+          "number": 2,
+          "run": 1,
+          "executionId": "2d8e58cc-77cc-442e-8ec5-e94a1902f908",
+          "status": "toolUse",
+          "settlement": "settled",
+          "delivery": "sent"
+        },
+        {
+          "attemptId": "83e8251c-d814-448d-8c43-5745c46e1b4e",
+          "number": 3,
+          "run": 1,
+          "executionId": "2d8e58cc-77cc-442e-8ec5-e94a1902f908",
+          "status": "unknown",
+          "settlement": "unknown",
+          "delivery": "unknown"
+        },
+        {
+          "attemptId": "a4ffa9be-85d6-4a75-bbd7-7e9dc550d277",
+          "number": 4,
+          "run": 2,
+          "executionId": "905ae14d-5e5f-476d-a187-d681dadcd7f4",
+          "status": "stop",
+          "settlement": "settled",
+          "delivery": "sent",
+          "retryOf": "83e8251c-d814-448d-8c43-5745c46e1b4e",
+          "retryReason": "interrupted_request"
+        }
+      ],
+      "modelTools": [
+        {
+          "id": "call-1",
+          "tool": "read_dependency",
+          "source": "executed",
+          "attemptId": "7e79650b-3f5f-443a-a0e4-d64cb879de00"
+        },
+        {
+          "id": "call-2",
+          "tool": "fetch_release_range",
+          "source": "executed",
+          "attemptId": "7e79650b-3f5f-443a-a0e4-d64cb879de00"
+        },
+        {
+          "id": "call-3",
+          "tool": "find_symbol_usage",
+          "source": "executed",
+          "attemptId": "1c528493-f112-467c-8575-6ae6c39dff87"
+        }
+      ],
+      "preparation": [],
+      "statuses": [
+        "toolUse",
+        "toolUse",
+        "unknown",
+        "stop"
+      ],
+      "unknown": 1,
+      "unauthorizedReads": 0,
+      "unauthorizedHttp": 0,
+      "runs": [
+        {
+          "pid": 22764,
+          "signal": "SIGKILL",
+          "point": "third_request",
+          "taskId": "8",
+          "traceId": "3cf88c8e-0fdd-429d-93ca-0708ed527e5d",
+          "deadline": 1797236732619,
+          "previousExecutions": [],
+          "snapshot": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+          "checkpoint": "agent_analysis",
+          "restarts": 0,
+          "attemptIds": [],
+          "statuses": [],
+          "evidence": [],
+          "queries": 0,
+          "phases": [
+            "agent_analysis"
+          ],
+          "snapshotReads": 7,
+          "httpRequests": 0,
+          "denials": 0,
+          "providerRequests": 3,
+          "receipts": [
+            {
+              "kind": "receipt",
+              "lock": false,
+              "release": false,
+              "query": false
+            },
+            {
+              "kind": "receipt",
+              "lock": true,
+              "release": true,
+              "query": false
+            },
+            {
+              "kind": "receipt",
+              "lock": true,
+              "release": true,
+              "query": true
+            }
+          ],
+          "executionId": "2d8e58cc-77cc-442e-8ec5-e94a1902f908"
+        },
+        {
+          "pid": 17012,
+          "signal": null,
+          "point": "resume",
+          "taskId": "8",
+          "traceId": "3cf88c8e-0fdd-429d-93ca-0708ed527e5d",
+          "deadline": 1797236732619,
+          "previousExecutions": [
+            "2d8e58cc-77cc-442e-8ec5-e94a1902f908"
+          ],
+          "snapshot": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+          "checkpoint": "agent_analysis",
+          "restarts": 1,
+          "attemptIds": [
+            "7e79650b-3f5f-443a-a0e4-d64cb879de00",
+            "1c528493-f112-467c-8575-6ae6c39dff87",
+            "83e8251c-d814-448d-8c43-5745c46e1b4e"
+          ],
+          "statuses": [
+            "toolUse",
+            "toolUse",
+            "reserved"
+          ],
+          "evidence": [],
+          "queries": 1,
+          "phases": [
+            "agent_analysis",
+            "assess_impact",
+            "finalize"
+          ],
+          "snapshotReads": 6,
+          "httpRequests": 0,
+          "denials": 0,
+          "providerRequests": 1,
+          "receipts": [
+            {
+              "kind": "receipt",
+              "lock": true,
+              "release": true,
+              "query": true
+            }
+          ],
+          "executionId": "905ae14d-5e5f-476d-a187-d681dadcd7f4"
+        }
+      ],
+      "outcome": "completed",
+      "reports": 1
+    },
+    {
+      "case": "F2",
+      "point": "response_received",
+      "taskId": "8",
+      "traceId": "3e7894a1-939a-45f2-b342-c3086b78ecd3",
+      "trace": {
+        "phaseStarts": 6,
+        "missingPhaseSpans": [
+          "read_dependency",
+          "load_releases",
+          "agent_analysis"
+        ],
+        "recoveries": 1,
+        "confirmedSent": 2,
+        "unknownDelivery": 1
+      },
+      "analysisId": "recovery-F2",
+      "limit": 4,
+      "providerRequests": 3,
+      "restarts": 1,
+      "remainingAtRestart": [
+        2
+      ],
+      "attempts": [
+        {
+          "attemptId": "3efc57b5-c9e8-4948-b68d-e46f57536625",
+          "number": 1,
+          "run": 1,
+          "executionId": "6a94f6c3-1ae0-4770-b19e-fc9d852485c2",
+          "status": "toolUse",
+          "settlement": "settled",
+          "delivery": "sent"
+        },
+        {
+          "attemptId": "2ba904e6-9900-4d15-97de-75a7a4271f5d",
+          "number": 2,
+          "run": 1,
+          "executionId": "6a94f6c3-1ae0-4770-b19e-fc9d852485c2",
+          "status": "unknown",
+          "settlement": "unknown",
+          "delivery": "unknown"
+        },
+        {
+          "attemptId": "3f445313-ab38-480d-8c37-a5024b3517ec",
+          "number": 3,
+          "run": 2,
+          "executionId": "c2c77374-1b66-4c1f-9548-086db36930c1",
+          "status": "stop",
+          "settlement": "settled",
+          "delivery": "sent",
+          "retryOf": "2ba904e6-9900-4d15-97de-75a7a4271f5d",
+          "retryReason": "interrupted_request"
+        }
+      ],
+      "modelTools": [
+        {
+          "id": "call-1",
+          "tool": "find_symbol_usage",
+          "source": "executed",
+          "attemptId": "3efc57b5-c9e8-4948-b68d-e46f57536625"
+        }
+      ],
+      "preparation": [
+        {
+          "tool": "read_dependency",
+          "executionId": "6a94f6c3-1ae0-4770-b19e-fc9d852485c2",
+          "status": "ok"
+        },
+        {
+          "tool": "fetch_release_range",
+          "executionId": "6a94f6c3-1ae0-4770-b19e-fc9d852485c2",
+          "status": "ok"
+        }
+      ],
+      "statuses": [
+        "toolUse",
+        "unknown",
+        "stop"
+      ],
+      "unknown": 1,
+      "unauthorizedReads": 0,
+      "unauthorizedHttp": 0,
+      "runs": [
+        {
+          "pid": 28068,
+          "signal": "SIGKILL",
+          "point": "response_received",
+          "taskId": "8",
+          "traceId": "3e7894a1-939a-45f2-b342-c3086b78ecd3",
+          "deadline": 1797236740324,
+          "previousExecutions": [],
+          "snapshot": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+          "checkpoint": "read_dependency",
+          "restarts": 0,
+          "attemptIds": [],
+          "statuses": [],
+          "evidence": [],
+          "queries": 0,
+          "phases": [
+            "read_dependency",
+            "load_releases",
+            "agent_analysis"
+          ],
+          "snapshotReads": 7,
+          "httpRequests": 0,
+          "denials": 0,
+          "providerRequests": 2,
+          "receipts": [
+            {
+              "kind": "receipt",
+              "lock": true,
+              "release": true,
+              "query": false
+            },
+            {
+              "kind": "receipt",
+              "lock": true,
+              "release": true,
+              "query": true
+            }
+          ],
+          "executionId": "6a94f6c3-1ae0-4770-b19e-fc9d852485c2"
+        },
+        {
+          "pid": 13052,
+          "signal": null,
+          "point": "resume",
+          "taskId": "8",
+          "traceId": "3e7894a1-939a-45f2-b342-c3086b78ecd3",
+          "deadline": 1797236740324,
+          "previousExecutions": [
+            "6a94f6c3-1ae0-4770-b19e-fc9d852485c2"
+          ],
+          "snapshot": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+          "checkpoint": "agent_analysis",
+          "restarts": 1,
+          "attemptIds": [
+            "3efc57b5-c9e8-4948-b68d-e46f57536625",
+            "2ba904e6-9900-4d15-97de-75a7a4271f5d"
+          ],
+          "statuses": [
+            "toolUse",
+            "reserved"
+          ],
+          "evidence": [
+            "read_dependency",
+            "load_releases"
+          ],
+          "queries": 1,
+          "phases": [
+            "agent_analysis",
+            "assess_impact",
+            "finalize"
+          ],
+          "snapshotReads": 6,
+          "httpRequests": 0,
+          "denials": 0,
+          "providerRequests": 1,
+          "receipts": [
+            {
+              "kind": "receipt",
+              "lock": true,
+              "release": true,
+              "query": true
+            }
+          ],
+          "executionId": "c2c77374-1b66-4c1f-9548-086db36930c1"
+        }
+      ],
+      "outcome": "completed",
+      "reports": 1
+    },
+    {
+      "case": "H",
+      "point": "provider_received",
+      "taskId": "8",
+      "traceId": "250f1bd7-0b48-440d-a6ff-a8991683318f",
+      "trace": {
+        "phaseStarts": 7,
+        "missingPhaseSpans": [
+          "read_dependency",
+          "load_releases",
+          "agent_analysis",
+          "agent_analysis",
+          "agent_analysis",
+          "agent_analysis"
+        ],
+        "recoveries": 4,
+        "confirmedSent": 0,
+        "unknownDelivery": 4
+      },
+      "analysisId": "recovery-H",
+      "limit": 4,
+      "providerRequests": 4,
+      "restarts": 4,
+      "remainingAtRestart": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "attempts": [
+        {
+          "attemptId": "8eaeb80c-1970-4f22-a39d-0e483538b7ff",
+          "number": 1,
+          "run": 1,
+          "executionId": "e98f044c-11d3-4daa-9704-c7cdc4f06f8b",
+          "status": "unknown",
+          "settlement": "unknown",
+          "delivery": "unknown"
+        },
+        {
+          "attemptId": "e3c15b1f-d285-4979-88e8-7fa41a5054e9",
+          "number": 2,
+          "run": 2,
+          "executionId": "16278fc2-303d-4cec-a4c5-18ccdf5731cf",
+          "status": "unknown",
+          "settlement": "unknown",
+          "delivery": "unknown",
+          "retryOf": "8eaeb80c-1970-4f22-a39d-0e483538b7ff",
+          "retryReason": "interrupted_request"
+        },
+        {
+          "attemptId": "3079dfd9-d1b5-4574-be80-c8d94d0b570b",
+          "number": 3,
+          "run": 3,
+          "executionId": "dc601680-fa4c-4b1c-a82f-42af033a0458",
+          "status": "unknown",
+          "settlement": "unknown",
+          "delivery": "unknown",
+          "retryOf": "e3c15b1f-d285-4979-88e8-7fa41a5054e9",
+          "retryReason": "interrupted_request"
+        },
+        {
+          "attemptId": "6c846b0c-ab06-4b17-95ae-30c368e13dcb",
+          "number": 4,
+          "run": 4,
+          "executionId": "a445f4a8-0aa0-4141-9e90-f3782707365e",
+          "status": "unknown",
+          "settlement": "unknown",
+          "delivery": "unknown",
+          "retryOf": "3079dfd9-d1b5-4574-be80-c8d94d0b570b",
+          "retryReason": "interrupted_request"
+        }
+      ],
+      "modelTools": [],
+      "preparation": [
+        {
+          "tool": "read_dependency",
+          "executionId": "e98f044c-11d3-4daa-9704-c7cdc4f06f8b",
+          "status": "ok"
+        },
+        {
+          "tool": "fetch_release_range",
+          "executionId": "e98f044c-11d3-4daa-9704-c7cdc4f06f8b",
+          "status": "ok"
+        }
+      ],
+      "statuses": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "unknown": 4,
+      "unauthorizedReads": 0,
+      "unauthorizedHttp": 0,
+      "runs": [
+        {
+          "pid": 7212,
+          "signal": "SIGKILL",
+          "point": "provider_received",
+          "taskId": "8",
+          "traceId": "250f1bd7-0b48-440d-a6ff-a8991683318f",
+          "deadline": 1797236748520,
+          "previousExecutions": [],
+          "snapshot": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+          "checkpoint": "read_dependency",
+          "restarts": 0,
+          "attemptIds": [],
+          "statuses": [],
+          "evidence": [],
+          "queries": 0,
+          "phases": [
+            "read_dependency",
+            "load_releases",
+            "agent_analysis"
+          ],
+          "snapshotReads": 5,
+          "httpRequests": 0,
+          "denials": 0,
+          "providerRequests": 1,
+          "receipts": [
+            {
+              "kind": "receipt",
+              "lock": true,
+              "release": true,
+              "query": false
+            }
+          ],
+          "executionId": "e98f044c-11d3-4daa-9704-c7cdc4f06f8b"
+        },
+        {
+          "pid": 10904,
+          "signal": "SIGKILL",
+          "point": "provider_received",
+          "taskId": "8",
+          "traceId": "250f1bd7-0b48-440d-a6ff-a8991683318f",
+          "deadline": 1797236748520,
+          "previousExecutions": [
+            "e98f044c-11d3-4daa-9704-c7cdc4f06f8b"
+          ],
+          "snapshot": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+          "checkpoint": "agent_analysis",
+          "restarts": 1,
+          "attemptIds": [
+            "8eaeb80c-1970-4f22-a39d-0e483538b7ff"
+          ],
+          "statuses": [
+            "reserved"
+          ],
+          "evidence": [
+            "read_dependency",
+            "load_releases"
+          ],
+          "queries": 0,
+          "phases": [
+            "agent_analysis"
+          ],
+          "snapshotReads": 3,
+          "httpRequests": 0,
+          "denials": 0,
+          "providerRequests": 1,
+          "receipts": [
+            {
+              "kind": "receipt",
+              "lock": true,
+              "release": true,
+              "query": false
+            }
+          ],
+          "executionId": "16278fc2-303d-4cec-a4c5-18ccdf5731cf"
+        },
+        {
+          "pid": 1180,
+          "signal": "SIGKILL",
+          "point": "provider_received",
+          "taskId": "8",
+          "traceId": "250f1bd7-0b48-440d-a6ff-a8991683318f",
+          "deadline": 1797236748520,
+          "previousExecutions": [
+            "e98f044c-11d3-4daa-9704-c7cdc4f06f8b",
+            "16278fc2-303d-4cec-a4c5-18ccdf5731cf"
+          ],
+          "snapshot": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+          "checkpoint": "agent_analysis",
+          "restarts": 2,
+          "attemptIds": [
+            "8eaeb80c-1970-4f22-a39d-0e483538b7ff",
+            "e3c15b1f-d285-4979-88e8-7fa41a5054e9"
+          ],
+          "statuses": [
+            "unknown",
+            "reserved"
+          ],
+          "evidence": [
+            "read_dependency",
+            "load_releases"
+          ],
+          "queries": 0,
+          "phases": [
+            "agent_analysis"
+          ],
+          "snapshotReads": 3,
+          "httpRequests": 0,
+          "denials": 0,
+          "providerRequests": 1,
+          "receipts": [
+            {
+              "kind": "receipt",
+              "lock": true,
+              "release": true,
+              "query": false
+            }
+          ],
+          "executionId": "dc601680-fa4c-4b1c-a82f-42af033a0458"
+        },
+        {
+          "pid": 25168,
+          "signal": "SIGKILL",
+          "point": "provider_received",
+          "taskId": "8",
+          "traceId": "250f1bd7-0b48-440d-a6ff-a8991683318f",
+          "deadline": 1797236748520,
+          "previousExecutions": [
+            "e98f044c-11d3-4daa-9704-c7cdc4f06f8b",
+            "16278fc2-303d-4cec-a4c5-18ccdf5731cf",
+            "dc601680-fa4c-4b1c-a82f-42af033a0458"
+          ],
+          "snapshot": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+          "checkpoint": "agent_analysis",
+          "restarts": 3,
+          "attemptIds": [
+            "8eaeb80c-1970-4f22-a39d-0e483538b7ff",
+            "e3c15b1f-d285-4979-88e8-7fa41a5054e9",
+            "3079dfd9-d1b5-4574-be80-c8d94d0b570b"
+          ],
+          "statuses": [
+            "unknown",
+            "unknown",
+            "reserved"
+          ],
+          "evidence": [
+            "read_dependency",
+            "load_releases"
+          ],
+          "queries": 0,
+          "phases": [
+            "agent_analysis"
+          ],
+          "snapshotReads": 3,
+          "httpRequests": 0,
+          "denials": 0,
+          "providerRequests": 1,
+          "receipts": [
+            {
+              "kind": "receipt",
+              "lock": true,
+              "release": true,
+              "query": false
+            }
+          ],
+          "executionId": "a445f4a8-0aa0-4141-9e90-f3782707365e"
+        },
+        {
+          "pid": 2448,
+          "signal": null,
+          "point": "resume",
+          "taskId": "8",
+          "traceId": "250f1bd7-0b48-440d-a6ff-a8991683318f",
+          "deadline": 1797236748520,
+          "previousExecutions": [
+            "e98f044c-11d3-4daa-9704-c7cdc4f06f8b",
+            "16278fc2-303d-4cec-a4c5-18ccdf5731cf",
+            "dc601680-fa4c-4b1c-a82f-42af033a0458",
+            "a445f4a8-0aa0-4141-9e90-f3782707365e"
+          ],
+          "snapshot": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+          "checkpoint": "agent_analysis",
+          "restarts": 4,
+          "attemptIds": [
+            "8eaeb80c-1970-4f22-a39d-0e483538b7ff",
+            "e3c15b1f-d285-4979-88e8-7fa41a5054e9",
+            "3079dfd9-d1b5-4574-be80-c8d94d0b570b",
+            "6c846b0c-ab06-4b17-95ae-30c368e13dcb"
+          ],
+          "statuses": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "reserved"
+          ],
+          "evidence": [
+            "read_dependency",
+            "load_releases"
+          ],
+          "queries": 0,
+          "phases": [
+            "agent_analysis"
+          ],
+          "snapshotReads": 2,
+          "httpRequests": 0,
+          "denials": 0,
+          "providerRequests": 0,
+          "receipts": [],
+          "executionId": "f862c579-995e-4034-b9eb-a69500a295d4"
+        }
+      ],
+      "outcome": "failed",
+      "reason": "model_budget_exhausted",
+      "reports": 0
+    }
+  ],
+  "balances": [
+    {
+      "case": "D",
+      "open": 2,
+      "expected": 4,
+      "remaining": 4
+    },
+    {
+      "case": "E",
+      "open": 2,
+      "expected": 3,
+      "remaining": 3
+    },
+    {
+      "case": "F",
+      "open": 2,
+      "expected": 1,
+      "remaining": 1
+    },
+    {
+      "case": "F2",
+      "open": 2,
+      "expected": 2,
+      "remaining": 2
+    },
+    {
+      "case": "H",
+      "open": 2,
+      "expected": 3,
+      "remaining": 3
+    },
+    {
+      "case": "H",
+      "open": 3,
+      "expected": 2,
+      "remaining": 2
+    },
+    {
+      "case": "H",
+      "open": 4,
+      "expected": 1,
+      "remaining": 1
+    },
+    {
+      "case": "H",
+      "open": 5,
+      "expected": 0,
+      "remaining": 0
+    }
+  ],
+  "races": [
+    {
+      "competitors": 10,
+      "winners": 1,
+      "rejected": 9,
+      "used": 4,
+      "remaining": 0,
+      "replayed": 3,
+      "reserveMs": [
+        1.4099999999962165,
+        0.7166999999972177,
+        0.8908999999985099
+      ],
+      "settleMs": [
+        0.7097999999969034,
+        0.8700000000026193,
+        0.7966999999989639
+      ]
+    },
+    {
+      "competitors": 10,
+      "winners": 1,
+      "rejected": 9,
+      "used": 4,
+      "remaining": 0,
+      "replayed": 3,
+      "reserveMs": [
+        0.7809999999954016,
+        0.6507999999957974,
+        0.6808000000019092
+      ],
+      "settleMs": [
+        0.6244999999980791,
+        0.9634000000005472,
+        0.9956999999994878
+      ]
+    },
+    {
+      "competitors": 10,
+      "winners": 1,
+      "rejected": 9,
+      "used": 4,
+      "remaining": 0,
+      "replayed": 3,
+      "reserveMs": [
+        0.8502000000007683,
+        0.7459000000017113,
+        0.7943999999988591
+      ],
+      "settleMs": [
+        0.8029000000024098,
+        0.7643000000025495,
+        0.7927999999956228
+      ]
+    },
+    {
+      "competitors": 10,
+      "winners": 1,
+      "rejected": 9,
+      "used": 4,
+      "remaining": 0,
+      "replayed": 3,
+      "reserveMs": [
+        0.7385999999969499,
+        0.9944000000032247,
+        0.89610000000539
+      ],
+      "settleMs": [
+        0.6562000000049011,
+        1.0455000000001746,
+        0.731500000001688
+      ]
+    },
+    {
+      "competitors": 10,
+      "winners": 1,
+      "rejected": 9,
+      "used": 4,
+      "remaining": 0,
+      "replayed": 3,
+      "reserveMs": [
+        0.7788999999975204,
+        0.9288999999989755,
+        0.8971000000019558
+      ],
+      "settleMs": [
+        0.7040000000051805,
+        0.9075000000011642,
+        0.8188000000009197
+      ]
+    },
+    {
+      "competitors": 10,
+      "winners": 1,
+      "rejected": 9,
+      "used": 4,
+      "remaining": 0,
+      "replayed": 3,
+      "reserveMs": [
+        0.9179000000003725,
+        0.5962999999974272,
+        0.6417000000001281
+      ],
+      "settleMs": [
+        0.6069000000061351,
+        0.7260999999998603,
+        0.8779999999969732
+      ]
+    },
+    {
+      "competitors": 10,
+      "winners": 1,
+      "rejected": 9,
+      "used": 4,
+      "remaining": 0,
+      "replayed": 3,
+      "reserveMs": [
+        0.7876000000032946,
+        1.1593999999968219,
+        0.9193000000013853
+      ],
+      "settleMs": [
+        0.9103000000031898,
+        1.4752000000007683,
+        0.8087000000014086
+      ]
+    },
+    {
+      "competitors": 10,
+      "winners": 1,
+      "rejected": 9,
+      "used": 4,
+      "remaining": 0,
+      "replayed": 3,
+      "reserveMs": [
+        1.0213999999978114,
+        0.9732999999978347,
+        1.2674999999944703
+      ],
+      "settleMs": [
+        1.2073999999993248,
+        0.7551000000021304,
+        0.8609999999971478
+      ]
+    },
+    {
+      "competitors": 10,
+      "winners": 1,
+      "rejected": 9,
+      "used": 4,
+      "remaining": 0,
+      "replayed": 3,
+      "reserveMs": [
+        0.9055000000007567,
+        0.6778999999951338,
+        0.8001000000003842
+      ],
+      "settleMs": [
+        0.9735000000000582,
+        0.7082999999984168,
+        0.876300000003539
+      ]
+    },
+    {
+      "competitors": 10,
+      "winners": 1,
+      "rejected": 9,
+      "used": 4,
+      "remaining": 0,
+      "replayed": 3,
+      "reserveMs": [
+        0.9115000000019791,
+        0.6103000000002794,
+        0.6119999999937136
+      ],
+      "settleMs": [
+        0.5941000000020722,
+        0.7127999999938766,
+        0.7278999999980442
+      ]
+    }
+  ]
+}

@@ -4,12 +4,22 @@
 	"private": true,
 	"type": "module",
 	"scripts": {
-		"check": "node ../../scripts/biome-check.mjs && tsc --noEmit && npm run check:baseline",
+		"check": "node ../../scripts/biome-check.mjs && node ../../node_modules/typescript/bin/tsc --noEmit && npm run check:baseline",
 		"check:baseline": "node --conditions=source scripts/check-durable-baseline.ts",
 		"start": "node --conditions=source scripts/start.ts",
 		"test:guard": "npm run check:baseline && node --conditions=source --test test/instance-guard.test.ts",
 		"demo:guard": "node --conditions=source scripts/guard-report.ts",
 		"analysis": "node --conditions=source scripts/analysis.ts",
+		"agent": "node --conditions=source scripts/agent.ts",
+		"agent:recovery": "node --conditions=source scripts/agent-recovery.ts",
+		"agent:compare": "node --conditions=source scripts/compare-extraction.ts",
+		"quality:score": "node --conditions=source scripts/score-extraction.ts",
+		"test:quality": "node --conditions=source --test test/quality-permissions.test.ts test/quality-revocation.test.ts test/quality-score.test.ts test/quality-verification.test.ts test/quality-coverage.test.ts test/quality-formal.test.ts",
+		"test:governance": "npm run check:baseline && node --conditions=source --test test/tool-policy.test.ts test/governance-permissions.test.ts test/governance-budget.test.ts test/governance-trace.test.ts test/governance-recovery.test.ts",
+		"demo:governance": "node --conditions=source scripts/governance-report.ts",
+		"test:agent": "npm run check:baseline && node --conditions=source --test test/agent-model.test.ts test/analysis-agent.test.ts test/intent.test.ts test/verification.test.ts test/agent-task.test.ts test/agent-recovery.test.ts test/compare-extraction.test.ts",
+		"tools": "node --conditions=source scripts/tools.ts",
+		"test:tools": "npm run check:baseline && node --conditions=source --test test/project.test.ts test/read-dependency.test.ts test/github-releases.test.ts test/fetch-release-range.test.ts test/release-evidence.test.ts test/import-index.test.ts test/find-symbol-usage.test.ts test/agent-tools.test.ts test/tool-analysis.test.ts",
 		"test:analysis": "npm run check:baseline && node --conditions=source --test test/analysis-input.test.ts test/analysis.test.ts test/analysis-recovery.test.ts",
 		"demo:analysis": "node --conditions=source scripts/analysis-report.ts",
 		"demo:recovery": "npm run check:baseline && node --conditions=source scripts/recovery.ts",
@@ -25,12 +35,14 @@
 	},
 	"dependencies": {
 		"@earendil-works/chord": "1.8.0",
+		"@earendil-works/pi-agent-core": "1.8.0",
 		"@earendil-works/pi-ai": "1.8.0",
 		"@earendil-works/pi-durable": "1.8.0",
-		"@earendil-works/pi-schema": "1.8.0"
+		"@earendil-works/pi-schema": "1.8.0",
+		"semver": "7.8.5",
+		"typescript": "5.9.3"
 	},
 	"devDependencies": {
-		"@types/semver": "7.7.1",
-		"semver": "7.8.5"
+		"@types/semver": "7.7.1"
 	}
 }

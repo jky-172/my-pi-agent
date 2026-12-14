@@ -1,0 +1,3759 @@
+{
+  "snapshotHash": "6fcb4a66bc29b5ec3ce2998b09de975f7d39bca94f7865288a45ec82b0e03ac2",
+  "releases": [
+    {
+      "ref": "r1",
+      "version": "10.2.1",
+      "snapshotRef": "a39ab84627a314cdd8c5645a2ba8dc2884be98813141a5d1d141dbb5c212793a",
+      "releaseId": 421647517
+    },
+    {
+      "ref": "r2",
+      "version": "10.2.0",
+      "snapshotRef": "1a37c3812fdf56b858ba5129d51c91193b4c9b8d12999caeb22e625428ffdc83",
+      "releaseId": 416260671
+    },
+    {
+      "ref": "r3",
+      "version": "10.1.1",
+      "snapshotRef": "0acd328ac5d8364cb41f169b15c8141e94f8e9801d662959c923a31061fd8bf9",
+      "releaseId": 411379008
+    },
+    {
+      "ref": "r4",
+      "version": "10.1.0",
+      "snapshotRef": "e5e63c4952558c663dfd8f7eede1e5e236bb7311b9a72650200f3f944042022d",
+      "releaseId": 404917083
+    },
+    {
+      "ref": "r5",
+      "version": "10.0.1",
+      "snapshotRef": "48bd0ab62aa8c00d4e0a21fc0df0cb411ecaec58e23dc43c1d0368d55bf6de37",
+      "releaseId": 362814140
+    }
+  ],
+  "review": {
+    "version": "upstream-1",
+    "source": "../releases/review.md",
+    "levels": {
+      "insufficient": 8,
+      "symbol_only": 2,
+      "path_verified": 0
+    },
+    "pending": [
+      {
+        "releaseId": 411379008,
+        "line": 8,
+        "column": 3,
+        "decision": "pending",
+        "reason": "点名 parseCommandString() 和 execaNode()，但未说明边界情况中的具体变化。",
+        "reviewLine": 42
+      }
+    ],
+    "excluded": [
+      {
+        "releaseId": 421647517,
+        "line": 1,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "exactOptionalPropertyTypes 类型兼容修复，本轮未纳入。",
+        "reviewLine": 39
+      },
+      {
+        "releaseId": 416260671,
+        "line": 11,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "无效文件描述符引起进程崩溃的修复，属于本轮排除的异常和流处理段。",
+        "reviewLine": 40
+      },
+      {
+        "releaseId": 416260671,
+        "line": 12,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "同步转换异常及输出处理修复，属于本轮排除的异常和流处理段。",
+        "reviewLine": 40
+      },
+      {
+        "releaseId": 416260671,
+        "line": 13,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "仅缓冲部分流时 result.all 改写对象的修复，属于本轮排除的异常和流处理段。",
+        "reviewLine": 40
+      },
+      {
+        "releaseId": 416260671,
+        "line": 14,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "向 Web WritableStream 写对象的修复，属于本轮排除的异常和流处理段。",
+        "reviewLine": 40
+      },
+      {
+        "releaseId": 416260671,
+        "line": 15,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "subprocess.duplex() 选项引起后续流转换挂起的修复，属于本轮排除的异常和流处理段。",
+        "reviewLine": 40
+      },
+      {
+        "releaseId": 416260671,
+        "line": 20,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "联合选项下结果和子进程类型修复，本轮未纳入该类型修复段。",
+        "reviewLine": 40
+      },
+      {
+        "releaseId": 416260671,
+        "line": 21,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "覆盖 execa(options) 所绑定选项时的结果类型修复，本轮未纳入该类型修复段。",
+        "reviewLine": 40
+      },
+      {
+        "releaseId": 416260671,
+        "line": 22,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "指定 input 或 inputFile 时的 subprocess.stdin 类型修复，本轮未纳入该类型修复段。",
+        "reviewLine": 40
+      },
+      {
+        "releaseId": 416260671,
+        "line": 23,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "对象模式转换下 subprocess.iterable() 的数据块类型修复，本轮未纳入该类型修复段。",
+        "reviewLine": 40
+      },
+      {
+        "releaseId": 416260671,
+        "line": 24,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "文件描述符选项及 execaNode() 类型修复，本轮未纳入该类型修复段。",
+        "reviewLine": 40
+      },
+      {
+        "releaseId": 411379008,
+        "line": 1,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "AI 核对补注明确本轮未纳入 execaNode() 和 node 选项缺少 IPC 的类型修复。",
+        "reviewLine": 46
+      },
+      {
+        "releaseId": 411379008,
+        "line": 3,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "错误类型的选项和参数被忽略或转换，未点名具体导出。",
+        "reviewLine": 41
+      },
+      {
+        "releaseId": 404917083,
+        "line": 6,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "Windows 批处理参数转义属于平台修复，文件后缀和 PR 编号不能证明导出。",
+        "reviewLine": 30
+      },
+      {
+        "releaseId": 404917083,
+        "line": 15,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "subprocess.kill() 是实例方法，本轮未纳入该修复段。",
+        "reviewLine": 43
+      },
+      {
+        "releaseId": 404917083,
+        "line": 16,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "进程启动或文件打开失败引起崩溃的修复，本轮未纳入该修复段。",
+        "reviewLine": 43
+      },
+      {
+        "releaseId": 404917083,
+        "line": 17,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "同步启动失败时错误输出字段缺失的修复，本轮未纳入该修复段。",
+        "reviewLine": 43
+      },
+      {
+        "releaseId": 404917083,
+        "line": 18,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "等待输出流被读取时子进程 Promise 挂起的修复，本轮未纳入该修复段。",
+        "reviewLine": 43
+      },
+      {
+        "releaseId": 404917083,
+        "line": 19,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "subprocess.pipe() 及目标子进程未退出的修复，本轮未纳入该修复段。",
+        "reviewLine": 43
+      },
+      {
+        "releaseId": 404917083,
+        "line": 20,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "只缓冲或按行切分部分文件描述符时 result.all 的修复，本轮未纳入该修复段。",
+        "reviewLine": 43
+      },
+      {
+        "releaseId": 404917083,
+        "line": 21,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "转换中编码选项和分行的修复，本轮未纳入该修复段。",
+        "reviewLine": 43
+      },
+      {
+        "releaseId": 404917083,
+        "line": 22,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "同步方法输入输出转换的修复，本轮未纳入该修复段。",
+        "reviewLine": 43
+      },
+      {
+        "releaseId": 404917083,
+        "line": 23,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "模板字符串中的表情与续行修复，本轮未纳入该修复段。",
+        "reviewLine": 43
+      },
+      {
+        "releaseId": 404917083,
+        "line": 24,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "未说明 killDescendants 的导出关系，本轮未纳入该修复段。",
+        "reviewLine": 43
+      },
+      {
+        "releaseId": 404917083,
+        "line": 25,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "特定选项组合下的 IPC 修复，本轮未纳入该修复段。",
+        "reviewLine": 43
+      },
+      {
+        "releaseId": 404917083,
+        "line": 26,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "工作目录被删除时错误被隐藏的修复，本轮未纳入该修复段。",
+        "reviewLine": 43
+      },
+      {
+        "releaseId": 404917083,
+        "line": 27,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "Windows 小文件 shebang 脚本修复，本轮未纳入该修复段。",
+        "reviewLine": 43
+      },
+      {
+        "releaseId": 362814140,
+        "line": 1,
+        "column": 3,
+        "decision": "exclude",
+        "reason": "preferLocal 是选项，Windows 参数转义修复按平台修复排除。",
+        "reviewLine": 44
+      }
+    ]
+  },
+  "history": [
+    {
+      "provider": "siliconflow",
+      "modelId": "Qwen/Qwen3-8B",
+      "promptVersion": "execa-1",
+      "status": "failed",
+      "reason": "output_truncated",
+      "httpStatus": 200,
+      "requestSucceeded": true,
+      "structureValid": false,
+      "coverage": null,
+      "extractorVersion": "rules-1",
+      "rules": {
+        "summary": {
+          "output": 10,
+          "hits": 9,
+          "missed": 1,
+          "extra": 1,
+          "wrongLevel": 1,
+          "wrongSymbol": 0,
+          "falsePath": 0,
+          "emptyReleases": 3,
+          "duplicate": 0,
+          "pending": 0,
+          "unreviewed": 0,
+          "ambiguous": 0,
+          "unlocated": 0
+        },
+        "releases": [
+          {
+            "ref": "r1",
+            "releaseId": 421647517,
+            "output": 0
+          },
+          {
+            "ref": "r2",
+            "releaseId": 416260671,
+            "output": 3
+          },
+          {
+            "ref": "r3",
+            "releaseId": 411379008,
+            "output": 0
+          },
+          {
+            "ref": "r4",
+            "releaseId": 404917083,
+            "output": 7
+          },
+          {
+            "ref": "r5",
+            "releaseId": 362814140,
+            "output": 0
+          }
+        ],
+        "rows": [
+          {
+            "releaseId": 416260671,
+            "line": 5,
+            "column": 3,
+            "evidence": "Exceeding [`maxBuffer`](docs/api.md#optionsmaxbuffer) now terminates the subprocess with [`killSignal`](docs/api.md#optionskillsignal), instead of leaving it running and the promise pending  f6de9be",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 5,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "超出 maxBuffer 时用 killSignal 终止进程。两者都是选项，链接指向文档。",
+              "reviewLine": 25
+            },
+            "actual": {
+              "releaseId": 416260671,
+              "sourceLocation": {
+                "line": 5,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Exceeding [`maxBuffer`](docs/api.md#optionsmaxbuffer) now terminates the subprocess with [`killSignal`](docs/api.md#optionskillsignal), instead of leaving it running and the promise pending  f6de9be",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 416260671,
+            "line": 6,
+            "column": 3,
+            "evidence": "`maxBuffer: 0` now limits the output of synchronous methods, like asynchronous methods  224dd20",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 6,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "maxBuffer 为 0 开始限制同步输出，未指明具体方法。",
+              "reviewLine": 26
+            },
+            "actual": {
+              "releaseId": 416260671,
+              "sourceLocation": {
+                "line": 6,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "`maxBuffer: 0` now limits the output of synchronous methods, like asynchronous methods  224dd20",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 416260671,
+            "line": 7,
+            "column": 3,
+            "evidence": "Options of `$` set to `undefined` now use `$`'s defaults, such as inheriting `stdin`  f61a6e9",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 7,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "symbol_only",
+              "exportName": "$",
+              "reason": "显式设为 undefined 的选项改用 $ 的默认值，未给出导入路径。",
+              "reviewLine": 27
+            },
+            "actual": {
+              "releaseId": 416260671,
+              "sourceLocation": {
+                "line": 7,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Options of `$` set to `undefined` now use `$`'s defaults, such as inheriting `stdin`  f61a6e9",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "wrong_level"
+          },
+          {
+            "releaseId": 416260671,
+            "line": 16,
+            "column": 3,
+            "evidence": "Fix `execaNode()` not running its file when the current process uses `--print`  e747872",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 16,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "symbol_only",
+              "exportName": "execaNode",
+              "reason": "当前进程使用 --print 时，execaNode() 原先没有运行文件。未给出导入路径。",
+              "reviewLine": 28
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 5,
+            "column": 3,
+            "evidence": "[`extendEnv: false`](docs/api.md#optionsextendenv) without the [`env`](docs/api.md#optionsenv) option no longer inherits `process.env`, per docs  67acf60",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 5,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "extendEnv 为 false 且未传 env 时不再继承 process.env，未点名导出。",
+              "reviewLine": 29
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 5,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "[`extendEnv: false`](docs/api.md#optionsextendenv) without the [`env`](docs/api.md#optionsenv) option no longer inherits `process.env`, per docs  67acf60",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 7,
+            "column": 3,
+            "evidence": "Invalid [`stdio`](docs/api.md#optionsstdio) values, such as negative file descriptors, now throw  c6bd387",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 7,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "非法 stdio 参数开始抛错，只描述了传入值。",
+              "reviewLine": 31
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 7,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Invalid [`stdio`](docs/api.md#optionsstdio) values, such as negative file descriptors, now throw  c6bd387",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 8,
+            "column": 3,
+            "evidence": "Using the same file as input and output now throws, even when the paths are written differently  587045a",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 8,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同一文件作输入和输出时抛错，未点名导出。",
+              "reviewLine": 32
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 8,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Using the same file as input and output now throws, even when the paths are written differently  587045a",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 9,
+            "column": 3,
+            "evidence": "Synchronous methods now enforce per-file-descriptor [`maxBuffer`](docs/api.md#optionsmaxbuffer) values  9547e51",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 9,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同步方法按文件描述符限制 maxBuffer，未指明具体方法。",
+              "reviewLine": 33
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 9,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Synchronous methods now enforce per-file-descriptor [`maxBuffer`](docs/api.md#optionsmaxbuffer) values  9547e51",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 10,
+            "column": 3,
+            "evidence": "Synchronous methods now throw on the `signal` option, like asynchronous methods  59de065",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 10,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同步方法收到 signal 选项时抛错，未指明具体方法。",
+              "reviewLine": 34
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 10,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Synchronous methods now throw on the `signal` option, like asynchronous methods  59de065",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 11,
+            "column": 3,
+            "evidence": "Synchronous methods now write the raw output bytes to files, like asynchronous methods  af6264a",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 11,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同步方法开始写入原始输出字节，未指明具体方法。",
+              "reviewLine": 35
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 11,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Synchronous methods now write the raw output bytes to files, like asynchronous methods  af6264a",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 6,
+            "column": 3,
+            "evidence": "Windows: Arguments of `.cmd` and `.bat` files are now escaped like Rust does, which fixes batch files reading `%~1` (#1261)  93bddc4",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 6,
+              "column": 3,
+              "decision": "exclude",
+              "reason": "Windows 批处理参数转义属于平台修复，文件后缀和 PR 编号不能证明导出。",
+              "reviewLine": 30
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 6,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Windows: Arguments of `.cmd` and `.bat` files are now escaped like Rust does, which fixes batch files reading `%~1` (#1261)  93bddc4",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "extra"
+          }
+        ],
+        "exceptions": []
+      },
+      "raw": null,
+      "checked": null,
+      "issues": null
+    },
+    {
+      "provider": "siliconflow",
+      "modelId": "Qwen/Qwen3-8B",
+      "promptVersion": "execa-2",
+      "status": "completed",
+      "httpStatus": 200,
+      "requestSucceeded": true,
+      "structureValid": true,
+      "coverage": {
+        "reviewed": [
+          "r1"
+        ],
+        "missing": [
+          "r2",
+          "r3",
+          "r4",
+          "r5"
+        ],
+        "unknown": [],
+        "duplicate": [],
+        "complete": false,
+        "omitted": [
+          "r2",
+          "r4"
+        ],
+        "outcome": "uncovered"
+      },
+      "extractorVersion": "rules-1",
+      "rules": {
+        "summary": {
+          "output": 10,
+          "hits": 9,
+          "missed": 1,
+          "extra": 1,
+          "wrongLevel": 1,
+          "wrongSymbol": 0,
+          "falsePath": 0,
+          "emptyReleases": 3,
+          "duplicate": 0,
+          "pending": 0,
+          "unreviewed": 0,
+          "ambiguous": 0,
+          "unlocated": 0
+        },
+        "releases": [
+          {
+            "ref": "r1",
+            "releaseId": 421647517,
+            "output": 0
+          },
+          {
+            "ref": "r2",
+            "releaseId": 416260671,
+            "output": 3
+          },
+          {
+            "ref": "r3",
+            "releaseId": 411379008,
+            "output": 0
+          },
+          {
+            "ref": "r4",
+            "releaseId": 404917083,
+            "output": 7
+          },
+          {
+            "ref": "r5",
+            "releaseId": 362814140,
+            "output": 0
+          }
+        ],
+        "rows": [
+          {
+            "releaseId": 416260671,
+            "line": 5,
+            "column": 3,
+            "evidence": "Exceeding [`maxBuffer`](docs/api.md#optionsmaxbuffer) now terminates the subprocess with [`killSignal`](docs/api.md#optionskillsignal), instead of leaving it running and the promise pending  f6de9be",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 5,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "超出 maxBuffer 时用 killSignal 终止进程。两者都是选项，链接指向文档。",
+              "reviewLine": 25
+            },
+            "actual": {
+              "releaseId": 416260671,
+              "sourceLocation": {
+                "line": 5,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Exceeding [`maxBuffer`](docs/api.md#optionsmaxbuffer) now terminates the subprocess with [`killSignal`](docs/api.md#optionskillsignal), instead of leaving it running and the promise pending  f6de9be",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 416260671,
+            "line": 6,
+            "column": 3,
+            "evidence": "`maxBuffer: 0` now limits the output of synchronous methods, like asynchronous methods  224dd20",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 6,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "maxBuffer 为 0 开始限制同步输出，未指明具体方法。",
+              "reviewLine": 26
+            },
+            "actual": {
+              "releaseId": 416260671,
+              "sourceLocation": {
+                "line": 6,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "`maxBuffer: 0` now limits the output of synchronous methods, like asynchronous methods  224dd20",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 416260671,
+            "line": 7,
+            "column": 3,
+            "evidence": "Options of `$` set to `undefined` now use `$`'s defaults, such as inheriting `stdin`  f61a6e9",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 7,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "symbol_only",
+              "exportName": "$",
+              "reason": "显式设为 undefined 的选项改用 $ 的默认值，未给出导入路径。",
+              "reviewLine": 27
+            },
+            "actual": {
+              "releaseId": 416260671,
+              "sourceLocation": {
+                "line": 7,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Options of `$` set to `undefined` now use `$`'s defaults, such as inheriting `stdin`  f61a6e9",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "wrong_level"
+          },
+          {
+            "releaseId": 416260671,
+            "line": 16,
+            "column": 3,
+            "evidence": "Fix `execaNode()` not running its file when the current process uses `--print`  e747872",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 16,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "symbol_only",
+              "exportName": "execaNode",
+              "reason": "当前进程使用 --print 时，execaNode() 原先没有运行文件。未给出导入路径。",
+              "reviewLine": 28
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 5,
+            "column": 3,
+            "evidence": "[`extendEnv: false`](docs/api.md#optionsextendenv) without the [`env`](docs/api.md#optionsenv) option no longer inherits `process.env`, per docs  67acf60",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 5,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "extendEnv 为 false 且未传 env 时不再继承 process.env，未点名导出。",
+              "reviewLine": 29
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 5,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "[`extendEnv: false`](docs/api.md#optionsextendenv) without the [`env`](docs/api.md#optionsenv) option no longer inherits `process.env`, per docs  67acf60",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 7,
+            "column": 3,
+            "evidence": "Invalid [`stdio`](docs/api.md#optionsstdio) values, such as negative file descriptors, now throw  c6bd387",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 7,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "非法 stdio 参数开始抛错，只描述了传入值。",
+              "reviewLine": 31
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 7,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Invalid [`stdio`](docs/api.md#optionsstdio) values, such as negative file descriptors, now throw  c6bd387",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 8,
+            "column": 3,
+            "evidence": "Using the same file as input and output now throws, even when the paths are written differently  587045a",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 8,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同一文件作输入和输出时抛错，未点名导出。",
+              "reviewLine": 32
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 8,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Using the same file as input and output now throws, even when the paths are written differently  587045a",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 9,
+            "column": 3,
+            "evidence": "Synchronous methods now enforce per-file-descriptor [`maxBuffer`](docs/api.md#optionsmaxbuffer) values  9547e51",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 9,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同步方法按文件描述符限制 maxBuffer，未指明具体方法。",
+              "reviewLine": 33
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 9,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Synchronous methods now enforce per-file-descriptor [`maxBuffer`](docs/api.md#optionsmaxbuffer) values  9547e51",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 10,
+            "column": 3,
+            "evidence": "Synchronous methods now throw on the `signal` option, like asynchronous methods  59de065",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 10,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同步方法收到 signal 选项时抛错，未指明具体方法。",
+              "reviewLine": 34
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 10,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Synchronous methods now throw on the `signal` option, like asynchronous methods  59de065",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 11,
+            "column": 3,
+            "evidence": "Synchronous methods now write the raw output bytes to files, like asynchronous methods  af6264a",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 11,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同步方法开始写入原始输出字节，未指明具体方法。",
+              "reviewLine": 35
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 11,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Synchronous methods now write the raw output bytes to files, like asynchronous methods  af6264a",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 6,
+            "column": 3,
+            "evidence": "Windows: Arguments of `.cmd` and `.bat` files are now escaped like Rust does, which fixes batch files reading `%~1` (#1261)  93bddc4",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 6,
+              "column": 3,
+              "decision": "exclude",
+              "reason": "Windows 批处理参数转义属于平台修复，文件后缀和 PR 编号不能证明导出。",
+              "reviewLine": 30
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 6,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Windows: Arguments of `.cmd` and `.bat` files are now escaped like Rust does, which fixes batch files reading `%~1` (#1261)  93bddc4",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "extra"
+          }
+        ],
+        "exceptions": []
+      },
+      "raw": {
+        "summary": {
+          "output": 0,
+          "hits": 0,
+          "missed": 10,
+          "extra": 0,
+          "wrongLevel": 0,
+          "wrongSymbol": 0,
+          "falsePath": 0,
+          "emptyReleases": 5,
+          "duplicate": 0,
+          "pending": 0,
+          "unreviewed": 0,
+          "ambiguous": 0,
+          "unlocated": 0
+        },
+        "releases": [
+          {
+            "ref": "r1",
+            "releaseId": 421647517,
+            "output": 0
+          },
+          {
+            "ref": "r2",
+            "releaseId": 416260671,
+            "output": 0
+          },
+          {
+            "ref": "r3",
+            "releaseId": 411379008,
+            "output": 0
+          },
+          {
+            "ref": "r4",
+            "releaseId": 404917083,
+            "output": 0
+          },
+          {
+            "ref": "r5",
+            "releaseId": 362814140,
+            "output": 0
+          }
+        ],
+        "rows": [
+          {
+            "releaseId": 416260671,
+            "line": 5,
+            "column": 3,
+            "evidence": "Exceeding [`maxBuffer`](docs/api.md#optionsmaxbuffer) now terminates the subprocess with [`killSignal`](docs/api.md#optionskillsignal), instead of leaving it running and the promise pending  f6de9be",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 5,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "超出 maxBuffer 时用 killSignal 终止进程。两者都是选项，链接指向文档。",
+              "reviewLine": 25
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 416260671,
+            "line": 6,
+            "column": 3,
+            "evidence": "`maxBuffer: 0` now limits the output of synchronous methods, like asynchronous methods  224dd20",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 6,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "maxBuffer 为 0 开始限制同步输出，未指明具体方法。",
+              "reviewLine": 26
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 416260671,
+            "line": 7,
+            "column": 3,
+            "evidence": "Options of `$` set to `undefined` now use `$`'s defaults, such as inheriting `stdin`  f61a6e9",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 7,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "symbol_only",
+              "exportName": "$",
+              "reason": "显式设为 undefined 的选项改用 $ 的默认值，未给出导入路径。",
+              "reviewLine": 27
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 416260671,
+            "line": 16,
+            "column": 3,
+            "evidence": "Fix `execaNode()` not running its file when the current process uses `--print`  e747872",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 16,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "symbol_only",
+              "exportName": "execaNode",
+              "reason": "当前进程使用 --print 时，execaNode() 原先没有运行文件。未给出导入路径。",
+              "reviewLine": 28
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 5,
+            "column": 3,
+            "evidence": "[`extendEnv: false`](docs/api.md#optionsextendenv) without the [`env`](docs/api.md#optionsenv) option no longer inherits `process.env`, per docs  67acf60",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 5,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "extendEnv 为 false 且未传 env 时不再继承 process.env，未点名导出。",
+              "reviewLine": 29
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 7,
+            "column": 3,
+            "evidence": "Invalid [`stdio`](docs/api.md#optionsstdio) values, such as negative file descriptors, now throw  c6bd387",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 7,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "非法 stdio 参数开始抛错，只描述了传入值。",
+              "reviewLine": 31
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 8,
+            "column": 3,
+            "evidence": "Using the same file as input and output now throws, even when the paths are written differently  587045a",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 8,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同一文件作输入和输出时抛错，未点名导出。",
+              "reviewLine": 32
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 9,
+            "column": 3,
+            "evidence": "Synchronous methods now enforce per-file-descriptor [`maxBuffer`](docs/api.md#optionsmaxbuffer) values  9547e51",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 9,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同步方法按文件描述符限制 maxBuffer，未指明具体方法。",
+              "reviewLine": 33
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 10,
+            "column": 3,
+            "evidence": "Synchronous methods now throw on the `signal` option, like asynchronous methods  59de065",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 10,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同步方法收到 signal 选项时抛错，未指明具体方法。",
+              "reviewLine": 34
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 11,
+            "column": 3,
+            "evidence": "Synchronous methods now write the raw output bytes to files, like asynchronous methods  af6264a",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 11,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同步方法开始写入原始输出字节，未指明具体方法。",
+              "reviewLine": 35
+            },
+            "actual": null,
+            "difference": "missed"
+          }
+        ],
+        "exceptions": []
+      },
+      "checked": {
+        "summary": {
+          "output": 0,
+          "hits": 0,
+          "missed": 10,
+          "extra": 0,
+          "wrongLevel": 0,
+          "wrongSymbol": 0,
+          "falsePath": 0,
+          "emptyReleases": 5,
+          "duplicate": 0,
+          "pending": 0,
+          "unreviewed": 0,
+          "ambiguous": 0,
+          "unlocated": 0
+        },
+        "releases": [
+          {
+            "ref": "r1",
+            "releaseId": 421647517,
+            "output": 0
+          },
+          {
+            "ref": "r2",
+            "releaseId": 416260671,
+            "output": 0
+          },
+          {
+            "ref": "r3",
+            "releaseId": 411379008,
+            "output": 0
+          },
+          {
+            "ref": "r4",
+            "releaseId": 404917083,
+            "output": 0
+          },
+          {
+            "ref": "r5",
+            "releaseId": 362814140,
+            "output": 0
+          }
+        ],
+        "rows": [
+          {
+            "releaseId": 416260671,
+            "line": 5,
+            "column": 3,
+            "evidence": "Exceeding [`maxBuffer`](docs/api.md#optionsmaxbuffer) now terminates the subprocess with [`killSignal`](docs/api.md#optionskillsignal), instead of leaving it running and the promise pending  f6de9be",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 5,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "超出 maxBuffer 时用 killSignal 终止进程。两者都是选项，链接指向文档。",
+              "reviewLine": 25
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 416260671,
+            "line": 6,
+            "column": 3,
+            "evidence": "`maxBuffer: 0` now limits the output of synchronous methods, like asynchronous methods  224dd20",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 6,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "maxBuffer 为 0 开始限制同步输出，未指明具体方法。",
+              "reviewLine": 26
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 416260671,
+            "line": 7,
+            "column": 3,
+            "evidence": "Options of `$` set to `undefined` now use `$`'s defaults, such as inheriting `stdin`  f61a6e9",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 7,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "symbol_only",
+              "exportName": "$",
+              "reason": "显式设为 undefined 的选项改用 $ 的默认值，未给出导入路径。",
+              "reviewLine": 27
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 416260671,
+            "line": 16,
+            "column": 3,
+            "evidence": "Fix `execaNode()` not running its file when the current process uses `--print`  e747872",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 16,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "symbol_only",
+              "exportName": "execaNode",
+              "reason": "当前进程使用 --print 时，execaNode() 原先没有运行文件。未给出导入路径。",
+              "reviewLine": 28
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 5,
+            "column": 3,
+            "evidence": "[`extendEnv: false`](docs/api.md#optionsextendenv) without the [`env`](docs/api.md#optionsenv) option no longer inherits `process.env`, per docs  67acf60",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 5,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "extendEnv 为 false 且未传 env 时不再继承 process.env，未点名导出。",
+              "reviewLine": 29
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 7,
+            "column": 3,
+            "evidence": "Invalid [`stdio`](docs/api.md#optionsstdio) values, such as negative file descriptors, now throw  c6bd387",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 7,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "非法 stdio 参数开始抛错，只描述了传入值。",
+              "reviewLine": 31
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 8,
+            "column": 3,
+            "evidence": "Using the same file as input and output now throws, even when the paths are written differently  587045a",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 8,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同一文件作输入和输出时抛错，未点名导出。",
+              "reviewLine": 32
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 9,
+            "column": 3,
+            "evidence": "Synchronous methods now enforce per-file-descriptor [`maxBuffer`](docs/api.md#optionsmaxbuffer) values  9547e51",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 9,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同步方法按文件描述符限制 maxBuffer，未指明具体方法。",
+              "reviewLine": 33
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 10,
+            "column": 3,
+            "evidence": "Synchronous methods now throw on the `signal` option, like asynchronous methods  59de065",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 10,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同步方法收到 signal 选项时抛错，未指明具体方法。",
+              "reviewLine": 34
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 11,
+            "column": 3,
+            "evidence": "Synchronous methods now write the raw output bytes to files, like asynchronous methods  af6264a",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 11,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同步方法开始写入原始输出字节，未指明具体方法。",
+              "reviewLine": 35
+            },
+            "actual": null,
+            "difference": "missed"
+          }
+        ],
+        "exceptions": []
+      },
+      "issues": [
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "omitted_change",
+        "omitted_change"
+      ]
+    }
+  ],
+  "replay": [
+    {
+      "provider": "siliconflow",
+      "modelId": "Qwen/Qwen3-8B",
+      "promptVersion": "execa-1",
+      "status": "failed",
+      "reason": "output_truncated",
+      "httpStatus": 200,
+      "requestSucceeded": true,
+      "structureValid": false,
+      "coverage": null,
+      "extractorVersion": "rules-2",
+      "rules": {
+        "summary": {
+          "output": 11,
+          "hits": 10,
+          "missed": 0,
+          "extra": 1,
+          "wrongLevel": 0,
+          "wrongSymbol": 0,
+          "falsePath": 0,
+          "emptyReleases": 3,
+          "duplicate": 0,
+          "pending": 0,
+          "unreviewed": 0,
+          "ambiguous": 0,
+          "unlocated": 0
+        },
+        "releases": [
+          {
+            "ref": "r1",
+            "releaseId": 421647517,
+            "output": 0
+          },
+          {
+            "ref": "r2",
+            "releaseId": 416260671,
+            "output": 4
+          },
+          {
+            "ref": "r3",
+            "releaseId": 411379008,
+            "output": 0
+          },
+          {
+            "ref": "r4",
+            "releaseId": 404917083,
+            "output": 7
+          },
+          {
+            "ref": "r5",
+            "releaseId": 362814140,
+            "output": 0
+          }
+        ],
+        "rows": [
+          {
+            "releaseId": 416260671,
+            "line": 5,
+            "column": 3,
+            "evidence": "Exceeding [`maxBuffer`](docs/api.md#optionsmaxbuffer) now terminates the subprocess with [`killSignal`](docs/api.md#optionskillsignal), instead of leaving it running and the promise pending  f6de9be",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 5,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "超出 maxBuffer 时用 killSignal 终止进程。两者都是选项，链接指向文档。",
+              "reviewLine": 25
+            },
+            "actual": {
+              "releaseId": 416260671,
+              "sourceLocation": {
+                "line": 5,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Exceeding [`maxBuffer`](docs/api.md#optionsmaxbuffer) now terminates the subprocess with [`killSignal`](docs/api.md#optionskillsignal), instead of leaving it running and the promise pending  f6de9be",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 416260671,
+            "line": 6,
+            "column": 3,
+            "evidence": "`maxBuffer: 0` now limits the output of synchronous methods, like asynchronous methods  224dd20",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 6,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "maxBuffer 为 0 开始限制同步输出，未指明具体方法。",
+              "reviewLine": 26
+            },
+            "actual": {
+              "releaseId": 416260671,
+              "sourceLocation": {
+                "line": 6,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "`maxBuffer: 0` now limits the output of synchronous methods, like asynchronous methods  224dd20",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 416260671,
+            "line": 7,
+            "column": 3,
+            "evidence": "Options of `$` set to `undefined` now use `$`'s defaults, such as inheriting `stdin`  f61a6e9",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 7,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "symbol_only",
+              "exportName": "$",
+              "reason": "显式设为 undefined 的选项改用 $ 的默认值，未给出导入路径。",
+              "reviewLine": 27
+            },
+            "actual": {
+              "releaseId": 416260671,
+              "sourceLocation": {
+                "line": 7,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Options of `$` set to `undefined` now use `$`'s defaults, such as inheriting `stdin`  f61a6e9",
+              "changeType": "behavior",
+              "exportName": "$",
+              "evidenceLevel": "symbol_only",
+              "reason": "missing_import_path",
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 416260671,
+            "line": 16,
+            "column": 3,
+            "evidence": "Fix `execaNode()` not running its file when the current process uses `--print`  e747872",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 16,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "symbol_only",
+              "exportName": "execaNode",
+              "reason": "当前进程使用 --print 时，execaNode() 原先没有运行文件。未给出导入路径。",
+              "reviewLine": 28
+            },
+            "actual": {
+              "releaseId": 416260671,
+              "sourceLocation": {
+                "line": 16,
+                "column": 3
+              },
+              "evidenceSnippet": "Fix `execaNode()` not running its file when the current process uses `--print`  e747872",
+              "changeType": "behavior",
+              "exportName": "execaNode",
+              "evidenceLevel": "symbol_only",
+              "reason": "missing_import_path",
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 5,
+            "column": 3,
+            "evidence": "[`extendEnv: false`](docs/api.md#optionsextendenv) without the [`env`](docs/api.md#optionsenv) option no longer inherits `process.env`, per docs  67acf60",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 5,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "extendEnv 为 false 且未传 env 时不再继承 process.env，未点名导出。",
+              "reviewLine": 29
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 5,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "[`extendEnv: false`](docs/api.md#optionsextendenv) without the [`env`](docs/api.md#optionsenv) option no longer inherits `process.env`, per docs  67acf60",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 7,
+            "column": 3,
+            "evidence": "Invalid [`stdio`](docs/api.md#optionsstdio) values, such as negative file descriptors, now throw  c6bd387",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 7,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "非法 stdio 参数开始抛错，只描述了传入值。",
+              "reviewLine": 31
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 7,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Invalid [`stdio`](docs/api.md#optionsstdio) values, such as negative file descriptors, now throw  c6bd387",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 8,
+            "column": 3,
+            "evidence": "Using the same file as input and output now throws, even when the paths are written differently  587045a",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 8,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同一文件作输入和输出时抛错，未点名导出。",
+              "reviewLine": 32
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 8,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Using the same file as input and output now throws, even when the paths are written differently  587045a",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 9,
+            "column": 3,
+            "evidence": "Synchronous methods now enforce per-file-descriptor [`maxBuffer`](docs/api.md#optionsmaxbuffer) values  9547e51",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 9,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同步方法按文件描述符限制 maxBuffer，未指明具体方法。",
+              "reviewLine": 33
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 9,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Synchronous methods now enforce per-file-descriptor [`maxBuffer`](docs/api.md#optionsmaxbuffer) values  9547e51",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 10,
+            "column": 3,
+            "evidence": "Synchronous methods now throw on the `signal` option, like asynchronous methods  59de065",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 10,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同步方法收到 signal 选项时抛错，未指明具体方法。",
+              "reviewLine": 34
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 10,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Synchronous methods now throw on the `signal` option, like asynchronous methods  59de065",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 11,
+            "column": 3,
+            "evidence": "Synchronous methods now write the raw output bytes to files, like asynchronous methods  af6264a",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 11,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同步方法开始写入原始输出字节，未指明具体方法。",
+              "reviewLine": 35
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 11,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Synchronous methods now write the raw output bytes to files, like asynchronous methods  af6264a",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 6,
+            "column": 3,
+            "evidence": "Windows: Arguments of `.cmd` and `.bat` files are now escaped like Rust does, which fixes batch files reading `%~1` (#1261)  93bddc4",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 6,
+              "column": 3,
+              "decision": "exclude",
+              "reason": "Windows 批处理参数转义属于平台修复，文件后缀和 PR 编号不能证明导出。",
+              "reviewLine": 30
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 6,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Windows: Arguments of `.cmd` and `.bat` files are now escaped like Rust does, which fixes batch files reading `%~1` (#1261)  93bddc4",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "extra"
+          }
+        ],
+        "exceptions": []
+      },
+      "raw": null,
+      "checked": null,
+      "issues": null
+    },
+    {
+      "provider": "siliconflow",
+      "modelId": "Qwen/Qwen3-8B",
+      "promptVersion": "execa-2",
+      "status": "completed",
+      "httpStatus": 200,
+      "requestSucceeded": true,
+      "structureValid": true,
+      "coverage": {
+        "reviewed": [
+          "r1"
+        ],
+        "missing": [
+          "r2",
+          "r3",
+          "r4",
+          "r5"
+        ],
+        "unknown": [],
+        "duplicate": [],
+        "complete": false,
+        "omitted": [
+          "r2",
+          "r4"
+        ],
+        "outcome": "uncovered"
+      },
+      "extractorVersion": "rules-2",
+      "rules": {
+        "summary": {
+          "output": 11,
+          "hits": 10,
+          "missed": 0,
+          "extra": 1,
+          "wrongLevel": 0,
+          "wrongSymbol": 0,
+          "falsePath": 0,
+          "emptyReleases": 3,
+          "duplicate": 0,
+          "pending": 0,
+          "unreviewed": 0,
+          "ambiguous": 0,
+          "unlocated": 0
+        },
+        "releases": [
+          {
+            "ref": "r1",
+            "releaseId": 421647517,
+            "output": 0
+          },
+          {
+            "ref": "r2",
+            "releaseId": 416260671,
+            "output": 4
+          },
+          {
+            "ref": "r3",
+            "releaseId": 411379008,
+            "output": 0
+          },
+          {
+            "ref": "r4",
+            "releaseId": 404917083,
+            "output": 7
+          },
+          {
+            "ref": "r5",
+            "releaseId": 362814140,
+            "output": 0
+          }
+        ],
+        "rows": [
+          {
+            "releaseId": 416260671,
+            "line": 5,
+            "column": 3,
+            "evidence": "Exceeding [`maxBuffer`](docs/api.md#optionsmaxbuffer) now terminates the subprocess with [`killSignal`](docs/api.md#optionskillsignal), instead of leaving it running and the promise pending  f6de9be",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 5,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "超出 maxBuffer 时用 killSignal 终止进程。两者都是选项，链接指向文档。",
+              "reviewLine": 25
+            },
+            "actual": {
+              "releaseId": 416260671,
+              "sourceLocation": {
+                "line": 5,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Exceeding [`maxBuffer`](docs/api.md#optionsmaxbuffer) now terminates the subprocess with [`killSignal`](docs/api.md#optionskillsignal), instead of leaving it running and the promise pending  f6de9be",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 416260671,
+            "line": 6,
+            "column": 3,
+            "evidence": "`maxBuffer: 0` now limits the output of synchronous methods, like asynchronous methods  224dd20",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 6,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "maxBuffer 为 0 开始限制同步输出，未指明具体方法。",
+              "reviewLine": 26
+            },
+            "actual": {
+              "releaseId": 416260671,
+              "sourceLocation": {
+                "line": 6,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "`maxBuffer: 0` now limits the output of synchronous methods, like asynchronous methods  224dd20",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 416260671,
+            "line": 7,
+            "column": 3,
+            "evidence": "Options of `$` set to `undefined` now use `$`'s defaults, such as inheriting `stdin`  f61a6e9",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 7,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "symbol_only",
+              "exportName": "$",
+              "reason": "显式设为 undefined 的选项改用 $ 的默认值，未给出导入路径。",
+              "reviewLine": 27
+            },
+            "actual": {
+              "releaseId": 416260671,
+              "sourceLocation": {
+                "line": 7,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Options of `$` set to `undefined` now use `$`'s defaults, such as inheriting `stdin`  f61a6e9",
+              "changeType": "behavior",
+              "exportName": "$",
+              "evidenceLevel": "symbol_only",
+              "reason": "missing_import_path",
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 416260671,
+            "line": 16,
+            "column": 3,
+            "evidence": "Fix `execaNode()` not running its file when the current process uses `--print`  e747872",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 16,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "symbol_only",
+              "exportName": "execaNode",
+              "reason": "当前进程使用 --print 时，execaNode() 原先没有运行文件。未给出导入路径。",
+              "reviewLine": 28
+            },
+            "actual": {
+              "releaseId": 416260671,
+              "sourceLocation": {
+                "line": 16,
+                "column": 3
+              },
+              "evidenceSnippet": "Fix `execaNode()` not running its file when the current process uses `--print`  e747872",
+              "changeType": "behavior",
+              "exportName": "execaNode",
+              "evidenceLevel": "symbol_only",
+              "reason": "missing_import_path",
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 5,
+            "column": 3,
+            "evidence": "[`extendEnv: false`](docs/api.md#optionsextendenv) without the [`env`](docs/api.md#optionsenv) option no longer inherits `process.env`, per docs  67acf60",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 5,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "extendEnv 为 false 且未传 env 时不再继承 process.env，未点名导出。",
+              "reviewLine": 29
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 5,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "[`extendEnv: false`](docs/api.md#optionsextendenv) without the [`env`](docs/api.md#optionsenv) option no longer inherits `process.env`, per docs  67acf60",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 7,
+            "column": 3,
+            "evidence": "Invalid [`stdio`](docs/api.md#optionsstdio) values, such as negative file descriptors, now throw  c6bd387",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 7,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "非法 stdio 参数开始抛错，只描述了传入值。",
+              "reviewLine": 31
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 7,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Invalid [`stdio`](docs/api.md#optionsstdio) values, such as negative file descriptors, now throw  c6bd387",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 8,
+            "column": 3,
+            "evidence": "Using the same file as input and output now throws, even when the paths are written differently  587045a",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 8,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同一文件作输入和输出时抛错，未点名导出。",
+              "reviewLine": 32
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 8,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Using the same file as input and output now throws, even when the paths are written differently  587045a",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 9,
+            "column": 3,
+            "evidence": "Synchronous methods now enforce per-file-descriptor [`maxBuffer`](docs/api.md#optionsmaxbuffer) values  9547e51",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 9,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同步方法按文件描述符限制 maxBuffer，未指明具体方法。",
+              "reviewLine": 33
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 9,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Synchronous methods now enforce per-file-descriptor [`maxBuffer`](docs/api.md#optionsmaxbuffer) values  9547e51",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 10,
+            "column": 3,
+            "evidence": "Synchronous methods now throw on the `signal` option, like asynchronous methods  59de065",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 10,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同步方法收到 signal 选项时抛错，未指明具体方法。",
+              "reviewLine": 34
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 10,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Synchronous methods now throw on the `signal` option, like asynchronous methods  59de065",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 11,
+            "column": 3,
+            "evidence": "Synchronous methods now write the raw output bytes to files, like asynchronous methods  af6264a",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 11,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同步方法开始写入原始输出字节，未指明具体方法。",
+              "reviewLine": 35
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 11,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Synchronous methods now write the raw output bytes to files, like asynchronous methods  af6264a",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "match"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 6,
+            "column": 3,
+            "evidence": "Windows: Arguments of `.cmd` and `.bat` files are now escaped like Rust does, which fixes batch files reading `%~1` (#1261)  93bddc4",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 6,
+              "column": 3,
+              "decision": "exclude",
+              "reason": "Windows 批处理参数转义属于平台修复，文件后缀和 PR 编号不能证明导出。",
+              "reviewLine": 30
+            },
+            "actual": {
+              "releaseId": 404917083,
+              "sourceLocation": {
+                "line": 6,
+                "column": 3,
+                "sectionLine": 1
+              },
+              "evidenceSnippet": "Windows: Arguments of `.cmd` and `.bat` files are now escaped like Rust does, which fixes batch files reading `%~1` (#1261)  93bddc4",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "changeType": "other",
+              "exportName": null,
+              "importPath": null
+            },
+            "difference": "extra"
+          }
+        ],
+        "exceptions": []
+      },
+      "raw": {
+        "summary": {
+          "output": 0,
+          "hits": 0,
+          "missed": 10,
+          "extra": 0,
+          "wrongLevel": 0,
+          "wrongSymbol": 0,
+          "falsePath": 0,
+          "emptyReleases": 5,
+          "duplicate": 0,
+          "pending": 0,
+          "unreviewed": 0,
+          "ambiguous": 0,
+          "unlocated": 0
+        },
+        "releases": [
+          {
+            "ref": "r1",
+            "releaseId": 421647517,
+            "output": 0
+          },
+          {
+            "ref": "r2",
+            "releaseId": 416260671,
+            "output": 0
+          },
+          {
+            "ref": "r3",
+            "releaseId": 411379008,
+            "output": 0
+          },
+          {
+            "ref": "r4",
+            "releaseId": 404917083,
+            "output": 0
+          },
+          {
+            "ref": "r5",
+            "releaseId": 362814140,
+            "output": 0
+          }
+        ],
+        "rows": [
+          {
+            "releaseId": 416260671,
+            "line": 5,
+            "column": 3,
+            "evidence": "Exceeding [`maxBuffer`](docs/api.md#optionsmaxbuffer) now terminates the subprocess with [`killSignal`](docs/api.md#optionskillsignal), instead of leaving it running and the promise pending  f6de9be",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 5,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "超出 maxBuffer 时用 killSignal 终止进程。两者都是选项，链接指向文档。",
+              "reviewLine": 25
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 416260671,
+            "line": 6,
+            "column": 3,
+            "evidence": "`maxBuffer: 0` now limits the output of synchronous methods, like asynchronous methods  224dd20",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 6,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "maxBuffer 为 0 开始限制同步输出，未指明具体方法。",
+              "reviewLine": 26
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 416260671,
+            "line": 7,
+            "column": 3,
+            "evidence": "Options of `$` set to `undefined` now use `$`'s defaults, such as inheriting `stdin`  f61a6e9",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 7,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "symbol_only",
+              "exportName": "$",
+              "reason": "显式设为 undefined 的选项改用 $ 的默认值，未给出导入路径。",
+              "reviewLine": 27
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 416260671,
+            "line": 16,
+            "column": 3,
+            "evidence": "Fix `execaNode()` not running its file when the current process uses `--print`  e747872",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 16,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "symbol_only",
+              "exportName": "execaNode",
+              "reason": "当前进程使用 --print 时，execaNode() 原先没有运行文件。未给出导入路径。",
+              "reviewLine": 28
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 5,
+            "column": 3,
+            "evidence": "[`extendEnv: false`](docs/api.md#optionsextendenv) without the [`env`](docs/api.md#optionsenv) option no longer inherits `process.env`, per docs  67acf60",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 5,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "extendEnv 为 false 且未传 env 时不再继承 process.env，未点名导出。",
+              "reviewLine": 29
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 7,
+            "column": 3,
+            "evidence": "Invalid [`stdio`](docs/api.md#optionsstdio) values, such as negative file descriptors, now throw  c6bd387",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 7,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "非法 stdio 参数开始抛错，只描述了传入值。",
+              "reviewLine": 31
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 8,
+            "column": 3,
+            "evidence": "Using the same file as input and output now throws, even when the paths are written differently  587045a",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 8,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同一文件作输入和输出时抛错，未点名导出。",
+              "reviewLine": 32
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 9,
+            "column": 3,
+            "evidence": "Synchronous methods now enforce per-file-descriptor [`maxBuffer`](docs/api.md#optionsmaxbuffer) values  9547e51",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 9,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同步方法按文件描述符限制 maxBuffer，未指明具体方法。",
+              "reviewLine": 33
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 10,
+            "column": 3,
+            "evidence": "Synchronous methods now throw on the `signal` option, like asynchronous methods  59de065",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 10,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同步方法收到 signal 选项时抛错，未指明具体方法。",
+              "reviewLine": 34
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 11,
+            "column": 3,
+            "evidence": "Synchronous methods now write the raw output bytes to files, like asynchronous methods  af6264a",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 11,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同步方法开始写入原始输出字节，未指明具体方法。",
+              "reviewLine": 35
+            },
+            "actual": null,
+            "difference": "missed"
+          }
+        ],
+        "exceptions": []
+      },
+      "checked": {
+        "summary": {
+          "output": 0,
+          "hits": 0,
+          "missed": 10,
+          "extra": 0,
+          "wrongLevel": 0,
+          "wrongSymbol": 0,
+          "falsePath": 0,
+          "emptyReleases": 5,
+          "duplicate": 0,
+          "pending": 0,
+          "unreviewed": 0,
+          "ambiguous": 0,
+          "unlocated": 0
+        },
+        "releases": [
+          {
+            "ref": "r1",
+            "releaseId": 421647517,
+            "output": 0
+          },
+          {
+            "ref": "r2",
+            "releaseId": 416260671,
+            "output": 0
+          },
+          {
+            "ref": "r3",
+            "releaseId": 411379008,
+            "output": 0
+          },
+          {
+            "ref": "r4",
+            "releaseId": 404917083,
+            "output": 0
+          },
+          {
+            "ref": "r5",
+            "releaseId": 362814140,
+            "output": 0
+          }
+        ],
+        "rows": [
+          {
+            "releaseId": 416260671,
+            "line": 5,
+            "column": 3,
+            "evidence": "Exceeding [`maxBuffer`](docs/api.md#optionsmaxbuffer) now terminates the subprocess with [`killSignal`](docs/api.md#optionskillsignal), instead of leaving it running and the promise pending  f6de9be",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 5,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "超出 maxBuffer 时用 killSignal 终止进程。两者都是选项，链接指向文档。",
+              "reviewLine": 25
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 416260671,
+            "line": 6,
+            "column": 3,
+            "evidence": "`maxBuffer: 0` now limits the output of synchronous methods, like asynchronous methods  224dd20",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 6,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "maxBuffer 为 0 开始限制同步输出，未指明具体方法。",
+              "reviewLine": 26
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 416260671,
+            "line": 7,
+            "column": 3,
+            "evidence": "Options of `$` set to `undefined` now use `$`'s defaults, such as inheriting `stdin`  f61a6e9",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 7,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "symbol_only",
+              "exportName": "$",
+              "reason": "显式设为 undefined 的选项改用 $ 的默认值，未给出导入路径。",
+              "reviewLine": 27
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 416260671,
+            "line": 16,
+            "column": 3,
+            "evidence": "Fix `execaNode()` not running its file when the current process uses `--print`  e747872",
+            "expected": {
+              "releaseId": 416260671,
+              "line": 16,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "symbol_only",
+              "exportName": "execaNode",
+              "reason": "当前进程使用 --print 时，execaNode() 原先没有运行文件。未给出导入路径。",
+              "reviewLine": 28
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 5,
+            "column": 3,
+            "evidence": "[`extendEnv: false`](docs/api.md#optionsextendenv) without the [`env`](docs/api.md#optionsenv) option no longer inherits `process.env`, per docs  67acf60",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 5,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "extendEnv 为 false 且未传 env 时不再继承 process.env，未点名导出。",
+              "reviewLine": 29
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 7,
+            "column": 3,
+            "evidence": "Invalid [`stdio`](docs/api.md#optionsstdio) values, such as negative file descriptors, now throw  c6bd387",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 7,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "非法 stdio 参数开始抛错，只描述了传入值。",
+              "reviewLine": 31
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 8,
+            "column": 3,
+            "evidence": "Using the same file as input and output now throws, even when the paths are written differently  587045a",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 8,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同一文件作输入和输出时抛错，未点名导出。",
+              "reviewLine": 32
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 9,
+            "column": 3,
+            "evidence": "Synchronous methods now enforce per-file-descriptor [`maxBuffer`](docs/api.md#optionsmaxbuffer) values  9547e51",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 9,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同步方法按文件描述符限制 maxBuffer，未指明具体方法。",
+              "reviewLine": 33
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 10,
+            "column": 3,
+            "evidence": "Synchronous methods now throw on the `signal` option, like asynchronous methods  59de065",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 10,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同步方法收到 signal 选项时抛错，未指明具体方法。",
+              "reviewLine": 34
+            },
+            "actual": null,
+            "difference": "missed"
+          },
+          {
+            "releaseId": 404917083,
+            "line": 11,
+            "column": 3,
+            "evidence": "Synchronous methods now write the raw output bytes to files, like asynchronous methods  af6264a",
+            "expected": {
+              "releaseId": 404917083,
+              "line": 11,
+              "column": 3,
+              "decision": "include",
+              "evidenceLevel": "insufficient",
+              "reason": "同步方法开始写入原始输出字节，未指明具体方法。",
+              "reviewLine": 35
+            },
+            "actual": null,
+            "difference": "missed"
+          }
+        ],
+        "exceptions": []
+      },
+      "issues": [
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "omitted_change",
+        "omitted_change"
+      ]
+    }
+  ],
+  "simulation": {
+    "modelRequests": 0,
+    "reviewed": [
+      "r1",
+      "r2",
+      "r3",
+      "r4",
+      "r5"
+    ],
+    "raw": {
+      "summary": {
+        "output": 10,
+        "hits": 10,
+        "missed": 0,
+        "extra": 0,
+        "wrongLevel": 0,
+        "wrongSymbol": 0,
+        "falsePath": 0,
+        "emptyReleases": 3,
+        "duplicate": 0,
+        "pending": 0,
+        "unreviewed": 0,
+        "ambiguous": 0,
+        "unlocated": 0
+      },
+      "releases": [
+        {
+          "ref": "r1",
+          "releaseId": 421647517,
+          "output": 0
+        },
+        {
+          "ref": "r2",
+          "releaseId": 416260671,
+          "output": 4
+        },
+        {
+          "ref": "r3",
+          "releaseId": 411379008,
+          "output": 0
+        },
+        {
+          "ref": "r4",
+          "releaseId": 404917083,
+          "output": 6
+        },
+        {
+          "ref": "r5",
+          "releaseId": 362814140,
+          "output": 0
+        }
+      ],
+      "rows": [
+        {
+          "releaseId": 416260671,
+          "line": 5,
+          "column": 3,
+          "evidence": "Exceeding [`maxBuffer`](docs/api.md#optionsmaxbuffer) now terminates the subprocess with [`killSignal`](docs/api.md#optionskillsignal), instead of leaving it running and the promise pending  f6de9be",
+          "expected": {
+            "releaseId": 416260671,
+            "line": 5,
+            "column": 3,
+            "decision": "include",
+            "evidenceLevel": "insufficient",
+            "reason": "超出 maxBuffer 时用 killSignal 终止进程。两者都是选项，链接指向文档。",
+            "reviewLine": 25
+          },
+          "actual": {
+            "releaseId": 416260671,
+            "evidenceRef": "r2",
+            "evidenceSnippet": "Exceeding [`maxBuffer`](docs/api.md#optionsmaxbuffer) now terminates the subprocess with [`killSignal`](docs/api.md#optionskillsignal), instead of leaving it running and the promise pending  f6de9be",
+            "changeType": "behavior",
+            "exportName": null,
+            "importPath": null,
+            "evidenceLevel": "insufficient"
+          },
+          "difference": "match"
+        },
+        {
+          "releaseId": 416260671,
+          "line": 6,
+          "column": 3,
+          "evidence": "`maxBuffer: 0` now limits the output of synchronous methods, like asynchronous methods  224dd20",
+          "expected": {
+            "releaseId": 416260671,
+            "line": 6,
+            "column": 3,
+            "decision": "include",
+            "evidenceLevel": "insufficient",
+            "reason": "maxBuffer 为 0 开始限制同步输出，未指明具体方法。",
+            "reviewLine": 26
+          },
+          "actual": {
+            "releaseId": 416260671,
+            "evidenceRef": "r2",
+            "evidenceSnippet": "`maxBuffer: 0` now limits the output of synchronous methods, like asynchronous methods  224dd20",
+            "changeType": "behavior",
+            "exportName": null,
+            "importPath": null,
+            "evidenceLevel": "insufficient"
+          },
+          "difference": "match"
+        },
+        {
+          "releaseId": 416260671,
+          "line": 7,
+          "column": 3,
+          "evidence": "Options of `$` set to `undefined` now use `$`'s defaults, such as inheriting `stdin`  f61a6e9",
+          "expected": {
+            "releaseId": 416260671,
+            "line": 7,
+            "column": 3,
+            "decision": "include",
+            "evidenceLevel": "symbol_only",
+            "exportName": "$",
+            "reason": "显式设为 undefined 的选项改用 $ 的默认值，未给出导入路径。",
+            "reviewLine": 27
+          },
+          "actual": {
+            "releaseId": 416260671,
+            "evidenceRef": "r2",
+            "evidenceSnippet": "Options of `$` set to `undefined` now use `$`'s defaults, such as inheriting `stdin`  f61a6e9",
+            "changeType": "behavior",
+            "exportName": "$",
+            "importPath": null,
+            "evidenceLevel": "symbol_only"
+          },
+          "difference": "match"
+        },
+        {
+          "releaseId": 416260671,
+          "line": 16,
+          "column": 3,
+          "evidence": "Fix `execaNode()` not running its file when the current process uses `--print`  e747872",
+          "expected": {
+            "releaseId": 416260671,
+            "line": 16,
+            "column": 3,
+            "decision": "include",
+            "evidenceLevel": "symbol_only",
+            "exportName": "execaNode",
+            "reason": "当前进程使用 --print 时，execaNode() 原先没有运行文件。未给出导入路径。",
+            "reviewLine": 28
+          },
+          "actual": {
+            "releaseId": 416260671,
+            "evidenceRef": "r2",
+            "evidenceSnippet": "Fix `execaNode()` not running its file when the current process uses `--print`  e747872",
+            "changeType": "behavior",
+            "exportName": "execaNode",
+            "importPath": null,
+            "evidenceLevel": "symbol_only"
+          },
+          "difference": "match"
+        },
+        {
+          "releaseId": 404917083,
+          "line": 5,
+          "column": 3,
+          "evidence": "[`extendEnv: false`](docs/api.md#optionsextendenv) without the [`env`](docs/api.md#optionsenv) option no longer inherits `process.env`, per docs  67acf60",
+          "expected": {
+            "releaseId": 404917083,
+            "line": 5,
+            "column": 3,
+            "decision": "include",
+            "evidenceLevel": "insufficient",
+            "reason": "extendEnv 为 false 且未传 env 时不再继承 process.env，未点名导出。",
+            "reviewLine": 29
+          },
+          "actual": {
+            "releaseId": 404917083,
+            "evidenceRef": "r4",
+            "evidenceSnippet": "[`extendEnv: false`](docs/api.md#optionsextendenv) without the [`env`](docs/api.md#optionsenv) option no longer inherits `process.env`, per docs  67acf60",
+            "changeType": "behavior",
+            "exportName": null,
+            "importPath": null,
+            "evidenceLevel": "insufficient"
+          },
+          "difference": "match"
+        },
+        {
+          "releaseId": 404917083,
+          "line": 7,
+          "column": 3,
+          "evidence": "Invalid [`stdio`](docs/api.md#optionsstdio) values, such as negative file descriptors, now throw  c6bd387",
+          "expected": {
+            "releaseId": 404917083,
+            "line": 7,
+            "column": 3,
+            "decision": "include",
+            "evidenceLevel": "insufficient",
+            "reason": "非法 stdio 参数开始抛错，只描述了传入值。",
+            "reviewLine": 31
+          },
+          "actual": {
+            "releaseId": 404917083,
+            "evidenceRef": "r4",
+            "evidenceSnippet": "Invalid [`stdio`](docs/api.md#optionsstdio) values, such as negative file descriptors, now throw  c6bd387",
+            "changeType": "behavior",
+            "exportName": null,
+            "importPath": null,
+            "evidenceLevel": "insufficient"
+          },
+          "difference": "match"
+        },
+        {
+          "releaseId": 404917083,
+          "line": 8,
+          "column": 3,
+          "evidence": "Using the same file as input and output now throws, even when the paths are written differently  587045a",
+          "expected": {
+            "releaseId": 404917083,
+            "line": 8,
+            "column": 3,
+            "decision": "include",
+            "evidenceLevel": "insufficient",
+            "reason": "同一文件作输入和输出时抛错，未点名导出。",
+            "reviewLine": 32
+          },
+          "actual": {
+            "releaseId": 404917083,
+            "evidenceRef": "r4",
+            "evidenceSnippet": "Using the same file as input and output now throws, even when the paths are written differently  587045a",
+            "changeType": "behavior",
+            "exportName": null,
+            "importPath": null,
+            "evidenceLevel": "insufficient"
+          },
+          "difference": "match"
+        },
+        {
+          "releaseId": 404917083,
+          "line": 9,
+          "column": 3,
+          "evidence": "Synchronous methods now enforce per-file-descriptor [`maxBuffer`](docs/api.md#optionsmaxbuffer) values  9547e51",
+          "expected": {
+            "releaseId": 404917083,
+            "line": 9,
+            "column": 3,
+            "decision": "include",
+            "evidenceLevel": "insufficient",
+            "reason": "同步方法按文件描述符限制 maxBuffer，未指明具体方法。",
+            "reviewLine": 33
+          },
+          "actual": {
+            "releaseId": 404917083,
+            "evidenceRef": "r4",
+            "evidenceSnippet": "Synchronous methods now enforce per-file-descriptor [`maxBuffer`](docs/api.md#optionsmaxbuffer) values  9547e51",
+            "changeType": "behavior",
+            "exportName": null,
+            "importPath": null,
+            "evidenceLevel": "insufficient"
+          },
+          "difference": "match"
+        },
+        {
+          "releaseId": 404917083,
+          "line": 10,
+          "column": 3,
+          "evidence": "Synchronous methods now throw on the `signal` option, like asynchronous methods  59de065",
+          "expected": {
+            "releaseId": 404917083,
+            "line": 10,
+            "column": 3,
+            "decision": "include",
+            "evidenceLevel": "insufficient",
+            "reason": "同步方法收到 signal 选项时抛错，未指明具体方法。",
+            "reviewLine": 34
+          },
+          "actual": {
+            "releaseId": 404917083,
+            "evidenceRef": "r4",
+            "evidenceSnippet": "Synchronous methods now throw on the `signal` option, like asynchronous methods  59de065",
+            "changeType": "behavior",
+            "exportName": null,
+            "importPath": null,
+            "evidenceLevel": "insufficient"
+          },
+          "difference": "match"
+        },
+        {
+          "releaseId": 404917083,
+          "line": 11,
+          "column": 3,
+          "evidence": "Synchronous methods now write the raw output bytes to files, like asynchronous methods  af6264a",
+          "expected": {
+            "releaseId": 404917083,
+            "line": 11,
+            "column": 3,
+            "decision": "include",
+            "evidenceLevel": "insufficient",
+            "reason": "同步方法开始写入原始输出字节，未指明具体方法。",
+            "reviewLine": 35
+          },
+          "actual": {
+            "releaseId": 404917083,
+            "evidenceRef": "r4",
+            "evidenceSnippet": "Synchronous methods now write the raw output bytes to files, like asynchronous methods  af6264a",
+            "changeType": "behavior",
+            "exportName": null,
+            "importPath": null,
+            "evidenceLevel": "insufficient"
+          },
+          "difference": "match"
+        }
+      ],
+      "exceptions": []
+    },
+    "verification": [
+      {
+        "version": "rules-1",
+        "issues": [
+          "unverified_symbol",
+          "unverified_change",
+          "omitted_change",
+          "omitted_change"
+        ],
+        "impact": {
+          "kind": "uncertain",
+          "impactLevel": "unknown",
+          "evidenceLevel": "insufficient",
+          "reason": "missing_export_name"
+        },
+        "checked": {
+          "summary": {
+            "output": 8,
+            "hits": 8,
+            "missed": 2,
+            "extra": 0,
+            "wrongLevel": 0,
+            "wrongSymbol": 0,
+            "falsePath": 0,
+            "emptyReleases": 3,
+            "duplicate": 0,
+            "pending": 0,
+            "unreviewed": 0,
+            "ambiguous": 0,
+            "unlocated": 0
+          },
+          "releases": [
+            {
+              "ref": "r1",
+              "releaseId": 421647517,
+              "output": 0
+            },
+            {
+              "ref": "r2",
+              "releaseId": 416260671,
+              "output": 2
+            },
+            {
+              "ref": "r3",
+              "releaseId": 411379008,
+              "output": 0
+            },
+            {
+              "ref": "r4",
+              "releaseId": 404917083,
+              "output": 6
+            },
+            {
+              "ref": "r5",
+              "releaseId": 362814140,
+              "output": 0
+            }
+          ],
+          "rows": [
+            {
+              "releaseId": 416260671,
+              "line": 5,
+              "column": 3,
+              "evidence": "Exceeding [`maxBuffer`](docs/api.md#optionsmaxbuffer) now terminates the subprocess with [`killSignal`](docs/api.md#optionskillsignal), instead of leaving it running and the promise pending  f6de9be",
+              "expected": {
+                "releaseId": 416260671,
+                "line": 5,
+                "column": 3,
+                "decision": "include",
+                "evidenceLevel": "insufficient",
+                "reason": "超出 maxBuffer 时用 killSignal 终止进程。两者都是选项，链接指向文档。",
+                "reviewLine": 25
+              },
+              "actual": {
+                "releaseId": 416260671,
+                "sourceLocation": {
+                  "line": 5,
+                  "column": 3,
+                  "sectionLine": 1
+                },
+                "evidenceSnippet": "Exceeding [`maxBuffer`](docs/api.md#optionsmaxbuffer) now terminates the subprocess with [`killSignal`](docs/api.md#optionskillsignal), instead of leaving it running and the promise pending  f6de9be",
+                "evidenceLevel": "insufficient",
+                "reason": "missing_export_name",
+                "changeType": "other",
+                "exportName": null,
+                "importPath": null
+              },
+              "difference": "match"
+            },
+            {
+              "releaseId": 416260671,
+              "line": 6,
+              "column": 3,
+              "evidence": "`maxBuffer: 0` now limits the output of synchronous methods, like asynchronous methods  224dd20",
+              "expected": {
+                "releaseId": 416260671,
+                "line": 6,
+                "column": 3,
+                "decision": "include",
+                "evidenceLevel": "insufficient",
+                "reason": "maxBuffer 为 0 开始限制同步输出，未指明具体方法。",
+                "reviewLine": 26
+              },
+              "actual": {
+                "releaseId": 416260671,
+                "sourceLocation": {
+                  "line": 6,
+                  "column": 3,
+                  "sectionLine": 1
+                },
+                "evidenceSnippet": "`maxBuffer: 0` now limits the output of synchronous methods, like asynchronous methods  224dd20",
+                "evidenceLevel": "insufficient",
+                "reason": "missing_export_name",
+                "changeType": "other",
+                "exportName": null,
+                "importPath": null
+              },
+              "difference": "match"
+            },
+            {
+              "releaseId": 416260671,
+              "line": 7,
+              "column": 3,
+              "evidence": "Options of `$` set to `undefined` now use `$`'s defaults, such as inheriting `stdin`  f61a6e9",
+              "expected": {
+                "releaseId": 416260671,
+                "line": 7,
+                "column": 3,
+                "decision": "include",
+                "evidenceLevel": "symbol_only",
+                "exportName": "$",
+                "reason": "显式设为 undefined 的选项改用 $ 的默认值，未给出导入路径。",
+                "reviewLine": 27
+              },
+              "actual": null,
+              "difference": "missed"
+            },
+            {
+              "releaseId": 416260671,
+              "line": 16,
+              "column": 3,
+              "evidence": "Fix `execaNode()` not running its file when the current process uses `--print`  e747872",
+              "expected": {
+                "releaseId": 416260671,
+                "line": 16,
+                "column": 3,
+                "decision": "include",
+                "evidenceLevel": "symbol_only",
+                "exportName": "execaNode",
+                "reason": "当前进程使用 --print 时，execaNode() 原先没有运行文件。未给出导入路径。",
+                "reviewLine": 28
+              },
+              "actual": null,
+              "difference": "missed"
+            },
+            {
+              "releaseId": 404917083,
+              "line": 5,
+              "column": 3,
+              "evidence": "[`extendEnv: false`](docs/api.md#optionsextendenv) without the [`env`](docs/api.md#optionsenv) option no longer inherits `process.env`, per docs  67acf60",
+              "expected": {
+                "releaseId": 404917083,
+                "line": 5,
+                "column": 3,
+                "decision": "include",
+                "evidenceLevel": "insufficient",
+                "reason": "extendEnv 为 false 且未传 env 时不再继承 process.env，未点名导出。",
+                "reviewLine": 29
+              },
+              "actual": {
+                "releaseId": 404917083,
+                "sourceLocation": {
+                  "line": 5,
+                  "column": 3,
+                  "sectionLine": 1
+                },
+                "evidenceSnippet": "[`extendEnv: false`](docs/api.md#optionsextendenv) without the [`env`](docs/api.md#optionsenv) option no longer inherits `process.env`, per docs  67acf60",
+                "evidenceLevel": "insufficient",
+                "reason": "missing_export_name",
+                "changeType": "other",
+                "exportName": null,
+                "importPath": null
+              },
+              "difference": "match"
+            },
+            {
+              "releaseId": 404917083,
+              "line": 7,
+              "column": 3,
+              "evidence": "Invalid [`stdio`](docs/api.md#optionsstdio) values, such as negative file descriptors, now throw  c6bd387",
+              "expected": {
+                "releaseId": 404917083,
+                "line": 7,
+                "column": 3,
+                "decision": "include",
+                "evidenceLevel": "insufficient",
+                "reason": "非法 stdio 参数开始抛错，只描述了传入值。",
+                "reviewLine": 31
+              },
+              "actual": {
+                "releaseId": 404917083,
+                "sourceLocation": {
+                  "line": 7,
+                  "column": 3,
+                  "sectionLine": 1
+                },
+                "evidenceSnippet": "Invalid [`stdio`](docs/api.md#optionsstdio) values, such as negative file descriptors, now throw  c6bd387",
+                "evidenceLevel": "insufficient",
+                "reason": "missing_export_name",
+                "changeType": "other",
+                "exportName": null,
+                "importPath": null
+              },
+              "difference": "match"
+            },
+            {
+              "releaseId": 404917083,
+              "line": 8,
+              "column": 3,
+              "evidence": "Using the same file as input and output now throws, even when the paths are written differently  587045a",
+              "expected": {
+                "releaseId": 404917083,
+                "line": 8,
+                "column": 3,
+                "decision": "include",
+                "evidenceLevel": "insufficient",
+                "reason": "同一文件作输入和输出时抛错，未点名导出。",
+                "reviewLine": 32
+              },
+              "actual": {
+                "releaseId": 404917083,
+                "sourceLocation": {
+                  "line": 8,
+                  "column": 3,
+                  "sectionLine": 1
+                },
+                "evidenceSnippet": "Using the same file as input and output now throws, even when the paths are written differently  587045a",
+                "evidenceLevel": "insufficient",
+                "reason": "missing_export_name",
+                "changeType": "other",
+                "exportName": null,
+                "importPath": null
+              },
+              "difference": "match"
+            },
+            {
+              "releaseId": 404917083,
+              "line": 9,
+              "column": 3,
+              "evidence": "Synchronous methods now enforce per-file-descriptor [`maxBuffer`](docs/api.md#optionsmaxbuffer) values  9547e51",
+              "expected": {
+                "releaseId": 404917083,
+                "line": 9,
+                "column": 3,
+                "decision": "include",
+                "evidenceLevel": "insufficient",
+                "reason": "同步方法按文件描述符限制 maxBuffer，未指明具体方法。",
+                "reviewLine": 33
+              },
+              "actual": {
+                "releaseId": 404917083,
+                "sourceLocation": {
+                  "line": 9,
+                  "column": 3,
+                  "sectionLine": 1
+                },
+                "evidenceSnippet": "Synchronous methods now enforce per-file-descriptor [`maxBuffer`](docs/api.md#optionsmaxbuffer) values  9547e51",
+                "evidenceLevel": "insufficient",
+                "reason": "missing_export_name",
+                "changeType": "other",
+                "exportName": null,
+                "importPath": null
+              },
+              "difference": "match"
+            },
+            {
+              "releaseId": 404917083,
+              "line": 10,
+              "column": 3,
+              "evidence": "Synchronous methods now throw on the `signal` option, like asynchronous methods  59de065",
+              "expected": {
+                "releaseId": 404917083,
+                "line": 10,
+                "column": 3,
+                "decision": "include",
+                "evidenceLevel": "insufficient",
+                "reason": "同步方法收到 signal 选项时抛错，未指明具体方法。",
+                "reviewLine": 34
+              },
+              "actual": {
+                "releaseId": 404917083,
+                "sourceLocation": {
+                  "line": 10,
+                  "column": 3,
+                  "sectionLine": 1
+                },
+                "evidenceSnippet": "Synchronous methods now throw on the `signal` option, like asynchronous methods  59de065",
+                "evidenceLevel": "insufficient",
+                "reason": "missing_export_name",
+                "changeType": "other",
+                "exportName": null,
+                "importPath": null
+              },
+              "difference": "match"
+            },
+            {
+              "releaseId": 404917083,
+              "line": 11,
+              "column": 3,
+              "evidence": "Synchronous methods now write the raw output bytes to files, like asynchronous methods  af6264a",
+              "expected": {
+                "releaseId": 404917083,
+                "line": 11,
+                "column": 3,
+                "decision": "include",
+                "evidenceLevel": "insufficient",
+                "reason": "同步方法开始写入原始输出字节，未指明具体方法。",
+                "reviewLine": 35
+              },
+              "actual": {
+                "releaseId": 404917083,
+                "sourceLocation": {
+                  "line": 11,
+                  "column": 3,
+                  "sectionLine": 1
+                },
+                "evidenceSnippet": "Synchronous methods now write the raw output bytes to files, like asynchronous methods  af6264a",
+                "evidenceLevel": "insufficient",
+                "reason": "missing_export_name",
+                "changeType": "other",
+                "exportName": null,
+                "importPath": null
+              },
+              "difference": "match"
+            }
+          ],
+          "exceptions": []
+        }
+      },
+      {
+        "version": "rules-2",
+        "issues": [
+          "omitted_change",
+          "missing_usage_query",
+          "missing_usage_query"
+        ],
+        "impact": {
+          "kind": "uncertain",
+          "impactLevel": "unknown",
+          "evidenceLevel": "insufficient",
+          "reason": "missing_export_name"
+        },
+        "checked": {
+          "summary": {
+            "output": 10,
+            "hits": 10,
+            "missed": 0,
+            "extra": 0,
+            "wrongLevel": 0,
+            "wrongSymbol": 0,
+            "falsePath": 0,
+            "emptyReleases": 3,
+            "duplicate": 0,
+            "pending": 0,
+            "unreviewed": 0,
+            "ambiguous": 0,
+            "unlocated": 0
+          },
+          "releases": [
+            {
+              "ref": "r1",
+              "releaseId": 421647517,
+              "output": 0
+            },
+            {
+              "ref": "r2",
+              "releaseId": 416260671,
+              "output": 4
+            },
+            {
+              "ref": "r3",
+              "releaseId": 411379008,
+              "output": 0
+            },
+            {
+              "ref": "r4",
+              "releaseId": 404917083,
+              "output": 6
+            },
+            {
+              "ref": "r5",
+              "releaseId": 362814140,
+              "output": 0
+            }
+          ],
+          "rows": [
+            {
+              "releaseId": 416260671,
+              "line": 5,
+              "column": 3,
+              "evidence": "Exceeding [`maxBuffer`](docs/api.md#optionsmaxbuffer) now terminates the subprocess with [`killSignal`](docs/api.md#optionskillsignal), instead of leaving it running and the promise pending  f6de9be",
+              "expected": {
+                "releaseId": 416260671,
+                "line": 5,
+                "column": 3,
+                "decision": "include",
+                "evidenceLevel": "insufficient",
+                "reason": "超出 maxBuffer 时用 killSignal 终止进程。两者都是选项，链接指向文档。",
+                "reviewLine": 25
+              },
+              "actual": {
+                "releaseId": 416260671,
+                "sourceLocation": {
+                  "line": 5,
+                  "column": 3,
+                  "sectionLine": 1
+                },
+                "evidenceSnippet": "Exceeding [`maxBuffer`](docs/api.md#optionsmaxbuffer) now terminates the subprocess with [`killSignal`](docs/api.md#optionskillsignal), instead of leaving it running and the promise pending  f6de9be",
+                "evidenceLevel": "insufficient",
+                "reason": "missing_export_name",
+                "changeType": "other",
+                "exportName": null,
+                "importPath": null
+              },
+              "difference": "match"
+            },
+            {
+              "releaseId": 416260671,
+              "line": 6,
+              "column": 3,
+              "evidence": "`maxBuffer: 0` now limits the output of synchronous methods, like asynchronous methods  224dd20",
+              "expected": {
+                "releaseId": 416260671,
+                "line": 6,
+                "column": 3,
+                "decision": "include",
+                "evidenceLevel": "insufficient",
+                "reason": "maxBuffer 为 0 开始限制同步输出，未指明具体方法。",
+                "reviewLine": 26
+              },
+              "actual": {
+                "releaseId": 416260671,
+                "sourceLocation": {
+                  "line": 6,
+                  "column": 3,
+                  "sectionLine": 1
+                },
+                "evidenceSnippet": "`maxBuffer: 0` now limits the output of synchronous methods, like asynchronous methods  224dd20",
+                "evidenceLevel": "insufficient",
+                "reason": "missing_export_name",
+                "changeType": "other",
+                "exportName": null,
+                "importPath": null
+              },
+              "difference": "match"
+            },
+            {
+              "releaseId": 416260671,
+              "line": 7,
+              "column": 3,
+              "evidence": "Options of `$` set to `undefined` now use `$`'s defaults, such as inheriting `stdin`  f61a6e9",
+              "expected": {
+                "releaseId": 416260671,
+                "line": 7,
+                "column": 3,
+                "decision": "include",
+                "evidenceLevel": "symbol_only",
+                "exportName": "$",
+                "reason": "显式设为 undefined 的选项改用 $ 的默认值，未给出导入路径。",
+                "reviewLine": 27
+              },
+              "actual": {
+                "releaseId": 416260671,
+                "sourceLocation": {
+                  "line": 7,
+                  "column": 3,
+                  "sectionLine": 1
+                },
+                "evidenceSnippet": "Options of `$` set to `undefined` now use `$`'s defaults, such as inheriting `stdin`  f61a6e9",
+                "changeType": "behavior",
+                "exportName": "$",
+                "evidenceLevel": "symbol_only",
+                "reason": "missing_import_path",
+                "importPath": null
+              },
+              "difference": "match"
+            },
+            {
+              "releaseId": 416260671,
+              "line": 16,
+              "column": 3,
+              "evidence": "Fix `execaNode()` not running its file when the current process uses `--print`  e747872",
+              "expected": {
+                "releaseId": 416260671,
+                "line": 16,
+                "column": 3,
+                "decision": "include",
+                "evidenceLevel": "symbol_only",
+                "exportName": "execaNode",
+                "reason": "当前进程使用 --print 时，execaNode() 原先没有运行文件。未给出导入路径。",
+                "reviewLine": 28
+              },
+              "actual": {
+                "releaseId": 416260671,
+                "sourceLocation": {
+                  "line": 16,
+                  "column": 3
+                },
+                "evidenceSnippet": "Fix `execaNode()` not running its file when the current process uses `--print`  e747872",
+                "changeType": "behavior",
+                "exportName": "execaNode",
+                "evidenceLevel": "symbol_only",
+                "reason": "missing_import_path",
+                "importPath": null
+              },
+              "difference": "match"
+            },
+            {
+              "releaseId": 404917083,
+              "line": 5,
+              "column": 3,
+              "evidence": "[`extendEnv: false`](docs/api.md#optionsextendenv) without the [`env`](docs/api.md#optionsenv) option no longer inherits `process.env`, per docs  67acf60",
+              "expected": {
+                "releaseId": 404917083,
+                "line": 5,
+                "column": 3,
+                "decision": "include",
+                "evidenceLevel": "insufficient",
+                "reason": "extendEnv 为 false 且未传 env 时不再继承 process.env，未点名导出。",
+                "reviewLine": 29
+              },
+              "actual": {
+                "releaseId": 404917083,
+                "sourceLocation": {
+                  "line": 5,
+                  "column": 3,
+                  "sectionLine": 1
+                },
+                "evidenceSnippet": "[`extendEnv: false`](docs/api.md#optionsextendenv) without the [`env`](docs/api.md#optionsenv) option no longer inherits `process.env`, per docs  67acf60",
+                "evidenceLevel": "insufficient",
+                "reason": "missing_export_name",
+                "changeType": "other",
+                "exportName": null,
+                "importPath": null
+              },
+              "difference": "match"
+            },
+            {
+              "releaseId": 404917083,
+              "line": 7,
+              "column": 3,
+              "evidence": "Invalid [`stdio`](docs/api.md#optionsstdio) values, such as negative file descriptors, now throw  c6bd387",
+              "expected": {
+                "releaseId": 404917083,
+                "line": 7,
+                "column": 3,
+                "decision": "include",
+                "evidenceLevel": "insufficient",
+                "reason": "非法 stdio 参数开始抛错，只描述了传入值。",
+                "reviewLine": 31
+              },
+              "actual": {
+                "releaseId": 404917083,
+                "sourceLocation": {
+                  "line": 7,
+                  "column": 3,
+                  "sectionLine": 1
+                },
+                "evidenceSnippet": "Invalid [`stdio`](docs/api.md#optionsstdio) values, such as negative file descriptors, now throw  c6bd387",
+                "evidenceLevel": "insufficient",
+                "reason": "missing_export_name",
+                "changeType": "other",
+                "exportName": null,
+                "importPath": null
+              },
+              "difference": "match"
+            },
+            {
+              "releaseId": 404917083,
+              "line": 8,
+              "column": 3,
+              "evidence": "Using the same file as input and output now throws, even when the paths are written differently  587045a",
+              "expected": {
+                "releaseId": 404917083,
+                "line": 8,
+                "column": 3,
+                "decision": "include",
+                "evidenceLevel": "insufficient",
+                "reason": "同一文件作输入和输出时抛错，未点名导出。",
+                "reviewLine": 32
+              },
+              "actual": {
+                "releaseId": 404917083,
+                "sourceLocation": {
+                  "line": 8,
+                  "column": 3,
+                  "sectionLine": 1
+                },
+                "evidenceSnippet": "Using the same file as input and output now throws, even when the paths are written differently  587045a",
+                "evidenceLevel": "insufficient",
+                "reason": "missing_export_name",
+                "changeType": "other",
+                "exportName": null,
+                "importPath": null
+              },
+              "difference": "match"
+            },
+            {
+              "releaseId": 404917083,
+              "line": 9,
+              "column": 3,
+              "evidence": "Synchronous methods now enforce per-file-descriptor [`maxBuffer`](docs/api.md#optionsmaxbuffer) values  9547e51",
+              "expected": {
+                "releaseId": 404917083,
+                "line": 9,
+                "column": 3,
+                "decision": "include",
+                "evidenceLevel": "insufficient",
+                "reason": "同步方法按文件描述符限制 maxBuffer，未指明具体方法。",
+                "reviewLine": 33
+              },
+              "actual": {
+                "releaseId": 404917083,
+                "sourceLocation": {
+                  "line": 9,
+                  "column": 3,
+                  "sectionLine": 1
+                },
+                "evidenceSnippet": "Synchronous methods now enforce per-file-descriptor [`maxBuffer`](docs/api.md#optionsmaxbuffer) values  9547e51",
+                "evidenceLevel": "insufficient",
+                "reason": "missing_export_name",
+                "changeType": "other",
+                "exportName": null,
+                "importPath": null
+              },
+              "difference": "match"
+            },
+            {
+              "releaseId": 404917083,
+              "line": 10,
+              "column": 3,
+              "evidence": "Synchronous methods now throw on the `signal` option, like asynchronous methods  59de065",
+              "expected": {
+                "releaseId": 404917083,
+                "line": 10,
+                "column": 3,
+                "decision": "include",
+                "evidenceLevel": "insufficient",
+                "reason": "同步方法收到 signal 选项时抛错，未指明具体方法。",
+                "reviewLine": 34
+              },
+              "actual": {
+                "releaseId": 404917083,
+                "sourceLocation": {
+                  "line": 10,
+                  "column": 3,
+                  "sectionLine": 1
+                },
+                "evidenceSnippet": "Synchronous methods now throw on the `signal` option, like asynchronous methods  59de065",
+                "evidenceLevel": "insufficient",
+                "reason": "missing_export_name",
+                "changeType": "other",
+                "exportName": null,
+                "importPath": null
+              },
+              "difference": "match"
+            },
+            {
+              "releaseId": 404917083,
+              "line": 11,
+              "column": 3,
+              "evidence": "Synchronous methods now write the raw output bytes to files, like asynchronous methods  af6264a",
+              "expected": {
+                "releaseId": 404917083,
+                "line": 11,
+                "column": 3,
+                "decision": "include",
+                "evidenceLevel": "insufficient",
+                "reason": "同步方法开始写入原始输出字节，未指明具体方法。",
+                "reviewLine": 35
+              },
+              "actual": {
+                "releaseId": 404917083,
+                "sourceLocation": {
+                  "line": 11,
+                  "column": 3,
+                  "sectionLine": 1
+                },
+                "evidenceSnippet": "Synchronous methods now write the raw output bytes to files, like asynchronous methods  af6264a",
+                "evidenceLevel": "insufficient",
+                "reason": "missing_export_name",
+                "changeType": "other",
+                "exportName": null,
+                "importPath": null
+              },
+              "difference": "match"
+            }
+          ],
+          "exceptions": []
+        }
+      }
+    ]
+  }
+}

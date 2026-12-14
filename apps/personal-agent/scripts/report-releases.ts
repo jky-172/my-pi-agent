@@ -1,6 +1,6 @@
 // Offline replay. Keep review notes separate so regeneration cannot overwrite owner decisions.
 import { writeFile } from "node:fs/promises";
-import { type Change, extractChanges, extractorVersion } from "../src/extraction.ts";
+import { type Change, extractChanges, baselineVersion as extractorVersion } from "../src/extraction.ts";
 import { experiment, readSnapshot, repository, sampleSize } from "../src/releases.ts";
 
 export function summarize(changes: Change[]) {
@@ -15,7 +15,7 @@ export function summarize(changes: Change[]) {
 
 export async function replay() {
 	const { releases, cutoff, collectedAt, pages } = await readSnapshot();
-	const changes = releases.flatMap((release) => extractChanges(release, "execa"));
+	const changes = releases.flatMap((release) => extractChanges(release, "execa", extractorVersion));
 	const stats = summarize(changes);
 	const empty = releases.filter((r) => !r.rawBody?.trim()).length;
 	const lines = [

@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { arch, release, type } from "node:os";
 import { join } from "node:path";
-import { plan, runTrial, type Trial } from "./analysis-experiment.ts";
+import { compareAnalyses, plan, runTrial, type Trial } from "./analysis-experiment.ts";
 import { baseline } from "./check-durable-baseline.ts";
 
 const pairs = Number(process.argv[2] ?? 1);
@@ -23,13 +23,11 @@ console.log(directory);
 save();
 for (const [index, trial] of trials.entries()) {
 	await runTrial(trial);
-	if (trial.kind === "checkpoint" && trial.final) {
-		const fromStart = trials[index - 1].final;
+	if ((trial.kind === "checkpoint" || trial.id === "K") && trial.final) {
+		const fromStart = trials[trial.id === "K" ? 0 : index - 1].final;
 		try {
 			assert(fromStart, "Missing paired baseline");
-			assert.deepEqual(trial.final.input, fromStart.input);
-			assert.deepEqual(trial.final.evidence, fromStart.evidence);
-			assert.deepEqual(trial.final.report?.impact, fromStart.report?.impact);
+			compareAnalyses(fromStart, trial.final);
 		} catch (error) {
 			trial.status = "failed";
 			trial.error ??= String(error);
@@ -118,7 +116,7 @@ function save() {
 		"",
 		"## 主实验",
 		"",
-		"仅 B–H 和 J 计作正向故障恢复。G 计划强杀三次，只算一例。A 正常执行，H2 删除冻结快照后应失败，I 并发提交八次。下表前七项仅统计正向恢复，成功复用仅计通过的正向恢复，其余计数覆盖整个主实验。",
+		"仅 B–H、J 和 K 计作正向故障恢复。G 计划强杀三次，只算一例。A 正常执行，H2 删除冻结快照后应失败，I 并发提交八次。K 在发布证据提交后强杀并删除临时输入副本，核对工具调用次数、原始快照和正常运行的报告。下表前七项仅统计正向恢复，成功复用仅计通过的正向恢复，其余计数覆盖整个主实验。",
 		"",
 		"| 指标 | 实测 |",
 		"|---|---:|",
@@ -139,7 +137,7 @@ function save() {
 		"",
 		"## 取证后中断的成对实验",
 		"",
-		"A 组从空库重新提交固定输入，B 组重开原库。双方都在变更提取提交后强杀。比较冻结输入、完整证据和影响结论。前四列操作次数按两次进程中的阶段开始记录累加，不含单独的快照校验读。",
+		"A 组从空库重新提交固定输入，B 组重开原库。双方都在变更提取提交后强杀。比较冻结输入、证据和报告，跨任务忽略本地采集时间及会话 ID。前四列操作次数按两次进程中的阶段开始记录累加，不含单独的快照校验读。",
 		"",
 		"| 组别与轮次 | 验证 | 依赖 | 发布 | 提取 | 用法 | 重跑 | 复用 | 报告 | 再启动到完成 ms |",
 		"|---|---|---:|---:|---:|---:|---:|---:|---:|---:|",

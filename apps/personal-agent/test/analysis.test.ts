@@ -34,7 +34,9 @@ test("the request, each evidence prefix and the final report share their task's 
 		{ onTrace: (event) => trace.push(event) },
 	);
 	assert(saved?.report);
-	const { evidence, report, taskId } = saved;
+	const { evidence, report, taskId, execution } = saved;
+	assert.deepEqual(execution?.allowedTools, ["read_dependency", "fetch_release_range", "find_symbol_usage"]);
+	assert.equal(execution.deadline, undefined);
 	const phases = ["read_dependency", "load_releases", "extract_changes", "find_usage", "assess_impact", "finalize"];
 	assert.deepEqual(
 		evidence.map((item) => item.kind),
@@ -73,11 +75,11 @@ test("the request, each evidence prefix and the final report share their task's 
 		if (i < phases.length) {
 			assert.equal(state.status, i === 0 ? "pending" : "running");
 			assert.deepEqual(state.checkpoint, { phase: phases[i] });
-			assert.deepEqual(doc.value, { evidence: evidence.slice(0, i) });
+			assert.deepEqual(doc.value, { execution, evidence: evidence.slice(0, i) });
 		} else {
 			assert.equal(state.status, "terminal");
 			assert.partialDeepStrictEqual(state.outcome, { status: "completed", result: { reportId: report.reportId } });
-			assert.deepEqual(doc.value, { evidence, report });
+			assert.deepEqual(doc.value, { execution, evidence, report });
 		}
 	}
 	const commits = trace.filter((e) => e.kind === "committed");
@@ -133,6 +135,12 @@ test("reuse on retry before, during and after scheduling, reject changed input, 
 			return agent.lookupAnalysis("demo", "request");
 		},
 		{
+			tools: {
+				authorize: (scope) =>
+					(scope.ownerId === "demo" || scope.ownerId === "other") &&
+					scope.projectId === input.projectId &&
+					scope.projectSnapshotRef === input.projectSnapshotRef,
+			},
 			onTrace: (event) => {
 				if (event.analysisId === "request" && event.kind === "phase_started" && event.phase === "load_releases")
 					retry = running?.submitAnalysis(input);

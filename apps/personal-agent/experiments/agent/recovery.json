@@ -1,0 +1,447 @@
+{
+  "transport": "scripted",
+  "results": [
+    {
+      "id": "A",
+      "point": "agent_start",
+      "taskId": "8",
+      "projectId": "project-b",
+      "packageName": "example-sdk",
+      "checkpoint": "agent_analysis",
+      "reused": [
+        "read_dependency",
+        "load_releases"
+      ],
+      "provider": "faux",
+      "limit": 4,
+      "killed": {
+        "pid": 4064,
+        "signal": "SIGKILL",
+        "providerRequests": 0,
+        "githubRequests": 0,
+        "phases": [
+          "read_dependency",
+          "load_releases",
+          "agent_analysis"
+        ],
+        "programTools": [
+          "read_dependency",
+          "fetch_release_range"
+        ]
+      },
+      "resumed": {
+        "pid": 500,
+        "signal": null,
+        "providerRequests": 2,
+        "githubRequests": 0,
+        "phases": [
+          "agent_analysis",
+          "assess_impact",
+          "finalize"
+        ],
+        "programTools": []
+      },
+      "attemptsAtRestart": [],
+      "remainingAtRestart": 4,
+      "queriesAtRestart": 0,
+      "queriesAfterRecovery": 1,
+      "statuses": [
+        "toolUse",
+        "stop"
+      ],
+      "calls": [
+        {
+          "tool": "find_symbol_usage",
+          "source": "executed",
+          "attempt": 1
+        }
+      ],
+      "outcome": "completed",
+      "impact": "affected",
+      "tasks": 1,
+      "reports": 1,
+      "reportId": "report-8",
+      "releaseSnapshotRefs": [
+        "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+      ]
+    },
+    {
+      "id": "B",
+      "point": "provider_received",
+      "taskId": "8",
+      "projectId": "project-b",
+      "packageName": "example-sdk",
+      "checkpoint": "agent_analysis",
+      "reused": [
+        "read_dependency",
+        "load_releases"
+      ],
+      "provider": "faux",
+      "limit": 4,
+      "killed": {
+        "pid": 5368,
+        "signal": "SIGKILL",
+        "providerRequests": 1,
+        "githubRequests": 0,
+        "phases": [
+          "read_dependency",
+          "load_releases",
+          "agent_analysis"
+        ],
+        "programTools": [
+          "read_dependency",
+          "fetch_release_range"
+        ]
+      },
+      "resumed": {
+        "pid": 3632,
+        "signal": null,
+        "providerRequests": 2,
+        "githubRequests": 0,
+        "phases": [
+          "agent_analysis",
+          "assess_impact",
+          "finalize"
+        ],
+        "programTools": []
+      },
+      "attemptsAtRestart": [
+        "reserved"
+      ],
+      "remainingAtRestart": 3,
+      "queriesAtRestart": 0,
+      "queriesAfterRecovery": 1,
+      "statuses": [
+        "unknown",
+        "toolUse",
+        "stop"
+      ],
+      "calls": [
+        {
+          "tool": "find_symbol_usage",
+          "source": "executed",
+          "attempt": 2
+        }
+      ],
+      "outcome": "completed",
+      "impact": "affected",
+      "tasks": 1,
+      "reports": 1,
+      "reportId": "report-8",
+      "releaseSnapshotRefs": [
+        "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+      ]
+    },
+    {
+      "id": "B1",
+      "point": "provider_received",
+      "taskId": "8",
+      "projectId": "project-b",
+      "packageName": "example-sdk",
+      "checkpoint": "agent_analysis",
+      "reused": [
+        "read_dependency",
+        "load_releases"
+      ],
+      "provider": "faux",
+      "limit": 1,
+      "killed": {
+        "pid": 21164,
+        "signal": "SIGKILL",
+        "providerRequests": 1,
+        "githubRequests": 0,
+        "phases": [
+          "read_dependency",
+          "load_releases",
+          "agent_analysis"
+        ],
+        "programTools": [
+          "read_dependency",
+          "fetch_release_range"
+        ]
+      },
+      "resumed": {
+        "pid": 22184,
+        "signal": null,
+        "providerRequests": 0,
+        "githubRequests": 0,
+        "phases": [
+          "agent_analysis"
+        ],
+        "programTools": []
+      },
+      "attemptsAtRestart": [
+        "reserved"
+      ],
+      "remainingAtRestart": 0,
+      "queriesAtRestart": 0,
+      "queriesAfterRecovery": 0,
+      "statuses": [
+        "unknown"
+      ],
+      "calls": [],
+      "outcome": "failed",
+      "stop": "model_budget_exhausted",
+      "tasks": 1,
+      "reports": 0
+    },
+    {
+      "id": "C1",
+      "point": "load_releases",
+      "taskId": "8",
+      "projectId": "pi",
+      "packageName": "yaml",
+      "checkpoint": "agent_analysis",
+      "reused": [
+        "read_dependency",
+        "load_releases"
+      ],
+      "provider": "faux",
+      "limit": 4,
+      "killed": {
+        "pid": 3088,
+        "signal": "SIGKILL",
+        "providerRequests": 0,
+        "githubRequests": 1,
+        "phases": [
+          "read_dependency",
+          "load_releases"
+        ],
+        "programTools": [
+          "read_dependency",
+          "fetch_release_range"
+        ]
+      },
+      "resumed": {
+        "pid": 24708,
+        "signal": null,
+        "providerRequests": 1,
+        "githubRequests": 0,
+        "phases": [
+          "agent_analysis",
+          "assess_impact",
+          "finalize"
+        ],
+        "programTools": []
+      },
+      "attemptsAtRestart": [],
+      "remainingAtRestart": 4,
+      "queriesAtRestart": 0,
+      "queriesAfterRecovery": 0,
+      "statuses": [
+        "stop"
+      ],
+      "calls": [],
+      "outcome": "completed",
+      "impact": "uncertain",
+      "tasks": 1,
+      "reports": 1,
+      "reportId": "report-8",
+      "releaseSnapshotRefs": [
+        "1f1767af05dc760dcd8e50f2076570b0cdf3eb09a42b3a69a4eba278c482147e"
+      ]
+    },
+    {
+      "id": "C2",
+      "point": "tool_execution_end",
+      "taskId": "8",
+      "projectId": "project-b",
+      "packageName": "example-sdk",
+      "checkpoint": "agent_analysis",
+      "reused": [
+        "read_dependency",
+        "load_releases"
+      ],
+      "provider": "faux",
+      "limit": 4,
+      "killed": {
+        "pid": 13316,
+        "signal": "SIGKILL",
+        "providerRequests": 1,
+        "githubRequests": 0,
+        "phases": [
+          "read_dependency",
+          "load_releases",
+          "agent_analysis"
+        ],
+        "programTools": [
+          "read_dependency",
+          "fetch_release_range"
+        ]
+      },
+      "resumed": {
+        "pid": 19976,
+        "signal": null,
+        "providerRequests": 1,
+        "githubRequests": 0,
+        "phases": [
+          "agent_analysis",
+          "assess_impact",
+          "finalize"
+        ],
+        "programTools": []
+      },
+      "attemptsAtRestart": [
+        "toolUse"
+      ],
+      "remainingAtRestart": 3,
+      "queriesAtRestart": 1,
+      "queriesAfterRecovery": 1,
+      "statuses": [
+        "toolUse",
+        "stop"
+      ],
+      "calls": [
+        {
+          "tool": "find_symbol_usage",
+          "source": "executed",
+          "attempt": 1
+        }
+      ],
+      "outcome": "completed",
+      "impact": "affected",
+      "tasks": 1,
+      "reports": 1,
+      "reportId": "report-8",
+      "releaseSnapshotRefs": [
+        "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+      ]
+    },
+    {
+      "id": "D",
+      "point": "agent_analysis",
+      "taskId": "8",
+      "projectId": "project-b",
+      "packageName": "example-sdk",
+      "checkpoint": "assess_impact",
+      "reused": [
+        "read_dependency",
+        "load_releases",
+        "extract_changes",
+        "find_usage"
+      ],
+      "provider": "faux",
+      "limit": 4,
+      "killed": {
+        "pid": 23504,
+        "signal": "SIGKILL",
+        "providerRequests": 2,
+        "githubRequests": 0,
+        "phases": [
+          "read_dependency",
+          "load_releases",
+          "agent_analysis"
+        ],
+        "programTools": [
+          "read_dependency",
+          "fetch_release_range"
+        ]
+      },
+      "resumed": {
+        "pid": 27668,
+        "signal": null,
+        "providerRequests": 0,
+        "githubRequests": 0,
+        "phases": [
+          "assess_impact",
+          "finalize"
+        ],
+        "programTools": []
+      },
+      "attemptsAtRestart": [
+        "toolUse",
+        "stop"
+      ],
+      "remainingAtRestart": 2,
+      "queriesAtRestart": 1,
+      "queriesAfterRecovery": 1,
+      "statuses": [
+        "toolUse",
+        "stop"
+      ],
+      "calls": [
+        {
+          "tool": "find_symbol_usage",
+          "source": "executed",
+          "attempt": 1
+        }
+      ],
+      "outcome": "completed",
+      "impact": "affected",
+      "tasks": 1,
+      "reports": 1,
+      "reportId": "report-8",
+      "releaseSnapshotRefs": [
+        "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+      ]
+    },
+    {
+      "id": "E",
+      "point": "finalize",
+      "taskId": "8",
+      "projectId": "project-b",
+      "packageName": "example-sdk",
+      "checkpoint": "terminal",
+      "reused": [
+        "read_dependency",
+        "load_releases",
+        "extract_changes",
+        "find_usage",
+        "assess_impact"
+      ],
+      "provider": "faux",
+      "limit": 4,
+      "killed": {
+        "pid": 14820,
+        "signal": "SIGKILL",
+        "providerRequests": 2,
+        "githubRequests": 0,
+        "phases": [
+          "read_dependency",
+          "load_releases",
+          "agent_analysis",
+          "assess_impact",
+          "finalize"
+        ],
+        "programTools": [
+          "read_dependency",
+          "fetch_release_range"
+        ]
+      },
+      "resumed": {
+        "pid": 25120,
+        "signal": null,
+        "providerRequests": 0,
+        "githubRequests": 0,
+        "phases": [],
+        "programTools": []
+      },
+      "attemptsAtRestart": [
+        "toolUse",
+        "stop"
+      ],
+      "remainingAtRestart": 2,
+      "queriesAtRestart": 1,
+      "queriesAfterRecovery": 1,
+      "statuses": [
+        "toolUse",
+        "stop"
+      ],
+      "calls": [
+        {
+          "tool": "find_symbol_usage",
+          "source": "executed",
+          "attempt": 1
+        }
+      ],
+      "outcome": "completed",
+      "impact": "affected",
+      "tasks": 1,
+      "reports": 1,
+      "reportId": "report-8",
+      "releaseSnapshotRefs": [
+        "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+      ]
+    }
+  ]
+}
