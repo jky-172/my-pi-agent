@@ -19,7 +19,7 @@ npm run demo:reliability --workspace apps/personal-agent
 npm run report:reliability --workspace apps/personal-agent
 ```
 
-- `walkthrough` 只跑一次 F03，先按终端六步阅读记录，再到打印的目录查看收件箱、报告和运行详情三张 PNG。它在计时结束后再次打开原库，使用无头 Chrome 点击提醒、查看轨迹、填写并保存一条反馈，再从 HTTP 核对反馈 ID。
+- `walkthrough` 在新临时库实际运行一次 F03。终端的前五步在强杀、重开和续跑结束后，按顺序展示**本次进程采样**。第六步由工作台再次打开原库，无头 Chromium 点击提醒、查看轨迹并保存反馈，实验脚本从 HTTP 查回反馈 ID。浏览器操作不计入恢复耗时。打印目录下有 `manifest.json`、`results.json` 和 `inbox.png`、`report.png`、`trace.png`。运行结束后，临时工作台已关闭。
 - `core` 跑 B 的五个退出点各三次。`settlement` 跑另外三种输入与 F03、F04、F05 的组合。`subscriptions` 覆盖 F06、F11–F13。`checkpoint` 对应 F07。`governance` 对应 F08–F10。`web` 对应 F14–F15。也支持单个编号。指定 `--repeat` 覆盖默认轮数，不能把缩减后的子集当作完整验收。
 - 无参数的 `demo:reliability` 含一例基线和 60 例故障或对照。无参数的 `report:reliability` 复算本仓库封存的 regression。重算自己的一批时传 `-- --dir .artifacts/reliability/实际打印的实验编号`。路径相对应用目录，另加 `--save` 可独占创建 `measurements.md`。
 - 需要留档时可指定全新路径，如 `--batch local --out .artifacts/reliability/local-01`。这个路径只存观察结果。没有指定业务库、端口、进程号或模型的选项。请勿重用已有目录。单实例路径别名测试需要创建目录链接的权限。
@@ -80,12 +80,14 @@ sequenceDiagram
 
 ## 读一条记录
 
-在 [F03 演示记录](../experiments/reliability/walkthrough/results.json) 查 `runs[0]`。
+在本次输出的 `results.json` 查 `runs[0]`，按终端的 `runId` 确认批次。下面以[第 7 周独立 F03 记录](../experiments/reliability/walkthrough/results.json)为例。不同空库可能恰好分配相同的任务号，PID、订阅、用时和反馈编号以当次输出为准。
 
 1. `attempts[0].sample.boundary` 是最后一次内存观测，`signal` 和 `code` 来自操作系统。阶段日志不能代替持久化证据。
 2. `attempts[1].sample.before` 中任务 12 的下一阶段为 finalize，已有五项证据和两次模型尝试。没有正式报告、决策或站内记录。
 3. 同一进程的 `phases` 仅进入 finalize。`after` 中有 report-12 和 notification-12。模型收件增量为 0，补查取页另计。反馈 ID 在 `details.feedbackId`。
 4. `details.timing` 保存 T0 至 T5，使用同机 process.hrtime.bigint 换算为毫秒。UTC 时间用于定位事件。T1 在父进程创建子进程前取样，T4 在 beforeResume 返回前取样，T5 在正式接口首次读到期望结果时取样，包含轮询间隔和必要查询。不同用例的接口不同，批量用例要等全部结果可读。浏览器页面真正绘制完成时间另记。
+
+F03 使用预取加 Faux，`agent_analysis` 一步同时提交变更与用法，所以强杀前有四个已提交阶段、五项证据。恢复阶段的额外工具调用按宿主的 `tools` 事件和账本里新增的 `source = executed` 模型工具合计。额外模型请求取恢复进程的 `requests`。调度器补查上游单列为 `pages`。正式 Web 轨迹的[恢复次数](../src/analysis/trace.ts)来自持久化执行记录，等于执行段数减一。进入终态后 Durable 的连续重启计数可能已经归零。强杀也可能丢失尚未刷盘的阶段观测，恢复只依赖持久化业务状态。
 
 | 统计项 | 公式 | 包含内容 |
 |---|---|---|

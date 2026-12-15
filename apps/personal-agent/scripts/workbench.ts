@@ -55,7 +55,17 @@ try {
 				await web.close();
 			}
 		},
-		{ ...host, signal: shutdown.signal },
+		{
+			...host,
+			signal: shutdown.signal,
+			onTrace(event) {
+				// Give the terminal operator a completion signal even when every browser tab is closed.
+				if (event.ownerId !== "demo") return;
+				if (event.kind === "committed" && event.phase === "finalize")
+					console.log(`任务 #${event.taskId} 已提交报告（${event.impact}），可在「最近任务」核对证据与提醒决策。`);
+				if (event.kind === "failed") console.log(`任务 #${event.taskId} 失败，请查看「运行详情」。`);
+			},
+		},
 	);
 } catch (error) {
 	if (!shutdown.signal.aborted || error !== shutdown.signal.reason) {
@@ -64,7 +74,9 @@ try {
 				? "已有实例占用此目录。"
 				: error instanceof AnalysisError && error.message === "workbench_directory_required"
 					? "该目录含其他宿主的数据，请指定独立工作台目录。"
-					: "工作台启动或运行失败，请检查目录和端口。",
+					: error instanceof Error && "code" in error && error.code === "EADDRINUSE"
+						? `端口 ${port} 已占用，请换用其他端口，或传 0 自动分配。`
+						: "工作台启动或运行失败，请检查目录和端口。",
 		);
 		process.exitCode = 1;
 	}

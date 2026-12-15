@@ -1,0 +1,574 @@
+{
+  "date": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "scope": "Personal Agent 本地 MVP 第 8 周候选",
+  "baseCommit": "c3ea9aba53823939cc6a2b389b1694b992969cd2",
+  "committed": false,
+  "platform": {
+    "os": "win32",
+    "arch": "x64",
+    "kernel": "10.0.26300",
+    "node": "v24.23.0",
+    "npm": "11.21.3",
+    "git": "2.32.0.windows.1",
+    "powershell": "7.7.0",
+    "sqlite": "3.54.1",
+    "browser": "Chrome/159.0.8154.59",
+    "durable": "1.8.0",
+    "tree": "b20f3f2b9571f2aeadb931a5757940ab31f26b45",
+    "entry": "packages/durable/src/index.ts",
+    "lockSha256": "4129c729056b96f186594e3dd78a8e72356e7f224ac5d47ced044b5446f54aad"
+  },
+  "environments": {
+    "A": {
+      "version": "baseCommit",
+      "install": "npm ci --ignore-scripts",
+      "build": [
+        "npm run build"
+      ],
+      "database": "new",
+      "nodeModules": "new",
+      "git": true
+    },
+    "B": {
+      "version": "baseCommit + explicit candidate changes",
+      "install": "npm ci --ignore-scripts",
+      "build": [
+        "node scripts/update-model-catalog-pin.mjs --hydrate-only",
+        "npm run build:offline"
+      ],
+      "catalog": "sha256-b7931392251e02041c4bfcdd20ef30147a123104a3ec553a446a13f1b0c125a2",
+      "database": "new",
+      "nodeModules": "new",
+      "git": true,
+      "changedCode": [
+        "apps/personal-agent/test/delivery.test.ts",
+        "apps/personal-agent/scripts/reliability/walkthrough.ts",
+        "apps/personal-agent/scripts/workbench.ts",
+        "apps/personal-agent/package.json"
+      ],
+      "runnerFileCount": 173,
+      "runnerSourceHash": "d57853fd77e8947b5d24f4883e2a940b238b6e9a3dc7910c15feaff59a3bfd2f"
+    }
+  },
+  "limitations": [
+    "同一台 Windows 主机，未隔离 npm 缓存",
+    "p4 的 Node 引擎与两项弃用警告",
+    "早期克隆和跨执行会话的回环访问诊断及成功重试见 report.md",
+    "未验证公网、多机、断电或外部模型计费，未运行正式策略评测"
+  ],
+  "checks": {
+    "root": 0,
+    "app": 0,
+    "webBuild": 0,
+    "tests": 418,
+    "passed": 418,
+    "skipped": 0,
+    "cancelled": 0,
+    "failed": 0,
+    "logs": "commands.txt",
+    "groups": [
+      {
+        "command": "npm run test:guard --workspace apps/personal-agent",
+        "tests": 14,
+        "pass": 14,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 52567.4543
+      },
+      {
+        "command": "npm run test:recovery --workspace apps/personal-agent",
+        "tests": 3,
+        "pass": 3,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 12762.8115
+      },
+      {
+        "command": "npm run test:analysis --workspace apps/personal-agent",
+        "tests": 28,
+        "pass": 28,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 82415.7743
+      },
+      {
+        "command": "npm run test:tools --workspace apps/personal-agent",
+        "tests": 94,
+        "pass": 94,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 6982.6155
+      },
+      {
+        "command": "npm run test:agent --workspace apps/personal-agent",
+        "tests": 85,
+        "pass": 85,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 112532.4417
+      },
+      {
+        "command": "npm run test:governance --workspace apps/personal-agent",
+        "tests": 42,
+        "pass": 42,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 66067.9561
+      },
+      {
+        "command": "npm run test:quality --workspace apps/personal-agent",
+        "tests": 37,
+        "pass": 37,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 13177.8645
+      },
+      {
+        "command": "npm run test:subscriptions --workspace apps/personal-agent",
+        "tests": 10,
+        "pass": 10,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 5210.9797
+      },
+      {
+        "command": "npm run test:scheduler --workspace apps/personal-agent",
+        "tests": 32,
+        "pass": 32,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 11567.6784
+      },
+      {
+        "command": "npm run test:inbox --workspace apps/personal-agent",
+        "tests": 12,
+        "pass": 12,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 6465.7578
+      },
+      {
+        "command": "npm run test:proactive --workspace apps/personal-agent",
+        "tests": 27,
+        "pass": 27,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 27706.2081
+      },
+      {
+        "command": "npm run test:web --workspace apps/personal-agent",
+        "tests": 21,
+        "pass": 21,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 18394.191
+      },
+      {
+        "command": "npm run test:feedback --workspace apps/personal-agent",
+        "tests": 9,
+        "pass": 9,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 6487.7719
+      },
+      {
+        "command": "npm run test:workbench --workspace apps/personal-agent",
+        "tests": 3,
+        "pass": 3,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 74275.2985
+      },
+      {
+        "command": "npm run verify:delivery --workspace apps/personal-agent",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 32139.2743
+      }
+    ]
+  },
+  "reliability": {
+    "historical": {
+      "planned": 61,
+      "passed": 61,
+      "kills": 53,
+      "recovery": 45,
+      "stops": 11,
+      "controls": 4,
+      "baseline": 1,
+      "failed": 0,
+      "not_run": 0,
+      "blocked": 0,
+      "not_triggered": 0,
+      "timeout": 0,
+      "manual": 0,
+      "pairs": 6,
+      "repeatedReads": {
+        "redo": 13,
+        "resume": 0
+      },
+      "experimentId": "3edef9f7-de8a-48cf-81fb-e2b01d7f2d6c",
+      "evidence": "../reliability/regression/results.json",
+      "mode": "recompute",
+      "medianMs": 2404.91
+    },
+    "preliminary": {
+      "planned": 61,
+      "passed": 61,
+      "kills": 53,
+      "recovery": 45,
+      "stops": 11,
+      "controls": 4,
+      "baseline": 1,
+      "failed": 0,
+      "not_run": 0,
+      "blocked": 0,
+      "not_triggered": 0,
+      "timeout": 0,
+      "manual": 0,
+      "pairs": 6,
+      "repeatedReads": {
+        "redo": 13,
+        "resume": 0
+      },
+      "experimentId": "2b2d6526-8fb5-4afd-9df0-83cae9de6836",
+      "sourceHash": "327e980c74d59a46a6d5dd91fd677f13a964e1fd678b055f2bbfbdb82c2228ce",
+      "evidence": "preliminary/results.json",
+      "mode": "rerun",
+      "medianMs": 2111.22
+    },
+    "final": {
+      "planned": 61,
+      "passed": 61,
+      "kills": 53,
+      "recovery": 45,
+      "stops": 11,
+      "controls": 4,
+      "baseline": 1,
+      "failed": 0,
+      "not_run": 0,
+      "blocked": 0,
+      "not_triggered": 0,
+      "timeout": 0,
+      "manual": 0,
+      "pairs": 6,
+      "repeatedReads": {
+        "redo": 13,
+        "resume": 0
+      },
+      "experimentId": "1ae08202-2714-486a-8246-da6405908933",
+      "sourceHash": "d57853fd77e8947b5d24f4883e2a940b238b6e9a3dc7910c15feaff59a3bfd2f",
+      "evidence": "regression/results.json",
+      "mode": "rerun",
+      "medianMs": 2046.36
+    },
+    "core": {
+      "planned": 15,
+      "passed": 15,
+      "kills": 15,
+      "experimentId": "69b44051-226a-4ecd-85ef-d4ea0966214a",
+      "evidence": "core/results.json",
+      "medianMs": 3999.28
+    },
+    "walkthrough": {
+      "planned": 1,
+      "passed": 1,
+      "kills": 1,
+      "experimentId": "8a889ff2-ed5b-4ccb-b58e-370633faada5",
+      "evidence": "walkthrough/results.json",
+      "runId": "a9f1579a-d72a-43a1-b2a3-329613338d28",
+      "taskId": 12,
+      "releaseId": 200,
+      "trigger": "report_drafted",
+      "pid": 33680,
+      "signal": "SIGKILL",
+      "resumePid": 33368,
+      "checkpoint": "finalize",
+      "before": {
+        "reports": 0,
+        "notifications": 0
+      },
+      "after": {
+        "reports": 1,
+        "notifications": 1
+      },
+      "recoveries": 1,
+      "extraToolCalls": 0,
+      "extraFauxRequests": 0,
+      "scanPages": 1,
+      "totalMs": 2061.53
+    }
+  },
+  "acceptance": [
+    {
+      "id": "D01",
+      "item": "干净安装",
+      "environment": "A、B",
+      "operation": "各从完整本地克隆按锁安装",
+      "expected": "独立依赖可用",
+      "actual": "各安装 339 包，锁文件一致，另有 p4 引擎警告",
+      "evidence": [
+        "commands.txt"
+      ],
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "id": "D02",
+      "item": "工作区构建",
+      "environment": "A、B",
+      "operation": "A 普通构建，B 固定目录后离线构建。两边均单独构建 Web",
+      "expected": "依赖、静态资源可用",
+      "actual": "工作区链接、Pi AI 工具产物、Web 脚本可加载",
+      "evidence": [
+        "commands.txt"
+      ],
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "id": "D03",
+      "item": "Durable 基线",
+      "environment": "A、B",
+      "operation": "应用检查及 check:baseline",
+      "expected": "冻结版本、入口和 Git 树通过",
+      "actual": "1.8.0、本地源码入口、b20f3f2b…，Durable 无改动",
+      "evidence": [
+        "commands.txt",
+        "walkthrough/manifest.json"
+      ],
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "id": "D04",
+      "item": "全新目录",
+      "environment": "A、B",
+      "operation": "demo:workbench 启动，读取页面、资源和 API",
+      "expected": "自动准备且无历史任务",
+      "actual": "7 个请求均 200，任务、订阅、提醒为空。stop 退出 0",
+      "evidence": [
+        "commands.txt",
+        "screenshots/request.png"
+      ],
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "id": "D05",
+      "item": "即时分析",
+      "environment": "B",
+      "operation": "项目 B、A 先后提交相同升级请求",
+      "expected": "区分子路径与主入口",
+      "actual": "#10 命中别名，#13 同名异路径，均有报告",
+      "evidence": [
+        "screenshots/report.png",
+        "screenshots/different-path.png",
+        "product.json"
+      ],
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "id": "D06",
+      "item": "证据展示",
+      "environment": "B",
+      "operation": "核对页面文本、接口与运行详情",
+      "expected": "能定位原句、文件及行号",
+      "actual": "发布 200，入口 example-sdk/legacy，parseLegacy 位于 src/index.ts 第 1 行第 10 列",
+      "evidence": [
+        "screenshots/trace.png",
+        "screenshots/report.png"
+      ],
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "id": "D07",
+      "item": "订阅确认",
+      "environment": "B",
+      "operation": "发送长期委托，确认前后查订阅",
+      "expected": "仅确认后生效",
+      "actual": "0 → 1，B 仅提醒高影响移除，规则 V1",
+      "evidence": [
+        "screenshots/confirm.png",
+        "product.json"
+      ],
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "id": "D08",
+      "item": "浏览器离线",
+      "environment": "B",
+      "operation": "关闭浏览器后从终端输入 release，等结算再读",
+      "expected": "服务独立推进",
+      "actual": "#19 已提交报告，等待期没有 HTTP 查询",
+      "evidence": [
+        "product.json",
+        "../../test/delivery.test.ts"
+      ],
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "id": "D09",
+      "item": "提醒与过滤",
+      "environment": "B",
+      "operation": "查看收件箱，比较 release 和 breaking",
+      "expected": "仅规则匹配时提醒",
+      "actual": "200 通知 1 条。210 确认影响，规则不符，仅留报告",
+      "evidence": [
+        "screenshots/inbox.png",
+        "screenshots/filtered.png"
+      ],
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "id": "D10",
+      "item": "待核实",
+      "environment": "B",
+      "operation": "输入 review 后从待核实打开任务",
+      "expected": "弱证据单列",
+      "actual": "#26 缺完整路径，待核实 1 条，确认提醒总数仍为 1",
+      "evidence": [
+        "screenshots/pending.png",
+        "product.json"
+      ],
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "id": "D11",
+      "item": "用户反馈",
+      "environment": "B",
+      "operation": "从 #19 发送模拟纠正，保存并回查",
+      "expected": "可追溯，原判断和偏好不变",
+      "actual": "report-19、原话、任务、规则与策略版本一致，回放引用完整",
+      "evidence": [
+        "screenshots/saved.png",
+        "product.json"
+      ],
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "id": "D12",
+      "item": "重启读回",
+      "environment": "B",
+      "operation": "stop 后同目录重开，再换空目录",
+      "expected": "同库记录保持，新库隔离",
+      "actual": "5 任务、5 报告、1 订阅、1 提醒、1 待核实、1 反馈一致。新目录六类均空",
+      "evidence": [
+        "product.json"
+      ],
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "id": "D13",
+      "item": "强杀恢复",
+      "environment": "B",
+      "operation": "F03 事务内强杀，重开后先查再续跑",
+      "expected": "原任务唯一且无半成品",
+      "actual": "#12 仅重做 finalize，报告和提醒各 0 → 1，恢复 1 次",
+      "evidence": [
+        "walkthrough/results.json",
+        "walkthrough/trace.png"
+      ],
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "id": "D14",
+      "item": "历史复算",
+      "environment": "B",
+      "operation": "report:reliability 并对比封存汇总",
+      "expected": "计划、运行及指标一致",
+      "actual": "107 行一致。61/61，强杀 53 次，自动恢复 45/45",
+      "evidence": [
+        "metrics.md",
+        "../reliability/regression/measurements.md",
+        "commands.txt"
+      ],
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "id": "D15",
+      "item": "README 入口",
+      "environment": "A、B",
+      "operation": "运行快速启动、分步构建、演示、验收、只读复算及定向测试",
+      "expected": "主要入口可执行",
+      "actual": "固定与随机端口均可用。占用时提示换端口。同目录第二实例被拒绝",
+      "evidence": [
+        "commands.txt"
+      ],
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "id": "D16",
+      "item": "文档与图片",
+      "environment": "B",
+      "operation": "查交付文档的本地文件、锚点、行号和图片，渲染根图及架构四图",
+      "expected": "无断链、图片可读",
+      "actual": "11 篇文档的 591 处本地引用全部可解析，14 张浏览器截图可读，5 张 Mermaid 图本地渲染通过",
+      "evidence": [
+        "links.json",
+        "screenshots/trace.png",
+        "walkthrough/trace.png"
+      ],
+      "status": "passed",
+      "reason": null
+    }
+  ],
+  "summary": {
+    "passed": 16,
+    "failed": 0,
+    "blocked": 0,
+    "not_run": 0
+  },
+  "conclusions": {
+    "product": "passed",
+    "reliability": "passed",
+    "reproducibility": "passed",
+    "engineeringPrerequisite": "passed",
+    "formalStrategyEvaluation": "not_run",
+    "holdoutRead": false
+  }
+}

@@ -1,31 +1,30 @@
-# Personal Agent 方案简版
+# Personal Agent 架构简版
 
-**Pi 负责执行和恢复任务。应用决定何时检查、如何判断影响、什么情况值得提醒。** 首个场景是 npm 依赖升级提醒。当前处于设计阶段，计划在 `apps/personal-agent` 实现单机应用。
+**Pi 负责执行和恢复任务，应用负责理解委托、核验证据和判断是否提醒。** 当前交付单机版 [npm 依赖升级助手](../apps/personal-agent/README.md)。工作台用固定开发项目与本地发布样例，可以不接真实模型或 GitHub API 复现。
 
-## 一条订阅怎么跑
+[运行演示](../apps/personal-agent/docs/demo-guide.md) · [四张架构图及逐模块分工](../apps/personal-agent/docs/architecture.md) · [交付证据](../apps/personal-agent/experiments/delivery/report.md)
 
-> 帮我盯着这个项目的依赖。新版删掉我用到的 API 时，告诉我需要改哪一行。
+## 谁决定要不要提醒
 
-1. **应用保存委托。** 确认项目、依赖和提醒条件后保存订阅。用户关闭页面，服务仍会定时检查 GitHub Releases。
-2. **Pi 驱动分析。** 发现新版本后，应用创建任务，把当前规则、证据和允许使用的工具交给 Pi。Pi 调用模型，执行模型选中的工具，再把结果交回模型解读。
-3. **应用核对并提醒。** 程序核对版本范围、导入路径和导出名。命中规则时，站内提醒附上发布原文和代码行号。证据不足时列入「待核实」。
+用户在项目 B 确认「以后只提醒移除我使用的 API」。服务在浏览器关闭后发现新版本。若上游只写了“移除 parse”，即使项目中存在这个名字，也无法确认删的是哪个入口。
 
-## 哪些沿用 Pi，哪些自己做
+1. [本地宿主](../apps/personal-agent/src/web/offline.ts)指定用户和授权项目。页面可以选项目，不能指定任意文件、模型或身份。[订阅服务](../apps/personal-agent/src/subscriptions/subscription.ts)保存拟议变更，用户确认时核对修订号。
+2. [应用调度器](../apps/personal-agent/src/scheduler/scheduler.ts)检查到期订阅。以订阅和发布 ID 查重，将任务、事件映射与进度一起写入。排队任务沿用当时的规则、项目快照与工具上限，执行和查询仍受当前授权限制。
+3. [业务任务](../apps/personal-agent/src/analysis/task.ts)读取锁定版本、获取发布区间、查找静态命名导入。即时分析阶段启动 Pi Agent Core，Faux 提供脚本化响应，模型候选经宿主核验。工作台订阅走确定性规则。只有已核实的完整入口与导出名都匹配，才能确认该用法受影响。
+4. [提醒判定](../apps/personal-agent/src/inbox/decision.ts)单独检查触发本次任务的发布。证据不全进入待核实，确认影响但未命中规则只留报告。[反馈](../apps/personal-agent/src/feedback/feedback.ts)与原报告关联，修改订阅仍需另行确认。
 
-| 模块 | 沿用 Pi 的能力 | 需要自己实现 |
+## 哪些数据能一起恢复
+
+| 窗口 | 失败风险 | 实现与核验 |
 | --- | --- | --- |
-| 模型与对话 | [Agent Core](../packages/agent/src/agent.ts) 的工具循环、流式事件及 [ModelRuntime](../packages/coding-agent/src/core/model-runtime.ts) | 多轮追问、任务分步、模型调用预算、Web 工作台 |
-| 个人偏好 | `transformContext`、`prepareRequest` 等上下文处理接口 | 区分「这次」与「以后」，确认、保存和修改长期规则，按用户与项目隔离 |
-| 业务工具 | [AgentTool](../packages/agent/src/types.ts) 接口和 [pi-schema](../packages/schema/src/index.ts) 参数定义 | 读取锁定版本、获取发布记录、定位 TypeScript 导入，逐次校验项目权限 |
-| 长期执行 | [Pi Durable](../packages/durable/README.md) 的任务调度、检查点、重启续跑和 SQLite 存储 | 设置检查周期、记录检查位置、按订阅与 Release 去重，定义报告和收件箱的提交时机 |
-| 追踪与评测 | [执行轨迹存储](../packages/chord/src/telemetry-sqlite/index.ts)，参考 [Pi 的成对评测方法](../packages/evals/README.md) | 展示提醒依据、模拟故障、统计重复与遗漏、用同一批样例比较分析策略 |
+| 先检查，再入队 | 游标已前进却没有任务 | 一次 `root.commit` 提交整批任务、索引与检查进度。[F01、F02、F12](../apps/personal-agent/experiments/reliability/regression/cases.md) |
+| 模型请求在途 | 上游已处理，但服务来不及记账 | 发送前持久预留，每个 Agent 任务最多 4 次尝试。预留后即占额，未知结果不退款。[D-017](DECISION_LOG.md#d-017-预留即占用尝试按任务保存绝对截止时间) |
+| 报告结算 | 草稿已写，收件箱和终态不同步 | 一次 `runtime.commit` 提交报告、站内决策和终态。重开后先查原库，再恢复调度。[F03、F04、F05](../apps/personal-agent/docs/fault-injection.md) |
 
-## 首版重点验证什么
+[启动入口](../apps/personal-agent/src/runtime/startup.ts)先取得独立 `owner.sqlite` 的写事务，再打开 `session.sqlite`。Pi Durable 1.8.0 与源码树一同冻结。外部请求、遥测和快照文件不参与业务事务。恢复依赖原库和快照，无法保证外部只计费一次。[D-006 与 D-008](DECISION_LOG.md)说明取舍。
 
-**服务在写提醒时崩溃，重启后用户还能否收到且只收到一条？** 应用在一次 Durable 提交内写入报告、站内提醒和任务终态。提交前崩溃，重启后从上次保存的步骤继续。提交后崩溃，用户直接读取原提醒。这个保证限于站内记录，模型请求仍可能重复计费。
+## 验证到了哪里
 
-首版计划固定 Durable `1.8.0` 及工作区源码。服务先取得独立 SQLite 守卫库的写入权，再打开业务库。Windows 临时库实验中，强制终止后连续 3 轮各有一个接管进程写入成功。正式应用仍需验证，详见[决策 D-008](DECISION_LOG.md#d-008-冻结-durable-基线并在打开前取得写入权)。
+第 7 周最终回归中，45 个可恢复案例均在新进程中达到预期。另有 11 例安全停止或拒绝、4 个对照和 1 个正常基线。[指标复核](../apps/personal-agent/experiments/delivery/metrics.md)给出原始记录和复算方法。真实文本的[五条发布复核](../apps/personal-agent/experiments/quality/report.md)没有提供完整路径正例，因此保留真实来源无人值守确认提醒的限制。
 
-第 1 周试跑真实发布说明，记录多少变更能确认完整导入路径。第 2 周验证单实例接管。第 6 周周三检查入队、报告与提醒一起提交、终态提交后重启这三项。若不稳定，第 7 周集中修复，第 8 周明确区分可演示范围和完整验收。
-
-恢复验收通过后，第 9–10 周用 8–10 个开发样例和 4 个留出变体对照两版策略。只报告已知误报是否修正、应发提醒是否保留及留出样例结果，不推断总体误报率。详见[完整 MVP 方案](../personal-dependency-agent-mvp.md)。
+[最初方案第 6 节](../personal-dependency-agent-mvp.md#6-810-周开发顺序)把正式路径策略对照排在第 9–10 周。现有 A/B 是开发演示，仍需独立复核、冻结评测输入并实施成对对照。没有据此估算误报率。

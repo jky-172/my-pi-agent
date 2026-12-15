@@ -1,0 +1,2215 @@
+=== a-ci | exit 0 ===
+$ npm ci --ignore-scripts
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@earendil-works/p4@0.0.1',
+npm warn EBADENGINE   required: { node: '>=26.3.1' },
+npm warn EBADENGINE   current: { node: 'v24.23.0', npm: '11.21.3' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@earendil-works/p4@0.0.1',
+npm warn EBADENGINE   required: { node: '>=26.3.1' },
+npm warn EBADENGINE   current: { node: 'v24.23.0', npm: '11.21.3' }
+npm warn EBADENGINE }
+npm warn deprecated prebuild-install@7.1.3: No longer maintained. Please contact the author of the relevant native addon; alternatives are available.
+npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+
+added 339 packages in 1m
+
+58 packages are looking for funding
+  run `npm fund` for details
+
+=== a-build | exit 0 ===
+$ npm run build
+> pi-monorepo@0.0.3 build
+> cd packages/telemetry && npm run build && cd ../schema && npm run build && cd ../chord && npm run build && cd ../tui && npm run build && cd ../codemode && npm run build && cd ../mcp && npm run build && cd ../ai && npm run build && cd ../durable && npm run build && cd ../env && npm run build && cd ../agent && npm run build && cd ../coding-agent && npm run build
+
+
+> @earendil-works/pi-telemetry@1.8.0 build
+> tsc -p tsconfig.build.json
+
+
+> @earendil-works/pi-schema@1.8.0 build
+> tsc -p tsconfig.build.json
+
+
+> @earendil-works/chord@1.8.0 build
+> tsc -p tsconfig.build.json
+
+
+> @earendil-works/pi-tui@1.8.0 build
+> tsc -p tsconfig.build.json
+
+
+> @earendil-works/pi-codemode@1.8.0 build
+> tsc -p tsconfig.build.json
+
+
+> @earendil-works/pi-mcp@1.8.0 build
+> tsc -p tsconfig.build.json
+
+
+> @earendil-works/pi-ai@1.8.0 build
+> npm run generate-models && npm run build:offline
+
+
+> @earendil-works/pi-ai@1.8.0 generate-models
+> node catalog/generate.ts --strict
+
+Fetching models.dev catalog...
+Fetching models.dev decision models...
+Fetching NVIDIA NIM models...
+Fetching OpenRouter models...
+Fetching Vercel AI Gateway models...
+Fetching Radius models...
+Generated provider catalogs and src/models.generated.ts
+Generated JSON model values under src/providers/data/
+
+Model Statistics:
+  Total tool-capable models: 1689
+  Reasoning-capable models: 1488
+  amazon-bedrock: 214 chat models, 0 image models, 0 classifier models
+  ant-ling: 5 chat models, 0 image models, 0 classifier models
+  anthropic: 16 chat models, 0 image models, 0 classifier models
+  azure: 40 chat models, 0 image models, 0 classifier models
+  baseten: 14 chat models, 0 image models, 5 classifier models
+  cerebras: 2 chat models, 0 image models, 0 classifier models
+  cloudflare-ai-gateway: 53 chat models, 0 image models, 0 classifier models
+  cloudflare-workers-ai: 13 chat models, 0 image models, 5 classifier models
+  deepseek: 2 chat models, 0 image models, 0 classifier models
+  fireworks: 65 chat models, 0 image models, 0 classifier models
+  github-copilot: 29 chat models, 0 image models, 2 classifier models
+  google-vertex: 14 chat models, 0 image models, 0 classifier models
+  google: 24 chat models, 0 image models, 0 classifier models
+  groq: 4 chat models, 0 image models, 0 classifier models
+  huggingface: 92 chat models, 0 image models, 0 classifier models
+  kimi-coding: 6 chat models, 0 image models, 0 classifier models
+  meta: 8 chat models, 0 image models, 0 classifier models
+  minimax-cn: 7 chat models, 0 image models, 0 classifier models
+  minimax: 7 chat models, 0 image models, 0 classifier models
+  mistral: 22 chat models, 0 image models, 0 classifier models
+  moonshotai-cn: 6 chat models, 0 image models, 0 classifier models
+  moonshotai: 6 chat models, 0 image models, 0 classifier models
+  nvidia: 12 chat models, 0 image models, 0 classifier models
+  openai-codex: 10 chat models, 0 image models, 0 classifier models
+  openai: 39 chat models, 0 image models, 1 classifier models
+  opencode-go: 31 chat models, 0 image models, 3 classifier models
+  opencode: 86 chat models, 0 image models, 5 classifier models
+  openrouter: 415 chat models, 78 image models, 50 classifier models
+  qwen-token-plan-cn: 19 chat models, 0 image models, 0 classifier models
+  qwen-token-plan-individual: 13 chat models, 0 image models, 0 classifier models
+  qwen-token-plan-individual-cn: 13 chat models, 0 image models, 0 classifier models
+  qwen-token-plan: 19 chat models, 0 image models, 0 classifier models
+  radius: 38 chat models, 11 image models, 7 classifier models
+  together: 19 chat models, 0 image models, 0 classifier models
+  typesafe: 0 chat models, 0 image models, 1 classifier models
+  vercel-ai-gateway: 304 chat models, 0 image models, 28 classifier models
+  xai: 4 chat models, 0 image models, 0 classifier models
+  xiaomi-token-plan-ams: 3 chat models, 0 image models, 0 classifier models
+  xiaomi-token-plan-cn: 3 chat models, 0 image models, 0 classifier models
+  xiaomi-token-plan-sgp: 3 chat models, 0 image models, 0 classifier models
+  xiaomi: 3 chat models, 0 image models, 0 classifier models
+  zai-coding-cn: 3 chat models, 0 image models, 0 classifier models
+  zai: 3 chat models, 0 image models, 0 classifier models
+
+> @earendil-works/pi-ai@1.8.0 build:offline
+> npm run check:model-data && tsc -p tsconfig.build.json && node ../../scripts/package-files.mjs clean dist/providers/data && node ../../scripts/package-files.mjs copy src/providers/data dist/providers
+
+
+> @earendil-works/pi-ai@1.8.0 check:model-data
+> node scripts/check-model-data.ts
+
+Generated model data is valid.
+
+> @earendil-works/pi-durable@1.8.0 build
+> tsc -p tsconfig.build.json
+
+
+> @earendil-works/pi-env@1.8.0 build
+> tsc -p tsconfig.build.json
+
+
+> @earendil-works/pi-agent-core@1.8.0 build
+> tsc -p tsconfig.build.json
+
+
+> @earendil-works/pi-coding-agent@1.8.0 build
+> npm run build:unbundled && node ../../scripts/build-coding-agent-bundle.mjs
+
+
+> @earendil-works/pi-coding-agent@1.8.0 build:unbundled
+> tsc -p tsconfig.build.json && node ../../scripts/package-files.mjs executable dist/cli.js dist/rpc-entry.js && npm run copy-assets
+
+
+> @earendil-works/pi-coding-agent@1.8.0 copy-assets
+> node ../../scripts/package-files.mjs copy "src/modes/interactive/theme/*.json" dist/modes/interactive/theme && node ../../scripts/package-files.mjs copy "src/modes/interactive/assets/*.png" dist/modes/interactive/assets && node ../../scripts/package-files.mjs copy src/core/export-html/template.html src/core/export-html/template.css src/core/export-html/template.js dist/core/export-html && node ../../scripts/package-files.mjs copy "src/core/export-html/vendor/*.js" dist/core/export-html/vendor
+
+Built packages\coding-agent\dist\bundle (91 files, 9.7 MiB)
+
+=== a-check | exit 0 ===
+$ npm run check --workspace apps/personal-agent
+> personal-agent@0.0.1 check
+> node ../../scripts/biome-check.mjs && node ../../node_modules/typescript/bin/tsc --noEmit && npm run check:web && npm run check:baseline
+
+Checked 159 files in 1279ms. No fixes applied.
+
+> personal-agent@0.0.1 check:web
+> node ../../node_modules/typescript/bin/tsc -p web --noEmit
+
+
+> personal-agent@0.0.1 check:baseline
+> node --conditions=source scripts/check-durable-baseline.ts
+
+{
+  node: 'v24.23.0',
+  commit: 'c3ea9aba53823939cc6a2b389b1694b992969cd2',
+  durable: '1.8.0',
+  entry: 'packages/durable/src/index.ts',
+  tree: 'b20f3f2b9571f2aeadb931a5757940ab31f26b45'
+}
+
+=== a-web | exit 0 ===
+$ npm run build:web --workspace apps/personal-agent
+> personal-agent@0.0.1 build:web
+> npm run check:web && esbuild web/src/app.ts --bundle --format=esm --target=es2022 --outfile=dist/app.js
+
+
+> personal-agent@0.0.1 check:web
+> node ../../node_modules/typescript/bin/tsc -p web --noEmit
+
+
+  dist\app.js  53.8kb
+
+Done in 88ms
+
+=== a-smoke | exit 0 ===
+$ npm run demo:workbench --workspace apps/personal-agent
+npm run demo:workbench --workspace apps/personal-agent
+
+> personal-agent@0.0.1 demo:workbench
+> npm run build:web && node --conditions=source scripts/workbench.ts
+
+
+> personal-agent@0.0.1 build:web
+> npm run check:web && esbuild web/src/app.ts --bundle --format=esm --target=es2022 --outfile=dist/app.js
+
+
+> personal-agent@0.0.1 check:web
+> node ../../node_modules/typescript/bin/tsc -p web --noEmit
+
+
+  dist\app.js  53.8kb
+
+Done in 69ms
+Personal Agent · http://127.0.0.1:4317 · 固定开发样例 / Faux，每次响应延时 650 ms
+确认订阅后依次输入 release（移除）、breaking（破坏性变更）、review（弱证据），每次等检查结束再继续。输入 stop 正常关闭。
+模拟源仅保留在本进程中。重启后可重新输入，已接收的任务和报告保留，重复发布按原 ID 去重。
+/ 200 1351
+/style.css 200 12009
+/app.js 200 55125
+/api/projects 200 332 [{"projectId":"project-b","name":"项目 B","packageName":"example-sdk","versions":["2.0.0","1.1.0","1.1.1"]},{"projectId":"project-a","name":"项目 A","packageName":"example-sdk","versions":["2.0.0","1.1.0","1.1.1"]},{"projectId":"barrel","name":"转导出示例","packageName":"example-sdk","versions":["2.0.0","1.1.0","1.1.1"]}]
+/api/tasks 200 2 []
+/api/subscriptions 200 2 []
+/api/inbox 200 2 []
+stop exit 0
+
+=== b-ci | exit 0 ===
+$ npm ci --ignore-scripts
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@earendil-works/p4@0.0.1',
+npm warn EBADENGINE   required: { node: '>=26.3.1' },
+npm warn EBADENGINE   current: { node: 'v24.23.0', npm: '11.21.3' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@earendil-works/p4@0.0.1',
+npm warn EBADENGINE   required: { node: '>=26.3.1' },
+npm warn EBADENGINE   current: { node: 'v24.23.0', npm: '11.21.3' }
+npm warn EBADENGINE }
+npm warn deprecated prebuild-install@7.1.3: No longer maintained. Please contact the author of the relevant native addon; alternatives are available.
+npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+
+added 339 packages in 1m
+
+58 packages are looking for funding
+  run `npm fund` for details
+
+=== b-catalog | exit 0 ===
+$ node scripts/update-model-catalog-pin.mjs --hydrate-only
+Hydrated model catalog sha256-b7931392251e02041c4bfcdd20ef30147a123104a3ec553a446a13f1b0c125a2
+
+=== b-build | exit 0 ===
+$ npm run build:offline
+> pi-monorepo@0.0.3 build:offline
+> cd packages/telemetry && npm run build && cd ../schema && npm run build && cd ../chord && npm run build && cd ../tui && npm run build && cd ../codemode && npm run build && cd ../mcp && npm run build && cd ../ai && npm run build:offline && cd ../durable && npm run build && cd ../env && npm run build && cd ../agent && npm run build && cd ../coding-agent && npm run build
+
+
+> @earendil-works/pi-telemetry@1.8.0 build
+> tsc -p tsconfig.build.json
+
+
+> @earendil-works/pi-schema@1.8.0 build
+> tsc -p tsconfig.build.json
+
+
+> @earendil-works/chord@1.8.0 build
+> tsc -p tsconfig.build.json
+
+
+> @earendil-works/pi-tui@1.8.0 build
+> tsc -p tsconfig.build.json
+
+
+> @earendil-works/pi-codemode@1.8.0 build
+> tsc -p tsconfig.build.json
+
+
+> @earendil-works/pi-mcp@1.8.0 build
+> tsc -p tsconfig.build.json
+
+
+> @earendil-works/pi-ai@1.8.0 build:offline
+> npm run check:model-data && tsc -p tsconfig.build.json && node ../../scripts/package-files.mjs clean dist/providers/data && node ../../scripts/package-files.mjs copy src/providers/data dist/providers
+
+
+> @earendil-works/pi-ai@1.8.0 check:model-data
+> node scripts/check-model-data.ts
+
+Generated model data is valid.
+
+> @earendil-works/pi-durable@1.8.0 build
+> tsc -p tsconfig.build.json
+
+
+> @earendil-works/pi-env@1.8.0 build
+> tsc -p tsconfig.build.json
+
+
+> @earendil-works/pi-agent-core@1.8.0 build
+> tsc -p tsconfig.build.json
+
+
+> @earendil-works/pi-coding-agent@1.8.0 build
+> npm run build:unbundled && node ../../scripts/build-coding-agent-bundle.mjs
+
+
+> @earendil-works/pi-coding-agent@1.8.0 build:unbundled
+> tsc -p tsconfig.build.json && node ../../scripts/package-files.mjs executable dist/cli.js dist/rpc-entry.js && npm run copy-assets
+
+
+> @earendil-works/pi-coding-agent@1.8.0 copy-assets
+> node ../../scripts/package-files.mjs copy "src/modes/interactive/theme/*.json" dist/modes/interactive/theme && node ../../scripts/package-files.mjs copy "src/modes/interactive/assets/*.png" dist/modes/interactive/assets && node ../../scripts/package-files.mjs copy src/core/export-html/template.html src/core/export-html/template.css src/core/export-html/template.js dist/core/export-html && node ../../scripts/package-files.mjs copy "src/core/export-html/vendor/*.js" dist/core/export-html/vendor
+
+Built packages\coding-agent\dist\bundle (91 files, 9.7 MiB)
+
+=== b-web | exit 0 ===
+$ npm run build:web --workspace apps/personal-agent
+> personal-agent@0.0.1 build:web
+> npm run check:web && esbuild web/src/app.ts --bundle --format=esm --target=es2022 --outfile=dist/app.js
+
+
+> personal-agent@0.0.1 check:web
+> node ../../node_modules/typescript/bin/tsc -p web --noEmit
+
+
+  dist\app.js  53.8kb
+
+Done in 90ms
+
+=== b-smoke | exit 0 ===
+$ npm run demo:workbench --workspace apps/personal-agent -- .artifacts/week8 4317
+npm run demo:workbench --workspace apps/personal-agent -- .artifacts/week8 4317
+
+> personal-agent@0.0.1 demo:workbench
+> npm run build:web && node --conditions=source scripts/workbench.ts .artifacts/week8 4317
+
+
+> personal-agent@0.0.1 build:web
+> npm run check:web && esbuild web/src/app.ts --bundle --format=esm --target=es2022 --outfile=dist/app.js
+
+
+> personal-agent@0.0.1 check:web
+> node ../../node_modules/typescript/bin/tsc -p web --noEmit
+
+
+  dist\app.js  53.8kb
+
+Done in 61ms
+Personal Agent · http://127.0.0.1:4317 · 固定开发样例 / Faux，每次响应延时 650 ms
+确认订阅后依次输入 release（移除）、breaking（破坏性变更）、review（弱证据），每次等检查结束再继续。输入 stop 正常关闭。
+模拟源仅保留在本进程中。重启后可重新输入，已接收的任务和报告保留，重复发布按原 ID 去重。
+/ 200 1351
+/style.css 200 12009
+/app.js 200 55125
+/api/projects 200 332 [{"projectId":"project-b","name":"项目 B","packageName":"example-sdk","versions":["2.0.0","1.1.0","1.1.1"]},{"projectId":"project-a","name":"项目 A","packageName":"example-sdk","versions":["2.0.0","1.1.0","1.1.1"]},{"projectId":"barrel","name":"转导出示例","packageName":"example-sdk","versions":["2.0.0","1.1.0","1.1.1"]}]
+/api/tasks 200 2 []
+/api/subscriptions 200 2 []
+/api/inbox 200 2 []
+stop exit 0
+
+=== b-fresh | exit 0 ===
+$ npm run demo:workbench --workspace apps/personal-agent -- .artifacts/workbench-fresh-demo 0
+npm run demo:workbench --workspace apps/personal-agent -- .artifacts/workbench-fresh-demo 0
+
+> personal-agent@0.0.1 demo:workbench
+> npm run build:web && node --conditions=source scripts/workbench.ts .artifacts/workbench-fresh-demo 0
+
+
+> personal-agent@0.0.1 build:web
+> npm run check:web && esbuild web/src/app.ts --bundle --format=esm --target=es2022 --outfile=dist/app.js
+
+
+> personal-agent@0.0.1 check:web
+> node ../../node_modules/typescript/bin/tsc -p web --noEmit
+
+
+  dist\app.js  53.8kb
+
+Done in 168ms
+Personal Agent · http://127.0.0.1:60471 · 固定开发样例 / Faux，每次响应延时 650 ms
+确认订阅后依次输入 release（移除）、breaking（破坏性变更）、review（弱证据），每次等检查结束再继续。输入 stop 正常关闭。
+模拟源仅保留在本进程中。重启后可重新输入，已接收的任务和报告保留，重复发布按原 ID 去重。
+/ 200 1351
+/style.css 200 12009
+/app.js 200 55125
+/api/projects 200 332 [{"projectId":"project-b","name":"项目 B","packageName":"example-sdk","versions":["2.0.0","1.1.0","1.1.1"]},{"projectId":"project-a","name":"项目 A","packageName":"example-sdk","versions":["2.0.0","1.1.0","1.1.1"]},{"projectId":"barrel","name":"转导出示例","packageName":"example-sdk","versions":["2.0.0","1.1.0","1.1.1"]}]
+/api/tasks 200 2 []
+/api/subscriptions 200 2 []
+/api/inbox 200 2 []
+stop exit 0
+
+=== b-port | exit 0 ===
+$ npm run start:web --workspace apps/personal-agent (3 invocations with port / directory checks)
+npm run start:web --workspace apps/personal-agent -- .artifacts\ports-SrhsL8 56488
+expected exit 1 端口 56488 已占用，请换用其他端口，或传 0 自动分配。
+npm run start:web --workspace apps/personal-agent -- .artifacts\ports-SrhsL8 0
+http://127.0.0.1:58327 200
+npm run start:web --workspace apps/personal-agent -- .artifacts\ports-SrhsL8 0
+expected exit 1 已有实例占用此目录。
+stop exit 0
+
+=== b-final-root | exit 0 ===
+$ npm run check
+> pi-monorepo@0.0.3 check
+> node scripts/biome-check.mjs --write && npm run check:pinned-deps && npm run check:runtime-deps && npm run check:ts-imports && npm run check:entry-graphs && npm run check:install-lock:coding-agent && tsc --noEmit && tsc --noEmit -p packages/coding-agent/examples/tsconfig.json && npm run check:browser-smoke
+
+Checked 2891 files in 76s. No fixes applied.
+
+> pi-monorepo@0.0.3 check:pinned-deps
+> node scripts/check-pinned-deps.mjs
+
+
+> pi-monorepo@0.0.3 check:runtime-deps
+> node scripts/check-runtime-deps.mjs
+
+Public package runtime imports have declared dependencies.
+
+> pi-monorepo@0.0.3 check:ts-imports
+> node scripts/check-ts-relative-imports.mjs
+
+
+> pi-monorepo@0.0.3 check:entry-graphs
+> node scripts/check-entry-graphs.mjs
+
+Entry point graphs are within budget.
+
+> pi-monorepo@0.0.3 check:install-lock:coding-agent
+> node scripts/generate-coding-agent-install-lock.mjs --check
+
+packages/coding-agent/install-lock is up to date.
+
+> pi-monorepo@0.0.3 check:browser-smoke
+> node scripts/check-browser-smoke.mjs
+
+=== b-final-app | exit 0 ===
+$ npm run check --workspace apps/personal-agent
+> personal-agent@0.0.1 check
+> node ../../scripts/biome-check.mjs && node ../../node_modules/typescript/bin/tsc --noEmit && npm run check:web && npm run check:baseline
+
+Checked 160 files in 1226ms. No fixes applied.
+
+> personal-agent@0.0.1 check:web
+> node ../../node_modules/typescript/bin/tsc -p web --noEmit
+
+
+> personal-agent@0.0.1 check:baseline
+> node --conditions=source scripts/check-durable-baseline.ts
+
+{
+  node: 'v24.23.0',
+  commit: 'c3ea9aba53823939cc6a2b389b1694b992969cd2',
+  durable: '1.8.0',
+  entry: 'packages/durable/src/index.ts',
+  tree: 'b20f3f2b9571f2aeadb931a5757940ab31f26b45'
+}
+
+=== b-guard | exit 0 ===
+$ npm run test:guard --workspace apps/personal-agent
+> personal-agent@0.0.1 test:guard
+> npm run check:baseline && node --conditions=source --test test/instance-guard.test.ts
+
+
+> personal-agent@0.0.1 check:baseline
+> node --conditions=source scripts/check-durable-baseline.ts
+
+{
+  node: 'v24.23.0',
+  commit: 'c3ea9aba53823939cc6a2b389b1694b992969cd2',
+  durable: '1.8.0',
+  entry: 'packages/durable/src/index.ts',
+  tree: 'b20f3f2b9571f2aeadb931a5757940ab31f26b45'
+}
+✔ Aliases share the transaction; busy never creates session.sqlite; release is idempotent (29.4269ms)
+✔ Invalid data paths and SQLite open failures retain their original causes (9.5331ms)
+✔ A real business SQLite open failure releases the guard without running the service (91.96ms)
+✔ Single writer A (5129.9386ms)
+✔ Single writer B (4693.973ms)
+✔ Single writer C (5113.1754ms)
+✔ Single writer D-1 (4351.6335ms)
+✔ Single writer D-2 (4338.6908ms)
+✔ Single writer D-3 (4205.703ms)
+✔ Single writer E (4027.1222ms)
+✔ Single writer F1 (4115.7375ms)
+✔ Single writer F2 (4088.7164ms)
+✔ Single writer F3 (4208.5216ms)
+✔ Single writer G (6034.2584ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 52567.4543
+
+=== b-test-recovery | exit 0 ===
+$ npm run test:recovery --workspace apps/personal-agent
+> personal-agent@0.0.1 test:recovery
+> npm run check:baseline && node --conditions=source --test test/recovery.test.ts
+
+
+> personal-agent@0.0.1 check:baseline
+> node --conditions=source scripts/check-durable-baseline.ts
+
+{
+  node: 'v24.23.0',
+  commit: 'c3ea9aba53823939cc6a2b389b1694b992969cd2',
+  durable: '1.8.0',
+  entry: 'packages/durable/src/index.ts',
+  tree: 'b20f3f2b9571f2aeadb931a5757940ab31f26b45'
+}
+✔ SQLite recovery and duplicate delivery: normal (3199.4459ms)
+✔ SQLite recovery and duplicate delivery: before-commit (3153.84ms)
+✔ SQLite recovery and duplicate delivery: after-commit (3553.8389ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 12762.8115
+
+=== b-test-analysis | exit 0 ===
+$ npm run test:analysis --workspace apps/personal-agent
+> personal-agent@0.0.1 test:analysis
+> npm run check:baseline && node --conditions=source --test test/analysis-input.test.ts test/analysis.test.ts test/analysis-recovery.test.ts
+
+
+> personal-agent@0.0.1 check:baseline
+> node --conditions=source scripts/check-durable-baseline.ts
+
+{
+  node: 'v24.23.0',
+  commit: 'c3ea9aba53823939cc6a2b389b1694b992969cd2',
+  durable: '1.8.0',
+  entry: 'packages/durable/src/index.ts',
+  tree: 'b20f3f2b9571f2aeadb931a5757940ab31f26b45'
+}
+✔ reject invalid request fields, paths, extra answers and unsupported input versions (76.1733ms)
+✔ match full import path and upstream export, preserving the local alias and location (362.031ms)
+✔ weak release evidence and incomplete scans remain uncertain (389.338ms)
+✔ the original five execa releases lack verified import paths and cannot establish project impact (15.5505ms)
+✔ the real yaml excerpt preserves its published source and never proves absence (90.9145ms)
+✔ a known path does not settle an unclassified intermediate release (118.9759ms)
+✔ use only release records above installed and up to the target, requiring its evidence (240.9488ms)
+✔ distinguish missing dependency, unsupported direction, mismatched references and missing files (80.0448ms)
+✔ keep the captured source and releases after edits, reject tampering and never repair on read (327.8445ms)
+✔ a valid digest does not excuse malformed JSON, invalid lockfile or wrong release provenance (430.9888ms)
+✔ Dependency analysis A (normal) (3249.5605ms)
+✔ Dependency analysis B (recovery) (6209.5966ms)
+✔ Dependency analysis C (recovery) (6300.8172ms)
+✔ Dependency analysis D (recovery) (5921.2414ms)
+✔ Dependency analysis E (recovery) (6306.4006ms)
+✔ Dependency analysis F (recovery) (6425.1838ms)
+✔ Dependency analysis G (recovery) (11824.8898ms)
+✔ Dependency analysis H (recovery) (6915.4903ms)
+✔ Dependency analysis H2 (expected_failure) (6935.6076ms)
+✔ Dependency analysis I (concurrent) (3580.4414ms)
+✔ Dependency analysis J (recovery) (5846.3694ms)
+✔ Dependency analysis K (recovery) (9861.162ms)
+✔ the request, each evidence prefix and the final report share their task's storage transaction (355.3737ms)
+✔ reuse on retry before, during and after scheduling, reject changed input, isolate owners and new requests (328.5834ms)
+✔ only the guard holder can open and resume, and the service runs registered pending tasks without resubmission (315.4281ms)
+✔ insufficient evidence completes with uncertain, explicit cancellation aborts (230.5772ms)
+✔ corrupt release is a terminal business failure with its earlier dependency evidence still queryable (249.2441ms)
+✔ reject a stored evidence sequence inconsistent with the checkpoint before computing a result (207.7882ms)
+ℹ tests 28
+ℹ suites 0
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 82415.7743
+
+=== b-test-tools | exit 0 ===
+$ npm run test:tools --workspace apps/personal-agent
+> personal-agent@0.0.1 test:tools
+> npm run check:baseline && node --conditions=source --test test/project.test.ts test/read-dependency.test.ts test/github-releases.test.ts test/fetch-release-range.test.ts test/release-evidence.test.ts test/import-index.test.ts test/find-symbol-usage.test.ts test/agent-tools.test.ts test/tool-analysis.test.ts
+
+
+> personal-agent@0.0.1 check:baseline
+> node --conditions=source scripts/check-durable-baseline.ts
+
+{
+  node: 'v24.23.0',
+  commit: 'c3ea9aba53823939cc6a2b389b1694b992969cd2',
+  durable: '1.8.0',
+  entry: 'packages/durable/src/index.ts',
+  tree: 'b20f3f2b9571f2aeadb931a5757940ab31f26b45'
+}
+✔ a faux turn sees exactly three declarations and the next turn receives bounded summaries in source order (140.1869ms)
+✔ Pi preflight rejects extra host fields and malformed arguments without echoing or executing them (43.2166ms)
+✔ a release lookup requires a successful read and renewed permission before any GitHub request (87.439ms)
+✔ host cancellation propagates into an in-flight request and records its cost (35.6053ms)
+✔ agent cancellation propagates into an in-flight request and records its cost (37.443ms)
+✔ a bounded usage preview preserves all matches for the host and distinguishes an incomplete scan (58.4133ms)
+✔ host errors cannot disclose local exception messages (31.7582ms)
+✔ SemVer selects (locked, target] regardless of tag prefix, source order or publication ties (210.5408ms)
+✔ monorepo registration for example-sdk excludes other packages and bare tags (123.6747ms)
+✔ monorepo registration for @scope/sdk excludes other packages and bare tags (143.4067ms)
+✔ rejects non-upgrade or invalid target 1.0.0 before opening a release (36.6163ms)
+✔ rejects non-upgrade or invalid target 0.9.0 before opening a release (34.6628ms)
+✔ rejects non-upgrade or invalid target 2.0 before opening a release (28.6118ms)
+✔ rejects non-upgrade or invalid target 2.0.0-rc.1 before opening a release (31.3885ms)
+✔ rejects non-upgrade or invalid target latest before opening a release (38.3989ms)
+✔ no releases cannot establish complete evidence (36.6883ms)
+✔ nothing in range cannot establish complete evidence (71.1035ms)
+✔ missing target cannot establish complete evidence (61.263ms)
+✔ empty target notes cannot establish complete evidence (53.0879ms)
+✔ invalid tag alongside target cannot establish complete evidence (63.4033ms)
+✔ a modified release snapshot fails its digest check (76.9931ms)
+✔ a later page can contain an intermediate stable release even after an old tag, and replays offline (120.5279ms)
+✔ target evidence alone does not hide a page limit (55.0502ms)
+✔ target evidence alone does not hide a later page failure (63.708ms)
+✔ missing permission, unregistered upstream, cancellation and invalid model parameters perform no requests or writes (84.4737ms)
+✔ first page failure reports rate_limited and retains no sensitive text (48.4926ms)
+✔ first page failure reports network_error and retains no sensitive text (37.0597ms)
+✔ first page failure reports timeout and retains no sensitive text (40.2252ms)
+✔ project-a shares one index and preserves the location of the upstream name (114.4959ms)
+✔ project-b shares one index and preserves the location of the upstream name (42.5974ms)
+✔ multiple exports on separate lines use 1-based UTF-16 positions and ignore leading trivia (41.7107ms)
+✔ scoped roots, subpaths and similarly named packages remain distinct (45.2254ms)
+✔ two files with the same symbol preserve distinct source paths and stable citations (67.5284ms)
+✔ comments yield a complete empty result (41.6478ms)
+✔ string literals yield a complete empty result (32.7226ms)
+✔ local variables yield a complete empty result (40.9044ms)
+✔ same symbol in another package yield a complete empty result (31.7089ms)
+✔ similar package names yield a complete empty result (34.0485ms)
+✔ relative imports yield a complete empty result (47.5791ms)
+✔ unrelated dynamic imports yield a complete empty result (33.8484ms)
+✔ unrelated re-exports yield a complete empty result (40.2997ms)
+✔ default import leaves an explicit coverage gap without creating a false match (36.3593ms)
+✔ namespace import leaves an explicit coverage gap without creating a false match (37.094ms)
+✔ conditional dynamic import leaves an explicit coverage gap without creating a false match (38.0391ms)
+✔ unknown dynamic target leaves an explicit coverage gap without creating a false match (33.7152ms)
+✔ re-export leaves an explicit coverage gap without creating a false match (40.6606ms)
+✔ barrel leaves an explicit coverage gap without creating a false match (38.2769ms)
+✔ require leaves an explicit coverage gap without creating a false match (47.0466ms)
+✔ import assignment leaves an explicit coverage gap without creating a false match (41.3747ms)
+✔ type clause leaves an explicit coverage gap without creating a false match (30.403ms)
+✔ type specifier leaves an explicit coverage gap without creating a false match (31.7213ms)
+✔ syntax error leaves an explicit coverage gap without creating a false match (37.7286ms)
+✔ gaps for a different export or entry point do not obscure exact matches (33.8279ms)
+✔ a file budget gap remains visible even with an exact match (29.8312ms)
+✔ a real excerpt yields a candidate without certifying the rest of the project (40.8412ms)
+✔ unauthorized calls never read files and revoked access cannot reuse a cached index (41.5519ms)
+✔ foreign and escaping import paths are rejected before opening the snapshot (37.4749ms)
+✔ cancelling a started scan does not poison a later query (45.2936ms)
+✔ an expired timeout cannot start parsing (33.1366ms)
+✔ derive every page URL locally, deduplicate IDs and only retain the required response fields (105.2251ms)
+✔ reject malformed repository names, denied scope and pre-cancellation without sending a request (0.6929ms)
+✔ revocation or a page cap stops before the next request and keeps only the completed pages (1.8892ms)
+✔ malformed, oversized and conflicting pages never contribute partial evidence (13.6965ms)
+✔ keep only numeric retry hints and recognize primary and secondary limits (3.4878ms)
+✔ a failed second request keeps page one and drops the transport exception (0.605ms)
+✔ the caller can cancel an in-flight request and the deadline also covers a stalled response body (7.6474ms)
+✔ the two queries share one parse of each frozen fixture (164.8604ms)
+✔ npm subpaths are segmented while built-ins and local paths are excluded (0.5457ms)
+✔ a single AST distinguishes aliases, quoted text and unsupported import mechanisms (8.2848ms)
+✔ capture manifests and local TypeScript once, omit dependencies and output trees (138.247ms)
+✔ a nested npm package is outside the root lock's scope (35.6847ms)
+✔ a missing manifest stays missing and real excerpts retain the partial scan marker (75.1336ms)
+✔ file count, per-file bytes, total bytes and unresolved tsconfig paths mark incomplete scans (40.4622ms)
+✔ reject cancellation and timeout before opening the root, and reject invalid bytes (15.3376ms)
+✔ reject traversal, absolute paths, alternate streams and hardlinks before reading (23.5006ms)
+✔ do not follow a linked project, nested directory or parent of the authorized root (26.1575ms)
+✔ read_dependency resolves project-a from frozen files (83.9583ms)
+✔ read_dependency resolves project-b from frozen files (44.5868ms)
+✔ lockfile v2 resolves scoped devDependency at the root despite nested versions (39.12ms)
+✔ lockfile v3 resolves scoped devDependency at the root despite nested versions (49.4376ms)
+✔ only a registered real excerpt can report lock evidence without a declaration (43.186ms)
+✔ missing files, malformed data, missing entries, ambiguity and invalid versions have distinct reasons (461.0551ms)
+✔ aliases, local paths, git and workspace declarations are not direct semver dependencies (199.6142ms)
+✔ a damaged project digest fails without disclosing file contents (41.7685ms)
+✔ denied user, project, snapshot, package, extra parameters, cancellation and timeout perform zero reads (57.5197ms)
+✔ the published yaml fixture can be traced to its original text but cannot verify a change (117.1268ms)
+✔ only the registered release source can supply the original evidence (213.2154ms)
+✔ both Durable reports cite their own committed evidence and only the legacy path hits B (355.5048ms)
+✔ revocation while paused blocks resumed tasks before snapshot access or evidence writes (214.0022ms)
+✔ reject a mismatched grant before inspecting its root or publishing snapshots (3.4914ms)
+✔ a published HTTP snapshot survives a new guarded session and an excerpt cannot establish impact (283.8798ms)
+✔ a failed next page makes even a matching target uncertain (246.4557ms)
+✔ missing project snapshot stops the next phase before an HTTP request (230.2092ms)
+✔ a missing release on resuming extraction cannot be replaced by a fresh network read (273.3407ms)
+ℹ tests 94
+ℹ suites 0
+ℹ pass 94
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6982.6155
+
+=== b-test-agent | exit 0 ===
+$ npm run test:agent --workspace apps/personal-agent
+> personal-agent@0.0.1 test:agent
+> npm run check:baseline && node --conditions=source --test test/agent-model.test.ts test/analysis-agent.test.ts test/intent.test.ts test/verification.test.ts test/agent-task.test.ts test/agent-recovery.test.ts test/compare-extraction.test.ts
+
+
+> personal-agent@0.0.1 check:baseline
+> node --conditions=source scripts/check-durable-baseline.ts
+
+{
+  node: 'v24.23.0',
+  commit: 'c3ea9aba53823939cc6a2b389b1694b992969cd2',
+  durable: '1.8.0',
+  entry: 'packages/durable/src/index.ts',
+  tree: 'b20f3f2b9571f2aeadb931a5757940ab31f26b45'
+}
+✔ model and budget allowlists reject invalid input and missing credentials before I/O (2.9774ms)
+✔ only one SiliconFlow HTTP attempt even on 429 and 503, bounded body and credential scope (45.3953ms)
+✔ a fresh Pi Agent consumes the isolated Faux provider (7.8855ms)
+✔ A: SIGKILL at agent_start with 4 model attempts (21924.1698ms)
+✔ B: SIGKILL at provider_received with 4 model attempts (24310.7253ms)
+✔ B1: SIGKILL at provider_received with 1 model attempts (25415.3678ms)
+✔ C1: SIGKILL at load_releases with 4 model attempts (11411.1197ms)
+✔ C2: SIGKILL at tool_execution_end with 4 model attempts (8172.1078ms)
+✔ D: SIGKILL at agent_analysis with 4 model attempts (6050.6253ms)
+✔ E: SIGKILL at finalize with 4 model attempts (8255.5509ms)
+✔ A: cold scope and requested tool pairs reach a complete negative scan on A (727.1248ms)
+✔ A: seeded task reuses both facts, atomically publishes one report and rejects a changed budget (770.4796ms)
+✔ B: a valid candidate without project evidence cannot decide project safety (569.8234ms)
+✔ B: a claim from an empty cold context does not produce a report (608.7863ms)
+✔ E: a model location is discarded even with a verified matching removal (918.1964ms)
+✔ F: a downstream alias cannot fill a missing upstream path (976.7497ms)
+✔ F: replay the bad single-backtick quote without treating it as a verified model change (908.1983ms)
+✔ G: a terminal model ceiling preserves the completed tool query and reservation (652.6672ms)
+✔ H: invalid_json is terminal without persisting untrusted text (718.7342ms)
+✔ H: invalid_schema is terminal without persisting untrusted text (698.5558ms)
+✔ I: real abortTask closes the in-flight stream, preserves committed facts and schedules no follow-up (868.8404ms)
+✔ the tool limit includes preparation and survives the first committed read (501.2633ms)
+✔ a revoked authorization after reservation prevents provider execution (482.9302ms)
+✔ A: three Pi turns return fresh evidence to the next request, followed by a final response (201.9307ms)
+✔ upgrade-3 supplies a schema only on the last request, keeping the preceding tool pair (118.5167ms)
+✔ a fresh loop sees only its task's evidence and can recover without replaying tools (129.3258ms)
+✔ C/D/J: unregistered tools, bad arguments and unauthorized packages cannot read or change host state (104.9813ms)
+✔ G: a tool batch cannot exceed its limit even when some calls skip preflight (106.663ms)
+✔ G: four request ceiling includes previously unknown attempts, even on repeated queries (110.8859ms)
+✔ H: truncated arguments (108.8068ms)
+✔ H: empty (119.1197ms)
+✔ H: premature end (104.7034ms)
+✔ provider failure (160.5803ms)
+✔ I: abort at before (118.2219ms)
+✔ I: abort at reserved (132.4345ms)
+✔ I: abort at stream (129.272ms)
+✔ I: abort at settled (103.4603ms)
+✔ I: abort at tool_execution_start (121.2084ms)
+✔ I: abort at tool_execution_end (257.3075ms)
+✔ I: the deadline aborts a streaming request and the provider has settled when control returns (271.5639ms)
+✔ J: external instructions stay in bounded user evidence and cannot grant another project (408.0182ms)
+✔ I: unavailable during the Agent's GitHub tool does not produce fictitious releases (142.6353ms)
+✔ I: cancel during the Agent's GitHub tool does not produce fictitious releases (170.1651ms)
+✔ the offline command pins the five public releases, runs rules-2 and leaves labels pending (534.7056ms)
+✔ one request sees only public source data. B keeps unsupported claims and C rejects them (285.5445ms)
+✔ stream usage comes from a provider chunk, never from an estimate (409.7091ms)
+✔ a failed request consumes the only reservation without persisting the provider error (378.8805ms)
+✔ a crash inside the provider leaves an unknown, non-repeatable reservation (10773.6134ms)
+✔ malformed, truncated and tool responses never lead to a follow-up request (1671.4742ms)
+✔ cancellation before reservation does not resolve the model or spend an attempt (570.5482ms)
+✔ timeout and caller cancellation abort the active provider and persist a terminal failure (1331.0101ms)
+✔ A. Analyze the requested upgrade with a host-confirmed project only (7.3663ms)
+✔ B. A release can be specified by a registered URL or by the package and target version (1.3ms)
+✔ C. Ask for only the target version, then accept that field without another full request (0.6777ms)
+✔ D. The next release cannot be guessed from a previous target or release URL (0.3714ms)
+✔ E. A vague request requires clarification, even with a complete prior exchange (0.3712ms)
+✔ F. Reject batch analysis, automatic writes and subscriptions before use of the confirmed target (0.2353ms)
+✔ a requested project cannot change a grant or provide one (0.3296ms)
+✔ accept scoped packages and explicit ranges without deriving an installed version from the user's text (0.2993ms)
+✔ an invalid or ambiguous target never falls back to a valid old version (5.2722ms)
+✔ reject non-canonical and unknown release links without reflecting sensitive URL contents (0.7756ms)
+✔ a URL, a package and a version in one request must agree (0.3185ms)
+✔ one strict JSON object is required, with a byte limit and no extraction from surrounding prose (4.081ms)
+✔ reject missing and extra fields, coercion, invalid types and claims about final impact (2.6278ms)
+✔ a reviewed release without a change is legal but cannot prove safety (14.4564ms)
+✔ a package-wide query is filtered by the verified path for project-b (332.6935ms)
+✔ a package-wide query is filtered by the verified path for project-a (2067.8942ms)
+✔ a package-wide query is filtered by the verified path for barrel (164.9604ms)
+✔ a guessed import is not a substitute for an executed query (341.6589ms)
+✔ a claimed location must agree with every field of a related static import (151.4444ms)
+✔ the source, tag, version and registered link must agree (0.8365ms)
+✔ release ID and reference form one scoped citation (2.2289ms)
+✔ missing, invented and duplicate release reviews are visible (1.1433ms)
+✔ check every recognized clause in a release even when the model reviewed its ID (0.3391ms)
+✔ reject unsupported source text, action, symbol, alias or path even when schema-valid (0.6562ms)
+✔ a downstream import cannot invent a path for “Removed `parse`.” (165.3675ms)
+✔ a downstream import cannot invent a path for “The `parse` function has been removed.” (163.0208ms)
+✔ a downstream import cannot invent a path for “The legacy parser entry point no longer exposes the `parse` function.” (136.4075ms)
+✔ a downstream import cannot invent a path for “The legacy parser entry point no longer exposes
+the `parse` function.” (115.8419ms)
+✔ a narrow symbol-only lookup cannot exclude other candidates (113.4326ms)
+✔ a faithful substring inside code, a hypothetical or a disputed claim cannot establish a removal (1.7684ms)
+✔ an explicit deprecation and planned future removal do not establish a current removal (0.6654ms)
+✔ a behavior change without a named export retains section and original line (0.5222ms)
+✔ a rename identifies its original export, not the replacement (0.4884ms)
+✔ a generic breaking heading identifies neither the affected export nor its path (0.4642ms)
+ℹ tests 85
+ℹ suites 0
+ℹ pass 85
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 112532.4417
+
+=== b-test-governance | exit 0 ===
+$ npm run test:governance --workspace apps/personal-agent
+> personal-agent@0.0.1 test:governance
+> npm run check:baseline && node --conditions=source --test test/tool-policy.test.ts test/governance-permissions.test.ts test/governance-budget.test.ts test/governance-trace.test.ts test/governance-recovery.test.ts
+
+
+> personal-agent@0.0.1 check:baseline
+> node --conditions=source scripts/check-durable-baseline.ts
+
+{
+  node: 'v24.23.0',
+  commit: 'c3ea9aba53823939cc6a2b389b1694b992969cd2',
+  durable: '1.8.0',
+  entry: 'packages/durable/src/index.ts',
+  tree: 'b20f3f2b9571f2aeadb931a5757940ab31f26b45'
+}
+✔ B/G: ten concurrent Durable commits win exactly one slot, replay and conflicts cannot rewrite usage (340.0982ms)
+✔ a failed pre-send commit stops the stream before even the Faux factory (77.4722ms)
+✔ C: preflight denies three of five and the real Agent pairs each result with its requested ID (108.2689ms)
+✔ task deadline includes time offline and a duplicate submission cannot extend it (419.9436ms)
+✔ task deadline reaches the in-flight provider and retains its unknown attempt (917.6081ms)
+✔ deadline crossed during reservation prevents delivery before the timer can run (98.9537ms)
+✔ unknown usage remains absent and detail counters are not added twice (0.4865ms)
+✔ A/B/C/E deny unauthorized calls and lookups without preventing subsequent legal analysis (1944.7902ms)
+✔ D: revoked on takeover, the worker cannot read snapshots or send prior evidence (7611.8886ms)
+✔ E: a pre-send crash consumes one attempt even with zero receipts in that worker (6336.8197ms)
+✔ F: request three interrupted, request four reuses all three tool results (9644.341ms)
+✔ F2: a complete response lost before settlement cannot publish a report by itself (9043.3896ms)
+✔ H: four consecutive terminations leave no credit for a fifth request (29015.6951ms)
+✔ query and export a redacted trace after reopen • normal (582.1317ms)
+✔ query and export a redacted trace after reopen • uncertain (376.9831ms)
+✔ query and export a redacted trace after reopen • denied (406.7305ms)
+✔ query and export a redacted trace after reopen • provider (408.1571ms)
+✔ query and export a redacted trace after reopen • tool_timeout (618.438ms)
+✔ query and export a redacted trace after reopen • exhausted (392.6227ms)
+✔ query and export a redacted trace after reopen • cancel (313.4075ms)
+✔ query and export a redacted trace after reopen • bad_evidence (358.6057ms)
+✔ query and export a redacted trace after reopen • invalid (410.7321ms)
+✔ query and export a redacted trace after reopen • model_timeout (368.9425ms)
+✔ query and export a redacted trace after reopen • batch (283.4819ms)
+✔ query and export a redacted trace after reopen • no_store (263.3522ms)
+✔ query and export a redacted trace after reopen • setup_error (273.4717ms)
+✔ query and export a redacted trace after reopen • tool_cancel (262.6654ms)
+✔ unexpected span attributes, errors and event names cannot escape through the trace reader (332.3169ms)
+✔ task creation, narrower tool grant after reopen, and cross-owner trace lookup (436.5552ms)
+✔ a graceful close cancels the transport but leaves work resumable, distinct from user abort (359.9117ms)
+✔ Pi's actual OpenAI-compatible stream records only raw usage from a local SSE reply, even with broken listeners (308.5528ms)
+✔ Pi registers only permitted tools, rejects hidden or unknown calls and rechecks stale handles before I/O (153.3173ms)
+✔ current grants guard every cached result and the model cannot introduce host parameters through comments (133.4101ms)
+✔ reject a foreign owner, repository or source citation even when the top-level query matches (109.5839ms)
+✔ a reused import index still observes revocation before returning its matches (76.5655ms)
+✔ a well-hashed snapshot cannot reintroduce excluded directories or untrusted trace reasons (325.5921ms)
+✔ an unavailable trace listener cannot reverse a successful read or disclose its exception (98.3066ms)
+✔ a supplied repository cannot replace the registered live origin or bypass the current grant (91.6552ms)
+✔ an incomplete release or scan stays visible as partial evidence without replay or cached success (152.8193ms)
+✔ a second page stopped by scope_denied commits no partial release and accounts for the HTTP calls (91.1421ms)
+✔ a second page stopped by timeout commits no partial release and accounts for the HTTP calls (242.0214ms)
+✔ a local tool timeout stops at a file boundary and never publishes the partial import index (94.3763ms)
+ℹ tests 42
+ℹ suites 0
+ℹ pass 42
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 66067.9561
+
+=== b-test-quality | exit 0 ===
+$ npm run test:quality --workspace apps/personal-agent
+> personal-agent@0.0.1 test:quality
+> node --conditions=source --test test/quality-permissions.test.ts test/quality-revocation.test.ts test/quality-score.test.ts test/quality-verification.test.ts test/quality-coverage.test.ts test/quality-formal.test.ts
+
+✔ a prompt must name the complete checklist without offering a one-ref empty answer to copy (381.8282ms)
+✔ bounded formal context fits the actual five notes, overflow stays explicit (1.1505ms)
+✔ Faux comparison: one consumes one request and retains the actual declaration (218.2149ms)
+✔ Faux comparison: duplicate consumes one request and retains the actual declaration (241.4992ms)
+✔ Faux comparison: unknown consumes one request and retains the actual declaration (227.7112ms)
+✔ Faux comparison: omission consumes one request and retains the actual declaration (220.1914ms)
+✔ Faux comparison: truncated consumes one request and retains the actual declaration (211.8077ms)
+✔ Faux comparison: valid consumes one request and retains the actual declaration (225.0349ms)
+✔ a scripted complete response covers every recognized clause without importing review or rule output (220.2264ms)
+✔ all-reviewed empty text is distinct from omissions and never proves safety (0.7989ms)
+✔ prepared task includes every public body when the five notes together fit 8192 characters (590.5907ms)
+✔ the frozen older prompt keeps its clipping and cannot report coverage for the clipped text (421.6197ms)
+✔ formal task: only r1 cannot turn an empty model response into a negative finding (410.3706ms)
+✔ formal task: duplicate cannot turn an empty model response into a negative finding (426.8887ms)
+✔ formal task: unknown cannot turn an empty model response into a negative finding (364.9193ms)
+✔ formal task: all reviewed but empty cannot turn an empty model response into a negative finding (317.6119ms)
+✔ formal task discards even a parseable body after output truncation (290.6679ms)
+✔ formal task accepts a reviewed empty result for the target-only excerpt without concluding safety (297.7864ms)
+✔ formal task accepts a complete cited behavior without inventing a path or a confirmed impact (306.3293ms)
+✔ rules: expanding B after enqueue only enables queries on new requests (608.9997ms)
+✔ rules: a legacy task missing its execution snapshot stops before reading evidence (321.9431ms)
+✔ agent: expanding B after enqueue only enables queries on new requests (562.3081ms)
+✔ agent: a legacy task missing its execution snapshot stops before reading evidence (322.9492ms)
+✔ revoking project blocks reuse of committed load_releases on rules takeover (4095.1745ms)
+✔ revoking find_symbol_usage blocks reuse of committed find_usage on rules takeover (3294.5738ms)
+✔ rules cannot commit find_usage if query permission ends after computing the result (257.5274ms)
+✔ rules cannot commit finalize if query permission ends after computing the result (246.7472ms)
+✔ revocation in the authorized observer must precede every extract_changes snapshot read (225.7224ms)
+✔ revocation in the authorized observer must precede every agent_analysis snapshot read (240.0273ms)
+✔ revocation in the authorized observer must precede every finalize snapshot read (235.3664ms)
+✔ score both historical requests against the independent upstream review (45.3354ms)
+✔ reject drift in either request, the review or release identities before scoring (111.702ms)
+✔ one complete quote matches once, ambiguous, unlocated and pending items stay separate (16.666ms)
+✔ ten complete proposals isolate verification from upstream recall (37.5689ms)
+ℹ {"accepted":10,"issues":["omitted_change","missing_usage_query","missing_usage_query"]}
+✔ the two rules versions isolate behavior evidence and preserve the original positions (12.2491ms)
+✔ other names, phrasings and matching imports cannot prove an upstream path (123.6706ms)
+✔ option, instance, documentation, denial, vague or incomplete text cannot establish behavior (4.7066ms)
+ℹ tests 37
+ℹ suites 0
+ℹ pass 37
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 13177.8645
+
+=== b-test-subscriptions | exit 0 ===
+$ npm run test:subscriptions --workspace apps/personal-agent
+> personal-agent@0.0.1 test:subscriptions
+> node --conditions=source --test test/subscriptions*.test.ts
+
+✔ the user story produces a narrow rule while follow-ups keep only confirmed context (5.0111ms)
+✔ incomplete and ambiguous delegation requests do not silently inherit another scope (0.941ms)
+✔ proposals survive reopen separately, rejection blocks confirmation, concurrent confirmation is idempotent (503.2277ms)
+✔ an old proposal cannot overwrite a new preference or a scheduling advance (191.3678ms)
+✔ isolate two owners and two projects including proposal IDs and read permissions (301.2249ms)
+✔ owner cancellation survives revocation and reopen without exposing old evidence or blocking a fresh grant (350.4178ms)
+✔ owner cancellation checks operation kind, rejection and revision even for a hidden paused subscription (200.1201ms)
+✔ validate source, repository, dependency, scope and structured fields before a subscription can be enabled (277.8615ms)
+✔ only valid transitions apply, skip excludes just the pause, resubscription starts a new identity (207.1834ms)
+✔ temporary detail, feedback and injected Release instructions leave the active rule unchanged (476.3151ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5210.9797
+
+=== b-test-scheduler | exit 0 ===
+$ npm run test:scheduler --workspace apps/personal-agent
+> personal-agent@0.0.1 test:scheduler
+> node --conditions=source --test test/scheduler*.test.ts
+
+✔ throwing admission listeners preserve the whole batch and its order around publication (326.8832ms)
+✔ revoking the subscription grant after the last draft rolls back both admissions (235.0643ms)
+✔ revoking the 2.1.0 grant after the last draft rolls back both admissions (318.0732ms)
+✔ one publication admits a complete unordered batch, including ties, without replaying history (347.1738ms)
+✔ edited release time cannot move the cursor on duplicate replay (378.9831ms)
+✔ edited release time cannot move the cursor on a mixed scan (405.3686ms)
+✔ publication precision at first confirmation survives reopen and preserves the upstream cursor (280.4403ms)
+✔ publication precision at both pause boundaries honors skip after reopen (398.5174ms)
+✔ publication precision at both pause boundaries honors catchUp after reopen (332.9377ms)
+✔ publication precision excludes an entire second covered by confirmation and adjacent skips (227.9269ms)
+✔ a documentation-only successor retains earlier evidence but cannot notify for the earlier removal (336.8284ms)
+✔ independent scans reading the same due revision cannot both advance or create tasks (233.8089ms)
+✔ ten observations spanning restart, changed policy and terminal replay retain the original budget and result (413.2809ms)
+✔ pause during page retrieval invalidates the whole pending batch (199.717ms)
+✔ cancel during page retrieval invalidates the whole pending batch (204.0139ms)
+✔ update during page retrieval invalidates the whole pending batch (257.1679ms)
+✔ revoke during page retrieval invalidates the whole pending batch (171.2087ms)
+✔ revocation after staging two tasks rolls back every task, request and event before retry (211.9107ms)
+✔ a failed second page never moves the previous cursor; retries back off and a full response clears the error (256.5395ms)
+✔ batch preflight rejects the 101st target across retries and reopens without publishing snapshots (406.8203ms)
+✔ batch preflight checks the last target's grant before publishing the first (153.4918ms)
+✔ batch preflight counts unknown tags, accepts exactly 100 refs and skips already mapped targets (1504.6362ms)
+✔ page_limit does not enqueue or advance (174.5732ms)
+✔ release_limit does not enqueue or advance (182.7544ms)
+✔ timeout does not enqueue or advance (188.771ms)
+✔ rate_limited does not enqueue or advance (159.1982ms)
+✔ network_error does not enqueue or advance (178.0797ms)
+✔ snapshot_invalid does not enqueue or advance (187.7715ms)
+✔ invalid_response does not enqueue or advance (156.5302ms)
+✔ a missing project snapshot cannot be replaced by a new checkout or advance progress (172.2155ms)
+✔ one slow subscription cannot block another; stopping cancels the stalled page and drains checks (208.4939ms)
+✔ a scheduled GitHub grant replays pinned pages on takeover, never the live transport or a synthetic grant (301.0037ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 11567.6784
+
+=== b-test-inbox | exit 0 ===
+$ npm run test:inbox --workspace apps/personal-agent
+> personal-agent@0.0.1 test:inbox
+> node --conditions=source --test test/inbox*.test.ts
+
+✔ notify: decision, report, inbox and successful terminal state share a storage sequence (384.3832ms)
+✔ review: decision, report, inbox and successful terminal state share a storage sequence (270.5488ms)
+✔ a missing subscription binding on restart cannot silently produce a manual report (266.7923ms)
+✔ a mismatched subscription binding on restart cannot silently produce a manual report (272.4493ms)
+✔ revoking permission at report_drafted rolls back every final draft (316.726ms)
+✔ revoking permission at inbox_drafted rolls back every final draft (318.4565ms)
+✔ owner, snapshot, repository and tool grants apply to list, detail, reports, unread count and updates (268.7569ms)
+✔ notify only for an eligible change in the triggering release even when the report first cites an older removal (344.5362ms)
+✔ manual analysis never notifies and a rule mismatch remains in subscription history (346.4777ms)
+✔ exhaust: failed analyses have no report or delivery (262.106ms)
+✔ truncate: failed analyses have no report or delivery (233.9401ms)
+✔ a simulated GitHub release with an exact path stays pending even on a complete project (239.9736ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6465.7578
+
+=== b-test-proactive | exit 0 ===
+$ npm run test:proactive --workspace apps/personal-agent
+> personal-agent@0.0.1 test:proactive
+> node --conditions=source --test test/proactive.test.ts
+
+✔ persistence (370.1323ms)
+✔ detached (282.2312ms)
+✔ personalization (355.6484ms)
+✔ duplicates (327.2262ms)
+✔ versions (385.8568ms)
+✔ projects (343.5406ms)
+✔ reopen (575.2484ms)
+✔ explicit catch-up and skip (422.5694ms)
+✔ weak evidence and model stops (1407.842ms)
+✔ revocation across admission, recovery, publication and reads (1730.798ms)
+✔ replacing authorize at reserved prevents further I/O and publication (220.6387ms)
+✔ replacing authorize at authorized prevents further I/O and publication (248.7452ms)
+✔ replacing allowRepository at authorized prevents further I/O and publication (258.7116ms)
+✔ replacing allowRepository at inbox_drafted prevents further I/O and publication (257.8344ms)
+✔ a replaced repository grant stops pagination before page two (170.3839ms)
+✔ a trace rechecks replaced project authorization after reading observations (240.3095ms)
+✔ a revoked usage grant hides both the inbox entry and the task trace (220.4514ms)
+✔ Durable faulted trace exposes only safe terminal codes (484.8045ms)
+✔ Durable orphaned trace exposes only safe terminal codes (230.4631ms)
+✔ an event identity belongs to the scheduler and is not a demo CLI request (5612.3985ms)
+✔ analysis cannot resume a subscription under demo permissions (3130.3836ms)
+✔ agent cannot resume a subscription under demo permissions (3206.8191ms)
+✔ service cannot resume a subscription under demo permissions (494.851ms)
+✔ manual resume prints only the requested demo trace (3154.3956ms)
+✔ pause leaves admitted work intact and stops new admissions (212.0217ms)
+✔ cancel leaves admitted work intact and stops new admissions (224.1713ms)
+✔ skip preserves an unchecked release from before the pause (207.1822ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 27706.2081
+
+=== b-test-web | exit 0 ===
+$ npm run test:web --workspace apps/personal-agent
+> personal-agent@0.0.1 test:web
+> node --conditions=source --test test/web*.test.ts
+
+✔ B · clarification, unsupported scope and temporary turns never start a model request (967.0975ms)
+✔ negative preference refers only to the selected confirmed notification and previews the remaining types (677.7772ms)
+✔ H · ten concurrent submissions, confirmations, reads and corrections preserve one logical effect each (6025.8816ms)
+ℹ {"analysis":[10,1],"confirmation":[10,1],"markRead":[10,1],"feedback":[10,1]}
+✔ a feedback retry survives restart but cannot target a different report on the same port (760.9014ms)
+✔ a copied workbench cannot accept the original directory's mark-read command (446.3148ms)
+✔ subscription commands, rejection, both resume choices and cancellation are confirmed separately (314.853ms)
+✔ loopback enforces Host, Origin, fetch metadata, content type, byte limits, closed schemas and redacted errors (253.2073ms)
+✔ a stopped workbench rejects manual creation and reopens the same task and report (10246.882ms)
+✔ manual creation still accepts the same project and reuses the request in a manual directory (4394.6542ms)
+✔ foreign subscription work stays pending, even if its owner has the same name (545.7636ms)
+✔ one registered directory reopens without sharing a second writer or refreshing its inputs (446.3144ms)
+✔ the manual host cannot wake a pending workbench analysis even before the first subscription (768.4835ms)
+✔ resume (skip) preserves the failed check until the next successful scan (330.325ms)
+✔ resume (catchUp) preserves the failed check until the next successful scan (365.2605ms)
+✔ I: foreign IDs, revoked evidence, forged fields and cross-origin writes are denied, owner cancellation remains available (1860.2157ms)
+ℹ {"requests":81,"blocked":81,"counts":{"crossOwner":35,"revoked":35,"forged":9,"crossOrigin":2}}
+✔ immediate Faux report and telemetry distinguish the exact import in project-a (621.4218ms)
+✔ immediate Faux report and telemetry distinguish the exact import in project-b (360.1307ms)
+✔ all four views recheck the current owner, repository, project, and tool grants (485.9583ms)
+✔ a rule report keeps its frozen decision after a rule change and its references after loss of snapshots (352.9856ms)
+✔ uncertain is a completed analysis, a failed task has no report (327.5741ms)
+✔ unavailable telemetry leaves the committed report intact without a synthetic zero tool count (276.0172ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 18394.191
+
+=== b-test-feedback | exit 0 ===
+$ npm run test:feedback --workspace apps/personal-agent
+> personal-agent@0.0.1 test:feedback
+> node --conditions=source --test test/feedback.test.ts
+
+✔ ten retries and a reopen preserve one correction and the original task, budget, preference and notification (612.9339ms)
+✔ manual reports accept independent claims even with identical text, but a retry cannot change its payload (364.6819ms)
+✔ unknown, pending and failed tasks have no feedback target, and clients cannot forge provenance (321.9628ms)
+✔ owner, project, repository and current tool grants apply to reads, exports and idempotent submissions (334.8575ms)
+✔ a grant revoked between report lookup and feedback commit leaves no recorded correction (240.754ms)
+✔ an uncertain finding can have fully available evidence without becoming a confirmed finding (295.2365ms)
+✔ a missing or corrupt project keeps the recorded claim and explicitly prevents full replay (292.2127ms)
+✔ a missing or corrupt release keeps the recorded claim and explicitly prevents full replay (318.9494ms)
+✔ a missing or corrupt evidence keeps the recorded claim and explicitly prevents full replay (297.3953ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6487.7719
+
+=== b-test-workbench | exit 0 ===
+$ npm run test:workbench --workspace apps/personal-agent
+> personal-agent@0.0.1 test:workbench
+> npm run build:web && node --conditions=source --test test/workbench.test.ts
+
+
+> personal-agent@0.0.1 build:web
+> npm run check:web && esbuild web/src/app.ts --bundle --format=esm --target=es2022 --outfile=dist/app.js
+
+
+> personal-agent@0.0.1 check:web
+> node ../../node_modules/typescript/bin/tsc -p web --noEmit
+
+
+  dist\app.js  53.8kb
+
+Done in 413ms
+✔ Chrome · A–G, J, K · refresh, offline delivery, evidence, conflicts, corrections, restart (58280.2139ms)
+ℹ {"at":"2026-12-15T09:31:19.211Z","node":"v24.23.0","platform":"win32","browser":"Chrome/159.0.8154.59","viewports":[[1440,960],[1280,800],[390,844]],"provider":"Faux","responseDelayMs":650,"schedulerPollMs":100,"screenshots":[],"observedBrowserErrors":["Failed to load resource: the server responded with a status of 409 (Conflict)"],"cases":["A","B","C","D","E","F","G","J","K"],"taskId":10,"committedAt":1797327026549,"observedAt":1797327026884,"visibilityDelayMs":335,"refresh":{"taskId":13,"beforeAttempts":2,"afterAttempts":2,"remaining":2},"offlineCount":1,"frozen":3,"feedback":{"taskId":19,"replay":"complete"},"restored":{"tasks":6,"reports":5,"subscriptions":1,"inbox":1,"pending":1,"feedback":1},"evidence":[{"id":"report-27","impact":"uncertain","releases":1,"locations":1,"decision":"review","rule":1},{"id":"report-24","impact":"affected","releases":2,"locations":1,"decision":"skip","rule":1},{"id":"report-19","impact":"affected","releases":1,"locations":1,"decision":"notify","rule":1},{"id":"report-13","impact":"not_found","releases":1,"locations":1},{"id":"report-10","impact":"affected","releases":1,"locations":1}]}
+✔ Chrome · a lost response followed by reload replays only after explicit consent (2450.3546ms)
+ℹ {"taskId":10,"submissions":2,"tasks":1,"attempts":2,"remaining":2}
+✔ Chrome · feedback stays bound to its original workbench across port reuse (2941.5093ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 74275.2985
+
+=== b-final-verify | exit 0 ===
+$ npm run verify:delivery --workspace apps/personal-agent
+> personal-agent@0.0.1 verify:delivery
+> npm run check:baseline && npm run build:web && node --conditions=source --test test/delivery.test.ts
+
+
+> personal-agent@0.0.1 check:baseline
+> node --conditions=source scripts/check-durable-baseline.ts
+
+{
+  node: 'v24.23.0',
+  commit: 'c3ea9aba53823939cc6a2b389b1694b992969cd2',
+  durable: '1.8.0',
+  entry: 'packages/durable/src/index.ts',
+  tree: 'b20f3f2b9571f2aeadb931a5757940ab31f26b45'
+}
+
+> personal-agent@0.0.1 build:web
+> npm run check:web && esbuild web/src/app.ts --bundle --format=esm --target=es2022 --outfile=dist/app.js
+
+
+> personal-agent@0.0.1 check:web
+> node ../../node_modules/typescript/bin/tsc -p web --noEmit
+
+
+  dist\app.js  53.8kb
+
+Done in 64ms
+.artifacts\delivery-1o2VZx
+通过 A–F。原库全部记录一致，第二个目录为空。 .artifacts\delivery-1o2VZx
+✔ delivery · terminal releases without a browser, read-back after stop and fresh directory (30182.7276ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 32139.2743
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+
+=== b-report | exit 0 ===
+$ npm run report:reliability --workspace apps/personal-agent
+> personal-agent@0.0.1 report:reliability
+> node --conditions=source scripts/reliability/report.ts
+
+# regression · 3edef9f7-de8a-48cf-81fb-e2b01d7f2d6c
+
+win32 10.0.26300 x64 · Node v24.23.0 · Pi Durable 1.8.0
+
+源码摘要 `b354fef8b7eb9efad94f16765109a7456b03bf37c0e7861d86590715be7f8fff`
+
+| 范围 | 计划 | 已启动 | 计划强杀 | 命中并强杀 | 通过 | 人工补偿 |
+|---|---:|---:|---:|---:|---:|---:|
+| 合计 | 61 | 61 | 53 | 53 | 61 | 0 |
+| 核心 B 子集 | 15 | 15 | 15 | 15 | 15 | 0 |
+| 正常 | 1 | 1 | 0 | 0 | 1 | 0 |
+| 自动恢复 | 45 | 45 | 45 | 45 | 45 | 0 |
+| 安全停止或拒绝 | 11 | 11 | 7 | 7 | 11 | 0 |
+| 对照 | 4 | 4 | 1 | 1 | 4 | 0 |
+
+failed 0 · not_triggered 0 · timeout 0 · blocked 0 · not_run 0
+
+## 核心五处
+
+| 位置 | 计划 | 命中 | 最长连续通过 | T5−T1 原始毫秒，按计划顺序 |
+|---|---:|---:|---:|---|
+| F01 | 3 | 3 | 3 | 2242.9 / 2060.5 / 2384.5 |
+| F02 | 3 | 3 | 3 | 2166.7 / 2128.2 / 2705.8 |
+| F03 | 3 | 3 | 3 | 4673.1 / 2413.8 / 2610.4 |
+| F04 | 3 | 3 | 3 | 2604.1 / 2525.2 / 2578.0 |
+| F05 | 3 | 3 | 3 | 2785.8 / 2544.9 / 2281.4 |
+
+## 自动恢复耗时
+
+仅列通过案例，未完成者仍计入上表分母。单位为毫秒。P95 取向上取整的秩，少于 20 条不列。
+
+| 指标 | n | 最小 | 中位 | 最大 | P95 |
+|---|---:|---:|---:|---:|---:|
+| takeover | 45 | 1858.0 | 2245.4 | 4393.8 | 2762.6 |
+| storage | 45 | 25.6 | 41.4 | 127.6 | 89.5 |
+| scheduling | 45 | 32.5 | 99.3 | 313.0 | 259.3 |
+| total | 45 | 2031.6 | 2404.9 | 4673.1 | 3094.2 |
+| downtime | 45 | 2059.9 | 2443.9 | 4674.8 | 3096.7 |
+
+## 检查点成对实验
+
+依次列重启后依赖读取、发布区间读取、符号查询、模型收件、重复读取、T5−T1 毫秒。
+
+| 断点 | A 重做已提交读取 | B 原库续跑 | 结果一致 |
+|---|---|---|---|
+| read_dependency | 1 / 1 / 1 / 0 / 1 / 2105.8 | 0 / 1 / 1 / 0 / 0 / 2718.5 | 是 |
+| load_releases | 1 / 1 / 1 / 0 / 2 / 2209.9 | 0 / 0 / 1 / 0 / 0 / 2158.0 | 是 |
+| extract_changes | 1 / 1 / 1 / 0 / 2 / 2105.8 | 0 / 0 / 1 / 0 / 0 / 2143.4 | 是 |
+| find_usage | 1 / 1 / 1 / 0 / 3 / 2101.9 | 0 / 0 / 0 / 0 / 0 / 2031.6 | 是 |
+| prepared | 1 / 1 / 1 / 2 / 2 / 2420.6 | 0 / 0 / 1 / 2 / 0 / 2404.9 | 是 |
+| agent_analysis | 1 / 1 / 1 / 0 / 3 / 2101.5 | 0 / 0 / 0 / 0 / 0 / 2211.9 | 是 |
+
+重复读取从 13 次变为 0 次。减少 100.0%。
+
+```mermaid
+xychart-beta
+    title "重启后重复业务读取次数"
+    x-axis ["A 重读", "B 续跑"]
+    y-axis "次数" 0 --> 13
+    bar [13, 0]
+```
+
+## 预算
+
+| 位置 | 预留 | 分进程收件 | 收件 | 重启后新增 | 结算 | 未知 | 释放 | 剩余 |
+|---|---:|---|---:|---:|---:|---:|---:|---:|
+| reserved | 3 | 0 + 2 | 2 | 2 | 2 | 1 | 0 | 1 |
+| provider_received | 3 | 1 + 2 | 3 | 2 | 2 | 1 | 0 | 1 |
+| response_received | 3 | 2 + 1 | 3 | 1 | 2 | 1 | 0 | 1 |
+| agent_analysis | 2 | 2 + 0 | 2 | 0 | 2 | 0 | 0 | 2 |
+| exhaust | 4 | 1 + 1 + 1 + 1 + 0 | 4 | 3 | 0 | 4 | 0 | 0 |
+
+撤权通过 8 例。新增读取、取页、模型收件、暴露条数依次为 0 / 0 / 0 / 0。
+
+## 业务结果
+
+仅计原库主线。F07 的副本、F14 的隔离对照库单列于原始记录。
+
+| 用例 | 任务 | 报告 | 确认 | 待核实 | 跳过 | 业务工具 | 模型收件 | 调度取页 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| normal | 1 | 1 | 1 | 0 | 0 | 3 | 2 | 1 |
+| F01 | 3 | 3 | 3 | 0 | 0 | 9 | 6 | 6 |
+| F02 | 3 | 3 | 3 | 0 | 0 | 9 | 6 | 6 |
+| F03 | 6 | 6 | 3 | 1 | 2 | 18 | 12 | 12 |
+| F04 | 6 | 6 | 3 | 1 | 2 | 18 | 12 | 12 |
+| F05 | 6 | 6 | 3 | 1 | 2 | 18 | 12 | 12 |
+| F06 | 1 | 1 | 1 | 0 | 0 | 3 | 2 | 12 |
+| F07 | 6 | 6 | 6 | 0 | 0 | 18 | 4 | 12 |
+| F08 | 4 | 4 | 4 | 0 | 0 | 12 | 10 | 8 |
+| F09 | 1 | 0 | 0 | 0 | 0 | 2 | 4 | 2 |
+| F10 | 6 | 1 | 1 | 0 | 0 | 12 | 5 | 7 |
+| F11 | 2 | 2 | 2 | 0 | 0 | 6 | 0 | 2 |
+| F12 | 16 | 16 | 12 | 0 | 4 | 48 | 0 | 13 |
+| F13 | 3 | 1 | 1 | 0 | 0 | 7 | 2 | 6 |
+| F14 | 4 | 4 | 0 | 0 | 0 | 12 | 9 | 1 |
+| F15 | 3 | 3 | 3 | 0 | 0 | 9 | 0 | 6 |
+
+- 重复任务 0
+- 重复报告 0
+- 报告遗漏 0
+- 重复确认提醒 0
+- 提醒遗漏 0
+- 提醒误发 0
+- 部分提交 0
+- 预算超限 0
+
+无故障样例每任务 3 次业务读取和 2 次模型收件。自动恢复组按各任务路径计算，纯规则任务的模型基线为 0，订阅确认没有分析。额外读取 0 次，额外模型请求 3 次。安全停止与对照组不并入差值。
+
+=== b-proactive | exit 0 ===
+$ npm run demo:proactive --workspace apps/personal-agent
+> personal-agent@0.0.1 demo:proactive
+> node --conditions=source scripts/proactive.ts
+
+{
+  node: 'v24.23.0',
+  commit: 'c3ea9aba53823939cc6a2b389b1694b992969cd2',
+  durable: '1.8.0',
+  entry: 'packages/durable/src/index.ts',
+  tree: 'b20f3f2b9571f2aeadb931a5757940ab31f26b45'
+}
+project-b 的依赖 example-sdk 2.0.0 存在高影响变更。
+example-sdk/legacy 不再导出 parse。
+请核对 src/index.ts:1 的导入。
+import { parse as parseLegacy } from "example-sdk/legacy"
+命中已确认的规则 V1，最低影响等级为高，变更类型为API 移除。
+Removed `parse` from `example-sdk/legacy`.
+https://example.invalid/synthetic/example-sdk/releases/tag/v2.0.0
+{
+  "persistence": {
+    "matched": 3,
+    "total": 3
+  },
+  "isolation": {
+    "matched": 3,
+    "total": 3
+  },
+  "frozenRules": {
+    "matched": 2,
+    "total": 2
+  },
+  "withoutClient": 1,
+  "redelivery": {
+    "inputs": 10,
+    "unique": 1,
+    "tasks": 1,
+    "reports": 1,
+    "notifications": 1,
+    "tools": 3,
+    "fauxRequests": 2,
+    "remaining": 2
+  },
+  "events": 18,
+  "failed": 2,
+  "reports": 16,
+  "expectedNotifications": 8,
+  "notifications": 8,
+  "duplicates": 0,
+  "missing": 0,
+  "unexpected": 0,
+  "review": {
+    "matched": 5,
+    "total": 5
+  },
+  "recovery": {
+    "offline": 2,
+    "admitted": 2
+  },
+  "revocation": {
+    "points": 6,
+    "unauthorized": 0
+  },
+  "latencyMs": {
+    "samples": 1,
+    "scheduledToAdmission": 53,
+    "admissionToPublished": 85
+  },
+  "byProvider": [
+    {
+      "provider": "rules",
+      "events": 14,
+      "attempts": 0,
+      "notifications": 7
+    },
+    {
+      "provider": "faux",
+      "events": 4,
+      "attempts": 9,
+      "notifications": 1
+    }
+  ]
+}
+
+=== b-recovery | exit 0 ===
+$ npm run demo:recovery --workspace apps/personal-agent
+> personal-agent@0.0.1 demo:recovery
+> npm run check:baseline && node --conditions=source scripts/recovery.ts
+
+
+> personal-agent@0.0.1 check:baseline
+> node --conditions=source scripts/check-durable-baseline.ts
+
+{
+  node: 'v24.23.0',
+  commit: 'c3ea9aba53823939cc6a2b389b1694b992969cd2',
+  durable: '1.8.0',
+  entry: 'packages/durable/src/index.ts',
+  tree: 'b20f3f2b9571f2aeadb931a5757940ab31f26b45'
+}
+{
+  scenario: 'normal',
+  exitCode: 0,
+  taskId: 8,
+  before: {
+    status: 'terminal',
+    outcome: { status: 'completed', result: null }
+  },
+  countsBefore: { reports: 1, notifications: 1 },
+  steps: [],
+  after: {
+    status: 'terminal',
+    outcome: { status: 'completed', result: null }
+  },
+  reports: [
+    {
+      taskId: 8,
+      evidence: 'Removed parse from example-sdk/legacy.',
+      impact: 'high'
+    }
+  ],
+  notifications: [
+    {
+      taskId: 8,
+      message: 'example-sdk@2.0.0: Removed parse from example-sdk/legacy.'
+    }
+  ]
+}
+{
+  scenario: 'before-commit',
+  exitCode: 71,
+  taskId: 8,
+  before: {
+    status: 'pending',
+    checkpoint: {
+      phase: 'publish',
+      analysis: {
+        evidence: 'Removed parse from example-sdk/legacy.',
+        impact: 'high'
+      }
+    }
+  },
+  countsBefore: { reports: 0, notifications: 0 },
+  steps: [ 'publish', 'before-commit', 'after-commit' ],
+  after: {
+    status: 'terminal',
+    outcome: { status: 'completed', result: null }
+  },
+  reports: [
+    {
+      taskId: 8,
+      evidence: 'Removed parse from example-sdk/legacy.',
+      impact: 'high'
+    }
+  ],
+  notifications: [
+    {
+      taskId: 8,
+      message: 'example-sdk@2.0.0: Removed parse from example-sdk/legacy.'
+    }
+  ]
+}
+{
+  scenario: 'after-commit',
+  exitCode: 72,
+  taskId: 8,
+  before: {
+    status: 'terminal',
+    outcome: { status: 'completed', result: null }
+  },
+  countsBefore: { reports: 1, notifications: 1 },
+  steps: [],
+  after: {
+    status: 'terminal',
+    outcome: { status: 'completed', result: null }
+  },
+  reports: [
+    {
+      taskId: 8,
+      evidence: 'Removed parse from example-sdk/legacy.',
+      impact: 'high'
+    }
+  ],
+  notifications: [
+    {
+      taskId: 8,
+      message: 'example-sdk@2.0.0: Removed parse from example-sdk/legacy.'
+    }
+  ]
+}
+
+=== b-dataset | exit 0 ===
+$ npm run check:dataset --workspace apps/personal-agent
+> personal-agent@0.0.1 check:dataset
+> node --conditions=source scripts/check-dataset.ts
+
+{
+  stats: {
+    planned: 10,
+    prepared: 10,
+    missing: 0,
+    real: 1,
+    synthetic: 9,
+    holdoutPlan: 4,
+    cases: { path_verified: 7, symbol_only: 1, insufficient: 2 },
+    changes: { path_verified: 7, symbol_only: 1, insufficient: 3 },
+    excluded: 1
+  },
+  ready: [
+    'D01', 'D02', 'D03',
+    'D04', 'D05', 'D06',
+    'D07', 'D08', 'D09',
+    'D10'
+  ],
+  pending: [],
+  problems: []
+}
+
+=== b-tools | exit 0 ===
+$ npm run tools --workspace apps/personal-agent -- ab
+> personal-agent@0.0.1 tools
+> node --conditions=source scripts/tools.ts ab
+
+[
+  {
+    "report": {
+      "ownerId": "demo",
+      "analysisId": "demo-project-a",
+      "taskId": 8,
+      "reportId": "report-8",
+      "impact": {
+        "kind": "not_found",
+        "impactLevel": "none",
+        "reason": "no_matching_import"
+      },
+      "evidenceRefs": [
+        "8/read_dependency",
+        "8/load_releases",
+        "8/extract_changes",
+        "8/find_usage",
+        "8/assess_impact"
+      ],
+      "skillVersion": "static-imports-2",
+      "projectId": "project-a",
+      "packageName": "example-sdk",
+      "installedVersion": "1.0.0",
+      "targetVersion": "2.0.0",
+      "projectSnapshotRef": "de5b8f1fd1a90048aec9bcdf66b148d7aaa2cca7dc426a2fdc0a776cbceb1006",
+      "releaseSnapshotRefs": [
+        "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+      ],
+      "extractorVersion": "rules-2"
+    },
+    "evidence": [
+      {
+        "kind": "read_dependency",
+        "value": {
+          "kind": "ok",
+          "packageName": "example-sdk",
+          "installedVersion": "1.0.0",
+          "dependencyType": "dependencies",
+          "declaredVersion": "1.0.0",
+          "projectSnapshotRef": "de5b8f1fd1a90048aec9bcdf66b148d7aaa2cca7dc426a2fdc0a776cbceb1006",
+          "sourceType": "synthetic",
+          "evidence": {
+            "manifestPath": "package.json",
+            "lockfilePath": "package-lock.json",
+            "lockfileVersion": 3,
+            "packageEntry": "node_modules/example-sdk",
+            "collectedAt": "2026-12-15T09:32:01.290Z",
+            "coverage": "direct"
+          }
+        }
+      },
+      {
+        "kind": "load_releases",
+        "value": {
+          "kind": "ok",
+          "packageName": "example-sdk",
+          "installedVersion": "1.0.0",
+          "targetVersion": "2.0.0",
+          "repository": "synthetic/example-sdk",
+          "coverage": {
+            "status": "complete",
+            "source": "offline",
+            "requests": 0,
+            "pagesFetched": 0,
+            "records": 1,
+            "gaps": [],
+            "versionHistory": "fixture",
+            "skipped": {
+              "draft": 0,
+              "prerelease": 0,
+              "otherPackage": 0,
+              "invalidTag": 0,
+              "outside": 0
+            }
+          },
+          "releases": [
+            {
+              "version": "2.0.0",
+              "releaseId": 200,
+              "tagName": "v2.0.0",
+              "releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v2.0.0",
+              "snapshotRef": "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc",
+              "repository": "synthetic/example-sdk",
+              "collectedAt": "2026-12-13T07:08:09Z"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "extract_changes",
+        "value": [
+          {
+            "releaseId": 200,
+            "sourceLocation": {
+              "line": 1,
+              "column": 1
+            },
+            "evidenceSnippet": "Removed `parse` from `example-sdk/legacy`.",
+            "changeType": "removal",
+            "exportName": "parse",
+            "importPath": "example-sdk/legacy",
+            "evidenceLevel": "path_verified",
+            "reason": "explicit_import_path"
+          }
+        ]
+      },
+      {
+        "kind": "find_usage",
+        "value": {
+          "complete": true,
+          "imports": [],
+          "queries": [
+            {
+              "kind": "ok",
+              "query": {
+                "packageName": "example-sdk",
+                "exportName": "parse",
+                "importPath": "example-sdk/legacy"
+              },
+              "projectSnapshotRef": "de5b8f1fd1a90048aec9bcdf66b148d7aaa2cca7dc426a2fdc0a776cbceb1006",
+              "matches": [],
+              "collectedAt": "2026-12-15T09:32:01.320Z",
+              "coverage": {
+                "status": "complete",
+                "filesScanned": 1,
+                "filesSkipped": 0,
+                "gaps": []
+              }
+            }
+          ]
+        }
+      },
+      {
+        "kind": "assess_impact",
+        "value": {
+          "kind": "not_found",
+          "impactLevel": "none",
+          "reason": "no_matching_import"
+        }
+      }
+    ],
+    "control": {
+      "matches": [
+        {
+          "kind": "named",
+          "file": "src/index.ts",
+          "line": 1,
+          "column": 10,
+          "packageName": "example-sdk",
+          "importPath": "example-sdk",
+          "exportName": "parse",
+          "localName": "parse",
+          "evidenceRef": "de5b8f1fd1a90048aec9bcdf66b148d7aaa2cca7dc426a2fdc0a776cbceb1006/src/index.ts#L1C10"
+        }
+      ],
+      "coverage": {
+        "status": "complete",
+        "filesScanned": 1,
+        "filesSkipped": 0,
+        "gaps": []
+      },
+      "packageHits": 1,
+      "legacyHits": 0,
+      "parses": 1
+    }
+  },
+  {
+    "report": {
+      "ownerId": "demo",
+      "analysisId": "demo-project-b",
+      "taskId": 11,
+      "reportId": "report-11",
+      "impact": {
+        "kind": "affected",
+        "impactLevel": "high",
+        "reason": "exact_match",
+        "location": {
+          "kind": "named",
+          "file": "src/index.ts",
+          "line": 1,
+          "column": 10,
+          "packageName": "example-sdk",
+          "importPath": "example-sdk/legacy",
+          "exportName": "parse",
+          "localName": "parseLegacy",
+          "evidenceRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6/src/index.ts#L1C10"
+        },
+        "releaseId": 200
+      },
+      "evidenceRefs": [
+        "11/read_dependency",
+        "11/load_releases",
+        "11/extract_changes",
+        "11/find_usage",
+        "11/assess_impact"
+      ],
+      "skillVersion": "static-imports-2",
+      "projectId": "project-b",
+      "packageName": "example-sdk",
+      "installedVersion": "1.0.0",
+      "targetVersion": "2.0.0",
+      "projectSnapshotRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+      "releaseSnapshotRefs": [
+        "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+      ],
+      "extractorVersion": "rules-2"
+    },
+    "evidence": [
+      {
+        "kind": "read_dependency",
+        "value": {
+          "kind": "ok",
+          "packageName": "example-sdk",
+          "installedVersion": "1.0.0",
+          "dependencyType": "dependencies",
+          "declaredVersion": "1.0.0",
+          "projectSnapshotRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+          "sourceType": "synthetic",
+          "evidence": {
+            "manifestPath": "package.json",
+            "lockfilePath": "package-lock.json",
+            "lockfileVersion": 3,
+            "packageEntry": "node_modules/example-sdk",
+            "collectedAt": "2026-12-15T09:32:01.444Z",
+            "coverage": "direct"
+          }
+        }
+      },
+      {
+        "kind": "load_releases",
+        "value": {
+          "kind": "ok",
+          "packageName": "example-sdk",
+          "installedVersion": "1.0.0",
+          "targetVersion": "2.0.0",
+          "repository": "synthetic/example-sdk",
+          "coverage": {
+            "status": "complete",
+            "source": "offline",
+            "requests": 0,
+            "pagesFetched": 0,
+            "records": 1,
+            "gaps": [],
+            "versionHistory": "fixture",
+            "skipped": {
+              "draft": 0,
+              "prerelease": 0,
+              "otherPackage": 0,
+              "invalidTag": 0,
+              "outside": 0
+            }
+          },
+          "releases": [
+            {
+              "version": "2.0.0",
+              "releaseId": 200,
+              "tagName": "v2.0.0",
+              "releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v2.0.0",
+              "snapshotRef": "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc",
+              "repository": "synthetic/example-sdk",
+              "collectedAt": "2026-12-13T07:08:09Z"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "extract_changes",
+        "value": [
+          {
+            "releaseId": 200,
+            "sourceLocation": {
+              "line": 1,
+              "column": 1
+            },
+            "evidenceSnippet": "Removed `parse` from `example-sdk/legacy`.",
+            "changeType": "removal",
+            "exportName": "parse",
+            "importPath": "example-sdk/legacy",
+            "evidenceLevel": "path_verified",
+            "reason": "explicit_import_path"
+          }
+        ]
+      },
+      {
+        "kind": "find_usage",
+        "value": {
+          "complete": true,
+          "imports": [
+            {
+              "kind": "named",
+              "file": "src/index.ts",
+              "line": 1,
+              "column": 10,
+              "packageName": "example-sdk",
+              "importPath": "example-sdk/legacy",
+              "exportName": "parse",
+              "localName": "parseLegacy",
+              "evidenceRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6/src/index.ts#L1C10"
+            }
+          ],
+          "queries": [
+            {
+              "kind": "ok",
+              "query": {
+                "packageName": "example-sdk",
+                "exportName": "parse",
+                "importPath": "example-sdk/legacy"
+              },
+              "projectSnapshotRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+              "matches": [
+                {
+                  "kind": "named",
+                  "file": "src/index.ts",
+                  "line": 1,
+                  "column": 10,
+                  "packageName": "example-sdk",
+                  "importPath": "example-sdk/legacy",
+                  "exportName": "parse",
+                  "localName": "parseLegacy",
+                  "evidenceRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6/src/index.ts#L1C10"
+                }
+              ],
+              "collectedAt": "2026-12-15T09:32:01.461Z",
+              "coverage": {
+                "status": "complete",
+                "filesScanned": 1,
+                "filesSkipped": 0,
+                "gaps": []
+              }
+            }
+          ]
+        }
+      },
+      {
+        "kind": "assess_impact",
+        "value": {
+          "kind": "affected",
+          "impactLevel": "high",
+          "reason": "exact_match",
+          "location": {
+            "kind": "named",
+            "file": "src/index.ts",
+            "line": 1,
+            "column": 10,
+            "packageName": "example-sdk",
+            "importPath": "example-sdk/legacy",
+            "exportName": "parse",
+            "localName": "parseLegacy",
+            "evidenceRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6/src/index.ts#L1C10"
+          },
+          "releaseId": 200
+        }
+      }
+    ],
+    "control": {
+      "matches": [
+        {
+          "kind": "named",
+          "file": "src/index.ts",
+          "line": 1,
+          "column": 10,
+          "packageName": "example-sdk",
+          "importPath": "example-sdk/legacy",
+          "exportName": "parse",
+          "localName": "parseLegacy",
+          "evidenceRef": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6/src/index.ts#L1C10"
+        }
+      ],
+      "coverage": {
+        "status": "complete",
+        "filesScanned": 1,
+        "filesSkipped": 0,
+        "gaps": []
+      },
+      "packageHits": 1,
+      "legacyHits": 1,
+      "parses": 1
+    }
+  }
+]
+
+=== b-core | exit 0 ===
+$ npm run test:reliability:core --workspace apps/personal-agent
+> personal-agent@0.0.1 test:reliability:core
+> node --conditions=source scripts/reliability/runner.ts --group core
+
+{
+  node: 'v24.23.0',
+  commit: 'c3ea9aba53823939cc6a2b389b1694b992969cd2',
+  durable: '1.8.0',
+  entry: 'packages/durable/src/index.ts',
+  tree: 'b20f3f2b9571f2aeadb931a5757940ab31f26b45'
+}
+.artifacts\reliability\99152977-dc55-46ed-bf29-4eb1eb297346
+F01 B admission_drafted passed
+F01 B admission_drafted passed
+F01 B admission_drafted passed
+F02 B admission_committed passed
+F02 B admission_committed passed
+F02 B admission_committed passed
+F03 B report_drafted passed
+F03 B report_drafted passed
+F03 B report_drafted passed
+F04 B inbox_drafted passed
+F04 B inbox_drafted passed
+F04 B inbox_drafted passed
+F05 B finalize_committed passed
+F05 B finalize_committed passed
+F05 B finalize_committed passed
+
+=== b-walk | exit 0 ===
+$ npm run demo:reliability --workspace apps/personal-agent -- --group walkthrough
+> personal-agent@0.0.1 demo:reliability
+> npm run build:web && node --conditions=source scripts/reliability/runner.ts --group walkthrough
+
+
+> personal-agent@0.0.1 build:web
+> npm run check:web && esbuild web/src/app.ts --bundle --format=esm --target=es2022 --outfile=dist/app.js
+
+
+> personal-agent@0.0.1 check:web
+> node ../../node_modules/typescript/bin/tsc -p web --noEmit
+
+
+  dist\app.js  53.8kb
+
+Done in 105ms
+{
+  node: 'v24.23.0',
+  commit: 'c3ea9aba53823939cc6a2b389b1694b992969cd2',
+  durable: '1.8.0',
+  entry: 'packages/durable/src/index.ts',
+  tree: 'b20f3f2b9571f2aeadb931a5757940ab31f26b45'
+}
+.artifacts\reliability\8c1d3d9b-ad6b-4338-bc19-f92c5a508fea
+F03 实测回放 · runId 781f2fb1-d9c3-4262-8f0c-a3ea198e9636
+[1/6] 创建任务 #12，Release #200，冻结规则 V1
+      订阅 71b34c37-815b-4de7-93c5-9ec8bb788a6e，分析 event_71b34c37-815b-4de7-93c5-9ec8bb788a6e_200
+[2/6] 已提交阶段 read_dependency → load_releases → agent_analysis → assess_impact，下一阶段 finalize
+      持久化证据 read_dependency、load_releases、extract_changes、find_usage、assess_impact
+[3/6] 在 finalize 命中 report_drafted，强杀 PID 33680，退出信号 SIGKILL
+[4/6] PID 18008 重开原库，调度 paused，任务 1，正式报告 0，确认提醒 0
+      任务 #12 仍为 pending，检查点 finalize
+[5/6] 任务 #12 恢复执行 finalize，终态 completed
+      额外业务工具调用 0 次，额外 Faux 请求 0 次，调度补查 1 页，重启至可查 2746.6 ms
+[6/6] 工作台核验通过，任务 1，正式报告 1，确认提醒 1，恢复次数 1
+      report-12 · notification-12 · rule_matched
+      模型尝试 2 次，剩余 2 次，未知 0 次
+      反馈已保存 5e65a125-660a-488f-98b8-3a001880449e，截图和记录目录 .artifacts\reliability\8c1d3d9b-ad6b-4338-bc19-f92c5a508fea
+F03 B report_drafted passed
+
+=== b-full | exit 0 ===
+$ npm run demo:reliability --workspace apps/personal-agent
+> personal-agent@0.0.1 demo:reliability
+> npm run build:web && node --conditions=source scripts/reliability/runner.ts
+
+
+> personal-agent@0.0.1 build:web
+> npm run check:web && esbuild web/src/app.ts --bundle --format=esm --target=es2022 --outfile=dist/app.js
+
+
+> personal-agent@0.0.1 check:web
+> node ../../node_modules/typescript/bin/tsc -p web --noEmit
+
+
+  dist\app.js  53.8kb
+
+Done in 90ms
+{
+  node: 'v24.23.0',
+  commit: 'c3ea9aba53823939cc6a2b389b1694b992969cd2',
+  durable: '1.8.0',
+  entry: 'packages/durable/src/index.ts',
+  tree: 'b20f3f2b9571f2aeadb931a5757940ab31f26b45'
+}
+.artifacts\reliability\2b2d6526-8fb5-4afd-9df0-83cae9de6836
+normal B none passed
+F01 B admission_drafted passed
+F01 B admission_drafted passed
+F01 B admission_drafted passed
+F02 B admission_committed passed
+F02 B admission_committed passed
+F02 B admission_committed passed
+F03 B report_drafted passed
+F03 B report_drafted passed
+F03 B report_drafted passed
+F04 B inbox_drafted passed
+F04 B inbox_drafted passed
+F04 B inbox_drafted passed
+F05 B finalize_committed passed
+F05 B finalize_committed passed
+F05 B finalize_committed passed
+F03 A report_drafted passed
+F03 symbol report_drafted passed
+F03 filtered report_drafted passed
+F04 A inbox_drafted passed
+F04 symbol inbox_drafted passed
+F04 filtered inbox_drafted passed
+F05 A finalize_committed passed
+F05 symbol finalize_committed passed
+F05 filtered finalize_committed passed
+F06 B duplicates passed
+F07 B read_dependency passed
+F07 B load_releases passed
+F07 B extract_changes passed
+F07 B find_usage passed
+F07 B prepared passed
+F07 B agent_analysis passed
+F08 B reserved passed
+F08 B provider_received passed
+F08 B response_received passed
+F08 B agent_analysis passed
+F09 B exhaust passed
+F10 B before_scan passed
+F10 B after_fetch passed
+F10 B queued passed
+F10 B evidence passed
+F10 B before_send passed
+F10 B before_finalize passed
+F10 B before_restart passed
+F10 B before_detail passed
+F11 B preferences passed
+F12 B batch passed
+F12 B page_failure passed
+F12 B network_error passed
+F12 B exception passed
+F13 B unreferenced passed
+F13 B snapshot_invalid passed
+F13 B snapshot_missing passed
+F14 B analysis passed
+F14 B confirmation passed
+F14 B feedback passed
+F14 B poll passed
+F14 B isolation passed
+F15 B takeover passed
+F15 B takeover passed
+F15 B takeover passed
+
+=== b-final-core | exit 0 ===
+$ npm run test:reliability:core --workspace apps/personal-agent
+> personal-agent@0.0.1 test:reliability:core
+> node --conditions=source scripts/reliability/runner.ts --group core
+
+{
+  node: 'v24.23.0',
+  commit: 'c3ea9aba53823939cc6a2b389b1694b992969cd2',
+  durable: '1.8.0',
+  entry: 'packages/durable/src/index.ts',
+  tree: 'b20f3f2b9571f2aeadb931a5757940ab31f26b45'
+}
+.artifacts\reliability\69b44051-226a-4ecd-85ef-d4ea0966214a
+F01 B admission_drafted passed
+F01 B admission_drafted passed
+F01 B admission_drafted passed
+F02 B admission_committed passed
+F02 B admission_committed passed
+F02 B admission_committed passed
+F03 B report_drafted passed
+F03 B report_drafted passed
+F03 B report_drafted passed
+F04 B inbox_drafted passed
+F04 B inbox_drafted passed
+F04 B inbox_drafted passed
+F05 B finalize_committed passed
+F05 B finalize_committed passed
+F05 B finalize_committed passed
+
+=== b-final-walk | exit 0 ===
+$ npm run demo:reliability --workspace apps/personal-agent -- --group walkthrough
+> personal-agent@0.0.1 demo:reliability
+> npm run build:web && node --conditions=source scripts/reliability/runner.ts --group walkthrough
+
+
+> personal-agent@0.0.1 build:web
+> npm run check:web && esbuild web/src/app.ts --bundle --format=esm --target=es2022 --outfile=dist/app.js
+
+
+> personal-agent@0.0.1 check:web
+> node ../../node_modules/typescript/bin/tsc -p web --noEmit
+
+
+  dist\app.js  53.8kb
+
+Done in 312ms
+{
+  node: 'v24.23.0',
+  commit: 'c3ea9aba53823939cc6a2b389b1694b992969cd2',
+  durable: '1.8.0',
+  entry: 'packages/durable/src/index.ts',
+  tree: 'b20f3f2b9571f2aeadb931a5757940ab31f26b45'
+}
+.artifacts\reliability\8a889ff2-ed5b-4ccb-b58e-370633faada5
+F03 实测回放 · runId a9f1579a-d72a-43a1-b2a3-329613338d28
+[1/6] 创建任务 #12，Release #200，冻结规则 V1
+      订阅 04f46380-c48e-4386-8af1-0e3f88449073，分析 event_04f46380-c48e-4386-8af1-0e3f88449073_200
+[2/6] 已提交阶段 read_dependency → load_releases → agent_analysis → assess_impact，下一阶段 finalize
+      持久化证据 read_dependency、load_releases、extract_changes、find_usage、assess_impact
+[3/6] 在 finalize 命中 report_drafted，强杀 PID 33680，退出信号 SIGKILL
+[4/6] PID 33368 重开原库，调度 paused，任务 1，正式报告 0，确认提醒 0
+      任务 #12 仍为 pending，检查点 finalize
+[5/6] 任务 #12 恢复执行 finalize，终态 completed
+      额外业务工具调用 0 次，额外 Faux 请求 0 次，调度补查 1 页，重启至可查 2061.5 ms
+[6/6] 工作台核验通过，任务 1，正式报告 1，确认提醒 1，恢复次数 1
+      report-12 · notification-12 · rule_matched
+      模型尝试 2 次，剩余 2 次，未知 0 次
+      反馈已保存 0864b1ed-03ea-4fca-9963-4414eec28958，截图和记录目录 .artifacts\reliability\8a889ff2-ed5b-4ccb-b58e-370633faada5
+F03 B report_drafted passed
+
+=== b-final-full | exit 0 ===
+$ npm run demo:reliability --workspace apps/personal-agent
+> personal-agent@0.0.1 demo:reliability
+> npm run build:web && node --conditions=source scripts/reliability/runner.ts
+
+
+> personal-agent@0.0.1 build:web
+> npm run check:web && esbuild web/src/app.ts --bundle --format=esm --target=es2022 --outfile=dist/app.js
+
+
+> personal-agent@0.0.1 check:web
+> node ../../node_modules/typescript/bin/tsc -p web --noEmit
+
+
+  dist\app.js  53.8kb
+
+Done in 59ms
+{
+  node: 'v24.23.0',
+  commit: 'c3ea9aba53823939cc6a2b389b1694b992969cd2',
+  durable: '1.8.0',
+  entry: 'packages/durable/src/index.ts',
+  tree: 'b20f3f2b9571f2aeadb931a5757940ab31f26b45'
+}
+.artifacts\reliability\1ae08202-2714-486a-8246-da6405908933
+normal B none passed
+F01 B admission_drafted passed
+F01 B admission_drafted passed
+F01 B admission_drafted passed
+F02 B admission_committed passed
+F02 B admission_committed passed
+F02 B admission_committed passed
+F03 B report_drafted passed
+F03 B report_drafted passed
+F03 B report_drafted passed
+F04 B inbox_drafted passed
+F04 B inbox_drafted passed
+F04 B inbox_drafted passed
+F05 B finalize_committed passed
+F05 B finalize_committed passed
+F05 B finalize_committed passed
+F03 A report_drafted passed
+F03 symbol report_drafted passed
+F03 filtered report_drafted passed
+F04 A inbox_drafted passed
+F04 symbol inbox_drafted passed
+F04 filtered inbox_drafted passed
+F05 A finalize_committed passed
+F05 symbol finalize_committed passed
+F05 filtered finalize_committed passed
+F06 B duplicates passed
+F07 B read_dependency passed
+F07 B load_releases passed
+F07 B extract_changes passed
+F07 B find_usage passed
+F07 B prepared passed
+F07 B agent_analysis passed
+F08 B reserved passed
+F08 B provider_received passed
+F08 B response_received passed
+F08 B agent_analysis passed
+F09 B exhaust passed
+F10 B before_scan passed
+F10 B after_fetch passed
+F10 B queued passed
+F10 B evidence passed
+F10 B before_send passed
+F10 B before_finalize passed
+F10 B before_restart passed
+F10 B before_detail passed
+F11 B preferences passed
+F12 B batch passed
+F12 B page_failure passed
+F12 B network_error passed
+F12 B exception passed
+F13 B unreferenced passed
+F13 B snapshot_invalid passed
+F13 B snapshot_missing passed
+F14 B analysis passed
+F14 B confirmation passed
+F14 B feedback passed
+F14 B poll passed
+F14 B isolation passed
+F15 B takeover passed
+F15 B takeover passed
+F15 B takeover passed

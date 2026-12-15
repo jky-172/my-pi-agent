@@ -6,28 +6,46 @@ import { offlineHost } from "../../src/web/offline.ts";
 import { browser } from "../../test/workbench-browser.ts";
 import { start } from "../../test/workbench-host.ts";
 import { published } from "../proactive-fixtures.ts";
+import { recoveryTimes } from "./process.ts";
 import { plan, type Run } from "./protocol.ts";
+import type { State } from "./state.ts";
+
+function counts({ tasks, inbox }: State) {
+	const reports = tasks.filter((t) => t.report).length;
+	const notifications = inbox.filter((n) => n.kind === "notify").length;
+	return `任务 ${tasks.length}，正式报告 ${reports}，确认提醒 ${notifications}`;
+}
 
 export async function walkthrough(run: Run, directory: string, output: string) {
 	const [first, recovery] = run.attempts;
-	const original = recovery.sample?.before?.tasks[0];
-	const result = recovery.sample?.after?.tasks[0];
+	const sample = recovery.sample;
+	assert(first.sample?.boundary && sample?.before && sample.after);
+	const { before, after } = sample;
+	const [original] = before.tasks;
+	const [result] = after.tasks;
 	assert(result?.report && original && first.hit);
-	console.log("1. 订阅", original.trigger?.subscriptionId, "发布", original.trigger?.releaseId);
-	console.log("2. 强杀", first.pid, first.sample?.boundary?.point, first.signal);
+	const { boundary, phases } = first.sample;
+	const committed = phases.filter((p) => p.kind === "committed").map((p) => p.phase);
+	const resumed = sample.phases.filter((p) => p.kind === "phase_started").map((p) => p.phase);
+	// Count host reads and only the model-selected calls added since the paused snapshot.
+	const added = (result.calls ?? []).slice(original.calls?.length ?? 0);
+	const tools = sample.tools.length + added.filter((c) => c.source === "executed").length;
+	const elapsed = recoveryTimes(first, recovery).total;
+	console.log(`F03 实测回放 · runId ${run.runId}`);
 	console.log(
-		"3. 重开",
-		recovery.pid,
-		"任务",
-		original.taskId,
-		"检查点",
-		original.checkpoint,
-		"已保存",
-		original.evidence,
+		`[1/6] 创建任务 #${boundary.taskId}，Release #${boundary.releaseId}，冻结规则 V${original.trigger?.ruleVersion}`,
 	);
+	console.log(`      订阅 ${original.trigger?.subscriptionId}，分析 ${boundary.analysisId}`);
+	console.log(`[2/6] 已提交阶段 ${committed.join(" → ")}，下一阶段 ${original.checkpoint}`);
+	console.log(`      持久化证据 ${original.evidence?.join("、")}`);
 	console.log(
-		"4. 恢复执行",
-		recovery.sample?.phases.filter((p) => p.kind === "phase_started").map((p) => p.phase),
+		`[3/6] 在 ${phases.at(-1)?.phase} 命中 ${boundary.point}，强杀 PID ${first.pid}，退出信号 ${first.signal}`,
+	);
+	console.log(`[4/6] PID ${recovery.pid} 重开原库，调度 ${before.scheduling}，${counts(before)}`);
+	console.log(`      任务 #${original.taskId} 仍为 ${original.status}，检查点 ${original.checkpoint}`);
+	console.log(`[5/6] 任务 #${result.taskId} 恢复执行 ${resumed.join(" → ")}，终态 ${result.status}`);
+	console.log(
+		`      额外业务工具调用 ${tools} 次，额外 Faux 请求 ${sample.requests} 次，调度补查 ${sample.pages} 页，重启至可查 ${elapsed.toFixed(1)} ms`,
 	);
 	const host = offlineHost(["demo"]);
 	host.feed.push(published(plan.epoch));
@@ -55,9 +73,9 @@ export async function walkthrough(run: Run, directory: string, output: string) {
 			await page.click("#trace");
 			await page.visible(".timeline li");
 			assert.equal(await page.evaluate("document.querySelectorAll('.timeline li').length"), trace.phases.length);
+			await page.size(1440, await page.evaluate<number>("document.querySelector('dialog').scrollHeight"));
 			await page.screenshot(join(output, "trace.png"));
 			await page.click("dialog .close");
-			console.log("5. 唯一提醒与报告", result.decision, result.report.reportId, "模型预算", trace.budget);
 			await page.click("#feedback");
 			await page.fill("#feedbackType", "correct");
 			await page.fill("#userComment", "已核对 parseLegacy 的导入路径");
@@ -75,7 +93,12 @@ export async function walkthrough(run: Run, directory: string, output: string) {
 				budget: trace.budget,
 				requests: page.requests,
 			};
-			console.log("6. 反馈已保存", saved[0].feedbackId, "截图目录", output);
+			console.log(`[6/6] 工作台核验通过，${counts(after)}，恢复次数 ${trace.recoveries}`);
+			console.log(`      ${result.report.reportId} · ${after.inbox[0].notificationId} · ${result.decision?.reason}`);
+			console.log(
+				`      模型尝试 ${trace.budget.attempts} 次，剩余 ${trace.budget.remaining} 次，未知 ${trace.budget.unknown} 次`,
+			);
+			console.log(`      反馈已保存 ${saved[0].feedbackId}，截图和记录目录 ${output}`);
 		} finally {
 			await page.close();
 		}

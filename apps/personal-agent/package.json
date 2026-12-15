@@ -10,6 +10,7 @@
 		"start:web": "node --conditions=source scripts/workbench.ts",
 		"dev:web": "npm run build:web && npm run start:web",
 		"demo:workbench": "npm run build:web && node --conditions=source scripts/workbench.ts",
+		"verify:delivery": "npm run check:baseline && npm run build:web && node --conditions=source --test test/delivery.test.ts",
 		"test:web": "node --conditions=source --test test/web*.test.ts",
 		"test:feedback": "node --conditions=source --test test/feedback.test.ts",
 		"test:workbench": "npm run build:web && node --conditions=source --test test/workbench.test.ts",
