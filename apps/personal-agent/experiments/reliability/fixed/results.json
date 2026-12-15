@@ -1,0 +1,9 @@
+{
+  "batch": "fixed",
+  "status": "not_applicable",
+  "planned": 0,
+  "runs": [],
+  "reason": "F01–F15 初测未复现需修复的业务缺陷。未调整事务、数据格式或预算策略。守卫测试的 Windows 权限问题单独保留，未算作业务修复。",
+  "environmentRetest": "../failures/guard.md",
+  "regression": "../regression/results.json"
+}

@@ -1,0 +1,190 @@
+{
+  "batch": "initial",
+  "experimentId": "1eb7398e-c649-4c17-8519-6453d89e17dd",
+  "environment": {
+    "node": "v24.23.0",
+    "commit": "a998ecc60454d0a2c4ae496ab422e1e2d7c9b315",
+    "durable": "1.8.0",
+    "entry": "D:\\harness-study\\简历项目\\my-pi-agent\\packages\\durable\\src\\index.ts",
+    "tree": "b20f3f2b9571f2aeadb931a5757940ab31f26b45",
+    "os": "win32",
+    "release": "10.0.26300",
+    "arch": "x64",
+    "workspace": [
+      " M apps/personal-agent/package.json",
+      " M apps/personal-agent/src/scheduler/scheduler.ts",
+      "?? PROJECT_GUIDE.md",
+      "?? PROJECT_GUIDE_SHORT.md",
+      "?? apps/personal-agent/docs/milestone-review-prompt.md",
+      "?? apps/personal-agent/docs/phase-3.4-prompt.md",
+      "?? apps/personal-agent/docs/reliability-checkpoint.md",
+      "?? apps/personal-agent/docs/reliability-governance.md",
+      "?? apps/personal-agent/docs/reliability-web.md",
+      "?? apps/personal-agent/docs/reliability.md",
+      "?? apps/personal-agent/experiments/reliability/plan.json",
+      "?? apps/personal-agent/scripts/reliability/assertions.ts",
+      "?? apps/personal-agent/scripts/reliability/batches.ts",
+      "?? apps/personal-agent/scripts/reliability/checkpoint.ts",
+      "?? apps/personal-agent/scripts/reliability/child.ts",
+      "?? apps/personal-agent/scripts/reliability/client.ts",
+      "?? apps/personal-agent/scripts/reliability/duplicates.ts",
+      "?? apps/personal-agent/scripts/reliability/files.ts",
+      "?? apps/personal-agent/scripts/reliability/governance-revocation.ts",
+      "?? apps/personal-agent/scripts/reliability/governance.ts",
+      "?? apps/personal-agent/scripts/reliability/process.ts",
+      "?? apps/personal-agent/scripts/reliability/protocol.ts",
+      "?? apps/personal-agent/scripts/reliability/runner.ts",
+      "?? apps/personal-agent/scripts/reliability/state.ts",
+      "?? apps/personal-agent/scripts/reliability/walkthrough.ts",
+      "?? apps/personal-agent/scripts/reliability/web-child.ts",
+      "?? apps/personal-agent/scripts/reliability/web-process.ts",
+      "?? apps/personal-agent/scripts/reliability/web.ts",
+      "?? apps/personal-agent/test/scheduler-admission.test.ts"
+    ],
+    "sourceHash": "60a3908c9c9b0381e99461f319168d94f22d1b749f8e42f90cc7898f0dac066d",
+    "inputs": {
+      "fixtures/projects/barrel/package-lock.json": "f97074466eb34904d252fc962a8264d5b2977f60e5703cec169a0d4a24a9fec6",
+      "fixtures/projects/barrel/package.json": "03f9df0863c4ce7f8e7d8b721c80c39e1b04c9993d7acf1e9ff05a1b77aae4de",
+      "fixtures/projects/barrel/snapshot.json": "52fcb568de5178e6473fc295c50c662b8996f58dc25a6a365d9a701f16baca62",
+      "fixtures/projects/barrel/src/index.ts": "b5d8149bfda8a6c07de645b8ce3355467c893859b5f8a95ff3ab330810c7537d",
+      "fixtures/projects/project-a/package-lock.json": "66aca092b9786c77a81c422ca63b501bc1f8cfe4bdfb98ef7835574b5f0da7a0",
+      "fixtures/projects/project-a/package.json": "19f2ecf50d2a92c9a030b19929597e56756e3bba4aa5fe221d05952a54dceb06",
+      "fixtures/projects/project-a/snapshot.json": "52fcb568de5178e6473fc295c50c662b8996f58dc25a6a365d9a701f16baca62",
+      "fixtures/projects/project-a/src/index.ts": "5d4b369c0d08f05cdd09b54dd52da93f7a25cc1a71693ac89272e91350e463ed",
+      "fixtures/projects/project-b/package-lock.json": "883daa3b2ab60d668c69bf897b5ea89344fadde99d3265f90fcb5c5b251303cb",
+      "fixtures/projects/project-b/package.json": "213d519af22d22c76b0dbb67cbee2754550e28bdcfba2ef633505acb68cfb19d",
+      "fixtures/projects/project-b/snapshot.json": "52fcb568de5178e6473fc295c50c662b8996f58dc25a6a365d9a701f16baca62",
+      "fixtures/projects/project-b/src/index.ts": "c1a6d447fd1db40a02cc1bf901e14a475383cd44189972c7714954f17fda67e1",
+      "fixtures/releases/legacy-2.json": "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc",
+      "fixtures/releases/symbol-passive.json": "f08a7611cdb30cd9ff0f65615664f6178be21b4a49d5e07cf21d293b85647cb2",
+      "fixtures/releases/symbol.json": "175745697451e3dcc74653246c59a374f679be72c40ac934795bf7fcd7b54094"
+    }
+  },
+  "startedAt": "2026-12-15T07:55:06.538Z",
+  "plan": {
+    "version": 1,
+    "timeoutMsPerChild": 30000,
+    "epoch": 1767225600000,
+    "core": {
+      "F01": "admission_drafted",
+      "F02": "admission_committed",
+      "F03": "report_drafted",
+      "F04": "inbox_drafted",
+      "F05": "finalize_committed"
+    },
+    "consecutive": 3,
+    "fixtures": {
+      "B": {
+        "project": "project-b",
+        "release": "legacy-2",
+        "id": 200,
+        "impact": "affected",
+        "decision": "notify",
+        "reason": "rule_matched"
+      },
+      "A": {
+        "project": "project-a",
+        "release": "legacy-2",
+        "id": 200,
+        "impact": "not_found",
+        "decision": "skip",
+        "reason": "no_matching_import"
+      },
+      "symbol": {
+        "project": "project-b",
+        "release": "symbol",
+        "id": 110,
+        "impact": "uncertain",
+        "decision": "review",
+        "reason": "missing_import_path"
+      },
+      "filtered": {
+        "project": "project-b",
+        "release": "legacy-2",
+        "id": 200,
+        "impact": "affected",
+        "decision": "skip",
+        "reason": "rule_not_matched"
+      }
+    },
+    "extensions": {
+      "settlement": [
+        "F03",
+        "F04",
+        "F05"
+      ],
+      "F06": [
+        "duplicates"
+      ],
+      "F07": [
+        "read_dependency",
+        "load_releases",
+        "extract_changes",
+        "find_usage",
+        "prepared",
+        "agent_analysis"
+      ],
+      "F08": [
+        "reserved",
+        "provider_received",
+        "response_received",
+        "agent_analysis"
+      ],
+      "F09": [
+        "exhaust"
+      ],
+      "F10": [
+        "before_scan",
+        "after_fetch",
+        "queued",
+        "evidence",
+        "before_send",
+        "before_finalize",
+        "before_restart",
+        "before_detail"
+      ],
+      "F11": [
+        "preferences"
+      ],
+      "F12": [
+        "batch",
+        "page_failure",
+        "network_error",
+        "exception"
+      ],
+      "F13": [
+        "unreferenced",
+        "snapshot_invalid",
+        "snapshot_missing"
+      ],
+      "F14": [
+        "analysis",
+        "confirmation",
+        "feedback",
+        "poll",
+        "isolation"
+      ],
+      "F15": [
+        "takeover",
+        "takeover",
+        "takeover"
+      ]
+    }
+  },
+  "planned": 13,
+  "runs": [
+    "726d912f-9db0-4c98-abe7-97bb5bea5a07",
+    "267d1c48-66a0-48c7-85c1-d1d2a8b2e4a9",
+    "b3045860-b3cf-4639-8e7b-c7c7f4939745",
+    "cdff92d1-bb1f-4d65-a6c2-338c33c2c194",
+    "37aec54e-4a0b-4dbe-bdab-0f2d6bf65d4d",
+    "bccbbb4b-a92c-4f24-b6e1-5fba88ab8cac",
+    "0d5ca1d9-d581-48ee-847f-9936d86f0639",
+    "9773d309-02b5-4aaf-ac60-2c0fd218a627",
+    "0596b1d1-8bf3-47ed-8d39-e3e50440110f",
+    "9cbbf68c-9a25-444a-b990-6b920f5dc182",
+    "c55e8313-34dd-4fbb-8558-4a4d762f9aea",
+    "8bad9135-2c08-4fc1-811f-dc207736d982",
+    "7e3440c6-35b0-49cf-9113-0adeb07a1a76"
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "batch": "initial",
+  "experimentId": "af35ee0d-a837-43c3-bd22-0e5ad1746fbc",
+  "environment": {
+    "node": "v24.23.0",
+    "commit": "a998ecc60454d0a2c4ae496ab422e1e2d7c9b315",
+    "durable": "1.8.0",
+    "entry": "D:\\harness-study\\简历项目\\my-pi-agent\\packages\\durable\\src\\index.ts",
+    "tree": "b20f3f2b9571f2aeadb931a5757940ab31f26b45",
+    "os": "win32",
+    "release": "10.0.26300",
+    "arch": "x64",
+    "workspace": [
+      " M apps/personal-agent/src/scheduler/scheduler.ts",
+      "?? PROJECT_GUIDE.md",
+      "?? PROJECT_GUIDE_SHORT.md",
+      "?? apps/personal-agent/docs/milestone-review-prompt.md",
+      "?? apps/personal-agent/docs/phase-3.4-prompt.md",
+      "?? apps/personal-agent/experiments/reliability/plan.json",
+      "?? apps/personal-agent/scripts/reliability/assertions.ts",
+      "?? apps/personal-agent/scripts/reliability/child.ts",
+      "?? apps/personal-agent/scripts/reliability/client.ts",
+      "?? apps/personal-agent/scripts/reliability/process.ts",
+      "?? apps/personal-agent/scripts/reliability/protocol.ts",
+      "?? apps/personal-agent/scripts/reliability/runner.ts",
+      "?? apps/personal-agent/scripts/reliability/state.ts"
+    ],
+    "sourceHash": "e5d83916aaba7e41bb77856bb6fae675d9278d9818b0b1cd47d44c1d935957c4",
+    "inputs": {
+      "fixtures/projects/barrel/package-lock.json": "f97074466eb34904d252fc962a8264d5b2977f60e5703cec169a0d4a24a9fec6",
+      "fixtures/projects/barrel/package.json": "03f9df0863c4ce7f8e7d8b721c80c39e1b04c9993d7acf1e9ff05a1b77aae4de",
+      "fixtures/projects/barrel/snapshot.json": "52fcb568de5178e6473fc295c50c662b8996f58dc25a6a365d9a701f16baca62",
+      "fixtures/projects/barrel/src/index.ts": "b5d8149bfda8a6c07de645b8ce3355467c893859b5f8a95ff3ab330810c7537d",
+      "fixtures/projects/project-a/package-lock.json": "66aca092b9786c77a81c422ca63b501bc1f8cfe4bdfb98ef7835574b5f0da7a0",
+      "fixtures/projects/project-a/package.json": "19f2ecf50d2a92c9a030b19929597e56756e3bba4aa5fe221d05952a54dceb06",
+      "fixtures/projects/project-a/snapshot.json": "52fcb568de5178e6473fc295c50c662b8996f58dc25a6a365d9a701f16baca62",
+      "fixtures/projects/project-a/src/index.ts": "5d4b369c0d08f05cdd09b54dd52da93f7a25cc1a71693ac89272e91350e463ed",
+      "fixtures/projects/project-b/package-lock.json": "883daa3b2ab60d668c69bf897b5ea89344fadde99d3265f90fcb5c5b251303cb",
+      "fixtures/projects/project-b/package.json": "213d519af22d22c76b0dbb67cbee2754550e28bdcfba2ef633505acb68cfb19d",
+      "fixtures/projects/project-b/snapshot.json": "52fcb568de5178e6473fc295c50c662b8996f58dc25a6a365d9a701f16baca62",
+      "fixtures/projects/project-b/src/index.ts": "c1a6d447fd1db40a02cc1bf901e14a475383cd44189972c7714954f17fda67e1",
+      "fixtures/releases/legacy-2.json": "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc",
+      "fixtures/releases/symbol-passive.json": "f08a7611cdb30cd9ff0f65615664f6178be21b4a49d5e07cf21d293b85647cb2",
+      "fixtures/releases/symbol.json": "175745697451e3dcc74653246c59a374f679be72c40ac934795bf7fcd7b54094"
+    }
+  },
+  "startedAt": "2026-12-15T07:45:40.213Z",
+  "plan": {
+    "version": 1,
+    "timeoutMsPerChild": 30000,
+    "epoch": 1767225600000,
+    "core": {
+      "F01": "admission_drafted",
+      "F02": "admission_committed",
+      "F03": "report_drafted",
+      "F04": "inbox_drafted",
+      "F05": "finalize_committed"
+    },
+    "consecutive": 3,
+    "fixtures": {
+      "B": {
+        "project": "project-b",
+        "release": "legacy-2",
+        "id": 200,
+        "impact": "affected",
+        "decision": "notify",
+        "reason": "rule_matched"
+      },
+      "A": {
+        "project": "project-a",
+        "release": "legacy-2",
+        "id": 200,
+        "impact": "not_found",
+        "decision": "skip",
+        "reason": "no_matching_import"
+      },
+      "symbol": {
+        "project": "project-b",
+        "release": "symbol",
+        "id": 110,
+        "impact": "uncertain",
+        "decision": "review",
+        "reason": "missing_import_path"
+      },
+      "filtered": {
+        "project": "project-b",
+        "release": "legacy-2",
+        "id": 200,
+        "impact": "affected",
+        "decision": "skip",
+        "reason": "rule_not_matched"
+      }
+    },
+    "extensions": {
+      "settlement": [
+        "F03",
+        "F04",
+        "F05"
+      ],
+      "F06": [
+        "duplicates"
+      ],
+      "F07": [
+        "read_dependency",
+        "load_releases",
+        "extract_changes",
+        "find_usage",
+        "prepared",
+        "agent_analysis"
+      ],
+      "F08": [
+        "reserved",
+        "provider_received",
+        "response_received",
+        "agent_analysis"
+      ],
+      "F09": [
+        "exhaust"
+      ],
+      "F10": [
+        "before_scan",
+        "after_fetch",
+        "queued",
+        "evidence",
+        "before_send",
+        "before_finalize",
+        "before_restart",
+        "before_detail"
+      ],
+      "F11": [
+        "preferences"
+      ],
+      "F12": [
+        "batch",
+        "page_failure",
+        "network_error",
+        "exception"
+      ],
+      "F13": [
+        "unreferenced",
+        "snapshot_invalid",
+        "snapshot_missing"
+      ],
+      "F14": [
+        "analysis",
+        "confirmation",
+        "feedback",
+        "poll",
+        "isolation"
+      ],
+      "F15": [
+        "takeover",
+        "takeover",
+        "takeover"
+      ]
+    }
+  },
+  "planned": 15,
+  "runs": [
+    "a5c97390-6139-4698-9688-5e3331700fa3",
+    "7b3ca8b3-a85e-45f4-b6a8-65a7ce79b819",
+    "da06d711-3ee3-43e3-b410-af8805a21c0c",
+    "9a2de8a4-c000-4dae-a6e4-b96975e3abc9",
+    "b3d6dc37-7281-48e1-8bed-83e137cfadd0",
+    "276b5b9c-fb16-4c6d-96e0-0d259745a5ed",
+    "6fd6b718-fa3b-4e90-a6d9-7b2185f14e3c",
+    "f97ecb50-7cd9-4b0d-ab15-cbe7ccdbe152",
+    "40ed6b27-8aea-4c77-9e06-43ecad4a86cd",
+    "e78a842e-4139-4d0d-832d-06dc830d3a4b",
+    "a6604acc-7263-45cb-83d8-6dab380e3301",
+    "04920914-14d7-4c69-aacc-96387713dee7",
+    "197d0b64-e0ed-46d8-81a0-086bc89882a4",
+    "36ac5d13-094a-488c-8195-192992ded291",
+    "83e379b4-8e39-4a1a-89b8-2985a19f5ad6"
+  ]
+}

@@ -1,5 +1,18 @@
 # Personal Agent
 
+## 第 6–7 周 · 崩溃恢复
+
+先按 [Windows PowerShell 说明](#在-windows-powershell-运行)准备工作区。在仓库根目录执行。第一条命令用全新临时库演示项目 B 的发布 200，在报告草稿处强杀后重开原库。无头 Chrome 检查一条提醒、一份报告、恢复轨迹与用户反馈，截图保存在打印的实验目录。
+
+```powershell
+npm run demo:reliability --workspace apps/personal-agent -- --group walkthrough
+npm run test:reliability:core --workspace apps/personal-agent
+npm run demo:reliability --workspace apps/personal-agent
+npm run report:reliability --workspace apps/personal-agent
+```
+
+后三条分别运行核心五处、完整矩阵、复算封存的回归数据。各命令独立执行。只使用本地固定数据和 Faux。详见[完整报告](experiments/reliability/report.md)、[原始记录](experiments/reliability/README.md)、[指定断点与复现方法](docs/fault-injection.md)、[事务边界](docs/reliability.md)及[工程复盘](docs/week-6-7-retrospective.md)。
+
 ## 第 5 周 · Web 工作台与用户反馈
 
 首次运行先按 [Windows PowerShell 说明](#在-windows-powershell-运行)构建工作区。在仓库根目录启动本地演示。

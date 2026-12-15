@@ -38,6 +38,11 @@ export type CheckTrace = {
 	error?: string;
 };
 
+export type Admission = Mapping & {
+	subscriptionId: string;
+	kind: "event_drafted" | "admission_drafted" | "admission_committed";
+};
+
 export type SchedulerOptions = {
 	now?: () => number;
 	pollMs?: number;
@@ -46,6 +51,7 @@ export type SchedulerOptions = {
 	offlineRequest?: typeof fetch;
 	model?: ModelSettings;
 	onCheck?: (trace: CheckTrace) => void;
+	onAdmission?: (event: Admission) => void;
 };
 
 export function scheduler(
@@ -56,6 +62,14 @@ export function scheduler(
 	options: SchedulerOptions = {},
 ) {
 	const { now = Date.now, pollMs = 30000, timeoutMs = 30000, offlineRequest, onCheck } = options;
+	function observe(kind: Admission["kind"], subscriptionId: string, event: Mapping) {
+		try {
+			// Expose only scalar identities, never a transaction draft or the scheduler's mapping.
+			options.onAdmission?.({ kind, subscriptionId, ...event });
+		} catch {
+			console.error("Subscription admission listener failed");
+		}
+	}
 	const model = options.model && { ...options.model };
 	if (model && model.provider !== "faux") throw new AnalysisError("invalid_input", "Proactive models must be offline");
 	if (![pollMs, timeoutMs].every((ms) => Number.isSafeInteger(ms) && ms > 0 && ms <= 2147483647))
@@ -149,6 +163,7 @@ export function scheduler(
 				const root = await harness.root(context);
 				const committed = await root.commit((tx) => commitBatch(tx, sub, batch), context);
 				if (committed) {
+					for (const event of committed.created) observe("admission_committed", sub.subscriptionId, event);
 					trace.kind = "checked";
 					trace.after = committed.after;
 					trace.created = committed.created;
@@ -208,12 +223,9 @@ export function scheduler(
 			const event = { releaseId, analysisId: input.analysisId, taskId };
 			events.items.push(event);
 			created.push(event);
+			observe("event_drafted", subscriptionId, event);
 			last = candidate;
 		}
-		// Throwing here discards the entire draft, even if several tasks were already staged.
-		signal.throwIfAborted();
-		requireSubscriptionAccess(current, directory, policy);
-		for (const { input } of batch) if (input) requireAccess(taskContext(directory, input, policy));
 		const state = current.schedule;
 		state.attempts++;
 		state.failures = 0;
@@ -221,17 +233,22 @@ export function scheduler(
 		state.lastCheckAt = now();
 		state.nextCheckAt = state.lastCheckAt + current.intervalMs;
 		const before = sub.schedule.cursor;
+		let after = before ?? null;
 		if (
 			last &&
 			(!before ||
 				last.publishedAt > before.publishedAt ||
 				(last.publishedAt === before.publishedAt && last.releaseId > before.releaseId))
 		) {
-			const after = { publishedAt: last.publishedAt, releaseId: last.releaseId };
+			after = { publishedAt: last.publishedAt, releaseId: last.releaseId };
 			state.cursor = after;
-			return { created, after };
 		}
-		return { created, after: before ?? null };
+		for (const event of created) observe("admission_drafted", subscriptionId, event);
+		// Recheck after all observers. A revocation discards the entire batch, including the cursor.
+		signal.throwIfAborted();
+		requireSubscriptionAccess(current, directory, policy);
+		for (const { input } of batch) if (input) requireAccess(taskContext(directory, input, policy));
+		return { created, after };
 	}
 
 	return { start, stop, tick };
