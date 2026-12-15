@@ -74,6 +74,10 @@ function digest(value: string) {
 	return createHash("sha256").update(value).digest("hex").slice(0, 16);
 }
 
+export function publicAnalysisId(value: string) {
+	return /^(?:sk[-_]|gh[pousr]_|github_pat_|bearer|AKIA|FAKE[_-])/i.test(value) ? digest(value) : value;
+}
+
 function outcomeReason({ state: { outcome }, report }: RecordView) {
 	switch (outcome?.status) {
 		case "completed":
@@ -210,9 +214,7 @@ export async function analysisTrace(record: RecordView, observation?: Observatio
 	};
 	return {
 		traceId,
-		analysisId: /^(?:sk[-_]|gh[pousr]_|github_pat_|bearer|AKIA|FAKE[_-])/i.test(input.analysisId)
-			? digest(input.analysisId)
-			: input.analysisId,
+		analysisId: publicAnalysisId(input.analysisId),
 		taskId,
 		owner: digest(input.ownerId),
 		project: digest(input.projectId),

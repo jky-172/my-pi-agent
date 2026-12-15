@@ -1,0 +1,245 @@
+{
+  "week": 5,
+  "date": "2026-12-14",
+  "baseCommit": "208f27e093d5301e7709bc93faa3653213d5bd00",
+  "workingTreeChanges": true,
+  "platform": "win32",
+  "node": "v24.23.0",
+  "browser": "Chrome/159.0.8154.59",
+  "durable": "1.8.0",
+  "browserRecord": "browser.json",
+  "checks": {
+    "root": "passed",
+    "application": "passed",
+    "buildWeb": "passed",
+    "demoStartStop": "passed"
+  },
+  "tests": {
+    "passed": 407,
+    "failed": 0,
+    "skipped": 0,
+    "cancelled": 0,
+    "byScript": {
+      "test:subscriptions": {
+        "passed": 10,
+        "failed": 0,
+        "skipped": 0,
+        "durationMs": 4723.5518
+      },
+      "test:scheduler": {
+        "passed": 29,
+        "failed": 0,
+        "skipped": 0,
+        "durationMs": 12045.7513
+      },
+      "test:inbox": {
+        "passed": 12,
+        "failed": 0,
+        "skipped": 0,
+        "durationMs": 6978.7506
+      },
+      "test:proactive": {
+        "passed": 27,
+        "failed": 0,
+        "skipped": 0,
+        "durationMs": 33199.641
+      },
+      "test:analysis": {
+        "passed": 28,
+        "failed": 0,
+        "skipped": 0,
+        "durationMs": 86471.2585
+      },
+      "test:tools": {
+        "passed": 94,
+        "failed": 0,
+        "skipped": 0,
+        "durationMs": 6066.6355
+      },
+      "test:agent": {
+        "passed": 85,
+        "failed": 0,
+        "skipped": 0,
+        "durationMs": 50526.5755
+      },
+      "test:governance": {
+        "passed": 42,
+        "failed": 0,
+        "skipped": 0,
+        "durationMs": 47240.9459
+      },
+      "test:quality": {
+        "passed": 37,
+        "failed": 0,
+        "skipped": 0,
+        "durationMs": 12112.1921
+      },
+      "test:guard": {
+        "passed": 14,
+        "failed": 0,
+        "skipped": 0,
+        "durationMs": 80687.9341
+      },
+      "test:web": {
+        "passed": 18,
+        "failed": 0,
+        "skipped": 0,
+        "durationMs": 26046.2071
+      },
+      "test:feedback": {
+        "passed": 9,
+        "failed": 0,
+        "skipped": 0,
+        "durationMs": 6433.4391
+      },
+      "test:workbench": {
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "durationMs": 82708.4285
+      }
+    }
+  },
+  "initialSandboxRuns": [
+    {
+      "script": "test:tools",
+      "passed": 92,
+      "failed": 2,
+      "durationMs": 5644.2854,
+      "errors": [
+        "EPERM hard link",
+        "EPERM directory link"
+      ],
+      "rerun": "same command outside sandbox"
+    },
+    {
+      "script": "test:guard",
+      "passed": 11,
+      "failed": 3,
+      "durationMs": 152305.6662,
+      "errors": [
+        "EPERM directory link",
+        "F1 timeout",
+        "F2 timeout"
+      ],
+      "rerun": "same command outside sandbox"
+    }
+  ],
+  "cases": {
+    "A": "passed",
+    "B": "passed",
+    "C": "passed",
+    "D": "passed",
+    "E": "passed",
+    "F": "passed",
+    "G": "passed",
+    "H": "passed",
+    "I": "passed",
+    "J": "passed",
+    "K": "passed"
+  },
+  "metrics": {
+    "coreFlows": {
+      "passed": 11,
+      "total": 11
+    },
+    "httpTests": {
+      "passed": 7,
+      "total": 7,
+      "files": [
+        "test/web-api.test.ts",
+        "test/web-isolation.test.ts",
+        "test/web-cli.test.ts"
+      ]
+    },
+    "runningTaskReload": {
+      "recovered": 1,
+      "total": 1,
+      "taskId": 12,
+      "beforeAttempts": 1,
+      "afterAttempts": 2,
+      "remaining": 2
+    },
+    "lostResponseReload": {
+      "submissions": 2,
+      "tasks": 1,
+      "attempts": 2,
+      "remaining": 2
+    },
+    "concurrentReplay": {
+      "analysis": {
+        "requests": 10,
+        "tasks": 1
+      },
+      "confirm": {
+        "requests": 10,
+        "subscriptions": 1,
+        "revision": 1
+      },
+      "read": {
+        "requests": 10,
+        "readNotifications": 1
+      },
+      "feedback": {
+        "requests": 10,
+        "records": 1
+      }
+    },
+    "evidence": {
+      "complete": 5,
+      "total": 5
+    },
+    "feedback": {
+      "complete": 1,
+      "total": 1,
+      "originalTask": 18
+    },
+    "frozenVersion": {
+      "matched": 3,
+      "total": 3,
+      "whenAdmitted": 1,
+      "afterChange": 2
+    },
+    "authorization": {
+      "blocked": 81,
+      "requests": 81,
+      "byCategory": {
+        "crossOwner": 35,
+        "revoked": 35,
+        "forged": 9,
+        "crossOrigin": 2
+      }
+    },
+    "offlineTasksCompleted": 1,
+    "visibilityDelay": {
+      "samples": 1,
+      "ms": 158,
+      "unit": "finalize committed observation to visible DOM sample",
+      "pagePollMs": 500,
+      "domProbeIntervalMs": 30
+    },
+    "restored": {
+      "matched": 15,
+      "total": 15,
+      "byType": {
+        "tasks": 6,
+        "reports": 5,
+        "subscriptions": 1,
+        "inbox": 1,
+        "pending": 1,
+        "feedback": 1
+      }
+    },
+    "unexpectedBrowserErrors": 0,
+    "expectedStaleConfirmHttp409": 1
+  },
+  "scope": {
+    "temporarySQLite": true,
+    "immediateProvider": "Faux",
+    "scheduledAnalysis": "rules",
+    "liveGithub": false,
+    "paidModel": false,
+    "holdout": false,
+    "week6FaultInjection": false
+  }
+}

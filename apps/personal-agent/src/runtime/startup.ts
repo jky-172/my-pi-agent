@@ -14,6 +14,7 @@ import { type SchedulerOptions, scheduler } from "../scheduler/scheduler.ts";
 import { Subscriptions, subscriptions } from "../subscriptions/subscription.ts";
 import { acquireGuard, InstanceBusyError } from "./instance-guard.ts";
 import { openAnalysisTelemetry } from "./telemetry.ts";
+import { Workbench } from "./workbench.ts";
 
 export type Lifecycle =
 	| "guard_acquiring"
@@ -47,13 +48,21 @@ export type Agent = Omit<ReturnType<typeof analysisRequests>, "admit"> & {
 export async function requireManualSession(harness: Harness) {
 	if ((await harness.snapshot(Subscriptions, context))?.items.length)
 		throw new AnalysisError("scope_denied", "subscription_host_required");
+	if (await harness.snapshot(Workbench, context)) throw new AnalysisError("scope_denied", "workbench_host_required");
 }
 
-export function runService(directory: string, serve: (agent: Agent) => Promise<void>, options?: Options) {
+export function runService(
+	directory: string,
+	serve: (agent: Agent) => Promise<void>,
+	options?: Options & { beforeResume?: (agent: Agent) => Promise<void> },
+) {
 	return withAgent(
 		directory,
 		async (agent) => {
 			if (!options?.tools?.authorize) await requireManualSession(agent.harness);
+			// A specialized host must reject an incompatible session before any background work starts.
+			await options?.beforeResume?.(agent);
+			options?.signal?.throwIfAborted();
 			agent.harness.resume();
 			await agent.scheduler.start();
 			options?.signal?.throwIfAborted();

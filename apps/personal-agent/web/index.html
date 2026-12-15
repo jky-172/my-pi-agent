@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Personal Agent · 依赖升级工作台</title>
+	<link rel="stylesheet" href="/style.css">
+	<script type="module" src="/app.js"></script>
+</head>
+<body>
+	<aside id="rail">
+		<a class="brand" href="#new">
+			<svg viewBox="0 0 32 32" aria-hidden="true">
+				<rect width="32" height="32" rx="9" fill="currentColor"/>
+				<path fill="none" stroke="white" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"
+					d="m7 11 9-5 9 5-9 5-9-5Zm0 5 9 5 9-5M7 21l9 5 9-5"/>
+			</svg>
+			Personal Agent
+		</a>
+		<nav aria-label="工作台导航"></nav>
+		<div class="environment">
+			<strong id="connection">正在连接</strong>
+			<p>本地演示 · Faux 模型</p>
+			<p>项目快照与模拟发布数据</p>
+		</div>
+	</aside>
+	<div class="workspace">
+		<header>
+			<strong id="section"></strong>
+			<span class="spacer"></span>
+			<span class="mode">离线演示</span>
+			<select id="projectId" aria-label="当前项目" disabled></select>
+		</header>
+		<main>
+			<div id="notice" role="status"></div>
+			<div id="content">正在加载工作台…</div>
+			<noscript>请启用 JavaScript 使用工作台。</noscript>
+		</main>
+	</div>
+	<dialog aria-labelledby="dialogTitle"></dialog>
+</body>
+</html>

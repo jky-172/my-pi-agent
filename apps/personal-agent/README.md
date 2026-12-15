@@ -1,5 +1,32 @@
 # Personal Agent
 
+## 第 5 周 · Web 工作台与用户反馈
+
+首次运行先按 [Windows PowerShell 说明](#在-windows-powershell-运行)构建工作区。在仓库根目录启动本地演示。
+
+```powershell
+npm run demo:workbench --workspace apps/personal-agent
+```
+
+打开 [本地工作台](http://127.0.0.1:4317)。使用本地开发样例、Faux 模型和独立的 `apps/personal-agent/.artifacts/workbench`。无需密钥。建议按这条路径演示。
+
+1. 选择项目 B，发送「帮我分析 example-sdk 升级到 2.0.0 的影响」。运行中刷新，查看同一任务的报告和运行详情。切换到项目 A 对比同名导出的不同入口。
+2. 回到项目 B，选择「持续关注依赖」，发送并确认只提醒 API 移除。关闭网页，保留终端服务，在终端输入 `release` 并回车。等待一次检查后重开收件箱。
+3. 查看报告，输入「这条提醒误报了」，核对后提交一条演示反馈。原判断和订阅保持不变。需要调整规则时在长期订阅中单独确认。
+4. 在终端依次输入 `breaking` 和 `review`，每次等上个任务完成。前者已确认影响但不符合移除规则，后者进入待核实。输入 `stop` 正常退出。重开同一目录可读取历史数据。
+
+模拟发布在本进程内有效，已接收的发布按订阅和发布 ID 去重。想从空库重新演示，在启动命令末尾加 `-- .artifacts/workbench-fresh 4318`，使用新的目录和端口。仅限可信本机，不要转发端口。订阅采用本地规则分析，即时分析走 Pi Agent Core。
+
+详见[架构、接口与验证方法](docs/web-workbench.md)、[反馈的保存与复核](docs/feedback.md)、[第 5 周验收与截图](experiments/workbench/report.md)和[实际数据](experiments/workbench/results.json)。
+
+```powershell
+npm run test:web --workspace apps/personal-agent
+npm run test:feedback --workspace apps/personal-agent
+npm run test:workbench --workspace apps/personal-agent
+```
+
+最后一条会构建页面并启动全新临时配置的无头 Chrome。若未安装在默认位置，先将 `CHROMIUM_BIN` 设为本机 Chromium 可执行文件路径。
+
 ## 第 4 周 · 从长期委托到站内提醒
 
 用户确认一次「持续关注 example-sdk，只有移除我正在使用的 API 才提醒」。服务定时检查，发现新发布后创建持久任务，按入队时的偏好决定是否提醒。先看[订阅、确认与偏好](docs/subscriptions.md)、[检查、入队与恢复](docs/proactive-execution.md)、[验收报告](experiments/proactive/report.md)和[逐项数据](experiments/proactive/results.json)。
@@ -16,7 +43,7 @@ npm run test:proactive --workspace apps/personal-agent
 
 演示跑完 A–J 后打印项目 B 的实际提醒和汇总。实验 B 在 [runService](src/runtime/startup.ts) 中模拟用户明确确认，再由真实定时器触发后台工作。第一次查询收件箱发生在终态提交后。要另存本次数据，可以在演示命令末尾追加 `-- experiments/proactive-rerun`。相对路径从应用目录算起，已有的 `results.json` 不会被覆盖。
 
-宿主负责认证、提供授权项目快照和获取发布的函数。确认操作要由用户发起，离线脚本模拟了这个步骤。普通 `start` 不注入网络请求函数。真实 GitHub 来源保留原鉴权，尚未开放自动确认影响或外部投递。交互式 Web 工作台留到第 5 周。
+宿主负责认证、提供授权项目快照和获取发布的函数。确认操作要由用户发起，离线脚本模拟了这个步骤。普通 `start` 不注入网络请求函数。真实 GitHub 来源保留原鉴权，尚未开放自动确认影响或外部投递。
 
 阶段 4.6 的[回归与复验记录](experiments/proactive/revalidation-4.6.md)覆盖在途撤权、混合会话恢复、失败批次写盘、撤权后取消委托、重复事件游标、异常终态和同秒发布。有过已确认订阅的目录须由显式提供 `tools.authorize` 的 `runService` 恢复。默认 `start` 和手动演示命令无法接管该目录的待执行任务。旧快照已撤权时，宿主可按[本人取消流程](docs/subscriptions.md#旧快照撤权后怎样终止委托)终止旧委托，再对新快照申请订阅。
 

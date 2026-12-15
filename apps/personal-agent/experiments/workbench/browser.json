@@ -1,0 +1,116 @@
+{
+  "at": "2026-12-14T14:19:54.218Z",
+  "node": "v24.23.0",
+  "platform": "win32",
+  "browser": "Chrome/159.0.8154.59",
+  "viewports": [
+    [
+      1440,
+      960
+    ],
+    [
+      1280,
+      800
+    ],
+    [
+      390,
+      844
+    ]
+  ],
+  "provider": "Faux",
+  "responseDelayMs": 650,
+  "schedulerPollMs": 100,
+  "screenshots": [
+    "home.png",
+    "progress.png",
+    "report.png",
+    "trace.png",
+    "narrow.png",
+    "clarify.png",
+    "different-path.png",
+    "inbox.png",
+    "feedback.png",
+    "pending.png",
+    "review.png",
+    "failed.png",
+    "preference.png",
+    "conflict.png",
+    "tasks.png"
+  ],
+  "observedBrowserErrors": [
+    "Failed to load resource: the server responded with a status of 409 (Conflict)"
+  ],
+  "cases": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "J",
+    "K"
+  ],
+  "taskId": 9,
+  "committedAt": 1797257942526,
+  "observedAt": 1797257942684,
+  "visibilityDelayMs": 158,
+  "refresh": {
+    "taskId": 12,
+    "beforeAttempts": 1,
+    "afterAttempts": 2,
+    "remaining": 2
+  },
+  "offlineCount": 1,
+  "frozen": 3,
+  "feedback": {
+    "taskId": 18,
+    "replay": "complete"
+  },
+  "restored": {
+    "tasks": 6,
+    "reports": 5,
+    "subscriptions": 1,
+    "inbox": 1,
+    "pending": 1,
+    "feedback": 1
+  },
+  "evidence": [
+    {
+      "id": "report-26",
+      "impact": "uncertain",
+      "releases": 1,
+      "locations": 1,
+      "decision": "review",
+      "rule": 1
+    },
+    {
+      "id": "report-23",
+      "impact": "affected",
+      "releases": 2,
+      "locations": 1,
+      "decision": "skip",
+      "rule": 1
+    },
+    {
+      "id": "report-18",
+      "impact": "affected",
+      "releases": 1,
+      "locations": 1,
+      "decision": "notify",
+      "rule": 1
+    },
+    {
+      "id": "report-12",
+      "impact": "not_found",
+      "releases": 1,
+      "locations": 1
+    },
+    {
+      "id": "report-9",
+      "impact": "affected",
+      "releases": 1,
+      "locations": 1
+    }
+  ]
+}

@@ -175,7 +175,8 @@ export function scheduler(
 				state.attempts++;
 				state.failures++;
 				const delay = Math.min(3600000, 1000 * 2 ** Math.min(12, state.failures - 1));
-				state.nextCheckAt = now() + Math.max(delay, current.intervalMs);
+				state.lastCheckAt = now();
+				state.nextCheckAt = state.lastCheckAt + Math.max(delay, current.intervalMs);
 				return true;
 			}, context);
 			if (saved) trace.kind = "failed";
@@ -217,7 +218,8 @@ export function scheduler(
 		state.attempts++;
 		state.failures = 0;
 		delete state.lastError;
-		state.nextCheckAt = now() + current.intervalMs;
+		state.lastCheckAt = now();
+		state.nextCheckAt = state.lastCheckAt + current.intervalMs;
 		const before = sub.schedule.cursor;
 		if (
 			last &&

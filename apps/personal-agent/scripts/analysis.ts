@@ -25,6 +25,7 @@ try {
 			const saved = await agent.lookupAnalysis(request.ownerId, id);
 			if (saved && !demoAccess(saved.input)) throw new AnalysisError("scope_denied", "unauthorized_task");
 			if (command === "create") {
+				await requireManualSession(agent.harness);
 				// A retry must not silently reconstruct a missing pinned snapshot from the live fixtures.
 				if (saved) verifySnapshots(agent.directory, saved.input);
 				return agent.submitAnalysis(freezeInput(agent.directory, request));

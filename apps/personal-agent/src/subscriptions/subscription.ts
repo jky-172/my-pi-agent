@@ -10,7 +10,7 @@ import type { ToolPolicy } from "../analysis/task.ts";
 import { AnalysisError, digest, packageNameSchema, upstreams } from "../tools/protocol.ts";
 import { readDependency } from "../tools/read-dependency.ts";
 
-const ruleSchema = obj({
+export const ruleSchema = obj({
 	minimumImpact: oneOf(["high", "medium", "low"]),
 	changeTypes: arr(oneOf(["breaking", "removal"]), { minItems: 1, maxItems: 2, uniqueItems: true }),
 });
@@ -46,6 +46,7 @@ export type Subscription = Config & {
 	skipped: { from: number; to: number }[];
 	schedule: {
 		nextCheckAt: number;
+		lastCheckAt?: number;
 		cursor?: { publishedAt: number; releaseId: number };
 		attempts: number;
 		failures: number;
@@ -401,8 +402,8 @@ function apply(sub: Subscription, proposal: Proposal, at: number) {
 		if (mode === "skip") sub.skipped.push({ from: sub.pausedAt, to: at });
 		sub.lastResume = { mode, at, operationId };
 		delete sub.pausedAt;
+		// Reset retry backoff. Only a new check can replace the result paired with lastCheckAt.
 		sub.schedule.failures = 0;
-		delete sub.schedule.lastError;
 	}
 	if (mode || sub.intervalMs !== after.intervalMs) sub.schedule.nextCheckAt = at;
 	if (after.ruleVersion !== sub.ruleVersion) {
