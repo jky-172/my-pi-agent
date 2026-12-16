@@ -11,6 +11,7 @@ import type { AnalysisRecord, Evidence, ToolPolicy } from "./task.ts";
 
 export function releaseSource(input: AnalysisInput, policy: ToolPolicy): ReleaseSource {
 	if (input.source === "offline") return { kind: "offline", refs: input.releaseSnapshotRefs };
+	if (input.maxPages === 0) return { kind: "offline", origin: "github", refs: input.releaseSnapshotRefs };
 	if (!policy.githubRequest) throw new AnalysisError("scope_denied", "Network access denied");
 	return { kind: "github", request: policy.githubRequest, maxPages: input.maxPages };
 }
@@ -32,10 +33,7 @@ export async function analyzePhase(
 		if (entry.kind === "load_releases") facts.range = entry.value;
 	}
 	verifyScope(input, facts);
-	if (
-		input.source === "offline" &&
-		facts.range?.releases.some((r) => !input.releaseSnapshotRefs.includes(r.snapshotRef))
-	)
+	if (input.maxPages === 0 && facts.range?.releases.some((r) => !input.releaseSnapshotRefs.includes(r.snapshotRef)))
 		throw new AnalysisError("scope_denied", "release_snapshot_mismatch");
 	verifySnapshots(context.directory, input, facts.range);
 	if (journal.stop) throw new AnalysisError("unavailable", journal.stop);

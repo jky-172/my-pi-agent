@@ -1,0 +1,643 @@
+{
+  "batch": "local",
+  "experimentId": "1ae08202-2714-486a-8246-da6405908933",
+  "environment": {
+    "node": "v24.23.0",
+    "commit": "c3ea9aba53823939cc6a2b389b1694b992969cd2",
+    "durable": "1.8.0",
+    "entry": "packages/durable/src/index.ts",
+    "tree": "b20f3f2b9571f2aeadb931a5757940ab31f26b45",
+    "os": "win32",
+    "release": "10.0.26300",
+    "arch": "x64",
+    "workspace": [
+      " M apps/personal-agent/package.json",
+      " M apps/personal-agent/scripts/reliability/walkthrough.ts",
+      " M apps/personal-agent/scripts/workbench.ts",
+      "?? apps/personal-agent/test/delivery.test.ts"
+    ],
+    "sourceHash": "d57853fd77e8947b5d24f4883e2a940b238b6e9a3dc7910c15feaff59a3bfd2f",
+    "inputs": {
+      "fixtures/projects/barrel/package-lock.json": "f97074466eb34904d252fc962a8264d5b2977f60e5703cec169a0d4a24a9fec6",
+      "fixtures/projects/barrel/package.json": "03f9df0863c4ce7f8e7d8b721c80c39e1b04c9993d7acf1e9ff05a1b77aae4de",
+      "fixtures/projects/barrel/snapshot.json": "52fcb568de5178e6473fc295c50c662b8996f58dc25a6a365d9a701f16baca62",
+      "fixtures/projects/barrel/src/index.ts": "b5d8149bfda8a6c07de645b8ce3355467c893859b5f8a95ff3ab330810c7537d",
+      "fixtures/projects/project-a/package-lock.json": "66aca092b9786c77a81c422ca63b501bc1f8cfe4bdfb98ef7835574b5f0da7a0",
+      "fixtures/projects/project-a/package.json": "19f2ecf50d2a92c9a030b19929597e56756e3bba4aa5fe221d05952a54dceb06",
+      "fixtures/projects/project-a/snapshot.json": "52fcb568de5178e6473fc295c50c662b8996f58dc25a6a365d9a701f16baca62",
+      "fixtures/projects/project-a/src/index.ts": "5d4b369c0d08f05cdd09b54dd52da93f7a25cc1a71693ac89272e91350e463ed",
+      "fixtures/projects/project-b/package-lock.json": "883daa3b2ab60d668c69bf897b5ea89344fadde99d3265f90fcb5c5b251303cb",
+      "fixtures/projects/project-b/package.json": "213d519af22d22c76b0dbb67cbee2754550e28bdcfba2ef633505acb68cfb19d",
+      "fixtures/projects/project-b/snapshot.json": "52fcb568de5178e6473fc295c50c662b8996f58dc25a6a365d9a701f16baca62",
+      "fixtures/projects/project-b/src/index.ts": "c1a6d447fd1db40a02cc1bf901e14a475383cd44189972c7714954f17fda67e1",
+      "fixtures/releases/legacy-2.json": "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc",
+      "fixtures/releases/symbol-passive.json": "f08a7611cdb30cd9ff0f65615664f6178be21b4a49d5e07cf21d293b85647cb2",
+      "fixtures/releases/symbol.json": "175745697451e3dcc74653246c59a374f679be72c40ac934795bf7fcd7b54094"
+    }
+  },
+  "startedAt": "2026-12-15T09:41:32.004Z",
+  "group": "all",
+  "plan": {
+    "version": 1,
+    "timeoutMsPerChild": 30000,
+    "epoch": 1767225600000,
+    "core": {
+      "F01": "admission_drafted",
+      "F02": "admission_committed",
+      "F03": "report_drafted",
+      "F04": "inbox_drafted",
+      "F05": "finalize_committed"
+    },
+    "consecutive": 3,
+    "fixtures": {
+      "B": {
+        "project": "project-b",
+        "release": "legacy-2",
+        "id": 200,
+        "impact": "affected",
+        "decision": "notify",
+        "reason": "rule_matched"
+      },
+      "A": {
+        "project": "project-a",
+        "release": "legacy-2",
+        "id": 200,
+        "impact": "not_found",
+        "decision": "skip",
+        "reason": "no_matching_import"
+      },
+      "symbol": {
+        "project": "project-b",
+        "release": "symbol",
+        "id": 110,
+        "impact": "uncertain",
+        "decision": "review",
+        "reason": "missing_import_path"
+      },
+      "filtered": {
+        "project": "project-b",
+        "release": "legacy-2",
+        "id": 200,
+        "impact": "affected",
+        "decision": "skip",
+        "reason": "rule_not_matched"
+      }
+    },
+    "extensions": {
+      "settlement": [
+        "F03",
+        "F04",
+        "F05"
+      ],
+      "F06": [
+        "duplicates"
+      ],
+      "F07": [
+        "read_dependency",
+        "load_releases",
+        "extract_changes",
+        "find_usage",
+        "prepared",
+        "agent_analysis"
+      ],
+      "F08": [
+        "reserved",
+        "provider_received",
+        "response_received",
+        "agent_analysis"
+      ],
+      "F09": [
+        "exhaust"
+      ],
+      "F10": [
+        "before_scan",
+        "after_fetch",
+        "queued",
+        "evidence",
+        "before_send",
+        "before_finalize",
+        "before_restart",
+        "before_detail"
+      ],
+      "F11": [
+        "preferences"
+      ],
+      "F12": [
+        "batch",
+        "page_failure",
+        "network_error",
+        "exception"
+      ],
+      "F13": [
+        "unreferenced",
+        "snapshot_invalid",
+        "snapshot_missing"
+      ],
+      "F14": [
+        "analysis",
+        "confirmation",
+        "feedback",
+        "poll",
+        "isolation"
+      ],
+      "F15": [
+        "takeover",
+        "takeover",
+        "takeover"
+      ]
+    }
+  },
+  "planned": 61,
+  "runs": [
+    "6a1b089d-8aaa-467d-8809-7e43f5244180",
+    "f70bc6a5-8881-4ee8-a11a-a531252f951e",
+    "c7c39923-26c7-4e9a-a7d0-20e6349434b8",
+    "175d0383-cd91-4040-b51d-b8eb05bb6a74",
+    "01daa7c9-15eb-4059-a190-97f96954bb3c",
+    "c8cc1250-9104-44ee-9dd6-bf1f23fafaa7",
+    "633bc550-71f8-450d-a823-f95f64c5dbe4",
+    "be8a5728-e491-47b6-8fba-d400ac6347d5",
+    "5ce96c7f-978b-4ccc-be9e-1b4c9ed2d835",
+    "8e8b7a49-dc25-42b1-b29c-29d96d9d2138",
+    "ff3b3d3b-1148-4abe-9b11-222f714da318",
+    "5e174a94-ef9c-437e-a26c-85b79cf44077",
+    "3035bd93-3aa5-4146-95e6-51b7bcd37a77",
+    "9bf8730f-df07-42a3-9863-c6bd6e1b1afa",
+    "47cc093e-52e2-46cf-a76e-bfc9235a98f1",
+    "e48988ad-8ea9-4cbc-9c39-6029cb27eb0d",
+    "49444dc1-d0b6-4b44-ab86-60f421ac79d9",
+    "9b219539-1850-42df-a666-b045375e6f7f",
+    "b69af8b4-c7fe-489e-b40a-759e307dc0bc",
+    "e9891e95-583a-4455-8607-6f361f2f1334",
+    "3d3cf194-e718-4495-94ed-b996912a213d",
+    "5cc5c570-9389-4bef-93d7-892e99443f3f",
+    "5d55f194-dd50-427d-8a3b-543039132f30",
+    "8e359018-d7cf-4b1a-8d45-1e7a72feba9c",
+    "9f967d45-91e1-453e-9513-fdbb417223de",
+    "237c4511-f16b-4cca-bab0-0f0161aa3040",
+    "08f8fb2c-830e-4fe0-a5d4-ef6bc530e6da",
+    "94e2bab7-98df-465c-aef7-1abac4218f07",
+    "9869a891-a0ce-4f80-9ddc-7fa637a4db45",
+    "72349ced-3944-4ec8-9997-2664a1e502c5",
+    "8354b7f1-4e85-4da1-a758-e54d7a411d31",
+    "0f21e507-4fe0-4e78-ad59-acc40b03ee9a",
+    "6d1b9559-285a-420e-8394-410986abc16e",
+    "702ff2f2-eb53-4b38-aa49-730593536ef9",
+    "495fa6c5-447e-45c0-96d7-4500ac28afd2",
+    "6c612310-1f26-45d8-bb3c-5c22079c557e",
+    "6bc1a64a-078b-4c84-863a-54e119aa4fb3",
+    "56a41c3f-f071-48a5-90e5-b775ff7255d1",
+    "dd24382f-d095-47f9-871c-64d2047a5408",
+    "48e1f905-f46b-4a4d-9afd-c1dbf953232b",
+    "97be8ce4-94fd-472d-bc8f-24a28d162bfb",
+    "ff05a118-8d48-427e-96b6-56c29e80fe5e",
+    "16f44452-6920-4a64-b810-da032680c087",
+    "3bfcddeb-d98d-4306-927f-73757dc9ee82",
+    "5add9db0-2e1d-472d-b228-aac1c17701af",
+    "4014d63f-d58d-4a10-91be-0e74fb013d71",
+    "7835c982-dfc0-419b-9ff7-780e6208aee4",
+    "b98419a0-f206-401d-b625-eb2d9d0fbaa7",
+    "81373691-6728-4a15-91a1-72582dab851b",
+    "d8083ed6-000e-475d-b2d4-100767b356f6",
+    "117d82c0-63c9-468b-9833-7839d0af18d1",
+    "657dc5ce-2d32-4f8d-abc6-c59b405e8e58",
+    "569979ac-0632-49c4-8ad4-0d50a3afdfb7",
+    "b95d5c25-29a0-44dc-be62-0f7f69fbf344",
+    "38685312-4567-4548-bfb0-d8ba4148d564",
+    "fef74e66-717d-472c-9788-45fe0adcd94e",
+    "39b59f54-e637-4e86-9029-453c4390a7c0",
+    "d65fa8b3-c981-4d70-91f1-daf8a0b8c369",
+    "497cad7a-917b-49c1-a04c-5ee7726621de",
+    "a14835a4-baa6-4c84-8dff-de8e2522dec6",
+    "ab561a03-197d-4acd-9b8e-6e67417e0d68"
+  ],
+  "cases": [
+    {
+      "scenario": "normal",
+      "fixtureId": "B",
+      "faultPoint": "none",
+      "category": "normal",
+      "expected": "affected/notify/rule_matched"
+    },
+    {
+      "scenario": "F01",
+      "fixtureId": "B",
+      "faultPoint": "admission_drafted",
+      "category": "recovery",
+      "expected": "affected/notify/rule_matched"
+    },
+    {
+      "scenario": "F01",
+      "fixtureId": "B",
+      "faultPoint": "admission_drafted",
+      "category": "recovery",
+      "expected": "affected/notify/rule_matched"
+    },
+    {
+      "scenario": "F01",
+      "fixtureId": "B",
+      "faultPoint": "admission_drafted",
+      "category": "recovery",
+      "expected": "affected/notify/rule_matched"
+    },
+    {
+      "scenario": "F02",
+      "fixtureId": "B",
+      "faultPoint": "admission_committed",
+      "category": "recovery",
+      "expected": "affected/notify/rule_matched"
+    },
+    {
+      "scenario": "F02",
+      "fixtureId": "B",
+      "faultPoint": "admission_committed",
+      "category": "recovery",
+      "expected": "affected/notify/rule_matched"
+    },
+    {
+      "scenario": "F02",
+      "fixtureId": "B",
+      "faultPoint": "admission_committed",
+      "category": "recovery",
+      "expected": "affected/notify/rule_matched"
+    },
+    {
+      "scenario": "F03",
+      "fixtureId": "B",
+      "faultPoint": "report_drafted",
+      "category": "recovery",
+      "expected": "affected/notify/rule_matched"
+    },
+    {
+      "scenario": "F03",
+      "fixtureId": "B",
+      "faultPoint": "report_drafted",
+      "category": "recovery",
+      "expected": "affected/notify/rule_matched"
+    },
+    {
+      "scenario": "F03",
+      "fixtureId": "B",
+      "faultPoint": "report_drafted",
+      "category": "recovery",
+      "expected": "affected/notify/rule_matched"
+    },
+    {
+      "scenario": "F04",
+      "fixtureId": "B",
+      "faultPoint": "inbox_drafted",
+      "category": "recovery",
+      "expected": "affected/notify/rule_matched"
+    },
+    {
+      "scenario": "F04",
+      "fixtureId": "B",
+      "faultPoint": "inbox_drafted",
+      "category": "recovery",
+      "expected": "affected/notify/rule_matched"
+    },
+    {
+      "scenario": "F04",
+      "fixtureId": "B",
+      "faultPoint": "inbox_drafted",
+      "category": "recovery",
+      "expected": "affected/notify/rule_matched"
+    },
+    {
+      "scenario": "F05",
+      "fixtureId": "B",
+      "faultPoint": "finalize_committed",
+      "category": "recovery",
+      "expected": "affected/notify/rule_matched"
+    },
+    {
+      "scenario": "F05",
+      "fixtureId": "B",
+      "faultPoint": "finalize_committed",
+      "category": "recovery",
+      "expected": "affected/notify/rule_matched"
+    },
+    {
+      "scenario": "F05",
+      "fixtureId": "B",
+      "faultPoint": "finalize_committed",
+      "category": "recovery",
+      "expected": "affected/notify/rule_matched"
+    },
+    {
+      "scenario": "F03",
+      "fixtureId": "A",
+      "faultPoint": "report_drafted",
+      "category": "recovery",
+      "expected": "not_found/skip/no_matching_import"
+    },
+    {
+      "scenario": "F03",
+      "fixtureId": "symbol",
+      "faultPoint": "report_drafted",
+      "category": "recovery",
+      "expected": "uncertain/review/missing_import_path"
+    },
+    {
+      "scenario": "F03",
+      "fixtureId": "filtered",
+      "faultPoint": "report_drafted",
+      "category": "recovery",
+      "expected": "affected/skip/rule_not_matched"
+    },
+    {
+      "scenario": "F04",
+      "fixtureId": "A",
+      "faultPoint": "inbox_drafted",
+      "category": "recovery",
+      "expected": "not_found/skip/no_matching_import"
+    },
+    {
+      "scenario": "F04",
+      "fixtureId": "symbol",
+      "faultPoint": "inbox_drafted",
+      "category": "recovery",
+      "expected": "uncertain/review/missing_import_path"
+    },
+    {
+      "scenario": "F04",
+      "fixtureId": "filtered",
+      "faultPoint": "inbox_drafted",
+      "category": "recovery",
+      "expected": "affected/skip/rule_not_matched"
+    },
+    {
+      "scenario": "F05",
+      "fixtureId": "A",
+      "faultPoint": "finalize_committed",
+      "category": "recovery",
+      "expected": "not_found/skip/no_matching_import"
+    },
+    {
+      "scenario": "F05",
+      "fixtureId": "symbol",
+      "faultPoint": "finalize_committed",
+      "category": "recovery",
+      "expected": "uncertain/review/missing_import_path"
+    },
+    {
+      "scenario": "F05",
+      "fixtureId": "filtered",
+      "faultPoint": "finalize_committed",
+      "category": "recovery",
+      "expected": "affected/skip/rule_not_matched"
+    },
+    {
+      "scenario": "F06",
+      "fixtureId": "B",
+      "faultPoint": "duplicates",
+      "category": "recovery",
+      "expected": "one unchanged task and budget"
+    },
+    {
+      "scenario": "F07",
+      "fixtureId": "B",
+      "faultPoint": "read_dependency",
+      "category": "recovery",
+      "expected": "resume at next checkpoint and compare replay"
+    },
+    {
+      "scenario": "F07",
+      "fixtureId": "B",
+      "faultPoint": "load_releases",
+      "category": "recovery",
+      "expected": "resume at next checkpoint and compare replay"
+    },
+    {
+      "scenario": "F07",
+      "fixtureId": "B",
+      "faultPoint": "extract_changes",
+      "category": "recovery",
+      "expected": "resume at next checkpoint and compare replay"
+    },
+    {
+      "scenario": "F07",
+      "fixtureId": "B",
+      "faultPoint": "find_usage",
+      "category": "recovery",
+      "expected": "resume at next checkpoint and compare replay"
+    },
+    {
+      "scenario": "F07",
+      "fixtureId": "B",
+      "faultPoint": "prepared",
+      "category": "recovery",
+      "expected": "resume at next checkpoint and compare replay"
+    },
+    {
+      "scenario": "F07",
+      "fixtureId": "B",
+      "faultPoint": "agent_analysis",
+      "category": "recovery",
+      "expected": "resume at next checkpoint and compare replay"
+    },
+    {
+      "scenario": "F08",
+      "fixtureId": "B",
+      "faultPoint": "reserved",
+      "category": "recovery",
+      "expected": "complete within original budget"
+    },
+    {
+      "scenario": "F08",
+      "fixtureId": "B",
+      "faultPoint": "provider_received",
+      "category": "recovery",
+      "expected": "complete within original budget"
+    },
+    {
+      "scenario": "F08",
+      "fixtureId": "B",
+      "faultPoint": "response_received",
+      "category": "recovery",
+      "expected": "complete within original budget"
+    },
+    {
+      "scenario": "F08",
+      "fixtureId": "B",
+      "faultPoint": "agent_analysis",
+      "category": "recovery",
+      "expected": "complete within original budget"
+    },
+    {
+      "scenario": "F09",
+      "fixtureId": "B",
+      "faultPoint": "exhaust",
+      "category": "stop",
+      "expected": "stop after four reservations"
+    },
+    {
+      "scenario": "F10",
+      "fixtureId": "B",
+      "faultPoint": "before_scan",
+      "category": "stop",
+      "expected": "no new access after revocation"
+    },
+    {
+      "scenario": "F10",
+      "fixtureId": "B",
+      "faultPoint": "after_fetch",
+      "category": "stop",
+      "expected": "no new access after revocation"
+    },
+    {
+      "scenario": "F10",
+      "fixtureId": "B",
+      "faultPoint": "queued",
+      "category": "stop",
+      "expected": "no new access after revocation"
+    },
+    {
+      "scenario": "F10",
+      "fixtureId": "B",
+      "faultPoint": "evidence",
+      "category": "stop",
+      "expected": "no new access after revocation"
+    },
+    {
+      "scenario": "F10",
+      "fixtureId": "B",
+      "faultPoint": "before_send",
+      "category": "stop",
+      "expected": "no new access after revocation"
+    },
+    {
+      "scenario": "F10",
+      "fixtureId": "B",
+      "faultPoint": "before_finalize",
+      "category": "stop",
+      "expected": "no new access after revocation"
+    },
+    {
+      "scenario": "F10",
+      "fixtureId": "B",
+      "faultPoint": "before_restart",
+      "category": "stop",
+      "expected": "no new access after revocation"
+    },
+    {
+      "scenario": "F10",
+      "fixtureId": "B",
+      "faultPoint": "before_detail",
+      "category": "stop",
+      "expected": "no new access after revocation"
+    },
+    {
+      "scenario": "F11",
+      "fixtureId": "B",
+      "faultPoint": "preferences",
+      "category": "recovery",
+      "expected": "200 on V1 and 210 on V2"
+    },
+    {
+      "scenario": "F12",
+      "fixtureId": "B",
+      "faultPoint": "batch",
+      "category": "recovery",
+      "expected": "200/150/210/220 exactly once with 210 skipped"
+    },
+    {
+      "scenario": "F12",
+      "fixtureId": "B",
+      "faultPoint": "page_failure",
+      "category": "control",
+      "expected": "200/150/210/220 exactly once with 210 skipped"
+    },
+    {
+      "scenario": "F12",
+      "fixtureId": "B",
+      "faultPoint": "network_error",
+      "category": "control",
+      "expected": "200/150/210/220 exactly once with 210 skipped"
+    },
+    {
+      "scenario": "F12",
+      "fixtureId": "B",
+      "faultPoint": "exception",
+      "category": "control",
+      "expected": "200/150/210/220 exactly once with 210 skipped"
+    },
+    {
+      "scenario": "F13",
+      "fixtureId": "B",
+      "faultPoint": "unreferenced",
+      "category": "recovery",
+      "expected": "reuse matching bytes or stop on broken reference"
+    },
+    {
+      "scenario": "F13",
+      "fixtureId": "B",
+      "faultPoint": "snapshot_invalid",
+      "category": "stop",
+      "expected": "reuse matching bytes or stop on broken reference"
+    },
+    {
+      "scenario": "F13",
+      "fixtureId": "B",
+      "faultPoint": "snapshot_missing",
+      "category": "stop",
+      "expected": "reuse matching bytes or stop on broken reference"
+    },
+    {
+      "scenario": "F14",
+      "fixtureId": "B",
+      "faultPoint": "analysis",
+      "category": "recovery",
+      "expected": "recover acknowledged operation and enforce isolation"
+    },
+    {
+      "scenario": "F14",
+      "fixtureId": "B",
+      "faultPoint": "confirmation",
+      "category": "recovery",
+      "expected": "recover acknowledged operation and enforce isolation"
+    },
+    {
+      "scenario": "F14",
+      "fixtureId": "B",
+      "faultPoint": "feedback",
+      "category": "recovery",
+      "expected": "recover acknowledged operation and enforce isolation"
+    },
+    {
+      "scenario": "F14",
+      "fixtureId": "B",
+      "faultPoint": "poll",
+      "category": "recovery",
+      "expected": "recover acknowledged operation and enforce isolation"
+    },
+    {
+      "scenario": "F14",
+      "fixtureId": "B",
+      "faultPoint": "isolation",
+      "category": "control",
+      "expected": "recover acknowledged operation and enforce isolation"
+    },
+    {
+      "scenario": "F15",
+      "fixtureId": "B",
+      "faultPoint": "takeover",
+      "category": "recovery",
+      "expected": "single owner and one final result"
+    },
+    {
+      "scenario": "F15",
+      "fixtureId": "B",
+      "faultPoint": "takeover",
+      "category": "recovery",
+      "expected": "single owner and one final result"
+    },
+    {
+      "scenario": "F15",
+      "fixtureId": "B",
+      "faultPoint": "takeover",
+      "category": "recovery",
+      "expected": "single owner and one final result"
+    }
+  ]
+}

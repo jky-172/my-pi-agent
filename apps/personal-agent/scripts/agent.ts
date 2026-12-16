@@ -1,12 +1,7 @@
 // Public, offline project fixtures only. Each CLI request gets an isolated session because resume() wakes the whole session.
 import { join } from "node:path";
 import { BACKGROUND_CONTEXT as context } from "@earendil-works/chord/context";
-import {
-	fauxAssistantMessage as answer,
-	fauxToolCall as call,
-	contentText,
-	type FauxResponseFactory,
-} from "@earendil-works/pi-ai";
+import { respond } from "../src/agent/faux.ts";
 import { parseUpgradeIntent } from "../src/agent/intent.ts";
 import { type ModelSettings, scriptedModel, settings, siliconFlow } from "../src/agent/model.ts";
 import {
@@ -16,11 +11,12 @@ import {
 	demoRequest,
 	freezeInput,
 	sameInput,
+	subscriptionAnalysisId,
 	verifySnapshots,
 } from "../src/analysis/snapshots.ts";
 import type { AnalysisTrace } from "../src/analysis/task.ts";
 import { InstanceBusyError } from "../src/runtime/instance-guard.ts";
-import { withAgent } from "../src/runtime/startup.ts";
+import { requireManualSession, withAgent } from "../src/runtime/startup.ts";
 import { exportTrace, inspectSessions } from "./trace.ts";
 
 const [, , root, command, analysisId, projectId, question, start, experiment] = process.argv;
@@ -43,6 +39,7 @@ async function main() {
 			"invalid_input",
 			"agent <目录> <faux|siliconflow|trace|trace-task|recent|export|report|resume-faux|resume-siliconflow> [ID] [项目 问题 [prepared|discover] [--experiment]]",
 		);
+	if (subscriptionAnalysisId.test(analysisId)) throw new AnalysisError("scope_denied", "unauthorized_task");
 	let request: ReturnType<typeof demoRequest> | undefined;
 	let selected: AnalysisInput | undefined;
 	let config: ModelSettings | undefined;
@@ -61,6 +58,7 @@ async function main() {
 	return withAgent(
 		join(root, `analysis-${analysisId}`),
 		async (host) => {
+			if (!inspect) await requireManualSession(host.harness);
 			const saved = await host.lookupAnalysis("demo", analysisId);
 			if (saved && !demoAccess(saved.input)) throw new AnalysisError("scope_denied", "unauthorized_task");
 			if (request && config) {
@@ -141,7 +139,9 @@ async function main() {
 			};
 		},
 		{
-			onTrace: (e) => events.push(e),
+			onTrace(e) {
+				if (e.ownerId === "demo" && e.analysisId === analysisId) events.push(e);
+			},
 			tools: {
 				resolveModel(config, input) {
 					if (
@@ -171,44 +171,6 @@ function sample(project: string, name: string, version: string) {
 	if (version === "2.0.0") return "legacy-2";
 	if (version === "1.1.1") return "symbol-passive";
 	if (version === "1.1.0") return "symbol";
-}
-
-// A repeatable transport for the CLI demo. Only the host evaluates the actual import and decides impact.
-function respond({ packageName, targetVersion }: AnalysisInput): FauxResponseFactory {
-	return ({ messages }) => {
-		const user = messages.find((m) => m.role === "user");
-		const text = user ? contentText(user.content) : "";
-		const tool = (name: string, args: Record<string, string>) => answer(call(name, args), { stopReason: "toolUse" });
-		if (!text.includes('"lock":')) return tool("read_dependency", { packageName });
-		if (!text.includes('"releases":')) return tool("fetch_release_range", { packageName, targetVersion });
-		if (packageName === "yaml") return answer('{"reviewed":["r1"],"changes":[],"locations":[]}');
-		const legacy = targetVersion === "2.0.0";
-		const passive = targetVersion === "1.1.1";
-		const path = legacy ? "example-sdk/legacy" : null;
-		if (text.includes('"queries":[]'))
-			return tool("find_symbol_usage", { packageName, exportName: "parse", ...(path && { importPath: path }) });
-		const evidenceSnippet = legacy
-			? "Removed `parse` from `example-sdk/legacy`."
-			: passive
-				? "The `parse` function has been removed."
-				: "Removed `parse`.";
-		return answer(
-			JSON.stringify({
-				reviewed: ["r1"],
-				changes: [
-					{
-						releaseId: legacy ? 200 : passive ? 111 : 110,
-						evidenceRef: "r1",
-						changeType: "removal",
-						exportName: "parse",
-						importPath: path,
-						evidenceSnippet,
-					},
-				],
-				locations: [],
-			}),
-		);
-	};
 }
 
 try {

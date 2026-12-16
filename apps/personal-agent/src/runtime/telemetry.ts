@@ -35,6 +35,7 @@ const events = [
 	"agent_end",
 	"computed",
 	"report_drafted",
+	"inbox_drafted",
 	...outcomes,
 ];
 

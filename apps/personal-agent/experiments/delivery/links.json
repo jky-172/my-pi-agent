@@ -1,0 +1,75 @@
+{
+  "scope": "Local Markdown destinations in the listed delivery documents, exact Git paths, headings and line ranges, PNG signatures. Remote URLs excluded.",
+  "links": 591,
+  "fragments": 38,
+  "uniquePng": 14,
+  "documents": {
+    "README.md": {
+      "links": 28,
+      "anchors": 2,
+      "png": 2,
+      "external": 3
+    },
+    "personal-dependency-agent-mvp.md": {
+      "links": 18,
+      "anchors": 5,
+      "png": 0,
+      "external": 1
+    },
+    "docs/personal-agent-overview.md": {
+      "links": 18,
+      "anchors": 2,
+      "png": 0,
+      "external": 0
+    },
+    "apps/personal-agent/README.md": {
+      "links": 74,
+      "anchors": 15,
+      "png": 0,
+      "external": 1
+    },
+    "apps/personal-agent/docs/architecture.md": {
+      "links": 75,
+      "anchors": 0,
+      "png": 0,
+      "external": 0
+    },
+    "apps/personal-agent/docs/demo-guide.md": {
+      "links": 26,
+      "anchors": 5,
+      "png": 14,
+      "external": 0
+    },
+    "apps/personal-agent/docs/fault-injection.md": {
+      "links": 14,
+      "anchors": 1,
+      "png": 0,
+      "external": 0
+    },
+    "apps/personal-agent/docs/interview.md": {
+      "links": 65,
+      "anchors": 6,
+      "png": 0,
+      "external": 0
+    },
+    "apps/personal-agent/experiments/delivery/inventory.md": {
+      "links": 182,
+      "anchors": 1,
+      "png": 0,
+      "external": 0
+    },
+    "apps/personal-agent/experiments/delivery/metrics.md": {
+      "links": 22,
+      "anchors": 0,
+      "png": 0,
+      "external": 0
+    },
+    "apps/personal-agent/experiments/delivery/report.md": {
+      "links": 69,
+      "anchors": 1,
+      "png": 14,
+      "external": 0
+    }
+  },
+  "failures": []
+}

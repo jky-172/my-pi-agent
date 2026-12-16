@@ -1,0 +1,1122 @@
+{
+  "at": "2026-12-15T09:36:51.326Z",
+  "node": "v24.23.0",
+  "browser": "Chrome/159.0.8154.59",
+  "analysis": "帮我分析 example-sdk 升级到 2.0.0 的影响。",
+  "delegation": "以后帮我持续关注 example-sdk，只有新版移除了我正在使用的 API 时才提醒我。",
+  "correction": "这条提醒误报了，我们使用的是另一个入口。",
+  "trace": {
+    "taskId": 10,
+    "traceId": "8f1f5a7d-067a-443b-bc5e-f2cccc998ffc",
+    "analysisId": "3b058834-75a4-4b80-a36f-549624a0e677",
+    "skillVersion": "static-imports-2",
+    "extractorVersion": "rules-2",
+    "provider": "faux",
+    "promptVersion": "upgrade-4",
+    "recoveries": 0,
+    "observation": "recorded",
+    "observedRuleTools": null,
+    "phases": [
+      {
+        "phase": "read_dependency",
+        "startedAt": "2026-12-15T09:36:24.588Z",
+        "durationMs": 31.469,
+        "outcome": "committed",
+        "next": "load_releases"
+      },
+      {
+        "phase": "load_releases",
+        "startedAt": "2026-12-15T09:36:24.621Z",
+        "durationMs": 11.115,
+        "outcome": "committed",
+        "next": "agent_analysis"
+      },
+      {
+        "phase": "agent_analysis",
+        "startedAt": "2026-12-15T09:36:24.632Z",
+        "durationMs": 1420.193,
+        "outcome": "committed",
+        "next": "assess_impact"
+      },
+      {
+        "phase": "assess_impact",
+        "startedAt": "2026-12-15T09:36:26.054Z",
+        "durationMs": 16.521,
+        "outcome": "committed",
+        "next": "finalize"
+      },
+      {
+        "phase": "finalize",
+        "startedAt": "2026-12-15T09:36:26.070Z",
+        "durationMs": 14.291,
+        "outcome": "committed"
+      }
+    ],
+    "budget": {
+      "attempts": 2,
+      "remaining": 2,
+      "unknown": 0,
+      "tokens": {
+        "total": null,
+        "missing": 2
+      },
+      "httpRequests": 0,
+      "charged": 3,
+      "executed": 3,
+      "reused": 0
+    },
+    "attempts": [
+      {
+        "number": 1,
+        "status": "toolUse",
+        "settlement": "settled",
+        "durationMs": 659.9610000000002
+      },
+      {
+        "number": 2,
+        "status": "stop",
+        "settlement": "settled",
+        "durationMs": 666.799
+      }
+    ],
+    "tools": [
+      {
+        "tool": "read_dependency",
+        "origin": "host",
+        "source": "executed",
+        "status": "ok",
+        "startedAt": "2026-12-15T09:36:24.601Z",
+        "durationMs": 9.340599999999995
+      },
+      {
+        "tool": "fetch_release_range",
+        "origin": "host",
+        "source": "executed",
+        "status": "ok",
+        "startedAt": "2026-12-15T09:36:24.622Z",
+        "durationMs": 5.76929999999993
+      },
+      {
+        "tool": "find_symbol_usage",
+        "origin": "model",
+        "source": "executed",
+        "status": "ok",
+        "startedAt": "2026-12-15T09:36:25.325Z",
+        "durationMs": 20.477400000000216
+      }
+    ]
+  },
+  "events": [
+    {
+      "command": "release",
+      "taskId": 19,
+      "line": "任务 #19 已提交报告（affected），可在「最近任务」核对证据与提醒决策。"
+    },
+    {
+      "command": "breaking",
+      "taskId": 23,
+      "line": "任务 #23 已提交报告（affected），可在「最近任务」核对证据与提醒决策。"
+    },
+    {
+      "command": "review",
+      "taskId": 26,
+      "line": "任务 #26 已提交报告（uncertain），可在「最近任务」核对证据与提醒决策。"
+    }
+  ],
+  "beforeStop": {
+    "tasks": [
+      {
+        "taskId": 26,
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "targetVersion": "1.1.0",
+        "installedVersion": "1.0.0",
+        "status": "completed",
+        "terminal": true,
+        "createdAt": 1797327404065,
+        "endedAt": 1797327404098,
+        "provider": "rules",
+        "reportId": "report-26",
+        "impact": "uncertain",
+        "reason": "missing_import_path",
+        "subscriptionId": "7d83128e-b174-442f-a5fc-f12cd7933a79",
+        "releaseId": 110,
+        "ruleVersion": 1,
+        "decision": {
+          "kind": "review",
+          "reason": "missing_import_path"
+        }
+      },
+      {
+        "taskId": 23,
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "targetVersion": "2.1.0",
+        "installedVersion": "1.0.0",
+        "status": "completed",
+        "terminal": true,
+        "createdAt": 1797327399000,
+        "endedAt": 1797327399037,
+        "provider": "rules",
+        "reportId": "report-23",
+        "impact": "affected",
+        "reason": "exact_match",
+        "subscriptionId": "7d83128e-b174-442f-a5fc-f12cd7933a79",
+        "releaseId": 210,
+        "ruleVersion": 1,
+        "decision": {
+          "kind": "skip",
+          "reason": "rule_not_matched"
+        }
+      },
+      {
+        "taskId": 19,
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "targetVersion": "2.0.0",
+        "installedVersion": "1.0.0",
+        "status": "completed",
+        "terminal": true,
+        "createdAt": 1797327393904,
+        "endedAt": 1797327393940,
+        "provider": "rules",
+        "reportId": "report-19",
+        "impact": "affected",
+        "reason": "exact_match",
+        "subscriptionId": "7d83128e-b174-442f-a5fc-f12cd7933a79",
+        "releaseId": 200,
+        "ruleVersion": 1,
+        "decision": {
+          "kind": "notify",
+          "reason": "rule_matched",
+          "notificationId": "notification-19"
+        }
+      },
+      {
+        "taskId": 13,
+        "projectId": "project-a",
+        "packageName": "example-sdk",
+        "targetVersion": "2.0.0",
+        "installedVersion": "1.0.0",
+        "status": "completed",
+        "terminal": true,
+        "createdAt": 1797327386757,
+        "endedAt": 1797327388139,
+        "provider": "faux",
+        "reportId": "report-13",
+        "impact": "not_found",
+        "reason": "no_matching_import"
+      },
+      {
+        "taskId": 10,
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "targetVersion": "2.0.0",
+        "installedVersion": "1.0.0",
+        "status": "completed",
+        "terminal": true,
+        "createdAt": 1797327384567,
+        "endedAt": 1797327386081,
+        "provider": "faux",
+        "reportId": "report-10",
+        "impact": "affected",
+        "reason": "exact_match"
+      }
+    ],
+    "reports": [
+      {
+        "taskId": 26,
+        "reportId": "report-26",
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "installedVersion": "1.0.0",
+        "targetVersion": "1.1.0",
+        "endedAt": 1797327404098,
+        "impact": "uncertain",
+        "impactLevel": "unknown",
+        "reason": "missing_import_path",
+        "skillVersion": "static-imports-2",
+        "extractorVersion": "rules-2",
+        "subscriptionId": "7d83128e-b174-442f-a5fc-f12cd7933a79",
+        "releaseId": 110,
+        "ruleVersion": 1,
+        "rule": {
+          "minimumImpact": "high",
+          "changeTypes": [
+            "removal"
+          ]
+        },
+        "decision": {
+          "kind": "review",
+          "reason": "missing_import_path"
+        },
+        "releases": [
+          {
+            "releaseId": 110,
+            "version": "1.1.0",
+            "tagName": "v1.1.0",
+            "changes": [
+              {
+                "evidenceLevel": "symbol_only",
+                "changeType": "removal",
+                "evidenceSnippet": "Removed `parse`.",
+                "line": 1,
+                "exportName": "parse"
+              }
+            ],
+            "releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v1.1.0",
+            "excerpt": "Removed `parse`."
+          }
+        ],
+        "locations": [
+          {
+            "kind": "candidate",
+            "file": "src/index.ts",
+            "line": 1,
+            "column": 10,
+            "exportName": "parse",
+            "localName": "parseLegacy",
+            "importPath": "example-sdk/legacy",
+            "snippet": "import { parse as parseLegacy } from \"example-sdk/legacy\";"
+          }
+        ],
+        "coverage": {
+          "releases": "complete",
+          "scan": "complete",
+          "gaps": []
+        }
+      },
+      {
+        "taskId": 23,
+        "reportId": "report-23",
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "installedVersion": "1.0.0",
+        "targetVersion": "2.1.0",
+        "endedAt": 1797327399037,
+        "impact": "affected",
+        "impactLevel": "high",
+        "reason": "exact_match",
+        "skillVersion": "static-imports-2",
+        "extractorVersion": "rules-2",
+        "subscriptionId": "7d83128e-b174-442f-a5fc-f12cd7933a79",
+        "releaseId": 210,
+        "ruleVersion": 1,
+        "rule": {
+          "minimumImpact": "high",
+          "changeTypes": [
+            "removal"
+          ]
+        },
+        "decision": {
+          "kind": "skip",
+          "reason": "rule_not_matched"
+        },
+        "releases": [
+          {
+            "releaseId": 200,
+            "version": "2.0.0",
+            "tagName": "v2.0.0",
+            "changes": [
+              {
+                "evidenceLevel": "path_verified",
+                "changeType": "removal",
+                "evidenceSnippet": "Removed `parse` from `example-sdk/legacy`.",
+                "line": 1,
+                "exportName": "parse",
+                "importPath": "example-sdk/legacy"
+              }
+            ],
+            "releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v2.0.0",
+            "excerpt": "Removed `parse` from `example-sdk/legacy`."
+          },
+          {
+            "releaseId": 210,
+            "version": "2.1.0",
+            "tagName": "v2.1.0",
+            "changes": [
+              {
+                "evidenceLevel": "path_verified",
+                "changeType": "breaking",
+                "evidenceSnippet": "Breaking: `parse` in `example-sdk/legacy`.",
+                "line": 1,
+                "exportName": "parse",
+                "importPath": "example-sdk/legacy"
+              }
+            ],
+            "releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v2.1.0",
+            "excerpt": "Breaking: `parse` in `example-sdk/legacy`."
+          }
+        ],
+        "locations": [
+          {
+            "kind": "match",
+            "file": "src/index.ts",
+            "line": 1,
+            "column": 10,
+            "exportName": "parse",
+            "localName": "parseLegacy",
+            "importPath": "example-sdk/legacy",
+            "snippet": "import { parse as parseLegacy } from \"example-sdk/legacy\";"
+          }
+        ],
+        "coverage": {
+          "releases": "complete",
+          "scan": "complete",
+          "gaps": []
+        }
+      },
+      {
+        "taskId": 19,
+        "reportId": "report-19",
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "installedVersion": "1.0.0",
+        "targetVersion": "2.0.0",
+        "endedAt": 1797327393940,
+        "impact": "affected",
+        "impactLevel": "high",
+        "reason": "exact_match",
+        "skillVersion": "static-imports-2",
+        "extractorVersion": "rules-2",
+        "subscriptionId": "7d83128e-b174-442f-a5fc-f12cd7933a79",
+        "releaseId": 200,
+        "ruleVersion": 1,
+        "rule": {
+          "minimumImpact": "high",
+          "changeTypes": [
+            "removal"
+          ]
+        },
+        "decision": {
+          "kind": "notify",
+          "reason": "rule_matched",
+          "notificationId": "notification-19"
+        },
+        "releases": [
+          {
+            "releaseId": 200,
+            "version": "2.0.0",
+            "tagName": "v2.0.0",
+            "changes": [
+              {
+                "evidenceLevel": "path_verified",
+                "changeType": "removal",
+                "evidenceSnippet": "Removed `parse` from `example-sdk/legacy`.",
+                "line": 1,
+                "exportName": "parse",
+                "importPath": "example-sdk/legacy"
+              }
+            ],
+            "releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v2.0.0",
+            "excerpt": "Removed `parse` from `example-sdk/legacy`."
+          }
+        ],
+        "locations": [
+          {
+            "kind": "match",
+            "file": "src/index.ts",
+            "line": 1,
+            "column": 10,
+            "exportName": "parse",
+            "localName": "parseLegacy",
+            "importPath": "example-sdk/legacy",
+            "snippet": "import { parse as parseLegacy } from \"example-sdk/legacy\";"
+          }
+        ],
+        "coverage": {
+          "releases": "complete",
+          "scan": "complete",
+          "gaps": []
+        }
+      },
+      {
+        "taskId": 13,
+        "reportId": "report-13",
+        "projectId": "project-a",
+        "packageName": "example-sdk",
+        "installedVersion": "1.0.0",
+        "targetVersion": "2.0.0",
+        "endedAt": 1797327388139,
+        "impact": "not_found",
+        "impactLevel": "none",
+        "reason": "no_matching_import",
+        "advice": "已扫描的静态命名导入未命中，升级前仍需运行项目测试。",
+        "skillVersion": "static-imports-2",
+        "extractorVersion": "rules-2",
+        "releases": [
+          {
+            "releaseId": 200,
+            "version": "2.0.0",
+            "tagName": "v2.0.0",
+            "changes": [
+              {
+                "evidenceLevel": "path_verified",
+                "changeType": "removal",
+                "evidenceSnippet": "Removed `parse` from `example-sdk/legacy`.",
+                "line": 1,
+                "exportName": "parse",
+                "importPath": "example-sdk/legacy"
+              }
+            ],
+            "releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v2.0.0",
+            "excerpt": "Removed `parse` from `example-sdk/legacy`."
+          }
+        ],
+        "locations": [
+          {
+            "kind": "different_path",
+            "file": "src/index.ts",
+            "line": 1,
+            "column": 10,
+            "exportName": "parse",
+            "localName": "parse",
+            "importPath": "example-sdk",
+            "snippet": "import { parse } from \"example-sdk\";"
+          }
+        ],
+        "coverage": {
+          "releases": "complete",
+          "scan": "complete",
+          "candidates": {
+            "outcome": "candidates",
+            "reviewed": 1,
+            "missing": 0,
+            "omitted": 0
+          },
+          "gaps": []
+        }
+      },
+      {
+        "taskId": 10,
+        "reportId": "report-10",
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "installedVersion": "1.0.0",
+        "targetVersion": "2.0.0",
+        "endedAt": 1797327386081,
+        "impact": "affected",
+        "impactLevel": "high",
+        "reason": "exact_match",
+        "advice": "升级前核对上游迁移说明，确认替代入口，再修改列出的导入。",
+        "skillVersion": "static-imports-2",
+        "extractorVersion": "rules-2",
+        "releases": [
+          {
+            "releaseId": 200,
+            "version": "2.0.0",
+            "tagName": "v2.0.0",
+            "changes": [
+              {
+                "evidenceLevel": "path_verified",
+                "changeType": "removal",
+                "evidenceSnippet": "Removed `parse` from `example-sdk/legacy`.",
+                "line": 1,
+                "exportName": "parse",
+                "importPath": "example-sdk/legacy"
+              }
+            ],
+            "releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v2.0.0",
+            "excerpt": "Removed `parse` from `example-sdk/legacy`."
+          }
+        ],
+        "locations": [
+          {
+            "kind": "match",
+            "file": "src/index.ts",
+            "line": 1,
+            "column": 10,
+            "exportName": "parse",
+            "localName": "parseLegacy",
+            "importPath": "example-sdk/legacy",
+            "snippet": "import { parse as parseLegacy } from \"example-sdk/legacy\";"
+          }
+        ],
+        "coverage": {
+          "releases": "complete",
+          "scan": "complete",
+          "candidates": {
+            "outcome": "candidates",
+            "reviewed": 1,
+            "missing": 0,
+            "omitted": 0
+          },
+          "gaps": []
+        }
+      }
+    ],
+    "feedback": [
+      {
+        "feedbackId": "d28db5fa-36be-42da-aad9-ed2ea8f21ed4",
+        "createdAt": 1797327405786,
+        "reportId": "report-19",
+        "feedbackType": "false_positive",
+        "userComment": "演示反馈，待人工核实。\n这条提醒误报了，我们使用的是另一个入口。",
+        "expectedImpact": "not_found",
+        "expectedNotification": "skip",
+        "status": "recorded",
+        "projectId": "project-b",
+        "taskId": 19,
+        "analysisId": "event_7d83128e-b174-442f-a5fc-f12cd7933a79_200",
+        "originalImpact": "affected",
+        "skillVersion": "static-imports-2",
+        "extractorVersion": "rules-2",
+        "subscriptionId": "7d83128e-b174-442f-a5fc-f12cd7933a79",
+        "releaseId": 200,
+        "ruleVersion": 1,
+        "replay": "complete"
+      }
+    ],
+    "subscriptions": [
+      {
+        "subscriptionId": "7d83128e-b174-442f-a5fc-f12cd7933a79",
+        "revision": 1,
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "installedVersion": "1.0.0",
+        "status": "active",
+        "rule": {
+          "minimumImpact": "high",
+          "changeTypes": [
+            "removal"
+          ]
+        },
+        "ruleVersion": 1,
+        "intervalMs": 5000
+      }
+    ],
+    "inbox": [
+      {
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "taskId": 19,
+        "reportId": "report-19",
+        "targetVersion": "2.0.0",
+        "createdAt": 1797327393939,
+        "reason": "rule_matched",
+        "ruleVersion": 1,
+        "notificationId": "notification-19",
+        "read": false,
+        "impactLevel": "high",
+        "changeType": "removal",
+        "file": "src/index.ts",
+        "line": 1
+      }
+    ],
+    "pending": [
+      {
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "taskId": 26,
+        "reportId": "report-26",
+        "targetVersion": "1.1.0",
+        "createdAt": 1797327404098,
+        "reason": "missing_import_path",
+        "ruleVersion": 1,
+        "evidenceSnippet": "Removed `parse`."
+      }
+    ]
+  },
+  "afterRestart": {
+    "tasks": [
+      {
+        "taskId": 26,
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "targetVersion": "1.1.0",
+        "installedVersion": "1.0.0",
+        "status": "completed",
+        "terminal": true,
+        "createdAt": 1797327404065,
+        "endedAt": 1797327404098,
+        "provider": "rules",
+        "reportId": "report-26",
+        "impact": "uncertain",
+        "reason": "missing_import_path",
+        "subscriptionId": "7d83128e-b174-442f-a5fc-f12cd7933a79",
+        "releaseId": 110,
+        "ruleVersion": 1,
+        "decision": {
+          "kind": "review",
+          "reason": "missing_import_path"
+        }
+      },
+      {
+        "taskId": 23,
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "targetVersion": "2.1.0",
+        "installedVersion": "1.0.0",
+        "status": "completed",
+        "terminal": true,
+        "createdAt": 1797327399000,
+        "endedAt": 1797327399037,
+        "provider": "rules",
+        "reportId": "report-23",
+        "impact": "affected",
+        "reason": "exact_match",
+        "subscriptionId": "7d83128e-b174-442f-a5fc-f12cd7933a79",
+        "releaseId": 210,
+        "ruleVersion": 1,
+        "decision": {
+          "kind": "skip",
+          "reason": "rule_not_matched"
+        }
+      },
+      {
+        "taskId": 19,
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "targetVersion": "2.0.0",
+        "installedVersion": "1.0.0",
+        "status": "completed",
+        "terminal": true,
+        "createdAt": 1797327393904,
+        "endedAt": 1797327393940,
+        "provider": "rules",
+        "reportId": "report-19",
+        "impact": "affected",
+        "reason": "exact_match",
+        "subscriptionId": "7d83128e-b174-442f-a5fc-f12cd7933a79",
+        "releaseId": 200,
+        "ruleVersion": 1,
+        "decision": {
+          "kind": "notify",
+          "reason": "rule_matched",
+          "notificationId": "notification-19"
+        }
+      },
+      {
+        "taskId": 13,
+        "projectId": "project-a",
+        "packageName": "example-sdk",
+        "targetVersion": "2.0.0",
+        "installedVersion": "1.0.0",
+        "status": "completed",
+        "terminal": true,
+        "createdAt": 1797327386757,
+        "endedAt": 1797327388139,
+        "provider": "faux",
+        "reportId": "report-13",
+        "impact": "not_found",
+        "reason": "no_matching_import"
+      },
+      {
+        "taskId": 10,
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "targetVersion": "2.0.0",
+        "installedVersion": "1.0.0",
+        "status": "completed",
+        "terminal": true,
+        "createdAt": 1797327384567,
+        "endedAt": 1797327386081,
+        "provider": "faux",
+        "reportId": "report-10",
+        "impact": "affected",
+        "reason": "exact_match"
+      }
+    ],
+    "reports": [
+      {
+        "taskId": 26,
+        "reportId": "report-26",
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "installedVersion": "1.0.0",
+        "targetVersion": "1.1.0",
+        "endedAt": 1797327404098,
+        "impact": "uncertain",
+        "impactLevel": "unknown",
+        "reason": "missing_import_path",
+        "skillVersion": "static-imports-2",
+        "extractorVersion": "rules-2",
+        "subscriptionId": "7d83128e-b174-442f-a5fc-f12cd7933a79",
+        "releaseId": 110,
+        "ruleVersion": 1,
+        "rule": {
+          "minimumImpact": "high",
+          "changeTypes": [
+            "removal"
+          ]
+        },
+        "decision": {
+          "kind": "review",
+          "reason": "missing_import_path"
+        },
+        "releases": [
+          {
+            "releaseId": 110,
+            "version": "1.1.0",
+            "tagName": "v1.1.0",
+            "changes": [
+              {
+                "evidenceLevel": "symbol_only",
+                "changeType": "removal",
+                "evidenceSnippet": "Removed `parse`.",
+                "line": 1,
+                "exportName": "parse"
+              }
+            ],
+            "releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v1.1.0",
+            "excerpt": "Removed `parse`."
+          }
+        ],
+        "locations": [
+          {
+            "kind": "candidate",
+            "file": "src/index.ts",
+            "line": 1,
+            "column": 10,
+            "exportName": "parse",
+            "localName": "parseLegacy",
+            "importPath": "example-sdk/legacy",
+            "snippet": "import { parse as parseLegacy } from \"example-sdk/legacy\";"
+          }
+        ],
+        "coverage": {
+          "releases": "complete",
+          "scan": "complete",
+          "gaps": []
+        }
+      },
+      {
+        "taskId": 23,
+        "reportId": "report-23",
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "installedVersion": "1.0.0",
+        "targetVersion": "2.1.0",
+        "endedAt": 1797327399037,
+        "impact": "affected",
+        "impactLevel": "high",
+        "reason": "exact_match",
+        "skillVersion": "static-imports-2",
+        "extractorVersion": "rules-2",
+        "subscriptionId": "7d83128e-b174-442f-a5fc-f12cd7933a79",
+        "releaseId": 210,
+        "ruleVersion": 1,
+        "rule": {
+          "minimumImpact": "high",
+          "changeTypes": [
+            "removal"
+          ]
+        },
+        "decision": {
+          "kind": "skip",
+          "reason": "rule_not_matched"
+        },
+        "releases": [
+          {
+            "releaseId": 200,
+            "version": "2.0.0",
+            "tagName": "v2.0.0",
+            "changes": [
+              {
+                "evidenceLevel": "path_verified",
+                "changeType": "removal",
+                "evidenceSnippet": "Removed `parse` from `example-sdk/legacy`.",
+                "line": 1,
+                "exportName": "parse",
+                "importPath": "example-sdk/legacy"
+              }
+            ],
+            "releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v2.0.0",
+            "excerpt": "Removed `parse` from `example-sdk/legacy`."
+          },
+          {
+            "releaseId": 210,
+            "version": "2.1.0",
+            "tagName": "v2.1.0",
+            "changes": [
+              {
+                "evidenceLevel": "path_verified",
+                "changeType": "breaking",
+                "evidenceSnippet": "Breaking: `parse` in `example-sdk/legacy`.",
+                "line": 1,
+                "exportName": "parse",
+                "importPath": "example-sdk/legacy"
+              }
+            ],
+            "releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v2.1.0",
+            "excerpt": "Breaking: `parse` in `example-sdk/legacy`."
+          }
+        ],
+        "locations": [
+          {
+            "kind": "match",
+            "file": "src/index.ts",
+            "line": 1,
+            "column": 10,
+            "exportName": "parse",
+            "localName": "parseLegacy",
+            "importPath": "example-sdk/legacy",
+            "snippet": "import { parse as parseLegacy } from \"example-sdk/legacy\";"
+          }
+        ],
+        "coverage": {
+          "releases": "complete",
+          "scan": "complete",
+          "gaps": []
+        }
+      },
+      {
+        "taskId": 19,
+        "reportId": "report-19",
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "installedVersion": "1.0.0",
+        "targetVersion": "2.0.0",
+        "endedAt": 1797327393940,
+        "impact": "affected",
+        "impactLevel": "high",
+        "reason": "exact_match",
+        "skillVersion": "static-imports-2",
+        "extractorVersion": "rules-2",
+        "subscriptionId": "7d83128e-b174-442f-a5fc-f12cd7933a79",
+        "releaseId": 200,
+        "ruleVersion": 1,
+        "rule": {
+          "minimumImpact": "high",
+          "changeTypes": [
+            "removal"
+          ]
+        },
+        "decision": {
+          "kind": "notify",
+          "reason": "rule_matched",
+          "notificationId": "notification-19"
+        },
+        "releases": [
+          {
+            "releaseId": 200,
+            "version": "2.0.0",
+            "tagName": "v2.0.0",
+            "changes": [
+              {
+                "evidenceLevel": "path_verified",
+                "changeType": "removal",
+                "evidenceSnippet": "Removed `parse` from `example-sdk/legacy`.",
+                "line": 1,
+                "exportName": "parse",
+                "importPath": "example-sdk/legacy"
+              }
+            ],
+            "releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v2.0.0",
+            "excerpt": "Removed `parse` from `example-sdk/legacy`."
+          }
+        ],
+        "locations": [
+          {
+            "kind": "match",
+            "file": "src/index.ts",
+            "line": 1,
+            "column": 10,
+            "exportName": "parse",
+            "localName": "parseLegacy",
+            "importPath": "example-sdk/legacy",
+            "snippet": "import { parse as parseLegacy } from \"example-sdk/legacy\";"
+          }
+        ],
+        "coverage": {
+          "releases": "complete",
+          "scan": "complete",
+          "gaps": []
+        }
+      },
+      {
+        "taskId": 13,
+        "reportId": "report-13",
+        "projectId": "project-a",
+        "packageName": "example-sdk",
+        "installedVersion": "1.0.0",
+        "targetVersion": "2.0.0",
+        "endedAt": 1797327388139,
+        "impact": "not_found",
+        "impactLevel": "none",
+        "reason": "no_matching_import",
+        "advice": "已扫描的静态命名导入未命中，升级前仍需运行项目测试。",
+        "skillVersion": "static-imports-2",
+        "extractorVersion": "rules-2",
+        "releases": [
+          {
+            "releaseId": 200,
+            "version": "2.0.0",
+            "tagName": "v2.0.0",
+            "changes": [
+              {
+                "evidenceLevel": "path_verified",
+                "changeType": "removal",
+                "evidenceSnippet": "Removed `parse` from `example-sdk/legacy`.",
+                "line": 1,
+                "exportName": "parse",
+                "importPath": "example-sdk/legacy"
+              }
+            ],
+            "releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v2.0.0",
+            "excerpt": "Removed `parse` from `example-sdk/legacy`."
+          }
+        ],
+        "locations": [
+          {
+            "kind": "different_path",
+            "file": "src/index.ts",
+            "line": 1,
+            "column": 10,
+            "exportName": "parse",
+            "localName": "parse",
+            "importPath": "example-sdk",
+            "snippet": "import { parse } from \"example-sdk\";"
+          }
+        ],
+        "coverage": {
+          "releases": "complete",
+          "scan": "complete",
+          "candidates": {
+            "outcome": "candidates",
+            "reviewed": 1,
+            "missing": 0,
+            "omitted": 0
+          },
+          "gaps": []
+        }
+      },
+      {
+        "taskId": 10,
+        "reportId": "report-10",
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "installedVersion": "1.0.0",
+        "targetVersion": "2.0.0",
+        "endedAt": 1797327386081,
+        "impact": "affected",
+        "impactLevel": "high",
+        "reason": "exact_match",
+        "advice": "升级前核对上游迁移说明，确认替代入口，再修改列出的导入。",
+        "skillVersion": "static-imports-2",
+        "extractorVersion": "rules-2",
+        "releases": [
+          {
+            "releaseId": 200,
+            "version": "2.0.0",
+            "tagName": "v2.0.0",
+            "changes": [
+              {
+                "evidenceLevel": "path_verified",
+                "changeType": "removal",
+                "evidenceSnippet": "Removed `parse` from `example-sdk/legacy`.",
+                "line": 1,
+                "exportName": "parse",
+                "importPath": "example-sdk/legacy"
+              }
+            ],
+            "releaseUrl": "https://example.invalid/synthetic/example-sdk/releases/tag/v2.0.0",
+            "excerpt": "Removed `parse` from `example-sdk/legacy`."
+          }
+        ],
+        "locations": [
+          {
+            "kind": "match",
+            "file": "src/index.ts",
+            "line": 1,
+            "column": 10,
+            "exportName": "parse",
+            "localName": "parseLegacy",
+            "importPath": "example-sdk/legacy",
+            "snippet": "import { parse as parseLegacy } from \"example-sdk/legacy\";"
+          }
+        ],
+        "coverage": {
+          "releases": "complete",
+          "scan": "complete",
+          "candidates": {
+            "outcome": "candidates",
+            "reviewed": 1,
+            "missing": 0,
+            "omitted": 0
+          },
+          "gaps": []
+        }
+      }
+    ],
+    "feedback": [
+      {
+        "feedbackId": "d28db5fa-36be-42da-aad9-ed2ea8f21ed4",
+        "createdAt": 1797327405786,
+        "reportId": "report-19",
+        "feedbackType": "false_positive",
+        "userComment": "演示反馈，待人工核实。\n这条提醒误报了，我们使用的是另一个入口。",
+        "expectedImpact": "not_found",
+        "expectedNotification": "skip",
+        "status": "recorded",
+        "projectId": "project-b",
+        "taskId": 19,
+        "analysisId": "event_7d83128e-b174-442f-a5fc-f12cd7933a79_200",
+        "originalImpact": "affected",
+        "skillVersion": "static-imports-2",
+        "extractorVersion": "rules-2",
+        "subscriptionId": "7d83128e-b174-442f-a5fc-f12cd7933a79",
+        "releaseId": 200,
+        "ruleVersion": 1,
+        "replay": "complete"
+      }
+    ],
+    "subscriptions": [
+      {
+        "subscriptionId": "7d83128e-b174-442f-a5fc-f12cd7933a79",
+        "revision": 1,
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "installedVersion": "1.0.0",
+        "status": "active",
+        "rule": {
+          "minimumImpact": "high",
+          "changeTypes": [
+            "removal"
+          ]
+        },
+        "ruleVersion": 1,
+        "intervalMs": 5000
+      }
+    ],
+    "inbox": [
+      {
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "taskId": 19,
+        "reportId": "report-19",
+        "targetVersion": "2.0.0",
+        "createdAt": 1797327393939,
+        "reason": "rule_matched",
+        "ruleVersion": 1,
+        "notificationId": "notification-19",
+        "read": false,
+        "impactLevel": "high",
+        "changeType": "removal",
+        "file": "src/index.ts",
+        "line": 1
+      }
+    ],
+    "pending": [
+      {
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "taskId": 26,
+        "reportId": "report-26",
+        "targetVersion": "1.1.0",
+        "createdAt": 1797327404098,
+        "reason": "missing_import_path",
+        "ruleVersion": 1,
+        "evidenceSnippet": "Removed `parse`."
+      }
+    ]
+  },
+  "fresh": {
+    "tasks": [],
+    "reports": [],
+    "feedback": [],
+    "subscriptions": [],
+    "inbox": [],
+    "pending": []
+  }
+}

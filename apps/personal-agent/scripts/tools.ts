@@ -14,7 +14,7 @@ import {
 } from "../src/analysis/snapshots.ts";
 import type { AnalysisTrace } from "../src/analysis/task.ts";
 import { fixtures } from "../src/dataset.ts";
-import { type Agent, withAgent } from "../src/runtime/startup.ts";
+import { type Agent, requireManualSession, withAgent } from "../src/runtime/startup.ts";
 import { fetchReleaseRange, readRelease } from "../src/tools/fetch-release-range.ts";
 import { createUsageSearch } from "../src/tools/find-symbol-usage.ts";
 import { readDependency } from "../src/tools/read-dependency.ts";
@@ -74,6 +74,7 @@ async function main(command: string, arg?: string, path?: string) {
 		return withAgent(
 			arg,
 			async (agent) => {
+				if (command === "github") await requireManualSession(agent.harness);
 				const previous = await agent.lookupAnalysis(yaml.ownerId, yaml.analysisId);
 				if (command === "replay" && !previous?.report) throw new Error("缺少已完成的 GitHub 分析");
 				const input =

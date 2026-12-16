@@ -156,7 +156,7 @@ async function measure(scenario: Scenario) {
 				).length;
 				row.reusedQueries += model.filter((tool) => tool.source === "reused").length;
 				assert.equal(trace.budget.sent, attempts);
-				assert(trace.budget.charged <= trace.config.maxToolCalls);
+				assert(trace.config.maxToolCalls !== null && trace.budget.charged <= trace.config.maxToolCalls);
 				if (scenario === "B") {
 					const [location] = record.report.analysis.locations;
 					const expected = previous ? "parseOwnerTwo" : foreignAlias;

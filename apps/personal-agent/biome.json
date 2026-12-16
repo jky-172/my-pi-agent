@@ -6,6 +6,6 @@
 		"lineWidth": 120
 	},
 	"files": {
-		"includes": ["scripts/**", "src/**", "test/**", "*.json"]
+		"includes": ["scripts/**", "src/**", "test/**", "web/src/**", "web/tsconfig.json", "*.json"]
 	}
 }

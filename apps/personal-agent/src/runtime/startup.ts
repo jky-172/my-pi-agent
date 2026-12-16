@@ -6,11 +6,15 @@ import { createModels } from "@earendil-works/pi-ai/models";
 import { defineExtension, Harness, type Storage, type TaskId } from "@earendil-works/pi-durable";
 import { openNodeSqliteStorage } from "@earendil-works/pi-durable/storage/sqlite/node";
 import { analysisRequests } from "../analysis/requests.ts";
-import { demoAccess } from "../analysis/snapshots.ts";
+import { AnalysisError, demoAccess } from "../analysis/snapshots.ts";
 import { type AnalysisTrace, createDependencyAnalysisTask, type ToolPolicy } from "../analysis/task.ts";
+import { inbox } from "../inbox/notifications.ts";
 import { createReminder, type Event, type Step } from "../reminder.ts";
+import { type SchedulerOptions, scheduler } from "../scheduler/scheduler.ts";
+import { Subscriptions, subscriptions } from "../subscriptions/subscription.ts";
 import { acquireGuard, InstanceBusyError } from "./instance-guard.ts";
 import { openAnalysisTelemetry } from "./telemetry.ts";
+import { Workbench } from "./workbench.ts";
 
 export type Lifecycle =
 	| "guard_acquiring"
@@ -24,23 +28,44 @@ export type Lifecycle =
 
 type Options = {
 	tools?: ToolPolicy;
+	scheduler?: Omit<SchedulerOptions, "signal">;
 	signal?: AbortSignal;
 	onStep?: (step: Step) => void;
 	onTrace?: (event: AnalysisTrace) => void;
 	observe?: (event: Lifecycle, elapsedMs?: number) => void;
 };
-export type Agent = ReturnType<typeof analysisRequests> & {
+export type Agent = Omit<ReturnType<typeof analysisRequests>, "admit"> & {
+	subscriptions: ReturnType<typeof subscriptions>;
+	scheduler: ReturnType<typeof scheduler>;
+	inbox: ReturnType<typeof inbox>;
 	authorize: NonNullable<ToolPolicy["authorize"]>;
 	directory: string;
 	harness: Harness;
 	enqueue(input: Event): Promise<TaskId>;
 };
 
-export function runService(directory: string, serve: (agent: Agent) => Promise<void>, options?: Options) {
+// Both resume and waitForTask wake the entire session. Even a cancelled subscription can own pending work.
+export async function requireManualSession(harness: Harness) {
+	if ((await harness.snapshot(Subscriptions, context))?.items.length)
+		throw new AnalysisError("scope_denied", "subscription_host_required");
+	if (await harness.snapshot(Workbench, context)) throw new AnalysisError("scope_denied", "workbench_host_required");
+}
+
+export function runService(
+	directory: string,
+	serve: (agent: Agent) => Promise<void>,
+	options?: Options & { beforeResume?: (agent: Agent) => Promise<void> },
+) {
 	return withAgent(
 		directory,
 		async (agent) => {
+			if (!options?.tools?.authorize) await requireManualSession(agent.harness);
+			// A specialized host must reject an incompatible session before any background work starts.
+			await options?.beforeResume?.(agent);
+			options?.signal?.throwIfAborted();
 			agent.harness.resume();
+			await agent.scheduler.start();
+			options?.signal?.throwIfAborted();
 			await serve(agent);
 		},
 		options,
@@ -71,13 +96,14 @@ export async function withAgent<T>(
 		observe?.("guard_acquired", performance.now() - start);
 		const reminder = createReminder(options.onStep ?? (() => {}));
 		observation = await openAnalysisTelemetry(guard.directory);
+		const policy = options.tools ?? {};
 		const analysis = createDependencyAnalysisTask(
 			guard.directory,
 			(event) => {
 				observation?.record(event);
 				options.onTrace?.(event);
 			},
-			options.tools,
+			policy,
 		);
 		reminder.registry.install(defineExtension({ name: "dependency-analysis", tasks: [analysis] }));
 		storage = await openNodeSqliteStorage(join(guard.directory, "session.sqlite"));
@@ -90,13 +116,25 @@ export async function withAgent<T>(
 		harness = opened;
 		observe?.("harness_ready");
 		signal?.throwIfAborted();
-		return await use({
-			authorize: options.tools?.authorize ?? demoAccess,
-			directory: guard.directory,
-			harness,
-			enqueue: (input) => reminder.enqueue(opened, input),
-			...analysisRequests(opened, analysis, guard.directory, options.tools, observation),
+		const { admit, ...requests } = analysisRequests(opened, analysis, guard.directory, policy, observation);
+		const checks = scheduler(opened, guard.directory, policy, admit, {
+			...options.scheduler,
+			signal,
 		});
+		try {
+			return await use({
+				authorize: (scope) => (policy.authorize ?? demoAccess)(scope),
+				directory: guard.directory,
+				harness,
+				enqueue: (input) => reminder.enqueue(opened, input),
+				...requests,
+				subscriptions: subscriptions(opened, guard.directory, policy, options.scheduler?.now ?? Date.now),
+				scheduler: checks,
+				inbox: inbox(opened, guard.directory, policy),
+			});
+		} finally {
+			await checks.stop();
+		}
 	} finally {
 		try {
 			// Once open succeeds the Harness owns Storage, including the final writes at close.

@@ -5,6 +5,8 @@ import semver from "semver";
 import { type AgentCheckpoint, type AgentJournal, markInterrupted, newJournal } from "../agent/analysis-agent.ts";
 import { publishJournal } from "../agent/budget.ts";
 import type { ResolveModel } from "../agent/model.ts";
+import { type Decision, decide, Inbox } from "../inbox/decision.ts";
+import type { Trigger } from "../subscriptions/subscription.ts";
 import { fetchReleaseRange, type ReleaseRange } from "../tools/fetch-release-range.ts";
 import type { ToolContext, ToolName } from "../tools/protocol.ts";
 import { type Dependency, readDependency } from "../tools/read-dependency.ts";
@@ -16,6 +18,7 @@ import {
 	AnalysisError,
 	type AnalysisInput,
 	extractChangesFromReleases,
+	subscriptionAnalysisId,
 	validateInput,
 	verifySnapshots,
 } from "./snapshots.ts";
@@ -76,6 +79,7 @@ export type AnalysisTrace = {
 		| "authorized"
 		| "computed"
 		| "report_drafted"
+		| "inbox_drafted"
 		| "committed"
 		| "failed"
 		| "agent"
@@ -100,6 +104,8 @@ export type AnalysisTrace = {
 
 export type AnalysisRecord = {
 	evidence: Evidence[];
+	trigger?: Trigger;
+	decision?: Decision;
 	report?: AnalysisReport;
 	journal?: AgentJournal;
 	execution?: ExecutionState;
@@ -138,6 +144,7 @@ export type ToolPolicy = {
 };
 type Compute = (phase: {
 	input: AnalysisInput;
+	trigger?: Trigger;
 	evidence: Evidence[];
 	ctx: ToolContext;
 	trace: (event: ToolTrace) => void;
@@ -191,20 +198,35 @@ export function createDependencyAnalysisTask(
 				kind: "find_usage",
 				value: await findUsage(ctx, requireEvidence(evidence, "extract_changes").value, trace),
 			})),
-			assess_impact: stage(({ evidence, journal }) => {
+			assess_impact: stage(({ input, trigger, evidence, journal }) => {
+				const range = requireEvidence(evidence, "load_releases").value;
 				const value = assessImpact(
 					requireEvidence(evidence, "extract_changes").value,
 					requireEvidence(evidence, "find_usage").value,
-					requireEvidence(evidence, "load_releases").value,
+					range,
 				);
-				if (journal?.issues.length && (value.kind !== "uncertain" || value.evidenceLevel !== "symbol_only"))
+				let reason = journal?.issues[0];
+				// Live collection and extraction have not passed unattended verification (3.4).
+				if (trigger && value.kind !== "uncertain") {
+					if (
+						input.source !== "offline" ||
+						range.coverage.versionHistory !== "fixture" ||
+						!range.repository.startsWith("synthetic/")
+					)
+						reason = "unverified_upstream";
+					else if (
+						!range.releases.some((r) => r.releaseId === trigger.releaseId && r.version === input.targetVersion)
+					)
+						reason = "missing_trigger_release";
+				}
+				if (reason && (value.kind !== "uncertain" || value.evidenceLevel !== "symbol_only"))
 					return {
 						kind: "assess_impact",
 						value: {
 							kind: "uncertain",
 							impactLevel: "unknown",
 							evidenceLevel: "insufficient",
-							reason: journal.issues[0],
+							reason,
 						},
 					};
 				return { kind: "assess_impact", value };
@@ -347,7 +369,7 @@ export function createDependencyAnalysisTask(
 				journal.revision++;
 				if (point) trace("agent", { point });
 			}
-			if (input.agent && execution && execution.runs.at(-1)?.id !== executionId) {
+			if ((input.agent || saved.trigger) && execution && execution.runs.at(-1)?.id !== executionId) {
 				await runtime.commit(
 					async (tx) => {
 						const record = await tx.doc(AnalysisRecords, key, null);
@@ -370,6 +392,14 @@ export function createDependencyAnalysisTask(
 			try {
 				// Revalidate the pinned strategy and input version on persisted records, too.
 				validateInput(input);
+				// A missing or mismatched stored binding must never downgrade a subscription to a manual report.
+				const { trigger } = saved;
+				if (
+					trigger
+						? analysisId !== `event_${trigger.subscriptionId}_${trigger.releaseId}`
+						: subscriptionAnalysisId.test(analysisId)
+				)
+					throw new AnalysisError("invalid_input", "missing_subscription_trigger");
 				// A legacy document cannot prove which tools were granted when the request was accepted.
 				if (!execution?.allowedTools || (input.agent && execution.deadline === undefined))
 					throw new AnalysisError("invalid_input", "missing_execution_policy");
@@ -418,6 +448,7 @@ export function createDependencyAnalysisTask(
 				} else
 					decision = await compute({
 						input,
+						trigger,
 						evidence: previous,
 						ctx: tools,
 						trace(tool) {
@@ -438,6 +469,40 @@ export function createDependencyAnalysisTask(
 					tools,
 					usesQueries || (decision.kind === "verified" && decision.journal.facts.queries.length > 0),
 				);
+				if (decision.kind === "finish") {
+					const { report, result } = decision;
+					const item =
+						trigger &&
+						decide(
+							trigger,
+							report,
+							requireEvidence(previous, "load_releases").value,
+							requireEvidence(previous, "extract_changes").value,
+							requireEvidence(previous, "find_usage").value,
+						);
+					await runtime.commit(async (tx) => {
+						const record = await tx.doc(AnalysisRecords, key, null);
+						record.report = report;
+						trace("report_drafted");
+						if (item) {
+							const { projectId, packageName, targetVersion, projectSnapshotRef, source } = input;
+							const scope = { ownerId, projectId, packageName, targetVersion, projectSnapshotRef, source };
+							(await tx.doc(Inbox, ownerId, null)).items.push({ scope, usesQueries, item });
+							record.decision =
+								item.kind === "notify"
+									? { kind: item.kind, reason: item.reason, notificationId: item.notificationId }
+									: item.kind === "review"
+										? { kind: "review", reason: item.reason }
+										: { kind: "skip", reason: item.reason };
+							trace("inbox_drafted");
+						}
+						// Queuing and reading documents both yield. A revocation invalidates every draft in this commit.
+						requireAccess(tools, usesQueries);
+						return { status: "terminal", outcome: { status: "completed", result } };
+					}, ctx);
+					trace("committed", { impact: result.impact.kind });
+					return;
+				}
 			} catch (cause) {
 				if (runtime.signal.aborted) trace("interrupted");
 				runtime.signal.throwIfAborted();
@@ -481,13 +546,11 @@ export function createDependencyAnalysisTask(
 				deadline.close();
 			}
 			const next: Phase =
-				decision.kind === "finish"
-					? "finalize"
-					: decision.kind === "verified"
-						? "assess_impact"
-						: input.agent && decision.kind === "load_releases"
-							? "agent_analysis"
-							: nextPhase[decision.kind];
+				decision.kind === "verified"
+					? "assess_impact"
+					: input.agent && decision.kind === "load_releases"
+						? "agent_analysis"
+						: nextPhase[decision.kind];
 			await runtime.commit(async (tx) => {
 				const record = await tx.doc(AnalysisRecords, key, null);
 				if (decision.kind === "verified") {
@@ -495,22 +558,14 @@ export function createDependencyAnalysisTask(
 					record.evidence = decision.evidence;
 					return { status: "running", checkpoint: { phase: next } };
 				}
-				if (decision.kind !== "finish") {
-					if (preparation && input.agent) publishJournal(record, input.agent, preparation);
-					record.evidence.push(decision);
-					return { status: "running", checkpoint: { phase: next } };
-				}
-				record.report = decision.report;
-				trace("report_drafted");
-				return { status: "terminal", outcome: { status: "completed", result: decision.result } };
+				if (preparation && input.agent) publishJournal(record, input.agent, preparation);
+				record.evidence.push(decision);
+				return { status: "running", checkpoint: { phase: next } };
 			}, ctx);
-			if (decision.kind === "finish") trace("committed", { impact: decision.result.impact.kind });
-			else {
-				if (decision.kind === "verified")
-					evidenceRefs.splice(0, evidenceRefs.length, ...decision.evidence.map((e) => `${key}/${e.kind}`));
-				else evidenceRefs.push(`${key}/${decision.kind}`);
-				trace("committed", { next });
-			}
+			if (decision.kind === "verified")
+				evidenceRefs.splice(0, evidenceRefs.length, ...decision.evidence.map((e) => `${key}/${e.kind}`));
+			else evidenceRefs.push(`${key}/${decision.kind}`);
+			trace("committed", { next });
 		};
 	}
 }

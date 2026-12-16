@@ -41,6 +41,7 @@ type Options = {
 	timeoutMs: number;
 	signal?: AbortSignal;
 	authorize: () => boolean;
+	onPage?: (received: number) => void;
 };
 
 export async function githubReleases(repository: string, options: Options): Promise<GithubResult> {
@@ -78,6 +79,7 @@ export async function githubReleases(repository: string, options: Options): Prom
 			if (!pageSchema.check(raw) || !appendPage(raw, seen, result.items))
 				return { ...result, reason: "invalid_response" };
 			result.pagesFetched++;
+			options.onPage?.(raw.length);
 			// Only the relation matters. Never follow a URL supplied by a response.
 			if (!/\brel\s*=\s*"?next\b/i.test(response.headers.get("link") ?? "")) return result;
 		}

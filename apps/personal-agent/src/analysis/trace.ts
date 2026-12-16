@@ -49,6 +49,7 @@ const stops = new Set([
 	"dependency_not_declared",
 	"invalid_response",
 	"missing_execution_policy",
+	"missing_subscription_trigger",
 	"upstream_denied",
 	"tool_failure",
 	"invalid_lockfile",
@@ -73,10 +74,50 @@ function digest(value: string) {
 	return createHash("sha256").update(value).digest("hex").slice(0, 16);
 }
 
+export function publicAnalysisId(value: string) {
+	return /^(?:sk[-_]|gh[pousr]_|github_pat_|bearer|AKIA|FAKE[_-])/i.test(value) ? digest(value) : value;
+}
+
+function outcomeReason({ state: { outcome }, report }: RecordView) {
+	switch (outcome?.status) {
+		case "completed":
+			return report?.impact.reason;
+		case "aborted":
+			return "cancelled";
+		case "failed":
+			return safeStop(outcome.error.message, "task_failed");
+		case "faulted": {
+			// Durable persists arbitrary JSON here. A thrown message alone cannot establish a restart limit.
+			const detail = outcome.error.detail;
+			return typeof detail === "object" &&
+				detail !== null &&
+				!Array.isArray(detail) &&
+				detail.reason === "restart_limit"
+				? "restart_limit"
+				: "task_faulted";
+		}
+		case "orphaned":
+			switch (outcome.reason) {
+				case "missing_task":
+				case "task_too_old":
+				case "migration_failed":
+					return outcome.reason;
+				default:
+					return "task_orphaned";
+			}
+	}
+}
+
 export async function analysisTrace(record: RecordView, observation?: Observation) {
 	const { taskId, input, execution, journal, state, report } = record;
-	const config = input.agent;
-	if (execution?.deadline === undefined || !config) return;
+	if (!execution || (input.agent ? execution.deadline === undefined : !record.trigger)) return;
+	const config = input.agent ?? {
+		provider: "rules",
+		modelId: null,
+		promptVersion: null,
+		maxModelAttempts: 0,
+		maxToolCalls: null,
+	};
 	const { traceId, runs, createdAt, deadline } = execution;
 	const spans = await observation?.read(
 		traceId,
@@ -85,12 +126,7 @@ export async function analysisTrace(record: RecordView, observation?: Observatio
 	const phases = spans ?? [];
 	const { outcome } = state;
 	const status = outcome?.status ?? state.status;
-	const reason =
-		outcome?.status === "aborted"
-			? "cancelled"
-			: outcome?.status === "failed"
-				? safeStop(outcome.error.message, "task_failed")
-				: report?.impact.reason;
+	const reason = outcomeReason(record);
 	const attempts = (journal?.attempts ?? []).map((a) => ({
 		attemptId: a.attemptId,
 		executionId: a.executionId,
@@ -178,18 +214,25 @@ export async function analysisTrace(record: RecordView, observation?: Observatio
 	};
 	return {
 		traceId,
-		analysisId: /^(?:sk[-_]|gh[pousr]_|github_pat_|bearer|AKIA|FAKE[_-])/i.test(input.analysisId)
-			? digest(input.analysisId)
-			: input.analysisId,
+		analysisId: publicAnalysisId(input.analysisId),
 		taskId,
 		owner: digest(input.ownerId),
 		project: digest(input.projectId),
 		snapshot: input.projectSnapshotRef,
 		skillVersion: input.skillVersion,
-		ruleVersion: input.extractorVersion,
+		extractorVersion: input.extractorVersion,
+		subscriptionId: record.trigger?.subscriptionId,
+		releaseId: record.trigger?.releaseId,
+		ruleVersion: record.trigger?.ruleVersion,
+		decision: record.decision,
+		// Rule tasks have no model ledger. Missing spans cannot establish that zero tools ran.
+		observedRuleTools:
+			!input.agent && spans?.length
+				? spans.reduce((n, span) => n + span.events.filter((e) => e.name === "tool").length, 0)
+				: null,
 		config,
 		startedAt: new Date(createdAt).toISOString(),
-		deadline: new Date(deadline).toISOString(),
+		deadline: deadline === undefined ? null : new Date(deadline).toISOString(),
 		endedAt: record.endedAt ? new Date(record.endedAt).toISOString() : null,
 		durationMs: record.endedAt ? record.endedAt - createdAt : null,
 		status,
