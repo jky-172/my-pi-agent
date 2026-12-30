@@ -109,6 +109,8 @@ export async function listenWorkbench(agent: Agent, host: WorkbenchHost, ownerId
 			case "/api/subscriptions":
 				return api.subscriptions();
 		}
+		const improvements = /^\/api\/evolution\/([a-z0-9][a-z0-9-]{0,127})$/.exec(path);
+		if (improvements) return api.improvements(improvements[1]);
 		const task = /^\/api\/tasks\/([1-9]\d{0,15})(\/trace)?$/.exec(path);
 		if (task && Number.isSafeInteger(Number(task[1])))
 			return task[2] ? api.history.trace(Number(task[1])) : api.history.get(Number(task[1]));

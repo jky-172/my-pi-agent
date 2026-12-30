@@ -1,0 +1,8 @@
+{"id":"urql","attempt":1,"sequence":1,"kind":"reserved","reserveMicroCny":1499136,"spentBeforeMicroCny":1595128,"time":"2026-12-15T14:19:06.375Z","bodySha256":"fc658c0d22bde386f071da9aff4a4367abca7dbb16826a5a9a2e1cfbf4b7a135"}
+{"id":"urql","attempt":1,"sequence":1,"kind":"timeout","usage":null,"microCny":1499136}
+{"id":"rest-hooks","attempt":1,"sequence":2,"kind":"reserved","reserveMicroCny":1499136,"spentBeforeMicroCny":3094264,"time":"2026-12-15T14:21:06.399Z","bodySha256":"93a29805c403caf7e850ce28bdaae579241e85e75e63403c7af78734a7f36624"}
+{"id":"rest-hooks","attempt":1,"sequence":2,"kind":"timeout","usage":null,"microCny":1499136}
+{"id":"clipboardy","attempt":1,"sequence":3,"kind":"reserved","reserveMicroCny":1499136,"spentBeforeMicroCny":4593400,"time":"2026-12-15T14:23:06.428Z","bodySha256":"a5716c60fe916bb7bf4d406765567ea61b67a518a7938476ee8dd8d0add72172"}
+{"id":"clipboardy","attempt":1,"sequence":3,"kind":"settled","status":200,"usage":{"input":471,"output":3860,"total":4331,"cachedInput":320,"reasoning":3800},"mismatch":false,"microCny":109928,"modelSeen":true}
+{"id":"octokit","attempt":1,"sequence":4,"kind":"reserved","reserveMicroCny":1499136,"spentBeforeMicroCny":4703328,"time":"2026-12-15T14:23:45.681Z","bodySha256":"a0b32098be4a687bed03be525f7b23eba44a4575f165e8104596cc9218bfde21"}
+{"id":"octokit","attempt":1,"sequence":4,"kind":"settled","status":200,"usage":{"input":555,"output":186,"total":741,"cachedInput":320,"reasoning":173},"mismatch":false,"microCny":7728,"modelSeen":true}

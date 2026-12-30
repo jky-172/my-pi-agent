@@ -1,7 +1,7 @@
 // Record a user's claim against one committed report without updating the report or its subscription.
 import { randomUUID } from "node:crypto";
 import { BACKGROUND_CONTEXT as context } from "@earendil-works/chord/context";
-import { defineDocFamily, type Harness } from "@earendil-works/pi-durable";
+import { defineDocFamily, type Harness, type Tx } from "@earendil-works/pi-durable";
 import { compile, obj, oneOf, opt, str } from "@earendil-works/pi-schema";
 import { readNotes } from "../agent/context.ts";
 import { authorizedReport } from "../analysis/report.ts";
@@ -13,8 +13,13 @@ import { readProject } from "../tools/project.ts";
 import { AnalysisError } from "../tools/protocol.ts";
 import type { Feedback, FeedbackRequest } from "./contracts.ts";
 
-type Original = NonNullable<Awaited<ReturnType<typeof authorizedReport>>>;
+export type Original = NonNullable<Awaited<ReturnType<typeof authorizedReport>>>;
 type Entry = FeedbackRequest & Pick<Feedback, "feedbackId" | "reportId" | "createdAt">;
+export type RecordSignal = (
+	tx: Tx,
+	original: Original,
+	entry: Pick<Entry, "feedbackId" | "feedbackType" | "createdAt">,
+) => Promise<void>;
 
 const request = compile(
 	obj({
@@ -44,7 +49,7 @@ const Corrections = defineDocFamily<{ items: Entry[] }, null>({
 	checkpointWhen: (_value, _ops, info) => info.deltasSinceBase >= 100,
 });
 
-export function feedback(harness: Harness, directory: string, policy: ToolPolicy) {
+export function feedback(harness: Harness, directory: string, policy: ToolPolicy, recordSignal?: RecordSignal) {
 	async function submit(ownerId: string, reportId: string, raw: unknown) {
 		if (!request.check(raw)) throw new AnalysisError("invalid_input", "invalid_feedback");
 		// All accepted fields are scalars. Capture them before queuing a read or commit.
@@ -70,6 +75,12 @@ export function feedback(harness: Harness, directory: string, policy: ToolPolicy
 					return { ...prior };
 				}
 				const saved = { ...input, reportId, feedbackId: randomUUID(), createdAt: Date.now() };
+				await recordSignal?.(tx, original, {
+					feedbackId: saved.feedbackId,
+					feedbackType: saved.feedbackType,
+					createdAt: saved.createdAt,
+				});
+				if (!original.allowed()) throw new AnalysisError("scope_denied", "feedback_denied");
 				items.push(saved);
 				return saved;
 			}, context);
@@ -148,7 +159,7 @@ function view(entry: Entry, { report, record }: Original, replay: Feedback["repl
 }
 
 // A retry returns the same correction, but the ability to reopen its evidence can change after a restore.
-function replayStatus(directory: string, { input, report, record }: Original): Feedback["replay"] {
+export function replayStatus(directory: string, { input, report, record }: Original): Feedback["replay"] {
 	const { evidence, trigger } = record;
 	const { taskId, evidenceRefs, releaseSnapshotRefs } = report;
 	const range = evidence.find((item) => item.kind === "load_releases")?.value;

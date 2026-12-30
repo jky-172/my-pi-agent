@@ -1,0 +1,13 @@
+{
+  "source": "https://www.siliconflow.cn/pricing",
+  "pricingHash": "d65a779eac9c67fda827427a69c876ef53eba87d0a66204f529a9ef4bf416cfb",
+  "inputPerMillionCny": 0,
+  "outputPerMillionCny": 0,
+  "model": "Qwen/Qwen3-8B",
+  "checkedAt": "2026-12-15T13:14:36.291Z",
+  "batch": "bfcl",
+  "capCny": 10,
+  "requests": 20,
+  "outputCap": 2048,
+  "maximumCny": 0
+}

@@ -6,7 +6,7 @@ import type { NamedImport } from "../analysis/import-index.ts";
 import { authorizedReport, canReadAnalysis, ownedTask } from "../analysis/report.ts";
 import { type AnalysisRecord, AnalysisRecords, type AnalysisResult, type ToolPolicy } from "../analysis/task.ts";
 import { type AnalysisTimeline, safeStop } from "../analysis/trace.ts";
-import type { Change } from "../extraction.ts";
+import { type Change, evidenceText } from "../extraction.ts";
 import type { Agent } from "../runtime/startup.ts";
 import { type ReleaseRange, readRelease, verifyReleaseOrigin } from "../tools/fetch-release-range.ts";
 import { createUsageSearch } from "../tools/find-symbol-usage.ts";
@@ -160,7 +160,7 @@ function upstreamEvidence(
 			.map((c) => ({
 				evidenceLevel: c.evidenceLevel,
 				changeType: c.changeType,
-				evidenceSnippet: c.evidenceSnippet,
+				evidenceSnippet: evidenceText(c),
 				line: c.sourceLocation.line,
 				exportName: c.evidenceLevel === "insufficient" ? undefined : c.exportName,
 				importPath: c.evidenceLevel === "path_verified" ? c.importPath : undefined,

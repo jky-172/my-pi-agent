@@ -1,0 +1,451 @@
+{
+  "freeze": "bd1023d4e4004f95608c14afc0f056fb734222262a2aeae9ecc8df77f5ff2c12",
+  "code": {
+    "source.ts": "d0a529ebc2fda644f9a52c281db36d3c2d1944c6d8557b5593bac913d3076764",
+    "cases.ts": "cced5046b1448f2b0d2f5294c235438d89b901c2a71e4ecacf7b970345bd8252",
+    "dispatch.ts": "7a39f0fef29d2e95535c5e7bbae681a338086f8f23652beb28eeea19caa46c10",
+    "../registry.ts": "cb1bea2aac8083d2fbec8b0b385fa37e0cf4a8b191aaa38dc0c20db920c59b48",
+    "../../evaluation/flash-budget.ts": "ed28bf95a2210980d990ffb17798ce9a60e79f29f6b8ee0768d06bc1a4455c66",
+    "../../../src/agent/model.ts": "faaddcb56b65be9a11d1443f66b4efc78ccc0432c0286867740e678be7e0c7ba",
+    "../../../src/analysis/frozen-program.ts": "b350717d606535098578924e37152607ef427fbd0d03b6399adf458d55f818e9"
+  },
+  "exclude": {
+    "packages": [
+      "parse5",
+      "entities",
+      "cli-truncate",
+      "slice-ansi",
+      "strtok3",
+      "peek-readable",
+      "decompress",
+      "make-dir",
+      "read-pkg",
+      "parse-json",
+      "restore-cursor",
+      "onetime"
+    ],
+    "repositories": [
+      "inikulin/parse5",
+      "fb55/entities",
+      "sindresorhus/cli-truncate",
+      "chalk/slice-ansi",
+      "borewit/strtok3",
+      "borewit/peek-readable",
+      "kevva/decompress",
+      "sindresorhus/make-dir",
+      "sindresorhus/read-pkg",
+      "sindresorhus/parse-json",
+      "sindresorhus/restore-cursor",
+      "sindresorhus/onetime"
+    ],
+    "screenedNames": [
+      "entities"
+    ]
+  },
+  "sources": [
+    {
+      "caseId": "claims-1",
+      "client": "parse5",
+      "version": "7.1.2",
+      "packageName": "entities",
+      "range": "^4.4.0",
+      "from": "4.5.0",
+      "to": "6.0.1",
+      "downstream": {
+        "name": "parse5",
+        "version": "7.1.2",
+        "registry": "https://registry.npmjs.org/parse5/7.1.2",
+        "tarball": "https://registry.npmjs.org/parse5/-/parse5-7.1.2.tgz",
+        "integrity": "sha512-Czj1WaSVpaoj0wbhMzLmWD69anp2WH7FXMB9n1Sy8/ZFF9jolSQVMu1Ij5WIyGmcBmhk7EOndpO4mIpihVqAXw==",
+        "sha256": "71be0425de25763e8e8224bb142479089bf2ffcf8cf0027a71904af4601085c5",
+        "metadataSha256": "d45879fe926e0b7d30c96d9c7833ee3cd76e31a7b91d7a8fd5139d4fd4f5b4af",
+        "collectedAt": "2026-12-20T13:15:01.180Z",
+        "repo": "inikulin/parse5"
+      },
+      "before": {
+        "name": "entities",
+        "version": "4.5.0",
+        "registry": "https://registry.npmjs.org/entities/4.5.0",
+        "tarball": "https://registry.npmjs.org/entities/-/entities-4.5.0.tgz",
+        "integrity": "sha512-V0hjH4dGPh9Ao5p0MoRY6BVqtwCjhz6vI5LT8AJ55H+4g9/4vbHx1I54fS0XuclLhDHArPQCiMjDxjaL8fPxhw==",
+        "sha256": "6b0c60f7351a0b65bb1fc8dbb9299f09e7ecf6d89103d0651bf369e6f463a632",
+        "metadataSha256": "0453eee559db5cd972febb8e57c1d1b1f186d93a056bdf9650e0823d85df3c8b",
+        "collectedAt": "2026-12-20T13:15:02.807Z",
+        "repo": "fb55/entities"
+      },
+      "after": {
+        "name": "entities",
+        "version": "6.0.1",
+        "registry": "https://registry.npmjs.org/entities/6.0.1",
+        "tarball": "https://registry.npmjs.org/entities/-/entities-6.0.1.tgz",
+        "integrity": "sha512-aN97NXWF6AWBTahfVOIrB/NShkzi5H7F9r1s9mD3cDj4Ko5f2qhhVoYMibXF7GlLveb/D2ioWay8lxI97Ven3g==",
+        "sha256": "a4de957ab0852f6c91eae59a6000ced5a25a04f0b6e1c3062fbad732a6b5479d",
+        "metadataSha256": "c7413f9f8d6f311f6382b7354fdc3885bb9a598b6941e5ed0d8f02308ee6594d",
+        "collectedAt": "2026-12-20T13:15:04.261Z",
+        "repo": "fb55/entities"
+      },
+      "files": [
+        "dist/tree-adapters/default.js",
+        "dist/common/doctype.js",
+        "dist/common/error-codes.js",
+        "dist/common/foreign-content.js",
+        "dist/parser/formatting-element-list.js",
+        "dist/common/html.js",
+        "dist/index.js",
+        "dist/parser/index.js",
+        "dist/serializer/index.js",
+        "dist/tokenizer/index.js",
+        "dist/tree-adapters/interface.js",
+        "dist/parser/open-element-stack.js",
+        "dist/tokenizer/preprocessor.js",
+        "dist/common/token.js",
+        "dist/common/unicode.js"
+      ],
+      "pool": 10,
+      "risks": 10,
+      "gaps": [
+        "computed_member",
+        "possible_forwarding",
+        "published_js_subset",
+        "reexport"
+      ]
+    },
+    {
+      "caseId": "claims-2",
+      "client": "cli-truncate",
+      "version": "3.1.0",
+      "packageName": "slice-ansi",
+      "range": "^5.0.0",
+      "from": "5.0.0",
+      "to": "7.1.0",
+      "downstream": {
+        "name": "cli-truncate",
+        "version": "3.1.0",
+        "registry": "https://registry.npmjs.org/cli-truncate/3.1.0",
+        "tarball": "https://registry.npmjs.org/cli-truncate/-/cli-truncate-3.1.0.tgz",
+        "integrity": "sha512-wfOBkjXteqSnI59oPcJkcPl/ZmwvMMOj340qUIY1SKZCv0B9Cf4D4fAucRkIKQmsIuYK3x1rrgU7MeGRruiuiA==",
+        "sha256": "3931eb6043d9f5b7b1dba60931ff3b48d2ac25c98cec5cbb94433265e133f1e2",
+        "metadataSha256": "f90e55ef1855606d54bc334f6b78ce467d5792b381dff61e792d6db1df6e5042",
+        "collectedAt": "2026-12-20T13:15:04.934Z",
+        "repo": "sindresorhus/cli-truncate"
+      },
+      "before": {
+        "name": "slice-ansi",
+        "version": "5.0.0",
+        "registry": "https://registry.npmjs.org/slice-ansi/5.0.0",
+        "tarball": "https://registry.npmjs.org/slice-ansi/-/slice-ansi-5.0.0.tgz",
+        "integrity": "sha512-FC+lgizVPfie0kkhqUScwRu1O/lF6NOgJmlCgK+/LYxDCTk8sGelYaHDhFcDN+Sn3Cv+3VSa4Byeo+IMCzpMgQ==",
+        "sha256": "e93d87cd0605897854895c62e009a53085319865dcfc4082f9cdc11cd7129f16",
+        "metadataSha256": "fb30b2fa66645d937d7d4aa27fefe83e9b5973bd59e01ce82526b0558c55536d",
+        "collectedAt": "2026-12-20T13:15:05.595Z",
+        "repo": "chalk/slice-ansi"
+      },
+      "after": {
+        "name": "slice-ansi",
+        "version": "7.1.0",
+        "registry": "https://registry.npmjs.org/slice-ansi/7.1.0",
+        "tarball": "https://registry.npmjs.org/slice-ansi/-/slice-ansi-7.1.0.tgz",
+        "integrity": "sha512-bSiSngZ/jWeX93BqeIAbImyTbEihizcwNjFoRUIY/T1wWQsfsm2Vw1agPKylXvQTU7iASGdHhyqRlqQzfz+Htg==",
+        "sha256": "1d21bf63f7cd19a4a8355e22059a3f0c625b38d7fbad344ae952708204b76418",
+        "metadataSha256": "b939c9461950f3eab293152c555879523b3e3c124478bf95994478c99c8400ea",
+        "collectedAt": "2026-12-20T13:15:06.257Z",
+        "repo": "chalk/slice-ansi"
+      },
+      "files": [
+        "index.js"
+      ],
+      "pool": 9,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset"
+      ]
+    },
+    {
+      "caseId": "claims-3",
+      "client": "strtok3",
+      "version": "7.0.0",
+      "packageName": "peek-readable",
+      "range": "^5.0.0",
+      "from": "5.0.0",
+      "to": "7.0.0",
+      "downstream": {
+        "name": "strtok3",
+        "version": "7.0.0",
+        "registry": "https://registry.npmjs.org/strtok3/7.0.0",
+        "tarball": "https://registry.npmjs.org/strtok3/-/strtok3-7.0.0.tgz",
+        "integrity": "sha512-pQ+V+nYQdC5H3Q7qBZAz/MO6lwGhoC2gOAjuouGf/VO0m7vQRh8QNMl2Uf6SwAtzZ9bOw3UIeBukEGNJl5dtXQ==",
+        "sha256": "76ad609c1883de08d0264ea4cc678a9915b9b99ca22a1d03e3561eeb1b5f3fe9",
+        "metadataSha256": "0ab26d31b53ff8d685af8a2e9cef501730baa63c5fa8c126eb9dbab8e1e2fe91",
+        "collectedAt": "2026-12-20T13:15:06.939Z",
+        "repo": "borewit/strtok3"
+      },
+      "before": {
+        "name": "peek-readable",
+        "version": "5.0.0",
+        "registry": "https://registry.npmjs.org/peek-readable/5.0.0",
+        "tarball": "https://registry.npmjs.org/peek-readable/-/peek-readable-5.0.0.tgz",
+        "integrity": "sha512-YtCKvLUOvwtMGmrniQPdO7MwPjgkFBtFIrmfSbYmYuq3tKDV/mcfAhBth1+C3ru7uXIZasc/pHnb+YDYNkkj4A==",
+        "sha256": "6d7b2218235869200213815b851fa432090538ac0abf110cfbdf1db05ea9c0a8",
+        "metadataSha256": "7dfb981bcc75ce811198713af31d7dd19bc7fdb04c4d5f8407ac2e324f7b7048",
+        "collectedAt": "2026-12-20T13:15:07.665Z",
+        "repo": "borewit/peek-readable"
+      },
+      "after": {
+        "name": "peek-readable",
+        "version": "7.0.0",
+        "registry": "https://registry.npmjs.org/peek-readable/7.0.0",
+        "tarball": "https://registry.npmjs.org/peek-readable/-/peek-readable-7.0.0.tgz",
+        "integrity": "sha512-nri2TO5JE3/mRryik9LlHFT53cgHfRK0Lt0BAZQXku/AW3E6XLt2GaY8siWi7dvW/m1z0ecn+J+bpDa9ZN3IsQ==",
+        "sha256": "e7c63e71e3174be8eff66e524339257e7e2a1176c7436e4715a7424257faff65",
+        "metadataSha256": "5aa2daceb0138e437bfa1f76ba2545abfb3c0ce1d5036187b43ba04d417fa24b",
+        "collectedAt": "2026-12-20T13:15:08.461Z",
+        "repo": "borewit/peek-readable"
+      },
+      "files": [
+        "lib/AbstractTokenizer.js",
+        "lib/BufferTokenizer.js",
+        "lib/core.js",
+        "lib/FileTokenizer.js",
+        "lib/FsPromise.js",
+        "lib/index.js",
+        "lib/ReadStreamTokenizer.js",
+        "lib/types.js"
+      ],
+      "pool": 5,
+      "risks": 0,
+      "gaps": [
+        "possible_forwarding",
+        "published_js_subset",
+        "reexport"
+      ]
+    },
+    {
+      "caseId": "claims-4",
+      "client": "decompress",
+      "version": "4.2.1",
+      "packageName": "make-dir",
+      "range": "^1.0.0",
+      "from": "1.3.0",
+      "to": "5.0.0",
+      "downstream": {
+        "name": "decompress",
+        "version": "4.2.1",
+        "registry": "https://registry.npmjs.org/decompress/4.2.1",
+        "tarball": "https://registry.npmjs.org/decompress/-/decompress-4.2.1.tgz",
+        "integrity": "sha512-e48kc2IjU+2Zw8cTb6VZcJQ3lgVbS4uuB1TfCHbiZIP/haNXm+SVyhu+87jts5/3ROpd82GSVCoNs/z8l4ZOaQ==",
+        "sha256": "43c4a69712b86350d861cce7515035d50dc4b915c0ee018713ce2d999e830b1a",
+        "metadataSha256": "9aef2351b611e30b96d4cabb5cfbded63c613820f959b3362ebde99280724921",
+        "collectedAt": "2026-12-20T13:15:09.140Z",
+        "repo": "kevva/decompress"
+      },
+      "before": {
+        "name": "make-dir",
+        "version": "1.3.0",
+        "registry": "https://registry.npmjs.org/make-dir/1.3.0",
+        "tarball": "https://registry.npmjs.org/make-dir/-/make-dir-1.3.0.tgz",
+        "integrity": "sha512-2w31R7SJtieJJnQtGc7RVL2StM2vGYVfqUOvUDxH6bC6aJTxPxTF0GnIgCyu7tjockiUWAYQRbxa7vKn34s5sQ==",
+        "sha256": "c1b63fed665db11f6d87b9e2417be61ea9b915cd16f90f7075689563d647b5be",
+        "metadataSha256": "ed511cd283f18cba9ea0bc417d7df7edaad5ea28bbbbdb4240ba58bdea5808c3",
+        "collectedAt": "2026-12-20T13:15:09.851Z",
+        "repo": "sindresorhus/make-dir"
+      },
+      "after": {
+        "name": "make-dir",
+        "version": "5.0.0",
+        "registry": "https://registry.npmjs.org/make-dir/5.0.0",
+        "tarball": "https://registry.npmjs.org/make-dir/-/make-dir-5.0.0.tgz",
+        "integrity": "sha512-G0yBotnlWVonPClw+tq+xi4K7DZC9n96HjGTBDdHkstAVsDkfZhi1sTvZypXLpyQTbISBkDtK0E5XlUqDsShQg==",
+        "sha256": "4a407f008ebf6e302e13f29b7ac7195c07fd4063df17099fa8c906ee1229783b",
+        "metadataSha256": "f3e52d479a607275e53b52d901ca898d3c41a225992335e561b08ebd41cf68ca",
+        "collectedAt": "2026-12-20T13:15:10.633Z",
+        "repo": "sindresorhus/make-dir"
+      },
+      "files": [
+        "index.js"
+      ],
+      "pool": 4,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "caseId": "claims-5",
+      "client": "read-pkg",
+      "version": "5.2.0",
+      "packageName": "parse-json",
+      "range": "^5.0.0",
+      "from": "5.2.0",
+      "to": "8.1.0",
+      "downstream": {
+        "name": "read-pkg",
+        "version": "5.2.0",
+        "registry": "https://registry.npmjs.org/read-pkg/5.2.0",
+        "tarball": "https://registry.npmjs.org/read-pkg/-/read-pkg-5.2.0.tgz",
+        "integrity": "sha512-Ug69mNOpfvKDAc2Q8DRpMjjzdtrnv9HcSMX+4VsZxD1aZ6ZzrIE7rlzXBtWTyhULSMKg076AW6WR5iZpD0JiOg==",
+        "sha256": "abf43e77ff207bbae82e4bc5fc69a5eedc13c466e3498d737d6310d473bbae41",
+        "metadataSha256": "418d6d1d996a2532e28333c6eb1dd0eb25b40ab14649efe62cf93aadab7d410f",
+        "collectedAt": "2026-12-20T13:15:11.247Z",
+        "repo": "sindresorhus/read-pkg"
+      },
+      "before": {
+        "name": "parse-json",
+        "version": "5.2.0",
+        "registry": "https://registry.npmjs.org/parse-json/5.2.0",
+        "tarball": "https://registry.npmjs.org/parse-json/-/parse-json-5.2.0.tgz",
+        "integrity": "sha512-ayCKvm/phCGxOkYRSCM82iDwct8/EonSEgCSxWxD7ve6jHggsFl4fZVQBPRNgQoKiuV/odhFrGzQXZwbifC8Rg==",
+        "sha256": "06b73684e0fdc2344daa6b718cdbeb3365339deab8ce8d0cc3cf3ff80d7b088d",
+        "metadataSha256": "25c0d650007c97ce5f842fee340d4d8718eba41fe40f206a413e32ad36567ae9",
+        "collectedAt": "2026-12-20T13:15:11.910Z",
+        "repo": "sindresorhus/parse-json"
+      },
+      "after": {
+        "name": "parse-json",
+        "version": "8.1.0",
+        "registry": "https://registry.npmjs.org/parse-json/8.1.0",
+        "tarball": "https://registry.npmjs.org/parse-json/-/parse-json-8.1.0.tgz",
+        "integrity": "sha512-rum1bPifK5SSar35Z6EKZuYPJx85pkNaFrxBK3mwdfSJ1/WKbYrjoW/zTPSjRRamfmVX1ACBIdFAO0VRErW/EA==",
+        "sha256": "5de892f94e94a7c687ccbb08f9ee5f02843a29a41053ed70ba63d62abe73a0c3",
+        "metadataSha256": "50a9c017711f88fb57ccd1abe2257bc5649dcc663316ca916200d9c6ae21755c",
+        "collectedAt": "2026-12-20T13:15:12.870Z",
+        "repo": "sindresorhus/parse-json"
+      },
+      "files": [
+        "index.js"
+      ],
+      "pool": 3,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "caseId": "claims-6",
+      "client": "restore-cursor",
+      "version": "4.0.0",
+      "packageName": "onetime",
+      "range": "^5.1.0",
+      "from": "5.1.2",
+      "to": "7.0.0",
+      "downstream": {
+        "name": "restore-cursor",
+        "version": "4.0.0",
+        "registry": "https://registry.npmjs.org/restore-cursor/4.0.0",
+        "tarball": "https://registry.npmjs.org/restore-cursor/-/restore-cursor-4.0.0.tgz",
+        "integrity": "sha512-I9fPXU9geO9bHOt9pHHOhOkYerIMsmVaWB0rA2AI9ERh/+x/i7MV5HKBNrg+ljO5eoPVgCcnFuRjJ9uH6I/3eg==",
+        "sha256": "d99ad65a7798d2ee0fa1c80d3c4b4502c11c75215180390c345dc385988af607",
+        "metadataSha256": "5f01ee6ab6da30917eb57faabb51f8f5d9ac492c8c3c568e32bc277f4cd284cd",
+        "collectedAt": "2026-12-20T13:15:13.646Z",
+        "repo": "sindresorhus/restore-cursor"
+      },
+      "before": {
+        "name": "onetime",
+        "version": "5.1.2",
+        "registry": "https://registry.npmjs.org/onetime/5.1.2",
+        "tarball": "https://registry.npmjs.org/onetime/-/onetime-5.1.2.tgz",
+        "integrity": "sha512-kbpaSSGJTWdAY5KPVeMOKXSrPtr8C8C7wodJbcsd51jRnmD+GZu8Y0VoU6Dm5Z4vWr0Ig/1NKuWRKf7j5aaYSg==",
+        "sha256": "f059b2ea801cb7b253c4613f43d96cd56ae8dda56faa0999539aa1795725aacd",
+        "metadataSha256": "8c2b1966e61463e6c00318a9219f74b4d5301d40dbf8a8f1ae482bfd1c1bde84",
+        "collectedAt": "2026-12-20T13:15:14.633Z",
+        "repo": "sindresorhus/onetime"
+      },
+      "after": {
+        "name": "onetime",
+        "version": "7.0.0",
+        "registry": "https://registry.npmjs.org/onetime/7.0.0",
+        "tarball": "https://registry.npmjs.org/onetime/-/onetime-7.0.0.tgz",
+        "integrity": "sha512-VXJjc87FScF88uafS3JllDgvAm+c/Slfz06lorj2uAY34rlUu0Nt+v8wreiImcrgAjjIHp1rXpTDlLOGw29WwQ==",
+        "sha256": "e3356974342456a61d909af33b4da6bdba46cfb83f1ba8a039eeb1fba945cdc4",
+        "metadataSha256": "fa5a61b2b4eefe2f16d2f765a95c3fa72300aea6b7fa1a1358e76e11735ed995",
+        "collectedAt": "2026-12-20T13:15:15.261Z",
+        "repo": "sindresorhus/onetime"
+      },
+      "files": [
+        "index.js"
+      ],
+      "pool": 2,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset"
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "id": "claims-1-original",
+      "request": "7fca25b53081679e0e0ffa5f1de2ea128f6d897fbd0bba8d4b83c80596c1c00b",
+      "body": "eb98751b4f851c136177dd44f878b32d166544ddba471a9ef48fee9bf748f575",
+      "bytes": 4703
+    },
+    {
+      "id": "claims-1-detail",
+      "request": "06def9f865dc5f3b4b40059b4b923914588ba2d679ab20f6492e6d916ea7a0c5",
+      "body": "e7d4b6244853edcabbf7f104e603a1bf37117fee927db37bcff84a0c84e52941",
+      "bytes": 4901
+    },
+    {
+      "id": "claims-2-original",
+      "request": "aa26d0dc7277393a2ea2dacec4830fcb20115a11cbd07858d587d631f293b0bd",
+      "body": "ed75ad90614538547dcafd7a9b9186824af6ee677e2a8a38aaea06e6ea61e5f4",
+      "bytes": 3801
+    },
+    {
+      "id": "claims-2-detail",
+      "request": "106b91b0637d2b44c9625d691b805a268dc74625c33994c04e191046c216a189",
+      "body": "789f508fd857d58deafeba1eb08a2aaa33903ff64c05cdf33cc5d09297325114",
+      "bytes": 3999
+    },
+    {
+      "id": "claims-3-original",
+      "request": "bb8ee219e976e7dc2d8e485a4a927d442a582d8c124a978a6505f6e6de6799f4",
+      "body": "2184d3fb991b56c5f5efc79266780c0d53c135ef23db0e5ef0cb3b964384d467",
+      "bytes": 3641
+    },
+    {
+      "id": "claims-3-detail",
+      "request": "f41a881810bb86f51bf7b379d8224c2581b6dc3ae0482c0c1d31e8932f1e7ec1",
+      "body": "e8ab449c534524ed98f710aac85aef550f478f927a94884e06980a2b031686a5",
+      "bytes": 3839
+    },
+    {
+      "id": "claims-4-original",
+      "request": "2ca49ba82cfee8165f8a63824ee4b0a9eb8719a1ca4e99bd648754a96ca90853",
+      "body": "407cb01b40b3b3803cc676bc3406ebeac5cec656de55856ff78dfe2e030bda24",
+      "bytes": 3448
+    },
+    {
+      "id": "claims-4-detail",
+      "request": "b531fe24d1881420e7dbace60752983169fa0497a549bb20be77f1423430939d",
+      "body": "d448020a92731170426b265f29191542205a6952990af309fba07d4961198bc1",
+      "bytes": 3646
+    },
+    {
+      "id": "claims-5-original",
+      "request": "aa058832c9a9b9173173f36e2e8959390fff1aff0ee246a6fd14627f75afc4bb",
+      "body": "0f42a972712a59c26f697f1002e1218cd6225a4dfcd40fe440c9a1fa6f2780c0",
+      "bytes": 3367
+    },
+    {
+      "id": "claims-5-detail",
+      "request": "faed20b907f874a6ffa91647a5966b58b653895f4f38364e2a9aa4b15fac2b5b",
+      "body": "2e4f9e72a562f425e7ad52d929511c4a8a76ff208d3cf8a8732ed5e9a64e2b97",
+      "bytes": 3565
+    },
+    {
+      "id": "claims-6-original",
+      "request": "9a4a621ebb830b64248827d1617650a0051499137dca324057c5f9d21fb670f2",
+      "body": "5c01f01143900ef1058f664a30f3d6538f8c26d29c396efec2b76fc1a14ef3c7",
+      "bytes": 3192
+    },
+    {
+      "id": "claims-6-detail",
+      "request": "3fc38881a73c621255a302dda729d614d1051c6d4cf456d151b9e8f47e8d0a52",
+      "body": "a9dff1f501537d857f4fbac45daafd88d8268129fba201b71f31c2274976e3c0",
+      "bytes": 3390
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "found": 46,
+  "distinct": 46,
+  "reviewed": [
+    {
+      "url": "https://github.com/actions/upload-artifact/pull/436",
+      "reason": "reserved_toolkit_or_non_npm",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/publish-immutable-action/pull/30",
+      "reason": "workflow",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/add-to-project/pull/508",
+      "reason": "workflow",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/dependency-review-action/pull/642",
+      "reason": "workflow",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/typescript-action/pull/845",
+      "reason": "workflow",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/javascript-action/pull/373",
+      "reason": "workflow",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/container-toolkit-action/pull/28",
+      "reason": "workflow",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/hello-world-javascript-action/pull/78",
+      "reason": "workflow",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/deploy-pages/pull/281",
+      "reason": "workflow",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/deploy-pages/pull/297",
+      "reason": "reserved_toolkit_or_non_npm",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/labeler/pull/696",
+      "reason": "reserved_toolkit_or_non_npm",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/add-to-project/pull/500",
+      "reason": "reserved_toolkit_or_non_npm",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/dependency-review-action/pull/606",
+      "reason": "reserved_toolkit_or_non_npm",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/dependency-review-action/pull/615",
+      "reason": "reserved_toolkit_or_non_npm",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/hello-world-javascript-action/pull/58",
+      "reason": "reserved_toolkit_or_non_npm",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/deploy-pages/pull/261",
+      "reason": "reserved_toolkit_or_non_npm",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/container-toolkit-action/pull/21",
+      "reason": "reserved_toolkit_or_non_npm",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/configure-pages/pull/123",
+      "reason": "reserved_toolkit_or_non_npm",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/setup-node/pull/1111",
+      "reason": "workflow",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/runner/pull/3449",
+      "reason": "workflow",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/actions-runner-controller/pull/3170",
+      "reason": "go_module",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/actions-runner-controller/pull/3253",
+      "reason": "go_module",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/checkout/pull/1881",
+      "reason": "multi_dependency",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/setup-node/pull/1198",
+      "reason": "selected",
+      "caseId": "setup-node"
+    },
+    {
+      "url": "https://github.com/actions/setup-node/pull/1273",
+      "reason": "existing_client",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/setup-node/pull/1367",
+      "reason": "existing_client",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/cache/pull/1162",
+      "reason": "reserved_toolkit_or_non_npm",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/github-script/pull/376",
+      "reason": "reserved_toolkit_or_non_npm",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/labeler/pull/672",
+      "reason": "reserved_toolkit_or_non_npm",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/typescript-action/pull/765",
+      "reason": "reserved_toolkit_or_non_npm",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/javascript-action/pull/329",
+      "reason": "reserved_toolkit_or_non_npm",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/add-to-project/pull/470",
+      "reason": "reserved_toolkit_or_non_npm",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/add-to-project/pull/489",
+      "reason": "reserved_toolkit_or_non_npm",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/dependency-review-action/pull/603",
+      "reason": "reserved_toolkit_or_non_npm",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/deploy-pages/pull/269",
+      "reason": "reserved_toolkit_or_non_npm",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/configure-pages/pull/121",
+      "reason": "reserved_toolkit_or_non_npm",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/stale/pull/993",
+      "reason": "selected",
+      "caseId": "stale"
+    },
+    {
+      "url": "https://github.com/actions/stale/pull/999",
+      "reason": "existing_client",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/stale/pull/1011",
+      "reason": "multi_dependency",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/setup-node/pull/790",
+      "reason": "existing_client",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/toolkit/pull/1454",
+      "reason": "workspace",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/setup-python/pull/692",
+      "reason": "existing_client",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/setup-java/pull/502",
+      "reason": "slots_filled",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/publish-action/pull/33",
+      "reason": "slots_filled",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/setup-node/pull/807",
+      "reason": "existing_client",
+      "caseId": null
+    },
+    {
+      "url": "https://github.com/actions/toolkit/pull/1461",
+      "reason": "workspace",
+      "caseId": null
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"load\",\"decision\":\"regression\",\"explanation\":\"原锁 8.1.0 两次加载均成功，目标锁 10.3.3 两次均在 index.js:9 因默认导出缺失报相同 SyntaxError，且该入口变更与绑定对应。\",\"file\":\"index.js\",\"find_call_usage\":[],\"ids\":[1,2,4],\"line\":9,\"signature\":\"SyntaxError: The requested module 'glob' does not provide an export named 'default'\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 1114,
+    "output": 1129,
+    "total": 2243,
+    "cachedInput": 0,
+    "reasoning": 1020
+  },
+  "microCny": 40524,
+  "bodyHash": "3be18bbf08a5f38f029f86e29890b5d8b8592468c38625e6427ff9f3a4a823c4",
+  "strippedHash": "a420a642a8e8fff989780655bbe918f8e1fa5329a51b6cba27237457af7b228c",
+  "bytes": 5471,
+  "ms": 11495
+}

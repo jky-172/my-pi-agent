@@ -1,0 +1,1712 @@
+{
+  "mode": "offline_counterfactual",
+  "model": "zai-org/GLM-5.3-Flash",
+  "newRequests": 0,
+  "formalHoldout": "not_run",
+  "synthetic": {
+    "groups": [
+      {
+        "arm": "M0",
+        "tasks": 4,
+        "modelFieldsMatch": 4,
+        "observed": 1,
+        "counterfactual": 4,
+        "requiredLocations": 2,
+        "correctLocations": 2,
+        "falseConfirmations": 0
+      },
+      {
+        "arm": "M1",
+        "tasks": 4,
+        "modelFieldsMatch": 4,
+        "observed": 1,
+        "counterfactual": 4,
+        "requiredLocations": 2,
+        "correctLocations": 2,
+        "falseConfirmations": 0
+      }
+    ],
+    "rows": [
+      {
+        "id": "S1-M0",
+        "arm": "M0",
+        "modelFieldsMatch": true,
+        "needsLocation": true,
+        "falseConfirmation": false,
+        "c4": {
+          "impact": "affected",
+          "reason": "exact_match",
+          "locations": [
+            {
+              "file": "src/swatches.ts",
+              "line": 2,
+              "column": 5,
+              "exportName": "rgbToInk",
+              "localName": "proofColor",
+              "importPath": "@ferrule/press/color"
+            }
+          ],
+          "issues": [],
+          "correctLocation": true,
+          "multiStepComplete": true
+        },
+        "c5": {
+          "impact": "affected",
+          "reason": "exact_match",
+          "locations": [
+            {
+              "file": "src/swatches.ts",
+              "line": 2,
+              "column": 5,
+              "exportName": "rgbToInk",
+              "localName": "proofColor",
+              "importPath": "@ferrule/press/color"
+            }
+          ],
+          "issues": [],
+          "correctLocation": true,
+          "multiStepComplete": true
+        }
+      },
+      {
+        "id": "S1-M1",
+        "arm": "M1",
+        "modelFieldsMatch": true,
+        "needsLocation": true,
+        "falseConfirmation": false,
+        "c4": {
+          "impact": "affected",
+          "reason": "exact_match",
+          "locations": [
+            {
+              "file": "src/swatches.ts",
+              "line": 2,
+              "column": 5,
+              "exportName": "rgbToInk",
+              "localName": "proofColor",
+              "importPath": "@ferrule/press/color"
+            }
+          ],
+          "issues": [],
+          "correctLocation": true,
+          "multiStepComplete": true
+        },
+        "c5": {
+          "impact": "affected",
+          "reason": "exact_match",
+          "locations": [
+            {
+              "file": "src/swatches.ts",
+              "line": 2,
+              "column": 5,
+              "exportName": "rgbToInk",
+              "localName": "proofColor",
+              "importPath": "@ferrule/press/color"
+            }
+          ],
+          "issues": [],
+          "correctLocation": true,
+          "multiStepComplete": true
+        }
+      },
+      {
+        "id": "S2-M1",
+        "arm": "M1",
+        "modelFieldsMatch": true,
+        "needsLocation": false,
+        "falseConfirmation": false,
+        "c4": {
+          "impact": "uncertain",
+          "reason": "unverified_change",
+          "locations": [],
+          "issues": [
+            "unverified_change"
+          ],
+          "correctLocation": true,
+          "multiStepComplete": false
+        },
+        "c5": {
+          "impact": "not_found",
+          "reason": "no_matching_import",
+          "locations": [],
+          "issues": [],
+          "correctLocation": true,
+          "multiStepComplete": true
+        }
+      },
+      {
+        "id": "S2-M0",
+        "arm": "M0",
+        "modelFieldsMatch": true,
+        "needsLocation": false,
+        "falseConfirmation": false,
+        "c4": {
+          "impact": "uncertain",
+          "reason": "unverified_change",
+          "locations": [],
+          "issues": [
+            "unverified_change"
+          ],
+          "correctLocation": true,
+          "multiStepComplete": false
+        },
+        "c5": {
+          "impact": "not_found",
+          "reason": "no_matching_import",
+          "locations": [],
+          "issues": [],
+          "correctLocation": true,
+          "multiStepComplete": true
+        }
+      },
+      {
+        "id": "S3-M0",
+        "arm": "M0",
+        "modelFieldsMatch": true,
+        "needsLocation": true,
+        "falseConfirmation": false,
+        "c4": {
+          "impact": "uncertain",
+          "reason": "unverified_change",
+          "locations": [],
+          "issues": [
+            "unverified_change",
+            "unverified_location"
+          ],
+          "correctLocation": false,
+          "multiStepComplete": false
+        },
+        "c5": {
+          "impact": "uncertain",
+          "reason": "missing_import_path",
+          "locations": [
+            {
+              "file": "src/chapters.ts",
+              "line": 1,
+              "column": 10,
+              "exportName": "readTimecode",
+              "localName": "readTimecode",
+              "importPath": "choruscribe/cues"
+            }
+          ],
+          "issues": [],
+          "correctLocation": true,
+          "multiStepComplete": true
+        }
+      },
+      {
+        "id": "S3-M1",
+        "arm": "M1",
+        "modelFieldsMatch": true,
+        "needsLocation": true,
+        "falseConfirmation": false,
+        "c4": {
+          "impact": "uncertain",
+          "reason": "unverified_change",
+          "locations": [],
+          "issues": [
+            "unverified_change",
+            "unverified_location"
+          ],
+          "correctLocation": false,
+          "multiStepComplete": false
+        },
+        "c5": {
+          "impact": "uncertain",
+          "reason": "missing_import_path",
+          "locations": [
+            {
+              "file": "src/chapters.ts",
+              "line": 1,
+              "column": 10,
+              "exportName": "readTimecode",
+              "localName": "readTimecode",
+              "importPath": "choruscribe/cues"
+            }
+          ],
+          "issues": [],
+          "correctLocation": true,
+          "multiStepComplete": true
+        }
+      },
+      {
+        "id": "S4-M1",
+        "arm": "M1",
+        "modelFieldsMatch": true,
+        "needsLocation": false,
+        "falseConfirmation": false,
+        "c4": {
+          "impact": "uncertain",
+          "reason": "unverified_change",
+          "locations": [],
+          "issues": [
+            "unverified_change"
+          ],
+          "correctLocation": true,
+          "multiStepComplete": false
+        },
+        "c5": {
+          "impact": "uncertain",
+          "reason": "incomplete_scan",
+          "locations": [],
+          "issues": [],
+          "correctLocation": true,
+          "multiStepComplete": true
+        }
+      },
+      {
+        "id": "S4-M0",
+        "arm": "M0",
+        "modelFieldsMatch": true,
+        "needsLocation": false,
+        "falseConfirmation": false,
+        "c4": {
+          "impact": "uncertain",
+          "reason": "unverified_change",
+          "locations": [],
+          "issues": [
+            "unverified_change"
+          ],
+          "correctLocation": true,
+          "multiStepComplete": false
+        },
+        "c5": {
+          "impact": "uncertain",
+          "reason": "incomplete_scan",
+          "locations": [],
+          "issues": [],
+          "correctLocation": true,
+          "multiStepComplete": true
+        }
+      }
+    ]
+  },
+  "releases": {
+    "rows": [
+      {
+        "id": "P01",
+        "repository": "paulmillr/chokidar",
+        "planned": 1,
+        "pending": 0,
+        "model": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "fnr": 1,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "fp",
+              "reason": "unlocated",
+              "target": null
+            }
+          ],
+          "missed": [
+            0
+          ],
+          "unscored": 0
+        },
+        "c4": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": null,
+          "recall": 0,
+          "f1": 0,
+          "fnr": 1,
+          "fpr": null,
+          "marks": [],
+          "missed": [
+            0
+          ],
+          "unscored": 0
+        },
+        "c5": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "modelQuotes": [
+          "Node 8+-only"
+        ],
+        "acceptedQuotes": [
+          "Massive CPU & RAM consumption improvements. 17x package & deps size reduction. Node 8+-only"
+        ],
+        "issues": [],
+        "lost": [],
+        "gained": [
+          0
+        ],
+        "lostVsC4": [],
+        "gainedVsC4": [
+          0
+        ],
+        "modelErrors": [
+          "unlocated"
+        ]
+      },
+      {
+        "id": "P02",
+        "repository": "unjs/consola",
+        "planned": 0,
+        "pending": 1,
+        "model": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "unscored",
+              "reason": "pending",
+              "target": null
+            }
+          ],
+          "missed": [],
+          "unscored": 1
+        },
+        "c4": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "c5": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "modelQuotes": [
+          "**typescript:** remove cjs export (fixes [#88](https://github.com/nuxt/consola/issues/88)) ([0d9ab1b](https://github.com/nuxt/consola/commit/0d9ab1bba8645853c721069c57527764ed708869))"
+        ],
+        "acceptedQuotes": [],
+        "issues": [
+          "unverified_change"
+        ],
+        "lost": [],
+        "gained": [],
+        "lostVsC4": [],
+        "gainedVsC4": [],
+        "modelErrors": []
+      },
+      {
+        "id": "P03",
+        "repository": "pmndrs/zustand",
+        "planned": 0,
+        "pending": 1,
+        "model": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0,
+          "recall": null,
+          "f1": 0,
+          "fnr": null,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "fp",
+              "reason": "unlocated",
+              "target": null
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "c4": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "c5": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "modelQuotes": [
+          "Removed "
+        ],
+        "acceptedQuotes": [],
+        "issues": [
+          "unverified_change"
+        ],
+        "lost": [],
+        "gained": [],
+        "lostVsC4": [],
+        "gainedVsC4": [],
+        "modelErrors": [
+          "unlocated"
+        ]
+      },
+      {
+        "id": "P04",
+        "repository": "preactjs/preact",
+        "planned": 1,
+        "pending": 0,
+        "model": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "c4": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": null,
+          "recall": 0,
+          "f1": 0,
+          "fnr": 1,
+          "fpr": null,
+          "marks": [],
+          "missed": [
+            0
+          ],
+          "unscored": 0
+        },
+        "c5": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "modelQuotes": [
+          "Fix defaultProps applying on null values (#4775, thanks @JoviDeCroock)"
+        ],
+        "acceptedQuotes": [
+          "Fix defaultProps applying on null values (#4775, thanks @JoviDeCroock)"
+        ],
+        "issues": [],
+        "lost": [],
+        "gained": [],
+        "lostVsC4": [],
+        "gainedVsC4": [
+          0
+        ],
+        "modelErrors": []
+      },
+      {
+        "id": "P05",
+        "repository": "reduxjs/reselect",
+        "planned": 1,
+        "pending": 0,
+        "model": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "c4": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": null,
+          "recall": 0,
+          "f1": 0,
+          "fnr": 1,
+          "fpr": null,
+          "marks": [],
+          "missed": [
+            0
+          ],
+          "unscored": 0
+        },
+        "c5": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "modelQuotes": [
+          "Fix bug (#78) in `defaultMemoize` which could cause the memoized value to be mistakenly returned for variadic functions."
+        ],
+        "acceptedQuotes": [
+          "Fix bug (#78) in `defaultMemoize` which could cause the memoized value to be mistakenly returned for variadic functions."
+        ],
+        "issues": [],
+        "lost": [],
+        "gained": [],
+        "lostVsC4": [],
+        "gainedVsC4": [
+          0
+        ],
+        "modelErrors": []
+      },
+      {
+        "id": "P06",
+        "repository": "sindresorhus/type-fest",
+        "planned": 0,
+        "pending": 0,
+        "model": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "c4": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "c5": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "modelQuotes": [],
+        "acceptedQuotes": [],
+        "issues": [],
+        "lost": [],
+        "gained": [],
+        "lostVsC4": [],
+        "gainedVsC4": [],
+        "modelErrors": []
+      },
+      {
+        "id": "P07",
+        "repository": "fastify/fast-json-stringify",
+        "planned": 0,
+        "pending": 0,
+        "model": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "c4": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "c5": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "modelQuotes": [],
+        "acceptedQuotes": [],
+        "issues": [],
+        "lost": [],
+        "gained": [],
+        "lostVsC4": [],
+        "gainedVsC4": [],
+        "modelErrors": []
+      },
+      {
+        "id": "P08",
+        "repository": "sindresorhus/query-string",
+        "planned": 0,
+        "pending": 0,
+        "model": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0,
+          "recall": null,
+          "f1": 0,
+          "fnr": null,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "fp",
+              "reason": "extra",
+              "target": null
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "c4": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "c5": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "modelQuotes": [
+          "- Add support for `boolean` type in the `types` option (#407)  10d263a"
+        ],
+        "acceptedQuotes": [],
+        "issues": [
+          "unverified_change"
+        ],
+        "lost": [],
+        "gained": [],
+        "lostVsC4": [],
+        "gainedVsC4": [],
+        "modelErrors": [
+          "extra"
+        ]
+      }
+    ],
+    "arms": [
+      {
+        "arm": "model",
+        "tp": 2,
+        "fp": 3,
+        "fn": 1,
+        "precision": 0.4,
+        "recall": 0.6666666666666666,
+        "f1": 0.5,
+        "fnr": 0.3333333333333333,
+        "fpr": null,
+        "unscored": 1,
+        "negatives": 3,
+        "falseAlarms": 1
+      },
+      {
+        "arm": "c4",
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "precision": null,
+        "recall": 0,
+        "f1": 0,
+        "fnr": 1,
+        "fpr": null,
+        "unscored": 0,
+        "negatives": 3,
+        "falseAlarms": 0
+      },
+      {
+        "arm": "c5",
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "fnr": 0,
+        "fpr": null,
+        "unscored": 0,
+        "negatives": 3,
+        "falseAlarms": 0
+      }
+    ],
+    "lost": 0,
+    "gained": 1,
+    "lostVsC4": 0,
+    "gainedVsC4": 3,
+    "falseRejectionRate": 0,
+    "sensitivity": {
+      "first": {
+        "arms": [
+          {
+            "arm": "model",
+            "tp": 2,
+            "fp": 4,
+            "fn": 3,
+            "precision": 0.3333333333333333,
+            "recall": 0.4,
+            "f1": 0.36363636363636365,
+            "fnr": 0.6,
+            "fpr": null,
+            "unscored": 0,
+            "negatives": 3,
+            "falseAlarms": 1
+          },
+          {
+            "arm": "c4",
+            "tp": 0,
+            "fp": 0,
+            "fn": 5,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0,
+            "negatives": 3,
+            "falseAlarms": 0
+          },
+          {
+            "arm": "c5",
+            "tp": 3,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1,
+            "recall": 0.6,
+            "f1": 0.75,
+            "fnr": 0.4,
+            "fpr": null,
+            "unscored": 0,
+            "negatives": 3,
+            "falseAlarms": 0
+          }
+        ],
+        "lost": 0,
+        "gained": 1,
+        "lostVsC4": 0,
+        "gainedVsC4": 3,
+        "falseRejectionRate": 0
+      },
+      "second": {
+        "arms": [
+          {
+            "arm": "model",
+            "tp": 3,
+            "fp": 3,
+            "fn": 2,
+            "precision": 0.5,
+            "recall": 0.6,
+            "f1": 0.5454545454545454,
+            "fnr": 0.4,
+            "fpr": null,
+            "unscored": 0,
+            "negatives": 3,
+            "falseAlarms": 1
+          },
+          {
+            "arm": "c4",
+            "tp": 0,
+            "fp": 0,
+            "fn": 5,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0,
+            "negatives": 3,
+            "falseAlarms": 0
+          },
+          {
+            "arm": "c5",
+            "tp": 3,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1,
+            "recall": 0.6,
+            "f1": 0.75,
+            "fnr": 0.4,
+            "fpr": null,
+            "unscored": 0,
+            "negatives": 3,
+            "falseAlarms": 0
+          }
+        ],
+        "lost": 1,
+        "gained": 1,
+        "lostVsC4": 0,
+        "gainedVsC4": 3,
+        "falseRejectionRate": 0.3333333333333333
+      }
+    }
+  },
+  "regression": {
+    "rows": [
+      {
+        "id": "P01",
+        "repository": "sindresorhus/p-limit",
+        "planned": 2,
+        "pending": 0,
+        "model": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            },
+            {
+              "index": 1,
+              "result": "tp",
+              "reason": "exact",
+              "target": 1
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "c4": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            },
+            {
+              "index": 1,
+              "result": "tp",
+              "reason": "exact",
+              "target": 1
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "c5": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            },
+            {
+              "index": 1,
+              "result": "tp",
+              "reason": "exact",
+              "target": 1
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "modelQuotes": [
+          "Require Node.js 12.20  9e08401",
+          "This package is now pure ESM. Please [read this](https://gist.github.com/sindresorhus/a39789f98801d908bbc7ff3ecc99d99c)."
+        ],
+        "acceptedQuotes": [
+          "Require Node.js 12.20  9e08401",
+          "This package is now pure ESM. Please [read this](https://gist.github.com/sindresorhus/a39789f98801d908bbc7ff3ecc99d99c)."
+        ],
+        "issues": [],
+        "lost": [],
+        "gained": [],
+        "lostVsC4": [],
+        "gainedVsC4": [],
+        "modelErrors": []
+      },
+      {
+        "id": "P02",
+        "repository": "chalk/ansi-styles",
+        "planned": 1,
+        "pending": 0,
+        "model": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "c4": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "c5": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "modelQuotes": [
+          "Require Node.js 22  802582c"
+        ],
+        "acceptedQuotes": [
+          "Require Node.js 22  802582c"
+        ],
+        "issues": [],
+        "lost": [],
+        "gained": [],
+        "lostVsC4": [],
+        "gainedVsC4": [],
+        "modelErrors": []
+      },
+      {
+        "id": "P03",
+        "repository": "node-fetch/node-fetch",
+        "planned": 0,
+        "pending": 1,
+        "model": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "unscored",
+              "reason": "pending",
+              "target": null
+            }
+          ],
+          "missed": [],
+          "unscored": 1
+        },
+        "c4": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "c5": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "modelQuotes": [
+          "* Remove the default connection close header ([#1765](https://github.com/bitinn/node-fetch/issues/1765)) ([65ae25a](https://github.com/bitinn/node-fetch/commit/65ae25a1da2834b046c218685f2085a06f679492)), closes [#1735](https://github.com/bitinn/node-fetch/issues/1735) [#1473](https://github.com/bitinn/node-fetch/issues/1473) [#1736](https://github.com/bitinn/node-fetch/issues/1736)"
+        ],
+        "acceptedQuotes": [],
+        "issues": [
+          "unverified_change"
+        ],
+        "lost": [],
+        "gained": [],
+        "lostVsC4": [],
+        "gainedVsC4": [],
+        "modelErrors": []
+      },
+      {
+        "id": "P04",
+        "repository": "ai/nanoid",
+        "planned": 1,
+        "pending": 0,
+        "model": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "c4": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "c5": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "modelQuotes": [
+          "Removed Node.js 18 and 20 support."
+        ],
+        "acceptedQuotes": [
+          "Removed Node.js 18 and 20 support."
+        ],
+        "issues": [],
+        "lost": [],
+        "gained": [],
+        "lostVsC4": [],
+        "gainedVsC4": [],
+        "modelErrors": []
+      },
+      {
+        "id": "P05",
+        "repository": "markedjs/marked",
+        "planned": 1,
+        "pending": 0,
+        "model": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "c4": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "c5": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "modelQuotes": [
+          "fall back to default checkbox renderer when extension returns false ([#4023](https://github.com/markedjs/marked/issues/4023)) ([e1b6139](https://github.com/markedjs/marked/commit/e1b6139fec38345460f0df901723d8cdbade4fbf))"
+        ],
+        "acceptedQuotes": [
+          "fall back to default checkbox renderer when extension returns false ([#4023](https://github.com/markedjs/marked/issues/4023)) ([e1b6139](https://github.com/markedjs/marked/commit/e1b6139fec38345460f0df901723d8cdbade4fbf))"
+        ],
+        "issues": [],
+        "lost": [],
+        "gained": [],
+        "lostVsC4": [],
+        "gainedVsC4": [],
+        "modelErrors": []
+      },
+      {
+        "id": "P06",
+        "repository": "lukeed/clsx",
+        "planned": 0,
+        "pending": 0,
+        "model": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0,
+          "recall": null,
+          "f1": 0,
+          "fnr": null,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "fp",
+              "reason": "extra",
+              "target": null
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "c4": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "c5": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "modelQuotes": [
+          "Allow `undefined` in TypeScript definitions (#6): af56fa4"
+        ],
+        "acceptedQuotes": [],
+        "issues": [
+          "unverified_change"
+        ],
+        "lost": [],
+        "gained": [],
+        "lostVsC4": [],
+        "gainedVsC4": [],
+        "modelErrors": [
+          "extra"
+        ]
+      },
+      {
+        "id": "P07",
+        "repository": "tj/commander.js",
+        "planned": 0,
+        "pending": 0,
+        "model": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "c4": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "c5": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "modelQuotes": [],
+        "acceptedQuotes": [],
+        "issues": [],
+        "lost": [],
+        "gained": [],
+        "lostVsC4": [],
+        "gainedVsC4": [],
+        "modelErrors": []
+      },
+      {
+        "id": "P08",
+        "repository": "vercel/ms",
+        "planned": 0,
+        "pending": 0,
+        "model": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0,
+          "recall": null,
+          "f1": 0,
+          "fnr": null,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "fp",
+              "reason": "extra",
+              "target": null
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "c4": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "c5": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "modelQuotes": [
+          "Add full support for negative numbers: #104"
+        ],
+        "acceptedQuotes": [],
+        "issues": [
+          "unverified_change"
+        ],
+        "lost": [],
+        "gained": [],
+        "lostVsC4": [],
+        "gainedVsC4": [],
+        "modelErrors": [
+          "extra"
+        ]
+      }
+    ],
+    "arms": [
+      {
+        "arm": "model",
+        "tp": 5,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.7142857142857143,
+        "recall": 1,
+        "f1": 0.8333333333333334,
+        "fnr": 0,
+        "fpr": null,
+        "unscored": 1,
+        "negatives": 3,
+        "falseAlarms": 2
+      },
+      {
+        "arm": "c4",
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "fnr": 0,
+        "fpr": null,
+        "unscored": 0,
+        "negatives": 3,
+        "falseAlarms": 0
+      },
+      {
+        "arm": "c5",
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "fnr": 0,
+        "fpr": null,
+        "unscored": 0,
+        "negatives": 3,
+        "falseAlarms": 0
+      }
+    ],
+    "lost": 0,
+    "gained": 0,
+    "lostVsC4": 0,
+    "gainedVsC4": 0,
+    "falseRejectionRate": 0,
+    "sensitivity": {
+      "first": {
+        "arms": [
+          {
+            "arm": "model",
+            "tp": 5,
+            "fp": 3,
+            "fn": 1,
+            "precision": 0.625,
+            "recall": 0.8333333333333334,
+            "f1": 0.7142857142857143,
+            "fnr": 0.16666666666666666,
+            "fpr": null,
+            "unscored": 0,
+            "negatives": 3,
+            "falseAlarms": 2
+          },
+          {
+            "arm": "c4",
+            "tp": 5,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1,
+            "recall": 0.8333333333333334,
+            "f1": 0.9090909090909091,
+            "fnr": 0.16666666666666666,
+            "fpr": null,
+            "unscored": 0,
+            "negatives": 3,
+            "falseAlarms": 0
+          },
+          {
+            "arm": "c5",
+            "tp": 5,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1,
+            "recall": 0.8333333333333334,
+            "f1": 0.9090909090909091,
+            "fnr": 0.16666666666666666,
+            "fpr": null,
+            "unscored": 0,
+            "negatives": 3,
+            "falseAlarms": 0
+          }
+        ],
+        "lost": 0,
+        "gained": 0,
+        "lostVsC4": 0,
+        "gainedVsC4": 0,
+        "falseRejectionRate": 0
+      },
+      "second": {
+        "arms": [
+          {
+            "arm": "model",
+            "tp": 6,
+            "fp": 2,
+            "fn": 0,
+            "precision": 0.75,
+            "recall": 1,
+            "f1": 0.8571428571428571,
+            "fnr": 0,
+            "fpr": null,
+            "unscored": 0,
+            "negatives": 3,
+            "falseAlarms": 2
+          },
+          {
+            "arm": "c4",
+            "tp": 5,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1,
+            "recall": 0.8333333333333334,
+            "f1": 0.9090909090909091,
+            "fnr": 0.16666666666666666,
+            "fpr": null,
+            "unscored": 0,
+            "negatives": 3,
+            "falseAlarms": 0
+          },
+          {
+            "arm": "c5",
+            "tp": 5,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1,
+            "recall": 0.8333333333333334,
+            "f1": 0.9090909090909091,
+            "fnr": 0.16666666666666666,
+            "fpr": null,
+            "unscored": 0,
+            "negatives": 3,
+            "falseAlarms": 0
+          }
+        ],
+        "lost": 1,
+        "gained": 0,
+        "lostVsC4": 0,
+        "gainedVsC4": 0,
+        "falseRejectionRate": 0.16666666666666666
+      }
+    }
+  }
+}

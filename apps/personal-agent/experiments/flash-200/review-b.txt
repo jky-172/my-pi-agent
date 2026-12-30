@@ -1,0 +1,200 @@
+H001 - | 更新 validator、版本和日志
+H002 6:behavior:tsImport | 恢复 Node 24 加载 ESM 时的 CJS 桥接命名空间
+H003 - | 仅同步 Highlight.js
+H004 5:behavior | 跨文档移动节点时更新所属文档
+H005 - | 许可注释和 clsx 依赖范围调整
+H006 2:behavior 3:behavior 4:behavior 5:behavior | 写入失败改记日志，启动失败刷新输出，转发信号，排除空命令名
+H007 11:behavior 12:behavior | 纠正内置模块分类和 Promise.withResolvers 支持版本判定
+H008 - | 仅描述随机数可能为 1 的假设情形
+H009 3:behavior 4:behavior | 修正大写属性和单位漏报及 caption-side 误报
+H010 5:behavior 7:behavior | 忽略跨仓库和不存在的关联项，第六行未说明具体变化
+H011 - | 仅依赖升级表
+H012 - | 新增 ErrorReason 枚举导出
+H013 3:behavior | 修复旧版浏览器抛异常
+H014 4:behavior 5:behavior | 相对路径按当前工作目录解析，拒绝包含时发出警告
+H015 - | 更新全局变量清单并新增变量
+H016 2:removal 3:breaking | 移除参数插值，最低 Node 升至 22
+H017 2:behavior | 纠正缓存警告判断，事件属性仅为补充
+H018 1:behavior | 修正具体图标 outline/x-mark 的显示
+H019 3:behavior:gracefulShutdown | 任务完成后取消轮询以便进程退出
+H020 9:removal 10:removal | 移除已弃用端点和企业团队端点
+H021 - | 文档网址、lodash 和版本更新
+H022 - | 适配 ajv v8 并增加新草案支持
+H023 - | 新增可选下载超时设置
+H024 - | 补充 decode 的类型重载，未说明原有调用发生变化
+H025 3:behavior 4:behavior | 修正带偏移的替换，跨块更新保留插入项
+H026 - | 扩展可接受的路径长度
+H027 1:behavior | 修复 Linux 工作线程加载后退出崩溃
+H028 5:behavior | 校验存储对象请求的 URL 边界
+H029 2:behavior | 深度为零时继续遍历
+H030 3:behavior | 错误消息输出改为当前文档网址
+H031 3:behavior | 修复 CommonJS 导入的 TS1479 声明错误
+H032 4:behavior | 修正空值颜色环境变量的检测
+H033 3:behavior 7:behavior | 修复父目录误跳过，调试日志列出跳过的目录
+H034 - | 增加 SolidJS 脚手架与技能支持
+H035 - | 恢复源码构建脚本并修正发包标签
+H036 2:behavior | 修正括号模式末尾双星号的匹配
+H037 2:behavior 3:breaking 4:behavior | 重定向 HTML 不再渲染链接，要求 Node 18 以上，尾斜杠路径不返回文件
+H038 - | 赞助名单与工作流维护
+H039 - | 更新依赖并增加自定义日志级别支持
+H040 4:behavior | 端口回退时保留请求的主机名
+H041 1:behavior:Grid 1:behavior:useVirtualizer 2:behavior:Grid 2:behavior:useVirtualizer | 组件和钩子均识别 CSS 方向，并优先采用显式 dir
+H042 1:behavior | 主入口改指 ESM 包以修正 TypeScript 解析
+H043 2:behavior | injectWS 将版本按字符串发送
+H044 - | 为菜单和 JsonViewer 增加键盘支持
+H045 3:removal 4:behavior | postMessage 禁用 previewIframe，修复 PDF 导出移除控件时的异常
+H046 3:breaking | 模块改为仅支持 ESM
+H047 3:behavior 4:behavior | 修复表格控制台报错和树节点拖放异常
+H048 3:behavior | 清理自定义文本渲染回调返回的 HTML
+H049 3:behavior | 压缩包正则改为按字面匹配点号
+H050 - | 仅尝试减少打包冗余文件
+H051 6:behavior | 同步报错后处理等待中的校验器
+H052 3:behavior | 修复 Firefox 计时器未初始化错误
+H053 - | 增加测试和样式类，未说明 ARIA 结构的具体问题
+H054 1:behavior | 修复重新加载失败时的方法包装错误
+H055 - | 只给问题编号和开发依赖更新
+H056 3:behavior 5:behavior | 同键冲突时仍生成死信副本，停止时等待连接关闭
+H057 - | 批量更新并避免重新挂载，属性能优化
+H058 6:behavior | catch 模式中的名称改为标识符节点
+H059 2:behavior | 修复配置中异步延迟调用未被替换
+H060 3:behavior | 默认禁用与 Prettier 冲突的列表样式规则
+H061 1:behavior 2:behavior | 修复浏览器卡死和销毁其他列表时错误勾选输入框
+H062 2:behavior:JaroWinklerDistance | 修正仅大小写不同的单字符距离计算
+H063 - | 新增 Vite 8 支持和回调
+H064 6:behavior 7:behavior | 重新打印时保留悬空注释和多行模板值
+H065 2:behavior 3:behavior | 恢复混合输入设备鼠标选择，删除行后移动校验信息
+H066 15:behavior 17:behavior | 清空时间时避免重复触发事件，查看图片时显示抓手光标
+H067 1:behavior | 修正属性的历史记录重置
+H068 - | 仅文档改进
+H069 9:behavior 10:behavior | 修复大视框图标缓存及 Windows 换行下的摘要处理
+H070 3:behavior | 恢复开发工具中根模块 getter 显示
+H071 3:behavior | 修复代码围栏和模板中的嵌套注释回归
+H072 - | 增加物料清单并同步依赖，发布包未变
+H073 1:behavior | 删除实例时抛出的错误现在可以捕获
+H074 5:behavior | 任务进程退出前刷新输出
+H075 6:behavior | 恢复 CommonJS 的 require 加载
+H076 3:behavior | 无效图标名不再导致替换失败中断
+H077 - | 仅称 API 更新，未给变更内容
+H078 6:behavior | 查找归档内容时逐级解析目录符号链接
+H079 3:behavior | 修正 Long.fromValue 收到大整数时的函数调用
+H080 - | 未说明可见性调整方向，仅另增存储 API
+H081 - | 添加 JSR 导入映射，未说明原有入口失效
+H082 - | 仅优化启动、查找和规则执行性能
+H083 3:behavior 4:behavior 5:behavior | 跨环境保留默认值，恢复视口偏移，断点类型保留模块选项
+H084 - | 只有日志链接
+H085 5:behavior | 修复解密返回格式错误
+H086 1:behavior 4:behavior 5:behavior 6:behavior | 首尾均写明 PNG 编码回归，另修正字距除零和表单边框缩放
+H087 2:behavior:NetworkError 4:behavior:TimeoutError 4:behavior:NetworkError | 请求失败与超时分用不同错误类，二者均匹配 GenericError
+H088 - | 为 Node 14 移除内部断言依赖
+H089 - | 依赖与锁文件告警处理
+H090 6:behavior | 一次性处理器之后的全局处理器不再被跳过
+H091 - | 更新 protobuf 并扩展映射值支持
+H092 - | 更新工作流并新增 scrollMargin 支持
+H093 1:behavior:sql | 仅将带 raw 的数组识别为标签模板
+H094 3:behavior | 阻止继承的解析结果导致原型污染
+H095 2:behavior | 修正子查询更新的类型，导出映射已撤回
+H096 - | 补充导航栏属性类型
+H097 - | 重写分页以支持复杂文本，另更新演示和文档
+H098 3:behavior | 修复缺少浏览器字段导致的兼容性回归
+H099 2:behavior | 未完成的保存不再撤销会话销毁
+H100 - | 新增 HTML 和 SVG 属性
+H101 4:planned_removal:testOnly | 明示未来移除 testOnly 并推荐替代项
+H102 6:behavior:MongoSystemError | 系统错误现在携带错误码，未说明会话检查的具体变化
+H103 - | 新增邮件头补全和文档，例行版本更新
+H104 6:behavior | 统计时区分不同分钟的数据点
+H105 3:behavior 4:behavior | 校验脚本标签并修正源码映射来源
+H106 - | 以 Node 内置方法替换内部依赖，未明示提高版本要求
+H107 3:breaking 11:breaking | 仅发布 ESM，另行明确取消 CommonJS 构建
+H108 - | 仅笼统提及 TypeScript 依赖问题
+H109 5:behavior | 恢复 Jest 的 CommonJS 兼容性
+H110 - | 仅更新 GitHub 发布标签
+H111 - | 明示无显著变化
+H112 - | 仅指向日志文件
+H113 4:behavior | 对带前缀的中间件隐藏内部参数，Node 变动限于 CI
+H114 - | 仅锁定 luma.gl 依赖版本
+H115 - | 增加 React 19 兼容性和发布标签
+H116 3:behavior 4:behavior | 反斜杠按字面转义，仅剥离尾部空格并保留制表符
+H117 1:behavior 6:behavior | 两处均说明原生下拉框变更会发出通知
+H118 4:behavior 5:behavior | 两条修复均说明检查器向新版宿主请求授权码
+H119 3:behavior | 修复命令别名生成的 Windows 启动器
+H120 - | 新增可链式方法事件
+H121 5:behavior 6:behavior | 流已销毁时改为重连，浏览器 nextTick 使用微任务调度
+H122 1:behavior | 修复 Alpine/musl 平台的预构建二进制包
+H123 3:breaking 4:removal:LeafletProvider | 要求 React 19，核心包移除 LeafletProvider 组件
+H124 - | render 新增属性和插槽的类型
+H125 3:behavior | 回退错误修改，恢复双向自动居中
+H126 7:behavior:setProperty | 阻止设置属性时修改原型
+H127 - | 仅修复 GCC 编译
+H128 1:behavior 2:behavior:deviation | 修复内存过量留存回归及零面积多边形计算错误
+H129 3:behavior 4:behavior | 修复双模块导出，避免将空值当对象
+H130 4:behavior | SSR 加强代理与主机头的解析校验
+H131 - | 更新依赖并简化构建导出字段，未说明入口变化
+H132 - | 仅新增注释
+H133 2:behavior 3:behavior | 多行输入按多行计算字号，修复键复用错误
+H134 3:behavior | 归档完成方法始终返回 Promise
+H135 - | 文档、依赖和内部导入维护
+H136 - | 示例重构、平台构建和依赖维护
+H137 3:behavior | 修复新快捷键语法及 jQuery 和 Bootstrap 事件兼容问题
+H138 1:behavior | 加强 XML 内容场景下的 DOM 属性覆盖防护
+H139 - | 只调整 latest 发布标签
+H140 3:breaking | 明示停止支持 Node 12
+H141 3:behavior | 修复 glob 升级后读取未定义值的 sync 属性报错
+H142 - | 仅升级 CLI 依赖 tar
+H143 - | 新增会话状态跟踪支持并优化解压
+H144 - | 删除未使用的依赖
+H145 1:behavior 2:behavior | 恢复 ES5 兼容性并取消误加的 Node 20 限制
+H146 1:behavior 3:behavior 4:behavior | 未定义排序属性遵守抛错设置，chokidar 改为可选同伴依赖，修复变量原型污染
+H147 11:behavior | 内省时对模式和表名加双引号以保留大小写
+H148 1:behavior 5:behavior | 两行均说明修复服务端渲染访问 window 的错误
+H149 - | 仅称改进传输协议
+H150 - | 新增退出访问器支持并优化查找性能
+H151 - | 未说明 tomatoes 对应何种功能
+H152 1:behavior 3:behavior | 修复 punycode 警告和间接依赖包含别名时的提升问题
+H153 - | 新增随包分发的类型声明
+H154 3:behavior | 更正最低 Node 版本为 22，放宽限制
+H155 4:breaking | 增加 React 同伴依赖要求
+H156 3:behavior | 提示框关闭期间仍能悬停交互内容
+H157 - | 新增 OAS 方言和可选视图
+H158 - | 仅列文档和未详述的修正
+H159 2:behavior | 修复发布包缺失模块类型声明文件
+H160 2:behavior | 更新时不向已渲染元素重新应用 x-cloak
+H161 3:behavior | 初始化时拒绝空签名密钥
+H162 1:behavior | 链接预览网址不再作为媒体发送，另补充上下文类型
+H163 1:behavior | 恢复对父对象的事件监听传播
+H164 3:behavior | 仅在需要时订阅浏览器事件
+H165 3:behavior 4:behavior | 成功时转交验证回调信息，流式请求保留 nonce 质询
+H166 - | 新增属性支持，未说明扁平配置类型的具体错误
+H167 2:behavior:Transport 3:behavior | 可选属性显式允许 undefined，已声明能力在连接后仍可注册
+H168 - | 新增两种策略并同步依赖
+H169 - | 仅调整文档依赖树的版本覆盖范围
+H170 6:behavior 8:behavior | 解析本地文件前检查来源文档，隔离共享引用的同级覆盖
+H171 3:behavior:FieldArray | 保留字段数组的空数组值
+H172 - | 仅指向变更日志
+H173 - | 仅提高 Cookie 解析性能
+H174 - | 明示只升版本，无代码变化
+H175 - | 新增脚注支持，移除建议指向其他插件
+H176 2:behavior | 修复特制输入可能导致的拒绝服务
+H177 3:behavior:PasswordInput | 修复主题中样式属性解析，包标签未指定导入语句
+H178 4:behavior | 限流错误映射到请求过多的认证错误码
+H179 3:behavior 5:behavior 5:deprecation:publishTo 5:planned_removal:publishTo 5:deprecation:subscribeAll 5:planned_removal:subscribeAll | 默认显示延迟编译模块名，空客户端不再广播，两项旧接口已弃用并将在下个大版本移除
+H180 5:behavior | 恢复 NodeNext 下 ESM 默认导出的可调用性
+H181 2:breaking | 改为仅支持 ESM，Node 18 属新增支持
+H182 - | 仅演示选项、工作流和解析性能更新
+H183 5:behavior 6:behavior | 保留共享校验问题以及报告器错误和重复规则消息
+H184 4:behavior | 修复浏览器中 svg-base64 数据网址生成
+H185 - | 只有依赖更新
+H186 - | 新增包导出字段，未指明入口限制
+H187 3:behavior | 断开后恢复请求体时读取缓冲数据块
+H188 4:behavior 7:behavior 8:behavior 9:behavior | 调试日志带组标识，错误后重新入组，修复短期限流卡住和无代理时崩溃循环
+H189 2:behavior 3:behavior 4:behavior | 修复 musl 检测卡顿和误判，关闭后调用报错，优先加载本地编译产物
+H190 - | 更改内部画布提示，未说明类型提示具体错误
+H191 - | 包管理与依赖维护，移除内部系统调用未说明外部影响
+H192 - | 未说明加减操作如何收紧，另同步版本
+H193 2:behavior 3:behavior | 报告快照变动数量，区分配置代码异常与配置文件缺失
+H194 2:behavior | 所有组件插槽均应用内联样式
+H195 4:behavior | 恢复来源证明，使安装解析到有证明的版本
+H196 - | 扩展部分配置支持，未描述既有行为错误
+H197 2:behavior | 修复移动端选择菜单失效
+H198 3:behavior:renderToStringAsync | 修复预编译 JSX 中挂起子节点被字符串化
+H199 4:behavior | 不可信样式下加强署名清理、瓦片元数据校验及原型处理
+H200 5:behavior | 修复 Firefox 中浮动标签渲染

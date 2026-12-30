@@ -1,0 +1,344 @@
+{
+  "experimentId": "8d39b23f-45b8-4410-bcd8-fc79574e7e18",
+  "startedAt": "2026-12-15T13:04:22.693Z",
+  "environment": {
+    "node": "v24.23.0",
+    "commit": "880f49ebc2f41edb82511ab0406df48f84d3be61",
+    "durable": "1.8.0",
+    "tree": "b20f3f2b9571f2aeadb931a5757940ab31f26b45",
+    "sqlite": "3.54.1",
+    "platform": "win32",
+    "os": "10.0.26300",
+    "arch": "x64",
+    "cpu": "12th Gen Intel(R) Core(TM) i5-12500H",
+    "threads": 16,
+    "memoryBytes": 16892026880,
+    "files": {
+      "experiments/reliability/plan.json": "6d9f8aa3e5cf39a93701198cbae0061ede2c97e045a549229972ae66b54fa548",
+      "fixtures/projects/barrel/package-lock.json": "f97074466eb34904d252fc962a8264d5b2977f60e5703cec169a0d4a24a9fec6",
+      "fixtures/projects/barrel/package.json": "03f9df0863c4ce7f8e7d8b721c80c39e1b04c9993d7acf1e9ff05a1b77aae4de",
+      "fixtures/projects/barrel/snapshot.json": "52fcb568de5178e6473fc295c50c662b8996f58dc25a6a365d9a701f16baca62",
+      "fixtures/projects/barrel/src/index.ts": "b5d8149bfda8a6c07de645b8ce3355467c893859b5f8a95ff3ab330810c7537d",
+      "fixtures/projects/direct/package-lock.json": "616529e260e20d5c13dced253dd4aa4862580d60667069bb4c8f4243b5f24775",
+      "fixtures/projects/direct/package.json": "24c0d8e42cb4e73d5741b5c391e6216eb27286a56dead4e8a67759e9d9cc3344",
+      "fixtures/projects/direct/snapshot.json": "52fcb568de5178e6473fc295c50c662b8996f58dc25a6a365d9a701f16baca62",
+      "fixtures/projects/direct/src/index.ts": "e2395bd651bf3bfecadc877cb7930c90b65c1fdc9a49beed6f1e7d82b0760989",
+      "fixtures/projects/other/package-lock.json": "43ae25aed0ee0bf138ae2f38ed1c1516b50961c359e67a76b42727f3d830d4f8",
+      "fixtures/projects/other/package.json": "489878da7f58e8ea26ea535f3e54d652256d8d091aad2e5e1a158ebba0bd589e",
+      "fixtures/projects/other/snapshot.json": "52fcb568de5178e6473fc295c50c662b8996f58dc25a6a365d9a701f16baca62",
+      "fixtures/projects/other/src/index.ts": "fda7d9ba5471f837fc87eb60445816c472cd777de89c1221e56e295a107a9da1",
+      "fixtures/projects/pi/package-lock.json": "7674dd1924948152fab5092212f9250766ec1e0767dd056195e9e5d9af319d06",
+      "fixtures/projects/pi/packages/coding-agent/src/utils/frontmatter.ts": "ecdf7b41925244b6c9f37ba444f3760804ca34aa1890d18ab910a6caf3f139a4",
+      "fixtures/projects/pi/snapshot.json": "962109958f40a32bccb878a00c9c24c5a82ad1db57ce4d9925a25526247bac2a",
+      "fixtures/projects/project-a/package-lock.json": "66aca092b9786c77a81c422ca63b501bc1f8cfe4bdfb98ef7835574b5f0da7a0",
+      "fixtures/projects/project-a/package.json": "19f2ecf50d2a92c9a030b19929597e56756e3bba4aa5fe221d05952a54dceb06",
+      "fixtures/projects/project-a/snapshot.json": "52fcb568de5178e6473fc295c50c662b8996f58dc25a6a365d9a701f16baca62",
+      "fixtures/projects/project-a/src/index.ts": "5d4b369c0d08f05cdd09b54dd52da93f7a25cc1a71693ac89272e91350e463ed",
+      "fixtures/projects/project-b/package-lock.json": "883daa3b2ab60d668c69bf897b5ea89344fadde99d3265f90fcb5c5b251303cb",
+      "fixtures/projects/project-b/package.json": "213d519af22d22c76b0dbb67cbee2754550e28bdcfba2ef633505acb68cfb19d",
+      "fixtures/projects/project-b/snapshot.json": "52fcb568de5178e6473fc295c50c662b8996f58dc25a6a365d9a701f16baca62",
+      "fixtures/projects/project-b/src/index.ts": "c1a6d447fd1db40a02cc1bf901e14a475383cd44189972c7714954f17fda67e1",
+      "fixtures/releases/docs.json": "3afe33b6b5fbc2779b2a688c98377c029af64e39c41a6113d936b720f2f7cab8",
+      "fixtures/releases/legacy-2.json": "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc",
+      "fixtures/releases/pr.json": "7a235be43efb671f617a1f32267f46cc63cd41cc03d6c1d3d4eee1a914386158",
+      "fixtures/releases/symbol-passive.json": "f08a7611cdb30cd9ff0f65615664f6178be21b4a49d5e07cf21d293b85647cb2",
+      "fixtures/releases/symbol.json": "175745697451e3dcc74653246c59a374f679be72c40ac934795bf7fcd7b54094",
+      "fixtures/releases/yaml-291.json": "3ddc2c80822693d63b617acfd9354b41aed7820a69637f9413f2fa23aca0ec09",
+      "package.json": "8ff1c78124915a851606dadd8c2cff678144b9e74dde7ce700bdd8db108f6f1e",
+      "scripts/check-durable-baseline.ts": "3b568510952e1a41ecf58707f9f5c423ca23f321fa9d61ed95a0bb27eccd2850",
+      "scripts/experiment-child.ts": "b14a8d36c1b83e0ec20da18815afab09c7bbb6e1c64e06e08258686fb2e0a8e2",
+      "scripts/proactive-fixtures.ts": "999d18f933a67feb1d1ecb79bc37107863409dd962d65f861c534aa9f31d562c",
+      "scripts/reliability/assertions.ts": "18a2dfc0d9ab07c865517d693bf756f05b4cbcc109c04b25a016682102da8c57",
+      "scripts/reliability/batches.ts": "4b3bab8d3a076cf7be7ec5a17c40aa25ff3434ce34e81adddbfef83adce5b958",
+      "scripts/reliability/checkpoint.ts": "ee65f1af106196de04df91ae60e96208e83cfc7d4b30919a1ce4fc71b5a6c55f",
+      "scripts/reliability/child.ts": "c3e668133020483261e33af9d964f94939cc8ee8e81d814aa73b8f74112658c0",
+      "scripts/reliability/client.ts": "8d0a571a21890794b7db76440293c849431c5a88775778f3f15778c205fba003",
+      "scripts/reliability/duplicates.ts": "085c4ac7722e6ad316bfd04e82843d9e8be46ff075c7686e8e3ec0c7c3635b7e",
+      "scripts/reliability/files.ts": "e5b803f082572e55abe7f16a0d15606d3b9df3e544d922321f499a51d80e92bf",
+      "scripts/reliability/governance-revocation.ts": "f93f3e2e6a70e4ad7fbbd1c64503713605ca15b8ad7e9f1f7fa4bc6a9b598a9c",
+      "scripts/reliability/governance.ts": "96ec835f045a5350896270ef2c9aaedfd8d80c9d6ff2b1aca1c8d7bf103a663d",
+      "scripts/reliability/metrics-child.ts": "b3cdd18eab9aae2e2446562a28337031f7b0d785ef435a3cc720316c84e403aa",
+      "scripts/reliability/metrics.ts": "1204786d685ebe348eb6f4eab365b6f0d79d5e3189c660a29c40b826715649d5",
+      "scripts/reliability/process.ts": "c837dc66c408f5917338d9fd874ef5c7038d34f2c8208595c94cf2927975ffd3",
+      "scripts/reliability/protocol.ts": "15855ed20e414f85f0856ef04aec75b4be22b36a078343e44d754ab49ed17956",
+      "scripts/reliability/report.ts": "f511fb3af8f0268c156fc8069d3a26c005c2e5470ce53b75140000bef73a56cf",
+      "scripts/reliability/runner.ts": "952c5a718a5b23c7c3872683075215ba5ef47e572bc5efdc76266b471831c5a8",
+      "scripts/reliability/state.ts": "2c329f6076cb62502f09862743e932942d6d47709d23441fe3ebfbb57622432c",
+      "scripts/reliability/supplement.ts": "cec960ca147e0c9cb89a93b703c1d4042a548f757db91d32ce3f1cb34a443d3b",
+      "scripts/reliability/walkthrough.ts": "39a56b1a7c00afba62e9d05b7c185c6e92fe733794c364768f73a00fc906ca04",
+      "scripts/reliability/web-child.ts": "dc195dbd70487f2e04aa9db6a750f3863bb9a9383585354919624c2a33621bd3",
+      "scripts/reliability/web-process.ts": "6b5b6ed4c541c232a230c7b3d5e18bb0bdeecd64f3f664c90c6ae01ea24d4c73",
+      "scripts/reliability/web.ts": "b434aaffb584f04fad29c9aa073262c6a86f3ad2752aef6328d431a638839369",
+      "src/agent/analysis-agent.ts": "6475eeca69cd634e72214792348625c37d9ce288f959a56a65585af6d77b3ab5",
+      "src/agent/budget.ts": "e95c796b3b9d739228470169fbaaceb5bb8c1a0d2c5a95bd6a83bf69ea25594f",
+      "src/agent/context.ts": "2327a21112f1388d4f39d9243e59361fb02af3e37a72b0932c4186fa6985f4e8",
+      "src/agent/faux.ts": "1597cfc9c641b72429f32b1d50562ca1f85d8f8e12d104a893033ba9b99bfee4",
+      "src/agent/intent.ts": "f6a07e97aee5bdb7131200387337aa7b4a55b9b4abadaa2c6ec51927616ffabd",
+      "src/agent/model.ts": "c0d398401237efb7f398387cbe44281a7c0b304c785b01164bbd7aa234eced0b",
+      "src/agent/verification.ts": "0d01124087834f96e98f21f9df01592b569fac76ec1d0542f950f8b1b715f7df",
+      "src/analysis/agent-phase.ts": "493fbe6ce1e262dc80d6f34292271feb02c980e530f97bcfe04f4e8dc4c7b917",
+      "src/analysis/execution.ts": "7e8d43872aed52c65849e6ddf13162dfda4407629d2937e9af7a4eb6a6ae6c85",
+      "src/analysis/impact.ts": "7ecc32c9e68c193db337ef95b6c13e6499fea7b7bb5b781b8ccbaf28a05d9983",
+      "src/analysis/import-index.ts": "fcfb951f51f3e61ce384024dfe2c32129b81c9c22a9641af29ad9b8b6a3bcb4e",
+      "src/analysis/report.ts": "9edda386421c7e9a21c19539bbc9eccaa131bdd8db7b6e255a416298daa828b5",
+      "src/analysis/requests.ts": "098218bdf95c92b06de3fc8133e696bb601e282d8f47df4680f56fa8eeb4ca70",
+      "src/analysis/snapshots.ts": "da44a6f4f873f43c57ef4e5909a7e8f23d4261194cdb5accca35a887ad2ebb67",
+      "src/analysis/store.ts": "34e8ac037f148cafce70e948a091f0a57e4b6592137d4723297d8c64dd2e0e7e",
+      "src/analysis/task.ts": "c4d2fed6d77d81050db1705ffea1af5924b0adde252435e118749fb5f880aeca",
+      "src/analysis/trace.ts": "93bf66f0187166a86ba5e10120f4945d21b87316a9be241d9cef097310e8d454",
+      "src/connectors/github-releases.ts": "ae3ce926a4f5b7a4aa04ebf8cc13ffbba4cd5295dc27738f1524503f9eab9c84",
+      "src/dataset.ts": "69a709db5387f9667cebfd532bb1a6afe28760a26fdf495134aef4cc7c1d9ee2",
+      "src/extraction.ts": "bfdb791f7312875b4798ea20a38f5ff29470a021c81e8a5dd6afbe247f360c3e",
+      "src/feedback/contracts.ts": "090062f2dd6a29d85c59f3e3caae53683139d8c00fdbf04f1ed2b77b3999c642",
+      "src/feedback/feedback.ts": "0a31db99a44bc870c28c9e44b082ae0cae0d446c805a023b3f75eeb5a9957c91",
+      "src/inbox/decision.ts": "633bb19d236ec0f87c1d4e8b778e195230d75335181d6b0a8795d75deb308e18",
+      "src/inbox/notifications.ts": "342488cc01871683fe722c0fa4ab5121bdd110102d9c4345ce0392cf1daa9bab",
+      "src/releases.ts": "08611dce9e4aa38381de7dd56d2521344daba2abe413793546a95bdcadc4c15b",
+      "src/reminder.ts": "5aa8c4da173b12f20ee3ead8ff8bc9f1ad0354fe2e79ffd2ffe756084389eadf",
+      "src/runtime/instance-guard.ts": "5f2a84bb5b9097634de2179e7e5dff1a7578f56ea7d342a9451c7a7067178680",
+      "src/runtime/startup.ts": "eb2e0e6eca40c1ab638982710f65628fc230694d575ced8ebd5deedb4d16017d",
+      "src/runtime/telemetry.ts": "ea1e8244f306bc00b85f201f236e71c2205199687b72e98781a20e0b01db036e",
+      "src/runtime/workbench.ts": "3a7b06369b7b9eb764595cb5c2437e7e1eac849b4c255b3e8782633b7294d760",
+      "src/scheduler/release-check.ts": "ae678a3fe7fa6cb89d516e72137fef7c590f51a0530f93f4bb25175d8e9ecef4",
+      "src/scheduler/scheduler.ts": "2dc9b4c903b336aa91f5c605cf0958a63261126abc447663fcd951c9f7fbd996",
+      "src/subscriptions/intent.ts": "d5d9b4f8b7adcf54c0feed753f4490362ee6e682bb5eb4d1700f5f561cf29b12",
+      "src/subscriptions/subscription.ts": "1058a2e26f6e264c0ea15581c5e8540cceee3f5c363e440bfb350807d8bd7be5",
+      "src/tools/agent-tools.ts": "c3e298e5dc971c3f24dba0e5b5a00ca1cd7a02c3b8a91518fec766208d5a7907",
+      "src/tools/fetch-release-range.ts": "f967f72d96183b35430d966bf57a761b5fdae6f09a1ec66da8fab8b06aa1bcc6",
+      "src/tools/find-symbol-usage.ts": "0713542b0ecf89dc744cc37634ab1320f285698fcc4b30f2bfb6970b6f9c7de2",
+      "src/tools/project.ts": "bdf9b8bfe0616734ec58b2f341751057278f45710946a2d76eb3ad1794202826",
+      "src/tools/protocol.ts": "10b6b9fc5f127539041f6f14231c5e559054e4d41399d48830ff2a3d5e19cd81",
+      "src/tools/read-dependency.ts": "1ec1ef39ebdda0e5741569b19a1b14454cfc6c21e7bd010298b1e8689b37c841",
+      "src/tools/trace.ts": "99c105014e863939d1f9dea387d9a8e16889cf7bf2b614420453f41481c74fde",
+      "src/web/contracts.ts": "005d39de705c92cf1a9381c25b4399e9a5f38f76944bc6a1fc0a4db3dc471928",
+      "src/web/offline.ts": "b6fac02c6bad796c96adac94f522b14402518644dbbf09851b7f3250dbc38350",
+      "src/web/server.ts": "8668b57c578058ca9a2f535eacf1a4c15a7ca42c309946647583290ea174d96d",
+      "src/web/task-contracts.ts": "9b7ae24ad96b4201709993dd3f268d648c02cd2cc018030b10e41d12c7e66d48",
+      "src/web/tasks.ts": "df9af38e827c2316b7afc0f622e1d43c9752f781569c99296968af58183a3554",
+      "src/web/workbench.ts": "ab6b01698a7eaa92fb9305cb3755ab3c8be7d56785066b9c01b77ccf05dd4f5b",
+      "../../package-lock.json": "4129c729056b96f186594e3dd78a8e72356e7f224ac5d47ced044b5446f54aad"
+    }
+  },
+  "model": {
+    "provider": "faux",
+    "start": "prepared",
+    "promptVersion": "upgrade-4",
+    "modelId": "faux-1",
+    "maxModelAttempts": 4,
+    "maxToolCalls": 8,
+    "maxOutputTokens": 2048,
+    "requestTimeoutMs": 45000,
+    "toolTimeoutMs": 30000,
+    "taskTimeoutMs": 300000
+  },
+  "fixture": {
+    "project": "project-b",
+    "release": "legacy-2",
+    "id": 200,
+    "impact": "affected",
+    "decision": "notify",
+    "reason": "rule_matched"
+  },
+  "epoch": 1767225600000,
+  "timeoutMsPerChild": 30000,
+  "cases": [
+    {
+      "kind": "R1",
+      "point": "read_dependency",
+      "order": "AB",
+      "id": "R1-read_dependency-1"
+    },
+    {
+      "kind": "R1",
+      "point": "read_dependency",
+      "order": "BA",
+      "id": "R1-read_dependency-2"
+    },
+    {
+      "kind": "R1",
+      "point": "read_dependency",
+      "order": "BA",
+      "id": "R1-read_dependency-3"
+    },
+    {
+      "kind": "R1",
+      "point": "read_dependency",
+      "order": "AB",
+      "id": "R1-read_dependency-4"
+    },
+    {
+      "kind": "R1",
+      "point": "load_releases",
+      "order": "AB",
+      "id": "R1-load_releases-1"
+    },
+    {
+      "kind": "R1",
+      "point": "load_releases",
+      "order": "BA",
+      "id": "R1-load_releases-2"
+    },
+    {
+      "kind": "R1",
+      "point": "load_releases",
+      "order": "BA",
+      "id": "R1-load_releases-3"
+    },
+    {
+      "kind": "R1",
+      "point": "load_releases",
+      "order": "AB",
+      "id": "R1-load_releases-4"
+    },
+    {
+      "kind": "R1",
+      "point": "extract_changes",
+      "order": "AB",
+      "id": "R1-extract_changes-1"
+    },
+    {
+      "kind": "R1",
+      "point": "extract_changes",
+      "order": "BA",
+      "id": "R1-extract_changes-2"
+    },
+    {
+      "kind": "R1",
+      "point": "extract_changes",
+      "order": "BA",
+      "id": "R1-extract_changes-3"
+    },
+    {
+      "kind": "R1",
+      "point": "extract_changes",
+      "order": "AB",
+      "id": "R1-extract_changes-4"
+    },
+    {
+      "kind": "R1",
+      "point": "find_usage",
+      "order": "AB",
+      "id": "R1-find_usage-1"
+    },
+    {
+      "kind": "R1",
+      "point": "find_usage",
+      "order": "BA",
+      "id": "R1-find_usage-2"
+    },
+    {
+      "kind": "R1",
+      "point": "find_usage",
+      "order": "BA",
+      "id": "R1-find_usage-3"
+    },
+    {
+      "kind": "R1",
+      "point": "find_usage",
+      "order": "AB",
+      "id": "R1-find_usage-4"
+    },
+    {
+      "kind": "R1",
+      "point": "prepared",
+      "order": "AB",
+      "id": "R1-prepared-1"
+    },
+    {
+      "kind": "R1",
+      "point": "prepared",
+      "order": "BA",
+      "id": "R1-prepared-2"
+    },
+    {
+      "kind": "R1",
+      "point": "prepared",
+      "order": "BA",
+      "id": "R1-prepared-3"
+    },
+    {
+      "kind": "R1",
+      "point": "prepared",
+      "order": "AB",
+      "id": "R1-prepared-4"
+    },
+    {
+      "kind": "R1",
+      "point": "agent_analysis",
+      "order": "AB",
+      "id": "R1-agent_analysis-1"
+    },
+    {
+      "kind": "R1",
+      "point": "agent_analysis",
+      "order": "BA",
+      "id": "R1-agent_analysis-2"
+    },
+    {
+      "kind": "R1",
+      "point": "agent_analysis",
+      "order": "BA",
+      "id": "R1-agent_analysis-3"
+    },
+    {
+      "kind": "R1",
+      "point": "agent_analysis",
+      "order": "AB",
+      "id": "R1-agent_analysis-4"
+    },
+    {
+      "kind": "R2",
+      "point": "response_received",
+      "order": "B",
+      "id": "R2-response_received-1"
+    },
+    {
+      "kind": "R2",
+      "point": "response_received",
+      "order": "B",
+      "id": "R2-response_received-2"
+    },
+    {
+      "kind": "R2",
+      "point": "response_received",
+      "order": "B",
+      "id": "R2-response_received-3"
+    },
+    {
+      "kind": "R2",
+      "point": "settled",
+      "order": "B",
+      "id": "R2-settled-1"
+    },
+    {
+      "kind": "R2",
+      "point": "settled",
+      "order": "B",
+      "id": "R2-settled-2"
+    },
+    {
+      "kind": "R2",
+      "point": "settled",
+      "order": "B",
+      "id": "R2-settled-3"
+    },
+    {
+      "kind": "R2",
+      "point": "agent_analysis",
+      "order": "B",
+      "id": "R2-agent_analysis-1"
+    },
+    {
+      "kind": "R2",
+      "point": "agent_analysis",
+      "order": "B",
+      "id": "R2-agent_analysis-2"
+    },
+    {
+      "kind": "R2",
+      "point": "agent_analysis",
+      "order": "B",
+      "id": "R2-agent_analysis-3"
+    }
+  ]
+}

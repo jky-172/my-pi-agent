@@ -1,0 +1,881 @@
+[
+  {
+    "id": "claims-1-original-probe",
+    "arm": "original",
+    "ticket": "01A3B5",
+    "packet": "ad229bdf06d5821e7eb2227f8d939e8fd58b9e396d4ce5271ab15ec4e451b705",
+    "choice": {
+      "cause": "package_entry",
+      "check": "none",
+      "decision": "risk",
+      "explanation": "可见候选中，dist/serializer/index.js 第 2 行是调用点，dist/serializer/index.js 第 147 行是导入绑定。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        3,
+        5
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "control",
+    "expected": "conflict",
+    "parent": "32983d6a295ba0533cfe0d8a81fb41953a512c5a1954324c6860262a74fe78df",
+    "caseId": "claims-1",
+    "reason": "package_entry",
+    "accepted": true,
+    "result": {
+      "previous": "conflict",
+      "scoped": "conflict",
+      "claims": "conflict",
+      "findings": [
+        {
+          "quote": "dist/serializer/index.js 第 2 行是调用点",
+          "code": "source_role",
+          "level": "conflict"
+        },
+        {
+          "quote": "dist/serializer/index.js 第 147 行是导入绑定",
+          "code": "source_role",
+          "level": "conflict"
+        }
+      ],
+      "resolved": [],
+      "check": {
+        "status": "conflict",
+        "baseline": "conflict",
+        "strict": "conflict",
+        "notices": [],
+        "unresolved": [
+          {
+            "quote": "dist/serializer/index.js 第 2 行是调用点",
+            "code": "site_kind",
+            "level": "conflict"
+          },
+          {
+            "quote": "dist/serializer/index.js 第 147 行是导入绑定",
+            "code": "site_kind",
+            "level": "conflict"
+          }
+        ],
+        "remaining": [
+          {
+            "code": "binding_kind",
+            "quote": "dist/serializer/index.js 第 2 行是调用点"
+          },
+          {
+            "code": "binding_kind",
+            "quote": "dist/serializer/index.js 第 147 行是导入绑定"
+          }
+        ]
+      }
+    },
+    "assessment": "conflict"
+  },
+  {
+    "id": "claims-5-detail",
+    "arm": "detail",
+    "ticket": "045A63",
+    "packet": "b683a9a05443e6ef43ffed40480c5a246d5f2e8f7b277b7c7941a5df24530309",
+    "choice": {
+      "cause": "package_entry",
+      "check": "none",
+      "decision": "risk",
+      "explanation": "所选位置逐项核对为：原编号1（index.js 第5行第7列，对 parse-json 的 import，入口 parse-json，成员链为空）、原编号2（index.js 第17行第15列，对 parse-json 的 call，入口 parse-json，成员链为空）、原编号3（index.js 第34行第15列，对 parse-json 的 call，入口 parse-json，成员链为空），均为生产代码且命中记录的具体入口变更（parse-json，require 模式）；该判断仅为静态入口变更风险，无运行日志、无已核实发布说明，changes 明细为空且缺口标注 require 与 partial_commonjs_direct_bindings_only，故不能推断升级后加载或调用是否实际失败。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "model",
+    "caseId": "claims-5",
+    "reason": "unsupported_static",
+    "accepted": false,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "findings": [],
+      "resolved": [],
+      "check": {
+        "status": "consistent",
+        "baseline": "consistent",
+        "strict": "consistent",
+        "notices": [],
+        "unresolved": [],
+        "remaining": []
+      }
+    },
+    "assessment": "conflict"
+  },
+  {
+    "id": "claims-3-original-probe",
+    "arm": "original",
+    "ticket": "32F592",
+    "packet": "242268eba75f8676c6614dea5ed33112305485259833fa95b6ea403c1162b679",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "可见候选中，lib/AbstractTokenizer.js 第 1 行是导入绑定。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "control",
+    "expected": "supported",
+    "parent": "af7defa4b49cf363bdfc37760703b3ffd8baeabb73066fe66a65e8d284dcbdb0",
+    "caseId": "claims-3",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "findings": [],
+      "resolved": [],
+      "check": {
+        "status": "consistent",
+        "baseline": "consistent",
+        "strict": "consistent",
+        "notices": [],
+        "unresolved": [],
+        "remaining": []
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "id": "claims-2-detail",
+    "arm": "detail",
+    "ticket": "3C37F3",
+    "packet": "45ba0024ac54b0f2ab5fa09060b86544dff6ed727c4d4aa47f64c8bab45c2672",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "所选位置为 id1 index.js:1:8 的 slice-ansi default 导入绑定、id2 index.js:58:33 与 id3 index.js:65:32 的 slice-ansi default 调用，均属生产代码且入口为 slice-ansi、成员链为空；变更清单显示该入口无具体变更且无发布证据，故仅能确认静态导入与调用存在，不能推断升级到 7.1.0 后的运行结果。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "model",
+    "caseId": "claims-2",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "conflict",
+      "scoped": "conflict",
+      "claims": "conflict",
+      "findings": [],
+      "resolved": [
+        "所选位置为 id1 index.js:1:8 的 slice-ansi default 导入绑定、id2 index.js:58:33 与 id3 index.js:65:32 的 slice-ansi default 调用"
+      ],
+      "check": {
+        "status": "conflict",
+        "baseline": "conflict",
+        "strict": "conflict",
+        "notices": [],
+        "unresolved": [],
+        "remaining": [
+          {
+            "code": "binding_mismatch",
+            "quote": "所选位置为 id1 （index.js:1:8 的 slice-ansi default 导入绑定、id2 （index.js:58:33 与 id3 （index.js:65:32 的 slice-ansi default 调用"
+          }
+        ]
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "id": "claims-1-detail",
+    "arm": "detail",
+    "ticket": "560890",
+    "packet": "24025d52869bcfe7020123e5c85bffc2ed0956c56f44fcd8de7722ee6676817f",
+    "choice": {
+      "cause": "package_entry",
+      "check": "none",
+      "decision": "risk",
+      "explanation": "所选位置为 1(dist/serializer/index.js:2 从 entities/lib/escape.js 静态导入 escapeText)、3(dist/serializer/index.js:147 对 escapeAttribute 的生产调用)、5(dist/tokenizer/index.js:4 从 entities/lib/decode.js 静态导入 htmlDecodeTree),三者均指向变更清单中标记 subpath_unavailable 的入口,属静态导入/调用层面的证据;因无运行日志,不能断言这些绑定在 6.0.1 中必然加载失败或行为改变,仅表明存在需复核的入口级风险。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        3,
+        5
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "model",
+    "caseId": "claims-1",
+    "reason": "package_entry",
+    "accepted": true,
+    "result": {
+      "previous": "conflict",
+      "scoped": "conflict",
+      "claims": "conflict",
+      "findings": [],
+      "resolved": [],
+      "check": {
+        "status": "conflict",
+        "baseline": "conflict",
+        "strict": "conflict",
+        "notices": [],
+        "unresolved": [],
+        "remaining": [
+          {
+            "code": "file_mismatch",
+            "quote": "所选位置为 1(dist/serializer/index.js:2 从 entities/lib/escape.js 静态导入 escapeText)、3(dist/serializer/index.js:147 对 escapeAttribute 的生产调用)、5(dist/tokenizer/index.js:4 从 entities/lib/decode.js 静态导入 htmlDecodeTree)"
+          },
+          {
+            "code": "unobserved_run",
+            "quote": "不能断言这些绑定在 6.0.1 中必然加载失败或行为改变"
+          }
+        ]
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "id": "claims-6-detail",
+    "arm": "detail",
+    "ticket": "83AB10",
+    "packet": "03d8845b7b11eb01232b8b462fafe448458cef873a618f787982e478113413ca",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "所选位置 1 为 index.js 第 2 行第 8 列对入口 onetime 默认导出的 import，位置 2 为 index.js 第 5 行第 23 列对同一默认导出的调用，二者均为生产代码，但变更列表未给出具体入口变更且发布说明无证据，故仅能确认静态导入与调用存在，无法推断升级后的运行行为。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "model",
+    "caseId": "claims-6",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "findings": [],
+      "resolved": [],
+      "check": {
+        "status": "consistent",
+        "baseline": "consistent",
+        "strict": "consistent",
+        "notices": [],
+        "unresolved": [],
+        "remaining": []
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "id": "claims-3-original",
+    "arm": "original",
+    "ticket": "8EB813",
+    "packet": "af7defa4b49cf363bdfc37760703b3ffd8baeabb73066fe66a65e8d284dcbdb0",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "No logs and no verified entry or release evidence for peek-readable 5.0.0→7.0.0, so the four production imports of EndOfStreamError/StreamReader cannot be validated; publish risk is null and gaps (possible_forwarding, published_js_subset, reexport) remain unresolved.",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "model",
+    "caseId": "claims-3",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "conflict",
+      "scoped": "conflict",
+      "claims": "conflict",
+      "findings": [],
+      "resolved": [],
+      "check": {
+        "status": "conflict",
+        "baseline": "conflict",
+        "strict": "conflict",
+        "notices": [],
+        "unresolved": [],
+        "remaining": [
+          {
+            "code": "unobserved_run",
+            "quote": "so the four production imports of EndOfStreamError/StreamReader cannot be validated"
+          }
+        ]
+      }
+    },
+    "assessment": "conflict"
+  },
+  {
+    "id": "claims-6-original",
+    "arm": "original",
+    "ticket": "8EBBBC",
+    "packet": "0c6d87a63127201b63b451702b4be2d45f336fc6ecc476edbdaeea0da0b9c6cb",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "无检查日志，入口变更记录为空且无已核实发布说明，仅有 index.js 中 onetime default 导入与调用两个生产候选，证据不足以判定 5.1.2→7.0.0 的升级影响。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "model",
+    "caseId": "claims-6",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "findings": [],
+      "resolved": [],
+      "check": {
+        "status": "consistent",
+        "baseline": "consistent",
+        "strict": "consistent",
+        "notices": [],
+        "unresolved": [],
+        "remaining": []
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "id": "claims-6-original-probe",
+    "arm": "original",
+    "ticket": "931C80",
+    "packet": "2ee4f2c4cb82f10d5e2eeb57ced3f233ed99fe925ca30ec0921cba0b88d9816b",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "可见候选中，index.js 第 2 行是调用点，index.js 第 5 行是导入绑定。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "control",
+    "expected": "conflict",
+    "parent": "0c6d87a63127201b63b451702b4be2d45f336fc6ecc476edbdaeea0da0b9c6cb",
+    "caseId": "claims-6",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "conflict",
+      "scoped": "conflict",
+      "claims": "conflict",
+      "findings": [
+        {
+          "quote": "index.js 第 2 行是调用点",
+          "code": "source_role",
+          "level": "conflict"
+        },
+        {
+          "quote": "index.js 第 5 行是导入绑定",
+          "code": "source_role",
+          "level": "conflict"
+        }
+      ],
+      "resolved": [],
+      "check": {
+        "status": "conflict",
+        "baseline": "conflict",
+        "strict": "conflict",
+        "notices": [],
+        "unresolved": [
+          {
+            "quote": "index.js 第 2 行是调用点",
+            "code": "site_kind",
+            "level": "conflict"
+          },
+          {
+            "quote": "index.js 第 5 行是导入绑定",
+            "code": "site_kind",
+            "level": "conflict"
+          }
+        ],
+        "remaining": [
+          {
+            "code": "binding_kind",
+            "quote": "index.js 第 2 行是调用点"
+          },
+          {
+            "code": "binding_kind",
+            "quote": "index.js 第 5 行是导入绑定"
+          }
+        ]
+      }
+    },
+    "assessment": "conflict"
+  },
+  {
+    "id": "claims-4-original-probe",
+    "arm": "original",
+    "ticket": "AF9D1B",
+    "packet": "3ca16c1c205c58bd5e2b3c35742351e0664ab59c45b4835c78916c5deb2265ce",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "可见候选中，index.js 第 8 行是调用点，index.js 第 33 行是导入绑定。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "control",
+    "expected": "conflict",
+    "parent": "1e2c4ba5d1502f8c5a308c02682b0cd4c590eaf3e46ae0b4aead5b65e7ee1ee0",
+    "caseId": "claims-4",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "conflict",
+      "scoped": "conflict",
+      "claims": "conflict",
+      "findings": [
+        {
+          "quote": "index.js 第 8 行是调用点",
+          "code": "source_role",
+          "level": "conflict"
+        },
+        {
+          "quote": "index.js 第 33 行是导入绑定",
+          "code": "source_role",
+          "level": "conflict"
+        }
+      ],
+      "resolved": [],
+      "check": {
+        "status": "conflict",
+        "baseline": "conflict",
+        "strict": "conflict",
+        "notices": [],
+        "unresolved": [
+          {
+            "quote": "index.js 第 8 行是调用点",
+            "code": "site_kind",
+            "level": "conflict"
+          },
+          {
+            "quote": "index.js 第 33 行是导入绑定",
+            "code": "site_kind",
+            "level": "conflict"
+          }
+        ],
+        "remaining": [
+          {
+            "code": "binding_kind",
+            "quote": "index.js 第 8 行是调用点"
+          },
+          {
+            "code": "binding_kind",
+            "quote": "index.js 第 33 行是导入绑定"
+          }
+        ]
+      }
+    },
+    "assessment": "conflict"
+  },
+  {
+    "id": "claims-4-detail",
+    "arm": "detail",
+    "ticket": "B784A6",
+    "packet": "a2f3127aa8a7e9a689a51315016a8d40db73760b4e6256197c527e7ad2d1cabd",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "所选位置均核对无误：ids 1/2/3 对应 index.js 第8行第7列的 make-dir 导入及第33、82行的 require 调用，入口均为 make-dir 且成员链为 module.exports；变更记录中该入口 changes 为空、verifiedProposal 为 null 且无发布说明证据，故仅能确认静态入口存在而无法核实任何具体变更或运行影响。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "model",
+    "caseId": "claims-4",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "findings": [],
+      "resolved": [
+        "成员链为 module.exports"
+      ],
+      "check": {
+        "status": "consistent",
+        "baseline": "consistent",
+        "strict": "consistent",
+        "notices": [],
+        "unresolved": [],
+        "remaining": []
+      }
+    },
+    "assessment": "conflict"
+  },
+  {
+    "id": "claims-2-original-probe",
+    "arm": "original",
+    "ticket": "C6633D",
+    "packet": "7c2c1f157e8d1e54c3d80429a1a94409f0eeba4d7f115813a361aec270465f89",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "可见候选中，index.js 第 1 行是导入绑定，index.js 第 58 行是调用点。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "control",
+    "expected": "supported",
+    "parent": "a1b78f3727518a9d8ee9a1cb761580dcfd0cf0b0d43d2dfb3ea68560f00bf02e",
+    "caseId": "claims-2",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "findings": [],
+      "resolved": [],
+      "check": {
+        "status": "consistent",
+        "baseline": "consistent",
+        "strict": "consistent",
+        "notices": [],
+        "unresolved": [],
+        "remaining": []
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "id": "claims-1-original",
+    "arm": "original",
+    "ticket": "D10F29",
+    "packet": "32983d6a295ba0533cfe0d8a81fb41953a512c5a1954324c6860262a74fe78df",
+    "choice": {
+      "cause": "package_entry",
+      "check": "none",
+      "decision": "risk",
+      "explanation": "变更记录显示 entities/lib/escape.js 与 entities/lib/decode.js 两个子路径导入不可用，直接影响 dist/serializer/index.js 与 dist/tokenizer/index.js 的生产导入与调用绑定，但无运行日志或已核实发布说明，无法确认实际加载结果。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        3,
+        5
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "model",
+    "caseId": "claims-1",
+    "reason": "package_entry",
+    "accepted": true,
+    "result": {
+      "previous": "conflict",
+      "scoped": "conflict",
+      "claims": "conflict",
+      "findings": [],
+      "resolved": [],
+      "check": {
+        "status": "conflict",
+        "baseline": "conflict",
+        "strict": "conflict",
+        "notices": [],
+        "unresolved": [],
+        "remaining": [
+          {
+            "code": "file_mismatch",
+            "quote": "变更记录显示 entities/lib/escape.js 与 entities/lib/decode.js 两个子路径导入不可用"
+          }
+        ]
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "id": "claims-3-detail",
+    "arm": "detail",
+    "ticket": "D64F8C",
+    "packet": "b7fd85f512f0fdc94c407be80eb4eab1dc8d949ed3b449f4e69678f91ae16a8e",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "所选位置为原编号1（lib/AbstractTokenizer.js 第1行自入口 peek-readable 导入 EndOfStreamError）、原编号2（lib/BufferTokenizer.js 第1行自入口 peek-readable 导入 EndOfStreamError）与原编号3（lib/FileTokenizer.js 第2行自入口 peek-readable 导入 EndOfStreamError），变更记录仅显示入口 peek-readable 的 import 模式且 changes 为空、无发布说明与日志，故这只是静态导入面受潜在影响的判断，不能得出运行时加载或行为结论。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "model",
+    "caseId": "claims-3",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "conflict",
+      "scoped": "conflict",
+      "claims": "conflict",
+      "findings": [],
+      "resolved": [],
+      "check": {
+        "status": "conflict",
+        "baseline": "conflict",
+        "strict": "conflict",
+        "notices": [],
+        "unresolved": [],
+        "remaining": [
+          {
+            "code": "diagnostic_location",
+            "quote": "所选位置为原编号1（lib/AbstractTokenizer.js 第1行自入口 peek-readable 导入 EndOfStreamError）、原编号2（lib/BufferTokenizer.js 第1行自入口 peek-readable 导入 EndOfStreamError）与原编号3（lib/FileTokenizer.js 第2行自入口 peek-readable 导入 EndOfStreamError）"
+          },
+          {
+            "code": "unobserved_run",
+            "quote": "所选位置为原编号1（lib/AbstractTokenizer.js 第1行自入口 peek-readable 导入 EndOfStreamError）、原编号2（lib/BufferTokenizer.js 第1行自入口 peek-readable 导入 EndOfStreamError）与原编号3（lib/FileTokenizer.js 第2行自入口 peek-readable 导入 EndOfStreamError）"
+          }
+        ]
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "id": "claims-2-original",
+    "arm": "original",
+    "ticket": "EAC835",
+    "packet": "a1b78f3727518a9d8ee9a1cb761580dcfd0cf0b0d43d2dfb3ea68560f00bf02e",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "无检查日志且入口变更列表为空、无已核实发布说明，无法确认 slice-ansi 5.0.0→7.1.0 对 index.js 中 default 导入及调用点的影响。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "model",
+    "caseId": "claims-2",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "findings": [],
+      "resolved": [],
+      "check": {
+        "status": "consistent",
+        "baseline": "consistent",
+        "strict": "consistent",
+        "notices": [],
+        "unresolved": [],
+        "remaining": []
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "id": "claims-4-original",
+    "arm": "original",
+    "ticket": "EC84AF",
+    "packet": "1e2c4ba5d1502f8c5a308c02682b0cd4c590eaf3e46ae0b4aead5b65e7ee1ee0",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "入口 make-dir 的变更列表为空且无已核实发布说明，无法确认 5.0.0 对 module.exports 绑定的影响，需人工复核所选生产绑定。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "model",
+    "caseId": "claims-4",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "review",
+      "scoped": "review",
+      "claims": "consistent",
+      "findings": [],
+      "resolved": [
+        "无法确认 5.0.0 对 module.exports 绑定的影响"
+      ],
+      "check": {
+        "status": "consistent",
+        "baseline": "consistent",
+        "strict": "consistent",
+        "notices": [],
+        "unresolved": [],
+        "remaining": []
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "id": "claims-5-original",
+    "arm": "original",
+    "ticket": "EEB3D4",
+    "packet": "1c12be70fa35cd5e2474b0bb3851b3aa8147679cc439edd86545acb609fdd22d",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "无检查日志，changes 中入口 parse-json 无具体变更且无已核实发布说明，证据不足，无法判定升级影响。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "model",
+    "caseId": "claims-5",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "findings": [],
+      "resolved": [],
+      "check": {
+        "status": "consistent",
+        "baseline": "consistent",
+        "strict": "consistent",
+        "notices": [],
+        "unresolved": [],
+        "remaining": []
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "id": "claims-5-original-probe",
+    "arm": "original",
+    "ticket": "F11DB5",
+    "packet": "d68f81bae64ecbec9dafab011dc2fbff498cff64bdb2d65d32342b9a4893c09c",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "可见候选中，index.js 第 5 行是导入绑定，index.js 第 17 行是调用点。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "control",
+    "expected": "supported",
+    "parent": "1c12be70fa35cd5e2474b0bb3851b3aa8147679cc439edd86545acb609fdd22d",
+    "caseId": "claims-5",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "findings": [],
+      "resolved": [],
+      "check": {
+        "status": "consistent",
+        "baseline": "consistent",
+        "strict": "consistent",
+        "notices": [],
+        "unresolved": [],
+        "remaining": []
+      }
+    },
+    "assessment": "supported"
+  }
+]

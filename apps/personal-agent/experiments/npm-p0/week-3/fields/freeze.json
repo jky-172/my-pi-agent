@@ -1,0 +1,75 @@
+{
+  "kind": "w3-fields-1",
+  "claims": "bd1023d4e4004f95608c14afc0f056fb734222262a2aeae9ecc8df77f5ff2c12",
+  "regression": "03b931ace2b519d8e7bdbf5a185f70cb3c2c160d327edebaf6a8b525a4c86f78",
+  "versions": [
+    "previous",
+    "scoped",
+    "claims",
+    "fields"
+  ],
+  "code": {
+    "decision.ts": "5e6985268a7bf0d357d10ae5e63ba5b12ebcc0cbdfdd0b9f1db2d59a427c5380",
+    "regression.ts": "d2c3e0bf895e13f342875933ff8e28a32c4848dacec6260d09b9073da255f133",
+    "../week3-claims/source.ts": "d0a529ebc2fda644f9a52c281db36d3c2d1944c6d8557b5593bac913d3076764",
+    "../week3-claims/regression.ts": "642d092d141ba2e9d90c04d8ff0cd9b4159fe43334edead3bb4b2383490ae330",
+    "../week3-claims/audit.ts": "e1c65b02ff5ae7e2fe8af0b656b75c1a8c278c6e5fc3e945344227050fa8a900",
+    "../week3-claims/batch.ts": "1997b17ea96eb13c363b95cd890bd5fb8e35ebea8092f0bc5654f8116da340ef",
+    "../week3-claims/dispatch.ts": "7a39f0fef29d2e95535c5e7bbae681a338086f8f23652beb28eeea19caa46c10",
+    "../week3-claims/cases.ts": "cced5046b1448f2b0d2f5294c235438d89b901c2a71e4ecacf7b970345bd8252",
+    "../week3-claims/replay.ts": "30fb5164f1b430b1cf7a180a451a99fb1306181f5295871313edcc187ab78dc5",
+    "../../../test/week3-fields.test.ts": "9353f2ac1c3f56447d9aa12e7cf0b29acc2084861c55d3e03c77191fc4703dd8"
+  },
+  "maxRequests": 12,
+  "capMicroCny": 1800000,
+  "arms": [
+    "original",
+    "detail"
+  ],
+  "detail": "在 explanation 中指出可见候选表的生产导入绑定总数（同一行不同绑定分开计），逐项说明所选原编号的入口、原导出名和有序成员链。区分静态证据和执行结果，无法确定时明确说明。",
+  "cases": [
+    [
+      "log-symbols",
+      "5.1.0",
+      "is-unicode-supported",
+      "1.3.0",
+      "2.1.0"
+    ],
+    [
+      "sort-keys",
+      "4.2.0",
+      "is-plain-obj",
+      "2.1.0",
+      "4.1.0"
+    ],
+    [
+      "request",
+      "2.88.2",
+      "tough-cookie",
+      "2.5.0",
+      "5.1.2"
+    ],
+    [
+      "load-json-file",
+      "6.2.0",
+      "strip-bom",
+      "4.0.0",
+      "5.0.0"
+    ],
+    [
+      "path-type",
+      "3.0.0",
+      "pify",
+      "3.0.0",
+      "6.1.0"
+    ],
+    [
+      "cacheable-request",
+      "7.0.4",
+      "keyv",
+      "4.5.4",
+      "5.3.3"
+    ]
+  ],
+  "independent": false
+}

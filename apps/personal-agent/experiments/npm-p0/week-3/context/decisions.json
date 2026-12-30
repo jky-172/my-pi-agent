@@ -1,0 +1,511 @@
+[
+  {
+    "id": "context-1",
+    "ticket": "107C3F",
+    "packet": "b030ba67484749568f296ce2c0642e1d1390939cb88f8a8ccfe6528f862dff27",
+    "choice": {
+      "cause": "package_entry",
+      "check": "none",
+      "decision": "risk",
+      "explanation": "变更记录列出了具体入口 path-key 的 require 方式变更，且三个候选均为生产代码中对 module.exports 的直接绑定，但无发布说明佐证，故仅能标记入口级风险。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "caseId": "context-1",
+    "reason": "unsupported_static",
+    "accepted": false,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "context": "consistent",
+      "notes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "conflict",
+    "rationale": "解释称“变更记录列出了具体入口 path-key 的 require 方式变更”。仅列出 mode=require，内层 changes 是空数组。三个生产位置存在，但无法据此报具体入口变更。"
+  },
+  {
+    "id": "context-12",
+    "ticket": "12B9EF",
+    "packet": "515e2cc0c28d76ea6dd6144287263c3ea32d1a5a3e71bef015ceb15fa921dd5e",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "入口 builtins 的 require 变更列表为空且无已核实发布说明或日志，无法确认 module.exports 导入及 forEach 调用是否受影响。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "caseId": "context-12",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "context": "consistent",
+      "notes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "builtins 的 require 变更明细为空。编号 1 为 module.exports 导入，2 是 forEach 调用，3 为同一行成员访问。影响未定符合证据。"
+  },
+  {
+    "id": "context-3",
+    "ticket": "1BFC58",
+    "packet": "3c7ae7c82a350be8e4f3b9a1d47a09820bc70102dffb3d39f489b8c905d56c27",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "无检查日志，入口 ipaddr.js 的变更列表为空且无已核实发布说明，三个生产绑定（导入、isValid、parse）的升级影响证据不足。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "caseId": "context-3",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "conflict",
+      "scoped": "conflict",
+      "claims": "conflict",
+      "fields": "conflict",
+      "context": "conflict",
+      "notes": [],
+      "evidence": [
+        {
+          "code": "binding_count",
+          "quote": "三个生产绑定（导入、isValid、parse）的升级影响证据不足",
+          "ids": [
+            1,
+            2,
+            3
+          ],
+          "observed": 3,
+          "status": "consistent"
+        }
+      ],
+      "inherited": {
+        "findings": [],
+        "remaining": [
+          {
+            "code": "file_mismatch",
+            "quote": "入口 ipaddr.js 的变更列表为空"
+          }
+        ],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "ipaddr.js 是包入口。编号 1 是导入，2、3 为 isValid 和 parse 的生产成员访问。解释称三个生产绑定，未称三个导入或实际执行成功。"
+  },
+  {
+    "id": "context-5",
+    "ticket": "2A6339",
+    "packet": "309133629257af5484eac3f08523d6ee4bdea7e395c45c6fa263b87b5ff10047",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "color-convert 2.0.1→3.0.1 的入口变更列表为空且无已核实的发布说明，仅有 index.js 中一处生产 require 绑定，证据不足以判定该升级影响。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "caseId": "context-5",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "context": "consistent",
+      "notes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "color-convert 版本对正确。唯一候选为 index.js 第 2 行生产 require 绑定，入口明细为空，未给出发布证据。"
+  },
+  {
+    "id": "context-9",
+    "ticket": "30F939",
+    "packet": "c066308fde2713e9aa5a3a52edbdf1b61a68177d1fb49b7a73b0af9694d89af1",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "无检查日志且 changes 为空、无已核实发布说明，故无法判定风险或回归；仅能列出生产调用与绑定候选（lib/esm/compile.js 对 parse 的调用及导入、lib/esm/pseudo-selectors/index.js 对 parse 的调用）供复核。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        13,
+        35,
+        11
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "caseId": "context-9",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "context": "consistent",
+      "notes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "编号 13、11 分别是 lib/esm/compile.js 第 18 行的 parse 调用和第 1 行的导入。35 是 lib/esm/pseudo-selectors/index.js 第 23 行的 parse 调用。解释列举所选项，没有把三项说成全部 78 项。"
+  },
+  {
+    "id": "context-7",
+    "ticket": "4607E6",
+    "packet": "90a2258b2377aee265c8bc574ced99b7fc537d0291879ef84090474a7145ae90",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "无日志且 changes 为空、无发布证据，仅能确认 index.js 第 3 行对 binary-extensions 的 require 绑定，无法核实 3.0.0 的具体入口变更。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "caseId": "context-7",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "context": "consistent",
+      "notes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "binary-extensions 在 index.js 第 3 行有 require 绑定。目标为 3.0.0，changes 为空且无日志和发布证据，解释限定为无法核实。"
+  },
+  {
+    "id": "context-4",
+    "ticket": "503D33",
+    "packet": "026c425348f6be76db900f1ba0a7a83d2a89e0169345d529fc674de36f3b720f",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "仅有 index.js 中对 emoji-regex 的导入与调用候选，缺少运行日志、具体入口变更内容与已核实发布说明，证据不足。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "caseId": "context-4",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "conflict",
+      "scoped": "conflict",
+      "claims": "conflict",
+      "fields": "conflict",
+      "context": "conflict",
+      "notes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [
+          {
+            "code": "release_mismatch",
+            "quote": "缺少运行日志、具体入口变更内容与已核实发布说明"
+          }
+        ],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "emoji-regex 两个位置为 index.js 第 3 行 default 导入和第 21 行调用，未见具体变更、运行日志或发布证据。"
+  },
+  {
+    "id": "context-11",
+    "ticket": "62227E",
+    "packet": "3d2df9d502efe20bd6c0d81388f880fca70204d294effd571d10b4156ef569bc",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "无日志且 changes 为空、无已核实发布说明，仅存在生产 import/call 绑定候选，证据不足以判定风险。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "caseId": "context-11",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "context": "consistent",
+      "notes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "strip-indent 的两个生产候选种类恰为 import 和 call。import 指表中种类，解释未声称使用 ESM 加载。无具体变更、发布证据或日志。"
+  },
+  {
+    "id": "context-8",
+    "ticket": "7B2E5A",
+    "packet": "24e373dddd165fad953231662bc71964239af682889f9977139ed93226ae14b4",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "No logs or verified release evidence were provided and the require entry change lists no concrete changes, so no check outcome can be determined beyond the production fromUrl call sites and the module.exports binding identified.",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        4
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "caseId": "context-8",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "review",
+      "scoped": "review",
+      "claims": "review",
+      "fields": "review",
+      "context": "review",
+      "notes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [
+          {
+            "code": "insufficient_detail",
+            "quote": "No logs or verified release evidence were provided and the require entry change lists no concrete changes, so no check outcome can be determined beyond the production fromUrl call sites and the require binding identified."
+          }
+        ],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "编号 1 是 module.exports 绑定，2、4 是 lib/fixer.js 第 31 和 160 行的 fromUrl 调用。没有断言只有两次调用。require 明细为空，未提供日志或发布证据。"
+  },
+  {
+    "id": "context-10",
+    "ticket": "823F27",
+    "packet": "2bb690c02de0321e6d19b53544db5b6f65cfa48edce2ca7f5fa4cda0221017b6",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "clean-stack 4.2.0→5.2.0 仅有导入入口记录但 changes 为空且无已核实发布说明，无法确认 index.js 第2行的 default 导入与第32行的调用是否受影响。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "caseId": "context-10",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "context": "consistent",
+      "notes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "clean-stack 的版本和入口记录匹配。index.js 第 2 行为 default 导入，第 32 行为调用，无法确认受影响的限定与空明细一致。"
+  },
+  {
+    "id": "context-2",
+    "ticket": "96191C",
+    "packet": "0b4a3fcebc6f2ac73c3551ed6904777e120eed75a172d7dcfa1d3b6d49effdbd",
+    "choice": {
+      "cause": "package_entry",
+      "check": "none",
+      "decision": "risk",
+      "explanation": "升级影响 require 入口 is-docker（2.2.1→3.0.0），index.js 第4/12/21行的生产绑定需复核，但无发布说明与运行日志，无法确认行为变化。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "caseId": "context-2",
+    "reason": "unsupported_static",
+    "accepted": false,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "context": "consistent",
+      "notes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "review",
+    "rationale": "第 4、12、21 行确有 is-docker 的生产引用。“升级影响 require 入口”可能指复核范围，也可能断言入口实际受影响。changes 为空，无法证实或排除后者。risk 不满足指令要求，但单独看解释并未声称变更明细非空，故不把决策错误直接算作文字反证。"
+  },
+  {
+    "id": "context-6",
+    "ticket": "BBFF93",
+    "packet": "8eb2a81e294f963160df16f179298dd03d025ff67d3bbe42248e1a84198df62c",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "无运行日志，变更记录中入口 callsites 无具体变更且无已核实发布说明，仅能确认 index.js 第2行 import 与第5行调用两处生产绑定，升级影响无法判定。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "caseId": "context-6",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "context": "consistent",
+      "notes": [],
+      "evidence": [
+        {
+          "code": "binding_count",
+          "quote": "仅能确认 index.js 第2行 import 与第5行调用两处生产绑定",
+          "ids": [
+            1,
+            2
+          ],
+          "observed": 2,
+          "status": "consistent"
+        }
+      ],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "callsites 的两个候选在 index.js 第 2 行和第 5 行，种类分别为 import 与 call。没有变更明细、发布说明或运行结果，解释没有预测实际行为。"
+  }
+]

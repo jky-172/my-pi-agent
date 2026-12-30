@@ -1,0 +1,33 @@
+{
+  "settlement": {
+    "task": "w3-stale",
+    "receipts": [
+      "9d8bb8613bbc95eaeaf3f6d4653f1aaee55b253ae8dfffebf7a8cc09f303ec5a",
+      "6b56c6ab59f1c0671017955960191ebefeb35dde103efb09bf92ba4489f5682f",
+      "43078547db5da6fac7ab3d864149e3839a9f28f9ae380e43a2fa473bfc9bd682",
+      "bfaacbeda5d491354874cef21d0b239accb121fcfc54618f884324618d881511"
+    ]
+  },
+  "result": [
+    {
+      "label": "A1",
+      "issue": null,
+      "elapsedMs": 36547
+    },
+    {
+      "label": "B1",
+      "issue": null,
+      "elapsedMs": 37011
+    },
+    {
+      "label": "A2",
+      "issue": null,
+      "elapsedMs": 37533
+    },
+    {
+      "label": "B2",
+      "issue": null,
+      "elapsedMs": 35686
+    }
+  ]
+}

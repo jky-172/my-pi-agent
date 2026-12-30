@@ -1,7 +1,7 @@
 // Freeze a host-selected project and release source before enqueueing the request.
 import { join } from "node:path";
 import { arr, compile, lit, obj, oneOf, opt, type Static, str } from "@earendil-works/pi-schema";
-import { modelSettings } from "../agent/model.ts";
+import { flashModel, glmPolicyFor, modelSettings } from "../agent/model.ts";
 import { fixtures } from "../dataset.ts";
 import { baselineVersion, extractChanges, extractorVersion } from "../extraction.ts";
 import { type ReleaseRange, readRelease } from "../tools/fetch-release-range.ts";
@@ -120,6 +120,9 @@ export function sameInput(a: AnalysisInput, b: AnalysisInput): boolean {
 	return (
 		a.agent?.provider === b.agent?.provider &&
 		a.agent?.modelId === b.agent?.modelId &&
+		glmPolicyFor(a.agent) === glmPolicyFor(b.agent) &&
+		(a.agent?.modelId !== flashModel ||
+			(b.agent?.modelId === flashModel && a.agent.flashSchema === b.agent.flashSchema)) &&
 		a.agent?.start === b.agent?.start &&
 		a.agent?.promptVersion === b.agent?.promptVersion &&
 		a.agent?.maxModelAttempts === b.agent?.maxModelAttempts &&

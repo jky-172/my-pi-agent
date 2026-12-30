@@ -1,0 +1,970 @@
+{
+  "mode": "offline",
+  "date": "2026-12-20",
+  "node": "v24.23.0",
+  "npm": "11.21.3",
+  "shell": "PowerShell 7.7.0",
+  "baseCommit": "880f49ebc2f41edb82511ab0406df48f84d3be61",
+  "newRequests": 0,
+  "newCostMicroCny": 0,
+  "checks": [
+    {
+      "cmd": "npm run check",
+      "exit": 0,
+      "log": [
+        "> pi-monorepo@0.0.3 check",
+        "> node scripts/biome-check.mjs --write && npm run check:pinned-deps && npm run check:runtime-deps && npm run check:ts-imports && npm run check:entry-graphs && npm run check:install-lock:coding-agent && tsc --noEmit && tsc --noEmit -p packages/coding-agent/examples/tsconfig.json && npm run check:browser-smoke",
+        "",
+        "Checked 2891 files in 77s. No fixes applied.",
+        "",
+        "> pi-monorepo@0.0.3 check:pinned-deps",
+        "> node scripts/check-pinned-deps.mjs",
+        "",
+        "",
+        "> pi-monorepo@0.0.3 check:runtime-deps",
+        "> node scripts/check-runtime-deps.mjs",
+        "",
+        "Public package runtime imports have declared dependencies.",
+        "",
+        "> pi-monorepo@0.0.3 check:ts-imports",
+        "> node scripts/check-ts-relative-imports.mjs",
+        "",
+        "",
+        "> pi-monorepo@0.0.3 check:entry-graphs",
+        "> node scripts/check-entry-graphs.mjs",
+        "",
+        "Entry point graphs are within budget.",
+        "",
+        "> pi-monorepo@0.0.3 check:install-lock:coding-agent",
+        "> node scripts/generate-coding-agent-install-lock.mjs --check",
+        "",
+        "packages/coding-agent/install-lock is up to date.",
+        "",
+        "> pi-monorepo@0.0.3 check:browser-smoke",
+        "> node scripts/check-browser-smoke.mjs"
+      ]
+    },
+    {
+      "cmd": "npm run check --workspace apps/personal-agent",
+      "exit": 0,
+      "log": [
+        "> personal-agent@0.0.1 check",
+        "> node ../../scripts/biome-check.mjs && node ../../node_modules/typescript/bin/tsc --noEmit && npm run check:web && npm run check:baseline",
+        "",
+        "Checked 355 files in 6s. No fixes applied.",
+        "",
+        "> personal-agent@0.0.1 check:web",
+        "> node ../../node_modules/typescript/bin/tsc -p web --noEmit",
+        "",
+        "",
+        "> personal-agent@0.0.1 check:baseline",
+        "> node --conditions=source scripts/check-durable-baseline.ts",
+        "",
+        "{",
+        "  node: 'v24.23.0',",
+        "  commit: '880f49ebc2f41edb82511ab0406df48f84d3be61',",
+        "  durable: '1.8.0',",
+        "  entry: 'packages/durable/src/index.ts',",
+        "  tree: 'b20f3f2b9571f2aeadb931a5757940ab31f26b45'",
+        "}"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "cmd": "node --conditions=source --test --test-concurrency=1 test/verification-semantic.test.ts test/verification-upstream.test.ts test/verification-grounded.test.ts test/verification-natural.test.ts test/verification-facts.test.ts test/line-evidence.test.ts test/release-review.test.ts test/agent-early.test.ts test/analysis-input.test.ts test/npm-p0-live.test.ts test/npm-p0.test.ts test/closeout.test.ts test/semantic-history.test.ts test/semantic-packages.test.ts test/package-api.test.ts test/semantic-recheck.test.ts test/semantic-coverage.test.ts test/release-effects.test.ts test/semantic-binding.test.ts test/qualified-evidence.test.ts test/inbox.test.ts test/web-tasks.test.ts test/disputed-evidence.test.ts test/semantic-disputes.test.ts test/eval-score.test.ts test/eval-holdout-reviews.test.ts",
+      "summary": {
+        "tests": 195,
+        "suites": 0,
+        "pass": 195,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 157623.0818
+      },
+      "cases": [
+        "numbered submissions skip the draft after lookup and exclude prior tool paths, positions and aliases (504.7673ms)",
+        "a package-only lookup cannot supply an upstream path to the final model request (105.6734ms)",
+        "numbered evidence keeps tools for ambiguous, wrong-entry, incomplete or multi-release lookups (632.1604ms)",
+        "numbered submissions obey attempt limits and never execute tool calls on the final turn (271.8142ms)",
+        "Flash commits a schema-only answer immediately after a complete lookup, preserving the tool pair (210.2715ms)",
+        "fact-aware completion follows the stored verifier and never trusts a query for the wrong entry (668.7777ms)",
+        "grounded completion checks literal query coverage independently of the prior sentence parser (222.7579ms)",
+        "grounded completion leaves tools for an ambiguous line, unparsed symbol or a second release (471.0655ms)",
+        "multiple exports, wrong paths and narrow queries keep the lookup tool until obligations are met (366.1179ms)",
+        "no-symbol early stop is only a draft and never enters a second request or the journal (189.9333ms)",
+        "a tool call on a structured turn cannot execute or open another model request (103.3808ms)",
+        "reject invalid request fields, paths, extra answers and unsupported input versions (118.3478ms)",
+        "freeze the GLM verifier and distinguish policies even at the same explicit deadline (280.4805ms)",
+        "match full import path and upstream export, preserving the local alias and location (566.928ms)",
+        "weak release evidence and incomplete scans remain uncertain (470.8558ms)",
+        "the original five execa releases lack verified import paths and cannot establish project impact (34.519ms)",
+        "the real yaml excerpt preserves its published source and never proves absence (97.9103ms)",
+        "a known path does not settle an unclassified intermediate release (124.0796ms)",
+        "use only release records above installed and up to the target, requiring its evidence (269.6301ms)",
+        "distinguish missing dependency, unsupported direction, mismatched references and missing files (94.0821ms)",
+        "keep the captured source and releases after edits, reject tampering and never repair on read (438.1039ms)",
+        "a valid digest does not excuse malformed JSON, invalid lockfile or wrong release provenance (544.1385ms)",
+        "closed grant, no historical IDs or alternate scopes (5.8508ms)",
+        "rate-limit retry shares the budget and binds the new release pages, project and both packages (2698.3885ms)",
+        "line review never offers another lookup when a shared tool budget is spent (62.4187ms)",
+        "real interrupted B1 rejects a duplicated start, wrong exit, mismatched PID and second report (1533.1897ms)",
+        "new checkout receipts preserve the exact ci flags and distinguish the peer failure from a cache miss (1393.5829ms)",
+        "listing a peer alone never proves a mandatory compatibility change (88.9469ms)",
+        "explicit mandatory peer requirements remain weak and cannot bind an export (6.6957ms)",
+        "expected results cannot supply their own completion evidence, even with a change heading (41.7586ms)",
+        "a conditional resource cleanup is separate from the identity of a named export (27.8956ms)",
+        "a maintenance description or ambiguous subject cannot acquire public scope through a heading (22.7761ms)",
+        "choosing the stricter verifier leaves the default, budget and numbered response contract in place (1.8156ms)",
+        "two reviews meet only at whole-line, exact target agreement (3.4368ms)",
+        "invalid labels cannot select absent evidence, use a different subject or duplicate a target (2.8727ms)",
+        "the 200 public projections contain no labels, usage, old IDs or repeated owners (66.5867ms)",
+        "the diagnostic drops only the wire quote pattern and never mutates the host's schema (1.8628ms)",
+        "wrong path or level, action, source, name or quote all incur FP and FN (1.6734ms)",
+        "one-to-one attribution is order-independent with a wrong prediction and two correct duplicates (0.5853ms)",
+        "repeated ambiguous quotes and pending annotations are not invented negatives (0.4092ms)",
+        "empty is valid, truncation is not. Zero denominator is null, missing rows cannot silently disappear (60.8194ms)",
+        "C downgrades an unsupported path and never takes credit for a separately discovered symbol (0.9954ms)",
+        "separate export names on the same source line have independent scores (1.8646ms)",
+        "real named import is a component witness only, namespace import never certifies absence (11.5191ms)",
+        "notify: decision, report, inbox and successful terminal state share a storage sequence (559.8623ms)",
+        "review: decision, report, inbox and successful terminal state share a storage sequence (639.029ms)",
+        "a missing subscription binding on restart cannot silently produce a manual report (454.5487ms)",
+        "a mismatched subscription binding on restart cannot silently produce a manual report (510.711ms)",
+        "revoking permission at report_drafted rolls back every final draft (538.6232ms)",
+        "revoking permission at inbox_drafted rolls back every final draft (600.6045ms)",
+        "owner, snapshot, repository and tool grants apply to list, detail, reports, unread count and updates (366.2168ms)",
+        "notify only for an eligible change in the triggering release even when the report first cites an older removal (562.572ms)",
+        "manual analysis never notifies and a rule mismatch remains in subscription history (572.0349ms)",
+        "exhaust: failed analyses have no report or delivery (345.7289ms)",
+        "truncate: failed analyses have no report or delivery (309.9009ms)",
+        "a simulated GitHub release with an exact path stays pending even on a complete project (320.815ms)",
+        "line schema has no free-form quotation, release ID, tool or location channel (8.88ms)",
+        "bind by release and physical line, preserving links, Unicode, blank lines and copied punctuation (3.2532ms)",
+        "reject fabricated locations, schema drift, hidden references, bad indices and ambiguous evidence (1.038ms)",
+        "a complete line passes through the original whole-document and tool-evidence checks (43.0044ms)",
+        "SQLite restart after release (8335.0749ms)",
+        "SQLite restart after reserved (7371.296ms)",
+        "commit origin, locked version, namespace coverage, idempotency and immutable restart (4610.9548ms)",
+        "D09 parse hit in excerpt cannot supply a path absent from release evidence (1145.6163ms)",
+        "zero-network replay detects changed raw body, proposal, report and rehashed semantic errors (3415.6172ms)",
+        "real task distinguishes missing target and rate limit 200 (2112.8251ms)",
+        "real task distinguishes missing target and rate limit 429 (3046.5351ms)",
+        "public archives re-evaluate without GitHub or provider I/O, including both real indexing gaps (621.3611ms)",
+        "matching target failures in two clean rounds reproduce a loading regression (2.8102ms)",
+        "both sides pass only in the checked scope (0.2377ms)",
+        "a broken baseline blocks attribution (0.2205ms)",
+        "two identical failures with the wrong installed version are unverified (0.2049ms)",
+        "flaky, incomplete and unrelated failures cannot confirm a regression (0.3805ms)",
+        "zero effective tests and probe-only failures never count as a business result (0.2105ms)",
+        "the real archive replays without a network and keeps the failed installation separate (323.2668ms)",
+        "tampered logs, checkpoints, reference and prior attempts are rejected before reporting (4257.6469ms)",
+        "same Node import branch, nested types, renamed relative reexport and removed export (34.8958ms)",
+        "explicitly blocked public subpath differs from a missing file or unsupported mapping (2.9614ms)",
+        "Node default interop does not prove a CommonJS member removal (4.4908ms)",
+        "cycles, open stars, broken syntax and types alone do not prove runtime removals (10.8535ms)",
+        "metadata cannot redirect the tarball or request ranges (7.1832ms)",
+        "archive and SRI validation precede static analysis; reject links, traversal and oversized tar (210.2225ms)",
+        "adjacent runtime concession stays in the report and never counts as another break (48.6195ms)",
+        "other subjects, value transitions, version operators and physical line endings use the same evidence rule (7.6143ms)",
+        "an action cannot import an adjacent qualifier across an exclusion, heading, sibling, fence or correction (28.6146ms)",
+        "the original whole anchor, reviewed source, release and all identity fields remain mandatory (8.7519ms)",
+        "missing acting subjects are diagnostic only, including a shared failure or a coordinated call list (24.9955ms)",
+        "a direct call omitted by the proposal can still have independent evidence from the original extractor (9.7524ms)",
+        "mentioning a caller, instance, input, field or cause does not require the model to invent a name (8.4728ms)",
+        "the correct named repair survives a missing or wrong subject, with no guessed entry (4.7585ms)",
+        "a coordinated repair keeps the exact named calls but excludes its input, cause and suggested path (8.6711ms)",
+        "the opt-in revision pins the verifier without changing proposal generation or the default (1.5068ms)",
+        "repair context supplies an action only in combination with a concrete operation, data or symptom (92.1737ms)",
+        "current conditions, diagnostics, classification and output side effects can prove weak behavior (4.6393ms)",
+        "repair predicates distinguish consumer inputs from maintenance vocabulary (10.904ms)",
+        "compatibility requires a shipped floor, an explicit loss of support, or a marked concrete migration (15.7253ms)",
+        "no fallback can borrow a field, skip a release scope, or discard a qualifier (7.562ms)",
+        "quoted output, negative statements and implicit maintenance do not prove observable changes (26.6574ms)",
+        "the new policy reuses C10 projection and cannot change an existing task's verifier (2.0661ms)",
+        "only a new semantic revision changes the verifier, never the reviewed input or model schema (3.8331ms)",
+        "compare reuses all six frozen claims and the verified lookup, without upgrading the original report (857.4456ms)",
+        "the frozen failure stays rejected, with a distinct immutable policy for new requests (1.5974ms)",
+        "whole entries, line-encoding costs, empty notes and budgets never grant hidden refs (14.3028ms)",
+        "schema and parser both bind review and citation to the exact batch, without manufacturing coverage (1.1199ms)",
+        "C12 persists a qualified action through Pi and drops incomplete subjects without new tool requests (440.8007ms)",
+        "C11 records a confirmed unnamed action through Pi without guessing a path or requesting another tool (388.7075ms)",
+        "C10 records independent facts in Pi Durable without attributing them to a rejected response (335.2931ms)",
+        "seven real releases, simulated per-batch answers, one SQLite task with a shared budget (817.4229ms)",
+        "a cross-batch declaration stops before the next paid turn even if the adapter ignores the schema (551.0233ms)",
+        "no complete notes means no model request (223.4938ms)",
+        "a restart needs one remaining submission per batch and cannot reset spent reservations (33.5994ms)",
+        "unreviewable notes remain visible as gaps and cannot produce a safe conclusion (443.1189ms)",
+        "live retest replays offline with identical source, distinct task, complete reviews and no accepted changes (182.8643ms)",
+        "C12 preserves all C11 hits, abstentions and evidence levels on each original scoring set (1127.899ms)",
+        "each unresolved verifier miss and each false positive retains the original line, reviews and two decisions (931.0505ms)",
+        "both setup-go submissions and empty controls retain their decisions, usage and independent fallback (3289.0907ms)",
+        "both immutable ledgers reproduce C10 before comparing fixed proposals under C11 (893.1628ms)",
+        "both setup-go replies retain their original proposal decisions, usage, impact and independent evidence (2874.6483ms)",
+        "new review notes cannot replace a frozen target, alter its score or skip a repeated release (693.0043ms)",
+        "opinion identity includes the release, target, proposal and exact start column (5.2319ms)",
+        "frozen consensus, independent re-reading and disputed predictions stay separately reproducible (4652.7714ms)",
+        "both fixed upstream ledgers retain failures and disputed lines without dispatching a request (659.6455ms)",
+        "a correctly extracted independent symbol cannot rescue a rejected model proposal in the score (1.8172ms)",
+        "body comparison ignores comments, spacing, semicolons and changes outside the body (41.1162ms)",
+        "operators, literal values and automatic semicolon insertion can change the direct body (18.6669ms)",
+        "dynamic overwrites, duplicate keys, shadowed builtins and same-name private helpers are inconclusive (41.0203ms)",
+        "exports maps, nested scopes and missing implementation files cannot be bypassed by matching spellings (5.685ms)",
+        "pair only distinct versions of one package opened against both locks (3.5924ms)",
+        "empty, mistyped and mismatched proposals produce the same independent fact but no accepted claim (49.8825ms)",
+        "only the correct type and name count, regardless of order, repetition or attribution (6.1765ms)",
+        "unreviewed, foreign, ambiguous and qualified statements cannot populate fallback (10.5502ms)",
+        "a capture action needs an explicit function subject, shipped scope and concrete data (5.9295ms)",
+        "new guidance is opt-in and keeps the bounded batch response schema (1.716ms)",
+        "two real frozen runs isolate proposal changes and verifier changes without network access (2468.0684ms)",
+        "active, passive and entry-first removals bind the same symbol and scoped path (36.3232ms)",
+        "a completed removal survives an unrelated denial or a description of the old defect (8.7544ms)",
+        "the release version constrains explicit subjects and a later roadmap does not rewrite the release (1.6093ms)",
+        "a retained export contradicts removal only for the same entry point, including before lookup (1.7462ms)",
+        "a deprecated export can be removed now, but a migration hint supplies no path (0.7137ms)",
+        "plans, conditions, deprecation and negation do not prove a completed removal (2.1773ms)",
+        "removing a parameter, property or option cannot establish removal of its owner or the field as an export (1.1532ms)",
+        "a verbatim substring cannot escape a denial, an exception, an example or a withdrawal (1.523ms)",
+        "an explicit withdrawal after an explanation reverses the removal (0.5339ms)",
+        "a plain text correction can deny a quoted export (0.5905ms)",
+        "a singular retraction does not veto another export and a collective retraction does (0.6864ms)",
+        "compose owner, tense and target modifiers independently and keep list coverage (2.5512ms)",
+        "a different path, export, action or truncated citation cannot substitute for the original (1.1764ms)",
+        "a fix can describe a possible past behavior without proving an export removal or path (2.3466ms)",
+        "negation of a defect under repair does not deny the behavior fix (0.9115ms)",
+        "the citation can use unfamiliar syntax but must bind a single export to an explicit entry (57.2015ms)",
+        "no path from model guesses, another sentence, a URL or a downstream query (3.1274ms)",
+        "cannot quote around document scope, withdrawal, repetition, non-current versions or conditional language (11.9197ms)",
+        "a verb and two nearby tokens are not sufficient proof of removal (5.4779ms)",
+        "behavior repairs stay weak and additive or maintenance releases do not become breaking evidence (2.5988ms)",
+        "source coverage cannot be replaced by one successful proposal (0.8234ms)",
+        "regression: archived labels supply independent upstream facts, not downstream paths (31.7606ms)",
+        "regression: reverify exactly the archived eight proposals while retaining the original verifier (15.5817ms)",
+        "a complete sentence and its enclosing line reference the same source fact (11.1976ms)",
+        "a second export in the same line is an independent coverage obligation (1.0881ms)",
+        "a missing path remains uncertain and cannot be borrowed from a migration example (0.671ms)",
+        "natural wording does not hide adjacent previously recognized deprecations (1.0998ms)",
+        "a model-supplied path, alias, release id or removal type cannot override source evidence (1.7385ms)",
+        "scope, negations, withdrawals and duplicate mentions override positive substrings (2.9525ms)",
+        "runtime, module format and concrete behavior never constitute an export or bind a path (1.4803ms)",
+        "explicit validation targets require a complete affirmative statement and never confer a path (77.0741ms)",
+        "validation syntax cannot borrow a name from a caller, scope label, link, member, instruction or qualification (12.9093ms)",
+        "version components can be transformed as data while build work and unsupported exports stay excluded (3.3876ms)",
+        "behavior can be grounded in an observable effect without inferring an export (22.2923ms)",
+        "a valid behavior still requires a unique, complete, reviewed source line (31.7744ms)",
+        "verbatim text cannot promote speculative, negated, maintenance or additive work into behavior (14.735ms)",
+        "a version heading scopes the release by its visible text, never its link destination (4.1072ms)",
+        "generic repairs, conditions, denials and withdrawn or speculative fixes do not describe shipped behavior (12.5457ms)",
+        "a future removal is weak evidence only for its stated target and planned action (18.9326ms)",
+        "a name in metadata, a parameter or a caller cannot become the changed export (6.2355ms)",
+        "a denial applies to its own subject and a negated repair is never an action (2.7177ms)",
+        "a downstream match cannot promote a behavior to an explicit path or weaken an explicit removal (12.4722ms)",
+        "two distinct export actions on one line retain their own subjects, paths and coverage (8.7316ms)",
+        "a shared removal list retains both named exports even after a duplicate or a wrong path (3.0681ms)",
+        "the same name removed from two entries has two independent path obligations (6.8885ms)",
+        "coordinated actions bind each object locally and preserve a shared negation (5.463ms)",
+        "behavior claims on the same line remain distinct by subject in either order (2.7438ms)",
+        "one line can support two unnamed actions but the same action is counted only once (5.1092ms)",
+        "an invalid proposal cannot consume the source of a later supported action (3.1238ms)",
+        "new evidence survives without a project lookup and preserves the physical source line (40.3366ms)",
+        "a complete scan with or without a matching name cannot supply the missing path (3.0761ms)",
+        "proposals cannot replace the reviewed release, exact subject, action or source path (5.8552ms)",
+        "a verbatim line cannot escape a future, example, duplicate, withdrawal or surrounding denial (8.5544ms)",
+        "maintenance, unrelated targets and speculative or negated updates do not qualify (3.078ms)",
+        "a weak fact preserves independent strong evidence and its coverage obligation (3.4225ms)",
+        "immediate Faux report and telemetry distinguish the exact import in project-a (452.58ms)",
+        "immediate Faux report and telemetry distinguish the exact import in project-b (283.0695ms)",
+        "all four views recheck the current owner, repository, project, and tool grants (366.1615ms)",
+        "a rule report keeps its frozen decision after a rule change and its references after loss of snapshots (290.4614ms)",
+        "uncertain is a completed analysis, a failed task has no report (326.1284ms)",
+        "unavailable telemetry leaves the committed report intact without a synthetic zero tool count (201.4298ms)"
+      ]
+    }
+  ],
+  "passed": 195,
+  "developmentFailures": [
+    {
+      "note": "C12 对单纯新增对等依赖的误收和两类拒因诊断不足。此轮测试显式使用 C12。",
+      "cmd": "node --conditions=source --test --test-concurrency=1 test/disputed-evidence.test.ts",
+      "summary": {
+        "tests": 5,
+        "suites": 0,
+        "pass": 2,
+        "fail": 3,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 1854.0764
+      },
+      "failed": "test at test\\disputed-evidence.test.ts:50:1\nlisting a peer alone never proves a mandatory compatibility change (21.873ms)\n  AssertionError [ERR_ASSERTION]: - Adds bridge to the peer dependencies\n  + actual - expected\n  \n  + 'accepted'\n  - 'rejected'\n  \n      at TestContext.<anonymous> (test/disputed-evidence.test.ts:73:10)\n      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)\n      at Test.run (node:internal/test_runner/test:1432:25)\n      at Test.start (node:internal/test_runner/test:1292:17)\n      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {\n    generatedMessage: false,\n    code: 'ERR_ASSERTION',\n    actual: 'accepted',\n    expected: 'rejected',\n    operator: 'strictEqual',\n    diff: 'simple'\n  }\n\ntest at test\\disputed-evidence.test.ts:88:1\nexpected results cannot supply their own completion evidence, even with a change heading (20.6202ms)\n  AssertionError [ERR_ASSERTION]: - Decoded headers should not contain whitespace\n  + actual - expected\n  \n    {\n      kind: 'rejected',\n  +   reason: 'no_observable_effect'\n  -   reason: 'unconfirmed_delivery'\n    }\n  \n      at TestContext.<anonymous> (test/disputed-evidence.test.ts:97:10)\n      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)\n      at Test.run (node:internal/test_runner/test:1432:25)\n      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)\n      at Test.postRun (node:internal/test_runner/test:1572:19)\n      at Test.run (node:internal/test_runner/test:1497:12)\n      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {\n    generatedMessage: false,\n    code: 'ERR_ASSERTION',\n    actual: { kind: 'rejected', reason: 'no_observable_effect' },\n    expected: { kind: 'rejected', reason: 'unconfirmed_delivery' },\n    operator: 'deepStrictEqual',\n    diff: 'simple'\n  }\n\ntest at test\\disputed-evidence.test.ts:111:1\na conditional resource cleanup is separate from the identity of a named export (1.4715ms)\n  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n  + actual - expected\n  \n    {\n      kind: 'rejected',\n  +   reason: 'no_observable_effect'\n  -   reason: 'unbound_behavior_subject'\n    }\n  \n      at TestContext.<anonymous> (test/disputed-evidence.test.ts:113:9)\n      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)\n      at Test.run (node:internal/test_runner/test:1432:25)\n      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)\n      at Test.postRun (node:internal/test_runner/test:1572:19)\n      at Test.run (node:internal/test_runner/test:1497:12)\n      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {\n    generatedMessage: true,\n    code: 'ERR_ASSERTION',\n    actual: { kind: 'rejected', reason: 'no_observable_effect' },\n    expected: { kind: 'rejected', reason: 'unbound_behavior_subject' },\n    operator: 'deepStrictEqual',\n    diff: 'simple'\n  }"
+    },
+    {
+      "note": "带测试限定的引文由范围检查先拒绝，纠正期望的拒绝码。",
+      "cmd": "node --conditions=source --test --test-concurrency=1 test/disputed-evidence.test.ts",
+      "summary": {
+        "tests": 6,
+        "suites": 0,
+        "pass": 5,
+        "fail": 1,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 3532.6839
+      },
+      "failed": "test at test\\disputed-evidence.test.ts:88:1\nexpected results cannot supply their own completion evidence, even with a change heading (21.9894ms)\n  AssertionError [ERR_ASSERTION]: - Fixed: headers should contain an id\n    only in tests\n  + actual - expected\n  \n    {\n      kind: 'rejected',\n  +   reason: 'citation_out_of_scope'\n  -   reason: 'unconfirmed_delivery'\n    }\n  \n      at TestContext.<anonymous> (test/disputed-evidence.test.ts:101:10)\n      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)\n      at Test.run (node:internal/test_runner/test:1432:25)\n      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)\n      at Test.postRun (node:internal/test_runner/test:1572:19)\n      at Test.run (node:internal/test_runner/test:1497:12)\n      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {\n    generatedMessage: false,\n    code: 'ERR_ASSERTION',\n    actual: { kind: 'rejected', reason: 'citation_out_of_scope' },\n    expected: { kind: 'rejected', reason: 'unconfirmed_delivery' },\n    operator: 'deepStrictEqual',\n    diff: 'simple'\n  }"
+    },
+    {
+      "note": "testing 作为故障触发语境未被拦截，补充维护性限定。",
+      "cmd": "node --conditions=source --test --test-concurrency=1 test/disputed-evidence.test.ts test/semantic-disputes.test.ts",
+      "summary": {
+        "tests": 8,
+        "suites": 0,
+        "pass": 7,
+        "fail": 1,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 15573.9882
+      },
+      "failed": "test at test\\disputed-evidence.test.ts:134:1\na conditional resource cleanup is separate from the identity of a named export (24.3393ms)\n  AssertionError [ERR_ASSERTION]: - Cleanup of queue listeners when an error occurs during testing\n  + actual - expected\n  \n  + 'accepted'\n  - 'rejected'\n  \n      at TestContext.<anonymous> (test/disputed-evidence.test.ts:151:10)\n      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)\n      at Test.run (node:internal/test_runner/test:1432:25)\n      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)\n      at Test.postRun (node:internal/test_runner/test:1572:19)\n      at Test.run (node:internal/test_runner/test:1497:12)\n      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {\n    generatedMessage: false,\n    code: 'ERR_ASSERTION',\n    actual: 'accepted',\n    expected: 'rejected',\n    operator: 'strictEqual',\n    diff: 'simple'\n  }"
+    }
+  ],
+  "firstPass": "first-pass.json",
+  "failureScope": "按实际测试日志提取，堆栈省略机器路径。未重复计算中间运行。",
+  "codeHashes": {
+    "src/agent/analysis-agent.ts": "e1fdfa04e069f2fb18592e7eb6f232dedc9182af5e6f9e496c802fe472867c03",
+    "src/agent/model.ts": "faaddcb56b65be9a11d1443f66b4efc78ccc0432c0286867740e678be7e0c7ba",
+    "src/agent/context.ts": "dc591b2f3db9cd5d5ba5a7a52bdf44a1f1f23b21991d5901f0d57f573736c036",
+    "src/agent/candidate-payload.ts": "e4c19bffecf515a2faa745e0d9fd62896f88be2802d5d816514337324e0b6281",
+    "src/agent/verification.ts": "e7b23afe2795fecc4675e141f098cc351cd921385b01da8d74820977a81ce223",
+    "src/agent/semantic.ts": "22948756a61267c7274aae7899f3fe68e9b7cadf6ae1c5e8ecef67ee727bd8ff",
+    "src/agent/release-effects.ts": "7004f171ac006e44055e57736bf0e4654b49ca286e10170fbbcd20cb83b3ac7e",
+    "scripts/npm-p0/coverage-replay.ts": "1092bbb621ce33380dd0d76620689161630517e5b3fc7dfa613a15dfa63e05ef",
+    "scripts/npm-p0/recompute.ts": "ee95d39ec11e6f9a4040f2c7ed3c572e36e7172bb4e57422827539e6c3c7cae2",
+    "scripts/npm-p0/semantic-binding.ts": "aadd142131dae80ef7bf8a3e9ca6fcbc4d2db1abc841602f6c5bf839cf3f00db",
+    "scripts/npm-p0/semantic-disputes.ts": "c382102c6727479f227a8cdade2217718659a45306cb198caa91bf83af42c370",
+    "test/disputed-evidence.test.ts": "85db1bd372c092cdbc33dd9011db9fc95f7a4b8e6c60924523113bb02f9497ed",
+    "test/semantic-disputes.test.ts": "5d798dd159ead34b1bc937a40df2e62cc1506ff929c6d471351b479138a06dc5",
+    "scripts/npm-p0/semantic-coverage.ts": "738fb77baaa68e88afb5a0665018bf0c998665b5e0386266b3147c91de0e76ac",
+    "scripts/npm-p0/semantic-history.ts": "33c7b927085064aed2b17d6cde32d8d2730d09a61907ce3979114d15038ef308",
+    "scripts/holdout/reviews.ts": "aeb29f05db5c93634aa21a509266ae0fbd4b8125e8696c4dc159f679512e7706",
+    "scripts/evaluation/claims.ts": "148a304964bdc625d05811e49de2d2ab3b681de8ba22d266ba2e7f8eb07ff8e4"
+  },
+  "archiveSHA256": [
+    "closeout 59 OK",
+    "days-1-2 41 OK",
+    "days-3-5 37 OK",
+    "days-6-8 17 OK",
+    "days-9-10 26 OK",
+    "release-review-retest 15 OK",
+    "semantic-binding 4 OK",
+    "semantic-coverage 7 OK",
+    "semantic-disputes 10 OK",
+    "semantic-fix 4 OK",
+    "semantic-recheck 2 OK",
+    "tool-recovery 3 OK"
+  ],
+  "replay": [
+    {
+      "cmd": "node --permission '--allow-fs-read=*' --conditions=source scripts/npm-p0/semantic-recheck.ts replay",
+      "status": "matched"
+    },
+    {
+      "cmd": "node --permission '--allow-fs-read=*' --conditions=source scripts/npm-p0/coverage-replay.ts replay",
+      "status": "matched"
+    },
+    {
+      "cmd": "node --permission '--allow-fs-read=*' --conditions=source scripts/npm-p0/semantic-binding.ts replay",
+      "status": "matched"
+    },
+    {
+      "cmd": "node --permission '--allow-fs-read=*' --conditions=source scripts/npm-p0/semantic-disputes.ts replay",
+      "status": "matched"
+    }
+  ],
+  "readback": {
+    "status": "matched",
+    "newRequests": 0,
+    "overall": {
+      "inputs": 400,
+      "completed": 399,
+      "failures": [
+        {
+          "id": "H017",
+          "status": "failed",
+          "reason": "timeout"
+        }
+      ],
+      "targets": 313,
+      "negatives": 164,
+      "pendingLines": 28,
+      "raw": {
+        "proposals": 417,
+        "tp": 276,
+        "fp": 118,
+        "fn": 37,
+        "precision": 0.700507614213198,
+        "recall": 0.8817891373801917,
+        "f1": 0.7807637906647807,
+        "fnr": 0.1182108626198083,
+        "fpr": null,
+        "unscored": 23,
+        "falseAlarms": 56
+      },
+      "delta": {
+        "lost": 2,
+        "gained": 0,
+        "wrongRetained": 0,
+        "wrongRemoved": 0,
+        "wrongIntroduced": 0,
+        "newUnscored": 0,
+        "removedUnscored": 0,
+        "newFalseAlarmIds": [],
+        "clearedFalseAlarmIds": []
+      },
+      "c12": {
+        "tp": 261,
+        "fp": 0,
+        "fn": 52,
+        "precision": 1,
+        "recall": 0.8338658146964856,
+        "f1": 0.9094076655052264,
+        "fnr": 0.16613418530351437,
+        "fpr": null,
+        "unscored": 13,
+        "falseAlarms": 0,
+        "accepted": 274,
+        "insufficient": 258,
+        "symbol_only": 16,
+        "path_verified": 0,
+        "independentSymbols": 0,
+        "rawTargetsLost": 15,
+        "rawTargetsGained": 0,
+        "falseRejectionRate": 0.05434782608695652
+      },
+      "c13": {
+        "tp": 259,
+        "fp": 0,
+        "fn": 54,
+        "precision": 1,
+        "recall": 0.8274760383386581,
+        "f1": 0.9055944055944056,
+        "fnr": 0.17252396166134185,
+        "fpr": null,
+        "unscored": 13,
+        "falseAlarms": 0,
+        "accepted": 272,
+        "insufficient": 256,
+        "symbol_only": 16,
+        "path_verified": 0,
+        "independentSymbols": 0,
+        "rawTargetsLost": 17,
+        "rawTargetsGained": 0,
+        "falseRejectionRate": 0.06159420289855073
+      }
+    },
+    "candidateOnly": {
+      "version": "reader-cd-v1",
+      "basis": "replace_only_reread_releases_unapproved",
+      "changed": [
+        "G053",
+        "G154",
+        "G160"
+      ],
+      "inputs": 400,
+      "completed": 399,
+      "failures": [
+        {
+          "id": "H017",
+          "status": "failed",
+          "reason": "timeout"
+        }
+      ],
+      "targets": 310,
+      "negatives": 167,
+      "pendingLines": 28,
+      "raw": {
+        "proposals": 417,
+        "tp": 273,
+        "fp": 121,
+        "fn": 37,
+        "precision": 0.6928934010152284,
+        "recall": 0.8806451612903226,
+        "f1": 0.7755681818181818,
+        "fnr": 0.11935483870967742,
+        "fpr": null,
+        "unscored": 23,
+        "falseAlarms": 59
+      },
+      "delta": {
+        "lost": 2,
+        "gained": 0,
+        "wrongRetained": 0,
+        "wrongRemoved": 0,
+        "wrongIntroduced": 0,
+        "newUnscored": 0,
+        "removedUnscored": 0,
+        "newFalseAlarmIds": [],
+        "clearedFalseAlarmIds": []
+      },
+      "c12": {
+        "tp": 261,
+        "fp": 0,
+        "fn": 49,
+        "precision": 1,
+        "recall": 0.8419354838709677,
+        "f1": 0.9141856392294221,
+        "fnr": 0.15806451612903225,
+        "fpr": null,
+        "unscored": 13,
+        "falseAlarms": 0,
+        "accepted": 274,
+        "insufficient": 258,
+        "symbol_only": 16,
+        "path_verified": 0,
+        "independentSymbols": 0,
+        "rawTargetsLost": 12,
+        "rawTargetsGained": 0,
+        "falseRejectionRate": 0.04395604395604396
+      },
+      "c13": {
+        "tp": 259,
+        "fp": 0,
+        "fn": 51,
+        "precision": 1,
+        "recall": 0.8354838709677419,
+        "f1": 0.9103690685413005,
+        "fnr": 0.16451612903225807,
+        "fpr": null,
+        "unscored": 13,
+        "falseAlarms": 0,
+        "accepted": 272,
+        "insufficient": 256,
+        "symbol_only": 16,
+        "path_verified": 0,
+        "independentSymbols": 0,
+        "rawTargetsLost": 14,
+        "rawTargetsGained": 0,
+        "falseRejectionRate": 0.05128205128205128
+      }
+    },
+    "review": [
+      [
+        "G012",
+        "export_identity",
+        true,
+        "no_observable_effect",
+        "unbound_behavior_subject"
+      ],
+      [
+        "G014",
+        "observable_result",
+        true,
+        "no_observable_effect",
+        "no_observable_effect"
+      ],
+      [
+        "G046",
+        "observable_result",
+        true,
+        "no_observable_effect",
+        "no_observable_effect"
+      ],
+      [
+        "G053",
+        "erratum",
+        false,
+        "no_observable_effect",
+        "no_observable_effect"
+      ],
+      [
+        "G055",
+        "export_identity",
+        true,
+        "unbound_behavior_subject",
+        "unbound_behavior_subject"
+      ],
+      [
+        "G073",
+        "external_effect",
+        true,
+        "no_observable_effect",
+        "no_observable_effect"
+      ],
+      [
+        "G098",
+        "delivery",
+        true,
+        "no_observable_effect",
+        "unconfirmed_delivery"
+      ],
+      [
+        "G106",
+        "compatibility",
+        true,
+        "no_breaking_requirement",
+        "no_breaking_requirement"
+      ],
+      [
+        "G116",
+        "public_removal",
+        true,
+        "no_public_removal",
+        "no_public_removal"
+      ],
+      [
+        "G122",
+        "compatibility",
+        true,
+        "no_breaking_requirement",
+        "no_breaking_requirement"
+      ],
+      [
+        "G137",
+        "external_effect",
+        true,
+        "no_observable_effect",
+        "no_observable_effect"
+      ],
+      [
+        "G154",
+        "erratum",
+        false,
+        "maintenance_filter",
+        "maintenance_filter"
+      ],
+      [
+        "G160",
+        "erratum",
+        false,
+        "no_observable_effect",
+        "no_observable_effect"
+      ],
+      [
+        "G164",
+        "delivery",
+        true,
+        "no_observable_effect",
+        "unconfirmed_delivery"
+      ],
+      [
+        "G169",
+        "delivery",
+        true,
+        "no_observable_effect",
+        "unconfirmed_delivery"
+      ]
+    ],
+    "differences": [
+      {
+        "id": "H058",
+        "delta": {
+          "lost": [],
+          "gained": [],
+          "removed": [],
+          "introduced": [],
+          "wrongRetained": [],
+          "newUnscored": [],
+          "removedUnscored": []
+        },
+        "before": [
+          {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          }
+        ],
+        "after": [
+          {
+            "kind": "rejected",
+            "reason": "unconfirmed_delivery"
+          }
+        ]
+      },
+      {
+        "id": "H134",
+        "delta": {
+          "lost": [
+            0
+          ],
+          "gained": [],
+          "removed": [],
+          "introduced": [],
+          "wrongRetained": [],
+          "newUnscored": [],
+          "removedUnscored": []
+        },
+        "before": [
+          {
+            "kind": "accepted",
+            "evidenceLevel": "insufficient",
+            "reason": "missing_export_name"
+          }
+        ],
+        "after": [
+          {
+            "kind": "rejected",
+            "reason": "unconfirmed_delivery"
+          }
+        ]
+      },
+      {
+        "id": "H146",
+        "delta": {
+          "lost": [],
+          "gained": [],
+          "removed": [],
+          "introduced": [],
+          "wrongRetained": [],
+          "newUnscored": [],
+          "removedUnscored": []
+        },
+        "before": [
+          {
+            "kind": "accepted",
+            "evidenceLevel": "insufficient",
+            "reason": "missing_export_name"
+          },
+          {
+            "kind": "rejected",
+            "reason": "no_breaking_requirement"
+          },
+          {
+            "kind": "accepted",
+            "evidenceLevel": "insufficient",
+            "reason": "missing_export_name"
+          }
+        ],
+        "after": [
+          {
+            "kind": "accepted",
+            "evidenceLevel": "insufficient",
+            "reason": "missing_export_name"
+          },
+          {
+            "kind": "rejected",
+            "reason": "no_mandatory_peer_requirement"
+          },
+          {
+            "kind": "accepted",
+            "evidenceLevel": "insufficient",
+            "reason": "missing_export_name"
+          }
+        ]
+      },
+      {
+        "id": "H155",
+        "delta": {
+          "lost": [
+            0
+          ],
+          "gained": [],
+          "removed": [],
+          "introduced": [],
+          "wrongRetained": [],
+          "newUnscored": [],
+          "removedUnscored": []
+        },
+        "before": [
+          {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          },
+          {
+            "kind": "accepted",
+            "evidenceLevel": "insufficient",
+            "reason": "missing_export_name"
+          }
+        ],
+        "after": [
+          {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          },
+          {
+            "kind": "rejected",
+            "reason": "no_mandatory_peer_requirement"
+          }
+        ]
+      },
+      {
+        "id": "G012",
+        "delta": {
+          "lost": [],
+          "gained": [],
+          "removed": [],
+          "introduced": [],
+          "wrongRetained": [],
+          "newUnscored": [],
+          "removedUnscored": []
+        },
+        "before": [
+          {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          },
+          {
+            "kind": "accepted",
+            "evidenceLevel": "insufficient",
+            "reason": "missing_export_name",
+            "basis": "event_payload"
+          }
+        ],
+        "after": [
+          {
+            "kind": "rejected",
+            "reason": "unbound_behavior_subject"
+          },
+          {
+            "kind": "accepted",
+            "evidenceLevel": "insufficient",
+            "reason": "missing_export_name",
+            "basis": "event_payload"
+          }
+        ]
+      },
+      {
+        "id": "G098",
+        "delta": {
+          "lost": [],
+          "gained": [],
+          "removed": [],
+          "introduced": [],
+          "wrongRetained": [],
+          "newUnscored": [],
+          "removedUnscored": []
+        },
+        "before": [
+          {
+            "kind": "accepted",
+            "evidenceLevel": "insufficient",
+            "reason": "missing_export_name"
+          },
+          {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          },
+          {
+            "kind": "accepted",
+            "evidenceLevel": "insufficient",
+            "reason": "missing_export_name",
+            "basis": "version_constraint"
+          }
+        ],
+        "after": [
+          {
+            "kind": "accepted",
+            "evidenceLevel": "insufficient",
+            "reason": "missing_export_name"
+          },
+          {
+            "kind": "rejected",
+            "reason": "unconfirmed_delivery"
+          },
+          {
+            "kind": "accepted",
+            "evidenceLevel": "insufficient",
+            "reason": "missing_export_name",
+            "basis": "version_constraint"
+          }
+        ]
+      },
+      {
+        "id": "G164",
+        "delta": {
+          "lost": [],
+          "gained": [],
+          "removed": [],
+          "introduced": [],
+          "wrongRetained": [],
+          "newUnscored": [],
+          "removedUnscored": []
+        },
+        "before": [
+          {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          }
+        ],
+        "after": [
+          {
+            "kind": "rejected",
+            "reason": "unconfirmed_delivery"
+          }
+        ]
+      },
+      {
+        "id": "G169",
+        "delta": {
+          "lost": [],
+          "gained": [],
+          "removed": [],
+          "introduced": [],
+          "wrongRetained": [],
+          "newUnscored": [],
+          "removedUnscored": []
+        },
+        "before": [
+          {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          }
+        ],
+        "after": [
+          {
+            "kind": "rejected",
+            "reason": "unconfirmed_delivery"
+          }
+        ]
+      }
+    ],
+    "setup": [
+      {
+        "id": "go-flash-v5",
+        "counts": [
+          {
+            "version": "clauses-12",
+            "proposals": 6,
+            "accepted": 1,
+            "independent": 0,
+            "pathVerified": 0,
+            "locations": 0,
+            "impact": "uncertain"
+          },
+          {
+            "version": "clauses-13",
+            "proposals": 6,
+            "accepted": 1,
+            "independent": 0,
+            "pathVerified": 0,
+            "locations": 0,
+            "impact": "uncertain"
+          }
+        ]
+      },
+      {
+        "id": "close-setup-go",
+        "counts": [
+          {
+            "version": "clauses-12",
+            "proposals": 9,
+            "accepted": 0,
+            "independent": 1,
+            "pathVerified": 0,
+            "locations": 0,
+            "impact": "uncertain"
+          },
+          {
+            "version": "clauses-13",
+            "proposals": 9,
+            "accepted": 0,
+            "independent": 1,
+            "pathVerified": 0,
+            "locations": 0,
+            "impact": "uncertain"
+          }
+        ]
+      }
+    ]
+  }
+}

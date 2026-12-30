@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"package_entry\",\"check\":\"none\",\"decision\":\"risk\",\"explanation\":\"入口 @multiformats/multiaddr 13.0.1 具体移除了命名导出 protocols，而 dist/src/utils/parse-multiaddr.js 第 3 行的导入及第 17、21 行的调用均绑定该导出，属生产代码受影响；但无发布说明佐证且无运行日志，无法确认加载阻断。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,3],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 648,
+    "output": 1143,
+    "total": 1791,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3719,
+  "bodyHash": "814481bbe7aae8de2e6304d253393926be84880644f99e613f9b8c20f612581e",
+  "strippedHash": "1db8954ea3edcdf16d52a30780cb6424c4bba5b236d6ae16db700605ab866d2d",
+  "bytes": 3901,
+  "ms": 24825
+}

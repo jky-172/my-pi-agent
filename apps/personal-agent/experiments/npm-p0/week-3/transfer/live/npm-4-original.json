@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\n  \"cause\": \"insufficient\",\n  \"check\": \"none\",\n  \"decision\": \"unknown\",\n  \"explanation\": \"入口 bl 的 require 变更列表为空且无已核实发布说明，extract.js 第2行导入与第48行调用（ids 1、2）是否受影响证据不足。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [1, 2],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 498,
+    "output": 729,
+    "total": 1227,
+    "cachedInput": 0,
+    "reasoning": 624
+  },
+  "microCny": 2440,
+  "bodyHash": "e7e16d85bf816ca4ec470e9c9fbca5654b3759cb37618fe06951483b1737d57d",
+  "strippedHash": "93ea7c0f1e7db37f72b73cb1ddd086aee9b93dd78aa68f6b4bf5eaf42875fc6f",
+  "bytes": 3222,
+  "ms": 12707
+}

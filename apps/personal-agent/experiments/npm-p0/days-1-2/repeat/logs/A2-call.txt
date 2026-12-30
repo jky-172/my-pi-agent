@@ -1,0 +1,2 @@
+loaded WACZ
+constructor matched [ 'fixtures/lil-about.warc.gz', 'fixtures/lil-projects.warc.gz' ]

@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\n  \"cause\": \"insufficient\",\n  \"check\": \"none\",\n  \"decision\": \"unknown\",\n  \"explanation\": \"无检查日志、无具体入口变更且无已核实发布说明，无法确认 tough-cookie 2.5.0→5.1.2 对 lib/cookies.js 中 module.exports、Cookie、CookieJar 绑定的影响。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [1, 2, 3],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 545,
+    "output": 848,
+    "total": 1393,
+    "cachedInput": 0,
+    "reasoning": 730
+  },
+  "microCny": 2811,
+  "bodyHash": "99dac6075e07f6a7f1749271492022502ba6a36c54f295c90d8aa571b3bff70d",
+  "strippedHash": "e713b2a31ddf6c237e004ba0bba6db1cbb8f55c283852e3f2f0b5ffc9c7d43a2",
+  "bytes": 3420,
+  "ms": 14329
+}

@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"No logs or verified release evidence were provided and the require entry change lists no concrete changes, so no check outcome can be determined beyond the production fromUrl call sites and the module.exports binding identified.\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,4],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 740,
+    "output": 1105,
+    "total": 1845,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3686,
+  "bodyHash": "d82564aada044e8b549fc38e139ea4c103ac88cc5c35e6009cc78fc8b8d5e609",
+  "strippedHash": "40436cf4faf7b34427c5d7a783d3ac652780fce5bf40b48b7664e304eeb4323f",
+  "bytes": 4102,
+  "ms": 19177
+}

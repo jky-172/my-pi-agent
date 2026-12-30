@@ -1,0 +1,23 @@
+{
+  "report.md": "6bba6c02fe957ff44195ea88a796ae96c220fbef567ebeee56dc9a92fdfee572",
+  "evidence.json": "de766cbc5f8208ce1b133f7719da55f4b45a6439807f21cd34dedd725b0d0070",
+  "trace.jsonl": "c9e6aa89b9019f577269d8fdeecc0367696052562c8743f72935c7aafbb8b397",
+  "close-setup-python-A1.json": "b0d42821363aaec6ed70b89a63895e6223c9589e5913c88d04d1f8387b70aeea",
+  "close-setup-python-B1.json": "f069ef70139a04e1f44e887f7c7e914d7b1f56dd9689e5847e123eef4642d975",
+  "close-setup-python-A2.json": "699ac395feb055bc31d7c7edf8e0f2a2b7071923457113d2696eb8f5f67742e2",
+  "close-setup-python-B2.json": "2c36c9756bebb6249ac2a40265fe1ef0e6490ac3824e7e68ea69d4488e9e4fcc",
+  "close-setup-python.json": "f594258e8707b652e55e805ba1168d358afbdf1e799fa810b30916b3b0cd3060",
+  "inputs/setup-python.json": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+  "close-setup-python-plan.json": "9f0f9f3b3b8dc7a383d4c418f9e73c425bf82418763b27cc47f11b97e63e4aab",
+  "close-setup-python-audit.json": "d4552b07121fa433ab747426e834f9c83309c9988d52a5236ad294093c2d6051",
+  "declarations/@types-semver.json": "6ab2b92e062510fcea029f5eb88bd7ad0ea6477ff65854fac6ef4608f5be0ae0",
+  "declarations/@actions-cache.json": "dcba4c199856296b0e20a4a5b8d68b142b142571c0afec52dae7723a4c105635",
+  "declarations/@actions-core.json": "21d51a2737534798f41ab6fddcf9b99b87bd824720de85e0a7571ac7ee60668b",
+  "declarations/@actions-http-client.json": "95b69052fd12dedbc6013b053c72f81c0b8dd287f7f49af1d7631029414fb034",
+  "declarations/@types-node.json": "49183c342b5f6085d0bb73f8f8dbfce167c8d9915d21efae52b633bac9eea60c",
+  "declarations/undici.json": "ecf136cb652577e28929df77118a6c54f592ebe816d0cc07f3d22655064cdc9a",
+  "declarations/@iarna-toml.json": "bfb4baa71259d38c2ecdd64a8ec653ef3d63bec1584373b4bbb359190708437a",
+  "upstream/semver-7.6.0.json": "76383f41007850c8fa138bea911780d1e7768c2134980af5aba0951437382475",
+  "upstream/semver-7.7.1.json": "9c6a2623be68a43894e4ff7da4e724f63e3a9dbfc997c3b2f22f8110f340c4ef",
+  "snapshots/635b572bf6cfcca25e7d2313cfccd9f3da57d26ef94e31c6eae3627293f23228.json": "635b572bf6cfcca25e7d2313cfccd9f3da57d26ef94e31c6eae3627293f23228"
+}

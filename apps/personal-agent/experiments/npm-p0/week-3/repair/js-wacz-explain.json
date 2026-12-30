@@ -1,0 +1,20 @@
+{
+  "slot": "explain",
+  "request": "a5f53f52d69819ab5c19074d66dc9f97e01cd747e6bcf01cc3e70a7c17fd07e5",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"package_entry\",\"check\":\"load\",\"decision\":\"regression\",\"explanation\":\"两次原锁加载均通过，两次目标锁均在 index.js 第 9 行因 glob 10.3.3 缺少 default 导出而以相同 SyntaxError 阻止加载，与 default_unavailable 入口变更一致；但该行无发布包风险证据，归因依据不足。\",\"file\":\"index.js\",\"find_call_usage\":[],\"ids\":[1,2,4],\"line\":9,\"signature\":\"SyntaxError: The requested module 'glob' does not provide an export named 'default'\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 1114,
+      "output": 1152,
+      "total": 2266,
+      "cachedInput": 0,
+      "reasoning": 1025
+    },
+    "microCny": 4117,
+    "bodyHash": "f7c47ea03d8da7a8146d2608ffdc449df491f670662deacf3d86abd28d433a70",
+    "bytes": 5477,
+    "ms": 19414
+  }
+}

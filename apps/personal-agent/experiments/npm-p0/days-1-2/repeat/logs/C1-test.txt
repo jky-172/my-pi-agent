@@ -1,0 +1,110 @@
+TAP version 13
+# Subtest: WACZ constructor throws if options.log is provided but not Console-API compatible.
+ok 1 - WACZ constructor throws if options.log is provided but not Console-API compatible. # SKIP test name does not match pattern
+  ---
+  duration_ms: 13.284366
+  ...
+# Subtest: WACZ constructor accepts a Console-API compatible object for options.log.
+ok 2 - WACZ constructor accepts a Console-API compatible object for options.log. # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.155315
+  ...
+# Subtest: WACZ constructor throws if options.input is absent or invalid.
+ok 3 - WACZ constructor throws if options.input is absent or invalid. # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.081189
+  ...
+# Subtest: WACZ constructor accepts options.input if it is either a string or array.
+ok 4 - WACZ constructor accepts options.input if it is either a string or array.
+  ---
+  duration_ms: 18.058151
+  ...
+# Subtest: WACZ constructor throws if options.output is invalid.
+ok 5 - WACZ constructor throws if options.output is invalid. # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.135818
+  ...
+# Subtest: WACZ constructor ignores options.detectPages if invalid.
+ok 6 - WACZ constructor ignores options.detectPages if invalid. # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.19286
+  ...
+# Subtest: WACZ constructor accounts for options.detectPages if valid.
+ok 7 - WACZ constructor accounts for options.detectPages if valid. # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.114365
+  ...
+# Subtest: WACZ constructor ignores options.url if invalid.
+ok 8 - WACZ constructor ignores options.url if invalid. # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.352817
+  ...
+# Subtest: WACZ constructor accounts for options.url if valid.
+ok 9 - WACZ constructor accounts for options.url if valid. # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.141198
+  ...
+# Subtest: WACZ constructor ignores options.ts if invalid.
+ok 10 - WACZ constructor ignores options.ts if invalid. # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.134761
+  ...
+# Subtest: WACZ constructor accounts for options.ts if valid.
+ok 11 - WACZ constructor accounts for options.ts if valid. # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.096756
+  ...
+# Subtest: WACZ constructor accounts for options.title if provided.
+ok 12 - WACZ constructor accounts for options.title if provided. # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.060325
+  ...
+# Subtest: WACZ constructor accounts for options.description if provided.
+ok 13 - WACZ constructor accounts for options.description if provided. # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.072904
+  ...
+# Subtest: WACZ constructor ignores options.signingUrl if invalid.
+ok 14 - WACZ constructor ignores options.signingUrl if invalid. # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.1122
+  ...
+# Subtest: WACZ constructor accounts for options.signingUrl if valid.
+ok 15 - WACZ constructor accounts for options.signingUrl if valid. # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.042133
+  ...
+# Subtest: WACZ constructor ignores options.signingUrl if invalid.
+ok 16 - WACZ constructor ignores options.signingUrl if invalid. # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.036464
+  ...
+# Subtest: WACZ constructor accounts for options.signingToken if provided alongside options.signingUrl.
+ok 17 - WACZ constructor accounts for options.signingToken if provided alongside options.signingUrl. # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.104575
+  ...
+# Subtest: WACZ constructor accounts for options.datapackageExtras if provided.
+ok 18 - WACZ constructor accounts for options.datapackageExtras if provided. # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.134732
+  ...
+# Subtest: addPage adds entry to pagesTree and turns detectPages off.
+ok 19 - addPage adds entry to pagesTree and turns detectPages off. # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.057489
+  ...
+# Subtest: WACZ.process runs the entire process and writes a valid .wacz to disk, accounting for options.
+ok 20 - WACZ.process runs the entire process and writes a valid .wacz to disk, accounting for options. # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.035748
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 19
+# todo 0
+# duration_ms 400.361756

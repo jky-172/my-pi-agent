@@ -1,0 +1,20 @@
+{
+  "slot": "lookup",
+  "request": "4124153d8b60034357b2d101f7c9db8fdf38acdbfb6f10ed0a666419f3ffac89",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"package_entry\",\"check\":\"none\",\"decision\":\"risk\",\"explanation\":\"入口变更记录显示 glob 10.3.3 移除了默认导出，而 index.js 第 9 行的默认导入会阻止加载、第 222 行的 glob.sync 生产调用受影响，但无运行日志无法确认实际故障。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,5],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 639,
+      "output": 1118,
+      "total": 1757,
+      "cachedInput": 0,
+      "reasoning": 1025
+    },
+    "microCny": 3642,
+    "bodyHash": "6e8ad9ee8186fb6457a9ea8f4774b466c1bc8f1d1cf156bdaff705d7602522a8",
+    "bytes": 3787,
+    "ms": 18147
+  }
+}

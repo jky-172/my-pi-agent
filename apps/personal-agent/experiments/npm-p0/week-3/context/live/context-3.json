@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"无检查日志，入口 ipaddr.js 的变更列表为空且无已核实发布说明，三个生产绑定（导入、isValid、parse）的升级影响证据不足。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,3],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 538,
+    "output": 973,
+    "total": 1511,
+    "cachedInput": 0,
+    "reasoning": 895
+  },
+  "microCny": 3155,
+  "bodyHash": "d4ecab2ee06fb6d39bfa52ece307e7cbd9b041f1225541cc4a19327dce56a33f",
+  "strippedHash": "ef0ce75d3c1800b567218583cfc37f9bee6eb4ced4accc9ae97722ece1430137",
+  "bytes": 3387,
+  "ms": 17400
+}

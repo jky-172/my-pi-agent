@@ -1,0 +1,1078 @@
+{
+  "baseline": "cd0f99c7fe23ccb887609d6f703c1e8fa7879849c82e91dfedeaa20e385e2a5d",
+  "grant": {
+    "kind": "project",
+    "projectId": "setup-go",
+    "repo": "actions/setup-go",
+    "sha": "0c52d547c9bc32b1aa3301fd7a9cb496313a4491",
+    "packageName": "semver",
+    "targetVersion": "7.7.2",
+    "manifest": "5542f0118f730d563151ef6163f766977f3c9c3cd163a2e9c48f92f63582b55d",
+    "lock": "c45344bdc8e82ee4aee9e28c922df6faacbc84905aa31b90cfb1b59aead7152a"
+  },
+  "source": [
+    {
+      "ref": "r1",
+      "version": "7.6.0",
+      "releaseId": 139960696,
+      "tagName": "v7.6.0",
+      "releaseUrl": "https://github.com/npm/node-semver/releases/tag/v7.6.0",
+      "publishedAt": "2024-02-05T17:06:07Z",
+      "bodySha256": "0bc776b5badc610fe48b4062dc2e702215bde1d4d685377ede85ce69e270df08"
+    },
+    {
+      "ref": "r2",
+      "version": "7.6.1",
+      "releaseId": 154614816,
+      "tagName": "v7.6.1",
+      "releaseUrl": "https://github.com/npm/node-semver/releases/tag/v7.6.1",
+      "publishedAt": "2024-05-07T16:01:38Z",
+      "bodySha256": "5fe7359a9cb2e0dc9206dbacbfed5cd949309ed5b85fdd7fdb94042b64daec24"
+    },
+    {
+      "ref": "r3",
+      "version": "7.6.2",
+      "releaseId": 154971053,
+      "tagName": "v7.6.2",
+      "releaseUrl": "https://github.com/npm/node-semver/releases/tag/v7.6.2",
+      "publishedAt": "2024-05-09T16:01:59Z",
+      "bodySha256": "5f10f681994d2f14fe4fc315bba69dbd18de200178dda39d1e33b9bb5f928b50"
+    },
+    {
+      "ref": "r4",
+      "version": "7.6.3",
+      "releaseId": 165737023,
+      "tagName": "v7.6.3",
+      "releaseUrl": "https://github.com/npm/node-semver/releases/tag/v7.6.3",
+      "publishedAt": "2024-07-16T22:26:33Z",
+      "bodySha256": "54f94b6dd0071ba369d048370bcb5883410a44f57ddeee540a49cfa93067f3bc"
+    },
+    {
+      "ref": "r5",
+      "version": "7.7.0",
+      "releaseId": 197413072,
+      "tagName": "v7.7.0",
+      "releaseUrl": "https://github.com/npm/node-semver/releases/tag/v7.7.0",
+      "publishedAt": "2025-01-29T17:13:54Z",
+      "bodySha256": "c07394ede5f106190c8203144df93b330660dd96426acd3bec55d33bb94795b3"
+    },
+    {
+      "ref": "r6",
+      "version": "7.7.1",
+      "releaseId": 198201386,
+      "tagName": "v7.7.1",
+      "releaseUrl": "https://github.com/npm/node-semver/releases/tag/v7.7.1",
+      "publishedAt": "2025-02-03T21:45:29Z",
+      "bodySha256": "f97acbf5ca3375ba228abb4ddc7c62769859bfd8d1a1804fd760f042deb165c7"
+    },
+    {
+      "ref": "r7",
+      "version": "7.7.2",
+      "releaseId": 218049589,
+      "tagName": "v7.7.2",
+      "releaseUrl": "https://github.com/npm/node-semver/releases/tag/v7.7.2",
+      "publishedAt": "2025-05-12T17:01:45Z",
+      "bodySha256": "e084763c0cd9bd7e47dcdf4e83914632109b014f4eec9d21d7c92bb96b22c9fa"
+    }
+  ],
+  "projectSnapshotRef": "76f89cca4c25ab63e8d4533b5296a82d09fc103907042e34901244819675441a",
+  "runs": [
+    {
+      "id": "go-flash-v5",
+      "proposal": "eeae3f922e5f37931a07bb2caf41275dc3cde8021c9d7a7b2e549a2ffc705510",
+      "originalReplay": "matched",
+      "findings": [
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r1",
+          "exportName": "coerce",
+          "importPath": null,
+          "releaseId": 139960696,
+          "evidenceSnippet": "* [`a7ab13a`](https://github.com/npm/node-semver/commit/a7ab13a46201e342d34e84a989632b380f755baf) [#671](https://github.com/npm/node-semver/pull/671) preserve pre-release and build parts of a version on coerce (#671) (@madtisa, madtisa, @wraithgar)",
+          "line": 5,
+          "version": "7.6.0",
+          "snapshotRef": "d0b8c8cc6d3c72959c69f1979efc9521108b2c369609cecef19d3c74f57d098e",
+          "decision": {
+            "kind": "rejected",
+            "reason": "maintenance_filter"
+          }
+        },
+        {
+          "changeType": "breaking",
+          "evidenceRef": "r2",
+          "exportName": null,
+          "importPath": null,
+          "releaseId": 154614816,
+          "evidenceSnippet": "* [`988a8de`](https://github.com/npm/node-semver/commit/988a8deb3ea76b9a314a740e66b5fc2f726822f8) [#709](https://github.com/npm/node-semver/pull/709) uninstall `lru-cache` (#709)",
+          "line": 11,
+          "version": "7.6.1",
+          "snapshotRef": "f2a22b2170235af6c2a4299112620f28f13702cce22c95ce210fa3aaa67bebc8",
+          "decision": {
+            "kind": "rejected",
+            "reason": "no_breaking_requirement"
+          }
+        },
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r5",
+          "exportName": "diff",
+          "importPath": null,
+          "releaseId": 197413072,
+          "evidenceSnippet": "* [`d588e37`](https://github.com/npm/node-semver/commit/d588e3782864b1cab2fe9f2452b848e8c7f609d1) [#755](https://github.com/npm/node-semver/pull/755) diff: fix prerelease to stable version diff logic (#755) (@eminberkayd, berkay.daglar)",
+          "line": 5,
+          "version": "7.7.0",
+          "snapshotRef": "db4cb7d9b358775987ec2af52bcfdd70adabcee3f9f7a38d89ec0dc98643d3b6",
+          "decision": {
+            "kind": "rejected",
+            "reason": "unbound_behavior_subject"
+          }
+        },
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r5",
+          "exportName": "inc",
+          "importPath": null,
+          "releaseId": 197413072,
+          "evidenceSnippet": "* [`8a34bde`](https://github.com/npm/node-semver/commit/8a34bdecc783407f4e1a8a1ee1f67906b84a4b78) [#754](https://github.com/npm/node-semver/pull/754) add identifier validation to `inc()` (#754) (@mbtools)",
+          "line": 6,
+          "version": "7.7.0",
+          "snapshotRef": "db4cb7d9b358775987ec2af52bcfdd70adabcee3f9f7a38d89ec0dc98643d3b6",
+          "decision": {
+            "kind": "rejected",
+            "reason": "unbound_behavior_subject"
+          }
+        },
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r6",
+          "exportName": "inc",
+          "importPath": null,
+          "releaseId": 198201386,
+          "evidenceSnippet": "* [`af761c0`](https://github.com/npm/node-semver/commit/af761c05bd53eef83b5e20f8b09360b0e70557dc) [#764](https://github.com/npm/node-semver/pull/764) inc: fully capture prerelease identifier (#764) (@wraithgar)",
+          "line": 3,
+          "version": "7.7.1",
+          "snapshotRef": "24bd41f34f8cb7a36e2948965196745e46caeb6a45cdc82c05a09a266834d684",
+          "decision": {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          }
+        },
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r7",
+          "exportName": null,
+          "importPath": null,
+          "releaseId": 218049589,
+          "evidenceSnippet": "* [`c99f336`](https://github.com/npm/node-semver/commit/c99f336fa3bdff465652f9041eab2127d2f52eb2) [#781](https://github.com/npm/node-semver/pull/781) prerelease identifier starting with digits (#781) (@mbtools)",
+          "line": 4,
+          "version": "7.7.2",
+          "snapshotRef": "71a1cc2474951dc9acbb805c33abc5479e9b56ecc25382455755f9296517869a",
+          "decision": {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          }
+        }
+      ],
+      "counts": [
+        {
+          "version": "clauses-12",
+          "proposals": 6,
+          "accepted": 1,
+          "independent": 0,
+          "pathVerified": 0,
+          "locations": 0,
+          "impact": "uncertain"
+        },
+        {
+          "version": "clauses-13",
+          "proposals": 6,
+          "accepted": 1,
+          "independent": 0,
+          "pathVerified": 0,
+          "locations": 0,
+          "impact": "uncertain"
+        }
+      ],
+      "before": {
+        "version": "clauses-12",
+        "decisions": [
+          {
+            "kind": "rejected",
+            "reason": "unbound_behavior_subject"
+          },
+          {
+            "kind": "rejected",
+            "reason": "no_breaking_requirement"
+          },
+          {
+            "kind": "rejected",
+            "reason": "unbound_behavior_subject"
+          },
+          {
+            "kind": "accepted",
+            "evidenceLevel": "symbol_only",
+            "reason": "missing_import_path"
+          },
+          {
+            "kind": "rejected",
+            "reason": "unbound_behavior_subject"
+          },
+          {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          }
+        ],
+        "independent": false,
+        "changes": [
+          {
+            "releaseId": 197413072,
+            "sourceLocation": {
+              "line": 6,
+              "column": 3
+            },
+            "evidenceSnippet": "[`8a34bde`](https://github.com/npm/node-semver/commit/8a34bdecc783407f4e1a8a1ee1f67906b84a4b78) [#754](https://github.com/npm/node-semver/pull/754) add identifier validation to `inc()` (#754) (@mbtools)",
+            "changeType": "behavior",
+            "exportName": "inc",
+            "evidenceLevel": "symbol_only",
+            "reason": "missing_import_path"
+          }
+        ],
+        "usage": {
+          "complete": false,
+          "imports": [],
+          "queries": [
+            {
+              "kind": "ok",
+              "query": {
+                "exportName": "inc",
+                "packageName": "semver"
+              },
+              "projectSnapshotRef": "76f89cca4c25ab63e8d4533b5296a82d09fc103907042e34901244819675441a",
+              "matches": [],
+              "collectedAt": "2026-12-19T08:27:33.128Z",
+              "coverage": {
+                "status": "incomplete",
+                "filesScanned": 14,
+                "filesSkipped": 0,
+                "gaps": [
+                  "tsconfig_alias",
+                  "namespace_import"
+                ]
+              }
+            }
+          ]
+        },
+        "issues": [
+          "unverified_change"
+        ],
+        "coverage": {
+          "reviewed": [
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5",
+            "r6",
+            "r7"
+          ],
+          "missing": [],
+          "unknown": [],
+          "duplicate": [],
+          "complete": true,
+          "omitted": [],
+          "outcome": "unverified"
+        },
+        "impact": {
+          "kind": "uncertain",
+          "impactLevel": "unknown",
+          "evidenceLevel": "symbol_only",
+          "reason": "missing_import_path",
+          "candidates": []
+        }
+      },
+      "after": {
+        "version": "clauses-13",
+        "decisions": [
+          {
+            "kind": "rejected",
+            "reason": "unbound_behavior_subject"
+          },
+          {
+            "kind": "rejected",
+            "reason": "no_breaking_requirement"
+          },
+          {
+            "kind": "rejected",
+            "reason": "unbound_behavior_subject"
+          },
+          {
+            "kind": "accepted",
+            "evidenceLevel": "symbol_only",
+            "reason": "missing_import_path"
+          },
+          {
+            "kind": "rejected",
+            "reason": "unbound_behavior_subject"
+          },
+          {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          }
+        ],
+        "independent": false,
+        "changes": [
+          {
+            "releaseId": 197413072,
+            "sourceLocation": {
+              "line": 6,
+              "column": 3
+            },
+            "evidenceSnippet": "[`8a34bde`](https://github.com/npm/node-semver/commit/8a34bdecc783407f4e1a8a1ee1f67906b84a4b78) [#754](https://github.com/npm/node-semver/pull/754) add identifier validation to `inc()` (#754) (@mbtools)",
+            "changeType": "behavior",
+            "exportName": "inc",
+            "evidenceLevel": "symbol_only",
+            "reason": "missing_import_path"
+          }
+        ],
+        "usage": {
+          "complete": false,
+          "imports": [],
+          "queries": [
+            {
+              "kind": "ok",
+              "query": {
+                "exportName": "inc",
+                "packageName": "semver"
+              },
+              "projectSnapshotRef": "76f89cca4c25ab63e8d4533b5296a82d09fc103907042e34901244819675441a",
+              "matches": [],
+              "collectedAt": "2026-12-19T08:27:33.128Z",
+              "coverage": {
+                "status": "incomplete",
+                "filesScanned": 14,
+                "filesSkipped": 0,
+                "gaps": [
+                  "tsconfig_alias",
+                  "namespace_import"
+                ]
+              }
+            }
+          ]
+        },
+        "issues": [
+          "unverified_change"
+        ],
+        "coverage": {
+          "reviewed": [
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5",
+            "r6",
+            "r7"
+          ],
+          "missing": [],
+          "unknown": [],
+          "duplicate": [],
+          "complete": true,
+          "omitted": [],
+          "outcome": "unverified"
+        },
+        "impact": {
+          "kind": "uncertain",
+          "impactLevel": "unknown",
+          "evidenceLevel": "symbol_only",
+          "reason": "missing_import_path",
+          "candidates": []
+        }
+      },
+      "empty": {
+        "before": {
+          "version": "clauses-12",
+          "decisions": [],
+          "independent": true,
+          "changes": [
+            {
+              "releaseId": 197413072,
+              "sourceLocation": {
+                "line": 6,
+                "column": 3
+              },
+              "evidenceSnippet": "[`8a34bde`](https://github.com/npm/node-semver/commit/8a34bdecc783407f4e1a8a1ee1f67906b84a4b78) [#754](https://github.com/npm/node-semver/pull/754) add identifier validation to `inc()` (#754) (@mbtools)",
+              "changeType": "behavior",
+              "exportName": "inc",
+              "evidenceLevel": "symbol_only",
+              "reason": "missing_import_path"
+            }
+          ],
+          "usage": {
+            "complete": false,
+            "imports": [],
+            "queries": [
+              {
+                "kind": "ok",
+                "query": {
+                  "exportName": "inc",
+                  "packageName": "semver"
+                },
+                "projectSnapshotRef": "76f89cca4c25ab63e8d4533b5296a82d09fc103907042e34901244819675441a",
+                "matches": [],
+                "collectedAt": "2026-12-19T08:27:33.128Z",
+                "coverage": {
+                  "status": "incomplete",
+                  "filesScanned": 14,
+                  "filesSkipped": 0,
+                  "gaps": [
+                    "tsconfig_alias",
+                    "namespace_import"
+                  ]
+                }
+              }
+            ]
+          },
+          "issues": [
+            "omitted_change",
+            "independent_symbol_evidence"
+          ],
+          "coverage": {
+            "reviewed": [
+              "r1",
+              "r2",
+              "r3",
+              "r4",
+              "r5",
+              "r6",
+              "r7"
+            ],
+            "missing": [],
+            "unknown": [],
+            "duplicate": [],
+            "complete": true,
+            "omitted": [
+              "r5"
+            ],
+            "outcome": "omitted"
+          },
+          "impact": {
+            "kind": "uncertain",
+            "impactLevel": "unknown",
+            "evidenceLevel": "symbol_only",
+            "reason": "missing_import_path",
+            "candidates": []
+          }
+        },
+        "after": {
+          "version": "clauses-13",
+          "decisions": [],
+          "independent": true,
+          "changes": [
+            {
+              "releaseId": 197413072,
+              "sourceLocation": {
+                "line": 6,
+                "column": 3
+              },
+              "evidenceSnippet": "[`8a34bde`](https://github.com/npm/node-semver/commit/8a34bdecc783407f4e1a8a1ee1f67906b84a4b78) [#754](https://github.com/npm/node-semver/pull/754) add identifier validation to `inc()` (#754) (@mbtools)",
+              "changeType": "behavior",
+              "exportName": "inc",
+              "evidenceLevel": "symbol_only",
+              "reason": "missing_import_path"
+            }
+          ],
+          "usage": {
+            "complete": false,
+            "imports": [],
+            "queries": [
+              {
+                "kind": "ok",
+                "query": {
+                  "exportName": "inc",
+                  "packageName": "semver"
+                },
+                "projectSnapshotRef": "76f89cca4c25ab63e8d4533b5296a82d09fc103907042e34901244819675441a",
+                "matches": [],
+                "collectedAt": "2026-12-19T08:27:33.128Z",
+                "coverage": {
+                  "status": "incomplete",
+                  "filesScanned": 14,
+                  "filesSkipped": 0,
+                  "gaps": [
+                    "tsconfig_alias",
+                    "namespace_import"
+                  ]
+                }
+              }
+            ]
+          },
+          "issues": [
+            "omitted_change",
+            "independent_symbol_evidence"
+          ],
+          "coverage": {
+            "reviewed": [
+              "r1",
+              "r2",
+              "r3",
+              "r4",
+              "r5",
+              "r6",
+              "r7"
+            ],
+            "missing": [],
+            "unknown": [],
+            "duplicate": [],
+            "complete": true,
+            "omitted": [
+              "r5"
+            ],
+            "outcome": "omitted"
+          },
+          "impact": {
+            "kind": "uncertain",
+            "impactLevel": "unknown",
+            "evidenceLevel": "symbol_only",
+            "reason": "missing_import_path",
+            "candidates": []
+          }
+        }
+      }
+    },
+    {
+      "id": "close-setup-go",
+      "proposal": "f4715398cfab9b71098c85520e3007e36156100782b960e77af97c60a81316f6",
+      "originalReplay": "matched",
+      "findings": [
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r1",
+          "exportName": "coerce",
+          "importPath": null,
+          "releaseId": 139960696,
+          "evidenceSnippet": "* [`a7ab13a`](https://github.com/npm/node-semver/commit/a7ab13a46201e342d34e84a989632b380f755baf) [#671](https://github.com/npm/node-semver/pull/671) preserve pre-release and build parts of a version on coerce (#671) (@madtisa, madtisa, @wraithgar)",
+          "line": 5,
+          "version": "7.6.0",
+          "snapshotRef": "ba6957b6b54ae79a2427bf1d87cada7ddd59d496d12d2cc6ca3259c17186e082",
+          "decision": {
+            "kind": "rejected",
+            "reason": "unbound_behavior_subject"
+          }
+        },
+        {
+          "changeType": "removal",
+          "evidenceRef": "r2",
+          "exportName": null,
+          "importPath": null,
+          "releaseId": 154614816,
+          "evidenceSnippet": "* [`988a8de`](https://github.com/npm/node-semver/commit/988a8deb3ea76b9a314a740e66b5fc2f726822f8) [#709](https://github.com/npm/node-semver/pull/709) uninstall `lru-cache` (#709)",
+          "line": 11,
+          "version": "7.6.1",
+          "snapshotRef": "f094a0ab79874394642ad6337ec9d485c3ba69f59588e0c5624c2070dbc61660",
+          "decision": {
+            "kind": "rejected",
+            "reason": "unverified_change"
+          }
+        },
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r2",
+          "exportName": null,
+          "importPath": null,
+          "releaseId": 154614816,
+          "evidenceSnippet": "* [`ad8ff11`](https://github.com/npm/node-semver/commit/ad8ff11dd200dac3a05097d9a82d1977ccfa1535) [#704](https://github.com/npm/node-semver/pull/704) use internal cache implementation (@mbtools)",
+          "line": 6,
+          "version": "7.6.1",
+          "snapshotRef": "f094a0ab79874394642ad6337ec9d485c3ba69f59588e0c5624c2070dbc61660",
+          "decision": {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          }
+        },
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r3",
+          "exportName": null,
+          "importPath": null,
+          "releaseId": 154971053,
+          "evidenceSnippet": "* [`6466ba9`](https://github.com/npm/node-semver/commit/6466ba9b540252db405fdd2a289dd4651495beea) [#713](https://github.com/npm/node-semver/pull/713) lru: use map.delete() directly (#713) (@negezor, @lukekarrys)",
+          "line": 5,
+          "version": "7.6.2",
+          "snapshotRef": "fe645cdb0fa06c8fad6d613a2c9df9894a8e2e73265aabe266fdc500e34a85c3",
+          "decision": {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          }
+        },
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r4",
+          "exportName": null,
+          "importPath": null,
+          "releaseId": 165737023,
+          "evidenceSnippet": "* [`73a3d79`](https://github.com/npm/node-semver/commit/73a3d79c4ec32d5dd62c9d5f64e5af7fbdad9ec0) [#726](https://github.com/npm/node-semver/pull/726) optimize Range parsing and formatting (#726) (@jviide)",
+          "line": 5,
+          "version": "7.6.3",
+          "snapshotRef": "8e5e3b359df7fc40c05f9111d889c35db3fe61ebc891d172282d7dd42b769882",
+          "decision": {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          }
+        },
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r5",
+          "exportName": "diff",
+          "importPath": null,
+          "releaseId": 197413072,
+          "evidenceSnippet": "* [`d588e37`](https://github.com/npm/node-semver/commit/d588e3782864b1cab2fe9f2452b848e8c7f609d1) [#755](https://github.com/npm/node-semver/pull/755) diff: fix prerelease to stable version diff logic (#755) (@eminberkayd, berkay.daglar)",
+          "line": 5,
+          "version": "7.7.0",
+          "snapshotRef": "f2bc85a97aae0e2e54b2be44cfeaed20f6e00b949db5ff46fc8b063481960e5e",
+          "decision": {
+            "kind": "rejected",
+            "reason": "unbound_behavior_subject"
+          }
+        },
+        {
+          "changeType": "breaking",
+          "evidenceRef": "r5",
+          "exportName": "inc",
+          "importPath": null,
+          "releaseId": 197413072,
+          "evidenceSnippet": "* [`8a34bde`](https://github.com/npm/node-semver/commit/8a34bdecc783407f4e1a8a1ee1f67906b84a4b78) [#754](https://github.com/npm/node-semver/pull/754) add identifier validation to `inc()` (#754) (@mbtools)",
+          "line": 6,
+          "version": "7.7.0",
+          "snapshotRef": "f2bc85a97aae0e2e54b2be44cfeaed20f6e00b949db5ff46fc8b063481960e5e",
+          "decision": {
+            "kind": "rejected",
+            "reason": "unverified_change"
+          }
+        },
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r6",
+          "exportName": "inc",
+          "importPath": null,
+          "releaseId": 198201386,
+          "evidenceSnippet": "* [`af761c0`](https://github.com/npm/node-semver/commit/af761c05bd53eef83b5e20f8b09360b0e70557dc) [#764](https://github.com/npm/node-semver/pull/764) inc: fully capture prerelease identifier (#764) (@wraithgar)",
+          "line": 3,
+          "version": "7.7.1",
+          "snapshotRef": "eb7a53016cb77d11a54998097a26cde6bb0991a623e23c90da475793f000258a",
+          "decision": {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          }
+        },
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r7",
+          "exportName": null,
+          "importPath": null,
+          "releaseId": 218049589,
+          "evidenceSnippet": "* [`c99f336`](https://github.com/npm/node-semver/commit/c99f336fa3bdff465652f9041eab2127d2f52eb2) [#781](https://github.com/npm/node-semver/pull/781) prerelease identifier starting with digits (#781) (@mbtools)",
+          "line": 4,
+          "version": "7.7.2",
+          "snapshotRef": "d79e56245b16e2d63506cf0f241eafff0afda032f7afb9315c7123c6f2f9c9de",
+          "decision": {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          }
+        }
+      ],
+      "counts": [
+        {
+          "version": "clauses-12",
+          "proposals": 9,
+          "accepted": 0,
+          "independent": 1,
+          "pathVerified": 0,
+          "locations": 0,
+          "impact": "uncertain"
+        },
+        {
+          "version": "clauses-13",
+          "proposals": 9,
+          "accepted": 0,
+          "independent": 1,
+          "pathVerified": 0,
+          "locations": 0,
+          "impact": "uncertain"
+        }
+      ],
+      "before": {
+        "version": "clauses-12",
+        "decisions": [
+          {
+            "kind": "rejected",
+            "reason": "unbound_behavior_subject"
+          },
+          {
+            "kind": "rejected",
+            "reason": "no_public_removal"
+          },
+          {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          },
+          {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          },
+          {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          },
+          {
+            "kind": "rejected",
+            "reason": "unbound_behavior_subject"
+          },
+          {
+            "kind": "rejected",
+            "reason": "behavior_not_breaking"
+          },
+          {
+            "kind": "rejected",
+            "reason": "unbound_behavior_subject"
+          },
+          {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          }
+        ],
+        "independent": true,
+        "changes": [
+          {
+            "releaseId": 197413072,
+            "sourceLocation": {
+              "line": 6,
+              "column": 3
+            },
+            "evidenceSnippet": "[`8a34bde`](https://github.com/npm/node-semver/commit/8a34bdecc783407f4e1a8a1ee1f67906b84a4b78) [#754](https://github.com/npm/node-semver/pull/754) add identifier validation to `inc()` (#754) (@mbtools)",
+            "changeType": "behavior",
+            "exportName": "inc",
+            "evidenceLevel": "symbol_only",
+            "reason": "missing_import_path"
+          }
+        ],
+        "usage": {
+          "complete": false,
+          "imports": [],
+          "queries": [
+            {
+              "kind": "ok",
+              "query": {
+                "exportName": "inc",
+                "packageName": "semver"
+              },
+              "projectSnapshotRef": "76f89cca4c25ab63e8d4533b5296a82d09fc103907042e34901244819675441a",
+              "matches": [],
+              "collectedAt": "2026-12-20T06:01:35.406Z",
+              "coverage": {
+                "status": "incomplete",
+                "filesScanned": 14,
+                "filesSkipped": 0,
+                "gaps": [
+                  "tsconfig_alias",
+                  "namespace_import"
+                ]
+              }
+            }
+          ]
+        },
+        "issues": [
+          "unverified_change",
+          "omitted_change",
+          "independent_symbol_evidence"
+        ],
+        "coverage": {
+          "reviewed": [
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5",
+            "r6",
+            "r7"
+          ],
+          "missing": [],
+          "unknown": [],
+          "duplicate": [],
+          "complete": true,
+          "omitted": [
+            "r5"
+          ],
+          "outcome": "omitted"
+        },
+        "impact": {
+          "kind": "uncertain",
+          "impactLevel": "unknown",
+          "evidenceLevel": "symbol_only",
+          "reason": "missing_import_path",
+          "candidates": []
+        }
+      },
+      "after": {
+        "version": "clauses-13",
+        "decisions": [
+          {
+            "kind": "rejected",
+            "reason": "unbound_behavior_subject"
+          },
+          {
+            "kind": "rejected",
+            "reason": "no_public_removal"
+          },
+          {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          },
+          {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          },
+          {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          },
+          {
+            "kind": "rejected",
+            "reason": "unbound_behavior_subject"
+          },
+          {
+            "kind": "rejected",
+            "reason": "behavior_not_breaking"
+          },
+          {
+            "kind": "rejected",
+            "reason": "unbound_behavior_subject"
+          },
+          {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          }
+        ],
+        "independent": true,
+        "changes": [
+          {
+            "releaseId": 197413072,
+            "sourceLocation": {
+              "line": 6,
+              "column": 3
+            },
+            "evidenceSnippet": "[`8a34bde`](https://github.com/npm/node-semver/commit/8a34bdecc783407f4e1a8a1ee1f67906b84a4b78) [#754](https://github.com/npm/node-semver/pull/754) add identifier validation to `inc()` (#754) (@mbtools)",
+            "changeType": "behavior",
+            "exportName": "inc",
+            "evidenceLevel": "symbol_only",
+            "reason": "missing_import_path"
+          }
+        ],
+        "usage": {
+          "complete": false,
+          "imports": [],
+          "queries": [
+            {
+              "kind": "ok",
+              "query": {
+                "exportName": "inc",
+                "packageName": "semver"
+              },
+              "projectSnapshotRef": "76f89cca4c25ab63e8d4533b5296a82d09fc103907042e34901244819675441a",
+              "matches": [],
+              "collectedAt": "2026-12-20T06:01:35.406Z",
+              "coverage": {
+                "status": "incomplete",
+                "filesScanned": 14,
+                "filesSkipped": 0,
+                "gaps": [
+                  "tsconfig_alias",
+                  "namespace_import"
+                ]
+              }
+            }
+          ]
+        },
+        "issues": [
+          "unverified_change",
+          "omitted_change",
+          "independent_symbol_evidence"
+        ],
+        "coverage": {
+          "reviewed": [
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5",
+            "r6",
+            "r7"
+          ],
+          "missing": [],
+          "unknown": [],
+          "duplicate": [],
+          "complete": true,
+          "omitted": [
+            "r5"
+          ],
+          "outcome": "omitted"
+        },
+        "impact": {
+          "kind": "uncertain",
+          "impactLevel": "unknown",
+          "evidenceLevel": "symbol_only",
+          "reason": "missing_import_path",
+          "candidates": []
+        }
+      },
+      "empty": {
+        "before": {
+          "version": "clauses-12",
+          "decisions": [],
+          "independent": true,
+          "changes": [
+            {
+              "releaseId": 197413072,
+              "sourceLocation": {
+                "line": 6,
+                "column": 3
+              },
+              "evidenceSnippet": "[`8a34bde`](https://github.com/npm/node-semver/commit/8a34bdecc783407f4e1a8a1ee1f67906b84a4b78) [#754](https://github.com/npm/node-semver/pull/754) add identifier validation to `inc()` (#754) (@mbtools)",
+              "changeType": "behavior",
+              "exportName": "inc",
+              "evidenceLevel": "symbol_only",
+              "reason": "missing_import_path"
+            }
+          ],
+          "usage": {
+            "complete": false,
+            "imports": [],
+            "queries": [
+              {
+                "kind": "ok",
+                "query": {
+                  "exportName": "inc",
+                  "packageName": "semver"
+                },
+                "projectSnapshotRef": "76f89cca4c25ab63e8d4533b5296a82d09fc103907042e34901244819675441a",
+                "matches": [],
+                "collectedAt": "2026-12-20T06:01:35.406Z",
+                "coverage": {
+                  "status": "incomplete",
+                  "filesScanned": 14,
+                  "filesSkipped": 0,
+                  "gaps": [
+                    "tsconfig_alias",
+                    "namespace_import"
+                  ]
+                }
+              }
+            ]
+          },
+          "issues": [
+            "omitted_change",
+            "independent_symbol_evidence"
+          ],
+          "coverage": {
+            "reviewed": [
+              "r1",
+              "r2",
+              "r3",
+              "r4",
+              "r5",
+              "r6",
+              "r7"
+            ],
+            "missing": [],
+            "unknown": [],
+            "duplicate": [],
+            "complete": true,
+            "omitted": [
+              "r5"
+            ],
+            "outcome": "omitted"
+          },
+          "impact": {
+            "kind": "uncertain",
+            "impactLevel": "unknown",
+            "evidenceLevel": "symbol_only",
+            "reason": "missing_import_path",
+            "candidates": []
+          }
+        },
+        "after": {
+          "version": "clauses-13",
+          "decisions": [],
+          "independent": true,
+          "changes": [
+            {
+              "releaseId": 197413072,
+              "sourceLocation": {
+                "line": 6,
+                "column": 3
+              },
+              "evidenceSnippet": "[`8a34bde`](https://github.com/npm/node-semver/commit/8a34bdecc783407f4e1a8a1ee1f67906b84a4b78) [#754](https://github.com/npm/node-semver/pull/754) add identifier validation to `inc()` (#754) (@mbtools)",
+              "changeType": "behavior",
+              "exportName": "inc",
+              "evidenceLevel": "symbol_only",
+              "reason": "missing_import_path"
+            }
+          ],
+          "usage": {
+            "complete": false,
+            "imports": [],
+            "queries": [
+              {
+                "kind": "ok",
+                "query": {
+                  "exportName": "inc",
+                  "packageName": "semver"
+                },
+                "projectSnapshotRef": "76f89cca4c25ab63e8d4533b5296a82d09fc103907042e34901244819675441a",
+                "matches": [],
+                "collectedAt": "2026-12-20T06:01:35.406Z",
+                "coverage": {
+                  "status": "incomplete",
+                  "filesScanned": 14,
+                  "filesSkipped": 0,
+                  "gaps": [
+                    "tsconfig_alias",
+                    "namespace_import"
+                  ]
+                }
+              }
+            ]
+          },
+          "issues": [
+            "omitted_change",
+            "independent_symbol_evidence"
+          ],
+          "coverage": {
+            "reviewed": [
+              "r1",
+              "r2",
+              "r3",
+              "r4",
+              "r5",
+              "r6",
+              "r7"
+            ],
+            "missing": [],
+            "unknown": [],
+            "duplicate": [],
+            "complete": true,
+            "omitted": [
+              "r5"
+            ],
+            "outcome": "omitted"
+          },
+          "impact": {
+            "kind": "uncertain",
+            "impactLevel": "unknown",
+            "evidenceLevel": "symbol_only",
+            "reason": "missing_import_path",
+            "candidates": []
+          }
+        }
+      }
+    }
+  ]
+}

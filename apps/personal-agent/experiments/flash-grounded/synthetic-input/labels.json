@@ -1,0 +1,52 @@
+[
+	{
+		"id": "S1",
+		"exportName": "noteToMidi",
+		"importPath": "@ochreharp/score/pitch",
+		"impact": "affected",
+		"reason": "exact_match",
+		"location": {
+			"file": "src/keyboard.ts",
+			"line": 2,
+			"column": 3,
+			"exportName": "noteToMidi",
+			"localName": "keyNumber",
+			"importPath": "@ochreharp/score/pitch"
+		},
+		"basis": "从 5.11.3 升至 6.0.0 时，`@ochreharp/score/pitch` 移除了 `noteToMidi`。`src/keyboard.ts` 第 2 行从该入口导入了这个原名，调用时使用本地别名 `keyNumber`，确认受影响。"
+	},
+	{
+		"id": "S2",
+		"exportName": "formatWeight",
+		"importPath": "crumbscale/us",
+		"impact": "not_found",
+		"reason": "no_matching_import",
+		"location": null,
+		"basis": "从 2.9.4 升至 3.0.0 时，发布说明只涉及 `crumbscale/us` 的 `formatWeight`。项目唯一源码文件 `src/ingredients.ts` 第 1 行从 `crumbscale/metric` 导入同名函数。静态命名导入扫描完整，未发现受影响的用法。"
+	},
+	{
+		"id": "S3",
+		"exportName": "nextHighWater",
+		"importPath": null,
+		"impact": "uncertain",
+		"reason": "missing_import_path",
+		"location": {
+			"file": "src/tideboard.ts",
+			"line": 2,
+			"column": 10,
+			"exportName": "nextHighWater",
+			"localName": "nextHighWater",
+			"importPath": "tidemilljs/harbor"
+		},
+		"basis": "从 4.13.7 升至 5.0.0 时，发布说明确认移除了 `nextHighWater`，未注明入口。`src/tideboard.ts` 第 2 行从 `tidemilljs/harbor` 导入同名函数。只有下游提供了路径，这个位置留作待核实的候选。"
+	},
+	{
+		"id": "S4",
+		"exportName": "findRegion",
+		"importPath": "loftpostal/zones",
+		"impact": "uncertain",
+		"reason": "incomplete_scan",
+		"location": null,
+		"basis": "从 7.6.2 升至 8.0.0 时，`loftpostal/zones` 移除了 `findRegion`。`src/delivery.ts` 第 3 行从该入口转导出这个名称。直接静态命名导入扫描未覆盖转导出，影响待核实。"
+	}
+]

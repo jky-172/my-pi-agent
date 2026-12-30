@@ -1,0 +1,20 @@
+{
+  "slot": "control",
+  "request": "01ede116a80e99f87268033a42b04f41813a3b513b4261b62ee5510d965674b1",
+  "receipt": {
+    "status": "stop",
+    "text": "{\n  \"cause\": \"package_entry\",\n  \"check\": \"none\",\n  \"decision\": \"risk\",\n  \"explanation\": \"入口变更显示 glob 10.3.3 的 import 入口不再提供 default 导出，候选 1/2/5 为生产与测试中对 glob 默认导出及 glob.sync 的直接绑定与调用，但无运行日志或发布说明佐证实际故障，故仅报告入口级风险而不判定回归。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [\n    1,\n    2,\n    5\n  ],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 613,
+      "output": 1166,
+      "total": 1779,
+      "cachedInput": 0,
+      "reasoning": 1025
+    },
+    "microCny": 3756,
+    "bodyHash": "b4fc70a9c033b113fca873101661d463a802b456fb6f42ce3b3fea587b12e147",
+    "bytes": 3683,
+    "ms": 18224
+  }
+}

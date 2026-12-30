@@ -1,0 +1,36 @@
+{
+  "experiment": "flash-c8-200",
+  "base": "880f49ebc2f41edb82511ab0406df48f84d3be61",
+  "parentArchiveSha256": "5400671a5cdffd0bf6e1e720df2bfa1bf8e1d32412eee784050df3bf5bb2c236",
+  "parentChecksums": "164ef92c4eabe8c7f74575e916953fa07fc5ed4962424ac49389ec36210f32ce",
+  "verifiers": [
+    "clauses-7",
+    "clauses-8"
+  ],
+  "model": "zai-org/GLM-5.3-Flash",
+  "provider": "siliconflow",
+  "prompt": "single-lines-1",
+  "temperature": 0,
+  "policy": "optimized",
+  "enableThinking": false,
+  "thinkingBudget": 1024,
+  "outputCap": 2048,
+  "requestMs": 120000,
+  "idleMs": 45000,
+  "attemptsPerSample": 1,
+  "openingMicroCny": 10100236,
+  "capMicroCny": 20000000,
+  "uncertainChargeMicroCny": 149914,
+  "holdout": 200,
+  "cutoff": "2026-12-16T00:00:00Z",
+  "seed": "flash-c8-200/v1/",
+  "sampling": [
+    "Public npm package discovery by keyword. Choose the most downloaded returned package per GitHub owner excluding historical owners, repositories and packages from the sealed pre-200 history, prior screening frame and regression inputs. Rank by seeded SHA-256 of the lowercase repository. No label or prediction selection. May extend the frame before locking inputs if insufficient.",
+    "Same GitHub and npm semver, source, time and short-note criteria as flash-200. Latest eligible release among up to five candidates from the first 100 releases. Exclude prior IDs, text hashes, normalized templates and Jaccard term overlap >=0.85 against previous public evaluations and within this batch. Require 200 unique package names, repositories, owners and releases. No replacement after locking.",
+    "Two independent AI pre-annotations of the locked public notes, blind to implementation, predictions and each other. Freeze both before requests. Use the original flash-200 rubric and agree/parseReview. Disagreements withheld at line level. Report both label sets separately. No human gold or downstream claim."
+  ],
+  "analysis": [
+    "Primary outcome paired C8 minus C7 pooled exact upstream F1. Same structured response per release, historical claims.ts matching, failures as empty predictions. Paired repository bootstrap with 5000 xorshift32 resamples, seed 20261216, linear percentile 95% intervals. A and B are historical rule and raw-candidate controls.",
+    "Report paired targets gained/lost, incorrect proposals removed/introduced by identity, false rejections relative to B, pure-negative alert rates and label sensitivity. Strict success requires 200 completed, positive and pure-negative cases, positive raw TP, fewer C8 false rejections, no C7 targets lost, no added false positives, no new pure-negative alarms, and positive lower 95% limit on delta F1. Report separately whether C8 has zero false rejections and zero pure-negative alarms. No tuning, label edits, retry or further sampling after lock."
+  ]
+}

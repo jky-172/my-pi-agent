@@ -1,0 +1,747 @@
+[
+  {
+    "id": "G031",
+    "kind": "false_positive",
+    "line": 3,
+    "packageName": "style-dictionary",
+    "installedVersion": "5.6.0",
+    "targetVersion": "5.6.1",
+    "snapshotRef": "59114fab42e1d7f45e0e37de2dec832f2a64feeb8b6072d28848ae40d128a298",
+    "release": {
+      "releaseId": 408917467,
+      "tagName": "v5.6.1",
+      "releaseUrl": "https://github.com/style-dictionary/style-dictionary/releases/tag/v5.6.1",
+      "rawBody": "### Patch Changes\n\n- 7a80396: Fix `sortByReference` collecting \"filtered out token references\" warnings while sorting. With multiple levels of references, it reported references of tokens that are never output, and `outputReferencesFilter` could not clear those warnings.",
+      "publishedAt": "2026-10-10T11:51:19Z",
+      "collectedAt": "2026-12-16T12:24:46.417Z",
+      "repository": "style-dictionary/style-dictionary"
+    },
+    "first": "G031 3:behavior:sortByReference | 排序时不再错误报告已过滤的引用",
+    "second": "G031 3:behavior:sortByReference | 修正排序函数针对未输出令牌产生的错误引用警告",
+    "review": {
+      "targets": [
+        {
+          "releaseId": 408917467,
+          "line": 3,
+          "column": 3,
+          "changeType": "behavior",
+          "exportName": "sortByReference",
+          "importPath": null,
+          "evidenceLevel": "symbol_only"
+        }
+      ],
+      "pending": [],
+      "excluded": [],
+      "complete": true
+    },
+    "targets": [
+      {
+        "releaseId": 408917467,
+        "line": 3,
+        "column": 3,
+        "changeType": "behavior",
+        "exportName": "sortByReference",
+        "importPath": null,
+        "evidenceLevel": "symbol_only"
+      }
+    ],
+    "candidate": {
+      "reviewed": [
+        "r1"
+      ],
+      "changes": [
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r1",
+          "exportName": null,
+          "importPath": null,
+          "releaseId": 408917467,
+          "evidenceSnippet": "- 7a80396: Fix `sortByReference` collecting \"filtered out token references\" warnings while sorting. With multiple levels of references, it reported references of tokens that are never output, and `outputReferencesFilter` could not clear those warnings."
+        }
+      ],
+      "locations": []
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 408917467,
+      "evidenceSnippet": "- 7a80396: Fix `sortByReference` collecting \"filtered out token references\" warnings while sorting. With multiple levels of references, it reported references of tokens that are never output, and `outputReferencesFilter` could not clear those warnings."
+    },
+    "before": {
+      "decision": {
+        "kind": "accepted",
+        "evidenceLevel": "insufficient",
+        "reason": "missing_export_name"
+      },
+      "prediction": {
+        "releaseId": 408917467,
+        "quote": "7a80396: Fix `sortByReference` collecting \"filtered out token references\" warnings while sorting. With multiple levels of references, it reported references of tokens that are never output, and `outputReferencesFilter` could not clear those warnings.",
+        "source": {
+          "line": 3,
+          "column": 3
+        },
+        "changeType": "behavior",
+        "evidenceLevel": "insufficient",
+        "exportName": null,
+        "importPath": null
+      },
+      "mark": {
+        "index": 0,
+        "result": "fp",
+        "reason": "wrong_fields",
+        "target": null
+      }
+    },
+    "after": {
+      "decision": {
+        "kind": "rejected",
+        "reason": "missing_behavior_subject",
+        "subjects": [
+          "sortByReference"
+        ]
+      },
+      "prediction": null,
+      "mark": null
+    },
+    "resolved": true,
+    "decisions": {
+      "c11": [
+        {
+          "kind": "accepted",
+          "evidenceLevel": "insufficient",
+          "reason": "missing_export_name"
+        }
+      ],
+      "c12": [
+        {
+          "kind": "rejected",
+          "reason": "missing_behavior_subject",
+          "subjects": [
+            "sortByReference"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "G058",
+    "kind": "false_positive",
+    "line": 3,
+    "packageName": "@zip.js/zip.js",
+    "installedVersion": "2.8.47",
+    "targetVersion": "2.8.48",
+    "snapshotRef": "645c7ba22c5fba4b0dc6067c877ba38a8d3e637d5b7e5b6d1df193379fc43183",
+    "release": {
+      "releaseId": 370034799,
+      "tagName": "v2.8.48",
+      "releaseUrl": "https://github.com/gildas-lormeau/zip.js/releases/tag/v2.8.48",
+      "rawBody": "### Bug fixes\r\n\r\n* Fixed reading and writing data when the global stream classes are polyfilled, e.g. with [web-streams-polyfill](https://github.com/MattiasBuelens/web-streams-polyfill) on Firefox 79. Reading a zip file from a stream, `Entry#arrayBuffer()`, `createBlobTempStream()` and the filesystem API could fail or hang because zip.js consumed streams internally with the native `Response` constructor or `ReadableStream#pipeTo()`, which do not accept polyfilled streams. With the polyfill loaded, the whole test suite now passes in an environment without `TransformStream`. Thanks to @danny0838 for running the test suite on older browsers (#669)\r\n* Fixed the generation of temporary file names in `createOPFSTempStream()` and `createSyncAccessHandleTempStream()` when `crypto.randomUUID` is unavailable, e.g. in Chrome 67 to 91 or Safari 14.1 to 15.3\r\n\r\n### Other changes\r\n\r\n* Browser tests requiring a feature the browser does not support, e.g. `CompressionStream` or OPFS, are now reported as skipped instead of failing, which makes the test results meaningful on older browsers\r\n* New `npm run serve-tests` script to run the tests manually in a browser, and a new [README](https://github.com/gildas-lormeau/zip.js/blob/master/tests/README.md) documenting how to run and write tests\r\n\r\n**Full Changelog**: https://github.com/gildas-lormeau/zip.js/compare/v2.8.47...v2.8.48",
+      "publishedAt": "2026-08-13T15:52:23Z",
+      "collectedAt": "2026-12-16T12:25:02.782Z",
+      "repository": "gildas-lormeau/zip.js"
+    },
+    "first": "G058 3:behavior:createBlobTempStream 4:behavior:createOPFSTempStream 4:behavior:createSyncAccessHandleTempStream | 修复流替代实现导致的失败或挂起，以及缺少随机 UUID 时的临时文件命名",
+    "second": "G058 3:behavior:createBlobTempStream 4:behavior:createOPFSTempStream 4:behavior:createSyncAccessHandleTempStream | 修复流被替换时的读写失败或挂起，以及两个函数无 randomUUID 时的临时文件命名",
+    "review": {
+      "targets": [
+        {
+          "releaseId": 370034799,
+          "line": 3,
+          "column": 3,
+          "changeType": "behavior",
+          "exportName": "createBlobTempStream",
+          "importPath": null,
+          "evidenceLevel": "symbol_only"
+        },
+        {
+          "releaseId": 370034799,
+          "line": 4,
+          "column": 3,
+          "changeType": "behavior",
+          "exportName": "createOPFSTempStream",
+          "importPath": null,
+          "evidenceLevel": "symbol_only"
+        },
+        {
+          "releaseId": 370034799,
+          "line": 4,
+          "column": 3,
+          "changeType": "behavior",
+          "exportName": "createSyncAccessHandleTempStream",
+          "importPath": null,
+          "evidenceLevel": "symbol_only"
+        }
+      ],
+      "pending": [],
+      "excluded": [],
+      "complete": true
+    },
+    "targets": [
+      {
+        "releaseId": 370034799,
+        "line": 3,
+        "column": 3,
+        "changeType": "behavior",
+        "exportName": "createBlobTempStream",
+        "importPath": null,
+        "evidenceLevel": "symbol_only"
+      }
+    ],
+    "candidate": {
+      "reviewed": [
+        "r1"
+      ],
+      "changes": [
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r1",
+          "exportName": null,
+          "importPath": null,
+          "releaseId": 370034799,
+          "evidenceSnippet": "* Fixed reading and writing data when the global stream classes are polyfilled, e.g. with [web-streams-polyfill](https://github.com/MattiasBuelens/web-streams-polyfill) on Firefox 79. Reading a zip file from a stream, `Entry#arrayBuffer()`, `createBlobTempStream()` and the filesystem API could fail or hang because zip.js consumed streams internally with the native `Response` constructor or `ReadableStream#pipeTo()`, which do not accept polyfilled streams. With the polyfill loaded, the whole test suite now passes in an environment without `TransformStream`. Thanks to @danny0838 for running the test suite on older browsers (#669)"
+        },
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r1",
+          "exportName": null,
+          "importPath": null,
+          "releaseId": 370034799,
+          "evidenceSnippet": "* Fixed the generation of temporary file names in `createOPFSTempStream()` and `createSyncAccessHandleTempStream()` when `crypto.randomUUID` is unavailable, e.g. in Chrome 67 to 91 or Safari 14.1 to 15.3"
+        }
+      ],
+      "locations": []
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 370034799,
+      "evidenceSnippet": "* Fixed reading and writing data when the global stream classes are polyfilled, e.g. with [web-streams-polyfill](https://github.com/MattiasBuelens/web-streams-polyfill) on Firefox 79. Reading a zip file from a stream, `Entry#arrayBuffer()`, `createBlobTempStream()` and the filesystem API could fail or hang because zip.js consumed streams internally with the native `Response` constructor or `ReadableStream#pipeTo()`, which do not accept polyfilled streams. With the polyfill loaded, the whole test suite now passes in an environment without `TransformStream`. Thanks to @danny0838 for running the test suite on older browsers (#669)"
+    },
+    "before": {
+      "decision": {
+        "kind": "accepted",
+        "evidenceLevel": "insufficient",
+        "reason": "missing_export_name"
+      },
+      "prediction": {
+        "releaseId": 370034799,
+        "quote": "Fixed reading and writing data when the global stream classes are polyfilled, e.g. with [web-streams-polyfill](https://github.com/MattiasBuelens/web-streams-polyfill) on Firefox 79. Reading a zip file from a stream, `Entry#arrayBuffer()`, `createBlobTempStream()` and the filesystem API could fail or hang because zip.js consumed streams internally with the native `Response` constructor or `ReadableStream#pipeTo()`, which do not accept polyfilled streams. With the polyfill loaded, the whole test suite now passes in an environment without `TransformStream`. Thanks to @danny0838 for running the test suite on older browsers (#669)",
+        "source": {
+          "line": 3,
+          "column": 3
+        },
+        "changeType": "behavior",
+        "evidenceLevel": "insufficient",
+        "exportName": null,
+        "importPath": null
+      },
+      "mark": {
+        "index": 0,
+        "result": "fp",
+        "reason": "wrong_fields",
+        "target": null
+      }
+    },
+    "after": {
+      "decision": {
+        "kind": "rejected",
+        "reason": "missing_behavior_subject",
+        "subjects": [
+          "createBlobTempStream"
+        ]
+      },
+      "prediction": null,
+      "mark": null
+    },
+    "resolved": true,
+    "decisions": {
+      "c11": [
+        {
+          "kind": "accepted",
+          "evidenceLevel": "insufficient",
+          "reason": "missing_export_name"
+        },
+        {
+          "kind": "accepted",
+          "evidenceLevel": "insufficient",
+          "reason": "missing_export_name"
+        }
+      ],
+      "c12": [
+        {
+          "kind": "rejected",
+          "reason": "missing_behavior_subject",
+          "subjects": [
+            "createBlobTempStream"
+          ]
+        },
+        {
+          "kind": "rejected",
+          "reason": "missing_behavior_subject",
+          "subjects": [
+            "createOPFSTempStream",
+            "createSyncAccessHandleTempStream"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "G058",
+    "kind": "false_positive",
+    "line": 4,
+    "packageName": "@zip.js/zip.js",
+    "installedVersion": "2.8.47",
+    "targetVersion": "2.8.48",
+    "snapshotRef": "645c7ba22c5fba4b0dc6067c877ba38a8d3e637d5b7e5b6d1df193379fc43183",
+    "release": {
+      "releaseId": 370034799,
+      "tagName": "v2.8.48",
+      "releaseUrl": "https://github.com/gildas-lormeau/zip.js/releases/tag/v2.8.48",
+      "rawBody": "### Bug fixes\r\n\r\n* Fixed reading and writing data when the global stream classes are polyfilled, e.g. with [web-streams-polyfill](https://github.com/MattiasBuelens/web-streams-polyfill) on Firefox 79. Reading a zip file from a stream, `Entry#arrayBuffer()`, `createBlobTempStream()` and the filesystem API could fail or hang because zip.js consumed streams internally with the native `Response` constructor or `ReadableStream#pipeTo()`, which do not accept polyfilled streams. With the polyfill loaded, the whole test suite now passes in an environment without `TransformStream`. Thanks to @danny0838 for running the test suite on older browsers (#669)\r\n* Fixed the generation of temporary file names in `createOPFSTempStream()` and `createSyncAccessHandleTempStream()` when `crypto.randomUUID` is unavailable, e.g. in Chrome 67 to 91 or Safari 14.1 to 15.3\r\n\r\n### Other changes\r\n\r\n* Browser tests requiring a feature the browser does not support, e.g. `CompressionStream` or OPFS, are now reported as skipped instead of failing, which makes the test results meaningful on older browsers\r\n* New `npm run serve-tests` script to run the tests manually in a browser, and a new [README](https://github.com/gildas-lormeau/zip.js/blob/master/tests/README.md) documenting how to run and write tests\r\n\r\n**Full Changelog**: https://github.com/gildas-lormeau/zip.js/compare/v2.8.47...v2.8.48",
+      "publishedAt": "2026-08-13T15:52:23Z",
+      "collectedAt": "2026-12-16T12:25:02.782Z",
+      "repository": "gildas-lormeau/zip.js"
+    },
+    "first": "G058 3:behavior:createBlobTempStream 4:behavior:createOPFSTempStream 4:behavior:createSyncAccessHandleTempStream | 修复流替代实现导致的失败或挂起，以及缺少随机 UUID 时的临时文件命名",
+    "second": "G058 3:behavior:createBlobTempStream 4:behavior:createOPFSTempStream 4:behavior:createSyncAccessHandleTempStream | 修复流被替换时的读写失败或挂起，以及两个函数无 randomUUID 时的临时文件命名",
+    "review": {
+      "targets": [
+        {
+          "releaseId": 370034799,
+          "line": 3,
+          "column": 3,
+          "changeType": "behavior",
+          "exportName": "createBlobTempStream",
+          "importPath": null,
+          "evidenceLevel": "symbol_only"
+        },
+        {
+          "releaseId": 370034799,
+          "line": 4,
+          "column": 3,
+          "changeType": "behavior",
+          "exportName": "createOPFSTempStream",
+          "importPath": null,
+          "evidenceLevel": "symbol_only"
+        },
+        {
+          "releaseId": 370034799,
+          "line": 4,
+          "column": 3,
+          "changeType": "behavior",
+          "exportName": "createSyncAccessHandleTempStream",
+          "importPath": null,
+          "evidenceLevel": "symbol_only"
+        }
+      ],
+      "pending": [],
+      "excluded": [],
+      "complete": true
+    },
+    "targets": [
+      {
+        "releaseId": 370034799,
+        "line": 4,
+        "column": 3,
+        "changeType": "behavior",
+        "exportName": "createOPFSTempStream",
+        "importPath": null,
+        "evidenceLevel": "symbol_only"
+      },
+      {
+        "releaseId": 370034799,
+        "line": 4,
+        "column": 3,
+        "changeType": "behavior",
+        "exportName": "createSyncAccessHandleTempStream",
+        "importPath": null,
+        "evidenceLevel": "symbol_only"
+      }
+    ],
+    "candidate": {
+      "reviewed": [
+        "r1"
+      ],
+      "changes": [
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r1",
+          "exportName": null,
+          "importPath": null,
+          "releaseId": 370034799,
+          "evidenceSnippet": "* Fixed reading and writing data when the global stream classes are polyfilled, e.g. with [web-streams-polyfill](https://github.com/MattiasBuelens/web-streams-polyfill) on Firefox 79. Reading a zip file from a stream, `Entry#arrayBuffer()`, `createBlobTempStream()` and the filesystem API could fail or hang because zip.js consumed streams internally with the native `Response` constructor or `ReadableStream#pipeTo()`, which do not accept polyfilled streams. With the polyfill loaded, the whole test suite now passes in an environment without `TransformStream`. Thanks to @danny0838 for running the test suite on older browsers (#669)"
+        },
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r1",
+          "exportName": null,
+          "importPath": null,
+          "releaseId": 370034799,
+          "evidenceSnippet": "* Fixed the generation of temporary file names in `createOPFSTempStream()` and `createSyncAccessHandleTempStream()` when `crypto.randomUUID` is unavailable, e.g. in Chrome 67 to 91 or Safari 14.1 to 15.3"
+        }
+      ],
+      "locations": []
+    },
+    "proposalIndex": 1,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 370034799,
+      "evidenceSnippet": "* Fixed the generation of temporary file names in `createOPFSTempStream()` and `createSyncAccessHandleTempStream()` when `crypto.randomUUID` is unavailable, e.g. in Chrome 67 to 91 or Safari 14.1 to 15.3"
+    },
+    "before": {
+      "decision": {
+        "kind": "accepted",
+        "evidenceLevel": "insufficient",
+        "reason": "missing_export_name"
+      },
+      "prediction": {
+        "releaseId": 370034799,
+        "quote": "Fixed the generation of temporary file names in `createOPFSTempStream()` and `createSyncAccessHandleTempStream()` when `crypto.randomUUID` is unavailable, e.g. in Chrome 67 to 91 or Safari 14.1 to 15.3",
+        "source": {
+          "line": 4,
+          "column": 3
+        },
+        "changeType": "behavior",
+        "evidenceLevel": "insufficient",
+        "exportName": null,
+        "importPath": null
+      },
+      "mark": {
+        "index": 1,
+        "result": "fp",
+        "reason": "wrong_fields",
+        "target": null
+      }
+    },
+    "after": {
+      "decision": {
+        "kind": "rejected",
+        "reason": "missing_behavior_subject",
+        "subjects": [
+          "createOPFSTempStream",
+          "createSyncAccessHandleTempStream"
+        ]
+      },
+      "prediction": null,
+      "mark": null
+    },
+    "resolved": true,
+    "decisions": {
+      "c11": [
+        {
+          "kind": "accepted",
+          "evidenceLevel": "insufficient",
+          "reason": "missing_export_name"
+        },
+        {
+          "kind": "accepted",
+          "evidenceLevel": "insufficient",
+          "reason": "missing_export_name"
+        }
+      ],
+      "c12": [
+        {
+          "kind": "rejected",
+          "reason": "missing_behavior_subject",
+          "subjects": [
+            "createBlobTempStream"
+          ]
+        },
+        {
+          "kind": "rejected",
+          "reason": "missing_behavior_subject",
+          "subjects": [
+            "createOPFSTempStream",
+            "createSyncAccessHandleTempStream"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "G113",
+    "kind": "false_rejection",
+    "line": 6,
+    "packageName": "new-find-package-json",
+    "installedVersion": "1.2.0",
+    "targetVersion": "2.0.0",
+    "snapshotRef": "aad2efa5c08c1c1f97c066d1d84e07e3dcce23c4017b67f680524e612a0fb568",
+    "release": {
+      "releaseId": 67741886,
+      "tagName": "v2.0.0",
+      "releaseUrl": "https://github.com/hasezoey/new-find-package-json/releases/tag/v2.0.0",
+      "rawBody": "## [2.0.0](https://github.com/hasezoey/new-find-package-json/compare/v1.2.0...v2.0.0) (2022-05-24)\n\n\n### ⚠ BREAKING CHANGES\n\n* Typescript \"target\" is now \"es2018\", which is a breaking change, but should not affect anything\nas long as the required nodejs version is used (12.22 or higher)\n\n### Features\n\n* remove \"tslib\" ([e91c6dd](https://github.com/hasezoey/new-find-package-json/commit/e91c6dd7ead410933b2f8cf4a065b61126c7b8da))\n\n",
+      "publishedAt": "2022-05-24T21:28:09Z",
+      "collectedAt": "2026-12-16T12:25:32.966Z",
+      "repository": "hasezoey/new-find-package-json"
+    },
+    "first": "G113 6:breaking | 明示编译目标改为 es2018 破坏兼容",
+    "second": "G113 6:breaking | 明示编译目标改为 es2018 属不兼容变化，未声称 Node.js 门槛改变",
+    "review": {
+      "targets": [
+        {
+          "releaseId": 67741886,
+          "line": 6,
+          "column": 3,
+          "changeType": "breaking",
+          "exportName": null,
+          "importPath": null,
+          "evidenceLevel": "insufficient"
+        }
+      ],
+      "pending": [],
+      "excluded": [],
+      "complete": true
+    },
+    "targets": [
+      {
+        "releaseId": 67741886,
+        "line": 6,
+        "column": 3,
+        "changeType": "breaking",
+        "exportName": null,
+        "importPath": null,
+        "evidenceLevel": "insufficient"
+      }
+    ],
+    "candidate": {
+      "reviewed": [
+        "r1"
+      ],
+      "changes": [
+        {
+          "changeType": "breaking",
+          "evidenceRef": "r1",
+          "exportName": null,
+          "importPath": null,
+          "releaseId": 67741886,
+          "evidenceSnippet": "* Typescript \"target\" is now \"es2018\", which is a breaking change, but should not affect anything"
+        },
+        {
+          "changeType": "breaking",
+          "evidenceRef": "r1",
+          "exportName": null,
+          "importPath": null,
+          "releaseId": 67741886,
+          "evidenceSnippet": "as long as the required nodejs version is used (12.22 or higher)"
+        }
+      ],
+      "locations": []
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "breaking",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 67741886,
+      "evidenceSnippet": "* Typescript \"target\" is now \"es2018\", which is a breaking change, but should not affect anything"
+    },
+    "before": {
+      "decision": {
+        "kind": "rejected",
+        "reason": "citation_out_of_scope"
+      },
+      "prediction": null,
+      "mark": null
+    },
+    "after": {
+      "decision": {
+        "kind": "accepted",
+        "evidenceLevel": "insufficient",
+        "reason": "missing_export_name",
+        "basis": "qualified_breaking_change",
+        "qualification": {
+          "line": 7,
+          "column": 1,
+          "text": "as long as the required nodejs version is used (12.22 or higher)"
+        }
+      },
+      "prediction": {
+        "releaseId": 67741886,
+        "quote": "Typescript \"target\" is now \"es2018\", which is a breaking change, but should not affect anything",
+        "source": {
+          "line": 6,
+          "column": 3
+        },
+        "changeType": "breaking",
+        "evidenceLevel": "insufficient",
+        "exportName": null,
+        "importPath": null
+      },
+      "mark": {
+        "index": 0,
+        "result": "tp",
+        "reason": "exact",
+        "target": 0
+      }
+    },
+    "resolved": true,
+    "decisions": {
+      "c11": [
+        {
+          "kind": "rejected",
+          "reason": "citation_out_of_scope"
+        },
+        {
+          "kind": "rejected",
+          "reason": "no_breaking_requirement"
+        }
+      ],
+      "c12": [
+        {
+          "kind": "accepted",
+          "evidenceLevel": "insufficient",
+          "reason": "missing_export_name",
+          "basis": "qualified_breaking_change",
+          "qualification": {
+            "line": 7,
+            "column": 1,
+            "text": "as long as the required nodejs version is used (12.22 or higher)"
+          }
+        },
+        {
+          "kind": "rejected",
+          "reason": "qualification_only"
+        }
+      ]
+    }
+  },
+  {
+    "id": "G168",
+    "kind": "false_positive",
+    "line": 6,
+    "packageName": "stdnum",
+    "installedVersion": "1.17.4",
+    "targetVersion": "1.17.5",
+    "snapshotRef": "90a9520e45b00ab2afce678f554045335f2cfae224b05b918ad9f11c536a148e",
+    "release": {
+      "releaseId": 459234984,
+      "tagName": "v1.17.5",
+      "releaseUrl": "https://github.com/koblas/stdnum-js/releases/tag/v1.17.5",
+      "rawBody": "## [1.17.5](https://github.com/koblas/stdnum-js/compare/v1.17.4...v1.17.5) (2026-11-26)\n\n\n### Bug Fixes\n\n* **co/nit:** group format() digits from the right and keep a single check digit ([#274](https://github.com/koblas/stdnum-js/issues/274)) ([5fa7678](https://github.com/koblas/stdnum-js/commit/5fa7678bb604e4057848484a21efff66ce03fe7d))",
+      "publishedAt": "2026-11-26T10:07:20Z",
+      "collectedAt": "2026-12-16T12:26:05.081Z",
+      "repository": "koblas/stdnum-js"
+    },
+    "first": "G168 6:behavior:format | 格式化改为从右分组并保留一位校验码",
+    "second": "G168 6:behavior:format | 格式化函数从右侧分组并保留单个校验位",
+    "review": {
+      "targets": [
+        {
+          "releaseId": 459234984,
+          "line": 6,
+          "column": 3,
+          "changeType": "behavior",
+          "exportName": "format",
+          "importPath": null,
+          "evidenceLevel": "symbol_only"
+        }
+      ],
+      "pending": [],
+      "excluded": [],
+      "complete": true
+    },
+    "targets": [
+      {
+        "releaseId": 459234984,
+        "line": 6,
+        "column": 3,
+        "changeType": "behavior",
+        "exportName": "format",
+        "importPath": null,
+        "evidenceLevel": "symbol_only"
+      }
+    ],
+    "candidate": {
+      "reviewed": [
+        "r1"
+      ],
+      "changes": [
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r1",
+          "exportName": null,
+          "importPath": null,
+          "releaseId": 459234984,
+          "evidenceSnippet": "* **co/nit:** group format() digits from the right and keep a single check digit ([#274](https://github.com/koblas/stdnum-js/issues/274)) ([5fa7678](https://github.com/koblas/stdnum-js/commit/5fa7678bb604e4057848484a21efff66ce03fe7d))"
+        }
+      ],
+      "locations": []
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 459234984,
+      "evidenceSnippet": "* **co/nit:** group format() digits from the right and keep a single check digit ([#274](https://github.com/koblas/stdnum-js/issues/274)) ([5fa7678](https://github.com/koblas/stdnum-js/commit/5fa7678bb604e4057848484a21efff66ce03fe7d))"
+    },
+    "before": {
+      "decision": {
+        "kind": "accepted",
+        "evidenceLevel": "insufficient",
+        "reason": "missing_export_name"
+      },
+      "prediction": {
+        "releaseId": 459234984,
+        "quote": "**co/nit:** group format() digits from the right and keep a single check digit ([#274](https://github.com/koblas/stdnum-js/issues/274)) ([5fa7678](https://github.com/koblas/stdnum-js/commit/5fa7678bb604e4057848484a21efff66ce03fe7d))",
+        "source": {
+          "line": 6,
+          "column": 3
+        },
+        "changeType": "behavior",
+        "evidenceLevel": "insufficient",
+        "exportName": null,
+        "importPath": null
+      },
+      "mark": {
+        "index": 0,
+        "result": "fp",
+        "reason": "wrong_fields",
+        "target": null
+      }
+    },
+    "after": {
+      "decision": {
+        "kind": "rejected",
+        "reason": "missing_behavior_subject",
+        "subjects": [
+          "format"
+        ]
+      },
+      "prediction": null,
+      "mark": null
+    },
+    "resolved": true,
+    "decisions": {
+      "c11": [
+        {
+          "kind": "accepted",
+          "evidenceLevel": "insufficient",
+          "reason": "missing_export_name"
+        }
+      ],
+      "c12": [
+        {
+          "kind": "rejected",
+          "reason": "missing_behavior_subject",
+          "subjects": [
+            "format"
+          ]
+        }
+      ]
+    }
+  }
+]

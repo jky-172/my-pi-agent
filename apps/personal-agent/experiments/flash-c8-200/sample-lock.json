@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-16T12:26:36.279Z",
+  "host": {
+    "digest": "2963329795141c88f7e6fff3822f4f126803dd38033b7d746457b16dce87a467",
+    "at": "2026-12-16T12:23:04.473Z"
+  },
+  "hashes": {
+    "frame.json": "39e1afe445dfaaf5ba84e4f1c19226d2d4602eb1a04ee1a97c6cd86b541dfe64",
+    "screening.json": "63570e25e80f12bd6d29b2d558b491579ec25ff84e434a6c37c8b3e0e1dc604b",
+    "inputs.json": "d51642a7fd88aa643f45df38378854633492f78e1a15eddf2b32fbc269565ffd",
+    "../../scripts/generalization/frame.ts": "e459af69c1777749cdb784b6dd64b64b5d0bebf6743cd163453463ee785e83b6",
+    "../../scripts/generalization/collect.ts": "acde634b6acc3252605890c8c61e5551f7a1c8009f03957fc5053540f0cfcda2",
+    "../../scripts/generalization/select.ts": "e95e405aca0e4c95507725c0bf86fffeba9092451002876e2bcecee38cab53ec",
+    "../../scripts/generalization/blind.ts": "9fdce71bfae2222ccaaa0e284407e528415d117aa829c7bfe9bbddd7631186a5"
+  },
+  "openingMicroCny": 10100236,
+  "capMicroCny": 20000000
+}

@@ -1,0 +1,33 @@
+{
+  "settlement": {
+    "task": "w3-checkout",
+    "receipts": [
+      "eca72e1b1c3ed690dd7c203d3eb7d6cd31b08ea5d0ce966af265090e681525f5",
+      "5b8563fe6e24bcc9418f45e1fc626b2bb0409908f521bcb27f64745a17482e8c",
+      "f9e61f8df529b2dfb0d495f2c86f4dee319760bf2cf8d6a47cdb19c2e518e33f",
+      "59689ca89724eb56ff0ca422ee9498b69fbcd6c9688ebb5bb222b4523b04b93f"
+    ]
+  },
+  "result": [
+    {
+      "label": "A1",
+      "issue": null,
+      "elapsedMs": 32411
+    },
+    {
+      "label": "B1",
+      "issue": null,
+      "elapsedMs": 5311
+    },
+    {
+      "label": "A2",
+      "issue": null,
+      "elapsedMs": 34610
+    },
+    {
+      "label": "B2",
+      "issue": null,
+      "elapsedMs": 5272
+    }
+  ]
+}

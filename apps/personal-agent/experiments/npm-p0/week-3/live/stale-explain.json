@@ -1,0 +1,20 @@
+{
+  "phase": "explain",
+  "request": "5a284654c9f07294fd8665f8bd294391aa7ffa7eeeae1f04787d91300b40e91f",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"insufficient\",\"decision\":\"unknown\",\"explanation\":\"A1/A2 与 B1/B2 四次检查均通过，但变更列表为空且无任何候选绑定，缺少与升级直接相关的源码绑定证据。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 578,
+      "output": 803,
+      "total": 1381,
+      "cachedInput": 0,
+      "reasoning": 736
+    },
+    "microCny": 2711,
+    "bodyHash": "2c6a1d541dccf58f10fefee36823b7da67206d7e4edcd5d5d71da2c615d880dd",
+    "bytes": 3411,
+    "ms": 16317
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "slot": "control",
+  "request": "063203c74c3865e88eae9e3711641ec110cd4d96a99ff4a08118b671d577e516",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"入口 semver 的变更列表为空，且无候选绑定、已核实发布说明或日志证据，不足以判定升级风险。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 439,
+      "output": 973,
+      "total": 1412,
+      "cachedInput": 0,
+      "reasoning": 909
+    },
+    "microCny": 3076,
+    "bodyHash": "92e35b317b8515b984d6b54cf23aaedebc594b5ac65c3e3135b8f90ba287c506",
+    "bytes": 2987,
+    "ms": 15813
+  }
+}

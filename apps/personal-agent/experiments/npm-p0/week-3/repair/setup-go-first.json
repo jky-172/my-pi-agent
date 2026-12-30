@@ -1,0 +1,20 @@
+{
+  "slot": "first",
+  "request": "fb4c8b86a862a14e089f6b06033a120aebde25c726826472f3e922569b7f9030",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"无检查日志且变更列表为空，已核实发布说明仅涉及 inc 而候选绑定均未引用该导出，故无法归因风险。\",\"file\":\"\",\"find_call_usage\":[2,4,15],\"ids\":[2,4,15],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 927,
+      "output": 1104,
+      "total": 2031,
+      "cachedInput": 0,
+      "reasoning": 1025
+    },
+    "microCny": 3833,
+    "bodyHash": "99b1d3405423e1c27923f0e3eb3c33e9180ea3367a8b621056000790a7de4b01",
+    "bytes": 4729,
+    "ms": 17074
+  }
+}

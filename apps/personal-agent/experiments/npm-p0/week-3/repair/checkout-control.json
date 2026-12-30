@@ -1,0 +1,20 @@
+{
+  "slot": "control",
+  "request": "a5467ddc1affd3b62a690b2fa46b1328149faae413ed962ca2444c8e33c14720",
+  "receipt": {
+    "status": "stop",
+    "text": "{\n  \"cause\": \"insufficient\",\n  \"check\": \"none\",\n  \"decision\": \"unknown\",\n  \"explanation\": \"入口 eslint-plugin-jest 的变更列表为空且无已核实的发布说明或对应绑定，仅有 .eslintrc.json 第 2 行的配置引用，证据不足以判定 25.7.0→28.2.0 升级的影响。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [1],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 474,
+      "output": 808,
+      "total": 1282,
+      "cachedInput": 0,
+      "reasoning": 689
+    },
+    "microCny": 2642,
+    "bodyHash": "6437f7798162063ce148bcc35367f0bed1f8c5b0fa74ecb04e433fdf51a4b6ad",
+    "bytes": 3103,
+    "ms": 14281
+  }
+}

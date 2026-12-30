@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"typecheck\",\"decision\":\"passed\",\"explanation\":\"typecheck 在原锁 7.5.4 与目标锁 7.7.2 下各两次均通过，且所选 ids 覆盖 satisfies、coerce、lt 等生产调用，但发布说明仅涉及 inc 行为且无运行时证据，结论仅表示该检查通过。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[2,4,15],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 1093,
+    "output": 1128,
+    "total": 2221,
+    "cachedInput": 0,
+    "reasoning": 1020
+  },
+  "microCny": 40328,
+  "bodyHash": "1bb91a9c64ff55012bfc0fb6d27303c995975a15c55992153a0cdd4a99783ab6",
+  "strippedHash": "d6a355519e54a741d119f86ebb56be6a183b2edd6f191a702e1ecc06fe0b757c",
+  "bytes": 5411,
+  "ms": 12815
+}

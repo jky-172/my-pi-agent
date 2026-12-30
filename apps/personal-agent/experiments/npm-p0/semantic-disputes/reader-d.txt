@@ -1,0 +1,15 @@
+G169 1:behavior | 缺少平台工具时改为提示用户，避免崩溃。Opener 未明确为公开导出。
+G164 3:behavior | 修正错误的必填标注，选项应可省略。未明确 Options 是导出类型。
+G160 - | 调整模块解析配置，未说明使用方须切换解析模式或具体导入错误。
+G154 - | 新增高亮功能，按现有 React 18 兼容下限构建声明，另有测试。未说明兼容要求改变。
+G137 1:behavior | 回退策略由长轮询改为监听 Mutation Events，改变触发检测的方式。
+G122 3:breaking | 新增对 vite 的对等依赖要求。上下文类型改进未说明具体变化。
+G116 3:removal 5:behavior | 移除已弃用的 prop 类型，修复 Web 端 setNativeProps 调用报错。实例方法不作导出。
+G106 3:breaking | 浏览器入口切换为 ES 模块，改变模块加载要求。未推及其他入口。
+G098 2:behavior 3:behavior 4:breaking | 修正特殊编码 URL 的解析，邮件解析排除端口，接口和插件须精确匹配版本。
+G073 1:behavior 2:breaking | 不再使用可能过时的缓存样式值，停止支持 IE。后者收紧运行环境。
+G055 3:behavior:LegacyESLint | 明确点名错误的 LegacyESLint 类型，按具体类型修复计，未说明入口。
+G053 - | 仅写配置模式新增字段，未说明先前校验错误或已有配置的行为变化。
+G046 4:behavior | 修复自定义动作的可变参数调用。第 8 行明确为内部调整。
+G014 3:behavior | 明确改善名称计算结果的准确性，未说明受影响的名称或具体算法。
+G012 5:behavior:waitFor 6:behavior | onTimeout 打印出错时清理 waitFor 定时器，TextInput 的 change 事件增加 selection 字段。

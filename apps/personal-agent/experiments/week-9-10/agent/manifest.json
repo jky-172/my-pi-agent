@@ -1,0 +1,43 @@
+{
+  "commit": "880f49ebc2f41edb82511ab0406df48f84d3be61",
+  "durable": "b20f3f2b9571f2aeadb931a5757940ab31f26b45",
+  "lock": "4129c729056b96f186594e3dd78a8e72356e7f224ac5d47ced044b5446f54aad",
+  "sourceSha256": {
+    "scripts/evaluation/agent.ts": "c3c79a98e7d97fd17974ad030d99ce9ee31ec6f25650cc0c5df40eb39eceef83",
+    "scripts/evaluation/agent-governance.ts": "a391ffb1dec863af21ba0705c75715fe28fc67b9f684788de67ceb7b578e249f",
+    "scripts/evaluation/agent-report.ts": "a2e5cf2932b4281c8cba12bcacd62fbc9107f9ca95a8e948a26d45a6a9078010",
+    "scripts/evaluation/agent-runs.ts": "f25780127e437bdb30af5455a015551ac9ce4fb5d2753f81d32cdcb38556758f",
+    "scripts/evaluation/agent-score.ts": "42430f17e3dd311fd3faeabb1f7ad488bfb51b2955ef1d31785950cc8cfe2359",
+    "src/agent/model.ts": "c0d398401237efb7f398387cbe44281a7c0b304c785b01164bbd7aa234eced0b",
+    "src/agent/context.ts": "2327a21112f1388d4f39d9243e59361fb02af3e37a72b0932c4186fa6985f4e8",
+    "src/agent/analysis-agent.ts": "6475eeca69cd634e72214792348625c37d9ce288f959a56a65585af6d77b3ab5",
+    "src/agent/faux.ts": "1597cfc9c641b72429f32b1d50562ca1f85d8f8e12d104a893033ba9b99bfee4",
+    "src/tools/agent-tools.ts": "c3e298e5dc971c3f24dba0e5b5a00ca1cd7a02c3b8a91518fec766208d5a7907"
+  },
+  "os": "win32 10.0.26300 x64",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12500H",
+  "memory": 16892026880,
+  "node": "v24.23.0",
+  "sqlite": "3.54.1",
+  "versions": {
+    "inputVersion": 2,
+    "skillVersion": "static-imports-2",
+    "extractorVersion": "rules-2"
+  },
+  "promptHash": "01d2b00248caa19111bb0719ad454b6ffd843dd5e18d36a72b40bf2439e6d7e5",
+  "releaseOrder": "one frozen release per task",
+  "repetitions": 1,
+  "startedAt": "2026-12-15T13:07:09.203Z",
+  "provider": "faux",
+  "permitM2": true,
+  "generation": null,
+  "finishedAt": "2026-12-15T13:07:28.910Z",
+  "files": {
+    "expected-runs.json": "dd8c91ea47daee2cd5502cd74fd3061177a8dcc229ec0c4c4bcf8a0f937dda5c",
+    "observations.jsonl": "bf4f68422d726b1b459cfe6304515ed69f23c3b1ed48ad0b39acdeb4372a3b43",
+    "attempts.jsonl": "b06ce5a0663f548f7b45d259b154b6471445ec69476044b7f078026701e65b64",
+    "pairs.json": "2294e2b69fd5db07b4da39061ea101404b22d7a8899e933d9c4415300c53531e",
+    "report.md": "6e6350c8142910c7600f11cf35fdac07c03bb5fdc0e330bff9bb49c843720ee7",
+    "governance.json": "e27bb8e1624f741f4c42376bae511f665971041eca0db9cf61c10ce763eb4028"
+  }
+}

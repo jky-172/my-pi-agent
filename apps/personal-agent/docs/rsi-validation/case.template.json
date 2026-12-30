@@ -1,0 +1,41 @@
+{
+  "provenance": {
+    "id": null,
+    "lineage": null,
+    "source": null,
+    "repository": null,
+    "releasePair": null
+  },
+  "evidence": {
+    "prUrl": null,
+    "downstreamRepositoryId": null,
+    "upstreamRepositoryId": null,
+    "originAndTemplate": null,
+    "parentCommit": null,
+    "upgradeCommit": null,
+    "packageName": null,
+    "from": null,
+    "to": null,
+    "oldLockSha256": null,
+    "targetLockSha256": null,
+    "sourceTreeSha256": null,
+    "oldPackageIntegrity": null,
+    "targetPackageIntegrity": null,
+    "releaseSnapshots": [],
+    "inputSha256": null,
+    "licenseAndAuthorization": null,
+    "exclusionReview": null
+  },
+  "privateReview": {
+    "reviewerId": null,
+    "specification": null,
+    "scanScope": null,
+    "callsComplete": null,
+    "calls": [],
+    "nonCallEvidence": [],
+    "risk": null,
+    "riskEvidence": null,
+    "uncertainties": [],
+    "reviewRecord": null
+  }
+}

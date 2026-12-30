@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"可见候选表共4个生产导入绑定（index.js 第2行 import 绑定与第5、29、59行三个调用绑定，均经 module.exports 直接绑定，无成员链）；所选原编号1为 require 入口 is-plain-obj 的静态 import 绑定（原导出 module.exports，成员链为空），原编号2、3为同一入口的静态调用位置（原导出 module.exports，成员链为空）；变更记录仅列出 require 入口且 changes 为空，verifiedProposal 为 null 且无发布说明证据，故无法确认具体入口变更或受影响绑定，check 为 none 仅表示缺乏执行日志，不能判定升级后行为。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,3],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 623,
+    "output": 1212,
+    "total": 1835,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3892,
+  "bodyHash": "b290af520cb0947027e514995a6567f7bc82838bad3d919c3cc8eef438fce5b1",
+  "strippedHash": "7508d6eb2ade11afc60aa4d3b25d3bd8a6f7751e369edd51e93e8680a049b8fc",
+  "bytes": 3715,
+  "ms": 22059
+}

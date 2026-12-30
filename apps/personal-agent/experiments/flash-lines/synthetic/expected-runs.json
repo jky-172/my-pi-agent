@@ -1,0 +1,197 @@
+{
+  "model": "zai-org/GLM-5.3-Flash",
+  "promptHash": "4df0cc0b49363a2827c7f97c160d973296973f9525fb28f03f4f532a1f38424c",
+  "verifier": "clauses-6",
+  "temperature": 0,
+  "retries": 0,
+  "frozen": {
+    "inputs.json": "d55d6737748c80d9743f1cb5e724080c0490372db180cc4364f7626a9e0a5479",
+    "labels.json": "cb84f5e7cfcfc3ee096b405303a78cfdee89fb023aebb6e57467242d7cf86353"
+  },
+  "rows": [
+    {
+      "id": "S1-M0",
+      "caseId": "S1",
+      "arm": "M0",
+      "config": {
+        "provider": "siliconflow",
+        "start": "discover",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "glmPolicy": "optimized",
+        "flashSchema": "lines",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 90000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "projectHash": "878f9b20eadf6bf66d22f17c376678162e7bca0e72287de76ceb4122b9e31307",
+      "releaseHashes": [
+        "86caa21319393a378d4c81caff31fd0094842f2ccd363b16583c314802f852fe"
+      ]
+    },
+    {
+      "id": "S1-M1",
+      "caseId": "S1",
+      "arm": "M1",
+      "config": {
+        "provider": "siliconflow",
+        "start": "prepared",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "glmPolicy": "optimized",
+        "flashSchema": "lines",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 90000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "projectHash": "878f9b20eadf6bf66d22f17c376678162e7bca0e72287de76ceb4122b9e31307",
+      "releaseHashes": [
+        "86caa21319393a378d4c81caff31fd0094842f2ccd363b16583c314802f852fe"
+      ]
+    },
+    {
+      "id": "S2-M1",
+      "caseId": "S2",
+      "arm": "M1",
+      "config": {
+        "provider": "siliconflow",
+        "start": "prepared",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "glmPolicy": "optimized",
+        "flashSchema": "lines",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 90000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "projectHash": "a97e1166346d9270315b0ae28f393f755675a1c81f7739e86da74703535d95c4",
+      "releaseHashes": [
+        "06cf068c3f2ca268c1d7c91a757971594807e42bfcdc696c86e39f083ac1e16d"
+      ]
+    },
+    {
+      "id": "S2-M0",
+      "caseId": "S2",
+      "arm": "M0",
+      "config": {
+        "provider": "siliconflow",
+        "start": "discover",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "glmPolicy": "optimized",
+        "flashSchema": "lines",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 90000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "projectHash": "a97e1166346d9270315b0ae28f393f755675a1c81f7739e86da74703535d95c4",
+      "releaseHashes": [
+        "06cf068c3f2ca268c1d7c91a757971594807e42bfcdc696c86e39f083ac1e16d"
+      ]
+    },
+    {
+      "id": "S3-M0",
+      "caseId": "S3",
+      "arm": "M0",
+      "config": {
+        "provider": "siliconflow",
+        "start": "discover",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "glmPolicy": "optimized",
+        "flashSchema": "lines",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 90000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "projectHash": "40e5f802a85bb8f6c9efe71bc840761f7e89d0bb6e919df9e536e04cd011a990",
+      "releaseHashes": [
+        "62cd01b133d61b76fdbb31b5a36fd079745b2db60bc3a0d936c9c3758dee0e4a"
+      ]
+    },
+    {
+      "id": "S3-M1",
+      "caseId": "S3",
+      "arm": "M1",
+      "config": {
+        "provider": "siliconflow",
+        "start": "prepared",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "glmPolicy": "optimized",
+        "flashSchema": "lines",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 90000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "projectHash": "40e5f802a85bb8f6c9efe71bc840761f7e89d0bb6e919df9e536e04cd011a990",
+      "releaseHashes": [
+        "62cd01b133d61b76fdbb31b5a36fd079745b2db60bc3a0d936c9c3758dee0e4a"
+      ]
+    },
+    {
+      "id": "S4-M1",
+      "caseId": "S4",
+      "arm": "M1",
+      "config": {
+        "provider": "siliconflow",
+        "start": "prepared",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "glmPolicy": "optimized",
+        "flashSchema": "lines",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 90000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "projectHash": "e2ed04f4d0b14de1fc4776f60622d7fcb06e56df084192b95ddc4df6ba6f0500",
+      "releaseHashes": [
+        "3a317949c4c9836ba77c428af94fb6d714600de818e0755513991bf4ad7cc10b"
+      ]
+    },
+    {
+      "id": "S4-M0",
+      "caseId": "S4",
+      "arm": "M0",
+      "config": {
+        "provider": "siliconflow",
+        "start": "discover",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "glmPolicy": "optimized",
+        "flashSchema": "lines",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 90000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "projectHash": "e2ed04f4d0b14de1fc4776f60622d7fcb06e56df084192b95ddc4df6ba6f0500",
+      "releaseHashes": [
+        "3a317949c4c9836ba77c428af94fb6d714600de818e0755513991bf4ad7cc10b"
+      ]
+    }
+  ]
+}

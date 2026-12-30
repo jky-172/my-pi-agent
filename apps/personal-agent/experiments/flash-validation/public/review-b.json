@@ -1,0 +1,117 @@
+[
+  {
+    "id": "P01",
+    "targets": [
+      {
+        "releaseId": 108406737,
+        "line": 6,
+        "column": 3,
+        "changeType": "breaking",
+        "exportName": null,
+        "importPath": null,
+        "evidenceLevel": "insufficient"
+      }
+    ],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P02",
+    "targets": [
+      {
+        "releaseId": 50636521,
+        "line": 1,
+        "column": 1,
+        "changeType": "behavior",
+        "exportName": null,
+        "importPath": null,
+        "evidenceLevel": "insufficient"
+      }
+    ],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P03",
+    "targets": [
+      {
+        "releaseId": 6403270,
+        "line": 1,
+        "column": 3,
+        "changeType": "deprecation",
+        "exportName": "radialArea",
+        "importPath": null,
+        "evidenceLevel": "symbol_only"
+      },
+      {
+        "releaseId": 6403270,
+        "line": 2,
+        "column": 3,
+        "changeType": "deprecation",
+        "exportName": "radialLine",
+        "importPath": null,
+        "evidenceLevel": "symbol_only"
+      }
+    ],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P04",
+    "targets": [
+      {
+        "releaseId": 199372623,
+        "line": 3,
+        "column": 3,
+        "changeType": "behavior",
+        "exportName": null,
+        "importPath": null,
+        "evidenceLevel": "insufficient"
+      }
+    ],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P05",
+    "targets": [
+      {
+        "releaseId": 47708791,
+        "line": 1,
+        "column": 1,
+        "changeType": "behavior",
+        "exportName": "__spreadArray",
+        "importPath": null,
+        "evidenceLevel": "symbol_only"
+      }
+    ],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P06",
+    "targets": [],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P07",
+    "targets": [],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P08",
+    "targets": [],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  }
+]

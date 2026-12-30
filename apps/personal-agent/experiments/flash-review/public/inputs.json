@@ -1,0 +1,130 @@
+[
+  {
+    "id": "P01",
+    "packageName": "chokidar",
+    "installedVersion": "2.1.5",
+    "targetVersion": "3.0.0",
+    "repository": "paulmillr/chokidar",
+    "release": {
+      "releaseId": 17120053,
+      "tagName": "3.0.0",
+      "releaseUrl": "https://github.com/paulmillr/chokidar/releases/tag/3.0.0",
+      "rawBody": "Massive CPU & RAM consumption improvements. 17x package & deps size reduction. Node 8+-only",
+      "publishedAt": "2019-05-02T20:11:55Z",
+      "collectedAt": "2026-12-16T06:57:42.600Z",
+      "repository": "paulmillr/chokidar"
+    }
+  },
+  {
+    "id": "P02",
+    "packageName": "consola",
+    "installedVersion": "2.11.2",
+    "targetVersion": "2.11.3",
+    "repository": "unjs/consola",
+    "release": {
+      "releaseId": 22533151,
+      "tagName": "v2.11.3",
+      "releaseUrl": "https://github.com/unjs/consola/releases/tag/v2.11.3",
+      "rawBody": "### Bug Fixes\r\n\r\n* **typescript:** remove cjs export (fixes [#88](https://github.com/nuxt/consola/issues/88)) ([0d9ab1b](https://github.com/nuxt/consola/commit/0d9ab1bba8645853c721069c57527764ed708869))\r\n",
+      "publishedAt": "2019-12-31T15:16:44Z",
+      "collectedAt": "2026-12-16T06:58:19.188Z",
+      "repository": "unjs/consola"
+    }
+  },
+  {
+    "id": "P03",
+    "packageName": "zustand",
+    "installedVersion": "3.5.0",
+    "targetVersion": "3.5.1",
+    "repository": "pmndrs/zustand",
+    "release": {
+      "releaseId": 42645314,
+      "tagName": "v3.5.1",
+      "releaseUrl": "https://github.com/pmndrs/zustand/releases/tag/v3.5.1",
+      "rawBody": "This includes some fixes in `zustand/context`.\r\n\r\n- Add useStoreApi context hook #380\r\n- Removed \"initialState\" parameter from createContext() #382",
+      "publishedAt": "2021-05-08T13:24:04Z",
+      "collectedAt": "2026-12-16T06:58:13.509Z",
+      "repository": "pmndrs/zustand"
+    }
+  },
+  {
+    "id": "P04",
+    "packageName": "preact",
+    "installedVersion": "10.26.7",
+    "targetVersion": "10.26.8",
+    "repository": "preactjs/preact",
+    "release": {
+      "releaseId": 221746785,
+      "tagName": "10.26.8",
+      "releaseUrl": "https://github.com/preactjs/preact/releases/tag/10.26.8",
+      "rawBody": "## Fixes\r\n\r\n- Fix defaultProps applying on null values (#4775, thanks @JoviDeCroock)",
+      "publishedAt": "2025-05-29T07:15:55Z",
+      "collectedAt": "2026-12-16T06:58:18.521Z",
+      "repository": "preactjs/preact"
+    }
+  },
+  {
+    "id": "P05",
+    "packageName": "reselect",
+    "installedVersion": "2.0.2",
+    "targetVersion": "2.0.3",
+    "repository": "reduxjs/reselect",
+    "release": {
+      "releaseId": 2532173,
+      "tagName": "v2.0.3",
+      "releaseUrl": "https://github.com/reduxjs/reselect/releases/tag/v2.0.3",
+      "rawBody": "### Bug Fixes\n\nFix bug (#78) in `defaultMemoize` which could cause the memoized value to be mistakenly returned for variadic functions.\n",
+      "publishedAt": "2016-02-01T20:25:51Z",
+      "collectedAt": "2026-12-16T06:57:45.252Z",
+      "repository": "reduxjs/reselect"
+    }
+  },
+  {
+    "id": "P06",
+    "packageName": "type-fest",
+    "installedVersion": "5.3.1",
+    "targetVersion": "5.4.0",
+    "repository": "sindresorhus/type-fest",
+    "release": {
+      "releaseId": 276074578,
+      "tagName": "v5.4.0",
+      "releaseUrl": "https://github.com/sindresorhus/type-fest/releases/tag/v5.4.0",
+      "rawBody": "### New types\r\n\r\n- [`ObjectMerge`](https://github.com/sindresorhus/type-fest/blob/main/source/object-merge.d.ts) (#1324)  ac06066\r\n- [`UnwrapPartial`](https://github.com/sindresorhus/type-fest/blob/main/source/unwrap-partial.d.ts) (#1296)  99b0b07\r\n- [`ArrayReverse`](https://github.com/sindresorhus/type-fest/blob/main/source/array-reverse.d.ts) (#1266)  dfbefad\r\n\r\n---\r\n\r\nhttps://github.com/sindresorhus/type-fest/compare/v5.3.1...v5.4.0",
+      "publishedAt": "2026-01-12T16:16:40Z",
+      "collectedAt": "2026-12-16T06:58:17.474Z",
+      "repository": "sindresorhus/type-fest"
+    }
+  },
+  {
+    "id": "P07",
+    "packageName": "fast-json-stringify",
+    "installedVersion": "7.3.9",
+    "targetVersion": "7.3.10",
+    "repository": "fastify/fast-json-stringify",
+    "release": {
+      "releaseId": 454502353,
+      "tagName": "v7.3.10",
+      "releaseUrl": "https://github.com/fastify/fast-json-stringify/releases/tag/v7.3.10",
+      "rawBody": "## What's Changed\n* perf: project  with objectMechanism 'native' by @Tony133 in https://github.com/fastify/fast-json-stringify/pull/937\n\n\n**Full Changelog**: https://github.com/fastify/fast-json-stringify/compare/v7.3.9...v7.3.10",
+      "publishedAt": "2026-11-22T14:24:11Z",
+      "collectedAt": "2026-12-16T06:58:15.905Z",
+      "repository": "fastify/fast-json-stringify"
+    }
+  },
+  {
+    "id": "P08",
+    "packageName": "query-string",
+    "installedVersion": "9.1.2",
+    "targetVersion": "9.2.0",
+    "repository": "sindresorhus/query-string",
+    "release": {
+      "releaseId": 219798493,
+      "tagName": "v9.2.0",
+      "releaseUrl": "https://github.com/sindresorhus/query-string/releases/tag/v9.2.0",
+      "rawBody": "- Add support for `boolean` type in the `types` option (#407)  10d263a\r\n\r\n---\r\n\r\nhttps://github.com/sindresorhus/query-string/compare/v9.1.2...v9.2.0",
+      "publishedAt": "2025-05-20T14:07:17Z",
+      "collectedAt": "2026-12-16T06:57:43.712Z",
+      "repository": "sindresorhus/query-string"
+    }
+  }
+]

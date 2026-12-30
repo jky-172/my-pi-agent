@@ -1,0 +1,415 @@
+{
+  "restarts": [
+    {
+      "point": "not_accepted",
+      "mode": "sqlite+simulated_executor",
+      "before": {
+        "requests": [
+          "5ad6fbce913265c6e6f477fe4ba156aa4873875768c92e266a1829e02c1b0aa4",
+          "1d009bcb76e75cd71b4b876d08484ab51e9eb01c86be94086bcec25b0865c7dd"
+        ],
+        "completed": 1,
+        "settlement": null
+      },
+      "startsBefore": 1,
+      "after": {
+        "requests": [
+          "5ad6fbce913265c6e6f477fe4ba156aa4873875768c92e266a1829e02c1b0aa4",
+          "1d009bcb76e75cd71b4b876d08484ab51e9eb01c86be94086bcec25b0865c7dd",
+          "35e0e2c688859477ba56a9d56f4371854e0e592d694a76c5d145d425da2f3b44",
+          "914fd2bda7307b37b4fbc4239918b36a7d4487d1e83c7ff9232cdecc4563d0cd"
+        ],
+        "completed": 4,
+        "settlement": "ab-js-wacz"
+      },
+      "probes": [
+        "completed",
+        "completed"
+      ],
+      "starts": 4,
+      "settlements": 1,
+      "reports": 1,
+      "events": [
+        "requested:A1",
+        "query:A1",
+        "submit:A1",
+        "start:A1",
+        "received:A1",
+        "requested:B1",
+        "query:B1",
+        "submit:B1",
+        "start:B1",
+        "received:B1",
+        "requested:A2",
+        "query:A2",
+        "submit:A2",
+        "start:A2",
+        "received:A2",
+        "requested:B2",
+        "query:B2",
+        "submit:B2",
+        "start:B2",
+        "received:B2",
+        "settled:ab-js-wacz"
+      ],
+      "ms": 317.09179999999924
+    },
+    {
+      "point": "running",
+      "mode": "sqlite+simulated_executor",
+      "before": {
+        "requests": [
+          "5ad6fbce913265c6e6f477fe4ba156aa4873875768c92e266a1829e02c1b0aa4",
+          "1d009bcb76e75cd71b4b876d08484ab51e9eb01c86be94086bcec25b0865c7dd"
+        ],
+        "completed": 1,
+        "settlement": null
+      },
+      "startsBefore": 2,
+      "after": {
+        "requests": [
+          "5ad6fbce913265c6e6f477fe4ba156aa4873875768c92e266a1829e02c1b0aa4",
+          "1d009bcb76e75cd71b4b876d08484ab51e9eb01c86be94086bcec25b0865c7dd",
+          "35e0e2c688859477ba56a9d56f4371854e0e592d694a76c5d145d425da2f3b44",
+          "914fd2bda7307b37b4fbc4239918b36a7d4487d1e83c7ff9232cdecc4563d0cd"
+        ],
+        "completed": 4,
+        "settlement": "ab-js-wacz"
+      },
+      "probes": [
+        "completed",
+        "completed"
+      ],
+      "starts": 4,
+      "settlements": 1,
+      "reports": 1,
+      "events": [
+        "requested:A1",
+        "query:A1",
+        "submit:A1",
+        "start:A1",
+        "received:A1",
+        "requested:B1",
+        "query:B1",
+        "submit:B1",
+        "start:B1",
+        "query:B1",
+        "query:B1",
+        "received:B1",
+        "requested:A2",
+        "query:A2",
+        "submit:A2",
+        "start:A2",
+        "received:A2",
+        "requested:B2",
+        "query:B2",
+        "submit:B2",
+        "start:B2",
+        "received:B2",
+        "settled:ab-js-wacz"
+      ],
+      "ms": 772.3204000000005
+    },
+    {
+      "point": "done",
+      "mode": "sqlite+simulated_executor",
+      "before": {
+        "requests": [
+          "5ad6fbce913265c6e6f477fe4ba156aa4873875768c92e266a1829e02c1b0aa4",
+          "1d009bcb76e75cd71b4b876d08484ab51e9eb01c86be94086bcec25b0865c7dd"
+        ],
+        "completed": 1,
+        "settlement": null
+      },
+      "startsBefore": 2,
+      "after": {
+        "requests": [
+          "5ad6fbce913265c6e6f477fe4ba156aa4873875768c92e266a1829e02c1b0aa4",
+          "1d009bcb76e75cd71b4b876d08484ab51e9eb01c86be94086bcec25b0865c7dd",
+          "35e0e2c688859477ba56a9d56f4371854e0e592d694a76c5d145d425da2f3b44",
+          "914fd2bda7307b37b4fbc4239918b36a7d4487d1e83c7ff9232cdecc4563d0cd"
+        ],
+        "completed": 4,
+        "settlement": "ab-js-wacz"
+      },
+      "probes": [
+        "completed",
+        "completed"
+      ],
+      "starts": 4,
+      "settlements": 1,
+      "reports": 1,
+      "events": [
+        "requested:A1",
+        "query:A1",
+        "submit:A1",
+        "start:A1",
+        "received:A1",
+        "requested:B1",
+        "query:B1",
+        "submit:B1",
+        "start:B1",
+        "query:B1",
+        "received:B1",
+        "requested:A2",
+        "query:A2",
+        "submit:A2",
+        "start:A2",
+        "received:A2",
+        "requested:B2",
+        "query:B2",
+        "submit:B2",
+        "start:B2",
+        "received:B2",
+        "settled:ab-js-wacz"
+      ],
+      "ms": 272.01290000000154
+    },
+    {
+      "point": "unknown",
+      "mode": "sqlite+simulated_executor",
+      "before": {
+        "requests": [
+          "5ad6fbce913265c6e6f477fe4ba156aa4873875768c92e266a1829e02c1b0aa4",
+          "1d009bcb76e75cd71b4b876d08484ab51e9eb01c86be94086bcec25b0865c7dd"
+        ],
+        "completed": 1,
+        "settlement": null
+      },
+      "startsBefore": 2,
+      "after": {
+        "requests": [
+          "5ad6fbce913265c6e6f477fe4ba156aa4873875768c92e266a1829e02c1b0aa4",
+          "1d009bcb76e75cd71b4b876d08484ab51e9eb01c86be94086bcec25b0865c7dd"
+        ],
+        "completed": 1,
+        "settlement": null
+      },
+      "probes": [
+        "unknown",
+        "unknown"
+      ],
+      "starts": 2,
+      "settlements": 0,
+      "reports": 0,
+      "events": [
+        "requested:A1",
+        "query:A1",
+        "submit:A1",
+        "start:A1",
+        "received:A1",
+        "requested:B1",
+        "query:B1",
+        "submit:B1",
+        "start:B1",
+        "query:B1",
+        "query:B1"
+      ],
+      "ms": 59.46680000000015
+    },
+    {
+      "point": "revoked",
+      "mode": "sqlite+simulated_executor",
+      "before": {
+        "requests": [
+          "5ad6fbce913265c6e6f477fe4ba156aa4873875768c92e266a1829e02c1b0aa4",
+          "1d009bcb76e75cd71b4b876d08484ab51e9eb01c86be94086bcec25b0865c7dd"
+        ],
+        "completed": 1,
+        "settlement": null
+      },
+      "startsBefore": 2,
+      "after": {
+        "requests": [
+          "5ad6fbce913265c6e6f477fe4ba156aa4873875768c92e266a1829e02c1b0aa4",
+          "1d009bcb76e75cd71b4b876d08484ab51e9eb01c86be94086bcec25b0865c7dd"
+        ],
+        "completed": 1,
+        "settlement": null
+      },
+      "probes": [
+        "denied",
+        "denied"
+      ],
+      "starts": 2,
+      "settlements": 0,
+      "reports": 0,
+      "events": [
+        "requested:A1",
+        "query:A1",
+        "submit:A1",
+        "start:A1",
+        "received:A1",
+        "requested:B1",
+        "query:B1",
+        "submit:B1",
+        "start:B1"
+      ],
+      "ms": 6.095800000000963
+    },
+    {
+      "point": "before_settlement",
+      "mode": "sqlite+simulated_executor",
+      "before": {
+        "requests": [
+          "5ad6fbce913265c6e6f477fe4ba156aa4873875768c92e266a1829e02c1b0aa4",
+          "1d009bcb76e75cd71b4b876d08484ab51e9eb01c86be94086bcec25b0865c7dd",
+          "35e0e2c688859477ba56a9d56f4371854e0e592d694a76c5d145d425da2f3b44",
+          "914fd2bda7307b37b4fbc4239918b36a7d4487d1e83c7ff9232cdecc4563d0cd"
+        ],
+        "completed": 4,
+        "settlement": null
+      },
+      "startsBefore": 4,
+      "after": {
+        "requests": [
+          "5ad6fbce913265c6e6f477fe4ba156aa4873875768c92e266a1829e02c1b0aa4",
+          "1d009bcb76e75cd71b4b876d08484ab51e9eb01c86be94086bcec25b0865c7dd",
+          "35e0e2c688859477ba56a9d56f4371854e0e592d694a76c5d145d425da2f3b44",
+          "914fd2bda7307b37b4fbc4239918b36a7d4487d1e83c7ff9232cdecc4563d0cd"
+        ],
+        "completed": 4,
+        "settlement": "ab-js-wacz"
+      },
+      "probes": [
+        "completed",
+        "completed"
+      ],
+      "starts": 4,
+      "settlements": 1,
+      "reports": 1,
+      "events": [
+        "requested:A1",
+        "query:A1",
+        "submit:A1",
+        "start:A1",
+        "received:A1",
+        "requested:B1",
+        "query:B1",
+        "submit:B1",
+        "start:B1",
+        "received:B1",
+        "requested:A2",
+        "query:A2",
+        "submit:A2",
+        "start:A2",
+        "received:A2",
+        "requested:B2",
+        "query:B2",
+        "submit:B2",
+        "start:B2",
+        "received:B2",
+        "settled:ab-js-wacz"
+      ],
+      "ms": 136.48300000000017
+    },
+    {
+      "point": "before_report",
+      "mode": "sqlite+simulated_executor",
+      "before": {
+        "requests": [
+          "5ad6fbce913265c6e6f477fe4ba156aa4873875768c92e266a1829e02c1b0aa4",
+          "1d009bcb76e75cd71b4b876d08484ab51e9eb01c86be94086bcec25b0865c7dd",
+          "35e0e2c688859477ba56a9d56f4371854e0e592d694a76c5d145d425da2f3b44",
+          "914fd2bda7307b37b4fbc4239918b36a7d4487d1e83c7ff9232cdecc4563d0cd"
+        ],
+        "completed": 4,
+        "settlement": "ab-js-wacz"
+      },
+      "startsBefore": 4,
+      "after": {
+        "requests": [
+          "5ad6fbce913265c6e6f477fe4ba156aa4873875768c92e266a1829e02c1b0aa4",
+          "1d009bcb76e75cd71b4b876d08484ab51e9eb01c86be94086bcec25b0865c7dd",
+          "35e0e2c688859477ba56a9d56f4371854e0e592d694a76c5d145d425da2f3b44",
+          "914fd2bda7307b37b4fbc4239918b36a7d4487d1e83c7ff9232cdecc4563d0cd"
+        ],
+        "completed": 4,
+        "settlement": "ab-js-wacz"
+      },
+      "probes": [
+        "completed",
+        "completed"
+      ],
+      "starts": 4,
+      "settlements": 1,
+      "reports": 1,
+      "events": [
+        "requested:A1",
+        "query:A1",
+        "submit:A1",
+        "start:A1",
+        "received:A1",
+        "requested:B1",
+        "query:B1",
+        "submit:B1",
+        "start:B1",
+        "received:B1",
+        "requested:A2",
+        "query:A2",
+        "submit:A2",
+        "start:A2",
+        "received:A2",
+        "requested:B2",
+        "query:B2",
+        "submit:B2",
+        "start:B2",
+        "received:B2",
+        "settled:ab-js-wacz"
+      ],
+      "ms": 86.63890000000174
+    }
+  ],
+  "rate": {
+    "mode": "mock_http",
+    "runId": "limit",
+    "http": 429,
+    "stop": "rate_limited",
+    "requests": 0,
+    "independentVerified": [
+      "ab-js-wacz",
+      "ab-setup-go",
+      "ab-checkout"
+    ]
+  },
+  "timeout": {
+    "mode": "mock_transport",
+    "runId": "stalled",
+    "requests": 1,
+    "aborted": 1,
+    "stop": "model_error",
+    "checkpoints": [
+      "reserved",
+      "error",
+      "error"
+    ],
+    "settlement": "unknown",
+    "staticSites": 6
+  },
+  "corruption": {
+    "mode": "tampered_copy",
+    "runId": "ab-js-wacz",
+    "changes": [
+      {
+        "file": "manifest.json",
+        "reason": "prediction_changed",
+        "rehash": "9ede695a8d571067da0f86eafbb939d233d15f3f4d375f0b8b07a48870be048d"
+      },
+      {
+        "file": "ab-js-wacz.json",
+        "reason": "report_mismatch",
+        "rehash": "4cde4569af319cb413d60b3e5c4eac037454b36cbde4ffa3e4b79ee379002d2f"
+      },
+      {
+        "file": "inputs/js-wacz.json",
+        "reason": "input_digest",
+        "rehash": "ec691281627ea05dc2cf408972b9a1547be8972076cd1a0f6ad3d32b75b457e4"
+      }
+    ],
+    "denied": [
+      "replay",
+      "read",
+      "cross_project"
+    ]
+  }
+}

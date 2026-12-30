@@ -1,0 +1,50 @@
+{
+  "task": "close-js-wacz",
+  "first": {
+    "elapsedMs": 43490,
+    "exit": 73
+  },
+  "before": {
+    "requests": [
+      "ac1e0207a5c723555713df0e2b0660231a14a21e7af9949358b9e588eb592365",
+      "1c9d762713182493ee1a67c4c9f9b0889f023d091c35053fe3be7ddf437f89e1"
+    ],
+    "completed": 1,
+    "settlement": null
+  },
+  "resumes": [
+    {
+      "elapsedMs": 45604,
+      "exit": 0,
+      "state": {
+        "requests": [
+          "ac1e0207a5c723555713df0e2b0660231a14a21e7af9949358b9e588eb592365",
+          "1c9d762713182493ee1a67c4c9f9b0889f023d091c35053fe3be7ddf437f89e1",
+          "65e62e6c9791f6430836c3b225a8bdcdb6e97af2f9ba29c9e60a60b11c39f4f3",
+          "1811046b4159bf9656138d9de6cc30b7887583a8e6c410459917e44870f906c9"
+        ],
+        "completed": 4,
+        "settlement": "close-js-wacz"
+      },
+      "mtimeMs": 1797746026424.3901,
+      "report": "61aca012a6029dfb26ee0928155e099eb9ec3f9ef86cd1190ec2c5c86581390e"
+    },
+    {
+      "elapsedMs": 8004,
+      "exit": 0,
+      "state": {
+        "requests": [
+          "ac1e0207a5c723555713df0e2b0660231a14a21e7af9949358b9e588eb592365",
+          "1c9d762713182493ee1a67c4c9f9b0889f023d091c35053fe3be7ddf437f89e1",
+          "65e62e6c9791f6430836c3b225a8bdcdb6e97af2f9ba29c9e60a60b11c39f4f3",
+          "1811046b4159bf9656138d9de6cc30b7887583a8e6c410459917e44870f906c9"
+        ],
+        "completed": 4,
+        "settlement": "close-js-wacz"
+      },
+      "mtimeMs": 1797746026424.3901,
+      "report": "61aca012a6029dfb26ee0928155e099eb9ec3f9ef86cd1190ec2c5c86581390e"
+    }
+  ],
+  "trace": "2d3e478c35b8b8228889db19c7d89085e91b0272d8f85dd8c1c5e3d2d9761a8f"
+}

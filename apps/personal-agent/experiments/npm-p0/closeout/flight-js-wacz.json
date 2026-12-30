@@ -1,0 +1,228 @@
+{
+  "settlement": {
+    "task": "flight-js-wacz",
+    "receipts": [
+      "11c70775c7ff618377c2f20af4339f96039f63e356278d3462d3d5fd361708b3",
+      "1ae7ee31a03bdddf3734c53c053dca3b421c52a7543038acd69026da9457a16e",
+      "f012ba6b4a5fc46e8110ddab02fdd906a8ba684b718f926d198bf810498a6f81",
+      "c87e43dab29aad66acb8804ecb2b4a9152d8f9e059ca462c8042cb99929600a2"
+    ]
+  },
+  "result": {
+    "task": "flight-js-wacz",
+    "static": "located",
+    "sites": [
+      "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8",
+      "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L222C28",
+      "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L222C33",
+      "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.test.js#L9C8",
+      "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.test.js#L241C27",
+      "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.test.js#L241C32"
+    ],
+    "configRef": null,
+    "runs": [
+      {
+        "label": "A1",
+        "runId": "412d451932fa3f3e42a5ebd61b281abe5123380b3a94689a83fd1c12dc8087ed",
+        "log": "flight-js-wacz-A1.json",
+        "elapsedMs": 15818,
+        "exit": [
+          [
+            "isolation",
+            0
+          ],
+          [
+            "npm",
+            0
+          ],
+          [
+            "install",
+            0
+          ],
+          [
+            "tree",
+            0
+          ],
+          [
+            "load",
+            0
+          ],
+          [
+            "call",
+            0
+          ],
+          [
+            "test",
+            0
+          ],
+          [
+            "probe",
+            0
+          ]
+        ],
+        "executed": 1,
+        "skipped": 19,
+        "version": "8.1.0",
+        "entry": "file:///case/node_modules/glob/glob.js",
+        "installed": 323,
+        "absent": [],
+        "state": "pass"
+      },
+      {
+        "label": "B1",
+        "runId": "cab2d3b98e069549436ac34319963c947cd65c1178bce6b487543c84283b74db",
+        "log": "flight-js-wacz-B1.json",
+        "elapsedMs": 11446,
+        "exit": [
+          [
+            "isolation",
+            0
+          ],
+          [
+            "npm",
+            0
+          ],
+          [
+            "install",
+            0
+          ],
+          [
+            "tree",
+            0
+          ],
+          [
+            "load",
+            1
+          ],
+          [
+            "call",
+            1
+          ],
+          [
+            "test",
+            1
+          ],
+          [
+            "probe",
+            1
+          ]
+        ],
+        "executed": 0,
+        "skipped": 0,
+        "version": "10.3.3",
+        "entry": "file:///case/node_modules/glob/dist/mjs/index.js",
+        "installed": 342,
+        "absent": [],
+        "state": "failed",
+        "binding": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8",
+        "signature": "load index.js:9 SyntaxError: The requested module 'glob' does not provide an export named 'default'",
+        "probe": true,
+        "diagnostic": "file:///case/index.js:9\nimport glob from 'glob'\n       ^^^^\nSyntaxError: The requested module 'glob' does not provide an export named 'default'"
+      },
+      {
+        "label": "A2",
+        "runId": "8dce44ec18bfbfbd1d84b07d72a0e4563a4f357b9ada842a7a16534c86fd0714",
+        "log": "flight-js-wacz-A2.json",
+        "elapsedMs": 21079,
+        "exit": [
+          [
+            "isolation",
+            0
+          ],
+          [
+            "npm",
+            0
+          ],
+          [
+            "install",
+            0
+          ],
+          [
+            "tree",
+            0
+          ],
+          [
+            "load",
+            0
+          ],
+          [
+            "call",
+            0
+          ],
+          [
+            "test",
+            0
+          ],
+          [
+            "probe",
+            0
+          ]
+        ],
+        "executed": 1,
+        "skipped": 19,
+        "version": "8.1.0",
+        "entry": "file:///case/node_modules/glob/glob.js",
+        "installed": 323,
+        "absent": [],
+        "state": "pass"
+      },
+      {
+        "label": "B2",
+        "runId": "22d09b63496614a9828a44c988c72c2296275a77ce6a4e1faba085dd5b3886be",
+        "log": "flight-js-wacz-B2.json",
+        "elapsedMs": 18471,
+        "exit": [
+          [
+            "isolation",
+            0
+          ],
+          [
+            "npm",
+            0
+          ],
+          [
+            "install",
+            0
+          ],
+          [
+            "tree",
+            0
+          ],
+          [
+            "load",
+            1
+          ],
+          [
+            "call",
+            1
+          ],
+          [
+            "test",
+            1
+          ],
+          [
+            "probe",
+            1
+          ]
+        ],
+        "executed": 0,
+        "skipped": 0,
+        "version": "10.3.3",
+        "entry": "file:///case/node_modules/glob/dist/mjs/index.js",
+        "installed": 342,
+        "absent": [],
+        "state": "failed",
+        "binding": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8",
+        "signature": "load index.js:9 SyntaxError: The requested module 'glob' does not provide an export named 'default'",
+        "probe": true,
+        "diagnostic": "file:///case/index.js:9\nimport glob from 'glob'\n       ^^^^\nSyntaxError: The requested module 'glob' does not provide an export named 'default'"
+      }
+    ],
+    "execution": {
+      "kind": "regression",
+      "signature": "load index.js:9 SyntaxError: The requested module 'glob' does not provide an export named 'default'",
+      "binding": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8",
+      "attribution": "package_entry"
+    }
+  }
+}

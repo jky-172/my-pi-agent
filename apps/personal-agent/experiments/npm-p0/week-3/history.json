@@ -1,0 +1,431 @@
+[
+  {
+    "caseId": "js-wacz",
+    "file": "days-6-8/api-study-live-js-wacz.json",
+    "sha256": "b7ec76842e61d3effb08f2856f635b389c57457e233d1b630f280b33a379a4d1",
+    "runId": "api-study-live-js-wacz",
+    "compatibleWithC": false,
+    "reason": "no_shared_proposal_separate_task_budget",
+    "pool": 6,
+    "original": [
+      {
+        "file": "index.js",
+        "line": 9,
+        "column": 8,
+        "kind": "import",
+        "symbol": "default"
+      },
+      {
+        "file": "index.js",
+        "line": 222,
+        "column": 28,
+        "kind": "call",
+        "symbol": "sync"
+      },
+      {
+        "file": "index.js",
+        "line": 222,
+        "column": 33,
+        "kind": "member",
+        "symbol": "sync"
+      }
+    ],
+    "top": [
+      {
+        "file": "index.js",
+        "line": 9,
+        "column": 8,
+        "kind": "import",
+        "symbol": "default"
+      },
+      {
+        "file": "index.js",
+        "line": 222,
+        "column": 28,
+        "kind": "call",
+        "symbol": "sync"
+      },
+      {
+        "file": "index.test.js",
+        "line": 9,
+        "column": 8,
+        "kind": "import",
+        "symbol": "default"
+      }
+    ],
+    "first": [
+      {
+        "file": "index.js",
+        "line": 9,
+        "column": 8,
+        "kind": "import",
+        "symbol": "default"
+      },
+      {
+        "file": "index.js",
+        "line": 222,
+        "column": 28,
+        "kind": "call",
+        "symbol": "sync"
+      },
+      {
+        "file": "index.js",
+        "line": 222,
+        "column": 33,
+        "kind": "member",
+        "symbol": "sync"
+      }
+    ],
+    "final": [
+      {
+        "file": "index.js",
+        "line": 9,
+        "column": 8,
+        "kind": "import",
+        "symbol": "default"
+      },
+      {
+        "file": "index.js",
+        "line": 222,
+        "column": 28,
+        "kind": "call",
+        "symbol": "sync"
+      },
+      {
+        "file": "index.js",
+        "line": 222,
+        "column": 33,
+        "kind": "member",
+        "symbol": "sync"
+      }
+    ],
+    "stop": null,
+    "firstDelta": {
+      "added": [],
+      "lost": [
+        {
+          "file": "index.test.js",
+          "line": 9,
+          "column": 8,
+          "kind": "import",
+          "symbol": "default"
+        }
+      ]
+    },
+    "lookupDelta": {
+      "added": [],
+      "lost": []
+    },
+    "lookups": 1,
+    "addedToPool": [],
+    "attempts": [
+      {
+        "request": 1,
+        "ms": 10218.2681,
+        "input": 455,
+        "output": 498,
+        "microCny": 1759
+      },
+      {
+        "request": 2,
+        "ms": 17633.2566,
+        "input": 837,
+        "output": 1050,
+        "microCny": 3610
+      },
+      {
+        "request": 3,
+        "ms": 17919.036600000003,
+        "input": 964,
+        "output": 1080,
+        "microCny": 3796
+      }
+    ],
+    "elapsedMs": 45807.4354,
+    "total": {
+      "requests": 3,
+      "input": 2256,
+      "output": 2628,
+      "requestMs": 45770.5613,
+      "estimatedMicroCny": 9165
+    },
+    "afterFirst": {
+      "requests": 2,
+      "input": 1801,
+      "output": 2130,
+      "requestMs": 35552.2932,
+      "estimatedMicroCny": 7406
+    },
+    "incrementalReplayMicroCny": 0
+  },
+  {
+    "caseId": "setup-go",
+    "file": "days-6-8/api-study-live-setup-go.json",
+    "sha256": "dff0f22f81c6377b847715ea4281c4e21958608c017819634b751da36ef0a71c",
+    "runId": "api-study-live-setup-go",
+    "compatibleWithC": false,
+    "reason": "no_shared_proposal_separate_task_budget",
+    "pool": 16,
+    "original": [
+      {
+        "file": "src/installer.ts",
+        "line": 4,
+        "column": 13,
+        "kind": "import",
+        "symbol": "*"
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 352,
+        "column": 9,
+        "kind": "call",
+        "symbol": "satisfies"
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 352,
+        "column": 16,
+        "kind": "member",
+        "symbol": "satisfies"
+      }
+    ],
+    "top": [
+      {
+        "file": "src/installer.ts",
+        "line": 4,
+        "column": 13,
+        "kind": "import",
+        "symbol": "*"
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 352,
+        "column": 9,
+        "kind": "call",
+        "symbol": "satisfies"
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 399,
+        "column": 22,
+        "kind": "call",
+        "symbol": "coerce"
+      }
+    ],
+    "first": [
+      {
+        "file": "src/installer.ts",
+        "line": 4,
+        "column": 13,
+        "kind": "import",
+        "symbol": "*"
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 352,
+        "column": 9,
+        "kind": "call",
+        "symbol": "satisfies"
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 399,
+        "column": 22,
+        "kind": "call",
+        "symbol": "coerce"
+      }
+    ],
+    "final": null,
+    "stop": "invalid_tool",
+    "firstDelta": {
+      "added": [],
+      "lost": []
+    },
+    "lookupDelta": null,
+    "lookups": 6,
+    "addedToPool": [],
+    "attempts": [
+      {
+        "request": 1,
+        "ms": 14557.022100000002,
+        "input": 937,
+        "output": 879,
+        "microCny": 3211
+      },
+      {
+        "request": 2,
+        "ms": 20407.560400000002,
+        "input": 1319,
+        "output": 1219,
+        "microCny": 4469
+      }
+    ],
+    "elapsedMs": 34975.908800000005,
+    "total": {
+      "requests": 2,
+      "input": 2256,
+      "output": 2098,
+      "requestMs": 34964.582500000004,
+      "estimatedMicroCny": 7680
+    },
+    "afterFirst": {
+      "requests": 1,
+      "input": 1319,
+      "output": 1219,
+      "requestMs": 20407.560400000002,
+      "estimatedMicroCny": 4469
+    },
+    "incrementalReplayMicroCny": 0
+  },
+  {
+    "caseId": "setup-go",
+    "file": "tool-recovery/api-setup-go-review-2.json",
+    "sha256": "66a9b05f7956c8145dc65b9480429aab9e9702dc66e08d4966dc4c7678a9dc14",
+    "runId": "api-setup-go-review-2",
+    "compatibleWithC": false,
+    "reason": "no_shared_proposal_separate_task_budget",
+    "pool": 16,
+    "original": [
+      {
+        "file": "src/installer.ts",
+        "line": 4,
+        "column": 13,
+        "kind": "import",
+        "symbol": "*"
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 352,
+        "column": 9,
+        "kind": "call",
+        "symbol": "satisfies"
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 352,
+        "column": 16,
+        "kind": "member",
+        "symbol": "satisfies"
+      }
+    ],
+    "top": [
+      {
+        "file": "src/installer.ts",
+        "line": 4,
+        "column": 13,
+        "kind": "import",
+        "symbol": "*"
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 352,
+        "column": 9,
+        "kind": "call",
+        "symbol": "satisfies"
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 399,
+        "column": 22,
+        "kind": "call",
+        "symbol": "coerce"
+      }
+    ],
+    "first": [
+      {
+        "file": "src/installer.ts",
+        "line": 4,
+        "column": 13,
+        "kind": "import",
+        "symbol": "*"
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 352,
+        "column": 9,
+        "kind": "call",
+        "symbol": "satisfies"
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 399,
+        "column": 22,
+        "kind": "call",
+        "symbol": "coerce"
+      }
+    ],
+    "final": [
+      {
+        "file": "src/installer.ts",
+        "line": 4,
+        "column": 13,
+        "kind": "import",
+        "symbol": "*"
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 352,
+        "column": 9,
+        "kind": "call",
+        "symbol": "satisfies"
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 399,
+        "column": 22,
+        "kind": "call",
+        "symbol": "coerce"
+      }
+    ],
+    "stop": null,
+    "firstDelta": {
+      "added": [],
+      "lost": []
+    },
+    "lookupDelta": {
+      "added": [],
+      "lost": []
+    },
+    "lookups": 4,
+    "addedToPool": [],
+    "attempts": [
+      {
+        "request": 1,
+        "ms": 14595.2805,
+        "input": 937,
+        "output": 957,
+        "microCny": 3430
+      },
+      {
+        "request": 2,
+        "ms": 17908.478799999997,
+        "input": 1328,
+        "output": 1104,
+        "microCny": 4154
+      },
+      {
+        "request": 3,
+        "ms": 19976.716099999998,
+        "input": 1559,
+        "output": 1080,
+        "microCny": 4272
+      }
+    ],
+    "elapsedMs": 52508.3363,
+    "total": {
+      "requests": 3,
+      "input": 3824,
+      "output": 3141,
+      "requestMs": 52480.475399999996,
+      "estimatedMicroCny": 11856
+    },
+    "afterFirst": {
+      "requests": 2,
+      "input": 2887,
+      "output": 2184,
+      "requestMs": 37885.194899999995,
+      "estimatedMicroCny": 8426
+    },
+    "incrementalReplayMicroCny": 0
+  }
+]

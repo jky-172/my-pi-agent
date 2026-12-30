@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"无检查日志，changes 中入口 parse-json 无具体变更且无已核实发布说明，证据不足，无法判定升级影响。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,3],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 531,
+    "output": 1092,
+    "total": 1623,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3483,
+  "bodyHash": "0f42a972712a59c26f697f1002e1218cd6225a4dfcd40fe440c9a1fa6f2780c0",
+  "strippedHash": "f711317145af8dc02633ba44a05f55102a01f3b1208fece910a91350d47e043e",
+  "bytes": 3367,
+  "ms": 19605
+}

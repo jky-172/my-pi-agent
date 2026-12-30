@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"package_entry\",\"check\":\"none\",\"decision\":\"risk\",\"explanation\":\"变更记录显示两个 require 子路径在目标版本不可用，候选 1/2 的加载绑定与候选 3/4 的生产调用直接引用这些入口，但无运行日志或发布说明核实，无法确认实际故障。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,3],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 676,
+    "output": 1114,
+    "total": 1790,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3660,
+  "bodyHash": "6f6e4560b654ef6b3ab72187d8e3711b4420a2e71aa2bc6009708f6bf8f0ff16",
+  "strippedHash": "62aa2dff4dfc66fc7113badd360af80bac109968986816d2ac203ad08826f58a",
+  "bytes": 3969,
+  "ms": 18900
+}

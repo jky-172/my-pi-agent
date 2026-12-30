@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"package_entry\",\"check\":\"none\",\"decision\":\"risk\",\"explanation\":\"三个 require 的深层子路径在 micromark 4.0.2 中已不可用，syntax.js 顶部对它们的导入会在加载时失败，但无运行日志或发布说明佐证，故仅报入口级风险。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,3],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 759,
+    "output": 1115,
+    "total": 1874,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3730,
+  "bodyHash": "9f4252d09e59f99abe3b378a9da1ce40d9a46f1fe98f40200d7e0a9da24ba561",
+  "strippedHash": "efffff673159b5ca5d10b60d507f28675cffa6fb018cc8f9685de5eab1e036d1",
+  "bytes": 4329,
+  "ms": 20921
+}

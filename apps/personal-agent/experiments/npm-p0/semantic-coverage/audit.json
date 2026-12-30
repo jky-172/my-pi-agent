@@ -1,0 +1,2870 @@
+[
+  {
+    "id": "G001",
+    "index": 0,
+    "line": 6,
+    "packageName": "sql-escaper",
+    "installedVersion": "1.10.1",
+    "targetVersion": "1.10.2",
+    "release": {
+      "releaseId": 465442214,
+      "tagName": "v1.10.2",
+      "releaseUrl": "https://github.com/mysqljs/sql-escaper/releases/tag/v1.10.2",
+      "rawBody": "## [1.10.2](https://github.com/mysqljs/sql-escaper/compare/v1.10.1...v1.10.2) (2026-12-01)\n\n\n### Bug Fixes\n\n* convert named placeholders as the declared mode reads a string ending in a backslash ([#115](https://github.com/mysqljs/sql-escaper/issues/115)) ([721dff9](https://github.com/mysqljs/sql-escaper/commit/721dff9823b08df63e5dbd61d675bb5ca9b0b79b))\n* keep a string ending in a backslash from hiding placeholders that `*/*` exposes ([#111](https://github.com/mysqljs/sql-escaper/issues/111)) ([56b2191](https://github.com/mysqljs/sql-escaper/commit/56b21914b73370c92a274d05a6ab4a9d4be2b41e))\n* read a form feed or vertical tab in a `SET` clause as whitespace ([#109](https://github.com/mysqljs/sql-escaper/issues/109)) ([aa1b7c9](https://github.com/mysqljs/sql-escaper/commit/aa1b7c92bbc95da6e230a544f3a422e03ec87bfb))",
+      "publishedAt": "2026-12-01T21:12:57Z",
+      "collectedAt": "2026-12-16T12:24:26.754Z",
+      "repository": "mysqljs/sql-escaper"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 465442214,
+      "evidenceSnippet": "* convert named placeholders as the declared mode reads a string ending in a backslash ([#115](https://github.com/mysqljs/sql-escaper/issues/115)) ([721dff9](https://github.com/mysqljs/sql-escaper/commit/721dff9823b08df63e5dbd61d675bb5ca9b0b79b))"
+    },
+    "first": "G001 6:behavior 7:behavior 8:behavior | 修复尾反斜杠时两种占位符处理及 SET 空白识别",
+    "second": "G001 6:behavior 7:behavior 8:behavior | 修复反斜杠结尾字符串影响的两类占位符解析，并将换页和垂直制表视为空白",
+    "target": {
+      "releaseId": 465442214,
+      "line": 6,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "data_transformation"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。串以反斜杠结尾时按声明的模式转换命名占位符，具体输入条件和解析动作都已给出。"
+  },
+  {
+    "id": "G001",
+    "index": 2,
+    "line": 8,
+    "packageName": "sql-escaper",
+    "installedVersion": "1.10.1",
+    "targetVersion": "1.10.2",
+    "release": {
+      "releaseId": 465442214,
+      "tagName": "v1.10.2",
+      "releaseUrl": "https://github.com/mysqljs/sql-escaper/releases/tag/v1.10.2",
+      "rawBody": "## [1.10.2](https://github.com/mysqljs/sql-escaper/compare/v1.10.1...v1.10.2) (2026-12-01)\n\n\n### Bug Fixes\n\n* convert named placeholders as the declared mode reads a string ending in a backslash ([#115](https://github.com/mysqljs/sql-escaper/issues/115)) ([721dff9](https://github.com/mysqljs/sql-escaper/commit/721dff9823b08df63e5dbd61d675bb5ca9b0b79b))\n* keep a string ending in a backslash from hiding placeholders that `*/*` exposes ([#111](https://github.com/mysqljs/sql-escaper/issues/111)) ([56b2191](https://github.com/mysqljs/sql-escaper/commit/56b21914b73370c92a274d05a6ab4a9d4be2b41e))\n* read a form feed or vertical tab in a `SET` clause as whitespace ([#109](https://github.com/mysqljs/sql-escaper/issues/109)) ([aa1b7c9](https://github.com/mysqljs/sql-escaper/commit/aa1b7c92bbc95da6e230a544f3a422e03ec87bfb))",
+      "publishedAt": "2026-12-01T21:12:57Z",
+      "collectedAt": "2026-12-16T12:24:26.754Z",
+      "repository": "mysqljs/sql-escaper"
+    },
+    "proposalIndex": 2,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 465442214,
+      "evidenceSnippet": "* read a form feed or vertical tab in a `SET` clause as whitespace ([#109](https://github.com/mysqljs/sql-escaper/issues/109)) ([aa1b7c9](https://github.com/mysqljs/sql-escaper/commit/aa1b7c92bbc95da6e230a544f3a422e03ec87bfb))"
+    },
+    "first": "G001 6:behavior 7:behavior 8:behavior | 修复尾反斜杠时两种占位符处理及 SET 空白识别",
+    "second": "G001 6:behavior 7:behavior 8:behavior | 修复反斜杠结尾字符串影响的两类占位符解析，并将换页和垂直制表视为空白",
+    "target": {
+      "releaseId": 465442214,
+      "line": 8,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "data_transformation"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。SET 子句中的换页符或垂直制表符按空白读取，原文直接给出输入和分类结果。"
+  },
+  {
+    "id": "G003",
+    "index": 0,
+    "line": 16,
+    "packageName": "inquirer-date-prompt",
+    "installedVersion": "2.0.1",
+    "targetVersion": "3.0.0",
+    "release": {
+      "releaseId": 79662990,
+      "tagName": "v3.0.0",
+      "releaseUrl": "https://github.com/haversnail/inquirer-date-prompt/releases/tag/v3.0.0",
+      "rawBody": "# [3.0.0](https://github.com/haversnail/inquirer-date-prompt/compare/v2.0.1...v3.0.0) (2022-10-12)\r\n\r\n\r\n### Bug Fixes\r\n\r\n* revert .releaserc to CommonJS ([4834d54](https://github.com/haversnail/inquirer-date-prompt/commit/4834d540510e34b6d5c1d68553a2d7d0be4368bb))\r\n\r\n\r\n### Code Refactoring\r\n\r\n* migrate to ESM ([4b0a7af](https://github.com/haversnail/inquirer-date-prompt/commit/4b0a7afadc2eafc1bfacded4d109336bb7191497)), closes [#3](https://github.com/haversnail/inquirer-date-prompt/issues/3) [#4](https://github.com/haversnail/inquirer-date-prompt/issues/4) [#5](https://github.com/haversnail/inquirer-date-prompt/issues/5)\r\n\r\n\r\n### BREAKING CHANGES\r\n\r\n* this package now uses native ES modules, which means this plugin will only work with inquirer v9 and above.\r\n\r\n\r\n\r\n",
+      "publishedAt": "2022-10-12T15:27:30Z",
+      "collectedAt": "2026-12-16T12:24:27.701Z",
+      "repository": "haversnail/inquirer-date-prompt"
+    },
+    "proposalIndex": 1,
+    "proposal": {
+      "changeType": "breaking",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 79662990,
+      "evidenceSnippet": "* this package now uses native ES modules, which means this plugin will only work with inquirer v9 and above."
+    },
+    "first": "G003 16:breaking | 原生 ESM 要求 inquirer 至少为 v9",
+    "second": "G003 16:breaking | 原生 ES 模块要求 inquirer 9 及以上",
+    "target": {
+      "releaseId": 79662990,
+      "line": 16,
+      "column": 3,
+      "changeType": "breaking",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "prospective_change"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "minimum_compatibility"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "双评和模型的 breaking 有直接依据。原生 ES 模块使插件仅兼容 inquirer v9 及以上，will only work 描述当前限制。第 11 行单说迁移不足以独立证明。"
+  },
+  {
+    "id": "G007",
+    "index": 0,
+    "line": 12,
+    "packageName": "har-schema",
+    "installedVersion": "1.0.5",
+    "targetVersion": "2.0.0",
+    "release": {
+      "releaseId": 6113980,
+      "tagName": "v2.0.0",
+      "releaseUrl": "https://github.com/ahmadnassri/har-schema/releases/tag/v2.0.0",
+      "rawBody": "<a name\"2.0.0\"></a>\n## 2.0.0 (2017-04-18)\n\n\n#### Features\n\n* **schema:** Migrate schemas to JSON-Schema draft-06 ([d006b050](https://github.com/ahmadnassri/har-schema/commit/d006b050))\n\n\n#### Breaking Changes\n\n* Migrate to JSON-Schema draft-06\n ([d006b050](https://github.com/ahmadnassri/har-schema/commit/d006b050))",
+      "publishedAt": "2017-04-18T19:44:17Z",
+      "collectedAt": "2026-12-16T12:24:29.647Z",
+      "repository": "ahmadnassri/har-schema"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "breaking",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 6113980,
+      "evidenceSnippet": "* Migrate to JSON-Schema draft-06"
+    },
+    "first": "G007 12:breaking | 明示迁移到 JSON-Schema draft-06 破坏兼容",
+    "second": "G007 12:breaking | 明确将迁移到 JSON-Schema draft-06 列为破坏性变更",
+    "target": {
+      "releaseId": 6113980,
+      "line": 12,
+      "column": 3,
+      "changeType": "breaking",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_breaking_requirement"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "required_migration"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "双评和模型均选破坏性变更段中的迁移条目。原文明确指向 JSON Schema draft-06，新规范及不兼容范围可定位，不能仅凭第 7 行新增特性作此判断。"
+  },
+  {
+    "id": "G012",
+    "index": 0,
+    "line": 5,
+    "packageName": "@testing-library/react-native",
+    "installedVersion": "14.0.0",
+    "targetVersion": "14.0.1",
+    "release": {
+      "releaseId": 343419117,
+      "tagName": "v14.0.1",
+      "releaseUrl": "https://github.com/callstack/react-native-testing-library/releases/tag/v14.0.1",
+      "rawBody": "## [14.0.1](https://github.com/callstack/react-native-testing-library/compare/v14.0.0...v14.0.1) (2026-06-23)\r\n\r\n### 🐛 Bug Fixes\r\n\r\n* cleanup of waitFor timers when an error occurs during onTimeout printout ([#1918](https://github.com/callstack/react-native-testing-library/issues/1918)) ([366c147](https://github.com/callstack/react-native-testing-library/commit/366c1472f705bbd8528e00992d6f8369ac07cbac))\r\n* **user-event:** include `selection` in TextInput `change` event ([#1919](https://github.com/callstack/react-native-testing-library/issues/1919)) ([e819f77](https://github.com/callstack/react-native-testing-library/commit/e819f777ca96b8ab5bce18a19adb74c1878b1740))\r\n\r\n### 📚 Documentation\r\n\r\n* fix docs links ([e5e8e37](https://github.com/callstack/react-native-testing-library/commit/e5e8e370333a7fe9620e0d5c12ca9d884a368f73))\r\n\r\n### New Contributors\r\n* @ggilles made their first contribution in https://github.com/callstack/react-native-testing-library/pull/1918\r\n* @nsbarsukov made their first contribution in https://github.com/callstack/react-native-testing-library/pull/1919\r\n\r\n**Full Changelog**: https://github.com/callstack/react-native-testing-library/compare/v14.0.0...v14.0.1",
+      "publishedAt": "2026-06-23T10:09:48Z",
+      "collectedAt": "2026-12-16T12:24:33.584Z",
+      "repository": "callstack/react-native-testing-library"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": "waitFor",
+      "importPath": null,
+      "releaseId": 343419117,
+      "evidenceSnippet": "* cleanup of waitFor timers when an error occurs during onTimeout printout ([#1918](https://github.com/callstack/react-native-testing-library/issues/1918)) ([366c147](https://github.com/callstack/react-native-testing-library/commit/366c1472f705bbd8528e00992d6f8369ac07cbac))"
+    },
+    "first": "G012 5:behavior:waitFor 6:behavior | 超时打印出错时清理计时器，输入框变更事件带选区",
+    "second": "G012 5:behavior:waitFor 6:behavior | 超时输出出错时清理计时器，输入框的 change 事件补上 selection",
+    "target": {
+      "releaseId": 343419117,
+      "line": 5,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": "waitFor",
+      "importPath": null,
+      "evidenceLevel": "symbol_only"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "recovered": false,
+    "category": "insufficient",
+    "reason": "超时打印出错时清理计时器的行为有据。双评和模型都给出 waitFor，但原文仅用它修饰 timers，无法确认是上游公开函数。"
+  },
+  {
+    "id": "G012",
+    "index": 1,
+    "line": 6,
+    "packageName": "@testing-library/react-native",
+    "installedVersion": "14.0.0",
+    "targetVersion": "14.0.1",
+    "release": {
+      "releaseId": 343419117,
+      "tagName": "v14.0.1",
+      "releaseUrl": "https://github.com/callstack/react-native-testing-library/releases/tag/v14.0.1",
+      "rawBody": "## [14.0.1](https://github.com/callstack/react-native-testing-library/compare/v14.0.0...v14.0.1) (2026-06-23)\r\n\r\n### 🐛 Bug Fixes\r\n\r\n* cleanup of waitFor timers when an error occurs during onTimeout printout ([#1918](https://github.com/callstack/react-native-testing-library/issues/1918)) ([366c147](https://github.com/callstack/react-native-testing-library/commit/366c1472f705bbd8528e00992d6f8369ac07cbac))\r\n* **user-event:** include `selection` in TextInput `change` event ([#1919](https://github.com/callstack/react-native-testing-library/issues/1919)) ([e819f77](https://github.com/callstack/react-native-testing-library/commit/e819f777ca96b8ab5bce18a19adb74c1878b1740))\r\n\r\n### 📚 Documentation\r\n\r\n* fix docs links ([e5e8e37](https://github.com/callstack/react-native-testing-library/commit/e5e8e370333a7fe9620e0d5c12ca9d884a368f73))\r\n\r\n### New Contributors\r\n* @ggilles made their first contribution in https://github.com/callstack/react-native-testing-library/pull/1918\r\n* @nsbarsukov made their first contribution in https://github.com/callstack/react-native-testing-library/pull/1919\r\n\r\n**Full Changelog**: https://github.com/callstack/react-native-testing-library/compare/v14.0.0...v14.0.1",
+      "publishedAt": "2026-06-23T10:09:48Z",
+      "collectedAt": "2026-12-16T12:24:33.584Z",
+      "repository": "callstack/react-native-testing-library"
+    },
+    "proposalIndex": 1,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 343419117,
+      "evidenceSnippet": "* **user-event:** include `selection` in TextInput `change` event ([#1919](https://github.com/callstack/react-native-testing-library/issues/1919)) ([e819f77](https://github.com/callstack/react-native-testing-library/commit/e819f777ca96b8ab5bce18a19adb74c1878b1740))"
+    },
+    "first": "G012 5:behavior:waitFor 6:behavior | 超时打印出错时清理计时器，输入框变更事件带选区",
+    "second": "G012 5:behavior:waitFor 6:behavior | 超时输出出错时清理计时器，输入框的 change 事件补上 selection",
+    "target": {
+      "releaseId": 343419117,
+      "line": 6,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "event_payload"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "双评和模型均标无名行为。修复条目明确给已有 TextInput 的 change 事件补入 selection，事件载荷可观察，字段名不能作导出。"
+  },
+  {
+    "id": "G014",
+    "index": 0,
+    "line": 3,
+    "packageName": "html-aria",
+    "installedVersion": "0.5.2",
+    "targetVersion": "0.5.3",
+    "release": {
+      "releaseId": 235484846,
+      "tagName": "v0.5.3",
+      "releaseUrl": "https://github.com/drwpow/html-aria/releases/tag/v0.5.3",
+      "rawBody": "### Patch Changes\n\n-   [#66](https://github.com/drwpow/html-aria/pull/66) [`ab782e1`](https://github.com/drwpow/html-aria/commit/ab782e18ee2c3ea1979df0b123d38540200df6ea) Thanks [@drwpow](https://github.com/drwpow)! - Improve accuracy with more accurate name calculation\n",
+      "publishedAt": "2025-07-27T23:56:12Z",
+      "collectedAt": "2026-12-16T12:24:35.880Z",
+      "repository": "drwpow/html-aria"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 235484846,
+      "evidenceSnippet": "-   [#66](https://github.com/drwpow/html-aria/pull/66) [`ab782e1`](https://github.com/drwpow/html-aria/commit/ab782e18ee2c3ea1979df0b123d38540200df6ea) Thanks [@drwpow](https://github.com/drwpow)! - Improve accuracy with more accurate name calculation"
+    },
+    "first": "G014 3:behavior | 调整名称计算结果以提高准确性",
+    "second": "G014 3:behavior | 修正名称计算的准确性",
+    "target": {
+      "releaseId": 235484846,
+      "line": 3,
+      "column": 5,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "recovered": false,
+    "category": "insufficient",
+    "reason": "双评和模型采纳名称计算准确性变化。原文仅称更准确，未说明哪类名称、什么条件或可辨认的计算结果改变，缺少可核对的具体效果。"
+  },
+  {
+    "id": "G017",
+    "index": 0,
+    "line": 5,
+    "packageName": "node-html-parser",
+    "installedVersion": "9.0.21",
+    "targetVersion": "9.0.22",
+    "release": {
+      "releaseId": 480964120,
+      "tagName": "v9.0.22",
+      "releaseUrl": "https://github.com/taoqf/node-html-parser/releases/tag/v9.0.22",
+      "rawBody": "### [9.0.22](https://github.com/taoqf/node-html-parser/compare/v9.0.21...v9.0.22) (2026-12-14)\n\n### Bug Fixes\n\n* clear the id when setAttributes() gets none ([6d05308](https://github.com/taoqf/node-html-parser/commit/6d053087d5e2a845341ea7fe501d638a6dfd7d56)), closes [#370](https://github.com/taoqf/node-html-parser/issues/370)\n* end comments where the HTML spec does and stop rescanning unclosed ones ([ccdd2c6](https://github.com/taoqf/node-html-parser/commit/ccdd2c6c3e9acf74d9f897eaed26e89b037298ef))\n* update the parents in exchangeChild() ([421bb1f](https://github.com/taoqf/node-html-parser/commit/421bb1ffb4717e3861d433d434fb06f9afc3fcdd)), closes [#369](https://github.com/taoqf/node-html-parser/issues/369)",
+      "publishedAt": "2026-12-14T00:54:51Z",
+      "collectedAt": "2026-12-16T12:24:37.462Z",
+      "repository": "taoqf/node-html-parser"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 480964120,
+      "evidenceSnippet": "* clear the id when setAttributes() gets none ([6d05308](https://github.com/taoqf/node-html-parser/commit/6d053087d5e2a845341ea7fe501d638a6dfd7d56)), closes [#370](https://github.com/taoqf/node-html-parser/issues/370)"
+    },
+    "first": "G017 5:behavior 6:behavior 7:behavior | 修复空属性时的 id、注释边界与交换子节点后的父级",
+    "second": "G017 5:behavior 6:behavior 7:behavior | 属性未给 id 时清除旧值，按规范结束注释，交换子节点时更新父节点",
+    "target": {
+      "releaseId": 480964120,
+      "line": 5,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "conditional_state"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。原文给出 setAttributes() 未收到相应值时清空 id 的条件与结果，调用写法不足以另推导出。"
+  },
+  {
+    "id": "G017",
+    "index": 1,
+    "line": 6,
+    "packageName": "node-html-parser",
+    "installedVersion": "9.0.21",
+    "targetVersion": "9.0.22",
+    "release": {
+      "releaseId": 480964120,
+      "tagName": "v9.0.22",
+      "releaseUrl": "https://github.com/taoqf/node-html-parser/releases/tag/v9.0.22",
+      "rawBody": "### [9.0.22](https://github.com/taoqf/node-html-parser/compare/v9.0.21...v9.0.22) (2026-12-14)\n\n### Bug Fixes\n\n* clear the id when setAttributes() gets none ([6d05308](https://github.com/taoqf/node-html-parser/commit/6d053087d5e2a845341ea7fe501d638a6dfd7d56)), closes [#370](https://github.com/taoqf/node-html-parser/issues/370)\n* end comments where the HTML spec does and stop rescanning unclosed ones ([ccdd2c6](https://github.com/taoqf/node-html-parser/commit/ccdd2c6c3e9acf74d9f897eaed26e89b037298ef))\n* update the parents in exchangeChild() ([421bb1f](https://github.com/taoqf/node-html-parser/commit/421bb1ffb4717e3861d433d434fb06f9afc3fcdd)), closes [#369](https://github.com/taoqf/node-html-parser/issues/369)",
+      "publishedAt": "2026-12-14T00:54:51Z",
+      "collectedAt": "2026-12-16T12:24:37.462Z",
+      "repository": "taoqf/node-html-parser"
+    },
+    "proposalIndex": 1,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 480964120,
+      "evidenceSnippet": "* end comments where the HTML spec does and stop rescanning unclosed ones ([ccdd2c6](https://github.com/taoqf/node-html-parser/commit/ccdd2c6c3e9acf74d9f897eaed26e89b037298ef))"
+    },
+    "first": "G017 5:behavior 6:behavior 7:behavior | 修复空属性时的 id、注释边界与交换子节点后的父级",
+    "second": "G017 5:behavior 6:behavior 7:behavior | 属性未给 id 时清除旧值，按规范结束注释，交换子节点时更新父节点",
+    "target": {
+      "releaseId": 480964120,
+      "line": 6,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "parsing_boundary"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。注释结束位置遵循 HTML 规范，明确改变解析边界。停止重复扫描本身只能说明处理方式。"
+  },
+  {
+    "id": "G017",
+    "index": 2,
+    "line": 7,
+    "packageName": "node-html-parser",
+    "installedVersion": "9.0.21",
+    "targetVersion": "9.0.22",
+    "release": {
+      "releaseId": 480964120,
+      "tagName": "v9.0.22",
+      "releaseUrl": "https://github.com/taoqf/node-html-parser/releases/tag/v9.0.22",
+      "rawBody": "### [9.0.22](https://github.com/taoqf/node-html-parser/compare/v9.0.21...v9.0.22) (2026-12-14)\n\n### Bug Fixes\n\n* clear the id when setAttributes() gets none ([6d05308](https://github.com/taoqf/node-html-parser/commit/6d053087d5e2a845341ea7fe501d638a6dfd7d56)), closes [#370](https://github.com/taoqf/node-html-parser/issues/370)\n* end comments where the HTML spec does and stop rescanning unclosed ones ([ccdd2c6](https://github.com/taoqf/node-html-parser/commit/ccdd2c6c3e9acf74d9f897eaed26e89b037298ef))\n* update the parents in exchangeChild() ([421bb1f](https://github.com/taoqf/node-html-parser/commit/421bb1ffb4717e3861d433d434fb06f9afc3fcdd)), closes [#369](https://github.com/taoqf/node-html-parser/issues/369)",
+      "publishedAt": "2026-12-14T00:54:51Z",
+      "collectedAt": "2026-12-16T12:24:37.462Z",
+      "repository": "taoqf/node-html-parser"
+    },
+    "proposalIndex": 2,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 480964120,
+      "evidenceSnippet": "* update the parents in exchangeChild() ([421bb1f](https://github.com/taoqf/node-html-parser/commit/421bb1ffb4717e3861d433d434fb06f9afc3fcdd)), closes [#369](https://github.com/taoqf/node-html-parser/issues/369)"
+    },
+    "first": "G017 5:behavior 6:behavior 7:behavior | 修复空属性时的 id、注释边界与交换子节点后的父级",
+    "second": "G017 5:behavior 6:behavior 7:behavior | 属性未给 id 时清除旧值，按规范结束注释，交换子节点时更新父节点",
+    "target": {
+      "releaseId": 480964120,
+      "line": 7,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "state_transition"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。原文指明在 exchangeChild() 中更新父节点，操作及被改变的树关系明确，不需推断它是命名导出。"
+  },
+  {
+    "id": "G025",
+    "index": 0,
+    "line": 2,
+    "packageName": "vitest-native",
+    "installedVersion": "0.11.0",
+    "targetVersion": "0.11.1",
+    "release": {
+      "releaseId": 368800593,
+      "tagName": "v0.11.1",
+      "releaseUrl": "https://github.com/danfry1/vitest-native/releases/tag/v0.11.1",
+      "rawBody": "## What's Changed\n* fix(native): walk dependency closures only from packages the project declares by @danfry1 in https://github.com/danfry1/vitest-native/pull/158\n* chore: release 0.11.1 by @danfry1 in https://github.com/danfry1/vitest-native/pull/160\n\n\n**Full Changelog**: https://github.com/danfry1/vitest-native/compare/v0.11.0...v0.11.1",
+      "publishedAt": "2026-08-11T19:18:41Z",
+      "collectedAt": "2026-12-16T12:24:43.162Z",
+      "repository": "danfry1/vitest-native"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 368800593,
+      "evidenceSnippet": "* fix(native): walk dependency closures only from packages the project declares by @danfry1 in https://github.com/danfry1/vitest-native/pull/158"
+    },
+    "first": "G025 2:behavior | 依赖遍历仅从项目声明的包开始",
+    "second": "G025 2:behavior | 依赖遍历仅从项目声明的包启动",
+    "target": {
+      "releaseId": 368800593,
+      "line": 2,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "maintenance_filter"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "restricted_inputs"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。依赖闭包遍历仅从项目声明的包开始，明确收窄输入范围。dependency 在此指遍历对象，与维护依赖版本无关。"
+  },
+  {
+    "id": "G028",
+    "index": 0,
+    "line": 2,
+    "packageName": "pompelmi",
+    "installedVersion": "1.19.0",
+    "targetVersion": "1.20.0",
+    "release": {
+      "releaseId": 323315836,
+      "tagName": "v1.20.0",
+      "releaseUrl": "https://github.com/pompelmi/pompelmi/releases/tag/v1.20.0",
+      "rawBody": "### Added\n- Star prompt printed to stderr on first import (skipped in CI and non-TTY environments), with a `~/.pompelmi/.starred` marker so it shows only once.\n- `scripts/postinstall.js` — prints a GitHub star nudge to stdout after `npm install` in interactive terminals.\n\n### Changed\n- `package.json` — added `postinstall` script pointing to `scripts/postinstall.js`; bumped version to 1.20.0.\n\n---",
+      "publishedAt": "2026-05-15T14:55:21Z",
+      "collectedAt": "2026-12-16T12:24:45.107Z",
+      "repository": "pompelmi/pompelmi"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 323315836,
+      "evidenceSnippet": "- Star prompt printed to stderr on first import (skipped in CI and non-TTY environments), with a `~/.pompelmi/.starred` marker so it shows only once."
+    },
+    "first": "G028 2:behavior 3:behavior | 首次导入和交互式安装时默认出现提示",
+    "second": "G028 2:behavior 3:behavior | 首次导入和安装后在交互环境自动输出提示，首次导入还写入标记",
+    "target": {
+      "releaseId": 323315836,
+      "line": 2,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "maintenance_filter"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "automatic_output"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。首次导入会自动向 stderr 输出提示并写入标记，CI 与非交互环境例外。虽在 Added 段，已有导入动作的副作用明确。"
+  },
+  {
+    "id": "G037",
+    "index": 0,
+    "line": 1,
+    "packageName": "esm",
+    "installedVersion": "3.2.24",
+    "targetVersion": "3.2.25",
+    "release": {
+      "releaseId": 17413756,
+      "tagName": "3.2.25",
+      "releaseUrl": "https://github.com/standard-things/esm/releases/tag/3.2.25",
+      "rawBody": "* Fixed regression parsing computed methods (#807)",
+      "publishedAt": "2019-05-17T05:25:29Z",
+      "collectedAt": "2026-12-16T12:24:49.986Z",
+      "repository": "standard-things/esm"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 17413756,
+      "evidenceSnippet": "* Fixed regression parsing computed methods (#807)"
+    },
+    "first": "G037 1:behavior | 修复计算属性方法解析回归",
+    "second": "G037 1:behavior | 修复计算属性方法解析回归",
+    "target": {
+      "releaseId": 17413756,
+      "line": 1,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "operation_repair"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。Fixed regression 明确修复了计算属性方法解析的回归，指出了具体操作及输入类别。"
+  },
+  {
+    "id": "G039",
+    "index": 0,
+    "line": 4,
+    "packageName": "@comark/markdown-it",
+    "installedVersion": "0.3.4",
+    "targetVersion": "0.4.0",
+    "release": {
+      "releaseId": 414888708,
+      "tagName": "v0.4.0",
+      "releaseUrl": "https://github.com/comarkdown/markdown-it-comark/releases/tag/v0.4.0",
+      "rawBody": "### &nbsp;&nbsp;&nbsp;🐞 Bug Fixes\n\n- Replace markdown-it internal`TokenClass` with `token.constructor` &nbsp;-&nbsp; by @OrbisK and @farnabaz in https://github.com/comarkdown/markdown-it-comark/issues/43 [<samp>(a8661)</samp>](https://github.com/comarkdown/markdown-it-comark/commit/a8661fb)\n- **inline-prop**: Apply the block attributes &nbsp;-&nbsp; by @toreis-up and @farnabaz in https://github.com/comarkdown/markdown-it-comark/issues/31 [<samp>(803e3)</samp>](https://github.com/comarkdown/markdown-it-comark/commit/803e3e2)\n\n##### &nbsp;&nbsp;&nbsp;&nbsp;[View changes on GitHub](https://github.com/comarkdown/markdown-it-comark/compare/v0.3.4...v0.4.0)",
+      "publishedAt": "2026-10-16T11:28:33Z",
+      "collectedAt": "2026-12-16T12:24:51.362Z",
+      "repository": "comarkdown/markdown-it-comark"
+    },
+    "proposalIndex": 1,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 414888708,
+      "evidenceSnippet": "- **inline-prop**: Apply the block attributes &nbsp;-&nbsp; by @toreis-up and @farnabaz in https://github.com/comarkdown/markdown-it-comark/issues/31 [<samp>(803e3)</samp>](https://github.com/comarkdown/markdown-it-comark/commit/803e3e2)"
+    },
+    "first": "G039 4:behavior | 修复块属性应用，构造器替换属于内部实现",
+    "second": "G039 4:behavior | 修复行内属性处理未应用块属性，另一个改动仅涉及内部构造器",
+    "target": {
+      "releaseId": 414888708,
+      "line": 4,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "presentation_repair"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。修复段说明在行内属性场景应用块属性。范围前缀只限定场景，本行也不能替第 3 行的内部构造器替换证明效果。"
+  },
+  {
+    "id": "G043",
+    "index": 0,
+    "line": 4,
+    "packageName": "storybook-addon-test-codegen",
+    "installedVersion": "4.0.0",
+    "targetVersion": "4.1.0",
+    "release": {
+      "releaseId": 474472900,
+      "tagName": "v4.1.0",
+      "releaseUrl": "https://github.com/igrlk/storybook-addon-test-codegen/releases/tag/v4.1.0",
+      "rawBody": "\n#### 🚀 Enhancement\n\n- fix: save to story from a CSF Factories test entry [#67](https://github.com/igrlk/storybook-addon-test-codegen/pull/67) ([@igrlk](https://github.com/igrlk))\n\n#### Authors: 1\n\n- Igor Luchenkov ([@igrlk](https://github.com/igrlk))",
+      "publishedAt": "2026-12-08T23:34:08Z",
+      "collectedAt": "2026-12-16T12:24:53.208Z",
+      "repository": "igrlk/storybook-addon-test-codegen"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 474472900,
+      "evidenceSnippet": "- fix: save to story from a CSF Factories test entry [#67](https://github.com/igrlk/storybook-addon-test-codegen/pull/67) ([@igrlk](https://github.com/igrlk))"
+    },
+    "first": "G043 4:behavior | 修复从 CSF Factories 测试条目保存到故事",
+    "second": "G043 4:behavior | 修复从 CSF Factories 测试条目保存到 story 的操作",
+    "target": {
+      "releaseId": 474472900,
+      "line": 4,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "excluded_or_negated"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "operation_repair"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。fix 明确修复从特定测试条目保存到 story 的操作，test entry 是保存来源，不能按维护测试排除。"
+  },
+  {
+    "id": "G046",
+    "index": 0,
+    "line": 4,
+    "packageName": "@antithesishq/bombadil",
+    "installedVersion": "0.7.4",
+    "targetVersion": "0.7.5",
+    "release": {
+      "releaseId": 387944512,
+      "tagName": "v0.7.5",
+      "releaseUrl": "https://github.com/antithesishq/bombadil/releases/tag/v0.7.5",
+      "rawBody": "\nBug fixes:\n\n* Custom action varags invocation (#312)\n\nInternal:\n\n* Lift `run` to top-level, no struct around (#311)",
+      "publishedAt": "2026-09-13T15:41:36Z",
+      "collectedAt": "2026-12-16T12:24:55.296Z",
+      "repository": "antithesishq/bombadil"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 387944512,
+      "evidenceSnippet": "* Custom action varags invocation (#312)"
+    },
+    "first": "G046 4:behavior | 修复自定义动作的可变参数调用",
+    "second": "G046 4:behavior | 修复自定义动作的可变参数调用",
+    "target": {
+      "releaseId": 387944512,
+      "line": 4,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "recovered": false,
+    "category": "insufficient",
+    "reason": "双评把 varags 理解为可变参数，模型报行为。修复段只有自定义动作调用的名词短语，未明确参数处理或调用结果，拼写也有歧义。"
+  },
+  {
+    "id": "G051",
+    "index": 0,
+    "line": 2,
+    "packageName": "fetch-to-node",
+    "installedVersion": "2.0.0",
+    "targetVersion": "2.1.0",
+    "release": {
+      "releaseId": 214922778,
+      "tagName": "v2.1.0",
+      "releaseUrl": "https://github.com/mhart/fetch-to-node/releases/tag/v2.1.0",
+      "rawBody": "- Bring codebase up to date with latest Node.js source (~v22.15.0)\r\n- Fix chunked encoding support\r\n- Add FixedLengthStream for responses with a content-length header\r\n",
+      "publishedAt": "2025-04-26T03:34:39Z",
+      "collectedAt": "2026-12-16T12:24:58.593Z",
+      "repository": "mhart/fetch-to-node"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 214922778,
+      "evidenceSnippet": "- Fix chunked encoding support"
+    },
+    "first": "G051 2:behavior | 修复分块编码处理",
+    "second": "G051 2:behavior | 修复分块编码支持，其他为同步源码及新增流",
+    "target": {
+      "releaseId": 214922778,
+      "line": 2,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "maintenance_filter"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "capability_repair"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。Fix chunked encoding support 明确修复分块编码支持，已点明现有能力和修复动作，与下一行新增流分开。"
+  },
+  {
+    "id": "G053",
+    "index": 0,
+    "line": 6,
+    "packageName": "@openapitools/openapi-generator-cli",
+    "installedVersion": "2.42.0",
+    "targetVersion": "2.42.1",
+    "release": {
+      "releaseId": 439178160,
+      "tagName": "v2.42.1",
+      "releaseUrl": "https://github.com/OpenAPITools/openapi-generator-cli/releases/tag/v2.42.1",
+      "rawBody": "## [2.42.1](https://github.com/OpenAPITools/openapi-generator-cli/compare/v2.42.0...v2.42.1) (2026-11-09)\n\n\n### Bug Fixes\n\n* **config:** add openapiGeneratorIgnoreList to the config schema ([#1292](https://github.com/OpenAPITools/openapi-generator-cli/issues/1292)) ([db7d393](https://github.com/OpenAPITools/openapi-generator-cli/commit/db7d393e5052671954929013de5c327bc0908ac0)), closes [#1138](https://github.com/OpenAPITools/openapi-generator-cli/issues/1138)\n",
+      "publishedAt": "2026-11-09T13:39:05Z",
+      "collectedAt": "2026-12-16T12:24:59.525Z",
+      "repository": "OpenAPITools/openapi-generator-cli"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 439178160,
+      "evidenceSnippet": "* **config:** add openapiGeneratorIgnoreList to the config schema ([#1292](https://github.com/OpenAPITools/openapi-generator-cli/issues/1292)) ([db7d393](https://github.com/OpenAPITools/openapi-generator-cli/commit/db7d393e5052671954929013de5c327bc0908ac0)), closes [#1138](https://github.com/OpenAPITools/openapi-generator-cli/issues/1138)"
+    },
+    "first": "G053 6:behavior | 修复配置模式遗漏 openapiGeneratorIgnoreList 的问题",
+    "second": "G053 6:behavior | 修正配置校验模式遗漏 openapiGeneratorIgnoreList",
+    "target": {
+      "releaseId": 439178160,
+      "line": 6,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "recovered": false,
+    "category": "annotation",
+    "reason": "双评理由均把新增配置字段解释为补漏，模型也报行为。条目只写将该键加入配置模式，修复标题本身不能证明旧键已存在或既有校验错误，疑似将纯新增计为修复。"
+  },
+  {
+    "id": "G055",
+    "index": 0,
+    "line": 3,
+    "packageName": "eslint-compat-utils",
+    "installedVersion": "0.6.4",
+    "targetVersion": "0.6.5",
+    "release": {
+      "releaseId": 209967852,
+      "tagName": "v0.6.5",
+      "releaseUrl": "https://github.com/ota-meshi/eslint-compat-utils/releases/tag/v0.6.5",
+      "rawBody": "### Patch Changes\n\n-   fix: incorrect `LegacyESLint` type ([#65](https://github.com/ota-meshi/eslint-compat-utils/pull/65))\n",
+      "publishedAt": "2025-04-02T22:42:11Z",
+      "collectedAt": "2026-12-16T12:25:00.245Z",
+      "repository": "ota-meshi/eslint-compat-utils"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": "LegacyESLint",
+      "importPath": null,
+      "releaseId": 209967852,
+      "evidenceSnippet": "-   fix: incorrect `LegacyESLint` type ([#65](https://github.com/ota-meshi/eslint-compat-utils/pull/65))"
+    },
+    "first": "G055 3:behavior:LegacyESLint | 修复错误的 LegacyESLint 类型",
+    "second": "G055 3:behavior:LegacyESLint | 修正明确点名的 LegacyESLint 类型",
+    "target": {
+      "releaseId": 209967852,
+      "line": 3,
+      "column": 5,
+      "changeType": "behavior",
+      "exportName": "LegacyESLint",
+      "importPath": null,
+      "evidenceLevel": "symbol_only"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "unbound_behavior_subject"
+    },
+    "after": {
+      "kind": "rejected",
+      "reason": "unbound_behavior_subject"
+    },
+    "recovered": false,
+    "category": "insufficient",
+    "reason": "双评和模型均给出 LegacyESLint。原文点名修正错误类型，但未表明该类型是否公开导出。类型名称和反引号不足以单独证实公开身份。"
+  },
+  {
+    "id": "G061",
+    "index": 0,
+    "line": 11,
+    "packageName": "package-name-regex",
+    "installedVersion": "4.0.3",
+    "targetVersion": "5.0.0",
+    "release": {
+      "releaseId": 273847131,
+      "tagName": "v5.0.0",
+      "releaseUrl": "https://github.com/dword-design/package-name-regex/releases/tag/v5.0.0",
+      "rawBody": "# [5.0.0](https://github.com/dword-design/package-name-regex/compare/v4.0.3...v5.0.0) (2026-01-02)\n\n\n### Bug Fixes\n\n* update dependency @dword-design/base to v16 ([#123](https://github.com/dword-design/package-name-regex/issues/123)) ([5044b6b](https://github.com/dword-design/package-name-regex/commit/5044b6b310569c0de28b6004b3521764b9003947))\n\n\n### BREAKING CHANGES\n\n* node.js >= 22\n\n\n\n",
+      "publishedAt": "2026-01-02T16:44:09Z",
+      "collectedAt": "2026-12-16T12:25:03.381Z",
+      "repository": "dword-design/package-name-regex"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "breaking",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 273847131,
+      "evidenceSnippet": "* node.js >= 22"
+    },
+    "first": "G061 11:breaking | 最低运行版本为 Node.js 22",
+    "second": "G061 11:breaking | 最低 Node.js 版本设为 22",
+    "target": {
+      "releaseId": 273847131,
+      "line": 11,
+      "column": 3,
+      "changeType": "breaking",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_breaking_requirement"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "runtime_floor"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "双评和模型均标 breaking。破坏性变更段直接给出 node.js >= 22，清楚限定最低运行版本，与前段依赖更新独立。"
+  },
+  {
+    "id": "G071",
+    "index": 0,
+    "line": 3,
+    "packageName": "framework7",
+    "installedVersion": "9.1.3",
+    "targetVersion": "9.2.0",
+    "release": {
+      "releaseId": 398495215,
+      "tagName": "v9.2.0",
+      "releaseUrl": "https://github.com/framework7io/framework7/releases/tag/v9.2.0",
+      "rawBody": "### Bug Fixes\n\n* **input:** reset outlined input bottom margin in iOS theme ([1afcc00](https://github.com/framework7io/framework7/commit/1afcc00f649457e04ece879f004f68416a20306e)), closes [#4390](https://github.com/framework7io/framework7/issues/4390)\n* **login-screen:** match outlined label backgrounds to login screen ([c89cbf9](https://github.com/framework7io/framework7/commit/c89cbf96c0d4a97421a50b0b81d6c2b2ace92ca2)), closes [#4365](https://github.com/framework7io/framework7/issues/4365)\n* **sheet:** reserve toolbar space in default bottom sheets ([0556ecb](https://github.com/framework7io/framework7/commit/0556ecb1281b5518135042dd24d76d3daa1509a6)), closes [#4370](https://github.com/framework7io/framework7/issues/4370)\n",
+      "publishedAt": "2026-09-28T18:02:25Z",
+      "collectedAt": "2026-12-16T12:25:10.136Z",
+      "repository": "framework7io/framework7"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 398495215,
+      "evidenceSnippet": "* **input:** reset outlined input bottom margin in iOS theme ([1afcc00](https://github.com/framework7io/framework7/commit/1afcc00f649457e04ece879f004f68416a20306e)), closes [#4390](https://github.com/framework7io/framework7/issues/4390)"
+    },
+    "first": "G071 3:behavior 4:behavior 5:behavior | 修复输入框外边距、登录标签背景和底部工具栏占位",
+    "second": "G071 3:behavior 4:behavior 5:behavior | 修复 iOS 输入框底边距、登录页标签背景及底部面板预留空间",
+    "target": {
+      "releaseId": 398495215,
+      "line": 3,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "presentation_repair"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。iOS 主题下重设描边输入框的底部外边距，界面对象、属性和适用范围明确。"
+  },
+  {
+    "id": "G071",
+    "index": 1,
+    "line": 4,
+    "packageName": "framework7",
+    "installedVersion": "9.1.3",
+    "targetVersion": "9.2.0",
+    "release": {
+      "releaseId": 398495215,
+      "tagName": "v9.2.0",
+      "releaseUrl": "https://github.com/framework7io/framework7/releases/tag/v9.2.0",
+      "rawBody": "### Bug Fixes\n\n* **input:** reset outlined input bottom margin in iOS theme ([1afcc00](https://github.com/framework7io/framework7/commit/1afcc00f649457e04ece879f004f68416a20306e)), closes [#4390](https://github.com/framework7io/framework7/issues/4390)\n* **login-screen:** match outlined label backgrounds to login screen ([c89cbf9](https://github.com/framework7io/framework7/commit/c89cbf96c0d4a97421a50b0b81d6c2b2ace92ca2)), closes [#4365](https://github.com/framework7io/framework7/issues/4365)\n* **sheet:** reserve toolbar space in default bottom sheets ([0556ecb](https://github.com/framework7io/framework7/commit/0556ecb1281b5518135042dd24d76d3daa1509a6)), closes [#4370](https://github.com/framework7io/framework7/issues/4370)\n",
+      "publishedAt": "2026-09-28T18:02:25Z",
+      "collectedAt": "2026-12-16T12:25:10.136Z",
+      "repository": "framework7io/framework7"
+    },
+    "proposalIndex": 1,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 398495215,
+      "evidenceSnippet": "* **login-screen:** match outlined label backgrounds to login screen ([c89cbf9](https://github.com/framework7io/framework7/commit/c89cbf96c0d4a97421a50b0b81d6c2b2ace92ca2)), closes [#4365](https://github.com/framework7io/framework7/issues/4365)"
+    },
+    "first": "G071 3:behavior 4:behavior 5:behavior | 修复输入框外边距、登录标签背景和底部工具栏占位",
+    "second": "G071 3:behavior 4:behavior 5:behavior | 修复 iOS 输入框底边距、登录页标签背景及底部面板预留空间",
+    "target": {
+      "releaseId": 398495215,
+      "line": 4,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "presentation_repair"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。使描边标签的背景与登录页一致，原文给出界面属性和对齐目标，范围前缀不作导出。"
+  },
+  {
+    "id": "G071",
+    "index": 2,
+    "line": 5,
+    "packageName": "framework7",
+    "installedVersion": "9.1.3",
+    "targetVersion": "9.2.0",
+    "release": {
+      "releaseId": 398495215,
+      "tagName": "v9.2.0",
+      "releaseUrl": "https://github.com/framework7io/framework7/releases/tag/v9.2.0",
+      "rawBody": "### Bug Fixes\n\n* **input:** reset outlined input bottom margin in iOS theme ([1afcc00](https://github.com/framework7io/framework7/commit/1afcc00f649457e04ece879f004f68416a20306e)), closes [#4390](https://github.com/framework7io/framework7/issues/4390)\n* **login-screen:** match outlined label backgrounds to login screen ([c89cbf9](https://github.com/framework7io/framework7/commit/c89cbf96c0d4a97421a50b0b81d6c2b2ace92ca2)), closes [#4365](https://github.com/framework7io/framework7/issues/4365)\n* **sheet:** reserve toolbar space in default bottom sheets ([0556ecb](https://github.com/framework7io/framework7/commit/0556ecb1281b5518135042dd24d76d3daa1509a6)), closes [#4370](https://github.com/framework7io/framework7/issues/4370)\n",
+      "publishedAt": "2026-09-28T18:02:25Z",
+      "collectedAt": "2026-12-16T12:25:10.136Z",
+      "repository": "framework7io/framework7"
+    },
+    "proposalIndex": 2,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 398495215,
+      "evidenceSnippet": "* **sheet:** reserve toolbar space in default bottom sheets ([0556ecb](https://github.com/framework7io/framework7/commit/0556ecb1281b5518135042dd24d76d3daa1509a6)), closes [#4370](https://github.com/framework7io/framework7/issues/4370)"
+    },
+    "first": "G071 3:behavior 4:behavior 5:behavior | 修复输入框外边距、登录标签背景和底部工具栏占位",
+    "second": "G071 3:behavior 4:behavior 5:behavior | 修复 iOS 输入框底边距、登录页标签背景及底部面板预留空间",
+    "target": {
+      "releaseId": 398495215,
+      "line": 5,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "presentation_repair"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。默认底部面板为工具栏预留空间，具体布局效果明确，未推测公开符号。"
+  },
+  {
+    "id": "G073",
+    "index": 0,
+    "line": 1,
+    "packageName": "autosize",
+    "installedVersion": "5.0.2",
+    "targetVersion": "6.0.0",
+    "release": {
+      "releaseId": 92512057,
+      "tagName": "6.0.0",
+      "releaseUrl": "https://github.com/jackmoore/autosize/releases/tag/6.0.0",
+      "rawBody": "- Reworked to remove use of cached (potentially stale) style values. Fixes #404\r\n- Dropped support for Internet Explorer",
+      "publishedAt": "2023-02-15T07:32:45Z",
+      "collectedAt": "2026-12-16T12:25:10.141Z",
+      "repository": "jackmoore/autosize"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 92512057,
+      "evidenceSnippet": "- Reworked to remove use of cached (potentially stale) style values. Fixes #404"
+    },
+    "first": "G073 1:behavior 2:breaking | 避免采用过期样式，停止兼容 IE",
+    "second": "G073 1:behavior 2:breaking | 避免使用过期样式值，停止支持 IE",
+    "target": {
+      "releaseId": 92512057,
+      "line": 1,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "recovered": false,
+    "category": "annotation",
+    "reason": "双评把避免采用过期样式计为行为，模型也报行为。原文只说重构并停止使用可能过期的缓存值，未明确既有渲染问题或修复效果，疑似将内部改造计作可见变化。"
+  },
+  {
+    "id": "G073",
+    "index": 1,
+    "line": 2,
+    "packageName": "autosize",
+    "installedVersion": "5.0.2",
+    "targetVersion": "6.0.0",
+    "release": {
+      "releaseId": 92512057,
+      "tagName": "6.0.0",
+      "releaseUrl": "https://github.com/jackmoore/autosize/releases/tag/6.0.0",
+      "rawBody": "- Reworked to remove use of cached (potentially stale) style values. Fixes #404\r\n- Dropped support for Internet Explorer",
+      "publishedAt": "2023-02-15T07:32:45Z",
+      "collectedAt": "2026-12-16T12:25:10.141Z",
+      "repository": "jackmoore/autosize"
+    },
+    "proposalIndex": 1,
+    "proposal": {
+      "changeType": "breaking",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 92512057,
+      "evidenceSnippet": "- Dropped support for Internet Explorer"
+    },
+    "first": "G073 1:behavior 2:breaking | 避免采用过期样式，停止兼容 IE",
+    "second": "G073 1:behavior 2:breaking | 避免使用过期样式值，停止支持 IE",
+    "target": {
+      "releaseId": 92512057,
+      "line": 2,
+      "column": 3,
+      "changeType": "breaking",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_breaking_requirement"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "platform_support_ended"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "双评和模型均标 breaking。明确停止兼容 Internet Explorer，平台范围已给出，不依赖数值版本或具体导出。"
+  },
+  {
+    "id": "G078",
+    "index": 0,
+    "line": 3,
+    "packageName": "@browserbasehq/stagehand",
+    "installedVersion": "1.13.0",
+    "targetVersion": "1.13.1",
+    "release": {
+      "releaseId": 202147202,
+      "tagName": "v1.13.1",
+      "releaseUrl": "https://github.com/browserbase/stagehand/releases/tag/v1.13.1",
+      "rawBody": "### Patch Changes\n\n-   [#509](https://github.com/browserbase/stagehand/pull/509) [`a7d345e`](https://github.com/browserbase/stagehand/commit/a7d345e75434aebb656e1aa5aa61caed00dc99a8) Thanks [@miguelg719](https://github.com/miguelg719)! - Bun runs will now throw a more informed error\n",
+      "publishedAt": "2025-02-24T21:48:55Z",
+      "collectedAt": "2026-12-16T12:25:14.113Z",
+      "repository": "browserbase/stagehand"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 202147202,
+      "evidenceSnippet": "-   [#509](https://github.com/browserbase/stagehand/pull/509) [`a7d345e`](https://github.com/browserbase/stagehand/commit/a7d345e75434aebb656e1aa5aa61caed00dc99a8) Thanks [@miguelg719](https://github.com/miguelg719)! - Bun runs will now throw a more informed error"
+    },
+    "first": "G078 3:behavior | Bun 运行时抛出的错误信息变得更具体",
+    "second": "G078 3:behavior | Bun 运行时改为抛出更详细的错误",
+    "target": {
+      "releaseId": 202147202,
+      "line": 3,
+      "column": 5,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "prospective_change"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "current_diagnostic"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。Bun 运行时现在会抛出信息更充分的错误，will now throw 描述本版诊断变化，未声称错误类型改变。"
+  },
+  {
+    "id": "G090",
+    "index": 0,
+    "line": 3,
+    "packageName": "agnix",
+    "installedVersion": "0.60.1",
+    "targetVersion": "0.60.2",
+    "release": {
+      "releaseId": 429357481,
+      "tagName": "v0.60.2",
+      "releaseUrl": "https://github.com/agent-sh/agnix/releases/tag/v0.60.2",
+      "rawBody": "\n### Fixed\n- Accept eight new Codex 0.166 feature keys and seven earlier keys missing from the allowlist, in root and profile configuration across TOML, JSON and YAML.\n- Accept OpenCode 2.2.3 managed-policy actions and integration/account resources. Preserve older pinned contracts and normalize legacy policy prefixes for shadow checks.\n\n### Changed\n- Review all nine pending tool-release notices and refresh Claude Code, Codex, Antigravity, OpenCode 2 and Kimi Code tracking. Keep already reviewed baselines and retired Amp tracking unchanged.\n\n",
+      "publishedAt": "2026-10-30T18:25:21Z",
+      "collectedAt": "2026-12-16T12:25:22.745Z",
+      "repository": "agent-sh/agnix"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 429357481,
+      "evidenceSnippet": "- Accept eight new Codex 0.166 feature keys and seven earlier keys missing from the allowlist, in root and profile configuration across TOML, JSON and YAML."
+    },
+    "first": "G090 3:behavior 4:behavior | 补齐遗漏配置键并修正旧策略前缀归一化",
+    "second": "G090 3:behavior 4:behavior | 修正已有配置键漏识别及旧策略前缀的规范化检查",
+    "target": {
+      "releaseId": 429357481,
+      "line": 3,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "restored_input"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。该行既有新键，也明确恢复对允许列表漏掉的七个旧键的接受，后者足以证明配置校验改变。"
+  },
+  {
+    "id": "G094",
+    "index": 0,
+    "line": 1,
+    "packageName": "balanced-match",
+    "installedVersion": "3.0.0",
+    "targetVersion": "3.0.1",
+    "release": {
+      "releaseId": 124143242,
+      "tagName": "v3.0.1",
+      "releaseUrl": "https://github.com/juliangruber/balanced-match/releases/tag/v3.0.1",
+      "rawBody": "- package.json: Switch from &quot;main&quot; to &quot;exports&quot; (#50)  b704dff\r\n- Create CODE_OF_CONDUCT.md  7e7530b\r\n- Bump minimist from 1.2.5 to 1.2.8 (#49)  56630b9\r\n\r\nhttps://github.com/juliangruber/balanced-match/compare/v3.0.0...v3.0.1",
+      "publishedAt": "2023-10-07T13:34:08Z",
+      "collectedAt": "2026-12-16T12:25:22.208Z",
+      "repository": "juliangruber/balanced-match"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 124143242,
+      "evidenceSnippet": "- package.json: Switch from &quot;main&quot; to &quot;exports&quot; (#50)  b704dff"
+    },
+    "first": "G094 1:behavior | 包入口解析声明从 main 切换到 exports",
+    "second": "G094 1:behavior | 包入口声明从 main 切换到 exports，未明示旧入口被移除",
+    "target": {
+      "releaseId": 124143242,
+      "line": 1,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "entry_declaration"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "双评和模型均标无名行为。package.json 中入口声明明确由 main 切到 exports，可核实包解析声明变化，未据此推断具体路径移除或不兼容。"
+  },
+  {
+    "id": "G098",
+    "index": 1,
+    "line": 3,
+    "packageName": "linkifyjs",
+    "installedVersion": "4.3.2",
+    "targetVersion": "4.3.3",
+    "release": {
+      "releaseId": 321567974,
+      "tagName": "v4.3.3",
+      "releaseUrl": "https://github.com/nfrasser/linkifyjs/releases/tag/v4.3.3",
+      "rawBody": "## What's Changed\r\n- Fix parsing bugs with some special encoded URLs\r\n- Parsed emails should not include port numbers\r\n- Exact version requirement for interfaces and plugins to avoid incompatibility issues with older versions of linkify core\r\n- Support for jQuery 4\r\n\r\n**Full Changelog**: https://github.com/nfrasser/linkifyjs/compare/v4.3.2...v4.3.3",
+      "publishedAt": "2026-05-13T03:34:18Z",
+      "collectedAt": "2026-12-16T12:25:25.486Z",
+      "repository": "nfrasser/linkifyjs"
+    },
+    "proposalIndex": 1,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 321567974,
+      "evidenceSnippet": "- Parsed emails should not include port numbers"
+    },
+    "first": "G098 2:behavior 3:behavior 4:breaking | 修复编码网址及邮件端口解析，接口和插件要求精确版本",
+    "second": "G098 2:behavior 3:behavior 4:breaking | 修复编码网址解析和邮箱包含端口的问题，接口与插件要求精确版本",
+    "target": {
+      "releaseId": 321567974,
+      "line": 3,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "recovered": false,
+    "category": "insufficient",
+    "reason": "双评和模型均报行为。should not include 指向邮件解析结果应排除端口，但仅凭该措辞难区分预期规则与本版已实施的修复。"
+  },
+  {
+    "id": "G098",
+    "index": 2,
+    "line": 4,
+    "packageName": "linkifyjs",
+    "installedVersion": "4.3.2",
+    "targetVersion": "4.3.3",
+    "release": {
+      "releaseId": 321567974,
+      "tagName": "v4.3.3",
+      "releaseUrl": "https://github.com/nfrasser/linkifyjs/releases/tag/v4.3.3",
+      "rawBody": "## What's Changed\r\n- Fix parsing bugs with some special encoded URLs\r\n- Parsed emails should not include port numbers\r\n- Exact version requirement for interfaces and plugins to avoid incompatibility issues with older versions of linkify core\r\n- Support for jQuery 4\r\n\r\n**Full Changelog**: https://github.com/nfrasser/linkifyjs/compare/v4.3.2...v4.3.3",
+      "publishedAt": "2026-05-13T03:34:18Z",
+      "collectedAt": "2026-12-16T12:25:25.486Z",
+      "repository": "nfrasser/linkifyjs"
+    },
+    "proposalIndex": 2,
+    "proposal": {
+      "changeType": "breaking",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 321567974,
+      "evidenceSnippet": "- Exact version requirement for interfaces and plugins to avoid incompatibility issues with older versions of linkify core"
+    },
+    "first": "G098 2:behavior 3:behavior 4:breaking | 修复编码网址及邮件端口解析，接口和插件要求精确版本",
+    "second": "G098 2:behavior 3:behavior 4:breaking | 修复编码网址解析和邮箱包含端口的问题，接口与插件要求精确版本",
+    "target": {
+      "releaseId": 321567974,
+      "line": 4,
+      "column": 3,
+      "changeType": "breaking",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_breaking_requirement"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "version_constraint"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "双评和模型均标 breaking。接口及插件须匹配精确版本，原文说明以此避免旧版核心不兼容。能确认约束类型，不能补写具体版本号。"
+  },
+  {
+    "id": "G102",
+    "index": 0,
+    "line": 2,
+    "packageName": "jest-html-reporters",
+    "installedVersion": "3.1.6",
+    "targetVersion": "3.1.7",
+    "release": {
+      "releaseId": 135075146,
+      "tagName": "v3.1.7",
+      "releaseUrl": "https://github.com/Hazyzh/jest-html-reporters/releases/tag/v3.1.7",
+      "rawBody": "## What's Changed\r\n* fix(helper): fix count issue after enable strip skip test option by @Hazyzh in https://github.com/Hazyzh/jest-html-reporters/pull/301\r\n\r\n\r\n**Full Changelog**: https://github.com/Hazyzh/jest-html-reporters/compare/v3.1.6...v3.1.7",
+      "publishedAt": "2023-12-26T03:45:56Z",
+      "collectedAt": "2026-12-16T12:25:27.410Z",
+      "repository": "Hazyzh/jest-html-reporters"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 135075146,
+      "evidenceSnippet": "* fix(helper): fix count issue after enable strip skip test option by @Hazyzh in https://github.com/Hazyzh/jest-html-reporters/pull/301"
+    },
+    "first": "G102 2:behavior | 修复剔除跳过测试后的计数",
+    "second": "G102 2:behavior | 修复开启剔除跳过测试选项后的统计计数",
+    "target": {
+      "releaseId": 135075146,
+      "line": 2,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "excluded_or_negated"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "operation_repair"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "明确修复开启跳过测试过滤选项后的计数错误，test 是处理对象。双评和提案均只认定统计行为。"
+  },
+  {
+    "id": "G106",
+    "index": 0,
+    "line": 3,
+    "packageName": "isomorphic-ws",
+    "installedVersion": "4.0.1",
+    "targetVersion": "5.0.0",
+    "release": {
+      "releaseId": 70627798,
+      "tagName": "v5.0.0",
+      "releaseUrl": "https://github.com/heineiuo/isomorphic-ws/releases/tag/v5.0.0",
+      "rawBody": "## 5.0.0 (June 27, 2022)\r\n\r\n* Changed browser to es modules ([@guillemcordoba](https://github.com/guillemcordoba) in [#20](https://github.com/heineiuo/isomorphic-ws/pull/20))\r\n",
+      "publishedAt": "2022-06-27T10:59:57Z",
+      "collectedAt": "2026-12-16T12:25:29.601Z",
+      "repository": "heineiuo/isomorphic-ws"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "breaking",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 70627798,
+      "evidenceSnippet": "* Changed browser to es modules ([@guillemcordoba](https://github.com/guillemcordoba) in [#20](https://github.com/heineiuo/isomorphic-ws/pull/20))"
+    },
+    "first": "G106 3:breaking | 浏览器版本切换到 ES 模块格式",
+    "second": "G106 3:breaking | 浏览器版本切换为 ES 模块",
+    "target": {
+      "releaseId": 70627798,
+      "line": 3,
+      "column": 3,
+      "changeType": "breaking",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_breaking_requirement"
+    },
+    "after": {
+      "kind": "rejected",
+      "reason": "no_breaking_requirement"
+    },
+    "recovered": false,
+    "category": "insufficient",
+    "reason": "浏览器版本切换到 ES 模块有据。双评与提案判为 breaking，原文未说明旧加载方式是否停用或兼容要求是否收紧。"
+  },
+  {
+    "id": "G109",
+    "index": 1,
+    "line": 3,
+    "packageName": "unzip-stream",
+    "installedVersion": "0.3.5",
+    "targetVersion": "0.4.0",
+    "release": {
+      "releaseId": 471578561,
+      "tagName": "v0.4.0",
+      "releaseUrl": "https://github.com/mhr3/unzip-stream/releases/tag/v0.4.0",
+      "rawBody": "- Requires node.js 10.12 or newer, no dependencies\n- Added `entry.lastModified` and the `onSkippedEntry` option\n- 'close' is emitted exactly once, also after an 'error'\n- Fixes for archives that failed to parse or extract\n\n**Full changelog**: https://github.com/mhr3/unzip-stream/compare/v0.3.5...v0.4.0\n",
+      "publishedAt": "2026-12-06T22:08:18Z",
+      "collectedAt": "2026-12-16T12:25:30.741Z",
+      "repository": "mhr3/unzip-stream"
+    },
+    "proposalIndex": 1,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 471578561,
+      "evidenceSnippet": "- 'close' is emitted exactly once, also after an 'error'"
+    },
+    "first": "G109 1:breaking 3:behavior 4:behavior | 要求 Node.js 至少 10.12，修正关闭事件次数及归档解析和解压失败",
+    "second": "G109 1:breaking 3:behavior 4:behavior | 要求 Node.js 10.12 以上，确保出错后也只发一次 close，修复压缩包解析或提取失败",
+    "target": {
+      "releaseId": 471578561,
+      "line": 3,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "event_count"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "原文明确 close 事件恰好触发一次，出错后也如此。双评和提案的行为判断有次数与条件支持。"
+  },
+  {
+    "id": "G113",
+    "index": 0,
+    "line": 6,
+    "packageName": "new-find-package-json",
+    "installedVersion": "1.2.0",
+    "targetVersion": "2.0.0",
+    "release": {
+      "releaseId": 67741886,
+      "tagName": "v2.0.0",
+      "releaseUrl": "https://github.com/hasezoey/new-find-package-json/releases/tag/v2.0.0",
+      "rawBody": "## [2.0.0](https://github.com/hasezoey/new-find-package-json/compare/v1.2.0...v2.0.0) (2022-05-24)\n\n\n### ⚠ BREAKING CHANGES\n\n* Typescript \"target\" is now \"es2018\", which is a breaking change, but should not affect anything\nas long as the required nodejs version is used (12.22 or higher)\n\n### Features\n\n* remove \"tslib\" ([e91c6dd](https://github.com/hasezoey/new-find-package-json/commit/e91c6dd7ead410933b2f8cf4a065b61126c7b8da))\n\n",
+      "publishedAt": "2022-05-24T21:28:09Z",
+      "collectedAt": "2026-12-16T12:25:32.966Z",
+      "repository": "hasezoey/new-find-package-json"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "breaking",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 67741886,
+      "evidenceSnippet": "* Typescript \"target\" is now \"es2018\", which is a breaking change, but should not affect anything"
+    },
+    "first": "G113 6:breaking | 明示编译目标改为 es2018 破坏兼容",
+    "second": "G113 6:breaking | 明示编译目标改为 es2018 属不兼容变化，未声称 Node.js 门槛改变",
+    "target": {
+      "releaseId": 67741886,
+      "line": 6,
+      "column": 3,
+      "changeType": "breaking",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "citation_out_of_scope"
+    },
+    "after": {
+      "kind": "rejected",
+      "reason": "citation_out_of_scope"
+    },
+    "recovered": false,
+    "category": "verifier",
+    "reason": "正文明确称编译目标改为 es2018 属 breaking。下一行限定受影响环境，双评未把既有 Node 要求另算一次，提案第 7 行须分开审查。"
+  },
+  {
+    "id": "G116",
+    "index": 0,
+    "line": 3,
+    "packageName": "react-native-root-toast",
+    "installedVersion": "3.6.0",
+    "targetVersion": "4.0.0",
+    "release": {
+      "releaseId": 208013897,
+      "tagName": "v4.0.0",
+      "releaseUrl": "https://github.com/magicismight/react-native-root-toast/releases/tag/v4.0.0",
+      "rawBody": "## What's Changed\r\n* allow Any component as message\r\n* removed deprecated prop types\r\n* tested in latest react native with react-native-root-siblings v5\r\n* Fix setNativeProps is not a function on react-native-web by @cornejobarraza in https://github.com/magicismight/react-native-root-toast/pull/178\r\n\r\n## New Contributors\r\n* @cornejobarraza made their first contribution in https://github.com/magicismight/react-native-root-toast/pull/178\r\n\r\n**Full Changelog**: https://github.com/magicismight/react-native-root-toast/compare/v3.5.1...v4.0.0",
+      "publishedAt": "2025-03-25T03:57:33Z",
+      "collectedAt": "2026-12-16T12:25:36.045Z",
+      "repository": "magicismight/react-native-root-toast"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "removal",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 208013897,
+      "evidenceSnippet": "* removed deprecated prop types"
+    },
+    "first": "G116 3:removal 5:behavior | 移除已弃用的属性类型并修复网页端方法调用异常",
+    "second": "G116 3:removal 5:behavior | 删除已弃用的属性类型，修复 Web 端 setNativeProps 调用报错",
+    "target": {
+      "releaseId": 208013897,
+      "line": 3,
+      "column": 3,
+      "changeType": "removal",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_public_removal"
+    },
+    "after": {
+      "kind": "rejected",
+      "reason": "no_public_removal"
+    },
+    "recovered": false,
+    "category": "insufficient",
+    "reason": "已移除弃用的 prop types，但可能指内部属性校验声明。双评和提案判为 removal，原文未确认公开属性或用户功能被移除。"
+  },
+  {
+    "id": "G120",
+    "index": 0,
+    "line": 1,
+    "packageName": "route-cache",
+    "installedVersion": "0.1.1",
+    "targetVersion": "0.1.2",
+    "release": {
+      "releaseId": 1232902,
+      "tagName": "v0.1.2",
+      "releaseUrl": "https://github.com/bradoyler/route-cache/releases/tag/v0.1.2",
+      "rawBody": "no longer cache status code >= 400\n",
+      "publishedAt": "2015-04-29T12:51:36Z",
+      "collectedAt": "2026-12-16T12:25:38.371Z",
+      "repository": "bradoyler/route-cache"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 1232902,
+      "evidenceSnippet": "no longer cache status code >= 400"
+    },
+    "first": "G120 1:behavior | 状态码达到 400 时不再缓存",
+    "second": "G120 1:behavior | 状态码大于或等于 400 时不再缓存",
+    "target": {
+      "releaseId": 1232902,
+      "line": 1,
+      "column": 1,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "numeric_condition"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "明确不再缓存状态码大于或等于 400 的响应。双评和提案正确保留操作、阈值与行为变化。"
+  },
+  {
+    "id": "G121",
+    "index": 0,
+    "line": 2,
+    "packageName": "realm",
+    "installedVersion": "12.13.0",
+    "targetVersion": "12.13.1",
+    "release": {
+      "releaseId": 171257527,
+      "tagName": "v12.13.1",
+      "releaseUrl": "https://github.com/realm/realm-js/releases/tag/v12.13.1",
+      "rawBody": "### Fixed\r\n* Fixed a build error on React Native iOS and Android from a change in the `CallInvoker`'s `invokeAsync` call signature. ([#6851](https://github.com/realm/realm-js/pull/6851) since v12.12.0 in combination with React Native >= v0.75.0).\r\n\r\n### Compatibility\r\n* React Native >= v0.71.4\r\n* Realm Studio v15.0.0.\r\n* File format: generates Realms with format v24 (reads and upgrades file format v10).\r\n",
+      "publishedAt": "2024-08-21T12:07:55Z",
+      "collectedAt": "2026-12-16T12:25:39.539Z",
+      "repository": "realm/realm-js"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 171257527,
+      "evidenceSnippet": "* Fixed a build error on React Native iOS and Android from a change in the `CallInvoker`'s `invokeAsync` call signature. ([#6851](https://github.com/realm/realm-js/pull/6851) since v12.12.0 in combination with React Native >= v0.75.0)."
+    },
+    "first": "G121 2:behavior | 修复指定 React Native 环境下的构建错误，兼容表未说明收紧",
+    "second": "G121 2:behavior | 修复 React Native 移动端因调用签名变化而编译失败，兼容清单未说明变更",
+    "target": {
+      "releaseId": 171257527,
+      "line": 2,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "compatibility_failure"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "明确修复 React Native 移动端的构建错误，给出调用签名变化和触发版本。双评与提案有可观察失败依据，未推断导出。"
+  },
+  {
+    "id": "G122",
+    "index": 0,
+    "line": 3,
+    "packageName": "vite-plugin-electron",
+    "installedVersion": "1.1.1",
+    "targetVersion": "1.1.2",
+    "release": {
+      "releaseId": 379723245,
+      "tagName": "v1.1.2",
+      "releaseUrl": "https://github.com/electron-vite/vite-plugin-electron/releases/tag/v1.1.2",
+      "rawBody": "### &nbsp;&nbsp;&nbsp;🚀 Features\n\n- Add vite in peerDepedency and improve config server context type &nbsp;-&nbsp; by @subframe7536 [<samp>(2e02a)</samp>](https://github.com/electron-vite/vite-plugin-electron/commit/2e02afd)\n\n##### &nbsp;&nbsp;&nbsp;&nbsp;[View changes on GitHub](https://github.com/electron-vite/vite-plugin-electron/compare/v1.1.1...v1.1.2)",
+      "publishedAt": "2026-08-31T12:09:04Z",
+      "collectedAt": "2026-12-16T12:25:39.368Z",
+      "repository": "electron-vite/vite-plugin-electron"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "breaking",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 379723245,
+      "evidenceSnippet": "- Add vite in peerDepedency and improve config server context type &nbsp;-&nbsp; by @subframe7536 [<samp>(2e02a)</samp>](https://github.com/electron-vite/vite-plugin-electron/commit/2e02afd)"
+    },
+    "first": "G122 3:breaking | 新增使用方须满足的 vite 对等依赖",
+    "second": "G122 3:breaking | 新增对 vite 的对等依赖要求",
+    "target": {
+      "releaseId": 379723245,
+      "line": 3,
+      "column": 3,
+      "changeType": "breaking",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_breaking_requirement"
+    },
+    "after": {
+      "kind": "rejected",
+      "reason": "no_breaking_requirement"
+    },
+    "recovered": false,
+    "category": "insufficient",
+    "reason": "两评和提案将拼写异常的 peerDepedency 理解为强制对等依赖。正文未明示是否必需或不兼容，不能据此确认 breaking。"
+  },
+  {
+    "id": "G131",
+    "index": 0,
+    "line": 6,
+    "packageName": "mdn-data",
+    "installedVersion": "2.38.0",
+    "targetVersion": "2.38.1",
+    "release": {
+      "releaseId": 452883766,
+      "tagName": "v2.38.1",
+      "releaseUrl": "https://github.com/mdn/data/releases/tag/v2.38.1",
+      "rawBody": "## [2.38.1](https://github.com/mdn/data/compare/v2.38.0...v2.38.1) (2026-11-18)\n\n\n### Bug Fixes\n\n* update the syntax for margin-trim ([#1123](https://github.com/mdn/data/issues/1123)) ([7d81f79](https://github.com/mdn/data/commit/7d81f7981cc1c7074b887bb2d16aab66b493dc13))",
+      "publishedAt": "2026-11-20T15:50:01Z",
+      "collectedAt": "2026-12-16T12:25:43.855Z",
+      "repository": "mdn/data"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 452883766,
+      "evidenceSnippet": "* update the syntax for margin-trim ([#1123](https://github.com/mdn/data/issues/1123)) ([7d81f79](https://github.com/mdn/data/commit/7d81f7981cc1c7074b887bb2d16aab66b493dc13))"
+    },
+    "first": "G131 6:behavior | 修正 margin-trim 的语法数据",
+    "second": "G131 6:behavior | 修正包提供的 margin-trim 语法数据",
+    "target": {
+      "releaseId": 452883766,
+      "line": 6,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "data_rule"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "Bug Fixes 中明确更新数据包提供的 margin-trim 语法。双评和提案指向具体数据变化，不能推断新旧语法细节。"
+  },
+  {
+    "id": "G133",
+    "index": 0,
+    "line": 2,
+    "packageName": "lenis",
+    "installedVersion": "1.3.28",
+    "targetVersion": "1.3.29",
+    "release": {
+      "releaseId": 459627768,
+      "tagName": "v1.3.29",
+      "releaseUrl": "https://github.com/darkroomengineering/lenis/releases/tag/v1.3.29",
+      "rawBody": "- core: `allowNestedScroll: 'smooth'` smooth-scrolls nested scrollable elements, and `Lenis.get(element)` returns their instance (#578)\r\n- core: `isScrolling` and the `lenis-scrolling` class always go back to `false` (#575, #580)\r\n- core: lerp animations complete once within half a pixel of the target (#580)",
+      "publishedAt": "2026-11-26T15:59:00Z",
+      "collectedAt": "2026-12-16T12:25:46.093Z",
+      "repository": "darkroomengineering/lenis"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 459627768,
+      "evidenceSnippet": "- core: `isScrolling` and the `lenis-scrolling` class always go back to `false` (#575, #580)"
+    },
+    "first": "G133 1:behavior 2:behavior 3:behavior | 嵌套滚动时返回实例，滚动状态复位，动画在半像素内完成",
+    "second": "G133 1:behavior:Lenis 2:behavior 3:behavior | 平滑模式下可获取嵌套滚动实例，滚动结束状态恢复，插值动画在半像素内结束",
+    "target": {
+      "releaseId": 459627768,
+      "line": 2,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "state_transition"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "原文明确滚动状态和对应类总会复位至 false。双评和提案一致，未将状态字段当作命名导出。"
+  },
+  {
+    "id": "G133",
+    "index": 1,
+    "line": 3,
+    "packageName": "lenis",
+    "installedVersion": "1.3.28",
+    "targetVersion": "1.3.29",
+    "release": {
+      "releaseId": 459627768,
+      "tagName": "v1.3.29",
+      "releaseUrl": "https://github.com/darkroomengineering/lenis/releases/tag/v1.3.29",
+      "rawBody": "- core: `allowNestedScroll: 'smooth'` smooth-scrolls nested scrollable elements, and `Lenis.get(element)` returns their instance (#578)\r\n- core: `isScrolling` and the `lenis-scrolling` class always go back to `false` (#575, #580)\r\n- core: lerp animations complete once within half a pixel of the target (#580)",
+      "publishedAt": "2026-11-26T15:59:00Z",
+      "collectedAt": "2026-12-16T12:25:46.093Z",
+      "repository": "darkroomengineering/lenis"
+    },
+    "proposalIndex": 1,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 459627768,
+      "evidenceSnippet": "- core: lerp animations complete once within half a pixel of the target (#580)"
+    },
+    "first": "G133 1:behavior 2:behavior 3:behavior | 嵌套滚动时返回实例，滚动状态复位，动画在半像素内完成",
+    "second": "G133 1:behavior:Lenis 2:behavior 3:behavior | 平滑模式下可获取嵌套滚动实例，滚动结束状态恢复，插值动画在半像素内结束",
+    "target": {
+      "releaseId": 459627768,
+      "line": 3,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "completion_threshold"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "原文明确动画到达目标半像素范围内就完成。双评与提案认定的终止条件有据，不涉及纯性能比较。"
+  },
+  {
+    "id": "G137",
+    "index": 0,
+    "line": 1,
+    "packageName": "resize-observer-polyfill",
+    "installedVersion": "1.4.1",
+    "targetVersion": "1.4.2",
+    "release": {
+      "releaseId": 5951387,
+      "tagName": "1.4.2",
+      "releaseUrl": "https://github.com/que-etc/resize-observer-polyfill/releases/tag/1.4.2",
+      "rawBody": "* Swapped long polling with Mutation Events as a fall back strategy.",
+      "publishedAt": "2017-04-03T01:12:53Z",
+      "collectedAt": "2026-12-16T12:25:49.248Z",
+      "repository": "que-etc/resize-observer-polyfill"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 5951387,
+      "evidenceSnippet": "* Swapped long polling with Mutation Events as a fall back strategy."
+    },
+    "first": "G137 1:behavior | 后备策略由长轮询改为变更事件",
+    "second": "G137 1:behavior | 回退策略从长轮询改为使用 Mutation Events",
+    "target": {
+      "releaseId": 5951387,
+      "line": 1,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "recovered": false,
+    "category": "annotation",
+    "reason": "双评与提案把回退机制从长轮询改为事件当成外部行为变化。原文只描述实现替换，按原口径缺少可观察结果，应复核排除。"
+  },
+  {
+    "id": "G145",
+    "index": 0,
+    "line": 1,
+    "packageName": "vite-plugin-sass-dts",
+    "installedVersion": "1.3.34",
+    "targetVersion": "1.3.35",
+    "release": {
+      "releaseId": 266571095,
+      "tagName": "v1.3.35",
+      "releaseUrl": "https://github.com/activeguild/vite-plugin-sass-dts/releases/tag/v1.3.35",
+      "rawBody": "The `legacyFileFormat` option has been added. When set to `false`, output will remain in the `.scss.d.ts` format as before. When set to `true` (the default), output will be in the `.d.scss.ts` format.",
+      "publishedAt": "2025-12-02T01:27:25Z",
+      "collectedAt": "2026-12-16T12:25:51.849Z",
+      "repository": "activeguild/vite-plugin-sass-dts"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 266571095,
+      "evidenceSnippet": "The `legacyFileFormat` option has been added. When set to `false`, output will remain in the `.scss.d.ts` format as before. When set to `true` (the default), output will be in the `.d.scss.ts` format."
+    },
+    "first": "G145 1:behavior | 默认输出扩展名由 .scss.d.ts 变为 .d.scss.ts",
+    "second": "G145 1:behavior | 输出文件默认从 .scss.d.ts 改为 .d.scss.ts",
+    "target": {
+      "releaseId": 266571095,
+      "line": 1,
+      "column": 1,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "prospective_change"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "default_output"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "同一行明确列出旧格式与新默认输出格式。will 描述设置取值的结果，双评和提案均有默认值变化依据。"
+  },
+  {
+    "id": "G148",
+    "index": 0,
+    "line": 2,
+    "packageName": "cls-rtracer",
+    "installedVersion": "2.6.5",
+    "targetVersion": "3.0.0",
+    "release": {
+      "releaseId": 480389110,
+      "tagName": "3.0.0",
+      "releaseUrl": "https://github.com/puzpuzpuz/cls-rtracer/releases/tag/3.0.0",
+      "rawBody": "* Replace `uuid` dependency with native `crypto.randomUUID()` (#84):\n  - **Breaking change:** default generated request IDs are now UUID v4 instead of UUID v1 (see the [v2 to v3 migration guide](https://github.com/puzpuzpuz/cls-rtracer#migrating-from-v2-to-v3) if you rely on UUID v1)\n  - Zero runtime dependencies; requires Node.js `>=16.0.0`\n* Use public repository metadata in `package.json` (#81)\n",
+      "publishedAt": "2026-12-13T12:35:29Z",
+      "collectedAt": "2026-12-16T12:25:53.432Z",
+      "repository": "puzpuzpuz/cls-rtracer"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "breaking",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 480389110,
+      "evidenceSnippet": "  - **Breaking change:** default generated request IDs are now UUID v4 instead of UUID v1 (see the [v2 to v3 migration guide](https://github.com/puzpuzpuz/cls-rtracer#migrating-from-v2-to-v3) if you rely on UUID v1)"
+    },
+    "first": "G148 2:breaking 3:breaking | 默认请求标识改用 UUID v4 并要求 Node.js 至少 16",
+    "second": "G148 2:breaking 3:breaking | 明示请求 ID 默认从 UUID v1 转为 v4 不兼容，并要求 Node.js 至少为 16",
+    "target": {
+      "releaseId": 480389110,
+      "line": 2,
+      "column": 5,
+      "changeType": "breaking",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_breaking_requirement"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "incompatible_default"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "原文明确标记 breaking，默认请求 ID 从 UUID v1 改为 v4。双评与提案均有具体新旧值支持。"
+  },
+  {
+    "id": "G153",
+    "index": 0,
+    "line": 3,
+    "packageName": "tslog",
+    "installedVersion": "5.3.0",
+    "targetVersion": "5.4.0",
+    "release": {
+      "releaseId": 416661884,
+      "tagName": "v5.4.0",
+      "releaseUrl": "https://github.com/fullstack-build/tslog/releases/tag/v5.4.0",
+      "rawBody": "### Added\r\n- **Custom pretty placeholders** — `pretty.placeholders: { token: (meta, pretty) => string | number }` registers your own `{{token}}`s for `pretty.template`, styled through `pretty.styles` like the built-in ones, so a composite value such as `HH:mm:ss.SSS` is colored as one unit. Only tokens the template references are evaluated; a throwing callback renders empty and never drops the log; built-in names are reserved; sub-loggers inherit the parent's map. Meta template only — error templates and JSON output are unchanged. Thanks @clayzx.\r\n- **`pretty.styles` key validation** — a misspelled style key (`styles: { logLevelNmae }`) now warns in development with a did-you-mean, or throws `TslogConfigError` (`UNKNOWN_PRETTY_STYLE`) under `strictConfig`, since `IPrettyLogStyles` accepts any key to allow styling custom placeholders.\r\n\r\n---\r\n\r\nhttps://github.com/fullstack-build/tslog/compare/v5.2.0...v5.4.0",
+      "publishedAt": "2026-10-18T19:39:54Z",
+      "collectedAt": "2026-12-16T12:25:56.375Z",
+      "repository": "fullstack-build/tslog"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 416661884,
+      "evidenceSnippet": "- **`pretty.styles` key validation** — a misspelled style key (`styles: { logLevelNmae }`) now warns in development with a did-you-mean, or throws `TslogConfigError` (`UNKNOWN_PRETTY_STYLE`) under `strictConfig`, since `IPrettyLogStyles` accepts any key to allow styling custom placeholders."
+    },
+    "first": "G153 3:behavior | 样式键拼写错误触发开发警告或严格模式异常",
+    "second": "G153 3:behavior | 样式键拼错时开发环境警告，严格配置下抛错",
+    "target": {
+      "releaseId": 416661884,
+      "line": 3,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "unverified_change"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "conditional_diagnostic"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "样式键拼错时开发环境告警、严格模式抛错，双评和提案均有具体条件与后果依据。异常类名不代表变更的导出。"
+  },
+  {
+    "id": "G154",
+    "index": 0,
+    "line": 7,
+    "packageName": "react-diff-viewer-continued",
+    "installedVersion": "4.3.0",
+    "targetVersion": "4.4.0",
+    "release": {
+      "releaseId": 353541651,
+      "tagName": "v4.4.0",
+      "releaseUrl": "https://github.com/Aeolun/react-diff-viewer-continued/releases/tag/v4.4.0",
+      "rawBody": "### Features\n\n- first-party syntax highlighting via highlightLanguage\n\n### Bug Fixes\n\n- build declarations against the React 18 peer floor\n\n### Tests\n\n- add regression repros for reported issues",
+      "publishedAt": "2026-07-14T02:47:25Z",
+      "collectedAt": "2026-12-16T12:25:56.339Z",
+      "repository": "Aeolun/react-diff-viewer-continued"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 353541651,
+      "evidenceSnippet": "- build declarations against the React 18 peer floor"
+    },
+    "first": "G154 7:behavior | 修复声明文件与 React 18 对等依赖下限的兼容性",
+    "second": "G154 7:behavior | 修复声明文件与最低对等依赖 React 18 的兼容性",
+    "target": {
+      "releaseId": 353541651,
+      "line": 7,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "maintenance_filter"
+    },
+    "after": {
+      "kind": "rejected",
+      "reason": "maintenance_filter"
+    },
+    "recovered": false,
+    "category": "annotation",
+    "reason": "双评和提案从声明文件的构建基线推断使用方兼容性修复。正文仅说明按既有 React 18 下限构建，未说明具体外部影响，按原口径应复核排除。"
+  },
+  {
+    "id": "G155",
+    "index": 0,
+    "line": 4,
+    "packageName": "react-papaparse",
+    "installedVersion": "4.3.0",
+    "targetVersion": "4.4.0",
+    "release": {
+      "releaseId": 124962444,
+      "tagName": "v4.4.0",
+      "releaseUrl": "https://github.com/Bunlong/react-papaparse/releases/tag/v4.4.0",
+      "rawBody": "### Features\r\n\r\n* Handle parsing utf-8 bom encoded files\r\n* Rename duplicate headers\r\n* Improve iso-date regex\r\n\r\n### Credits\r\n\r\n* [@Bunlong](https://github.com/Bunlong)\r\n",
+      "publishedAt": "2023-10-13T10:29:39Z",
+      "collectedAt": "2026-12-16T12:25:56.508Z",
+      "repository": "Bunlong/react-papaparse"
+    },
+    "proposalIndex": 1,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 124962444,
+      "evidenceSnippet": "* Rename duplicate headers"
+    },
+    "first": "G155 4:behavior | 重复表头改名影响解析输出，未指名接口改名",
+    "second": "G155 4:behavior | 解析结果中重复列头会被重命名，未涉及公开接口改名",
+    "target": {
+      "releaseId": 124962444,
+      "line": 4,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "data_transformation"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "明确重命名解析所得的重复表头。双评和提案均认定数据处理行为，未误解为公开接口改名。"
+  },
+  {
+    "id": "G160",
+    "index": 0,
+    "line": 3,
+    "packageName": "geotiff",
+    "installedVersion": "3.0.4",
+    "targetVersion": "3.0.5",
+    "release": {
+      "releaseId": 295754543,
+      "tagName": "v3.0.5",
+      "releaseUrl": "https://github.com/geotiffjs/geotiff.js/releases/tag/v3.0.5",
+      "rawBody": "## Fixes\r\n\r\n- Use node16 moduleResolution for strict imports (#528 by @ahocevar)\r\n\r\n\r\n**Full changelog:** https://github.com/geotiffjs/geotiff.js/compare/v3.0.4...v3.0.5\r\n**NPM release:** https://npmjs.com/package/geotiff/v/3.0.5\r\n",
+      "publishedAt": "2026-03-11T16:28:02Z",
+      "collectedAt": "2026-12-16T12:25:58.280Z",
+      "repository": "geotiffjs/geotiff.js"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 295754543,
+      "evidenceSnippet": "- Use node16 moduleResolution for strict imports (#528 by @ahocevar)"
+    },
+    "first": "G160 3:behavior | 修复严格导入时的模块解析",
+    "second": "G160 3:behavior | 使用 node16 模块解析修复严格导入场景",
+    "target": {
+      "releaseId": 295754543,
+      "line": 3,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "recovered": false,
+    "category": "annotation",
+    "reason": "双评与提案将模块解析配置调整认作外部行为修复。原文仅给出 node16 设置及严格导入用途，没有说明使用方失败或输出变化，按构建排除口径待复核。"
+  },
+  {
+    "id": "G164",
+    "index": 0,
+    "line": 3,
+    "packageName": "rdf-validate-shacl",
+    "installedVersion": "0.6.4",
+    "targetVersion": "0.6.5",
+    "release": {
+      "releaseId": 222013205,
+      "tagName": "v0.6.5",
+      "releaseUrl": "https://github.com/zazuko/rdf-validate-shacl/releases/tag/v0.6.5",
+      "rawBody": "### Patch Changes\n\n-   4e08184: Options should be optional (wrong annotation)\n",
+      "publishedAt": "2025-05-30T08:02:36Z",
+      "collectedAt": "2026-12-16T12:26:00.324Z",
+      "repository": "zazuko/rdf-validate-shacl"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 222013205,
+      "evidenceSnippet": "-   4e08184: Options should be optional (wrong annotation)"
+    },
+    "first": "G164 3:behavior | 修复选项被错误标注为必填",
+    "second": "G164 3:behavior | 纠正类型标注，把选项改为可省略",
+    "target": {
+      "releaseId": 222013205,
+      "line": 3,
+      "column": 5,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "recovered": false,
+    "category": "insufficient",
+    "reason": "Patch Changes 指出选项的标注有误，并用 should 描述期望可选。两评和提案理解为已修复，正文未明确交付状态或原先必填。"
+  },
+  {
+    "id": "G169",
+    "index": 0,
+    "line": 1,
+    "packageName": "vite-bundle-analyzer",
+    "installedVersion": "1.3.8",
+    "targetVersion": "1.3.9",
+    "release": {
+      "releaseId": 353193389,
+      "tagName": "v1.3.9",
+      "releaseUrl": "https://github.com/nonzzz/vite-bundle-analyzer/releases/tag/v1.3.9",
+      "rawBody": "Opener shouldn't panic. If the corresponding tools for the platform can't be found, a user-friendly message should be provided.",
+      "publishedAt": "2026-07-13T14:02:31Z",
+      "collectedAt": "2026-12-16T12:26:04.991Z",
+      "repository": "nonzzz/vite-bundle-analyzer"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 353193389,
+      "evidenceSnippet": "Opener shouldn't panic. If the corresponding tools for the platform can't be found, a user-friendly message should be provided."
+    },
+    "first": "G169 1:behavior | 找不到平台工具时显示提示而非崩溃",
+    "second": "G169 1:behavior | 未找到平台工具时提示用户，避免打开程序崩溃",
+    "target": {
+      "releaseId": 353193389,
+      "line": 1,
+      "column": 1,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "recovered": false,
+    "category": "insufficient",
+    "reason": "两评和提案将工具缺失时提示并避免崩溃视为已交付。原文仅用 should 表达期望，缺少已生效或已修复的明确陈述。"
+  },
+  {
+    "id": "G174",
+    "index": 0,
+    "line": 1,
+    "packageName": "gradient-string",
+    "installedVersion": "1.2.0",
+    "targetVersion": "2.0.0",
+    "release": {
+      "releaseId": 54137637,
+      "tagName": "2.0.0",
+      "releaseUrl": "https://github.com/bokub/gradient-string/releases/tag/2.0.0",
+      "rawBody": "- **gradient-string** now needs Node.js >=10. For older versions, please keep using version `1.2.0`\r\n- Updated dependencies, especially chalk, which [massively improves performance ](https://github.com/chalk/chalk/pull/337), and brings a better color detection.\r\n",
+      "publishedAt": "2021-11-26T14:16:35Z",
+      "collectedAt": "2026-12-16T12:26:07.961Z",
+      "repository": "bokub/gradient-string"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "breaking",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 54137637,
+      "evidenceSnippet": "- **gradient-string** now needs Node.js >=10. For older versions, please keep using version `1.2.0`"
+    },
+    "first": "G174 1:breaking | 明示 Node.js 最低版本升至 10",
+    "second": "G174 1:breaking | Node.js 最低要求提高到 10，另为依赖升级和笼统优化",
+    "target": {
+      "releaseId": 54137637,
+      "line": 1,
+      "column": 3,
+      "changeType": "breaking",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "excluded_or_negated"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "runtime_floor"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "now needs 与 Node.js 最低版本及旧环境留在旧版的说明相互印证。双评和提案认定运行时门槛有据。"
+  },
+  {
+    "id": "G176",
+    "index": 0,
+    "line": 2,
+    "packageName": "body-scroll-lock",
+    "installedVersion": "3.0.3",
+    "targetVersion": "3.1.3",
+    "release": {
+      "releaseId": 30421945,
+      "tagName": "v3.1.3",
+      "releaseUrl": "https://github.com/willmcpo/body-scroll-lock/releases/tag/v3.1.3",
+      "rawBody": "Fixes:\r\n* Scrollbar gap size issue\r\n* Re-deployed demos (simple and modal demos) to use the latest of BSL\r\n\r\nImprovements: \r\n* Auto updated bundle size in Readme",
+      "publishedAt": "2020-08-31T07:49:55Z",
+      "collectedAt": "2026-12-16T12:26:09.570Z",
+      "repository": "willmcpo/body-scroll-lock"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 30421945,
+      "evidenceSnippet": "* Scrollbar gap size issue"
+    },
+    "first": "G176 2:behavior | 修复滚动条空隙尺寸",
+    "second": "G176 2:behavior | 修复滚动条预留间隙大小问题",
+    "target": {
+      "releaseId": 30421945,
+      "line": 2,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "presentation_repair"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "Fixes 列表点明滚动条间隙尺寸问题，双评和提案可据此认定具体布局修复，未声称新的间隙尺寸。"
+  },
+  {
+    "id": "G184",
+    "index": 0,
+    "line": 3,
+    "packageName": "react-hot-loader",
+    "installedVersion": "4.12.21",
+    "targetVersion": "4.13.0",
+    "release": {
+      "releaseId": 31653226,
+      "tagName": "v4.13.0",
+      "releaseUrl": "https://github.com/gaearon/react-hot-loader/releases/tag/v4.13.0",
+      "rawBody": "### Bug Fixes\r\n\r\n* tailUpdate might be blocked by a PureComponent ([#1448](https://github.com/gaearon/react-hot-loader/issues/1448)) ([e44103a](https://github.com/gaearon/react-hot-loader/commit/e44103a))\r\n* provide \"hot fallback\" when module.hot is not truthy ([#1451](https://github.com/gaearon/react-hot-loader/issues/1451)) ([ec3447f](https://github.com/gaearon/react-hot-loader/commit/ec3447f))\r\n\r\n\r\n### Features\r\n\r\n* 😅 (partial) support for React 17 ([#1557](https://github.com/gaearon/react-hot-loader/issues/1557)) ([c05396b](https://github.com/gaearon/react-hot-loader/commit/c05396b)), closes [#1425](https://github.com/gaearon/react-hot-loader/issues/1425)\r\n",
+      "publishedAt": "2020-09-22T12:49:46Z",
+      "collectedAt": "2026-12-16T12:26:14.372Z",
+      "repository": "gaearon/react-hot-loader"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 31653226,
+      "evidenceSnippet": "* tailUpdate might be blocked by a PureComponent ([#1448](https://github.com/gaearon/react-hot-loader/issues/1448)) ([e44103a](https://github.com/gaearon/react-hot-loader/commit/e44103a))"
+    },
+    "first": "G184 3:behavior 4:behavior | 修复更新被阻塞及 module.hot 为假值时的回退",
+    "second": "G184 3:behavior 4:behavior | 修复 PureComponent 阻止更新和 module.hot 为假值时缺少回退",
+    "target": {
+      "releaseId": 31653226,
+      "line": 3,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "prospective_change"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "intermittent_failure"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "Bug Fixes 明列更新可能被 PureComponent 阻断的故障。might 限定故障发生概率，双评和提案认定行为修复有章节与具体症状支持。"
+  },
+  {
+    "id": "G184",
+    "index": 1,
+    "line": 4,
+    "packageName": "react-hot-loader",
+    "installedVersion": "4.12.21",
+    "targetVersion": "4.13.0",
+    "release": {
+      "releaseId": 31653226,
+      "tagName": "v4.13.0",
+      "releaseUrl": "https://github.com/gaearon/react-hot-loader/releases/tag/v4.13.0",
+      "rawBody": "### Bug Fixes\r\n\r\n* tailUpdate might be blocked by a PureComponent ([#1448](https://github.com/gaearon/react-hot-loader/issues/1448)) ([e44103a](https://github.com/gaearon/react-hot-loader/commit/e44103a))\r\n* provide \"hot fallback\" when module.hot is not truthy ([#1451](https://github.com/gaearon/react-hot-loader/issues/1451)) ([ec3447f](https://github.com/gaearon/react-hot-loader/commit/ec3447f))\r\n\r\n\r\n### Features\r\n\r\n* 😅 (partial) support for React 17 ([#1557](https://github.com/gaearon/react-hot-loader/issues/1557)) ([c05396b](https://github.com/gaearon/react-hot-loader/commit/c05396b)), closes [#1425](https://github.com/gaearon/react-hot-loader/issues/1425)\r\n",
+      "publishedAt": "2020-09-22T12:49:46Z",
+      "collectedAt": "2026-12-16T12:26:14.372Z",
+      "repository": "gaearon/react-hot-loader"
+    },
+    "proposalIndex": 1,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 31653226,
+      "evidenceSnippet": "* provide \"hot fallback\" when module.hot is not truthy ([#1451](https://github.com/gaearon/react-hot-loader/issues/1451)) ([ec3447f](https://github.com/gaearon/react-hot-loader/commit/ec3447f))"
+    },
+    "first": "G184 3:behavior 4:behavior | 修复更新被阻塞及 module.hot 为假值时的回退",
+    "second": "G184 3:behavior 4:behavior | 修复 PureComponent 阻止更新和 module.hot 为假值时缺少回退",
+    "target": {
+      "releaseId": 31653226,
+      "line": 4,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "conditional_fallback"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "Bug Fixes 明确在 module.hot 为假值时提供回退。双评和提案均有条件和实际处理动作支持。"
+  },
+  {
+    "id": "G194",
+    "index": 0,
+    "line": 6,
+    "packageName": "lambda-log",
+    "installedVersion": "3.0.1",
+    "targetVersion": "3.0.2",
+    "release": {
+      "releaseId": 50655344,
+      "tagName": "v3.0.2",
+      "releaseUrl": "https://github.com/KyleRoss/node-lambda-log/releases/tag/v3.0.2",
+      "rawBody": "## [3.0.2](https://github.com/KyleRoss/node-lambda-log/compare/v3.0.1...v3.0.2) (2021-10-01)\n\n\n### Bug Fixes\n\n* skip adding a toJSON method to errors that already have one ([#61](https://github.com/KyleRoss/node-lambda-log/issues/61)) ([5b03656](https://github.com/KyleRoss/node-lambda-log/commit/5b03656ee98d06a5f445e27933413d9189cc53da))\n\n\n\n",
+      "publishedAt": "2021-10-01T18:56:18Z",
+      "collectedAt": "2026-12-16T12:26:19.080Z",
+      "repository": "KyleRoss/node-lambda-log"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 50655344,
+      "evidenceSnippet": "* skip adding a toJSON method to errors that already have one ([#61](https://github.com/KyleRoss/node-lambda-log/issues/61)) ([5b03656](https://github.com/KyleRoss/node-lambda-log/commit/5b03656ee98d06a5f445e27933413d9189cc53da))"
+    },
+    "first": "G194 6:behavior | 已有 toJSON 的错误对象不再重复添加该方法",
+    "second": "G194 6:behavior | 错误对象已有 toJSON 时跳过添加",
+    "target": {
+      "releaseId": 50655344,
+      "line": 6,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "conditional_skip"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "已含 toJSON 的错误对象跳过添加该方法，具体条件与动作明确。双评与提案只认定行为，未推断方法是包导出。"
+  },
+  {
+    "id": "G196",
+    "index": 2,
+    "line": 7,
+    "packageName": "storybook-addon-remix-react-router",
+    "installedVersion": "7.0.0",
+    "targetVersion": "7.0.1",
+    "release": {
+      "releaseId": 467144711,
+      "tagName": "v7.0.1",
+      "releaseUrl": "https://github.com/JesusTheHun/storybook-addon-remix-react-router/releases/tag/v7.0.1",
+      "rawBody": "## [7.0.1](https://github.com/JesusTheHun/storybook-addon-remix-react-router/compare/v7.0.0...v7.0.1) (2026-12-03)\n\n### Bug Fixes\n\n* keep a story's router when its args change ([f3625f8](https://github.com/JesusTheHun/storybook-addon-remix-react-router/commit/f3625f863c5330ffca31946de27c6d9e2c389fc8))\n* keep rendering the stories selected after a story that throws ([dce2f1d](https://github.com/JesusTheHun/storybook-addon-remix-react-router/commit/dce2f1d62c32b2cdf354cb4ebe119c03e878b656))\n* pass the path params to the location path callback as strings ([bfc0f66](https://github.com/JesusTheHun/storybook-addon-remix-react-router/commit/bfc0f66c93ae5ad9097c51cfe2fdac00d0fcb498))\n* remount RouterProvider when the router changes ([6a33da8](https://github.com/JesusTheHun/storybook-addon-remix-react-router/commit/6a33da8268eb3448aa461c67e94b542e43fa7eda))",
+      "publishedAt": "2026-12-03T01:54:00Z",
+      "collectedAt": "2026-12-16T12:26:20.524Z",
+      "repository": "JesusTheHun/storybook-addon-remix-react-router"
+    },
+    "proposalIndex": 2,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 467144711,
+      "evidenceSnippet": "* pass the path params to the location path callback as strings ([bfc0f66](https://github.com/JesusTheHun/storybook-addon-remix-react-router/commit/bfc0f66c93ae5ad9097c51cfe2fdac00d0fcb498))"
+    },
+    "first": "G196 5:behavior 6:behavior 7:behavior 8:behavior | 修复路由保留、异常后渲染、参数类型和路由变更时重新挂载",
+    "second": "G196 5:behavior 6:behavior 7:behavior 8:behavior | 修复参数变动丢失路由、异常后续渲染、路径回调参数类型及路由变化后的重新挂载",
+    "target": {
+      "releaseId": 467144711,
+      "line": 7,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "data_transformation"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "明确路径参数以字符串传给回调。双评和提案所指的可观察数据类型有依据，回调未被当作命名导出。"
+  },
+  {
+    "id": "G197",
+    "index": 0,
+    "line": 4,
+    "packageName": "oxlint-plugin-complexity",
+    "installedVersion": "4.1.1",
+    "targetVersion": "4.2.0",
+    "release": {
+      "releaseId": 458343162,
+      "tagName": "v4.2.0",
+      "releaseUrl": "https://github.com/itaymendel/oxlint-plugin-complexity/releases/tag/v4.2.0",
+      "rawBody": "\n### Fixed\n\n- Print an extraction signature only when no hazard is found in applying it; otherwise list the hazard as an issue (#183).",
+      "publishedAt": "2026-11-25T16:19:20Z",
+      "collectedAt": "2026-12-16T12:26:20.540Z",
+      "repository": "itaymendel/oxlint-plugin-complexity"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 458343162,
+      "evidenceSnippet": "- Print an extraction signature only when no hazard is found in applying it; otherwise list the hazard as an issue (#183)."
+    },
+    "first": "G197 4:behavior | 检出风险时报告问题，仅无风险时打印签名",
+    "second": "G197 4:behavior | 仅在无风险时打印提取签名，有风险时列为问题",
+    "target": {
+      "releaseId": 458343162,
+      "line": 4,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "conditional_output"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "明确无风险才打印签名，否则把风险列为问题。双评与提案有可核实的条件分支和两种输出支持。"
+  },
+  {
+    "id": "G198",
+    "index": 0,
+    "line": 3,
+    "packageName": "hpagent",
+    "installedVersion": "1.1.0",
+    "targetVersion": "1.2.0",
+    "release": {
+      "releaseId": 81457923,
+      "tagName": "v1.2.0",
+      "releaseUrl": "https://github.com/delvedor/hpagent/releases/tag/v1.2.0",
+      "rawBody": "**Features:**\r\n- Add support for strict mode TS - #95\r\n- Clean up socket in case of a bad Proxy - #98",
+      "publishedAt": "2022-10-29T14:09:02Z",
+      "collectedAt": "2026-12-16T12:26:21.364Z",
+      "repository": "delvedor/hpagent"
+    },
+    "proposalIndex": 0,
+    "proposal": {
+      "changeType": "behavior",
+      "evidenceRef": "r1",
+      "exportName": null,
+      "importPath": null,
+      "releaseId": 81457923,
+      "evidenceSnippet": "- Clean up socket in case of a bad Proxy - #98"
+    },
+    "first": "G198 3:behavior | 代理异常时清理套接字",
+    "second": "G198 3:behavior | 代理异常时清理套接字",
+    "target": {
+      "releaseId": 81457923,
+      "line": 3,
+      "column": 3,
+      "changeType": "behavior",
+      "exportName": null,
+      "importPath": null,
+      "evidenceLevel": "insufficient"
+    },
+    "before": {
+      "kind": "rejected",
+      "reason": "no_observable_effect"
+    },
+    "after": {
+      "kind": "accepted",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_export_name",
+      "basis": "conditional_state"
+    },
+    "recovered": true,
+    "category": "verifier",
+    "reason": "代理异常时清理套接字的条件和资源释放动作都明确。双评与提案的行为判断成立，未据此推断公开接口。"
+  }
+]

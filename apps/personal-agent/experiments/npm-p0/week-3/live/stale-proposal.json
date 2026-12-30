@@ -1,0 +1,20 @@
+{
+  "phase": "proposal",
+  "request": "9efec5631ae63b1c746a9a70a7cb61e2facf7d82c2da0dbba377ecf7a1c82095",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"changes\":[{\"changeType\":\"behavior\",\"evidenceRef\":\"r1\",\"exportName\":\"intersects\",\"importPath\":null,\"line\":10},{\"changeType\":\"behavior\",\"evidenceRef\":\"r1\",\"exportName\":\"diff\",\"importPath\":null,\"line\":14}],\"reviewed\":[\"r1\"]}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 1333,
+      "output": 1056,
+      "total": 2389,
+      "cachedInput": 0,
+      "reasoning": 993
+    },
+    "microCny": 4024,
+    "bodyHash": "dfe017de9ab3bf6bc2d9dc071b941110d9b1e8c3d28f3b4c8d692693040bb4de",
+    "bytes": 5087,
+    "ms": 17984
+  }
+}

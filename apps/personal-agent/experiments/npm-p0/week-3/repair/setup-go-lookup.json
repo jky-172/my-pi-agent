@@ -1,0 +1,20 @@
+{
+  "slot": "lookup",
+  "request": "a3afcb902f5b0c179514a551ecc441139c6217b41c40b1f2f49e08d7446b300a",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"入口 semver 的 require 变更列表为空，已核实发布说明仅涉及 exportName inc 而代码中无对应绑定，且无检查日志，故证据不足。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[2,4,15],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 949,
+      "output": 1104,
+      "total": 2053,
+      "cachedInput": 0,
+      "reasoning": 1025
+    },
+    "microCny": 3851,
+    "bodyHash": "8135ea46d6d1e8a706ea30bb7d6c3caa470f8b374db2d19396403ef6e9aba151",
+    "bytes": 4862,
+    "ms": 18279
+  }
+}

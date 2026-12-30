@@ -1,0 +1,3934 @@
+{
+  "version": "w3-dev-1",
+  "rows": [
+    {
+      "caseId": "js-wacz",
+      "upstream": "isaacs/node-glob",
+      "tsNamed": false,
+      "group": "A",
+      "status": "unsupported",
+      "reason": "no_ts_named_import",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          }
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 0,
+      "microCny": 0
+    },
+    {
+      "caseId": "js-wacz",
+      "upstream": "isaacs/node-glob",
+      "tsNamed": false,
+      "group": "B",
+      "status": "completed",
+      "reason": "bound_package_change",
+      "decision": "risk",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "positive",
+      "top": [
+        {
+          "file": "index.js",
+          "line": 9,
+          "column": 8,
+          "kind": "import",
+          "entry": "glob",
+          "exportName": "default",
+          "members": []
+        },
+        {
+          "file": "index.js",
+          "line": 222,
+          "column": 28,
+          "kind": "call",
+          "entry": "glob",
+          "exportName": "default",
+          "members": [
+            "sync"
+          ]
+        },
+        {
+          "file": "index.test.js",
+          "line": 9,
+          "column": 8,
+          "kind": "import",
+          "entry": "glob",
+          "exportName": "default",
+          "members": []
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": true,
+          "knownTop": [
+            {
+              "file": "index.js",
+              "line": 9,
+              "column": 8,
+              "kind": "import",
+              "entry": "glob",
+              "exportName": "default",
+              "members": []
+            },
+            {
+              "file": "index.test.js",
+              "line": 9,
+              "column": 8,
+              "kind": "import",
+              "entry": "glob",
+              "exportName": "default",
+              "members": []
+            }
+          ],
+          "known": [
+            {
+              "file": "index.js",
+              "line": 9,
+              "column": 8,
+              "kind": "import",
+              "entry": "glob",
+              "exportName": "default",
+              "members": []
+            },
+            {
+              "file": "index.test.js",
+              "line": 9,
+              "column": 8,
+              "kind": "import",
+              "entry": "glob",
+              "exportName": "default",
+              "members": []
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [
+            {
+              "file": "index.js",
+              "line": 222,
+              "column": 33,
+              "kind": "member",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            },
+            {
+              "file": "index.test.js",
+              "line": 241,
+              "column": 32,
+              "kind": "member",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": true,
+          "knownTop": [
+            {
+              "file": "index.js",
+              "line": 222,
+              "column": 28,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            }
+          ],
+          "known": [
+            {
+              "file": "index.js",
+              "line": 222,
+              "column": 28,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            },
+            {
+              "file": "index.test.js",
+              "line": 241,
+              "column": 27,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [],
+      "reviewId": "8d73cc6a06b2f3ef",
+      "ms": 253.6801999999998,
+      "microCny": 0
+    },
+    {
+      "caseId": "js-wacz",
+      "upstream": "isaacs/node-glob",
+      "tsNamed": false,
+      "group": "C",
+      "status": "not_run",
+      "reason": "no_shared_proposal_or_paid_grant",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          }
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 0,
+      "microCny": 0
+    },
+    {
+      "caseId": "js-wacz",
+      "upstream": "isaacs/node-glob",
+      "tsNamed": false,
+      "group": "D",
+      "status": "completed",
+      "reason": "repeated_new_diagnostic",
+      "decision": "regression",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "positive",
+      "top": [
+        {
+          "file": "index.js",
+          "line": 9,
+          "column": 8,
+          "kind": "diagnostic",
+          "entry": "",
+          "exportName": "",
+          "members": []
+        }
+      ],
+      "locations": [
+        {
+          "kind": "diagnostic",
+          "complete": true,
+          "top3": true,
+          "knownTop": [
+            {
+              "file": "index.js",
+              "line": 9,
+              "column": 8,
+              "kind": "diagnostic",
+              "entry": "",
+              "exportName": "",
+              "members": []
+            }
+          ],
+          "known": [
+            {
+              "file": "index.js",
+              "line": 9,
+              "column": 8,
+              "kind": "diagnostic",
+              "entry": "",
+              "exportName": "",
+              "members": []
+            }
+          ],
+          "extras": [],
+          "strict": null
+        }
+      ],
+      "issues": [],
+      "reviewId": "6634432f900f97b2",
+      "ms": 40501,
+      "microCny": 0
+    },
+    {
+      "caseId": "js-wacz",
+      "upstream": "isaacs/node-glob",
+      "tsNamed": false,
+      "group": "E",
+      "status": "not_run",
+      "reason": "missing_C_and_paid_grant",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          }
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "diagnostic",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": null
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 0,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-go",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "A",
+      "status": "unsupported",
+      "reason": "no_ts_named_import",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 0,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-go",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "B",
+      "status": "completed",
+      "reason": "usage_without_proven_removal",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [
+        {
+          "file": "src/installer.ts",
+          "line": 4,
+          "column": 13,
+          "kind": "import",
+          "entry": "semver",
+          "exportName": "*",
+          "members": []
+        },
+        {
+          "file": "src/installer.ts",
+          "line": 352,
+          "column": 9,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "file": "src/installer.ts",
+          "line": 399,
+          "column": 22,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": false,
+          "top3": null,
+          "knownTop": [
+            {
+              "file": "src/installer.ts",
+              "line": 4,
+              "column": 13,
+              "kind": "import",
+              "entry": "semver",
+              "exportName": "*",
+              "members": []
+            }
+          ],
+          "known": [
+            {
+              "file": "src/installer.ts",
+              "line": 4,
+              "column": 13,
+              "kind": "import",
+              "entry": "semver",
+              "exportName": "*",
+              "members": []
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "member",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [
+            {
+              "file": "src/installer.ts",
+              "line": 399,
+              "column": 29,
+              "kind": "member",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "coerce"
+              ]
+            },
+            {
+              "file": "src/installer.ts",
+              "line": 478,
+              "column": 39,
+              "kind": "member",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "prerelease"
+              ]
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "call",
+          "complete": false,
+          "top3": null,
+          "knownTop": [
+            {
+              "file": "src/installer.ts",
+              "line": 399,
+              "column": 22,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "coerce"
+              ]
+            }
+          ],
+          "known": [
+            {
+              "file": "src/installer.ts",
+              "line": 399,
+              "column": 22,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "coerce"
+              ]
+            },
+            {
+              "file": "src/installer.ts",
+              "line": 478,
+              "column": 32,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "prerelease"
+              ]
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "7256d27c316a25ac",
+      "ms": 88.84970000000021,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-go",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "C",
+      "status": "not_run",
+      "reason": "no_shared_proposal_or_paid_grant",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "member",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "call",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 0,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-go",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "D",
+      "status": "completed",
+      "reason": "no_new_diagnostic",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "0bad1f5838b54ad9",
+      "ms": 145802,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-go",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "E",
+      "status": "not_run",
+      "reason": "missing_C_and_paid_grant",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "member",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "call",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 0,
+      "microCny": 0
+    },
+    {
+      "caseId": "checkout",
+      "upstream": "jest-community/eslint-plugin-jest",
+      "tsNamed": false,
+      "group": "A",
+      "status": "unsupported",
+      "reason": "no_ts_named_import",
+      "decision": "unknown",
+      "truth": "insufficient",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 0,
+      "microCny": 0
+    },
+    {
+      "caseId": "checkout",
+      "upstream": "jest-community/eslint-plugin-jest",
+      "tsNamed": false,
+      "group": "B",
+      "status": "completed",
+      "reason": "configuration_only",
+      "decision": "unknown",
+      "truth": "insufficient",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [
+        {
+          "file": ".eslintrc.json",
+          "line": 2,
+          "column": 16,
+          "kind": "config",
+          "entry": "eslint-plugin-jest",
+          "exportName": "jest",
+          "members": []
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "config",
+          "complete": true,
+          "top3": true,
+          "knownTop": [
+            {
+              "file": ".eslintrc.json",
+              "line": 2,
+              "column": 16,
+              "kind": "config",
+              "entry": "eslint-plugin-jest",
+              "exportName": "jest",
+              "members": []
+            }
+          ],
+          "known": [
+            {
+              "file": ".eslintrc.json",
+              "line": 2,
+              "column": 16,
+              "kind": "config",
+              "entry": "eslint-plugin-jest",
+              "exportName": "jest",
+              "members": []
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1
+          }
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "503314262aa7dd63",
+      "ms": 152.7428,
+      "microCny": 0
+    },
+    {
+      "caseId": "checkout",
+      "upstream": "jest-community/eslint-plugin-jest",
+      "tsNamed": false,
+      "group": "C",
+      "status": "not_run",
+      "reason": "no_shared_proposal_or_paid_grant",
+      "decision": "unknown",
+      "truth": "insufficient",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "config",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          }
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 0,
+      "microCny": 0
+    },
+    {
+      "caseId": "checkout",
+      "upstream": "jest-community/eslint-plugin-jest",
+      "tsNamed": false,
+      "group": "D",
+      "status": "completed",
+      "reason": "ENOTCACHED",
+      "decision": "unknown",
+      "truth": "insufficient",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "f517cf62fe4905dc",
+      "ms": 77604,
+      "microCny": 0
+    },
+    {
+      "caseId": "checkout",
+      "upstream": "jest-community/eslint-plugin-jest",
+      "tsNamed": false,
+      "group": "E",
+      "status": "not_run",
+      "reason": "missing_C_and_paid_grant",
+      "decision": "unknown",
+      "truth": "insufficient",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "config",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          }
+        },
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 0,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-python",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "A",
+      "status": "unsupported",
+      "reason": "no_ts_named_import",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 0,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-python",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "B",
+      "status": "completed",
+      "reason": "usage_without_proven_removal",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [
+        {
+          "file": "src/find-graalpy.ts",
+          "line": 10,
+          "column": 13,
+          "kind": "import",
+          "entry": "semver",
+          "exportName": "*",
+          "members": []
+        },
+        {
+          "file": "src/find-graalpy.ts",
+          "line": 104,
+          "column": 39,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "file": "src/find-pypy.ts",
+          "line": 14,
+          "column": 13,
+          "kind": "import",
+          "entry": "semver",
+          "exportName": "*",
+          "members": []
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [
+            {
+              "file": "src/utils.ts",
+              "line": 6,
+              "column": 13,
+              "kind": "import",
+              "entry": "semver",
+              "exportName": "*",
+              "members": []
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "member",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [
+            {
+              "file": "src/utils.ts",
+              "line": 68,
+              "column": 54,
+              "kind": "member",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "validRange"
+              ]
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "call",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [
+            {
+              "file": "src/utils.ts",
+              "line": 68,
+              "column": 47,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "validRange"
+              ]
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "c9c345ec5198a2ec",
+      "ms": 112.3445999999999,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-python",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "C",
+      "status": "not_run",
+      "reason": "no_shared_proposal_or_paid_grant",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "member",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "call",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 0,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-python",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "D",
+      "status": "completed",
+      "reason": "no_new_diagnostic",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "4f29f0db57a7c4ec",
+      "ms": 144354,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-python",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "E",
+      "status": "not_run",
+      "reason": "missing_C_and_paid_grant",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "member",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "call",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 0,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-node",
+      "upstream": "uuidjs/uuid",
+      "tsNamed": true,
+      "group": "A",
+      "status": "not_run",
+      "reason": "no_shared_proposal",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          }
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 0,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-node",
+      "upstream": "uuidjs/uuid",
+      "tsNamed": true,
+      "group": "B",
+      "status": "completed",
+      "reason": "usage_without_proven_removal",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [
+        {
+          "file": "src/distributions/base-distribution.ts",
+          "line": 1,
+          "column": 9,
+          "kind": "import",
+          "entry": "uuid",
+          "exportName": "v4",
+          "members": []
+        },
+        {
+          "file": "src/distributions/base-distribution.ts",
+          "line": 175,
+          "column": 40,
+          "kind": "call",
+          "entry": "uuid",
+          "exportName": "v4",
+          "members": []
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": true,
+          "knownTop": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 1,
+              "column": 9,
+              "kind": "import",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "known": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 1,
+              "column": 9,
+              "kind": "import",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": true,
+          "knownTop": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 175,
+              "column": 40,
+              "kind": "call",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "known": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 175,
+              "column": 40,
+              "kind": "call",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "fd5958c7203c2b3f",
+      "ms": 133.76249999999982,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-node",
+      "upstream": "uuidjs/uuid",
+      "tsNamed": true,
+      "group": "C",
+      "status": "not_run",
+      "reason": "no_shared_proposal_or_paid_grant",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          }
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 0,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-node",
+      "upstream": "uuidjs/uuid",
+      "tsNamed": true,
+      "group": "D",
+      "status": "completed",
+      "reason": "no_new_diagnostic",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "797e256a196d56e3",
+      "ms": 128500,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-node",
+      "upstream": "uuidjs/uuid",
+      "tsNamed": true,
+      "group": "E",
+      "status": "not_run",
+      "reason": "missing_C_and_paid_grant",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          }
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 0,
+      "microCny": 0
+    },
+    {
+      "caseId": "stale",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "A",
+      "status": "unsupported",
+      "reason": "no_ts_named_import",
+      "decision": "unknown",
+      "truth": "insufficient",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 0,
+      "microCny": 0
+    },
+    {
+      "caseId": "stale",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "B",
+      "status": "completed",
+      "reason": "no_direct_binding",
+      "decision": "unknown",
+      "truth": "insufficient",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "d41d5028c736c023",
+      "ms": 269.9104000000002,
+      "microCny": 0
+    },
+    {
+      "caseId": "stale",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "C",
+      "status": "not_run",
+      "reason": "no_shared_proposal_or_paid_grant",
+      "decision": "unknown",
+      "truth": "insufficient",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 0,
+      "microCny": 0
+    },
+    {
+      "caseId": "stale",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "D",
+      "status": "completed",
+      "reason": "no_new_diagnostic",
+      "decision": "unknown",
+      "truth": "insufficient",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "9c1f77cd66045cab",
+      "ms": 146777,
+      "microCny": 0
+    },
+    {
+      "caseId": "stale",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "E",
+      "status": "not_run",
+      "reason": "missing_C_and_paid_grant",
+      "decision": "unknown",
+      "truth": "insufficient",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 0,
+      "microCny": 0
+    }
+  ],
+  "controls": [
+    {
+      "caseId": "js-wacz",
+      "upstream": "isaacs/node-glob",
+      "tsNamed": false,
+      "group": "R",
+      "status": "completed",
+      "reason": "bound_package_change",
+      "decision": "risk",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "positive",
+      "top": [
+        {
+          "file": "index.js",
+          "line": 9,
+          "column": 8,
+          "kind": "import",
+          "entry": "glob",
+          "exportName": "default",
+          "members": []
+        },
+        {
+          "file": "index.js",
+          "line": 222,
+          "column": 28,
+          "kind": "call",
+          "entry": "glob",
+          "exportName": "default",
+          "members": [
+            "sync"
+          ]
+        },
+        {
+          "file": "index.test.js",
+          "line": 9,
+          "column": 8,
+          "kind": "import",
+          "entry": "glob",
+          "exportName": "default",
+          "members": []
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": true,
+          "knownTop": [
+            {
+              "file": "index.js",
+              "line": 9,
+              "column": 8,
+              "kind": "import",
+              "entry": "glob",
+              "exportName": "default",
+              "members": []
+            },
+            {
+              "file": "index.test.js",
+              "line": 9,
+              "column": 8,
+              "kind": "import",
+              "entry": "glob",
+              "exportName": "default",
+              "members": []
+            }
+          ],
+          "known": [
+            {
+              "file": "index.js",
+              "line": 9,
+              "column": 8,
+              "kind": "import",
+              "entry": "glob",
+              "exportName": "default",
+              "members": []
+            },
+            {
+              "file": "index.test.js",
+              "line": 9,
+              "column": 8,
+              "kind": "import",
+              "entry": "glob",
+              "exportName": "default",
+              "members": []
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [
+            {
+              "file": "index.js",
+              "line": 222,
+              "column": 33,
+              "kind": "member",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            },
+            {
+              "file": "index.test.js",
+              "line": 241,
+              "column": 32,
+              "kind": "member",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": true,
+          "knownTop": [
+            {
+              "file": "index.js",
+              "line": 222,
+              "column": 28,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            }
+          ],
+          "known": [
+            {
+              "file": "index.js",
+              "line": 222,
+              "column": 28,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            },
+            {
+              "file": "index.test.js",
+              "line": 241,
+              "column": 27,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [],
+      "reviewId": "1649067d0bfd565a",
+      "ms": 253.70339999999987,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-go",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "R",
+      "status": "completed",
+      "reason": "usage_without_proven_removal",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [
+        {
+          "file": "src/installer.ts",
+          "line": 399,
+          "column": 22,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "file": "src/installer.ts",
+          "line": 478,
+          "column": 32,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "prerelease"
+          ]
+        },
+        {
+          "file": "src/installer.ts",
+          "line": 4,
+          "column": 13,
+          "kind": "import",
+          "entry": "semver",
+          "exportName": "*",
+          "members": []
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": false,
+          "top3": null,
+          "knownTop": [
+            {
+              "file": "src/installer.ts",
+              "line": 4,
+              "column": 13,
+              "kind": "import",
+              "entry": "semver",
+              "exportName": "*",
+              "members": []
+            }
+          ],
+          "known": [
+            {
+              "file": "src/installer.ts",
+              "line": 4,
+              "column": 13,
+              "kind": "import",
+              "entry": "semver",
+              "exportName": "*",
+              "members": []
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "member",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [
+            {
+              "file": "src/installer.ts",
+              "line": 399,
+              "column": 29,
+              "kind": "member",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "coerce"
+              ]
+            },
+            {
+              "file": "src/installer.ts",
+              "line": 478,
+              "column": 39,
+              "kind": "member",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "prerelease"
+              ]
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "call",
+          "complete": false,
+          "top3": null,
+          "knownTop": [
+            {
+              "file": "src/installer.ts",
+              "line": 399,
+              "column": 22,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "coerce"
+              ]
+            },
+            {
+              "file": "src/installer.ts",
+              "line": 478,
+              "column": 32,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "prerelease"
+              ]
+            }
+          ],
+          "known": [
+            {
+              "file": "src/installer.ts",
+              "line": 399,
+              "column": 22,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "coerce"
+              ]
+            },
+            {
+              "file": "src/installer.ts",
+              "line": 478,
+              "column": 32,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "prerelease"
+              ]
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "0aaf6fcc3a0517b4",
+      "ms": 89.36210000000028,
+      "microCny": 0
+    },
+    {
+      "caseId": "checkout",
+      "upstream": "jest-community/eslint-plugin-jest",
+      "tsNamed": false,
+      "group": "R",
+      "status": "completed",
+      "reason": "configuration_only",
+      "decision": "unknown",
+      "truth": "insufficient",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [
+        {
+          "file": ".eslintrc.json",
+          "line": 2,
+          "column": 16,
+          "kind": "config",
+          "entry": "eslint-plugin-jest",
+          "exportName": "jest",
+          "members": []
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "config",
+          "complete": true,
+          "top3": true,
+          "knownTop": [
+            {
+              "file": ".eslintrc.json",
+              "line": 2,
+              "column": 16,
+              "kind": "config",
+              "entry": "eslint-plugin-jest",
+              "exportName": "jest",
+              "members": []
+            }
+          ],
+          "known": [
+            {
+              "file": ".eslintrc.json",
+              "line": 2,
+              "column": 16,
+              "kind": "config",
+              "entry": "eslint-plugin-jest",
+              "exportName": "jest",
+              "members": []
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1
+          }
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "4695b4dca47382ba",
+      "ms": 153.18489999999974,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-python",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "R",
+      "status": "completed",
+      "reason": "usage_without_proven_removal",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [
+        {
+          "file": "src/install-graalpy.ts",
+          "line": 212,
+          "column": 5,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "compare"
+          ]
+        },
+        {
+          "file": "src/install-pypy.ts",
+          "line": 221,
+          "column": 7,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "compare"
+          ]
+        },
+        {
+          "file": "src/install-pypy.ts",
+          "line": 225,
+          "column": 7,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "compare"
+          ]
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [
+            {
+              "file": "src/utils.ts",
+              "line": 6,
+              "column": 13,
+              "kind": "import",
+              "entry": "semver",
+              "exportName": "*",
+              "members": []
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "member",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [
+            {
+              "file": "src/utils.ts",
+              "line": 68,
+              "column": 54,
+              "kind": "member",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "validRange"
+              ]
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "call",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [
+            {
+              "file": "src/utils.ts",
+              "line": 68,
+              "column": 47,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "validRange"
+              ]
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "e8b32ef0d0142a2c",
+      "ms": 112.64199999999983,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-node",
+      "upstream": "uuidjs/uuid",
+      "tsNamed": true,
+      "group": "R",
+      "status": "completed",
+      "reason": "usage_without_proven_removal",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [
+        {
+          "file": "src/distributions/base-distribution.ts",
+          "line": 1,
+          "column": 9,
+          "kind": "import",
+          "entry": "uuid",
+          "exportName": "v4",
+          "members": []
+        },
+        {
+          "file": "src/distributions/base-distribution.ts",
+          "line": 175,
+          "column": 40,
+          "kind": "call",
+          "entry": "uuid",
+          "exportName": "v4",
+          "members": []
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": true,
+          "knownTop": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 1,
+              "column": 9,
+              "kind": "import",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "known": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 1,
+              "column": 9,
+              "kind": "import",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": true,
+          "knownTop": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 175,
+              "column": 40,
+              "kind": "call",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "known": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 175,
+              "column": 40,
+              "kind": "call",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "703b54a7b33ca618",
+      "ms": 133.91589999999997,
+      "microCny": 0
+    },
+    {
+      "caseId": "stale",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "R",
+      "status": "completed",
+      "reason": "no_direct_binding",
+      "decision": "unknown",
+      "truth": "insufficient",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "c15f76fbb8c14f78",
+      "ms": 270.02660000000014,
+      "microCny": 0
+    }
+  ],
+  "groups": [
+    {
+      "group": "A",
+      "planned": 6,
+      "completed": 0,
+      "failed": 0,
+      "timeout": 0,
+      "unsupported": 5,
+      "notRun": 1,
+      "missing": 0,
+      "top3": [
+        {
+          "kind": "import",
+          "rate": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          },
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 0,
+            "known": 0
+          }
+        }
+      ],
+      "strict": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "precision": null,
+        "recall": 0,
+        "f1": 0,
+        "fnr": 1,
+        "fpr": null
+      },
+      "impact": {
+        "regression": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "passed": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "insufficient": {
+          "total": 2,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 2
+        },
+        "sharedOnly": 4,
+        "coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "missed": 0,
+        "falseConfirmations": 0,
+        "forced": 0
+      },
+      "explanations": {
+        "checked": 0,
+        "withoutIssues": 0,
+        "missing": 0,
+        "wrong": 0,
+        "unsupported": 0,
+        "overclaim": 0
+      },
+      "cost": {
+        "ms": 0,
+        "microCny": 0
+      },
+      "macro": {
+        "upstreams": 4,
+        "kind": "import",
+        "top3": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "strictF1": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "coverage": {
+          "upstreams": 0,
+          "value": null
+        },
+        "recall": {
+          "upstreams": 0,
+          "value": null
+        }
+      }
+    },
+    {
+      "group": "B",
+      "planned": 6,
+      "completed": 6,
+      "failed": 0,
+      "timeout": 0,
+      "unsupported": 0,
+      "notRun": 0,
+      "missing": 0,
+      "top3": [
+        {
+          "kind": "import",
+          "rate": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "strict": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "fnr": 0,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 1,
+            "known": 2
+          }
+        },
+        {
+          "kind": "member",
+          "rate": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "strict": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "fnr": 0,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 0,
+            "known": 3
+          }
+        },
+        {
+          "kind": "call",
+          "rate": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "strict": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "fnr": 0,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 1,
+            "known": 3
+          }
+        },
+        {
+          "kind": "config",
+          "rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "strict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "fnr": 0.5,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 5,
+            "knownTop": 0,
+            "known": 0
+          }
+        }
+      ],
+      "strict": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1,
+        "recall": 0.9,
+        "f1": 0.9473684210526315,
+        "fnr": 0.1,
+        "fpr": null
+      },
+      "impact": {
+        "regression": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "passed": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "insufficient": {
+          "total": 2,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 2
+        },
+        "sharedOnly": 4,
+        "coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "missed": 0,
+        "falseConfirmations": 0,
+        "forced": 0
+      },
+      "explanations": {
+        "checked": 6,
+        "withoutIssues": 1,
+        "missing": 5,
+        "wrong": 0,
+        "unsupported": 0,
+        "overclaim": 0
+      },
+      "cost": {
+        "ms": 1011.2901999999999,
+        "microCny": 0
+      },
+      "macro": {
+        "upstreams": 4,
+        "kind": "call",
+        "top3": {
+          "upstreams": 2,
+          "value": 1
+        },
+        "strictF1": {
+          "upstreams": 3,
+          "value": 0.8888888888888888
+        },
+        "coverage": {
+          "upstreams": 0,
+          "value": null
+        },
+        "recall": {
+          "upstreams": 0,
+          "value": null
+        }
+      }
+    },
+    {
+      "group": "C",
+      "planned": 6,
+      "completed": 0,
+      "failed": 0,
+      "timeout": 0,
+      "unsupported": 0,
+      "notRun": 6,
+      "missing": 0,
+      "top3": [
+        {
+          "kind": "import",
+          "rate": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          },
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "member",
+          "rate": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "call",
+          "rate": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          },
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "config",
+          "rate": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 5,
+            "knownTop": 0,
+            "known": 0
+          }
+        }
+      ],
+      "strict": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 10,
+        "precision": null,
+        "recall": 0,
+        "f1": 0,
+        "fnr": 1,
+        "fpr": null
+      },
+      "impact": {
+        "regression": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "passed": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "insufficient": {
+          "total": 2,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 2
+        },
+        "sharedOnly": 4,
+        "coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "missed": 0,
+        "falseConfirmations": 0,
+        "forced": 0
+      },
+      "explanations": {
+        "checked": 0,
+        "withoutIssues": 0,
+        "missing": 0,
+        "wrong": 0,
+        "unsupported": 0,
+        "overclaim": 0
+      },
+      "cost": {
+        "ms": 0,
+        "microCny": 0
+      },
+      "macro": {
+        "upstreams": 4,
+        "kind": "call",
+        "top3": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "strictF1": {
+          "upstreams": 3,
+          "value": 0
+        },
+        "coverage": {
+          "upstreams": 0,
+          "value": null
+        },
+        "recall": {
+          "upstreams": 0,
+          "value": null
+        }
+      }
+    },
+    {
+      "group": "D",
+      "planned": 6,
+      "completed": 6,
+      "failed": 0,
+      "timeout": 0,
+      "unsupported": 0,
+      "notRun": 0,
+      "missing": 0,
+      "top3": [
+        {
+          "kind": "diagnostic",
+          "rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "strict": null,
+          "partial": {
+            "cases": 5,
+            "knownTop": 0,
+            "known": 0
+          }
+        }
+      ],
+      "strict": null,
+      "impact": {
+        "regression": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "passed": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "insufficient": {
+          "total": 2,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 2
+        },
+        "sharedOnly": 4,
+        "coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "missed": 0,
+        "falseConfirmations": 0,
+        "forced": 0
+      },
+      "explanations": {
+        "checked": 6,
+        "withoutIssues": 1,
+        "missing": 5,
+        "wrong": 0,
+        "unsupported": 0,
+        "overclaim": 0
+      },
+      "cost": {
+        "ms": 683538,
+        "microCny": 0
+      },
+      "macro": {
+        "upstreams": 4,
+        "kind": "diagnostic",
+        "top3": {
+          "upstreams": 1,
+          "value": 1
+        },
+        "strictF1": {
+          "upstreams": 0,
+          "value": null
+        },
+        "coverage": {
+          "upstreams": 0,
+          "value": null
+        },
+        "recall": {
+          "upstreams": 0,
+          "value": null
+        }
+      }
+    },
+    {
+      "group": "E",
+      "planned": 6,
+      "completed": 0,
+      "failed": 0,
+      "timeout": 0,
+      "unsupported": 0,
+      "notRun": 6,
+      "missing": 0,
+      "top3": [
+        {
+          "kind": "import",
+          "rate": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          },
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "member",
+          "rate": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "call",
+          "rate": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          },
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "config",
+          "rate": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 5,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "diagnostic",
+          "rate": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "strict": null,
+          "partial": {
+            "cases": 5,
+            "knownTop": 0,
+            "known": 0
+          }
+        }
+      ],
+      "strict": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 10,
+        "precision": null,
+        "recall": 0,
+        "f1": 0,
+        "fnr": 1,
+        "fpr": null
+      },
+      "impact": {
+        "regression": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "passed": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "insufficient": {
+          "total": 2,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 2
+        },
+        "sharedOnly": 4,
+        "coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "missed": 0,
+        "falseConfirmations": 0,
+        "forced": 0
+      },
+      "explanations": {
+        "checked": 0,
+        "withoutIssues": 0,
+        "missing": 0,
+        "wrong": 0,
+        "unsupported": 0,
+        "overclaim": 0
+      },
+      "cost": {
+        "ms": 0,
+        "microCny": 0
+      },
+      "macro": {
+        "upstreams": 4,
+        "kind": "call",
+        "top3": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "strictF1": {
+          "upstreams": 3,
+          "value": 0
+        },
+        "coverage": {
+          "upstreams": 0,
+          "value": null
+        },
+        "recall": {
+          "upstreams": 0,
+          "value": null
+        }
+      }
+    },
+    {
+      "group": "R",
+      "planned": 6,
+      "completed": 6,
+      "failed": 0,
+      "timeout": 0,
+      "unsupported": 0,
+      "notRun": 0,
+      "missing": 0,
+      "top3": [
+        {
+          "kind": "import",
+          "rate": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "strict": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "fnr": 0,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 1,
+            "known": 2
+          }
+        },
+        {
+          "kind": "member",
+          "rate": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "strict": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "fnr": 0,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 0,
+            "known": 3
+          }
+        },
+        {
+          "kind": "call",
+          "rate": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "strict": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "fnr": 0,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 2,
+            "known": 3
+          }
+        },
+        {
+          "kind": "config",
+          "rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "strict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "fnr": 0.5,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 5,
+            "knownTop": 0,
+            "known": 0
+          }
+        }
+      ],
+      "strict": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1,
+        "recall": 0.9,
+        "f1": 0.9473684210526315,
+        "fnr": 0.1,
+        "fpr": null
+      },
+      "impact": {
+        "regression": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "passed": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "insufficient": {
+          "total": 2,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 2
+        },
+        "sharedOnly": 4,
+        "coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "missed": 0,
+        "falseConfirmations": 0,
+        "forced": 0
+      },
+      "explanations": {
+        "checked": 6,
+        "withoutIssues": 1,
+        "missing": 5,
+        "wrong": 0,
+        "unsupported": 0,
+        "overclaim": 0
+      },
+      "cost": {
+        "ms": 1012.8348999999998,
+        "microCny": 0
+      },
+      "macro": {
+        "upstreams": 4,
+        "kind": "call",
+        "top3": {
+          "upstreams": 2,
+          "value": 1
+        },
+        "strictF1": {
+          "upstreams": 3,
+          "value": 0.8888888888888888
+        },
+        "coverage": {
+          "upstreams": 0,
+          "value": null
+        },
+        "recall": {
+          "upstreams": 0,
+          "value": null
+        }
+      }
+    }
+  ],
+  "screen": {
+    "queries": 16,
+    "retrieved": 80,
+    "distinct": 80,
+    "commitsChecked": 57,
+    "sourcesAttempted": 55,
+    "tlsRetries": 41,
+    "pairedArchives": 17,
+    "reasons": {
+      "title_or_subdirectory": 23,
+      "archive_unsupported": 4,
+      "multiple_roots_or_unsupported_config": 15,
+      "curl_63": 7,
+      "eligible": 11,
+      "commit_scope": 2,
+      "curl_22": 9,
+      "lock_mismatch": 1,
+      "license_pending": 1,
+      "check_pending": 3,
+      "lfs": 1,
+      "target_or_old_version": 1,
+      "missing_root": 1,
+      "direct_dependency": 1
+    },
+    "screenedOut": 69,
+    "newPending": 11,
+    "inheritedPending": 0,
+    "suspended": [
+      "npm-candidate-001"
+    ],
+    "history": {
+      "repositories": 1343,
+      "packages": 1160
+    },
+    "pending": 11,
+    "libraries": 7,
+    "missingLibraries": 1,
+    "vacancies": 13,
+    "signed": 0,
+    "frozen": false
+  },
+  "jelly": [
+    {
+      "projectId": "js-wacz",
+      "pattern": "call <glob>.sync",
+      "scanned": 10,
+      "local": {
+        "elapsedMs": 1180,
+        "peakKiB": 155512,
+        "calls": [
+          {
+            "file": "index.js",
+            "line": 222,
+            "column": 28
+          },
+          {
+            "file": "index.test.js",
+            "line": 241,
+            "column": 27
+          }
+        ],
+        "knownHits": [
+          {
+            "file": "index.js",
+            "line": 222,
+            "column": 28
+          },
+          {
+            "file": "index.test.js",
+            "line": 241,
+            "column": 27
+          }
+        ],
+        "knownMisses": [],
+        "unreviewed": []
+      },
+      "jelly": {
+        "elapsedMs": 1977,
+        "peakKiB": 175888,
+        "calls": [
+          {
+            "file": "index.js",
+            "line": 222,
+            "column": 28
+          },
+          {
+            "file": "index.test.js",
+            "line": 241,
+            "column": 27
+          }
+        ],
+        "knownHits": [
+          {
+            "file": "index.js",
+            "line": 222,
+            "column": 28
+          },
+          {
+            "file": "index.test.js",
+            "line": 241,
+            "column": 27
+          }
+        ],
+        "knownMisses": [],
+        "unreviewed": [],
+        "warnings": 8
+      }
+    },
+    {
+      "projectId": "setup-go",
+      "pattern": "call <semver>.coerce",
+      "scanned": 17,
+      "local": {
+        "elapsedMs": 1356,
+        "peakKiB": 156920,
+        "calls": [
+          {
+            "file": "src/installer.ts",
+            "line": 399,
+            "column": 22
+          }
+        ],
+        "knownHits": [
+          {
+            "file": "src/installer.ts",
+            "line": 399,
+            "column": 22
+          }
+        ],
+        "knownMisses": [],
+        "unreviewed": []
+      },
+      "jelly": {
+        "elapsedMs": 2154,
+        "peakKiB": 201044,
+        "calls": [
+          {
+            "file": "src/installer.ts",
+            "line": 399,
+            "column": 22
+          }
+        ],
+        "knownHits": [
+          {
+            "file": "src/installer.ts",
+            "line": 399,
+            "column": 22
+          }
+        ],
+        "knownMisses": [],
+        "unreviewed": [],
+        "warnings": 12
+      }
+    }
+  ]
+}

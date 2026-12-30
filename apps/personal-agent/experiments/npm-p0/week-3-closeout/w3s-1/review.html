@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>升级评测 · 单人复核</title>
+<style>
+*{box-sizing:border-box}body{background:#f3f5f4;color:#203a39;font:16px/1.6 system-ui,sans-serif;margin:auto;padding:18px;max-width:1160px}
+h1{font-size:26px}h2{font-size:19px;margin:.5em 0}small{color:#546a66}button,select,textarea,input{font:inherit;border:1px solid #b8c8c5;border-radius:7px;padding:7px;max-width:100%}
+button{cursor:pointer;background:#11635d;color:white}button:disabled{background:#728784;cursor:default}section,article,header{padding:16px 20px;border:1px solid #dae2e0;background:white;border-radius:12px}
+nav,header{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+nav{position:sticky;top:0;background:#f3f5f4;padding:12px 0;z-index:1}nav span{margin-right:auto;font-weight:600}
+main{display:grid;grid-template-columns:1fr 1fr;gap:14px}section,article{min-width:0}label{display:block;margin:8px 0}input[type=file],textarea{display:block;width:100%}
+pre{background:#f0f5f4;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere;max-height:390px;overflow:auto;padding:10px}
+#notice{color:#944519}fieldset{border:1px solid #cadbd8}fieldset label{display:inline-block;margin-right:12px}#hint{background:#fff5e3}
+@media(max-width:800px){main{grid-template-columns:1fr}nav{position:static}}
+</style></head><body>
+<h1>升级评测 · 单人复核</h1>
+<p>先独立判断，再对照 AI 建议。任何时刻可下载本地草稿。请勿把表单、原始日志或答案送入预测进程。</p>
+<header>
+<label>载入题单<input type="file" id="deck"></label><label>续审草稿<input type="file" id="resume" disabled></label><button id="demo">合成练习</button>
+</header>
+<nav><span id="progress">尚未载入</span><button id="prev">上一题</button><select id="jump" aria-label="题号"></select><button id="next">下一题</button>
+<button id="save" disabled>保存草稿</button><button id="finish" disabled>导出待签记录</button></nav>
+<p id="notice" role="status"></p><main><section id="facts"></section><article id="form"></article></main>
+<script id="local" type="application/json">null</script>
+<script>
+const get=id=>document.getElementById(id),kinds=['import','member','call','config','diagnostic'];
+let deck,answers=[],active=0,dirty=false;
+const choices={regression:'可复现回归',passed:'已测范围通过',insufficient:'证据不足'};
+const report=s=>get('notice').textContent=s;
+function blank(p){return {caseId:p.caseId,input:p.input,evidence:p.evidence,origin:'owner',review:'pending',at:'',versions:'',scope:'',reason:'',outcome:'',counterevidence:'',reviewer:'',dispute:'',original:'',resolution:'',sitesText:'[]',complete:[],first:{versions:'',locations:'',scope:'',outcome:'',reason:''},blind:null}}
+function matches(a,p){return a.caseId===p.caseId&&a.input===p.input&&a.evidence===p.evidence}
+function firstValid(b){return b&&b.versions==='verified'&&['complete','partial'].includes(b.locations)&&['gap','relevant'].includes(b.scope)&&Object.hasOwn(choices,b.outcome)&&b.reason.trim()}
+function valid(a){
+ try{
+ if(!firstValid(a.blind)||!Object.hasOwn(choices,a.outcome)||!['none','resolved'].includes(a.dispute)||!a.reviewer.trim())return false;
+ if(![a.versions,a.scope,a.reason,a.counterevidence,a.resolution].every(x=>x.trim()))return false;
+ if(a.dispute==='resolved'&&!a.original.trim()||a.outcome!==a.blind.outcome&&a.dispute!=='resolved')return false;
+ if(a.blind.scope==='gap'&&a.outcome!=='insufficient'||a.blind.locations==='partial'&&a.complete.includes('call'))return false;
+ const sites=JSON.parse(a.sitesText);
+ return Array.isArray(sites)&&sites.every(s=>s.file&&!s.file.startsWith('/')&&!s.file.split('/').includes('..')&&Number.isSafeInteger(s.line)&&s.line>0&&Number.isSafeInteger(s.column)&&s.column>0&&kinds.includes(s.kind)&&Array.isArray(s.members)&&typeof s.alias==='string'&&typeof s.entry==='string'&&typeof s.exportName==='string'&&['production','test','config'].includes(s.scope))
+ }catch{return false}
+}
+function update(){
+ const n=answers.filter(a=>a.review==='signed'&&valid(a)).length;
+ get('progress').textContent=(deck.mode==='formal'?'待签认':deck.mode==='demo'?'合成练习':'预审草稿')+' · '+n+' / '+answers.length+' 已核对';
+ get('finish').disabled=deck.mode!=='formal'||answers.length!==24||n!==24;
+ get('prev').disabled=active===0;get('next').disabled=active===answers.length-1
+}
+function load(d){
+ if(!['demo','preview','formal'].includes(d.mode)||d.batch!=='w3s-1'||!Array.isArray(d.items)||!d.items.length||new Set(d.items.map(p=>p.caseId)).size!==d.items.length||d.items.some(p=>!p.caseId||!p.input||!p.evidence))throw Error();
+ if(dirty&&!confirm('放弃未保存的更改？'))return;
+ deck=d;answers=d.items.map(blank);active=0;dirty=false;
+ get('jump').replaceChildren(...d.items.map((p,i)=>new Option((i+1)+' · '+p.caseId,i)));
+ get('resume').disabled=get('save').disabled=false;show()
+}
+function show(){
+ if(!deck)return;
+ const p=deck.items[active],a=answers[active],facts=get('facts'),form=get('form');
+ facts.replaceChildren();form.replaceChildren();report('');get('jump').value=String(active);
+ function put(root,tag,text){const el=document.createElement(tag);el.textContent=text;root.append(el);return el}
+ const add=(tag,text)=>put(form,tag,text);
+ put(facts,'h2',p.caseId+' · '+p.package+' '+p.from+' → '+p.to);
+ put(facts,'small',deck.mode==='formal'?'正式题单，导出后仍需本人签名。':'仅供预审，不能导出正式标签。');
+ put(facts,'pre',p.facts||'按原件摘要核查保管材料。');
+ put(facts,'pre','输入 '+p.input+'\n证据 '+p.evidence);
+ function edit(){dirty=true;a.review='pending';a.at='';report('');update()}
+ function field(obj,key,title,options){
+ const label=add('label',title+' ');
+ const el=document.createElement(options?'select':'textarea');
+ if(options){el.add(new Option('请选择',''));for(const [v,t] of Object.entries(options))el.add(new Option(t,v))}
+ else el.rows=key==='sitesText'?7:2;
+ el.value=obj[key];el.oninput=()=>{obj[key]=el.value;edit()};label.append(el)
+ }
+ add('h2','1　独立判断');
+ if(!a.blind){
+ field(a.first,'versions','两版锁、实际树或安装阻断原件',{verified:'已核对',pending:'仍需取证'});
+ field(a.first,'locations','位置覆盖',{complete:'已穷尽目标调用',partial:'仅部分或未知'});
+ field(a.first,'scope','检查范围',{relevant:'触及用法',gap:'有具体缺口'});
+ field(a.first,'outcome','初始判断',choices);
+ field(a.first,'reason','判断依据，未审请保留草稿');
+ const reveal=add('button','锁定初判并查看建议');reveal.id='reveal';
+ reveal.onclick=()=>{if(!firstValid(a.first)){report('请先核对版本、位置、检查范围并填写判断和依据。');return}
+ a.blind={...a.first,at:new Date().toISOString()};edit();show()};
+ update();return
+ }
+ add('pre',choices[a.blind.outcome]+' · '+a.blind.reason+'\n'+a.blind.at);
+ add('h2','2　比较建议');
+ const hint=add('pre',p.advice||'无 AI 建议，按原件独立复核。');hint.id='hint';
+ if(p.sites?.length){
+ const details=add('details','');put(details,'summary','查看候选位置，仅供逐行核对');put(details,'pre',JSON.stringify(p.sites,null,2))
+ }
+ add('h2','3　本人复核');
+ field(a,'versions','实际版本、两锁及传递变化');field(a,'scope','检查名称、覆盖范围与限制');
+ field(a,'outcome','最终结论',choices);field(a,'reason','独立证据和理由');field(a,'counterevidence','反证与缺口');
+ add('small','位置数组使用旧源码 1 起始行列，配置、导入、故障点和调用分别登记。');
+ add('pre',JSON.stringify({file:'src/demo.ts',line:2,column:1,kind:'call',scope:'production',entry:p.package,alias:'lib',exportName:'default',members:[]}));
+ field(a,'sitesText','位置 JSON，无位置填 []');
+ const box=add('fieldset','已穷尽类别　');
+ for(const k of kinds){const l=put(box,'label',k),el=document.createElement('input');el.type='checkbox';el.checked=a.complete.includes(k);
+ el.onchange=()=>{a.complete=el.checked?[...a.complete,k]:a.complete.filter(x=>x!==k);edit()};l.prepend(el)}
+ field(a,'dispute','争议状态',{none:'无争议',open:'待处理',resolved:'已裁定'});
+ field(a,'original','分歧时保留原判断及出处');field(a,'resolution','与建议的差异及最终裁定依据');field(a,'reviewer','所有者标识');
+ const confirm=add('button','本人已核对本题');confirm.id='approve';
+ confirm.onclick=()=>{if(!valid(a)){report('请补全判断、证据、位置和裁定。部分位置不能声明完整调用，修改初判须记录裁定。');return}
+ a.at=new Date().toISOString();a.review='signed';dirty=true;update();report('本题已核对，修改会撤销确认。')};update()
+}
+function read(id,fn){get(id).onchange=async e=>{try{const file=e.target.files[0];if(file)fn(JSON.parse(await file.text()))}catch{report('文件无效或材料版本不匹配。')}e.target.value=''}}
+read('deck',load);
+read('resume',d=>{
+ if(d.batch!==deck.batch||d.mode!==deck.mode||d.answers.length!==answers.length||d.answers.some((a,i)=>!matches(a,deck.items[i])||!a.first||!Array.isArray(a.complete)||a.origin!=='owner'))throw Error();
+ if(dirty&&!confirm('覆盖未保存的更改？'))return;
+ answers=d.answers;dirty=false;show();report('已恢复草稿')
+});
+function download(name,text){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'application/octet-stream'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500);dirty=false}
+get('save').onclick=()=>download('w3s-draft.json',JSON.stringify({batch:deck.batch,mode:deck.mode,answers},null,2));
+get('finish').onclick=()=>{update();if(!get('finish').disabled)download('labels.jsonl',answers.map(({sitesText,first,...a})=>JSON.stringify({...a,sites:JSON.parse(sitesText)})+'\n').join(''))};
+get('jump').onchange=e=>{active=Number(e.target.value);show()};
+get('prev').onclick=()=>{if(active>0){active--;show()}};
+get('next').onclick=()=>{if(active+1<answers.length){active++;show()}};
+get('demo').onclick=()=>load({batch:'w3s-1',mode:'demo',items:[{caseId:'demo',input:'示例输入',evidence:'示例证据',package:'sample-lib',from:'1.0.0',to:'2.0.0',facts:'安装树符合两锁。独立加载检查，旧版两次通过，目标两次在第 3 行同一入口加载失败。第 22 行有未执行的关联调用。',advice:'AI 建议为可复现回归。请区分加载故障和后续调用。'}]});
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}};
+const local=JSON.parse(get('local').textContent);if(local)load(local)
+</script></body></html>

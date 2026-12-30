@@ -1,0 +1,38 @@
+{
+  "registeredAt": "2026-12-16 10:58:09 UTC",
+  "experiment": "flash-200",
+  "base": "880f49ebc2f41edb82511ab0406df48f84d3be61",
+  "parent": "flash-upstream",
+  "parentZipSha256": "116825dedc06136b4b1144e6d44b81e772c55aaa08ef6512240a22071560d165",
+  "parentManifest": "e09bc319993ff0f1d8692c17102bdc373b78638bb259af9b7868ba6e3556b4a9",
+  "model": "zai-org/GLM-5.3-Flash",
+  "provider": "siliconflow",
+  "prompt": "single-lines-1",
+  "temperature": 0,
+  "policy": "optimized",
+  "enableThinking": false,
+  "thinkingBudget": 1024,
+  "outputCap": 2048,
+  "requestMs": 120000,
+  "idleMs": 45000,
+  "attemptsPerSample": 1,
+  "capMicroCny": 20000000,
+  "openingMicroCny": 9527215,
+  "uncertainChargeMicroCny": 149914,
+  "holdout": 200,
+  "development": "All prior cohorts, known candidate repositories and package identities excluded. No tuning on new releases. Original downstream holdout untouched.",
+  "sampling": [
+    "Public GitHub releases before 2026-12-16T00:00:00Z from npm projects. One per canonical repo and package. Exclude historical IDs, normalized bodies and release templates. Order candidate repositories by seeded hash and favor owner diversity.",
+    "Latest eligible stable semver tag in first 100, valid prior stable npm version with earlier publish date, both mapped to the same repository. English-language short notes, full body <=1400 UTF-8 bytes, 1-4 substantive lines after dropping headings and attributions for screening only. No link-only notes, code fences, confidential or security-sensitive material. No changes to original text.",
+    "May extend the candidate pool before input lock if insufficient. Select without labels or predictions. If collection fails, document it. No replacement after selection. Publish provenance and isolated input hashes."
+  ],
+  "labels": [
+    "Two blind AI reviews based only on release text and public package metadata before inference. Not human gold. Review differences withheld at line level and reported separately. Scoring identical to frozen claims.ts. No labels in the inference payload.",
+    "Removal of public API -> removal, explicit deprecation -> deprecation, renames or planned removals as stated, runtime/module or other explicit incompatibility -> breaking, concrete externally observable change including behavior fixes -> behavior. Ignore purely additive features, docs, maintenance or perf. No guessing symbol or path. First character after trimming and removing list marker."
+  ],
+  "analysis": [
+    "Primary metric is pooled C7 exact upstream F1. Secondary A rules, B line proposals and C6 from the very same requests. Keep failures as empty predictions with missed positives. Report dispatch, valid, unknown and pure-negative false alarms separately. No unbounded true negative rate.",
+    "Report paired C7-C6 F1 delta and percentile 95% bootstrap intervals over 200 repositories, 5000 resamples. Report disagreements, draft A/B sensitivity and historical regression separately. No downstream or model-training contamination claims.",
+    "Check prior diagnostic gate on this set: all completed, nonempty positive and negative groups, at least one correct raw target, no correct B lost by C7, no introduced FP or pure-negative false alarms. No post hoc tuning. Report failures without retries."
+  ]
+}

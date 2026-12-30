@@ -1,0 +1,5752 @@
+{
+  "rows": [
+    {
+      "caseId": "js-wacz",
+      "upstream": "isaacs/node-glob",
+      "tsNamed": false,
+      "group": "A",
+      "status": "unsupported",
+      "reason": "no_ts_named_import",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          }
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 0,
+      "microCny": 0
+    },
+    {
+      "caseId": "js-wacz",
+      "upstream": "isaacs/node-glob",
+      "tsNamed": false,
+      "group": "B",
+      "status": "completed",
+      "reason": "bound_package_change",
+      "decision": "risk",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "positive",
+      "top": [
+        {
+          "file": "index.js",
+          "line": 9,
+          "column": 8,
+          "kind": "import",
+          "entry": "glob",
+          "exportName": "default",
+          "members": []
+        },
+        {
+          "file": "index.js",
+          "line": 222,
+          "column": 28,
+          "kind": "call",
+          "entry": "glob",
+          "exportName": "default",
+          "members": [
+            "sync"
+          ]
+        },
+        {
+          "file": "index.test.js",
+          "line": 9,
+          "column": 8,
+          "kind": "import",
+          "entry": "glob",
+          "exportName": "default",
+          "members": []
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": true,
+          "knownTop": [
+            {
+              "file": "index.js",
+              "line": 9,
+              "column": 8,
+              "kind": "import",
+              "entry": "glob",
+              "exportName": "default",
+              "members": []
+            },
+            {
+              "file": "index.test.js",
+              "line": 9,
+              "column": 8,
+              "kind": "import",
+              "entry": "glob",
+              "exportName": "default",
+              "members": []
+            }
+          ],
+          "known": [
+            {
+              "file": "index.js",
+              "line": 9,
+              "column": 8,
+              "kind": "import",
+              "entry": "glob",
+              "exportName": "default",
+              "members": []
+            },
+            {
+              "file": "index.test.js",
+              "line": 9,
+              "column": 8,
+              "kind": "import",
+              "entry": "glob",
+              "exportName": "default",
+              "members": []
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [
+            {
+              "file": "index.js",
+              "line": 222,
+              "column": 33,
+              "kind": "member",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            },
+            {
+              "file": "index.test.js",
+              "line": 241,
+              "column": 32,
+              "kind": "member",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": true,
+          "knownTop": [
+            {
+              "file": "index.js",
+              "line": 222,
+              "column": 28,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            }
+          ],
+          "known": [
+            {
+              "file": "index.js",
+              "line": 222,
+              "column": 28,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            },
+            {
+              "file": "index.test.js",
+              "line": 241,
+              "column": 27,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [],
+      "reviewId": "8d73cc6a06b2f3ef",
+      "ms": 253.6801999999998,
+      "microCny": 0
+    },
+    {
+      "caseId": "js-wacz",
+      "upstream": "isaacs/node-glob",
+      "tsNamed": false,
+      "group": "C",
+      "status": "failed",
+      "reason": "invalid_choice",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          }
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 18650,
+      "microCny": 3616
+    },
+    {
+      "caseId": "js-wacz",
+      "upstream": "isaacs/node-glob",
+      "tsNamed": false,
+      "group": "D",
+      "status": "completed",
+      "reason": "repeated_new_diagnostic",
+      "decision": "regression",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "positive",
+      "top": [
+        {
+          "file": "index.js",
+          "line": 9,
+          "column": 8,
+          "kind": "diagnostic",
+          "entry": "",
+          "exportName": "",
+          "members": []
+        }
+      ],
+      "locations": [
+        {
+          "kind": "diagnostic",
+          "complete": true,
+          "top3": true,
+          "knownTop": [
+            {
+              "file": "index.js",
+              "line": 9,
+              "column": 8,
+              "kind": "diagnostic",
+              "entry": "",
+              "exportName": "",
+              "members": []
+            }
+          ],
+          "known": [
+            {
+              "file": "index.js",
+              "line": 9,
+              "column": 8,
+              "kind": "diagnostic",
+              "entry": "",
+              "exportName": "",
+              "members": []
+            }
+          ],
+          "extras": [],
+          "strict": null
+        }
+      ],
+      "issues": [],
+      "reviewId": "6634432f900f97b2",
+      "ms": 40501,
+      "microCny": 0
+    },
+    {
+      "caseId": "js-wacz",
+      "upstream": "isaacs/node-glob",
+      "tsNamed": false,
+      "group": "E",
+      "status": "not_run",
+      "reason": "missing_C",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          }
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "diagnostic",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": null
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 18650,
+      "microCny": 3616
+    },
+    {
+      "caseId": "js-wacz",
+      "upstream": "isaacs/node-glob",
+      "tsNamed": false,
+      "group": "R",
+      "status": "completed",
+      "reason": "bound_package_change",
+      "decision": "risk",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "positive",
+      "top": [
+        {
+          "file": "index.js",
+          "line": 9,
+          "column": 8,
+          "kind": "import",
+          "entry": "glob",
+          "exportName": "default",
+          "members": []
+        },
+        {
+          "file": "index.js",
+          "line": 222,
+          "column": 28,
+          "kind": "call",
+          "entry": "glob",
+          "exportName": "default",
+          "members": [
+            "sync"
+          ]
+        },
+        {
+          "file": "index.test.js",
+          "line": 9,
+          "column": 8,
+          "kind": "import",
+          "entry": "glob",
+          "exportName": "default",
+          "members": []
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": true,
+          "knownTop": [
+            {
+              "file": "index.js",
+              "line": 9,
+              "column": 8,
+              "kind": "import",
+              "entry": "glob",
+              "exportName": "default",
+              "members": []
+            },
+            {
+              "file": "index.test.js",
+              "line": 9,
+              "column": 8,
+              "kind": "import",
+              "entry": "glob",
+              "exportName": "default",
+              "members": []
+            }
+          ],
+          "known": [
+            {
+              "file": "index.js",
+              "line": 9,
+              "column": 8,
+              "kind": "import",
+              "entry": "glob",
+              "exportName": "default",
+              "members": []
+            },
+            {
+              "file": "index.test.js",
+              "line": 9,
+              "column": 8,
+              "kind": "import",
+              "entry": "glob",
+              "exportName": "default",
+              "members": []
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [
+            {
+              "file": "index.js",
+              "line": 222,
+              "column": 33,
+              "kind": "member",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            },
+            {
+              "file": "index.test.js",
+              "line": 241,
+              "column": 32,
+              "kind": "member",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": true,
+          "knownTop": [
+            {
+              "file": "index.js",
+              "line": 222,
+              "column": 28,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            }
+          ],
+          "known": [
+            {
+              "file": "index.js",
+              "line": 222,
+              "column": 28,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            },
+            {
+              "file": "index.test.js",
+              "line": 241,
+              "column": 27,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [],
+      "reviewId": "1649067d0bfd565a",
+      "ms": 253.70339999999987,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-go",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "A",
+      "status": "unsupported",
+      "reason": "no_ts_named_import",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 19922,
+      "microCny": 6085
+    },
+    {
+      "caseId": "setup-go",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "B",
+      "status": "completed",
+      "reason": "usage_without_proven_removal",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [
+        {
+          "file": "src/installer.ts",
+          "line": 4,
+          "column": 13,
+          "kind": "import",
+          "entry": "semver",
+          "exportName": "*",
+          "members": []
+        },
+        {
+          "file": "src/installer.ts",
+          "line": 352,
+          "column": 9,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "file": "src/installer.ts",
+          "line": 399,
+          "column": 22,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": false,
+          "top3": null,
+          "knownTop": [
+            {
+              "file": "src/installer.ts",
+              "line": 4,
+              "column": 13,
+              "kind": "import",
+              "entry": "semver",
+              "exportName": "*",
+              "members": []
+            }
+          ],
+          "known": [
+            {
+              "file": "src/installer.ts",
+              "line": 4,
+              "column": 13,
+              "kind": "import",
+              "entry": "semver",
+              "exportName": "*",
+              "members": []
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "member",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [
+            {
+              "file": "src/installer.ts",
+              "line": 399,
+              "column": 29,
+              "kind": "member",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "coerce"
+              ]
+            },
+            {
+              "file": "src/installer.ts",
+              "line": 478,
+              "column": 39,
+              "kind": "member",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "prerelease"
+              ]
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "call",
+          "complete": false,
+          "top3": null,
+          "knownTop": [
+            {
+              "file": "src/installer.ts",
+              "line": 399,
+              "column": 22,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "coerce"
+              ]
+            }
+          ],
+          "known": [
+            {
+              "file": "src/installer.ts",
+              "line": 399,
+              "column": 22,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "coerce"
+              ]
+            },
+            {
+              "file": "src/installer.ts",
+              "line": 478,
+              "column": 32,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "prerelease"
+              ]
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "7256d27c316a25ac",
+      "ms": 88.84970000000021,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-go",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "C",
+      "status": "completed",
+      "reason": "abstain",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [
+        {
+          "file": "src/installer.ts",
+          "line": 352,
+          "column": 9,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "file": "src/installer.ts",
+          "line": 399,
+          "column": 22,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "file": "src/main.ts",
+          "line": 49,
+          "column": 11,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "lt"
+          ]
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "member",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "call",
+          "complete": false,
+          "top3": null,
+          "knownTop": [
+            {
+              "file": "src/installer.ts",
+              "line": 399,
+              "column": 22,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "coerce"
+              ]
+            }
+          ],
+          "known": [
+            {
+              "file": "src/installer.ts",
+              "line": 399,
+              "column": 22,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "coerce"
+              ]
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "9f4c6fd13e242d08",
+      "ms": 39198,
+      "microCny": 9857
+    },
+    {
+      "caseId": "setup-go",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "D",
+      "status": "completed",
+      "reason": "no_new_diagnostic",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "0bad1f5838b54ad9",
+      "ms": 145802,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-go",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "E",
+      "status": "completed",
+      "reason": "public_check_only",
+      "decision": "passed",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "negative",
+      "top": [
+        {
+          "file": "src/installer.ts",
+          "line": 352,
+          "column": 9,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "file": "src/installer.ts",
+          "line": 399,
+          "column": 22,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "file": "src/main.ts",
+          "line": 49,
+          "column": 11,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "lt"
+          ]
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "member",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "call",
+          "complete": false,
+          "top3": null,
+          "knownTop": [
+            {
+              "file": "src/installer.ts",
+              "line": 399,
+              "column": 22,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "coerce"
+              ]
+            }
+          ],
+          "known": [
+            {
+              "file": "src/installer.ts",
+              "line": 399,
+              "column": 22,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "coerce"
+              ]
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": 0,
+          "reason": "unsupported"
+        }
+      ],
+      "reviewId": "0e21711a7d0afd16",
+      "ms": 58569,
+      "microCny": 13722
+    },
+    {
+      "caseId": "setup-go",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "R",
+      "status": "completed",
+      "reason": "usage_without_proven_removal",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [
+        {
+          "file": "src/installer.ts",
+          "line": 399,
+          "column": 22,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "file": "src/installer.ts",
+          "line": 478,
+          "column": 32,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "prerelease"
+          ]
+        },
+        {
+          "file": "src/installer.ts",
+          "line": 4,
+          "column": 13,
+          "kind": "import",
+          "entry": "semver",
+          "exportName": "*",
+          "members": []
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": false,
+          "top3": null,
+          "knownTop": [
+            {
+              "file": "src/installer.ts",
+              "line": 4,
+              "column": 13,
+              "kind": "import",
+              "entry": "semver",
+              "exportName": "*",
+              "members": []
+            }
+          ],
+          "known": [
+            {
+              "file": "src/installer.ts",
+              "line": 4,
+              "column": 13,
+              "kind": "import",
+              "entry": "semver",
+              "exportName": "*",
+              "members": []
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "member",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [
+            {
+              "file": "src/installer.ts",
+              "line": 399,
+              "column": 29,
+              "kind": "member",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "coerce"
+              ]
+            },
+            {
+              "file": "src/installer.ts",
+              "line": 478,
+              "column": 39,
+              "kind": "member",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "prerelease"
+              ]
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "call",
+          "complete": false,
+          "top3": null,
+          "knownTop": [
+            {
+              "file": "src/installer.ts",
+              "line": 399,
+              "column": 22,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "coerce"
+              ]
+            },
+            {
+              "file": "src/installer.ts",
+              "line": 478,
+              "column": 32,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "prerelease"
+              ]
+            }
+          ],
+          "known": [
+            {
+              "file": "src/installer.ts",
+              "line": 399,
+              "column": 22,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "coerce"
+              ]
+            },
+            {
+              "file": "src/installer.ts",
+              "line": 478,
+              "column": 32,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "prerelease"
+              ]
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "0aaf6fcc3a0517b4",
+      "ms": 89.36210000000028,
+      "microCny": 0
+    },
+    {
+      "caseId": "checkout",
+      "upstream": "jest-community/eslint-plugin-jest",
+      "tsNamed": false,
+      "group": "A",
+      "status": "unsupported",
+      "reason": "no_ts_named_import",
+      "decision": "unknown",
+      "truth": "insufficient",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 22443,
+      "microCny": 5874
+    },
+    {
+      "caseId": "checkout",
+      "upstream": "jest-community/eslint-plugin-jest",
+      "tsNamed": false,
+      "group": "B",
+      "status": "completed",
+      "reason": "configuration_only",
+      "decision": "unknown",
+      "truth": "insufficient",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [
+        {
+          "file": ".eslintrc.json",
+          "line": 2,
+          "column": 16,
+          "kind": "config",
+          "entry": "eslint-plugin-jest",
+          "exportName": "jest",
+          "members": []
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "config",
+          "complete": true,
+          "top3": true,
+          "knownTop": [
+            {
+              "file": ".eslintrc.json",
+              "line": 2,
+              "column": 16,
+              "kind": "config",
+              "entry": "eslint-plugin-jest",
+              "exportName": "jest",
+              "members": []
+            }
+          ],
+          "known": [
+            {
+              "file": ".eslintrc.json",
+              "line": 2,
+              "column": 16,
+              "kind": "config",
+              "entry": "eslint-plugin-jest",
+              "exportName": "jest",
+              "members": []
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1
+          }
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "503314262aa7dd63",
+      "ms": 152.7428,
+      "microCny": 0
+    },
+    {
+      "caseId": "checkout",
+      "upstream": "jest-community/eslint-plugin-jest",
+      "tsNamed": false,
+      "group": "C",
+      "status": "completed",
+      "reason": "abstain",
+      "decision": "unknown",
+      "truth": "insufficient",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [
+        {
+          "file": ".eslintrc.json",
+          "line": 2,
+          "column": 16,
+          "kind": "config",
+          "entry": "eslint-plugin-jest",
+          "exportName": "jest",
+          "members": []
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "config",
+          "complete": true,
+          "top3": true,
+          "knownTop": [
+            {
+              "file": ".eslintrc.json",
+              "line": 2,
+              "column": 16,
+              "kind": "config",
+              "entry": "eslint-plugin-jest",
+              "exportName": "jest",
+              "members": []
+            }
+          ],
+          "known": [
+            {
+              "file": ".eslintrc.json",
+              "line": 2,
+              "column": 16,
+              "kind": "config",
+              "entry": "eslint-plugin-jest",
+              "exportName": "jest",
+              "members": []
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1
+          }
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "175a295c9ca2d236",
+      "ms": 41550,
+      "microCny": 9297
+    },
+    {
+      "caseId": "checkout",
+      "upstream": "jest-community/eslint-plugin-jest",
+      "tsNamed": false,
+      "group": "D",
+      "status": "completed",
+      "reason": "ENOTCACHED",
+      "decision": "unknown",
+      "truth": "insufficient",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "f517cf62fe4905dc",
+      "ms": 77604,
+      "microCny": 0
+    },
+    {
+      "caseId": "checkout",
+      "upstream": "jest-community/eslint-plugin-jest",
+      "tsNamed": false,
+      "group": "E",
+      "status": "completed",
+      "reason": "abstain",
+      "decision": "unknown",
+      "truth": "insufficient",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [
+        {
+          "file": ".eslintrc.json",
+          "line": 2,
+          "column": 16,
+          "kind": "config",
+          "entry": "eslint-plugin-jest",
+          "exportName": "jest",
+          "members": []
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "config",
+          "complete": true,
+          "top3": true,
+          "knownTop": [
+            {
+              "file": ".eslintrc.json",
+              "line": 2,
+              "column": 16,
+              "kind": "config",
+              "entry": "eslint-plugin-jest",
+              "exportName": "jest",
+              "members": []
+            }
+          ],
+          "known": [
+            {
+              "file": ".eslintrc.json",
+              "line": 2,
+              "column": 16,
+              "kind": "config",
+              "entry": "eslint-plugin-jest",
+              "exportName": "jest",
+              "members": []
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1
+          }
+        },
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "dd08305731ae2b71",
+      "ms": 60319,
+      "microCny": 12746
+    },
+    {
+      "caseId": "checkout",
+      "upstream": "jest-community/eslint-plugin-jest",
+      "tsNamed": false,
+      "group": "R",
+      "status": "completed",
+      "reason": "configuration_only",
+      "decision": "unknown",
+      "truth": "insufficient",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [
+        {
+          "file": ".eslintrc.json",
+          "line": 2,
+          "column": 16,
+          "kind": "config",
+          "entry": "eslint-plugin-jest",
+          "exportName": "jest",
+          "members": []
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "config",
+          "complete": true,
+          "top3": true,
+          "knownTop": [
+            {
+              "file": ".eslintrc.json",
+              "line": 2,
+              "column": 16,
+              "kind": "config",
+              "entry": "eslint-plugin-jest",
+              "exportName": "jest",
+              "members": []
+            }
+          ],
+          "known": [
+            {
+              "file": ".eslintrc.json",
+              "line": 2,
+              "column": 16,
+              "kind": "config",
+              "entry": "eslint-plugin-jest",
+              "exportName": "jest",
+              "members": []
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1
+          }
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "4695b4dca47382ba",
+      "ms": 153.18489999999974,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-python",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "A",
+      "status": "unsupported",
+      "reason": "no_ts_named_import",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 19790,
+      "microCny": 5393
+    },
+    {
+      "caseId": "setup-python",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "B",
+      "status": "completed",
+      "reason": "usage_without_proven_removal",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [
+        {
+          "file": "src/find-graalpy.ts",
+          "line": 10,
+          "column": 13,
+          "kind": "import",
+          "entry": "semver",
+          "exportName": "*",
+          "members": []
+        },
+        {
+          "file": "src/find-graalpy.ts",
+          "line": 104,
+          "column": 39,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "file": "src/find-pypy.ts",
+          "line": 14,
+          "column": 13,
+          "kind": "import",
+          "entry": "semver",
+          "exportName": "*",
+          "members": []
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [
+            {
+              "file": "src/utils.ts",
+              "line": 6,
+              "column": 13,
+              "kind": "import",
+              "entry": "semver",
+              "exportName": "*",
+              "members": []
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "member",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [
+            {
+              "file": "src/utils.ts",
+              "line": 68,
+              "column": 54,
+              "kind": "member",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "validRange"
+              ]
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "call",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [
+            {
+              "file": "src/utils.ts",
+              "line": 68,
+              "column": 47,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "validRange"
+              ]
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "c9c345ec5198a2ec",
+      "ms": 112.3445999999999,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-python",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "C",
+      "status": "completed",
+      "reason": "unsupported_static",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [
+        {
+          "file": "src/find-graalpy.ts",
+          "line": 104,
+          "column": 39,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "file": "src/install-graalpy.ts",
+          "line": 140,
+          "column": 19,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "file": "src/utils.ts",
+          "line": 68,
+          "column": 47,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "validRange"
+          ]
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "member",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "call",
+          "complete": false,
+          "top3": null,
+          "knownTop": [
+            {
+              "file": "src/utils.ts",
+              "line": 68,
+              "column": 47,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "validRange"
+              ]
+            }
+          ],
+          "known": [
+            {
+              "file": "src/utils.ts",
+              "line": 68,
+              "column": 47,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "validRange"
+              ]
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "fb1e28fb8fcb7da0",
+      "ms": 58562,
+      "microCny": 14416
+    },
+    {
+      "caseId": "setup-python",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "D",
+      "status": "completed",
+      "reason": "no_new_diagnostic",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "4f29f0db57a7c4ec",
+      "ms": 144354,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-python",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "E",
+      "status": "completed",
+      "reason": "unsupported_execution",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [
+        {
+          "file": "src/find-graalpy.ts",
+          "line": 104,
+          "column": 39,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "file": "src/install-graalpy.ts",
+          "line": 140,
+          "column": 19,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "file": "src/utils.ts",
+          "line": 68,
+          "column": 47,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "validRange"
+          ]
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "member",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "call",
+          "complete": false,
+          "top3": null,
+          "knownTop": [
+            {
+              "file": "src/utils.ts",
+              "line": 68,
+              "column": 47,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "validRange"
+              ]
+            }
+          ],
+          "known": [
+            {
+              "file": "src/utils.ts",
+              "line": 68,
+              "column": 47,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "validRange"
+              ]
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "fb0337ac26a73de6",
+      "ms": 78001,
+      "microCny": 18372
+    },
+    {
+      "caseId": "setup-python",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "R",
+      "status": "completed",
+      "reason": "usage_without_proven_removal",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [
+        {
+          "file": "src/install-graalpy.ts",
+          "line": 212,
+          "column": 5,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "compare"
+          ]
+        },
+        {
+          "file": "src/install-pypy.ts",
+          "line": 221,
+          "column": 7,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "compare"
+          ]
+        },
+        {
+          "file": "src/install-pypy.ts",
+          "line": 225,
+          "column": 7,
+          "kind": "call",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "compare"
+          ]
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [
+            {
+              "file": "src/utils.ts",
+              "line": 6,
+              "column": 13,
+              "kind": "import",
+              "entry": "semver",
+              "exportName": "*",
+              "members": []
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "member",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [
+            {
+              "file": "src/utils.ts",
+              "line": 68,
+              "column": 54,
+              "kind": "member",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "validRange"
+              ]
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "call",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [
+            {
+              "file": "src/utils.ts",
+              "line": 68,
+              "column": 47,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "validRange"
+              ]
+            }
+          ],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "e8b32ef0d0142a2c",
+      "ms": 112.64199999999983,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-node",
+      "upstream": "uuidjs/uuid",
+      "tsNamed": true,
+      "group": "A",
+      "status": "completed",
+      "reason": "no_verified_named_import",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          }
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "70fb2a940ef47b86",
+      "ms": 21525,
+      "microCny": 4954
+    },
+    {
+      "caseId": "setup-node",
+      "upstream": "uuidjs/uuid",
+      "tsNamed": true,
+      "group": "B",
+      "status": "completed",
+      "reason": "usage_without_proven_removal",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [
+        {
+          "file": "src/distributions/base-distribution.ts",
+          "line": 1,
+          "column": 9,
+          "kind": "import",
+          "entry": "uuid",
+          "exportName": "v4",
+          "members": []
+        },
+        {
+          "file": "src/distributions/base-distribution.ts",
+          "line": 175,
+          "column": 40,
+          "kind": "call",
+          "entry": "uuid",
+          "exportName": "v4",
+          "members": []
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": true,
+          "knownTop": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 1,
+              "column": 9,
+              "kind": "import",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "known": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 1,
+              "column": 9,
+              "kind": "import",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": true,
+          "knownTop": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 175,
+              "column": 40,
+              "kind": "call",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "known": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 175,
+              "column": 40,
+              "kind": "call",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "fd5958c7203c2b3f",
+      "ms": 133.76249999999982,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-node",
+      "upstream": "uuidjs/uuid",
+      "tsNamed": true,
+      "group": "C",
+      "status": "failed",
+      "reason": "lookup_refused",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          }
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 41615,
+      "microCny": 8449
+    },
+    {
+      "caseId": "setup-node",
+      "upstream": "uuidjs/uuid",
+      "tsNamed": true,
+      "group": "D",
+      "status": "completed",
+      "reason": "no_new_diagnostic",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "797e256a196d56e3",
+      "ms": 128500,
+      "microCny": 0
+    },
+    {
+      "caseId": "setup-node",
+      "upstream": "uuidjs/uuid",
+      "tsNamed": true,
+      "group": "E",
+      "status": "not_run",
+      "reason": "missing_C",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": false,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          }
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 41615,
+      "microCny": 8449
+    },
+    {
+      "caseId": "setup-node",
+      "upstream": "uuidjs/uuid",
+      "tsNamed": true,
+      "group": "R",
+      "status": "completed",
+      "reason": "usage_without_proven_removal",
+      "decision": "unknown",
+      "truth": "shared_only",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [
+        {
+          "file": "src/distributions/base-distribution.ts",
+          "line": 1,
+          "column": 9,
+          "kind": "import",
+          "entry": "uuid",
+          "exportName": "v4",
+          "members": []
+        },
+        {
+          "file": "src/distributions/base-distribution.ts",
+          "line": 175,
+          "column": 40,
+          "kind": "call",
+          "entry": "uuid",
+          "exportName": "v4",
+          "members": []
+        }
+      ],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": true,
+          "knownTop": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 1,
+              "column": 9,
+              "kind": "import",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "known": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 1,
+              "column": 9,
+              "kind": "import",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": true,
+          "knownTop": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 175,
+              "column": 40,
+              "kind": "call",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "known": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 175,
+              "column": 40,
+              "kind": "call",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "extras": [],
+          "strict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "703b54a7b33ca618",
+      "ms": 133.91589999999997,
+      "microCny": 0
+    },
+    {
+      "caseId": "stale",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "A",
+      "status": "unsupported",
+      "reason": "no_ts_named_import",
+      "decision": "unknown",
+      "truth": "insufficient",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        }
+      ],
+      "issues": null,
+      "reviewId": null,
+      "ms": 17984,
+      "microCny": 4024
+    },
+    {
+      "caseId": "stale",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "B",
+      "status": "completed",
+      "reason": "no_direct_binding",
+      "decision": "unknown",
+      "truth": "insufficient",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "d41d5028c736c023",
+      "ms": 269.9104000000002,
+      "microCny": 0
+    },
+    {
+      "caseId": "stale",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "C",
+      "status": "completed",
+      "reason": "abstain",
+      "decision": "unknown",
+      "truth": "insufficient",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "d7ace6acf516fa3a",
+      "ms": 39235,
+      "microCny": 7396
+    },
+    {
+      "caseId": "stale",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "D",
+      "status": "completed",
+      "reason": "no_new_diagnostic",
+      "decision": "unknown",
+      "truth": "insufficient",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "9c1f77cd66045cab",
+      "ms": 146777,
+      "microCny": 0
+    },
+    {
+      "caseId": "stale",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "E",
+      "status": "completed",
+      "reason": "abstain",
+      "decision": "unknown",
+      "truth": "insufficient",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        },
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "1b25cd47ef570fe5",
+      "ms": 55552,
+      "microCny": 10107
+    },
+    {
+      "caseId": "stale",
+      "upstream": "npm/node-semver",
+      "tsNamed": false,
+      "group": "R",
+      "status": "completed",
+      "reason": "no_direct_binding",
+      "decision": "unknown",
+      "truth": "insufficient",
+      "review": "pending",
+      "answer": "abstain",
+      "top": [],
+      "locations": [
+        {
+          "kind": "import",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "member",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "call",
+          "complete": true,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": [],
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        {
+          "kind": "config",
+          "complete": false,
+          "top3": null,
+          "knownTop": [],
+          "known": [],
+          "extras": null,
+          "strict": null
+        }
+      ],
+      "issues": [
+        {
+          "index": null,
+          "reason": "missing_reference"
+        }
+      ],
+      "reviewId": "c15f76fbb8c14f78",
+      "ms": 270.02660000000014,
+      "microCny": 0
+    }
+  ],
+  "groups": [
+    {
+      "group": "A",
+      "planned": 6,
+      "completed": 1,
+      "failed": 0,
+      "timeout": 0,
+      "unsupported": 5,
+      "notRun": 0,
+      "missing": 0,
+      "top3": [
+        {
+          "kind": "import",
+          "rate": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          },
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 0,
+            "known": 0
+          }
+        }
+      ],
+      "strict": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "precision": null,
+        "recall": 0,
+        "f1": 0,
+        "fnr": 1,
+        "fpr": null
+      },
+      "impact": {
+        "regression": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "passed": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "insufficient": {
+          "total": 2,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 2
+        },
+        "sharedOnly": 4,
+        "coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "missed": 0,
+        "falseConfirmations": 0,
+        "forced": 0
+      },
+      "explanations": {
+        "checked": 1,
+        "withoutIssues": 0,
+        "missing": 1,
+        "wrong": 0,
+        "unsupported": 0,
+        "overclaim": 0
+      },
+      "cost": {
+        "ms": 101664,
+        "microCny": 26330
+      },
+      "macro": {
+        "upstreams": 4,
+        "kind": "import",
+        "top3": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "strictF1": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "coverage": {
+          "upstreams": 0,
+          "value": null
+        },
+        "recall": {
+          "upstreams": 0,
+          "value": null
+        }
+      }
+    },
+    {
+      "group": "B",
+      "planned": 6,
+      "completed": 6,
+      "failed": 0,
+      "timeout": 0,
+      "unsupported": 0,
+      "notRun": 0,
+      "missing": 0,
+      "top3": [
+        {
+          "kind": "import",
+          "rate": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "strict": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "fnr": 0,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 1,
+            "known": 2
+          }
+        },
+        {
+          "kind": "member",
+          "rate": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "strict": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "fnr": 0,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 0,
+            "known": 3
+          }
+        },
+        {
+          "kind": "call",
+          "rate": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "strict": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "fnr": 0,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 1,
+            "known": 3
+          }
+        },
+        {
+          "kind": "config",
+          "rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "strict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "fnr": 0.5,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 5,
+            "knownTop": 0,
+            "known": 0
+          }
+        }
+      ],
+      "strict": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1,
+        "recall": 0.9,
+        "f1": 0.9473684210526315,
+        "fnr": 0.1,
+        "fpr": null
+      },
+      "impact": {
+        "regression": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "passed": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "insufficient": {
+          "total": 2,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 2
+        },
+        "sharedOnly": 4,
+        "coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "missed": 0,
+        "falseConfirmations": 0,
+        "forced": 0
+      },
+      "explanations": {
+        "checked": 6,
+        "withoutIssues": 1,
+        "missing": 5,
+        "wrong": 0,
+        "unsupported": 0,
+        "overclaim": 0
+      },
+      "cost": {
+        "ms": 1011.2901999999999,
+        "microCny": 0
+      },
+      "macro": {
+        "upstreams": 4,
+        "kind": "call",
+        "top3": {
+          "upstreams": 2,
+          "value": 1
+        },
+        "strictF1": {
+          "upstreams": 3,
+          "value": 0.8888888888888888
+        },
+        "coverage": {
+          "upstreams": 0,
+          "value": null
+        },
+        "recall": {
+          "upstreams": 0,
+          "value": null
+        }
+      }
+    },
+    {
+      "group": "C",
+      "planned": 6,
+      "completed": 4,
+      "failed": 2,
+      "timeout": 0,
+      "unsupported": 0,
+      "notRun": 0,
+      "missing": 0,
+      "top3": [
+        {
+          "kind": "import",
+          "rate": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          },
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "member",
+          "rate": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "call",
+          "rate": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          },
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 2,
+            "known": 2
+          }
+        },
+        {
+          "kind": "config",
+          "rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "strict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "fnr": 0.5,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 5,
+            "knownTop": 0,
+            "known": 0
+          }
+        }
+      ],
+      "strict": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 9,
+        "precision": 1,
+        "recall": 0.1,
+        "f1": 0.18181818181818182,
+        "fnr": 0.9,
+        "fpr": null
+      },
+      "impact": {
+        "regression": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "passed": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "insufficient": {
+          "total": 2,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 2
+        },
+        "sharedOnly": 4,
+        "coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "missed": 0,
+        "falseConfirmations": 0,
+        "forced": 0
+      },
+      "explanations": {
+        "checked": 4,
+        "withoutIssues": 0,
+        "missing": 4,
+        "wrong": 0,
+        "unsupported": 0,
+        "overclaim": 0
+      },
+      "cost": {
+        "ms": 238810,
+        "microCny": 53031
+      },
+      "macro": {
+        "upstreams": 4,
+        "kind": "call",
+        "top3": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "strictF1": {
+          "upstreams": 3,
+          "value": 0.2222222222222222
+        },
+        "coverage": {
+          "upstreams": 0,
+          "value": null
+        },
+        "recall": {
+          "upstreams": 0,
+          "value": null
+        }
+      }
+    },
+    {
+      "group": "D",
+      "planned": 6,
+      "completed": 6,
+      "failed": 0,
+      "timeout": 0,
+      "unsupported": 0,
+      "notRun": 0,
+      "missing": 0,
+      "top3": [
+        {
+          "kind": "diagnostic",
+          "rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "strict": null,
+          "partial": {
+            "cases": 5,
+            "knownTop": 0,
+            "known": 0
+          }
+        }
+      ],
+      "strict": null,
+      "impact": {
+        "regression": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "passed": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "insufficient": {
+          "total": 2,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 2
+        },
+        "sharedOnly": 4,
+        "coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "missed": 0,
+        "falseConfirmations": 0,
+        "forced": 0
+      },
+      "explanations": {
+        "checked": 6,
+        "withoutIssues": 1,
+        "missing": 5,
+        "wrong": 0,
+        "unsupported": 0,
+        "overclaim": 0
+      },
+      "cost": {
+        "ms": 683538,
+        "microCny": 0
+      },
+      "macro": {
+        "upstreams": 4,
+        "kind": "diagnostic",
+        "top3": {
+          "upstreams": 1,
+          "value": 1
+        },
+        "strictF1": {
+          "upstreams": 0,
+          "value": null
+        },
+        "coverage": {
+          "upstreams": 0,
+          "value": null
+        },
+        "recall": {
+          "upstreams": 0,
+          "value": null
+        }
+      }
+    },
+    {
+      "group": "E",
+      "planned": 6,
+      "completed": 4,
+      "failed": 0,
+      "timeout": 0,
+      "unsupported": 0,
+      "notRun": 2,
+      "missing": 0,
+      "top3": [
+        {
+          "kind": "import",
+          "rate": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          },
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "member",
+          "rate": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "call",
+          "rate": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          },
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 2,
+            "known": 2
+          }
+        },
+        {
+          "kind": "config",
+          "rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "strict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "fnr": 0.5,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 5,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "diagnostic",
+          "rate": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "strict": null,
+          "partial": {
+            "cases": 5,
+            "knownTop": 0,
+            "known": 0
+          }
+        }
+      ],
+      "strict": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 9,
+        "precision": 1,
+        "recall": 0.1,
+        "f1": 0.18181818181818182,
+        "fnr": 0.9,
+        "fpr": null
+      },
+      "impact": {
+        "regression": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "passed": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "insufficient": {
+          "total": 2,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 2
+        },
+        "sharedOnly": 4,
+        "coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "missed": 0,
+        "falseConfirmations": 0,
+        "forced": 0
+      },
+      "explanations": {
+        "checked": 4,
+        "withoutIssues": 0,
+        "missing": 3,
+        "wrong": 0,
+        "unsupported": 1,
+        "overclaim": 0
+      },
+      "cost": {
+        "ms": 312706,
+        "microCny": 67012
+      },
+      "macro": {
+        "upstreams": 4,
+        "kind": "call",
+        "top3": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "strictF1": {
+          "upstreams": 3,
+          "value": 0.2222222222222222
+        },
+        "coverage": {
+          "upstreams": 0,
+          "value": null
+        },
+        "recall": {
+          "upstreams": 0,
+          "value": null
+        }
+      }
+    },
+    {
+      "group": "R",
+      "planned": 6,
+      "completed": 6,
+      "failed": 0,
+      "timeout": 0,
+      "unsupported": 0,
+      "notRun": 0,
+      "missing": 0,
+      "top3": [
+        {
+          "kind": "import",
+          "rate": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "strict": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "fnr": 0,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 1,
+            "known": 2
+          }
+        },
+        {
+          "kind": "member",
+          "rate": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "strict": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "fnr": 0,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 0,
+            "known": 3
+          }
+        },
+        {
+          "kind": "call",
+          "rate": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "strict": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "fnr": 0,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 2,
+            "known": 3
+          }
+        },
+        {
+          "kind": "config",
+          "rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "strict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "fnr": 0.5,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 5,
+            "knownTop": 0,
+            "known": 0
+          }
+        }
+      ],
+      "strict": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1,
+        "recall": 0.9,
+        "f1": 0.9473684210526315,
+        "fnr": 0.1,
+        "fpr": null
+      },
+      "impact": {
+        "regression": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "passed": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "insufficient": {
+          "total": 2,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 2
+        },
+        "sharedOnly": 4,
+        "coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "missed": 0,
+        "falseConfirmations": 0,
+        "forced": 0
+      },
+      "explanations": {
+        "checked": 6,
+        "withoutIssues": 1,
+        "missing": 5,
+        "wrong": 0,
+        "unsupported": 0,
+        "overclaim": 0
+      },
+      "cost": {
+        "ms": 1012.8348999999998,
+        "microCny": 0
+      },
+      "macro": {
+        "upstreams": 4,
+        "kind": "call",
+        "top3": {
+          "upstreams": 2,
+          "value": 1
+        },
+        "strictF1": {
+          "upstreams": 3,
+          "value": 0.8888888888888888
+        },
+        "coverage": {
+          "upstreams": 0,
+          "value": null
+        },
+        "recall": {
+          "upstreams": 0,
+          "value": null
+        }
+      }
+    }
+  ],
+  "comparison": {
+    "pair": "R/B",
+    "kind": "call",
+    "rows": [
+      {
+        "caseId": "js-wacz",
+        "upstream": "isaacs/node-glob",
+        "tsNamed": false,
+        "common": true,
+        "baseStatus": "completed",
+        "nextStatus": "completed",
+        "baseDecision": "risk",
+        "nextDecision": "risk",
+        "baseTop3": true,
+        "nextTop3": true,
+        "result": "tie",
+        "gainedLines": [],
+        "lostLines": [],
+        "gainedSites": [],
+        "lostSites": [],
+        "addedErrors": [],
+        "extraFalseConfirmation": false,
+        "baseIssues": 0,
+        "nextIssues": 0,
+        "baseMs": 253.6801999999998,
+        "nextMs": null,
+        "deltaMs": null,
+        "baseMicroCny": 0,
+        "nextMicroCny": 0,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "setup-go",
+        "upstream": "npm/node-semver",
+        "tsNamed": false,
+        "common": true,
+        "baseStatus": "completed",
+        "nextStatus": "completed",
+        "baseDecision": "unknown",
+        "nextDecision": "unknown",
+        "baseTop3": null,
+        "nextTop3": null,
+        "result": null,
+        "gainedLines": [
+          {
+            "file": "src/installer.ts",
+            "line": 478,
+            "column": 32,
+            "kind": "call",
+            "entry": "semver",
+            "exportName": "*",
+            "members": [
+              "prerelease"
+            ]
+          }
+        ],
+        "lostLines": [
+          {
+            "file": "src/installer.ts",
+            "line": 399,
+            "column": 22,
+            "kind": "call",
+            "entry": "semver",
+            "exportName": "*",
+            "members": [
+              "coerce"
+            ]
+          }
+        ],
+        "gainedSites": [],
+        "lostSites": [],
+        "addedErrors": null,
+        "extraFalseConfirmation": false,
+        "baseIssues": 1,
+        "nextIssues": 1,
+        "baseMs": 88.84970000000021,
+        "nextMs": null,
+        "deltaMs": null,
+        "baseMicroCny": 0,
+        "nextMicroCny": 0,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "checkout",
+        "upstream": "jest-community/eslint-plugin-jest",
+        "tsNamed": false,
+        "common": true,
+        "baseStatus": "completed",
+        "nextStatus": "completed",
+        "baseDecision": "unknown",
+        "nextDecision": "unknown",
+        "baseTop3": null,
+        "nextTop3": null,
+        "result": null,
+        "gainedLines": [],
+        "lostLines": [],
+        "gainedSites": [],
+        "lostSites": [],
+        "addedErrors": [],
+        "extraFalseConfirmation": false,
+        "baseIssues": 1,
+        "nextIssues": 1,
+        "baseMs": 152.7428,
+        "nextMs": null,
+        "deltaMs": null,
+        "baseMicroCny": 0,
+        "nextMicroCny": 0,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "setup-python",
+        "upstream": "npm/node-semver",
+        "tsNamed": false,
+        "common": true,
+        "baseStatus": "completed",
+        "nextStatus": "completed",
+        "baseDecision": "unknown",
+        "nextDecision": "unknown",
+        "baseTop3": null,
+        "nextTop3": null,
+        "result": null,
+        "gainedLines": [],
+        "lostLines": [],
+        "gainedSites": [],
+        "lostSites": [],
+        "addedErrors": null,
+        "extraFalseConfirmation": false,
+        "baseIssues": 1,
+        "nextIssues": 1,
+        "baseMs": 112.3445999999999,
+        "nextMs": null,
+        "deltaMs": null,
+        "baseMicroCny": 0,
+        "nextMicroCny": 0,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "setup-node",
+        "upstream": "uuidjs/uuid",
+        "tsNamed": true,
+        "common": true,
+        "baseStatus": "completed",
+        "nextStatus": "completed",
+        "baseDecision": "unknown",
+        "nextDecision": "unknown",
+        "baseTop3": true,
+        "nextTop3": true,
+        "result": "tie",
+        "gainedLines": [],
+        "lostLines": [],
+        "gainedSites": [],
+        "lostSites": [],
+        "addedErrors": [],
+        "extraFalseConfirmation": false,
+        "baseIssues": 1,
+        "nextIssues": 1,
+        "baseMs": 133.76249999999982,
+        "nextMs": null,
+        "deltaMs": null,
+        "baseMicroCny": 0,
+        "nextMicroCny": 0,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "stale",
+        "upstream": "npm/node-semver",
+        "tsNamed": false,
+        "common": true,
+        "baseStatus": "completed",
+        "nextStatus": "completed",
+        "baseDecision": "unknown",
+        "nextDecision": "unknown",
+        "baseTop3": null,
+        "nextTop3": null,
+        "result": null,
+        "gainedLines": [],
+        "lostLines": [],
+        "gainedSites": [],
+        "lostSites": [],
+        "addedErrors": [],
+        "extraFalseConfirmation": false,
+        "baseIssues": 1,
+        "nextIssues": 1,
+        "baseMs": 269.9104000000002,
+        "nextMs": null,
+        "deltaMs": null,
+        "baseMicroCny": 0,
+        "nextMicroCny": 0,
+        "deltaMicroCny": 0
+      }
+    ],
+    "planned": {
+      "cases": 6,
+      "bothCompleted": 6,
+      "eligible": 2,
+      "wins": 0,
+      "ties": 2,
+      "losses": 0,
+      "net": 0,
+      "extraFalseConfirmations": 0,
+      "addedErrors": 0,
+      "errorsScored": 4,
+      "baseMs": 1011.2901999999999,
+      "nextMs": null,
+      "deltaMs": null,
+      "deltaMicroCny": 0,
+      "microCnyPerNetHit": null,
+      "macroNetRate": {
+        "upstreams": 2,
+        "value": 0
+      }
+    },
+    "common": {
+      "cases": 6,
+      "bothCompleted": 6,
+      "eligible": 2,
+      "wins": 0,
+      "ties": 2,
+      "losses": 0,
+      "net": 0,
+      "extraFalseConfirmations": 0,
+      "addedErrors": 0,
+      "errorsScored": 4,
+      "baseMs": 1011.2901999999999,
+      "nextMs": null,
+      "deltaMs": null,
+      "deltaMicroCny": 0,
+      "microCnyPerNetHit": null,
+      "macroNetRate": {
+        "upstreams": 2,
+        "value": 0
+      }
+    },
+    "tsNamed": null
+  },
+  "sameWindow": [
+    {
+      "status": "completed",
+      "sites": [
+        {
+          "kind": "import",
+          "file": "index.js",
+          "line": 9,
+          "column": 8,
+          "entry": "glob",
+          "exportName": "default",
+          "members": []
+        },
+        {
+          "kind": "call",
+          "file": "index.js",
+          "line": 222,
+          "column": 28,
+          "entry": "glob",
+          "exportName": "default",
+          "members": [
+            "sync"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "index.js",
+          "line": 222,
+          "column": 33,
+          "entry": "glob",
+          "exportName": "default",
+          "members": [
+            "sync"
+          ]
+        },
+        {
+          "kind": "import",
+          "file": "index.test.js",
+          "line": 9,
+          "column": 8,
+          "entry": "glob",
+          "exportName": "default",
+          "members": []
+        },
+        {
+          "kind": "call",
+          "file": "index.test.js",
+          "line": 241,
+          "column": 27,
+          "entry": "glob",
+          "exportName": "default",
+          "members": [
+            "sync"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "index.test.js",
+          "line": 241,
+          "column": 32,
+          "entry": "glob",
+          "exportName": "default",
+          "members": [
+            "sync"
+          ]
+        }
+      ],
+      "decision": "risk",
+      "reason": "bound_package_change",
+      "claims": [
+        {
+          "from": "8.1.0",
+          "to": "10.3.3",
+          "site": {
+            "kind": "import",
+            "file": "index.js",
+            "line": 9,
+            "column": 8,
+            "entry": "glob",
+            "exportName": "default",
+            "members": []
+          },
+          "scope": "static",
+          "check": "js-wacz/packages",
+          "decision": "risk"
+        }
+      ],
+      "ms": null,
+      "group": "R",
+      "caseId": "js-wacz",
+      "inputDigest": "105ba8b62e2ccc1227cd9a8cf5a5d2adb86d06f0b2399f2575bd12c619aff3dc",
+      "phase": "static",
+      "origin": "offline",
+      "usage": {
+        "requestOutputs": [],
+        "tools": 0,
+        "modelMs": 0,
+        "microCny": 0
+      },
+      "microCny": 0,
+      "logDigest": null
+    },
+    {
+      "status": "completed",
+      "sites": [
+        {
+          "kind": "call",
+          "file": "src/installer.ts",
+          "line": 478,
+          "column": 32,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "prerelease"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/installer.ts",
+          "line": 478,
+          "column": 39,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "prerelease"
+          ]
+        },
+        {
+          "kind": "import",
+          "file": "src/installer.ts",
+          "line": 4,
+          "column": 13,
+          "entry": "semver",
+          "exportName": "*",
+          "members": []
+        },
+        {
+          "kind": "call",
+          "file": "src/installer.ts",
+          "line": 352,
+          "column": 9,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/installer.ts",
+          "line": 352,
+          "column": 16,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/installer.ts",
+          "line": 399,
+          "column": 22,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/installer.ts",
+          "line": 399,
+          "column": 29,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/installer.ts",
+          "line": 410,
+          "column": 23,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "valid"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/installer.ts",
+          "line": 410,
+          "column": 30,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "valid"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/installer.ts",
+          "line": 484,
+          "column": 21,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "major"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/installer.ts",
+          "line": 484,
+          "column": 28,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "major"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/installer.ts",
+          "line": 484,
+          "column": 46,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "minor"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/installer.ts",
+          "line": 484,
+          "column": 53,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "minor"
+          ]
+        },
+        {
+          "kind": "import",
+          "file": "src/main.ts",
+          "line": 4,
+          "column": 13,
+          "entry": "semver",
+          "exportName": "*",
+          "members": []
+        },
+        {
+          "kind": "call",
+          "file": "src/main.ts",
+          "line": 49,
+          "column": 11,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "lt"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/main.ts",
+          "line": 49,
+          "column": 18,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "lt"
+          ]
+        }
+      ],
+      "decision": "unknown",
+      "reason": "usage_without_proven_removal",
+      "claims": [],
+      "ms": null,
+      "group": "R",
+      "caseId": "setup-go",
+      "inputDigest": "4710522149a49a6eb9be31fbc39334ff68194c121f637a36b844f9f01754d10d",
+      "phase": "static",
+      "origin": "offline",
+      "usage": {
+        "requestOutputs": [],
+        "tools": 0,
+        "modelMs": 0,
+        "microCny": 0
+      },
+      "microCny": 0,
+      "logDigest": null
+    },
+    {
+      "status": "completed",
+      "sites": [
+        {
+          "kind": "config",
+          "file": ".eslintrc.json",
+          "line": 2,
+          "column": 16,
+          "entry": "eslint-plugin-jest",
+          "exportName": "jest",
+          "members": []
+        }
+      ],
+      "decision": "unknown",
+      "reason": "configuration_only",
+      "claims": [],
+      "ms": null,
+      "group": "R",
+      "caseId": "checkout",
+      "inputDigest": "7fb3fb0e23a16fe5442437b458f9f2ffd07db84c86aaa18bd2236d00db985897",
+      "phase": "static",
+      "origin": "offline",
+      "usage": {
+        "requestOutputs": [],
+        "tools": 0,
+        "modelMs": 0,
+        "microCny": 0
+      },
+      "microCny": 0,
+      "logDigest": null
+    },
+    {
+      "status": "completed",
+      "sites": [
+        {
+          "kind": "call",
+          "file": "src/install-graalpy.ts",
+          "line": 212,
+          "column": 5,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "compare"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/install-graalpy.ts",
+          "line": 212,
+          "column": 12,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "compare"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/install-pypy.ts",
+          "line": 221,
+          "column": 7,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "compare"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/install-pypy.ts",
+          "line": 221,
+          "column": 14,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "compare"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/install-pypy.ts",
+          "line": 225,
+          "column": 7,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "compare"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/install-pypy.ts",
+          "line": 225,
+          "column": 14,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "compare"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "__tests__/find-graalpy.test.ts",
+          "line": 58,
+          "column": 40,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "Range"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "__tests__/find-graalpy.test.ts",
+          "line": 160,
+          "column": 38,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "Range"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "__tests__/find-graalpy.test.ts",
+          "line": 336,
+          "column": 38,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "Range"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "__tests__/find-pypy.test.ts",
+          "line": 94,
+          "column": 40,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "Range"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "__tests__/find-pypy.test.ts",
+          "line": 212,
+          "column": 38,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "Range"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "__tests__/find-pypy.test.ts",
+          "line": 422,
+          "column": 38,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "Range"
+          ]
+        },
+        {
+          "kind": "import",
+          "file": "src/find-graalpy.ts",
+          "line": 10,
+          "column": 13,
+          "entry": "semver",
+          "exportName": "*",
+          "members": []
+        },
+        {
+          "kind": "call",
+          "file": "src/find-graalpy.ts",
+          "line": 104,
+          "column": 39,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/find-graalpy.ts",
+          "line": 104,
+          "column": 46,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "import",
+          "file": "src/find-pypy.ts",
+          "line": 14,
+          "column": 13,
+          "entry": "semver",
+          "exportName": "*",
+          "members": []
+        },
+        {
+          "kind": "call",
+          "file": "src/find-pypy.ts",
+          "line": 122,
+          "column": 36,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/find-pypy.ts",
+          "line": 122,
+          "column": 43,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "import",
+          "file": "src/find-python.ts",
+          "line": 5,
+          "column": 13,
+          "entry": "semver",
+          "exportName": "*",
+          "members": []
+        },
+        {
+          "kind": "call",
+          "file": "src/find-python.ts",
+          "line": 141,
+          "column": 21,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "major"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/find-python.ts",
+          "line": 141,
+          "column": 28,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "major"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/find-python.ts",
+          "line": 142,
+          "column": 21,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "minor"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/find-python.ts",
+          "line": 142,
+          "column": 28,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "minor"
+          ]
+        },
+        {
+          "kind": "import",
+          "file": "src/install-graalpy.ts",
+          "line": 5,
+          "column": 13,
+          "entry": "semver",
+          "exportName": "*",
+          "members": []
+        },
+        {
+          "kind": "call",
+          "file": "src/install-graalpy.ts",
+          "line": 140,
+          "column": 19,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/install-graalpy.ts",
+          "line": 140,
+          "column": 26,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/install-graalpy.ts",
+          "line": 141,
+          "column": 31,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "major"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/install-graalpy.ts",
+          "line": 141,
+          "column": 38,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "major"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/install-graalpy.ts",
+          "line": 142,
+          "column": 23,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "minor"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/install-graalpy.ts",
+          "line": 142,
+          "column": 30,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "minor"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/install-graalpy.ts",
+          "line": 197,
+          "column": 32,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/install-graalpy.ts",
+          "line": 197,
+          "column": 39,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/install-graalpy.ts",
+          "line": 213,
+          "column": 7,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/install-graalpy.ts",
+          "line": 213,
+          "column": 14,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/install-graalpy.ts",
+          "line": 214,
+          "column": 7,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/install-graalpy.ts",
+          "line": 214,
+          "column": 14,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "kind": "import",
+          "file": "src/install-pypy.ts",
+          "line": 5,
+          "column": 13,
+          "entry": "semver",
+          "exportName": "*",
+          "members": []
+        },
+        {
+          "kind": "call",
+          "file": "src/install-pypy.ts",
+          "line": 145,
+          "column": 19,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/install-pypy.ts",
+          "line": 145,
+          "column": 26,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/install-pypy.ts",
+          "line": 146,
+          "column": 31,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "major"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/install-pypy.ts",
+          "line": 146,
+          "column": 38,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "major"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/install-pypy.ts",
+          "line": 147,
+          "column": 23,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "minor"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/install-pypy.ts",
+          "line": 147,
+          "column": 30,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "minor"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/install-pypy.ts",
+          "line": 194,
+          "column": 38,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/install-pypy.ts",
+          "line": 194,
+          "column": 45,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/install-pypy.ts",
+          "line": 195,
+          "column": 7,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/install-pypy.ts",
+          "line": 195,
+          "column": 14,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/install-pypy.ts",
+          "line": 202,
+          "column": 7,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/install-pypy.ts",
+          "line": 202,
+          "column": 14,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/install-pypy.ts",
+          "line": 222,
+          "column": 9,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/install-pypy.ts",
+          "line": 222,
+          "column": 16,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/install-pypy.ts",
+          "line": 223,
+          "column": 9,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/install-pypy.ts",
+          "line": 223,
+          "column": 16,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/install-pypy.ts",
+          "line": 226,
+          "column": 9,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/install-pypy.ts",
+          "line": 226,
+          "column": 16,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/install-pypy.ts",
+          "line": 227,
+          "column": 9,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/install-pypy.ts",
+          "line": 227,
+          "column": 16,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "kind": "import",
+          "file": "src/utils.ts",
+          "line": 6,
+          "column": 13,
+          "entry": "semver",
+          "exportName": "*",
+          "members": []
+        },
+        {
+          "kind": "call",
+          "file": "src/utils.ts",
+          "line": 68,
+          "column": 47,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "validRange"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/utils.ts",
+          "line": 68,
+          "column": 54,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "validRange"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/utils.ts",
+          "line": 258,
+          "column": 18,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "validRange"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "src/utils.ts",
+          "line": 258,
+          "column": 25,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "validRange"
+          ]
+        },
+        {
+          "kind": "import",
+          "file": "__tests__/find-graalpy.test.ts",
+          "line": 10,
+          "column": 13,
+          "entry": "semver",
+          "exportName": "*",
+          "members": []
+        },
+        {
+          "kind": "call",
+          "file": "__tests__/find-graalpy.test.ts",
+          "line": 59,
+          "column": 14,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "__tests__/find-graalpy.test.ts",
+          "line": 59,
+          "column": 21,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "__tests__/find-graalpy.test.ts",
+          "line": 162,
+          "column": 11,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "__tests__/find-graalpy.test.ts",
+          "line": 162,
+          "column": 18,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "__tests__/find-graalpy.test.ts",
+          "line": 338,
+          "column": 11,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "__tests__/find-graalpy.test.ts",
+          "line": 338,
+          "column": 18,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "import",
+          "file": "__tests__/find-pypy.test.ts",
+          "line": 11,
+          "column": 13,
+          "entry": "semver",
+          "exportName": "*",
+          "members": []
+        },
+        {
+          "kind": "call",
+          "file": "__tests__/find-pypy.test.ts",
+          "line": 95,
+          "column": 14,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "__tests__/find-pypy.test.ts",
+          "line": 95,
+          "column": 21,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "__tests__/find-pypy.test.ts",
+          "line": 214,
+          "column": 11,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "__tests__/find-pypy.test.ts",
+          "line": 214,
+          "column": 18,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "__tests__/find-pypy.test.ts",
+          "line": 424,
+          "column": 11,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "member",
+          "file": "__tests__/find-pypy.test.ts",
+          "line": 424,
+          "column": 18,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        }
+      ],
+      "decision": "unknown",
+      "reason": "usage_without_proven_removal",
+      "claims": [],
+      "ms": null,
+      "group": "R",
+      "caseId": "setup-python",
+      "inputDigest": "33c3070a308bc6d748e6e2a484d73ba946ffe5b62811092c2f8fa5d2281c6880",
+      "phase": "static",
+      "origin": "offline",
+      "usage": {
+        "requestOutputs": [],
+        "tools": 0,
+        "modelMs": 0,
+        "microCny": 0
+      },
+      "microCny": 0,
+      "logDigest": null
+    },
+    {
+      "status": "completed",
+      "sites": [
+        {
+          "kind": "import",
+          "file": "src/distributions/base-distribution.ts",
+          "line": 1,
+          "column": 9,
+          "entry": "uuid",
+          "exportName": "v4",
+          "members": []
+        },
+        {
+          "kind": "call",
+          "file": "src/distributions/base-distribution.ts",
+          "line": 175,
+          "column": 40,
+          "entry": "uuid",
+          "exportName": "v4",
+          "members": []
+        }
+      ],
+      "decision": "unknown",
+      "reason": "usage_without_proven_removal",
+      "claims": [],
+      "ms": null,
+      "group": "R",
+      "caseId": "setup-node",
+      "inputDigest": "451389c6f50acffd472a8ca7c2a71da81e944de8842c45de226eca98211ceaf2",
+      "phase": "static",
+      "origin": "offline",
+      "usage": {
+        "requestOutputs": [],
+        "tools": 0,
+        "modelMs": 0,
+        "microCny": 0
+      },
+      "microCny": 0,
+      "logDigest": null
+    },
+    {
+      "status": "completed",
+      "sites": [],
+      "decision": "unknown",
+      "reason": "no_direct_binding",
+      "claims": [],
+      "ms": null,
+      "group": "R",
+      "caseId": "stale",
+      "inputDigest": "07f0e2c0c9b3606fc09c1d01a76fca57e8ae7dd50c4b1912a26e7a55e2e46c60",
+      "phase": "static",
+      "origin": "offline",
+      "usage": {
+        "requestOutputs": [],
+        "tools": 0,
+        "modelMs": 0,
+        "microCny": 0
+      },
+      "microCny": 0,
+      "logDigest": null
+    }
+  ],
+  "constrained": {
+    "projection": {
+      "request": "72415817e29b422298ba8b054bf5399bbe0bf39d79435fb577885c57babf4d79",
+      "result": {
+        "query": {
+          "packageName": "glob",
+          "importPath": "glob",
+          "exportName": "sync"
+        },
+        "ids": [
+          "3d63812ab47e8493d836f397",
+          "6a402739c9c25bb1d7b8f19d",
+          "86e7bc73f835bac547ac6941",
+          "073d6bf62ee21ad70609bf5e"
+        ],
+        "attempt": 2,
+        "reused": false
+      },
+      "c": {
+        "cause": "package_entry",
+        "decision": "unknown",
+        "explanation": "包入口证据显示 glob 10.3.3 不再提供默认导出，index.js:222 的 glob.sync 生产调用及 index.js:9、index.test.js:9 的默认导入绑定将无法解析，但无运行日志，实际影响程度未知。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [
+          2,
+          1,
+          4
+        ],
+        "line": 0,
+        "signature": ""
+      },
+      "verified": {
+        "sites": [
+          {
+            "kind": "call",
+            "file": "index.js",
+            "line": 222,
+            "column": 28,
+            "entry": "glob",
+            "exportName": "default",
+            "members": [
+              "sync"
+            ]
+          },
+          {
+            "kind": "import",
+            "file": "index.js",
+            "line": 9,
+            "column": 8,
+            "entry": "glob",
+            "exportName": "default",
+            "members": []
+          },
+          {
+            "kind": "import",
+            "file": "index.test.js",
+            "line": 9,
+            "column": 8,
+            "entry": "glob",
+            "exportName": "default",
+            "members": []
+          }
+        ],
+        "decision": "unknown",
+        "reason": "abstain",
+        "claims": []
+      }
+    },
+    "observation": {
+      "request": "ce6b1923e10e3c8b1fa7e6924bfb1c8873b7840f4541641f00c0a54dfbfa5d61",
+      "log": "2bb48baeb0fbcb1e6f512b02e1a46ee4caa35dd2b35711b8158bd7afe96bf446",
+      "e": {
+        "cause": "package_entry",
+        "decision": "regression",
+        "explanation": "两次原锁 8.1.0 均加载成功，两次目标锁 10.3.3 均在 index.js:9 因 glob 缺少 default 导出抛出同一 SyntaxError，构成加载期回归；证据仅覆盖加载检查，未验证运行时行为。",
+        "file": "index.js",
+        "find_call_usage": [],
+        "ids": [
+          1,
+          2,
+          4
+        ],
+        "line": 9,
+        "signature": "SyntaxError: The requested module 'glob' does not provide an export named 'default'"
+      },
+      "verified": {
+        "sites": [
+          {
+            "kind": "import",
+            "file": "index.js",
+            "line": 9,
+            "column": 8,
+            "entry": "glob",
+            "exportName": "default",
+            "members": []
+          },
+          {
+            "kind": "call",
+            "file": "index.js",
+            "line": 222,
+            "column": 28,
+            "entry": "glob",
+            "exportName": "default",
+            "members": [
+              "sync"
+            ]
+          },
+          {
+            "kind": "import",
+            "file": "index.test.js",
+            "line": 9,
+            "column": 8,
+            "entry": "glob",
+            "exportName": "default",
+            "members": []
+          }
+        ],
+        "decision": "unknown",
+        "reason": "unsupported_execution",
+        "claims": []
+      }
+    },
+    "additional": [
+      {
+        "phase": "follow",
+        "request": "72415817e29b422298ba8b054bf5399bbe0bf39d79435fb577885c57babf4d79",
+        "receipt": {
+          "status": "stop",
+          "text": "{\"cause\":\"package_entry\",\"decision\":\"unknown\",\"explanation\":\"包入口证据显示 glob 10.3.3 不再提供默认导出，index.js:222 的 glob.sync 生产调用及 index.js:9、index.test.js:9 的默认导入绑定将无法解析，但无运行日志，实际影响程度未知。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[2,1,4],\"line\":0,\"signature\":\"\"}",
+          "httpStatus": 200,
+          "usage": {
+            "input": 679,
+            "output": 1117,
+            "total": 1796,
+            "cachedInput": 0,
+            "reasoning": 1025
+          },
+          "microCny": 3671,
+          "bodyHash": "3a110d896318a79ad73313d8f829bff1cc3dff38c4b4cfe14a41f1c1c4a06810",
+          "bytes": 3896,
+          "ms": 20394
+        }
+      },
+      {
+        "phase": "explain",
+        "request": "ce6b1923e10e3c8b1fa7e6924bfb1c8873b7840f4541641f00c0a54dfbfa5d61",
+        "receipt": {
+          "status": "stop",
+          "text": "{\"cause\":\"package_entry\",\"decision\":\"regression\",\"explanation\":\"两次原锁 8.1.0 均加载成功，两次目标锁 10.3.3 均在 index.js:9 因 glob 缺少 default 导出抛出同一 SyntaxError，构成加载期回归；证据仅覆盖加载检查，未验证运行时行为。\",\"file\":\"index.js\",\"find_call_usage\":[],\"ids\":[1,2,4],\"line\":9,\"signature\":\"SyntaxError: The requested module 'glob' does not provide an export named 'default'\"}",
+          "httpStatus": 200,
+          "usage": {
+            "input": 1154,
+            "output": 1146,
+            "total": 2300,
+            "cachedInput": 0,
+            "reasoning": 1025
+          },
+          "microCny": 4132,
+          "bodyHash": "82966604325683503706a58175f17242a57b601c64d3fb8c4505fcd0624b7f11",
+          "bytes": 5586,
+          "ms": 20347
+        }
+      }
+    ],
+    "total": {
+      "ms": 78543,
+      "microCny": 15044,
+      "tools": 3,
+      "requests": 4,
+      "unconfirmed": 0
+    }
+  }
+}

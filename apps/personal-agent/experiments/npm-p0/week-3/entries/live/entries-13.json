@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"package_entry\",\"check\":\"none\",\"decision\":\"risk\",\"explanation\":\"变更记录显示 find/normalize/html/svg 四个子路径在 7.0.0 不可用，factory.js 与 html.js/svg.js 的生产 require 绑定及调用直接命中这些入口，但无运行日志与发布说明佐证，无法确认实际加载失败。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[3,1,6],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 755,
+    "output": 1123,
+    "total": 1878,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3749,
+  "bodyHash": "2ea3bf120666f662553ab0d5beb58eb947cfff47d2c95511dfab4388a3312838",
+  "strippedHash": "03d7e2a3889036391c90e014d461f855cc2ac4de038ce31e277e893f61f1a06c",
+  "bytes": 4475,
+  "ms": 23513
+}

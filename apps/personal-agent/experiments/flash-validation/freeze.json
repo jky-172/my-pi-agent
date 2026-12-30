@@ -1,0 +1,24 @@
+{
+  "frozenAt": "2026-12-16T07:34:14.801Z",
+  "node": "v24.23.0",
+  "protocolDigest": "bb94b4efae8fcee03dd6897da0c8dbe30ebea136f2bd4085222da44301aa599e",
+  "previousFiles": 160,
+  "hashes": {
+    "scripts/evaluation/final-budget.ts": "e51fed8fbac5f9d9ec43de77c08acc2304040b3209ab3464dce8d1478c68d440",
+    "scripts/evaluation/final-public.ts": "0a7fac34a63eb3fab5055b19c3015b550658a8a4142146587fb296881fed282b",
+    "scripts/evaluation/final-synthetic.ts": "27d2f867948937ab34e9542065ab9f8c0ebbf6b5fb0643d1bb35b47a14f25c43",
+    "scripts/evaluation/review-freeze.ts": "32a718df8a280e5e178b30559ab51d90dd5e5d53e597700abf046cd2a561f1aa",
+    "package.json": "62f27c53c36e9f80e36ae16b07e982a308cc17b75430f47ffc9cd8a22f36bfa3",
+    "scripts/validation/freeze.ts": "a624cd44df0e048857d5fb8eb3699650d16324179c291ac00a25fc9809b4f63b",
+    "scripts/validation/live.ts": "0d28bb1d190e4f58de4a26ccc6ac4a1c0c0de4ff00b27c070ad5b9101c40703e",
+    "scripts/validation/compare.ts": "b363cd0eb37e99f1fe3a8b6883725fe93ae5397e1311d2093e5470a3faf1c589"
+  },
+  "inputs": {
+    "synthetic-input/inputs.json": "d10dfe54b36730f38ddf47866830d21cf22084615ebe210f8e595cc91ff2e59a",
+    "synthetic-input/labels.json": "fbe4748e866c17c7f5c0d290993003b1b4bf5e6aaa878eb15e4c6580040619e2",
+    "public/inputs.json": "4a7fcab277bb0ae5137497ebc201d8d857ffe2ccfbddaf9bab9425b1d18f6d3a",
+    "public/labels.json": "1a6053b23f64440377f24039396b198af3ee42b8d8a64801bd4f92686a8b4302",
+    "public/review-b.json": "24b0cc12db3b3d7fb4e2cc0657dc08c4b3cfbb05811ce38edfce2aabaef5c8fc",
+    "public/sources.md": "bd8388ff6a65e053378c200383d4693d1aaa1c446316e32b3853f03d9677f03a"
+  }
+}

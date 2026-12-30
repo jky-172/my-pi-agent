@@ -1,0 +1,104 @@
+{
+  "data": {
+    "inputs.json": "4a7fcab277bb0ae5137497ebc201d8d857ffe2ccfbddaf9bab9425b1d18f6d3a",
+    "labels.json": "1a6053b23f64440377f24039396b198af3ee42b8d8a64801bd4f92686a8b4302",
+    "review-b.json": "24b0cc12db3b3d7fb4e2cc0657dc08c4b3cfbb05811ce38edfce2aabaef5c8fc",
+    "sources.md": "bd8388ff6a65e053378c200383d4693d1aaa1c446316e32b3853f03d9677f03a"
+  },
+  "model": "zai-org/GLM-5.3-Flash",
+  "verifier": "clauses-5",
+  "comparison": "clauses-4",
+  "quote": "host",
+  "policy": "optimized",
+  "rows": [
+    {
+      "id": "P01",
+      "cohort": "public",
+      "repository": "bcoe/c8",
+      "input": "b714b0392463734cb428bcacd00bfcb02b12d3e7dc5a2a16ac43de27987ec156",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P02",
+      "cohort": "public",
+      "repository": "pmndrs/valtio",
+      "input": "3f025a81721d35b5a37f1940682f65aad7c37ccb6c133d04c6aeca06d7a6df73",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P03",
+      "cohort": "public",
+      "repository": "d3/d3-shape",
+      "input": "512b022e15a76fb7d25233edb9d524db98870d1f2b6c1d962bc186d3ac8d0036",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P04",
+      "cohort": "public",
+      "repository": "tailwindlabs/tailwindcss",
+      "input": "031f0cc127274e42fd51635dca78ba1bf24bb9e7f172f4f5cc778b561eada871",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P05",
+      "cohort": "public",
+      "repository": "microsoft/tslib",
+      "input": "164fefd6d5df207a55be9f372c052e48b31f479ca6e2db0791b76208259f71a8",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P06",
+      "cohort": "public",
+      "repository": "lucide-icons/lucide",
+      "input": "343784e7b1b16da306f4eeb581ee275f783951d2a6f23aa8bc8daebe30eb7bdf",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P07",
+      "cohort": "public",
+      "repository": "fastify/fastify-plugin",
+      "input": "ae720851f8c5c8acd68baa77da4b8edc86939321f7146fe9af15332788dc4d11",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P08",
+      "cohort": "public",
+      "repository": "webpack/webpack-cli",
+      "input": "7944470bf0eb80b7e93f189d2e9c8733d1feabd594ccd995c0c6e9ab4af50a50",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    }
+  ],
+  "disagreements": "pending-by-line"
+}

@@ -1,6 +1,8 @@
 // The task fixes its maximum scope and deadline. Current grants can only narrow that scope.
 import { randomUUID } from "node:crypto";
+import { verifierFor } from "../agent/candidate-payload.ts";
 import type { ModelSettings } from "../agent/model.ts";
+import type { VerificationVersion } from "../agent/verification.ts";
 import {
 	AnalysisError,
 	checkAccess,
@@ -14,6 +16,7 @@ import { demoAccess } from "./snapshots.ts";
 import type { Phase, ToolPolicy } from "./task.ts";
 
 export type ExecutionState = {
+	verificationVersion?: VerificationVersion;
 	traceId: string;
 	createdAt: number;
 	deadline?: number;
@@ -74,7 +77,7 @@ export function createExecution(ctx: ToolContext, settings?: ModelSettings): Exe
 	const createdAt = Date.now();
 	return {
 		createdAt,
-		...(settings && { deadline: createdAt + settings.taskTimeoutMs }),
+		...(settings && { verificationVersion: verifierFor(settings), deadline: createdAt + settings.taskTimeoutMs }),
 		traceId: randomUUID(),
 		runs: [],
 		allowedTools: toolNames.filter((name) => !checkAccess(ctx, ctx.input.packageName, name)),

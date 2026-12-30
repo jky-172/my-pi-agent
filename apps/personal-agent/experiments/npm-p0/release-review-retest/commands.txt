@@ -1,0 +1,27 @@
+2026-12-19，仓库根目录，PowerShell 7，Node v24.23.0。无需重新安装依赖。
+
+[已运行，优先用以下两条做只读演示。Node 权限模式不允许网络和文件写入]
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/project.ts replay go-flash
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/project.ts replay go-flash-v5
+
+[已运行，定向测试与检查。三组 Node 测试也可在 apps/personal-agent 目录运行并去掉对应前缀]
+node --conditions=source --test apps/personal-agent/test/release-review.test.ts apps/personal-agent/test/npm-p0-live.test.ts apps/personal-agent/test/npm-p0.test.ts
+npm run check
+npm run check --workspace apps/personal-agent
+npm run test:tools --workspace apps/personal-agent
+npm run test:agent --workspace apps/personal-agent
+npm run test:governance --workspace apps/personal-agent
+
+[运行记录，仅供审计。已使用本轮全部 4 次模型额度，勿重新发起付费任务]
+# node --conditions=source apps/personal-agent/scripts/npm-p0/project.ts analyze go-flash-v5 setup-go live
+首次启动时沙箱内价格页请求失败，尚未建立模型请求。联网后使用同一绑定重试，核价通过，1 个真实任务、4 次模型 HTTP 请求。未重新下载 GitHub，未切换模型，未调用替身。
+
+[在根目录核对两轮归档]
+foreach ($folder in 'days-3-5','release-review-retest') {
+    $base = Join-Path 'apps/personal-agent/experiments/npm-p0' $folder
+    $sums = Get-Content -Raw (Join-Path $base checksums.json) | ConvertFrom-Json -AsHashtable
+    foreach ($name in $sums.Keys) {
+        if ((Get-FileHash -Algorithm SHA256 -LiteralPath (Join-Path $base $name)).Hash -ne $sums[$name]) { throw $name }
+    }
+    Write-Output "$folder $($sums.Count) OK"
+}

@@ -1,0 +1,620 @@
+{
+  "mode": "offline",
+  "date": "2026-12-20",
+  "node": "v24.23.0",
+  "npm": "11.21.3",
+  "shell": "PowerShell 7.7.0",
+  "newRequests": 0,
+  "newCostMicroCny": 0,
+  "codeHashes": {
+    "src/agent/release-effects.ts": "3a82bc853e365a1e0981bdfae27999abac5ebd9516862fbfdd1ff9900193d4dc",
+    "src/agent/semantic.ts": "dbf3f13dafccf8a74889f5a65ad3805c07374af48ecdae50491d534f885a9203",
+    "src/agent/model.ts": "e7739e8c01b93c01d86bf426318bfb1006ff01eb194659226a7e737076f915c3",
+    "src/agent/context.ts": "0f07a9b0eb6720bb2869576a3d1faf4adea2c17d347e91965a49f49825f3de74",
+    "src/agent/analysis-agent.ts": "9ae32252db79d356ae0ecaede17fed255b625298db8dd20e2032e0abca1f75ad",
+    "src/agent/candidate-payload.ts": "147a190448417060848b7a9d9a92b9ca8e8fbd15739af99b8c7f595fae50029d",
+    "src/agent/verification.ts": "bc4814a7f67c749d0ec1c140a093e404604c1889baca19a761b28af71b84edcb",
+    "src/extraction.ts": "5b2e63f67fc15ae2a905f5b90d6c195bc8f00fdea23673f946e1c4a15f0b6cbb",
+    "src/web/tasks.ts": "9097a4ecf24c43e26252271ded0b8a940e35626cd32d4a36103289ae8df04b6e",
+    "src/inbox/decision.ts": "9e8d5ba963d5a98d3028a2afd8055f06bf3f0b253d9457334f7c71c09a3aa14b",
+    "src/agent/release-facts.ts": "ad445dd07914824ab44e632200b3895aa363c70f47eec9aae1b1578d9ed52620",
+    "src/agent/behavior-subjects.ts": "ed19ada1e18fc828f38e419045d8e29d9bee9fb6062e51bcb39ccc93da65a101",
+    "test/verification-semantic.test.ts": "831dc04ee1b130b76cb23441675e968356260901c9cb676c2659c766ad259834",
+    "test/qualified-evidence.test.ts": "c9b409089ccbc25f36bf164c49036e943e99d1ef1008c80f61346a45ca767ca4",
+    "test/release-review.test.ts": "9658de2152465b3e918d126c17a8ca19b7632a5997a8f67960ee9038f8f891ea",
+    "scripts/npm-p0/semantic-binding.ts": "a9d49ce760ef9a547e62ed592c0393b7897d14928a0a3bb2bcffd282df74de53",
+    "scripts/npm-p0/coverage-replay.ts": "1b1871a16783d7f05bfbba36a0464ab32ee98dbc0332fe818ae6b2bd477be944",
+    "scripts/npm-p0/recompute.ts": "706fce40c8f33be5daad360023a2199434f8024ac4654b31cf5e6c29e8661fe3",
+    "scripts/npm-p0/semantic-coverage.ts": "738fb77baaa68e88afb5a0665018bf0c998665b5e0386266b3147c91de0e76ac",
+    "test/semantic-binding.test.ts": "90a062beed8406d4d1c22933957422dda264ef83f3947f78769364e131cf0be6"
+  },
+  "checks": [
+    {
+      "cmd": "npm run check",
+      "exit": 0,
+      "log": [
+        "> pi-monorepo@0.0.3 check",
+        "> node scripts/biome-check.mjs --write && npm run check:pinned-deps && npm run check:runtime-deps && npm run check:ts-imports && npm run check:entry-graphs && npm run check:install-lock:coding-agent && tsc --noEmit && tsc --noEmit -p packages/coding-agent/examples/tsconfig.json && npm run check:browser-smoke",
+        "",
+        "Checked 2891 files in 88s. No fixes applied.",
+        "",
+        "> pi-monorepo@0.0.3 check:pinned-deps",
+        "> node scripts/check-pinned-deps.mjs",
+        "",
+        "",
+        "> pi-monorepo@0.0.3 check:runtime-deps",
+        "> node scripts/check-runtime-deps.mjs",
+        "",
+        "Public package runtime imports have declared dependencies.",
+        "",
+        "> pi-monorepo@0.0.3 check:ts-imports",
+        "> node scripts/check-ts-relative-imports.mjs",
+        "",
+        "",
+        "> pi-monorepo@0.0.3 check:entry-graphs",
+        "> node scripts/check-entry-graphs.mjs",
+        "",
+        "Entry point graphs are within budget.",
+        "",
+        "> pi-monorepo@0.0.3 check:install-lock:coding-agent",
+        "> node scripts/generate-coding-agent-install-lock.mjs --check",
+        "",
+        "packages/coding-agent/install-lock is up to date.",
+        "",
+        "> pi-monorepo@0.0.3 check:browser-smoke",
+        "> node scripts/check-browser-smoke.mjs"
+      ]
+    },
+    {
+      "cmd": "npm run check --workspace apps/personal-agent",
+      "exit": 0,
+      "log": [
+        "> personal-agent@0.0.1 check",
+        "> node ../../scripts/biome-check.mjs && node ../../node_modules/typescript/bin/tsc --noEmit && npm run check:web && npm run check:baseline",
+        "",
+        "Checked 352 files in 5s. No fixes applied.",
+        "",
+        "> personal-agent@0.0.1 check:web",
+        "> node ../../node_modules/typescript/bin/tsc -p web --noEmit",
+        "",
+        "",
+        "> personal-agent@0.0.1 check:baseline",
+        "> node --conditions=source scripts/check-durable-baseline.ts",
+        "",
+        "{",
+        "  node: 'v24.23.0',",
+        "  commit: '880f49ebc2f41edb82511ab0406df48f84d3be61',",
+        "  durable: '1.8.0',",
+        "  entry: 'packages/durable/src/index.ts',",
+        "  tree: 'b20f3f2b9571f2aeadb931a5757940ab31f26b45'",
+        "}"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "cmd": "node --conditions=source --test --test-concurrency=1 test/verification-semantic.test.ts test/verification-upstream.test.ts test/verification-grounded.test.ts test/verification-natural.test.ts test/verification-facts.test.ts test/line-evidence.test.ts test/release-review.test.ts test/agent-early.test.ts test/analysis-input.test.ts test/npm-p0-live.test.ts test/npm-p0.test.ts test/closeout.test.ts test/semantic-history.test.ts test/semantic-packages.test.ts test/package-api.test.ts test/semantic-recheck.test.ts test/semantic-coverage.test.ts test/release-effects.test.ts test/semantic-binding.test.ts test/qualified-evidence.test.ts test/inbox.test.ts test/web-tasks.test.ts",
+      "summary": {
+        "tests": 176,
+        "suites": 0,
+        "pass": 176,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 239653.1254
+      },
+      "cases": [
+        "numbered submissions skip the draft after lookup and exclude prior tool paths, positions and aliases (515.3514ms)",
+        "a package-only lookup cannot supply an upstream path to the final model request (93.8312ms)",
+        "numbered evidence keeps tools for ambiguous, wrong-entry, incomplete or multi-release lookups (660.3525ms)",
+        "numbered submissions obey attempt limits and never execute tool calls on the final turn (330.6326ms)",
+        "Flash commits a schema-only answer immediately after a complete lookup, preserving the tool pair (209.7696ms)",
+        "fact-aware completion follows the stored verifier and never trusts a query for the wrong entry (295.1918ms)",
+        "grounded completion checks literal query coverage independently of the prior sentence parser (199.711ms)",
+        "grounded completion leaves tools for an ambiguous line, unparsed symbol or a second release (429.7769ms)",
+        "multiple exports, wrong paths and narrow queries keep the lookup tool until obligations are met (375.9033ms)",
+        "no-symbol early stop is only a draft and never enters a second request or the journal (193.881ms)",
+        "a tool call on a structured turn cannot execute or open another model request (108.4555ms)",
+        "reject invalid request fields, paths, extra answers and unsupported input versions (93.4406ms)",
+        "freeze the GLM verifier and distinguish policies even at the same explicit deadline (74.3013ms)",
+        "match full import path and upstream export, preserving the local alias and location (445.0466ms)",
+        "weak release evidence and incomplete scans remain uncertain (458.7521ms)",
+        "the original five execa releases lack verified import paths and cannot establish project impact (12.5901ms)",
+        "the real yaml excerpt preserves its published source and never proves absence (89.1615ms)",
+        "a known path does not settle an unclassified intermediate release (196.5903ms)",
+        "use only release records above installed and up to the target, requiring its evidence (306.692ms)",
+        "distinguish missing dependency, unsupported direction, mismatched references and missing files (122.1135ms)",
+        "keep the captured source and releases after edits, reject tampering and never repair on read (480.1715ms)",
+        "a valid digest does not excuse malformed JSON, invalid lockfile or wrong release provenance (499.3047ms)",
+        "closed grant, no historical IDs or alternate scopes (11.7002ms)",
+        "rate-limit retry shares the budget and binds the new release pages, project and both packages (3117.0805ms)",
+        "line review never offers another lookup when a shared tool budget is spent (21.9888ms)",
+        "real interrupted B1 rejects a duplicated start, wrong exit, mismatched PID and second report (1361.0282ms)",
+        "new checkout receipts preserve the exact ci flags and distinguish the peer failure from a cache miss (1376.9374ms)",
+        "notify: decision, report, inbox and successful terminal state share a storage sequence (446.0107ms)",
+        "review: decision, report, inbox and successful terminal state share a storage sequence (362.9628ms)",
+        "a missing subscription binding on restart cannot silently produce a manual report (355.9088ms)",
+        "a mismatched subscription binding on restart cannot silently produce a manual report (315.1837ms)",
+        "revoking permission at report_drafted rolls back every final draft (419.995ms)",
+        "revoking permission at inbox_drafted rolls back every final draft (337.1869ms)",
+        "owner, snapshot, repository and tool grants apply to list, detail, reports, unread count and updates (382.493ms)",
+        "notify only for an eligible change in the triggering release even when the report first cites an older removal (389.3131ms)",
+        "manual analysis never notifies and a rule mismatch remains in subscription history (361.7412ms)",
+        "exhaust: failed analyses have no report or delivery (314.6318ms)",
+        "truncate: failed analyses have no report or delivery (262.4813ms)",
+        "a simulated GitHub release with an exact path stays pending even on a complete project (272.3871ms)",
+        "line schema has no free-form quotation, release ID, tool or location channel (22.9925ms)",
+        "bind by release and physical line, preserving links, Unicode, blank lines and copied punctuation (10.1071ms)",
+        "reject fabricated locations, schema drift, hidden references, bad indices and ambiguous evidence (0.9258ms)",
+        "a complete line passes through the original whole-document and tool-evidence checks (103.7653ms)",
+        "SQLite restart after release (24041.4841ms)",
+        "SQLite restart after reserved (24306.3789ms)",
+        "commit origin, locked version, namespace coverage, idempotency and immutable restart (13326.0672ms)",
+        "D09 parse hit in excerpt cannot supply a path absent from release evidence (1885.1538ms)",
+        "zero-network replay detects changed raw body, proposal, report and rehashed semantic errors (9269.2756ms)",
+        "real task distinguishes missing target and rate limit 200 (4120.8392ms)",
+        "real task distinguishes missing target and rate limit 429 (2048.4191ms)",
+        "public archives re-evaluate without GitHub or provider I/O, including both real indexing gaps (706.1407ms)",
+        "matching target failures in two clean rounds reproduce a loading regression (5.4081ms)",
+        "both sides pass only in the checked scope (0.8509ms)",
+        "a broken baseline blocks attribution (0.5485ms)",
+        "two identical failures with the wrong installed version are unverified (0.2254ms)",
+        "flaky, incomplete and unrelated failures cannot confirm a regression (0.3948ms)",
+        "zero effective tests and probe-only failures never count as a business result (0.2138ms)",
+        "the real archive replays without a network and keeps the failed installation separate (323.0869ms)",
+        "tampered logs, checkpoints, reference and prior attempts are rejected before reporting (6231.2772ms)",
+        "same Node import branch, nested types, renamed relative reexport and removed export (42.6978ms)",
+        "explicitly blocked public subpath differs from a missing file or unsupported mapping (5.2469ms)",
+        "Node default interop does not prove a CommonJS member removal (6.1707ms)",
+        "cycles, open stars, broken syntax and types alone do not prove runtime removals (11.3704ms)",
+        "metadata cannot redirect the tarball or request ranges (9.7446ms)",
+        "archive and SRI validation precede static analysis; reject links, traversal and oversized tar (236.6151ms)",
+        "adjacent runtime concession stays in the report and never counts as another break (69.6798ms)",
+        "other subjects, value transitions, version operators and physical line endings use the same evidence rule (27.5132ms)",
+        "an action cannot import an adjacent qualifier across an exclusion, heading, sibling, fence or correction (66.5615ms)",
+        "the original whole anchor, reviewed source, release and all identity fields remain mandatory (7.7097ms)",
+        "missing acting subjects are diagnostic only, including a shared failure or a coordinated call list (39.3758ms)",
+        "a direct call omitted by the proposal can still have independent evidence from the original extractor (14.5002ms)",
+        "mentioning a caller, instance, input, field or cause does not require the model to invent a name (13.6325ms)",
+        "the correct named repair survives a missing or wrong subject, with no guessed entry (10.5349ms)",
+        "a coordinated repair keeps the exact named calls but excludes its input, cause and suggested path (19.1951ms)",
+        "the opt-in revision pins the verifier without changing proposal generation or the default (2.8701ms)",
+        "repair context supplies an action only in combination with a concrete operation, data or symptom (118.4613ms)",
+        "current conditions, diagnostics, classification and output side effects can prove weak behavior (24.1418ms)",
+        "repair predicates distinguish consumer inputs from maintenance vocabulary (37.9993ms)",
+        "compatibility requires a shipped floor, an explicit loss of support, or a marked concrete migration (19.4429ms)",
+        "no fallback can borrow a field, skip a release scope, or discard a qualifier (9.2361ms)",
+        "quoted output, negative statements and implicit maintenance do not prove observable changes (15.3836ms)",
+        "the new policy reuses C10 projection and cannot change an existing task's verifier (2.2502ms)",
+        "only a new semantic revision changes the verifier, never the reviewed input or model schema (6.7129ms)",
+        "compare reuses all six frozen claims and the verified lookup, without upgrading the original report (1375.5215ms)",
+        "the frozen failure stays rejected, with a distinct immutable policy for new requests (1.9974ms)",
+        "whole entries, line-encoding costs, empty notes and budgets never grant hidden refs (15.0306ms)",
+        "schema and parser both bind review and citation to the exact batch, without manufacturing coverage (1.1659ms)",
+        "C12 persists a qualified action through Pi and drops incomplete subjects without new tool requests (476.6479ms)",
+        "C11 records a confirmed unnamed action through Pi without guessing a path or requesting another tool (421.2963ms)",
+        "C10 records independent facts in Pi Durable without attributing them to a rejected response (373.716ms)",
+        "seven real releases, simulated per-batch answers, one SQLite task with a shared budget (925.4476ms)",
+        "a cross-batch declaration stops before the next paid turn even if the adapter ignores the schema (601.4395ms)",
+        "no complete notes means no model request (222.8541ms)",
+        "a restart needs one remaining submission per batch and cannot reset spent reservations (42.9995ms)",
+        "unreviewable notes remain visible as gaps and cannot produce a safe conclusion (374.5735ms)",
+        "live retest replays offline with identical source, distinct task, complete reviews and no accepted changes (208.0421ms)",
+        "C12 preserves all C11 hits, abstentions and evidence levels on each original scoring set (2247.0898ms)",
+        "each unresolved verifier miss and each false positive retains the original line, reviews and two decisions (2023.8611ms)",
+        "both setup-go submissions and empty controls retain their decisions, usage and independent fallback (9103.2286ms)",
+        "both immutable ledgers reproduce C10 before comparing fixed proposals under C11 (3154.1106ms)",
+        "both setup-go replies retain their original proposal decisions, usage, impact and independent evidence (6816.54ms)",
+        "new review notes cannot replace a frozen target, alter its score or skip a repeated release (1618.3576ms)",
+        "both fixed upstream ledgers retain failures and disputed lines without dispatching a request (2681.9012ms)",
+        "a correctly extracted independent symbol cannot rescue a rejected model proposal in the score (17.6252ms)",
+        "body comparison ignores comments, spacing, semicolons and changes outside the body (51.6404ms)",
+        "operators, literal values and automatic semicolon insertion can change the direct body (18.6422ms)",
+        "dynamic overwrites, duplicate keys, shadowed builtins and same-name private helpers are inconclusive (42.5021ms)",
+        "exports maps, nested scopes and missing implementation files cannot be bypassed by matching spellings (5.9441ms)",
+        "pair only distinct versions of one package opened against both locks (2.6266ms)",
+        "empty, mistyped and mismatched proposals produce the same independent fact but no accepted claim (53.5846ms)",
+        "only the correct type and name count, regardless of order, repetition or attribution (7.3381ms)",
+        "unreviewed, foreign, ambiguous and qualified statements cannot populate fallback (13.9057ms)",
+        "a capture action needs an explicit function subject, shipped scope and concrete data (5.576ms)",
+        "new guidance is opt-in and keeps the bounded batch response schema (2.4652ms)",
+        "two real frozen runs isolate proposal changes and verifier changes without network access (2967.7782ms)",
+        "active, passive and entry-first removals bind the same symbol and scoped path (30.6456ms)",
+        "a completed removal survives an unrelated denial or a description of the old defect (7.099ms)",
+        "the release version constrains explicit subjects and a later roadmap does not rewrite the release (5.4435ms)",
+        "a retained export contradicts removal only for the same entry point, including before lookup (3.891ms)",
+        "a deprecated export can be removed now, but a migration hint supplies no path (2.0134ms)",
+        "plans, conditions, deprecation and negation do not prove a completed removal (5.0958ms)",
+        "removing a parameter, property or option cannot establish removal of its owner or the field as an export (1.1566ms)",
+        "a verbatim substring cannot escape a denial, an exception, an example or a withdrawal (1.8392ms)",
+        "an explicit withdrawal after an explanation reverses the removal (0.7062ms)",
+        "a plain text correction can deny a quoted export (0.762ms)",
+        "a singular retraction does not veto another export and a collective retraction does (0.8539ms)",
+        "compose owner, tense and target modifiers independently and keep list coverage (3.9144ms)",
+        "a different path, export, action or truncated citation cannot substitute for the original (1.2716ms)",
+        "a fix can describe a possible past behavior without proving an export removal or path (3.2858ms)",
+        "negation of a defect under repair does not deny the behavior fix (1.2163ms)",
+        "the citation can use unfamiliar syntax but must bind a single export to an explicit entry (55.7973ms)",
+        "no path from model guesses, another sentence, a URL or a downstream query (4.1056ms)",
+        "cannot quote around document scope, withdrawal, repetition, non-current versions or conditional language (11.3345ms)",
+        "a verb and two nearby tokens are not sufficient proof of removal (16.2937ms)",
+        "behavior repairs stay weak and additive or maintenance releases do not become breaking evidence (9.2483ms)",
+        "source coverage cannot be replaced by one successful proposal (3.5642ms)",
+        "regression: archived labels supply independent upstream facts, not downstream paths (34.8626ms)",
+        "regression: reverify exactly the archived eight proposals while retaining the original verifier (18.6045ms)",
+        "a complete sentence and its enclosing line reference the same source fact (11.5523ms)",
+        "a second export in the same line is an independent coverage obligation (1.0989ms)",
+        "a missing path remains uncertain and cannot be borrowed from a migration example (2.379ms)",
+        "natural wording does not hide adjacent previously recognized deprecations (1.6668ms)",
+        "a model-supplied path, alias, release id or removal type cannot override source evidence (3.3506ms)",
+        "scope, negations, withdrawals and duplicate mentions override positive substrings (6.1912ms)",
+        "runtime, module format and concrete behavior never constitute an export or bind a path (4.55ms)",
+        "explicit validation targets require a complete affirmative statement and never confer a path (77.542ms)",
+        "validation syntax cannot borrow a name from a caller, scope label, link, member, instruction or qualification (12.6067ms)",
+        "version components can be transformed as data while build work and unsupported exports stay excluded (3.0484ms)",
+        "behavior can be grounded in an observable effect without inferring an export (25.6172ms)",
+        "a valid behavior still requires a unique, complete, reviewed source line (31.4056ms)",
+        "verbatim text cannot promote speculative, negated, maintenance or additive work into behavior (17.8139ms)",
+        "a version heading scopes the release by its visible text, never its link destination (6.4699ms)",
+        "generic repairs, conditions, denials and withdrawn or speculative fixes do not describe shipped behavior (10.9811ms)",
+        "a future removal is weak evidence only for its stated target and planned action (20.6747ms)",
+        "a name in metadata, a parameter or a caller cannot become the changed export (8.7784ms)",
+        "a denial applies to its own subject and a negated repair is never an action (3.6325ms)",
+        "a downstream match cannot promote a behavior to an explicit path or weaken an explicit removal (15.4597ms)",
+        "two distinct export actions on one line retain their own subjects, paths and coverage (12.8035ms)",
+        "a shared removal list retains both named exports even after a duplicate or a wrong path (4.0329ms)",
+        "the same name removed from two entries has two independent path obligations (5.0733ms)",
+        "coordinated actions bind each object locally and preserve a shared negation (5.8696ms)",
+        "behavior claims on the same line remain distinct by subject in either order (3.4867ms)",
+        "one line can support two unnamed actions but the same action is counted only once (6.6018ms)",
+        "an invalid proposal cannot consume the source of a later supported action (4.851ms)",
+        "new evidence survives without a project lookup and preserves the physical source line (45.8913ms)",
+        "a complete scan with or without a matching name cannot supply the missing path (3.6497ms)",
+        "proposals cannot replace the reviewed release, exact subject, action or source path (6.4441ms)",
+        "a verbatim line cannot escape a future, example, duplicate, withdrawal or surrounding denial (12.8961ms)",
+        "maintenance, unrelated targets and speculative or negated updates do not qualify (4.3932ms)",
+        "a weak fact preserves independent strong evidence and its coverage obligation (4.4295ms)",
+        "immediate Faux report and telemetry distinguish the exact import in project-a (437.3531ms)",
+        "immediate Faux report and telemetry distinguish the exact import in project-b (306.1715ms)",
+        "all four views recheck the current owner, repository, project, and tool grants (311.4683ms)",
+        "a rule report keeps its frozen decision after a rule change and its references after loss of snapshots (309.9091ms)",
+        "uncertain is a completed analysis, a failed task has no report (357.1971ms)",
+        "unavailable telemetry leaves the committed report intact without a synthetic zero tool count (231.4547ms)"
+      ]
+    }
+  ],
+  "passed": 176,
+  "replay": [
+    {
+      "cmd": "node --permission '--allow-fs-read=*' --conditions=source scripts/npm-p0/semantic-recheck.ts replay",
+      "result": "matched"
+    },
+    {
+      "cmd": "node --permission '--allow-fs-read=*' --conditions=source scripts/npm-p0/coverage-replay.ts replay",
+      "result": "matched"
+    },
+    {
+      "cmd": "node --permission '--allow-fs-read=*' --conditions=source scripts/npm-p0/semantic-binding.ts replay",
+      "result": "matched",
+      "details": {
+        "status": "matched",
+        "newRequests": 0,
+        "overall": {
+          "inputs": 400,
+          "completed": 399,
+          "failures": [
+            {
+              "id": "H017",
+              "status": "failed",
+              "reason": "timeout"
+            }
+          ],
+          "targets": 313,
+          "negatives": 164,
+          "pendingLines": 28,
+          "raw": {
+            "proposals": 417,
+            "tp": 276,
+            "fp": 118,
+            "fn": 37,
+            "precision": 0.700507614213198,
+            "recall": 0.8817891373801917,
+            "f1": 0.7807637906647807,
+            "fnr": 0.1182108626198083,
+            "fpr": null,
+            "unscored": 23,
+            "falseAlarms": 56
+          },
+          "c11": {
+            "tp": 260,
+            "fp": 4,
+            "fn": 53,
+            "precision": 0.9848484848484849,
+            "recall": 0.8306709265175719,
+            "f1": 0.901213171577123,
+            "fnr": 0.16932907348242812,
+            "fpr": null,
+            "unscored": 13,
+            "falseAlarms": 0,
+            "accepted": 277,
+            "insufficient": 261,
+            "symbol_only": 16,
+            "path_verified": 0,
+            "independentSymbols": 0,
+            "rawTargetsLost": 16,
+            "rawTargetsGained": 0,
+            "falseRejectionRate": 0.057971014492753624
+          },
+          "c12": {
+            "tp": 261,
+            "fp": 0,
+            "fn": 52,
+            "precision": 1,
+            "recall": 0.8338658146964856,
+            "f1": 0.9094076655052264,
+            "fnr": 0.16613418530351437,
+            "fpr": null,
+            "unscored": 13,
+            "falseAlarms": 0,
+            "accepted": 274,
+            "insufficient": 258,
+            "symbol_only": 16,
+            "path_verified": 0,
+            "independentSymbols": 0,
+            "rawTargetsLost": 15,
+            "rawTargetsGained": 0,
+            "falseRejectionRate": 0.05434782608695652
+          },
+          "delta": {
+            "lost": 0,
+            "gained": 1,
+            "wrongRetained": 0,
+            "wrongRemoved": 4,
+            "wrongIntroduced": 0,
+            "newUnscored": 0,
+            "removedUnscored": 0,
+            "newFalseAlarmIds": [],
+            "clearedFalseAlarmIds": []
+          }
+        },
+        "readers": [
+          {
+            "lost": 0,
+            "gained": 1,
+            "wrongRetained": 7,
+            "wrongRemoved": 4,
+            "wrongIntroduced": 0,
+            "newUnscored": 0,
+            "removedUnscored": 0,
+            "newFalseAlarmIds": [],
+            "clearedFalseAlarmIds": []
+          },
+          {
+            "lost": 0,
+            "gained": 1,
+            "wrongRetained": 6,
+            "wrongRemoved": 4,
+            "wrongIntroduced": 0,
+            "newUnscored": 0,
+            "removedUnscored": 0,
+            "newFalseAlarmIds": [],
+            "clearedFalseAlarmIds": []
+          }
+        ],
+        "audit": [
+          {
+            "id": "G031",
+            "line": 3,
+            "kind": "false_positive",
+            "decision": {
+              "kind": "rejected",
+              "reason": "missing_behavior_subject",
+              "subjects": [
+                "sortByReference"
+              ]
+            },
+            "resolved": true
+          },
+          {
+            "id": "G058",
+            "line": 3,
+            "kind": "false_positive",
+            "decision": {
+              "kind": "rejected",
+              "reason": "missing_behavior_subject",
+              "subjects": [
+                "createBlobTempStream"
+              ]
+            },
+            "resolved": true
+          },
+          {
+            "id": "G058",
+            "line": 4,
+            "kind": "false_positive",
+            "decision": {
+              "kind": "rejected",
+              "reason": "missing_behavior_subject",
+              "subjects": [
+                "createOPFSTempStream",
+                "createSyncAccessHandleTempStream"
+              ]
+            },
+            "resolved": true
+          },
+          {
+            "id": "G113",
+            "line": 6,
+            "kind": "false_rejection",
+            "decision": {
+              "kind": "accepted",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name",
+              "basis": "qualified_breaking_change",
+              "qualification": {
+                "line": 7,
+                "column": 1,
+                "text": "as long as the required nodejs version is used (12.22 or higher)"
+              }
+            },
+            "resolved": true
+          },
+          {
+            "id": "G168",
+            "line": 6,
+            "kind": "false_positive",
+            "decision": {
+              "kind": "rejected",
+              "reason": "missing_behavior_subject",
+              "subjects": [
+                "format"
+              ]
+            },
+            "resolved": true
+          }
+        ],
+        "regressions": [],
+        "setup": [
+          {
+            "id": "go-flash-v5",
+            "counts": [
+              {
+                "version": "clauses-11",
+                "proposals": 6,
+                "accepted": 1,
+                "independent": 0,
+                "pathVerified": 0,
+                "locations": 0,
+                "impact": "uncertain"
+              },
+              {
+                "version": "clauses-12",
+                "proposals": 6,
+                "accepted": 1,
+                "independent": 0,
+                "pathVerified": 0,
+                "locations": 0,
+                "impact": "uncertain"
+              }
+            ]
+          },
+          {
+            "id": "close-setup-go",
+            "counts": [
+              {
+                "version": "clauses-11",
+                "proposals": 9,
+                "accepted": 0,
+                "independent": 1,
+                "pathVerified": 0,
+                "locations": 0,
+                "impact": "uncertain"
+              },
+              {
+                "version": "clauses-12",
+                "proposals": 9,
+                "accepted": 0,
+                "independent": 1,
+                "pathVerified": 0,
+                "locations": 0,
+                "impact": "uncertain"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "archiveSHA256": [
+    "closeout 59 OK",
+    "days-1-2 41 OK",
+    "days-3-5 37 OK",
+    "days-6-8 17 OK",
+    "days-9-10 26 OK",
+    "release-review-retest 15 OK",
+    "semantic-binding 4 OK",
+    "semantic-coverage 7 OK",
+    "semantic-fix 4 OK",
+    "semantic-recheck 2 OK",
+    "tool-recovery 3 OK"
+  ],
+  "developmentFailures": [
+    {
+      "note": "测试把同层章节当成了父子章节。修正为嵌套反例并保留同层正例。",
+      "cmd": "node --conditions=source --test test/qualified-evidence.test.ts test/verification-semantic.test.ts",
+      "summary": {
+        "tests": 27,
+        "suites": 0,
+        "pass": 26,
+        "fail": 1,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 2850.902
+      },
+      "failed": "test at test\\qualified-evidence.test.ts:73:1\nan action cannot import an adjacent qualifier across an exclusion, heading, sibling, fence or correction (19.0482ms)\n  AssertionError [ERR_ASSERTION]: ### Internal\n  ### Breaking changes\n  - The protocol revision is now \"binary\", which is a breaking change, but should not affect clients\n    as long as the supported engine version is used (8.5 or later)\n  + actual - expected\n  \n  + [\n  +   {\n  +     changeType: 'breaking',\n  +     evidenceLevel: 'insufficient',\n  +     evidenceSnippet: 'The protocol revision is now \"binary\", which is a breaking change, but should not affect clients',\n  +     qualification: {\n  +       column: 3,\n  +       line: 4,\n  +       text: 'as long as the supported engine version is used (8.5 or later)'\n  +     },\n  +     reason: 'missing_export_name',\n  +     releaseId: 32,\n  +     sourceLocation: {\n  +       column: 3,\n  +       line: 3\n  +     }\n  +   }\n  + ]\n  - []\n  \n      at TestContext.<anonymous> (test/qualified-evidence.test.ts:82:11)\n      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)\n      at Test.run (node:internal/test_runner/test:1432:25)\n      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)\n      at Test.postRun (node:internal/test_runner/test:1572:19)\n      at Test.run (node:internal/test_runner/test:1497:12)\n      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {\n    generatedMessage: false,\n    code: 'ERR_ASSERTION',\n    actual: [ { releaseId: 32, sourceLocation: [Object], evidenceSnippet: 'The protocol revision is now \"binary\", which is a breaking change, but should not affect clients', qualification: [Object], changeType: 'breaking', evidenceLevel: 'insufficient', reason: 'missing_export_name' } ],\n    expected: [],\n    operator: 'deepStrictEqual',\n    diff: 'simple'\n  }"
+    },
+    {
+      "note": "变更前后值相同仍被接纳，增加一致值否决。",
+      "cmd": "node --conditions=source --test test/qualified-evidence.test.ts test/verification-semantic.test.ts",
+      "summary": {
+        "tests": 27,
+        "suites": 0,
+        "pass": 26,
+        "fail": 1,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 3476.8446
+      },
+      "failed": "test at test\\qualified-evidence.test.ts:73:1\nan action cannot import an adjacent qualifier across an exclusion, heading, sibling, fence or correction (57.4254ms)\n  AssertionError [ERR_ASSERTION]: - The protocol revision changed from binary to binary, which is a breaking change, but should not affect clients\n  + actual - expected\n  \n  + [\n  +   {\n  +     changeType: 'breaking',\n  +     evidenceLevel: 'insufficient',\n  +     evidenceSnippet: 'The protocol revision changed from binary to binary, which is a breaking change, but should not affect clients',\n  +     qualification: {\n  +       column: 3,\n  +       line: 2,\n  +       text: 'as long as the supported engine version is used (8.5 or later)'\n  +     },\n  +     reason: 'missing_export_name',\n  +     releaseId: 32,\n  +     sourceLocation: {\n  +       column: 3,\n  +       line: 1\n  +     }\n  +   }\n  + ]\n  - []\n  \n      at TestContext.<anonymous> (test/qualified-evidence.test.ts:88:11)\n      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)\n      at Test.run (node:internal/test_runner/test:1432:25)\n      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)\n      at Test.postRun (node:internal/test_runner/test:1572:19)\n      at Test.run (node:internal/test_runner/test:1497:12)\n      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {\n    generatedMessage: false,\n    code: 'ERR_ASSERTION',\n    actual: [ { releaseId: 32, sourceLocation: [Object], evidenceSnippet: 'The protocol revision changed from binary to binary, which is a breaking change, but should not affect clients', qualification: [Object], changeType: 'breaking', evidenceLevel: 'insufficient', reason: 'missing_export_name' } ],\n    expected: [],\n    operator: 'deepStrictEqual',\n    diff: 'simple'\n  }"
+    },
+    {
+      "note": "遗漏直接调用，误把 string 识别成主动动词，并列调用只绑定首项。增加受限语法和精确成员核验。",
+      "cmd": "node --conditions=source --test test/qualified-evidence.test.ts test/verification-semantic.test.ts",
+      "summary": {
+        "tests": 28,
+        "suites": 0,
+        "pass": 25,
+        "fail": 3,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 3229.6318
+      },
+      "failed": "test at test\\qualified-evidence.test.ts:184:1\nmissing acting subjects are diagnostic only, including a shared failure or a coordinated call list (27.7149ms)\n  AssertionError [ERR_ASSERTION]: - `streamRows()` now returns tokens on empty input.\n  + actual - expected\n  \n    [\n      {\n  +     evidenceLevel: 'insufficient',\n  +     kind: 'accepted',\n  +     reason: 'missing_export_name'\n  -     kind: 'rejected',\n  -     reason: 'missing_behavior_subject',\n  -     subjects: [\n  -       'streamRows'\n  -     ]\n      },\n      {\n        kind: 'rejected',\n        reason: 'unbound_behavior_subject',\n  -     subjects: [\n  -       'streamRows'\n  -     ]\n      }\n    ]\n  \n      at TestContext.<anonymous> (test/qualified-evidence.test.ts:202:10)\n      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)\n      at Test.run (node:internal/test_runner/test:1432:25)\n      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)\n      at Test.postRun (node:internal/test_runner/test:1572:19)\n      at Test.run (node:internal/test_runner/test:1497:12)\n      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {\n    generatedMessage: false,\n    code: 'ERR_ASSERTION',\n    actual: [ { kind: 'accepted', evidenceLevel: 'insufficient', reason: 'missing_export_name' }, { kind: 'rejected', reason: 'unbound_behavior_subject' } ],\n    expected: [ { kind: 'rejected', reason: 'missing_behavior_subject', subjects: [Array] }, { kind: 'rejected', reason: 'unbound_behavior_subject', subjects: [Array] } ],\n    operator: 'deepStrictEqual',\n    diff: 'simple'\n  }\n\ntest at test\\qualified-evidence.test.ts:216:1\nmentioning a caller, instance, input, field or cause does not require the model to invent a name (4.631ms)\n  AssertionError [ERR_ASSERTION]: - Fixed `label` string conversion when parsing numbers.\n  \n  0 !== 1\n  \n      at TestContext.<anonymous> (test/qualified-evidence.test.ts:229:10)\n      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)\n      at Test.run (node:internal/test_runner/test:1432:25)\n      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)\n      at Test.postRun (node:internal/test_runner/test:1572:19)\n      at Test.run (node:internal/test_runner/test:1497:12)\n      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {\n    generatedMessage: false,\n    code: 'ERR_ASSERTION',\n    actual: 0,\n    expected: 1,\n    operator: 'strictEqual',\n    diff: 'simple'\n  }\n\ntest at test\\qualified-evidence.test.ts:256:1\na coordinated repair keeps the exact named calls but excludes its input, cause and suggested path (2.2234ms)\n  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n  + actual - expected\n  \n    [\n      'load',\n  -   'save'\n    ]\n  \n      at TestContext.<anonymous> (test/qualified-evidence.test.ts:261:10)\n      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)\n      at Test.run (node:internal/test_runner/test:1432:25)\n      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)\n      at Test.postRun (node:internal/test_runner/test:1572:19)\n      at Test.run (node:internal/test_runner/test:1497:12)\n      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {\n    generatedMessage: true,\n    code: 'ERR_ASSERTION',\n    actual: [ 'load' ],\n    expected: [ 'load', 'save' ],\n    operator: 'deepStrictEqual',\n    diff: 'simple'\n  }"
+    },
+    {
+      "note": "原测试把独立提取与模型接纳混在一起。新增空提案对照，直接调用已有独立事实，匿名主张仍须拒绝。",
+      "cmd": "node --conditions=source --test test/qualified-evidence.test.ts test/verification-semantic.test.ts",
+      "summary": {
+        "tests": 28,
+        "suites": 0,
+        "pass": 27,
+        "fail": 1,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 2979.609
+      },
+      "failed": "test at test\\qualified-evidence.test.ts:184:1\nmissing acting subjects are diagnostic only, including a shared failure or a coordinated call list (35.8221ms)\n  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n  + actual - expected\n  \n  + [\n  +   {\n  +     changeType: 'behavior',\n  +     evidenceLevel: 'symbol_only',\n  +     evidenceSnippet: '`streamRows()` now returns tokens on empty input.',\n  +     exportName: 'streamRows',\n  +     reason: 'missing_import_path',\n  +     releaseId: 32,\n  +     sourceLocation: {\n  +       column: 3,\n  +       line: 2\n  +     }\n  +   }\n  + ]\n  - []\n  \n      at TestContext.<anonymous> (test/qualified-evidence.test.ts:212:10)\n      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)\n      at Test.run (node:internal/test_runner/test:1432:25)\n      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)\n      at Test.postRun (node:internal/test_runner/test:1572:19)\n      at Test.run (node:internal/test_runner/test:1497:12)\n      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {\n    generatedMessage: true,\n    code: 'ERR_ASSERTION',\n    actual: [ { releaseId: 32, sourceLocation: [Object], evidenceSnippet: '`streamRows()` now returns tokens on empty input.', changeType: 'behavior', exportName: 'streamRows', evidenceLevel: 'symbol_only', reason: 'missing_import_path' } ],\n    expected: [],\n    operator: 'deepStrictEqual',\n    diff: 'simple'\n  }"
+    },
+    {
+      "note": "续行的缩进掩盖第二层限制。改为用主行缩进判定从属范围，增加后续否定与历史版本检查。",
+      "cmd": "node --conditions=source --test test/qualified-evidence.test.ts test/verification-semantic.test.ts",
+      "summary": {
+        "tests": 29,
+        "suites": 0,
+        "pass": 28,
+        "fail": 1,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 3058.1403
+      },
+      "failed": "test at test\\qualified-evidence.test.ts:122:1\nan action cannot import an adjacent qualifier across an exclusion, heading, sibling, fence or correction (17.4989ms)\n  AssertionError [ERR_ASSERTION]: - The protocol revision is now \"binary\", which is a breaking change, but should not affect clients\n    as long as the supported engine version is used (8.5 or later)\n    - only for the test harness\n  + actual - expected\n  \n  + [\n  +   {\n  +     changeType: 'breaking',\n  +     evidenceLevel: 'insufficient',\n  +     evidenceSnippet: 'The protocol revision is now \"binary\", which is a breaking change, but should not affect clients',\n  +     qualification: {\n  +       column: 3,\n  +       line: 2,\n  +       text: 'as long as the supported engine version is used (8.5 or later)'\n  +     },\n  +     reason: 'missing_export_name',\n  +     releaseId: 32,\n  +     sourceLocation: {\n  +       column: 3,\n  +       line: 1\n  +     }\n  +   }\n  + ]\n  - []\n  \n      at TestContext.<anonymous> (test/qualified-evidence.test.ts:150:10)\n      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)\n      at Test.run (node:internal/test_runner/test:1432:25)\n      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)\n      at Test.postRun (node:internal/test_runner/test:1572:19)\n      at Test.run (node:internal/test_runner/test:1497:12)\n      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {\n    generatedMessage: false,\n    code: 'ERR_ASSERTION',\n    actual: [ { releaseId: 32, sourceLocation: [Object], evidenceSnippet: 'The protocol revision is now \"binary\", which is a breaking change, but should not affect clients', qualification: [Object], changeType: 'breaking', evidenceLevel: 'insufficient', reason: 'missing_export_name' } ],\n    expected: [],\n    operator: 'deepStrictEqual',\n    diff: 'simple'\n  }"
+    }
+  ],
+  "failureScope": "保留中间失败及断言，堆栈省略本机目录。重复运行不累加。"
+}

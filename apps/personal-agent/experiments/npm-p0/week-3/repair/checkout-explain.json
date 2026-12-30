@@ -1,0 +1,20 @@
+{
+  "slot": "explain",
+  "request": "4cf0a4de0db63681cb9359293172534730e040f5d1d5b78e19907418db27a7e2",
+  "receipt": {
+    "status": "stop",
+    "text": "{\n  \"cause\": \"install\",\n  \"check\": \"typecheck\",\n  \"decision\": \"unknown\",\n  \"explanation\": \"原锁 25.7.0 两次 typecheck 均通过，但目标锁两次均以 ENOTCACHED 安装失败终止，目标版本未能安装，无法完成升级验证。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [1],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 608,
+      "output": 914,
+      "total": 1522,
+      "cachedInput": 0,
+      "reasoning": 810
+    },
+    "microCny": 3046,
+    "bodyHash": "738daef735e7ced3d0f79aa23485bfbc88a6fadbf1d3fde49f6778363177dfc4",
+    "bytes": 3640,
+    "ms": 15519
+  }
+}

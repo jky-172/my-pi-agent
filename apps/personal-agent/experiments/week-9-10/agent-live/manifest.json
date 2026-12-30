@@ -1,0 +1,52 @@
+{
+  "commit": "880f49ebc2f41edb82511ab0406df48f84d3be61",
+  "durable": "b20f3f2b9571f2aeadb931a5757940ab31f26b45",
+  "lock": "4129c729056b96f186594e3dd78a8e72356e7f224ac5d47ced044b5446f54aad",
+  "sourceSha256": {
+    "scripts/evaluation/agent.ts": "0fff2b1effb48e1ff8540757092b1b85595c4e9bb5220d230404e91b6e5b2987",
+    "scripts/evaluation/agent-governance.ts": "a391ffb1dec863af21ba0705c75715fe28fc67b9f684788de67ceb7b578e249f",
+    "scripts/evaluation/agent-report.ts": "a2e5cf2932b4281c8cba12bcacd62fbc9107f9ca95a8e948a26d45a6a9078010",
+    "scripts/evaluation/agent-runs.ts": "f25780127e437bdb30af5455a015551ac9ce4fb5d2753f81d32cdcb38556758f",
+    "scripts/evaluation/agent-score.ts": "42430f17e3dd311fd3faeabb1f7ad488bfb51b2955ef1d31785950cc8cfe2359",
+    "src/agent/model.ts": "c0d398401237efb7f398387cbe44281a7c0b304c785b01164bbd7aa234eced0b",
+    "src/agent/context.ts": "2327a21112f1388d4f39d9243e59361fb02af3e37a72b0932c4186fa6985f4e8",
+    "src/agent/analysis-agent.ts": "6475eeca69cd634e72214792348625c37d9ce288f959a56a65585af6d77b3ab5",
+    "src/agent/faux.ts": "1597cfc9c641b72429f32b1d50562ca1f85d8f8e12d104a893033ba9b99bfee4",
+    "src/tools/agent-tools.ts": "c3e298e5dc971c3f24dba0e5b5a00ca1cd7a02c3b8a91518fec766208d5a7907"
+  },
+  "os": "win32 10.0.26300 x64",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12500H",
+  "memory": 16892026880,
+  "node": "v24.23.0",
+  "sqlite": "3.54.1",
+  "versions": {
+    "inputVersion": 2,
+    "skillVersion": "static-imports-2",
+    "extractorVersion": "rules-2"
+  },
+  "promptHash": "01d2b00248caa19111bb0719ad454b6ffd843dd5e18d36a72b40bf2439e6d7e5",
+  "releaseOrder": "one frozen release per task",
+  "repetitions": 1,
+  "startedAt": "2026-12-15T13:05:39.688Z",
+  "provider": "siliconflow",
+  "permitM2": true,
+  "generation": {
+    "temperature": 0,
+    "thinking": false,
+    "retries": 0
+  },
+  "finishedAt": "2026-12-15T13:07:05.344Z",
+  "files": {
+    "expected-runs.json": "203296129ba8c63618567bd8618de675ead424eaafa8df77b4d83568e94376c9",
+    "observations.jsonl": "e7c3435025698648e5511a9b752e8ce49189276123efa8184844a57a586285cb",
+    "attempts.jsonl": "681a80e95cacc674e43a8e506f143be08e5d227eb19371f01702567aed10c67c",
+    "pairs.json": "7fe1dfe6c0088244f4335bbc2f14723e6df2380efacbf21bd5f03fe7c2696f48",
+    "report.md": "6b16910b559cba4c445d57e6051139cc8039e781e15b50acc10843ed904132a6"
+  },
+  "reassessment": {
+    "manifestSha256": "5d7fe32b7b2cc4ce6c1f80669490cba875dbd476673e47a50263ec151228fa16",
+    "originalScorer": "5dfb98f47133096c28f7e2fe9fa60e0306fa7dbc43973012429314b3476db5e0",
+    "currentScorer": "42430f17e3dd311fd3faeabb1f7ad488bfb51b2955ef1d31785950cc8cfe2359",
+    "rescoredAt": "2026-12-15T13:08:25.951Z"
+  }
+}

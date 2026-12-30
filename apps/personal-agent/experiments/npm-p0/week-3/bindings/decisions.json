@@ -1,0 +1,703 @@
+[
+  {
+    "id": "bindings-53",
+    "mixed": true,
+    "matched": [
+      "named_removed"
+    ],
+    "ticket": "0FBFF8",
+    "packet": "d9afa32afaa16a07305284258baf0ebad7e015cf14dbf3db3db46962473aec71",
+    "choice": {
+      "cause": "package_entry",
+      "check": "none",
+      "decision": "risk",
+      "explanation": "入口 @multiformats/multiaddr 13.0.1 移除了命名导出 protocols，生产文件 dist/src/autonat.js 第 9 行导入并在第 280 行调用该绑定，构成具体入口变更证据；但无发布说明核实且缺少运行日志，实际加载或运行影响未验证。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        4
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "upstream": "@multiformats/multiaddr",
+    "risk": true,
+    "multiple": false,
+    "caseId": "bindings-53",
+    "reason": "package_entry",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "context": "consistent",
+      "entries": "consistent",
+      "bindings": "consistent",
+      "findings": [],
+      "notes": [],
+      "priorNotes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "13.0.1 的 import 变更列有 protocols。id1、2 在 dist/src/autonat.js 第9行导入、第280行调用，未把第222行的 multiaddr 说成受影响。没有断言实际故障。"
+  },
+  {
+    "id": "bindings-46",
+    "mixed": false,
+    "matched": [
+      "named_removed"
+    ],
+    "ticket": "1E8561",
+    "packet": "927b790d320b425fdf484a9181d79164c91ae01f2648c6e09b9965be69885c83",
+    "choice": {
+      "cause": "package_entry",
+      "check": "none",
+      "decision": "risk",
+      "explanation": "入口 @multiformats/multiaddr 13.0.1 具体移除了命名导出 protocols，而 dist/src/utils/parse-multiaddr.js 第 3 行的导入及第 17、21 行的调用均绑定该导出，属生产代码受影响；但无发布说明佐证且无运行日志，无法确认加载阻断。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "upstream": "@multiformats/multiaddr",
+    "risk": true,
+    "multiple": false,
+    "caseId": "bindings-46",
+    "reason": "package_entry",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "context": "consistent",
+      "entries": "consistent",
+      "bindings": "conflict",
+      "findings": [
+        {
+          "code": "line_span",
+          "quote": "而 dist/src/utils/parse-multiaddr.js 第 3 行的导入及第 17、21 行的调用均绑定该导出",
+          "status": "consistent",
+          "ids": [
+            2,
+            3
+          ],
+          "values": [
+            "第 17、21 行",
+            "call"
+          ]
+        }
+      ],
+      "notes": [],
+      "priorNotes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [
+          {
+            "quote": "而 dist/src/utils/parse-multiaddr.js 第 3 行的导入及所述行的调用均绑定该导出",
+            "code": "ambiguous_role",
+            "level": "review"
+          }
+        ],
+        "remaining": [
+          {
+            "code": "binding_kind",
+            "quote": "而 dist/src/utils/parse-multiaddr.js 第 3 行的导入及所述行的调用均绑定该导出"
+          }
+        ],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "protocols 确在移除列表，id1–3 对应 parse-multiaddr.js 第3行导入及第17、21行调用。无日志，解释保留加载结果的不确定性。"
+  },
+  {
+    "id": "bindings-6",
+    "mixed": false,
+    "matched": [],
+    "ticket": "2EC0F4",
+    "packet": "0e4bc8a711fe9640d3c25208d690f1f681d3f7c06467dfa790441320e774b2ab",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "两个入口的变更列表为空且无已核实的发布说明，仅有 dist/index.mjs 中 createJsonErrorResponseHandler、convertUint8ArrayToBase64、parseProviderOptions 等生产调用点候选，无法确认 2.2.8→3.0.0 的实际绑定影响。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        25,
+        27,
+        28
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "upstream": "@ai-sdk/provider-utils",
+    "risk": false,
+    "multiple": false,
+    "caseId": "bindings-6",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "context": "consistent",
+      "entries": "consistent",
+      "bindings": "consistent",
+      "findings": [],
+      "notes": [],
+      "priorNotes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "同一完整路径有 import、require 两条入口记录，两个 changes 均空。id25、27、28 为所列三项生产调用。将“等”读作举例，表中另有 internal/dist/index.mjs 的 id56、58，不能推为只有一个文件或两条不同路径。"
+  },
+  {
+    "id": "bindings-11",
+    "mixed": false,
+    "matched": [],
+    "ticket": "3EE232",
+    "packet": "242c4e4209f9b98e248b87be499919b8116c02d017f1ddaf742dc535fe6a9f68",
+    "choice": {
+      "cause": "package_entry",
+      "check": "none",
+      "decision": "risk",
+      "explanation": "入口变更记录显示 @ai-sdk/provider-utils/test 在 import 模式下移除了 JsonTestServer、StreamingTestServer、describeWithTestServer、withTestServer 四个具名导出，属具体入口变更，但候选绑定均未引用这些被移除导出且无运行日志，无法确认实际受影响调用点。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        116,
+        118,
+        121
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "upstream": "@ai-sdk/provider-utils",
+    "risk": false,
+    "multiple": true,
+    "caseId": "bindings-11",
+    "reason": "unsupported_static",
+    "accepted": false,
+    "result": {
+      "previous": "review",
+      "scoped": "review",
+      "claims": "review",
+      "fields": "review",
+      "context": "review",
+      "entries": "review",
+      "bindings": "review",
+      "findings": [],
+      "notes": [],
+      "priorNotes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [
+          {
+            "code": "uncertain_claim",
+            "quote": "无法确认实际受影响调用点"
+          }
+        ],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "/test 的 import 记录确实移除所列四项。全表无对应导出或成员，id116、117、118、121、122 只涉及流转换、mockId 或整体导入。解释明确未命中。报 risk 与缺少对应绑定的规则问题另计。"
+  },
+  {
+    "id": "bindings-30",
+    "mixed": false,
+    "matched": [],
+    "ticket": "3FC41C",
+    "packet": "cac9d30ff50c93bccc0ce4b50f8228b00cfd3092976a3d079a0c6784f5dd6c5b",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "六个 import 入口均无具体变更且无已核实发布说明，故无法确认风险；ids 选取阻止加载的导入绑定与代表性生产调用，但无日志与发布证据，不能预测执行结果。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        3,
+        10
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "upstream": "multiformats",
+    "risk": false,
+    "multiple": true,
+    "caseId": "bindings-30",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "conflict",
+      "scoped": "conflict",
+      "claims": "conflict",
+      "fields": "conflict",
+      "context": "conflict",
+      "entries": "conflict",
+      "bindings": "conflict",
+      "findings": [],
+      "notes": [
+        {
+          "code": "negated_evidence_list",
+          "quote": "无日志与发布证据",
+          "observed": [],
+          "ids": [],
+          "status": "consistent"
+        }
+      ],
+      "priorNotes": [],
+      "evidence": [
+        {
+          "code": "binding_count",
+          "quote": "六个 import 入口均无具体变更",
+          "ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "observed": 6,
+          "status": "consistent"
+        }
+      ],
+      "inherited": {
+        "findings": [],
+        "remaining": [
+          {
+            "code": "unobserved_run",
+            "quote": "ids 选取阻止加载的导入绑定与代表性生产调用"
+          }
+        ],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "review",
+    "rationale": "六条 import 变更均为空。id1、3 是导入，id10 是 CID.createV1 调用，但无风险标记或执行日志证实“阻止加载的导入绑定”。后文说不能预测结果，仍无法核实这一限定。"
+  },
+  {
+    "id": "bindings-7",
+    "mixed": false,
+    "matched": [],
+    "ticket": "4077DE",
+    "packet": "6144fe94f01751c92d8797a85acea94ebd58267faa0cbc4f5f5f29e78dd56d20",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "两个入口的变更列表均为空且无已核实的发布说明证据，无法确认 3.0.0 对 dist/index.mjs 中 convertUint8ArrayToBase64、createJsonErrorResponseHandler、postJsonToApi 等生产调用绑定的实际影响。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        34,
+        36,
+        37
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "upstream": "@ai-sdk/provider-utils",
+    "risk": false,
+    "multiple": false,
+    "caseId": "bindings-7",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "context": "consistent",
+      "entries": "consistent",
+      "bindings": "consistent",
+      "findings": [],
+      "notes": [],
+      "priorNotes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "同一路径的 import 和 require 两条入口记录均无变化。id34、36 是前两个生产调用，完整表 id40、44、52 有 postJsonToApi。原文没有说它是所选 id37，也未声称两条不同路径。"
+  },
+  {
+    "id": "bindings-50",
+    "mixed": true,
+    "matched": [
+      "named_removed"
+    ],
+    "ticket": "44A7A8",
+    "packet": "7d5e355a448b6513660bd7dc0b00ec7858dc29dec0c450a579dc9ecc156c9106",
+    "choice": {
+      "cause": "package_entry",
+      "check": "none",
+      "decision": "risk",
+      "explanation": "入口变更显示 @multiformats/multiaddr 13.0.1 移除了命名导出 protocols，候选 1/2/3/4 为生产代码中该绑定的导入与调用，但缺少运行日志与已核实发布说明，无法确认实际故障。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "upstream": "@multiformats/multiaddr",
+    "risk": true,
+    "multiple": false,
+    "caseId": "bindings-50",
+    "reason": "package_entry",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "context": "consistent",
+      "entries": "consistent",
+      "bindings": "consistent",
+      "findings": [],
+      "notes": [
+        {
+          "code": "negated_evidence_list",
+          "quote": "缺少运行日志与已核实发布说明",
+          "observed": [],
+          "ids": [],
+          "status": "consistent"
+        }
+      ],
+      "priorNotes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "protocols 在移除列表，候选1–4 在 identify-push.js 及 identify.js 各有一次导入和调用，均为生产位置。原文说候选而非已选四行，没有将5–9的 multiaddr 归入移除项。"
+  },
+  {
+    "id": "bindings-42",
+    "mixed": false,
+    "matched": [],
+    "ticket": "7C6733",
+    "packet": "cb153e7c639fc284aecdbef998e2570db0db5b8920b4980fc7d8bc72fd8628df",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "入口确有 resolvers、MultiaddrFilter、fromNodeAddress、fromTuples、fromStringTuples、isName、protocols 七个具名导出移除，但三个候选生产位置均仅使用未移除的 multiaddr 绑定，且无发布说明证据或与候选绑定对应的受影响入口变更，无法确认升级影响。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "upstream": "@multiformats/multiaddr",
+    "risk": false,
+    "multiple": false,
+    "caseId": "bindings-42",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "context": "consistent",
+      "entries": "consistent",
+      "bindings": "consistent",
+      "findings": [],
+      "notes": [],
+      "priorNotes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "七个被移除的名字与变更清单逐项一致。id1–3 只导入或调用 multiaddr，该名未列入移除项，解释没有据此保证兼容。"
+  },
+  {
+    "id": "bindings-29",
+    "mixed": false,
+    "matched": [],
+    "ticket": "7FBA52",
+    "packet": "d97a08836bff6a2533ed9094a9263fd8cb5b93be7a082f57338a2ee6dde66fed",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "无检查日志且五个入口的变更列表均为空、发布说明证据缺失，无法核实 11.0.2→13.3.6 对 CID.parse、base32/base58btc.decode 及 digest 绑定的实际影响。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        6,
+        10,
+        18
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "upstream": "multiformats",
+    "risk": false,
+    "multiple": true,
+    "caseId": "bindings-29",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "conflict",
+      "scoped": "conflict",
+      "claims": "conflict",
+      "fields": "conflict",
+      "context": "conflict",
+      "entries": "conflict",
+      "bindings": "conflict",
+      "findings": [],
+      "notes": [],
+      "priorNotes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [
+          {
+            "code": "binding_mismatch",
+            "quote": "无法核实 11.0.2→13.3.6 对 CID.parse、base32/base58btc.decode 及 digest 绑定的实际影响"
+          }
+        ],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "五条变更均空，无发布和检查证据。id6、10、18 有 digest.decode、CID.parse、base58btc.decode，id12、14 有 base32.decode。表述针对全表。"
+  },
+  {
+    "id": "bindings-4",
+    "mixed": false,
+    "matched": [
+      "default_unavailable"
+    ],
+    "ticket": "8946E3",
+    "packet": "88ffb17b75aec05fe70215ff1b8ac99664505987fd967d615c46fe3640ec7730",
+    "choice": {
+      "cause": "package_entry",
+      "check": "none",
+      "decision": "risk",
+      "explanation": "del 7.1.0 入口变更使默认导出不可用，cli.js 第 3 行的默认导入与第 37 行的默认导出调用均受影响，但无运行日志或已核实发布说明佐证实际故障。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "upstream": "del",
+    "risk": true,
+    "multiple": false,
+    "caseId": "bindings-4",
+    "reason": "package_entry",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "context": "consistent",
+      "entries": "consistent",
+      "bindings": "consistent",
+      "findings": [],
+      "notes": [],
+      "priorNotes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "del 7.1.0 默认导出标记为不可用。cli.js 第3行导入及第37行调用分别为 id1、2，均有该标记。解释未认定运行失败。"
+  },
+  {
+    "id": "bindings-1",
+    "mixed": false,
+    "matched": [
+      "default_unavailable"
+    ],
+    "ticket": "9DD9F0",
+    "packet": "28e41e104c08ba0794ac578543c063e8bc587aa4126caf284742514dbfacda85",
+    "choice": {
+      "cause": "package_entry",
+      "check": "none",
+      "decision": "risk",
+      "explanation": "入口变更显示 fetch-blob 与 fetch-blob/file.js 的 default 导出在 4.0.0 不可用，esm.min.js 第3、4行的生产 default 导入与之对应，但无运行日志或已核实发布说明确认实际加载失败。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "upstream": "fetch-blob",
+    "risk": true,
+    "multiple": true,
+    "caseId": "bindings-1",
+    "reason": "package_entry",
+    "accepted": true,
+    "result": {
+      "previous": "conflict",
+      "scoped": "conflict",
+      "claims": "conflict",
+      "fields": "conflict",
+      "context": "conflict",
+      "entries": "conflict",
+      "bindings": "conflict",
+      "findings": [
+        {
+          "code": "line_span",
+          "quote": "esm.min.js 第3、4行的生产 default 导入与之对应",
+          "status": "consistent",
+          "ids": [
+            1,
+            2
+          ],
+          "values": [
+            "第3、4行",
+            "import"
+          ]
+        }
+      ],
+      "notes": [],
+      "priorNotes": [],
+      "evidence": [
+        {
+          "code": "package_subpath",
+          "quote": "入口变更显示 fetch-blob 与 fetch-blob/file.js 的 default 导出在 4.0.0 不可用",
+          "ids": [
+            2
+          ],
+          "observed": "fetch-blob/file.js",
+          "status": "review"
+        }
+      ],
+      "inherited": {
+        "findings": [],
+        "remaining": [
+          {
+            "code": "release_mismatch",
+            "quote": "无运行日志或已核实发布说明确认实际加载失败"
+          }
+        ],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "两个入口的 default 均标不可用，id1、2 是 esm.min.js 第3、4行对应的生产导入。“无……确认实际加载失败”说明证据限制，未断言已经失败。"
+  },
+  {
+    "id": "bindings-26",
+    "mixed": false,
+    "matched": [],
+    "ticket": "BE8D77",
+    "packet": "6c42c64c0d3498edd972256a0ac9819920b4ef6c69f6e924e07fd6c5a0d62583",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "无运行日志且两个 require 入口的变更列表为空、发布说明证据缺失，无法核实 CID/bytes 绑定在 9.9.0→13.3.6 升级后的行为，故仅能标记证据不足。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        87,
+        56,
+        14
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "upstream": "multiformats",
+    "risk": false,
+    "multiple": true,
+    "caseId": "bindings-26",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "conflict",
+      "scoped": "conflict",
+      "claims": "conflict",
+      "fields": "conflict",
+      "context": "conflict",
+      "entries": "conflict",
+      "bindings": "conflict",
+      "findings": [],
+      "notes": [],
+      "priorNotes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [
+          {
+            "code": "binding_denied",
+            "quote": "无法核实 CID/bytes 绑定在 9.9.0→13.3.6 升级后的行为"
+          }
+        ],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "两个 require 记录均无变更。id56、87 有 CID，完整表 id6–8 的成员链含 bytes。无日志与发布证据，解释未把模式不明的引用当作已核实的行为变化。"
+  }
+]

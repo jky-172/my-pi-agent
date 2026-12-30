@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-16",
+  "timezone": "Asia/Shanghai",
+  "baseCommit": "880f49ebc2f41edb82511ab0406df48f84d3be61",
+  "workingTree": "uncommitted",
+  "node": "v24.23.0",
+  "provider": "siliconflow",
+  "model": "zai-org/GLM-5.3-Flash",
+  "endpoint": "https://api.siliconflow.cn/v1/chat/completions",
+  "parent": "../glm-53",
+  "previousMicroCny": 7906536,
+  "capMicroCny": 10000000,
+  "billedCny": null,
+  "temperature": 0,
+  "maxTokens": 2048,
+  "enableThinking": false,
+  "retries": 0,
+  "scheduled": {
+    "tasks": 6,
+    "arms": [
+      "M0",
+      "M1"
+    ],
+    "extractionInputs": 10,
+    "extractionSchema": "original",
+    "hostVersions": [
+      "clauses-1",
+      "clauses-2"
+    ],
+    "postHocHost": "clauses-3",
+    "holdout": "not_run",
+    "bfcl": "not_run",
+    "diagnostic": {
+      "mode": "posthoc",
+      "inputs": 9,
+      "variant": "optimized",
+      "schema": "omit evidenceSnippet.pattern on the wire only"
+    }
+  },
+  "policies": {
+    "baseline": {
+      "agentRequestMs": 45000,
+      "extractionRequestMs": 120000,
+      "thinkingBudget": null,
+      "idleMs": null
+    },
+    "optimized": {
+      "agentRequestMs": 90000,
+      "extractionRequestMs": 120000,
+      "thinkingBudget": 1024,
+      "idleMs": 45000
+    }
+  },
+  "agentRuntimeSources": {
+    "src/agent/model.ts": "c40d445598210481c0fa8d5884c4163b87ff8832c47aafe9e597bba9303ebc63",
+    "src/agent/analysis-agent.ts": "300522caac321029f520d2d5ab6969d8f61a9f910e2d26062b0ec8cfb405fb0a",
+    "src/agent/context.ts": "2327a21112f1388d4f39d9243e59361fb02af3e37a72b0932c4186fa6985f4e8",
+    "src/agent/verification.ts": "b1f3c52e7f13b1bea7531b2d60a1ad3dd66392c9f7d2409ed23879e026f803b7",
+    "src/analysis/execution.ts": "7d3adddd3bc597121eb88cc6f271e7d43ad2b4ace475ae3caab6dd55e8ca6f16",
+    "src/analysis/agent-phase.ts": "8c430a9a2bae4c8c402190f1c5e9909ade6abf905285ba4a39804c8db581f359",
+    "src/analysis/snapshots.ts": "19885bbceb59bd3a02f539ffacf15c827aa3a99bb247ee2270469a186745ddcb",
+    "scripts/evaluation/agent-runs.ts": "f25780127e437bdb30af5455a015551ac9ce4fb5d2753f81d32cdcb38556758f",
+    "scripts/evaluation/agent-score.ts": "42430f17e3dd311fd3faeabb1f7ad488bfb51b2955ef1d31785950cc8cfe2359",
+    "scripts/evaluation/flash-agent.ts": "91ae9d10f45f30648cf2bc3b7bda32f00ae119c7e18a7b24ba6baa3898462d09",
+    "scripts/evaluation/flash-budget.ts": "bafe5c2d0283890eb7f007f02cb20357a100e60caee3cc2ce5fc39d2c7008e08"
+  },
+  "extractionRuntimeSources": {
+    "src/agent/model.ts": "2b741224c8a1cdaf9d21a0384afbd1b8811a03bd5644ba37dbfba0855e2b6d27",
+    "src/agent/analysis-agent.ts": "300522caac321029f520d2d5ab6969d8f61a9f910e2d26062b0ec8cfb405fb0a",
+    "src/agent/context.ts": "2327a21112f1388d4f39d9243e59361fb02af3e37a72b0932c4186fa6985f4e8",
+    "src/agent/verification.ts": "b1f3c52e7f13b1bea7531b2d60a1ad3dd66392c9f7d2409ed23879e026f803b7",
+    "src/analysis/execution.ts": "9d6b47211aa5663146f43a3cd8c3587102fcae2d1442abc96da140805d43e0a7",
+    "src/analysis/agent-phase.ts": "8c430a9a2bae4c8c402190f1c5e9909ade6abf905285ba4a39804c8db581f359",
+    "src/analysis/snapshots.ts": "7ec4ff486a61700aac7f71f36feaad49d48e142d40820f5ede24db43f06af4ad",
+    "scripts/evaluation/agent-runs.ts": "f25780127e437bdb30af5455a015551ac9ce4fb5d2753f81d32cdcb38556758f",
+    "scripts/evaluation/agent-score.ts": "42430f17e3dd311fd3faeabb1f7ad488bfb51b2955ef1d31785950cc8cfe2359",
+    "scripts/evaluation/flash-agent.ts": "91ae9d10f45f30648cf2bc3b7bda32f00ae119c7e18a7b24ba6baa3898462d09",
+    "scripts/evaluation/flash-budget.ts": "bafe5c2d0283890eb7f007f02cb20357a100e60caee3cc2ce5fc39d2c7008e08",
+    "scripts/evaluation/flash-live.ts": "b915173d379230190ec1308ab4ae160f92a8be571709d1e79018923d35ff146c",
+    "scripts/compare-extraction.ts": "580b64bda7b6da6b31f9e0f4545cdb557168022ce4f35c2ce2a2e0d7668eab41",
+    "scripts/evaluation/flash-extraction.ts": "38b54b74ec2c18909d37abf494f9f1f4738ddbe096e80ad02629434ce5d4155d",
+    "scripts/evaluation/extract-request.ts": "a86a664847542e7695a331df7df30e5ff25631c7c4c86b8101cffbe404fd0ece",
+    "scripts/evaluation/extraction.ts": "06c20ef77c5a324c913806e289e7c4fa66688090c335d13fda0726dd65ec9de1",
+    "scripts/evaluation/inputs.ts": "bd3bebd8ea6f116df8c330c08e2f15aa39c69337982ab436d313da2a8c9313bd",
+    "scripts/evaluation/claims.ts": "148a304964bdc625d05811e49de2d2ab3b681de8ba22d266ba2e7f8eb07ff8e4"
+  },
+  "finalSources": {
+    "src/agent/model.ts": "003bf96b3c97ec21fcb963ef8f03493d0509664ebefa925ba269739a49b5e5a1",
+    "src/agent/analysis-agent.ts": "c74e32e56250259c71b8fe92d353769fe8bf16c8d67657f63decbcfe53da8513",
+    "src/agent/context.ts": "2327a21112f1388d4f39d9243e59361fb02af3e37a72b0932c4186fa6985f4e8",
+    "src/agent/verification.ts": "19c5e5346e1918cb1b94025db07424efdb61211f6cf4b169353f5bcb48ac7a02",
+    "src/analysis/execution.ts": "849c73723cf5d10b68b5abb5585d865b8324c04340d7da717b54dff6e1ea39e5",
+    "src/analysis/agent-phase.ts": "8c430a9a2bae4c8c402190f1c5e9909ade6abf905285ba4a39804c8db581f359",
+    "src/analysis/snapshots.ts": "edb19528d34ff31cf7dbf1a2434add683f01a69dc4ef7abfcde62c6731787403",
+    "scripts/evaluation/agent-runs.ts": "f25780127e437bdb30af5455a015551ac9ce4fb5d2753f81d32cdcb38556758f",
+    "scripts/evaluation/agent-score.ts": "42430f17e3dd311fd3faeabb1f7ad488bfb51b2955ef1d31785950cc8cfe2359",
+    "scripts/evaluation/flash-agent.ts": "07d6cb799c004d0b74fd8cd9189a76c3e5845b318c773ec2f965ce095f42223f",
+    "scripts/evaluation/flash-budget.ts": "ed28bf95a2210980d990ffb17798ce9a60e79f29f6b8ee0768d06bc1a4455c66",
+    "scripts/evaluation/flash-live.ts": "eb277029a008da46f737b69019387b287a424d6a6a1cb3f3d880279a3e36a54b",
+    "scripts/compare-extraction.ts": "ece37e44e17e07ef53ee0b1f30cb6559047671f012eca65ba91592d92d26795c",
+    "scripts/evaluation/flash-extraction.ts": "21b88854cfb3a8d4af4f287470d29b624050f5c3c4cb6331e6798ebcb90d7b2a",
+    "scripts/evaluation/extract-request.ts": "11920e4ed5dffb44ee292190adf75154a05d02a4ab0636fdfbe95f716503b5d3",
+    "scripts/evaluation/extraction.ts": "06c20ef77c5a324c913806e289e7c4fa66688090c335d13fda0726dd65ec9de1",
+    "scripts/evaluation/inputs.ts": "bd3bebd8ea6f116df8c330c08e2f15aa39c69337982ab436d313da2a8c9313bd",
+    "scripts/evaluation/claims.ts": "148a304964bdc625d05811e49de2d2ab3b681de8ba22d266ba2e7f8eb07ff8e4",
+    "scripts/evaluation/compare-flash.ts": "f29e650db0840fe4e177f24e97b6948b790708b1f4c49b65842b4d601fa36173",
+    "scripts/evaluation/flash-deadline.ts": "8f431aa11106d8d73c63cdf8f3d45ef7aebc7740ce9d8519242e044a8e3c9be0",
+    "scripts/evaluation/flash-diagnostic.ts": "ee4269f5a298d6f1f1b9fbe73565b09c9fef5380f9a1cd67b9d6aa00cc7e8866",
+    "scripts/evaluation/flash-host.ts": "8c0e91073661b1aea6e727e91a6c726c1d86ecb90996adf5e73f3c2a0f461463",
+    "src/agent/removals.ts": "f6836a3c231f78fc6d4fa61896ac55a5dd2043bfd313be38189ce64c1c46c42f",
+    "src/agent/candidate-payload.ts": "5423e6658ec25a1623366b9967c69859f5e9180c3b3e6dfc954ae04d6d9dc03c"
+  }
+}

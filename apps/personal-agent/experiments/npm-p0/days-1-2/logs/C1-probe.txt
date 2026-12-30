@@ -1,0 +1,11 @@
+file:///case/[eval1]:6
+import glob from 'glob';
+       ^^^^
+SyntaxError: The requested module 'glob' does not provide an export named 'default'
+    at ModuleJob._instantiate (node:internal/modules/esm/module_job:123:21)
+    at async ModuleJob.run (node:internal/modules/esm/module_job:191:5)
+    at async ModuleLoader.eval (node:internal/modules/esm/loader:229:24)
+    at async loadESM (node:internal/process/esm_loader:34:7)
+    at async handleMainPromise (node:internal/modules/run_main:106:12)
+
+Node.js v18.20.8

@@ -1,0 +1,1966 @@
+[
+  {
+    "caseId": "edbb2881431ad1ba",
+    "pool": "0bb850d664a9e6c7d2bc41379e2b5e5efe42ee3133e9fa1d0bf4cbc7b24a918a",
+    "top": [
+      {
+        "group": "B",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": "R",
+        "lines": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "group": "C",
+        "lines": [
+          4,
+          3,
+          1
+        ]
+      }
+    ],
+    "lookup": {
+      "caseId": "edbb2881431ad1ba",
+      "lookups": 1,
+      "state": "changed",
+      "changed": true,
+      "firstStatus": "completed",
+      "finalStatus": "completed",
+      "reason": "abstain",
+      "ms": 10,
+      "microCny": 202
+    },
+    "first": [
+      {
+        "site": {
+          "file": "client.js",
+          "line": 1,
+          "column": 9,
+          "entry": "fixture-0",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "import"
+        },
+        "bindingRank": 1,
+        "lineRank": 1
+      },
+      {
+        "site": {
+          "file": "client.js",
+          "line": 2,
+          "column": 1,
+          "entry": "fixture-0",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 4,
+        "lineRank": 2
+      },
+      {
+        "site": {
+          "file": "client.js",
+          "line": 3,
+          "column": 1,
+          "entry": "fixture-0",
+          "exportName": "beta",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 5,
+        "lineRank": 3
+      }
+    ]
+  },
+  {
+    "caseId": "df0f23f27cdf03ed",
+    "pool": "244ccc009f3b62fca0b17a9f276da5ab6c1938843c50d16845567baf6440513b",
+    "top": [
+      {
+        "group": "B",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": "R",
+        "lines": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "group": "C",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "lookup": {
+      "caseId": "df0f23f27cdf03ed",
+      "lookups": 1,
+      "state": "unchanged",
+      "changed": false,
+      "firstStatus": "completed",
+      "finalStatus": "completed",
+      "reason": "abstain",
+      "ms": 10,
+      "microCny": 202
+    },
+    "first": [
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 1,
+          "column": 9,
+          "entry": "fixture-1",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "import"
+        },
+        "bindingRank": 1,
+        "lineRank": 1
+      },
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 2,
+          "column": 1,
+          "entry": "fixture-1",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 4,
+        "lineRank": 2
+      },
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 3,
+          "column": 1,
+          "entry": "fixture-1",
+          "exportName": "beta",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 5,
+        "lineRank": 3
+      }
+    ]
+  },
+  {
+    "caseId": "a64218b0dd270c8d",
+    "pool": "9d77fc231aa593f7b35228fcb174f9590101a838e64023b5e8befc798f465c32",
+    "top": [
+      {
+        "group": "B",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": "R",
+        "lines": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "group": "C",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "lookup": {
+      "caseId": "a64218b0dd270c8d",
+      "lookups": 1,
+      "state": "unchanged",
+      "changed": false,
+      "firstStatus": "completed",
+      "finalStatus": "completed",
+      "reason": "abstain",
+      "ms": 10,
+      "microCny": 202
+    },
+    "first": [
+      {
+        "site": {
+          "file": "client.js",
+          "line": 1,
+          "column": 9,
+          "entry": "fixture-2",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "import"
+        },
+        "bindingRank": 1,
+        "lineRank": 1
+      },
+      {
+        "site": {
+          "file": "client.js",
+          "line": 2,
+          "column": 1,
+          "entry": "fixture-2",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 4,
+        "lineRank": 2
+      },
+      {
+        "site": {
+          "file": "client.js",
+          "line": 3,
+          "column": 1,
+          "entry": "fixture-2",
+          "exportName": "beta",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 5,
+        "lineRank": 3
+      }
+    ]
+  },
+  {
+    "caseId": "0d852cec13dbb6b5",
+    "pool": "5a9e4b16ac2125a61433426879e68ab6a5b65cf2b390b653e9f246a06d675d8a",
+    "top": [
+      {
+        "group": "B",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": "R",
+        "lines": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "group": "C",
+        "lines": [
+          4,
+          3,
+          1
+        ]
+      }
+    ],
+    "lookup": {
+      "caseId": "0d852cec13dbb6b5",
+      "lookups": 1,
+      "state": "changed",
+      "changed": true,
+      "firstStatus": "completed",
+      "finalStatus": "completed",
+      "reason": "abstain",
+      "ms": 10,
+      "microCny": 202
+    },
+    "first": [
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 1,
+          "column": 9,
+          "entry": "fixture-3",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "import"
+        },
+        "bindingRank": 1,
+        "lineRank": 1
+      },
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 2,
+          "column": 1,
+          "entry": "fixture-3",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 4,
+        "lineRank": 2
+      },
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 3,
+          "column": 1,
+          "entry": "fixture-3",
+          "exportName": "beta",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 5,
+        "lineRank": 3
+      }
+    ]
+  },
+  {
+    "caseId": "2853de5c6a38b7e7",
+    "pool": "0b9320d21eb898ada1f8cae7f9e49a4789d26b2b688729a8c9b1305c835ea76b",
+    "top": [
+      {
+        "group": "B",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": "R",
+        "lines": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "group": "C",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "lookup": {
+      "caseId": "2853de5c6a38b7e7",
+      "lookups": 1,
+      "state": "unchanged",
+      "changed": false,
+      "firstStatus": "completed",
+      "finalStatus": "completed",
+      "reason": "abstain",
+      "ms": 10,
+      "microCny": 202
+    },
+    "first": [
+      {
+        "site": {
+          "file": "client.js",
+          "line": 1,
+          "column": 9,
+          "entry": "fixture-4",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "import"
+        },
+        "bindingRank": 1,
+        "lineRank": 1
+      },
+      {
+        "site": {
+          "file": "client.js",
+          "line": 2,
+          "column": 1,
+          "entry": "fixture-4",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 4,
+        "lineRank": 2
+      },
+      {
+        "site": {
+          "file": "client.js",
+          "line": 3,
+          "column": 1,
+          "entry": "fixture-4",
+          "exportName": "beta",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 5,
+        "lineRank": 3
+      }
+    ]
+  },
+  {
+    "caseId": "3c9265cb365a961a",
+    "pool": "8c26e8afb477f8e3f43c75e63097775d676b15eed6c3af561c808e7527d0da65",
+    "top": [
+      {
+        "group": "B",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": "R",
+        "lines": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "group": "C",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "lookup": {
+      "caseId": "3c9265cb365a961a",
+      "lookups": 1,
+      "state": "unchanged",
+      "changed": false,
+      "firstStatus": "completed",
+      "finalStatus": "completed",
+      "reason": "abstain",
+      "ms": 10,
+      "microCny": 202
+    },
+    "first": [
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 1,
+          "column": 9,
+          "entry": "fixture-5",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "import"
+        },
+        "bindingRank": 1,
+        "lineRank": 1
+      },
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 2,
+          "column": 1,
+          "entry": "fixture-5",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 4,
+        "lineRank": 2
+      },
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 3,
+          "column": 1,
+          "entry": "fixture-5",
+          "exportName": "beta",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 5,
+        "lineRank": 3
+      }
+    ]
+  },
+  {
+    "caseId": "bfff39c0242b5be2",
+    "pool": "0a2599bef4e0f8566611cbe874b2803096f98f17698aba8bc2d0d56767cc6953",
+    "top": [
+      {
+        "group": "B",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": "R",
+        "lines": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "group": "C",
+        "lines": [
+          4,
+          3,
+          1
+        ]
+      }
+    ],
+    "lookup": {
+      "caseId": "bfff39c0242b5be2",
+      "lookups": 1,
+      "state": "changed",
+      "changed": true,
+      "firstStatus": "completed",
+      "finalStatus": "completed",
+      "reason": "abstain",
+      "ms": 10,
+      "microCny": 202
+    },
+    "first": [
+      {
+        "site": {
+          "file": "client.js",
+          "line": 1,
+          "column": 9,
+          "entry": "fixture-6",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "import"
+        },
+        "bindingRank": 1,
+        "lineRank": 1
+      },
+      {
+        "site": {
+          "file": "client.js",
+          "line": 2,
+          "column": 1,
+          "entry": "fixture-6",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 4,
+        "lineRank": 2
+      },
+      {
+        "site": {
+          "file": "client.js",
+          "line": 3,
+          "column": 1,
+          "entry": "fixture-6",
+          "exportName": "beta",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 5,
+        "lineRank": 3
+      }
+    ]
+  },
+  {
+    "caseId": "17c8ad61402735da",
+    "pool": "4b9fdd1f700d69dc16b49375eebf56d54f765fc947d5059ef096c2343de9425e",
+    "top": [
+      {
+        "group": "B",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": "R",
+        "lines": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "group": "C",
+        "lines": []
+      }
+    ],
+    "lookup": {
+      "caseId": "17c8ad61402735da",
+      "lookups": 1,
+      "state": "failed",
+      "changed": null,
+      "firstStatus": "completed",
+      "finalStatus": "failed",
+      "reason": "invalid_candidate",
+      "ms": 10,
+      "microCny": 202
+    },
+    "first": [
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 1,
+          "column": 9,
+          "entry": "fixture-7",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "import"
+        },
+        "bindingRank": 1,
+        "lineRank": 1
+      },
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 2,
+          "column": 1,
+          "entry": "fixture-7",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 4,
+        "lineRank": 2
+      },
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 3,
+          "column": 1,
+          "entry": "fixture-7",
+          "exportName": "beta",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 5,
+        "lineRank": 3
+      }
+    ]
+  },
+  {
+    "caseId": "da6a81089692342d",
+    "pool": "0bb850d664a9e6c7d2bc41379e2b5e5efe42ee3133e9fa1d0bf4cbc7b24a918a",
+    "top": [
+      {
+        "group": "B",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": "R",
+        "lines": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "group": "C",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "lookup": {
+      "caseId": "da6a81089692342d",
+      "lookups": 1,
+      "state": "unchanged",
+      "changed": false,
+      "firstStatus": "completed",
+      "finalStatus": "completed",
+      "reason": "abstain",
+      "ms": 10,
+      "microCny": 202
+    },
+    "first": [
+      {
+        "site": {
+          "file": "client.js",
+          "line": 1,
+          "column": 9,
+          "entry": "fixture-0",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "import"
+        },
+        "bindingRank": 1,
+        "lineRank": 1
+      },
+      {
+        "site": {
+          "file": "client.js",
+          "line": 2,
+          "column": 1,
+          "entry": "fixture-0",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 4,
+        "lineRank": 2
+      },
+      {
+        "site": {
+          "file": "client.js",
+          "line": 3,
+          "column": 1,
+          "entry": "fixture-0",
+          "exportName": "beta",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 5,
+        "lineRank": 3
+      }
+    ]
+  },
+  {
+    "caseId": "e2e47207bb445498",
+    "pool": "244ccc009f3b62fca0b17a9f276da5ab6c1938843c50d16845567baf6440513b",
+    "top": [
+      {
+        "group": "B",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": "R",
+        "lines": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "group": "C",
+        "lines": [
+          4,
+          3,
+          1
+        ]
+      }
+    ],
+    "lookup": {
+      "caseId": "e2e47207bb445498",
+      "lookups": 1,
+      "state": "changed",
+      "changed": true,
+      "firstStatus": "completed",
+      "finalStatus": "completed",
+      "reason": "abstain",
+      "ms": 10,
+      "microCny": 202
+    },
+    "first": [
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 1,
+          "column": 9,
+          "entry": "fixture-1",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "import"
+        },
+        "bindingRank": 1,
+        "lineRank": 1
+      },
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 2,
+          "column": 1,
+          "entry": "fixture-1",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 4,
+        "lineRank": 2
+      },
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 3,
+          "column": 1,
+          "entry": "fixture-1",
+          "exportName": "beta",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 5,
+        "lineRank": 3
+      }
+    ]
+  },
+  {
+    "caseId": "6f0683be7f2898ab",
+    "pool": "9d77fc231aa593f7b35228fcb174f9590101a838e64023b5e8befc798f465c32",
+    "top": [
+      {
+        "group": "B",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": "R",
+        "lines": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "group": "C",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "lookup": {
+      "caseId": "6f0683be7f2898ab",
+      "lookups": 1,
+      "state": "unchanged",
+      "changed": false,
+      "firstStatus": "completed",
+      "finalStatus": "completed",
+      "reason": "abstain",
+      "ms": 10,
+      "microCny": 202
+    },
+    "first": [
+      {
+        "site": {
+          "file": "client.js",
+          "line": 1,
+          "column": 9,
+          "entry": "fixture-2",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "import"
+        },
+        "bindingRank": 1,
+        "lineRank": 1
+      },
+      {
+        "site": {
+          "file": "client.js",
+          "line": 2,
+          "column": 1,
+          "entry": "fixture-2",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 4,
+        "lineRank": 2
+      },
+      {
+        "site": {
+          "file": "client.js",
+          "line": 3,
+          "column": 1,
+          "entry": "fixture-2",
+          "exportName": "beta",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 5,
+        "lineRank": 3
+      }
+    ]
+  },
+  {
+    "caseId": "941e40991a04242a",
+    "pool": "5a9e4b16ac2125a61433426879e68ab6a5b65cf2b390b653e9f246a06d675d8a",
+    "top": [
+      {
+        "group": "B",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": "R",
+        "lines": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "group": "C",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "lookup": {
+      "caseId": "941e40991a04242a",
+      "lookups": 1,
+      "state": "unchanged",
+      "changed": false,
+      "firstStatus": "completed",
+      "finalStatus": "completed",
+      "reason": "abstain",
+      "ms": 10,
+      "microCny": 202
+    },
+    "first": [
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 1,
+          "column": 9,
+          "entry": "fixture-3",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "import"
+        },
+        "bindingRank": 1,
+        "lineRank": 1
+      },
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 2,
+          "column": 1,
+          "entry": "fixture-3",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 4,
+        "lineRank": 2
+      },
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 3,
+          "column": 1,
+          "entry": "fixture-3",
+          "exportName": "beta",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 5,
+        "lineRank": 3
+      }
+    ]
+  },
+  {
+    "caseId": "6080debb051d23fe",
+    "pool": "0b9320d21eb898ada1f8cae7f9e49a4789d26b2b688729a8c9b1305c835ea76b",
+    "top": [
+      {
+        "group": "B",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": "R",
+        "lines": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "group": "C",
+        "lines": [
+          4,
+          3,
+          1
+        ]
+      }
+    ],
+    "lookup": {
+      "caseId": "6080debb051d23fe",
+      "lookups": 1,
+      "state": "changed",
+      "changed": true,
+      "firstStatus": "completed",
+      "finalStatus": "completed",
+      "reason": "abstain",
+      "ms": 10,
+      "microCny": 202
+    },
+    "first": [
+      {
+        "site": {
+          "file": "client.js",
+          "line": 1,
+          "column": 9,
+          "entry": "fixture-4",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "import"
+        },
+        "bindingRank": 1,
+        "lineRank": 1
+      },
+      {
+        "site": {
+          "file": "client.js",
+          "line": 2,
+          "column": 1,
+          "entry": "fixture-4",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 4,
+        "lineRank": 2
+      },
+      {
+        "site": {
+          "file": "client.js",
+          "line": 3,
+          "column": 1,
+          "entry": "fixture-4",
+          "exportName": "beta",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 5,
+        "lineRank": 3
+      }
+    ]
+  },
+  {
+    "caseId": "da3c035f5296ebac",
+    "pool": "8c26e8afb477f8e3f43c75e63097775d676b15eed6c3af561c808e7527d0da65",
+    "top": [
+      {
+        "group": "B",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": "R",
+        "lines": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "group": "C",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "lookup": {
+      "caseId": "da3c035f5296ebac",
+      "lookups": 1,
+      "state": "unchanged",
+      "changed": false,
+      "firstStatus": "completed",
+      "finalStatus": "completed",
+      "reason": "abstain",
+      "ms": 10,
+      "microCny": 202
+    },
+    "first": [
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 1,
+          "column": 9,
+          "entry": "fixture-5",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "import"
+        },
+        "bindingRank": 1,
+        "lineRank": 1
+      },
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 2,
+          "column": 1,
+          "entry": "fixture-5",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 4,
+        "lineRank": 2
+      },
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 3,
+          "column": 1,
+          "entry": "fixture-5",
+          "exportName": "beta",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 5,
+        "lineRank": 3
+      }
+    ]
+  },
+  {
+    "caseId": "2a516f3dead67625",
+    "pool": "0a2599bef4e0f8566611cbe874b2803096f98f17698aba8bc2d0d56767cc6953",
+    "top": [
+      {
+        "group": "B",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": "R",
+        "lines": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "group": "C",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "lookup": {
+      "caseId": "2a516f3dead67625",
+      "lookups": 1,
+      "state": "unchanged",
+      "changed": false,
+      "firstStatus": "completed",
+      "finalStatus": "completed",
+      "reason": "abstain",
+      "ms": 10,
+      "microCny": 202
+    },
+    "first": [
+      {
+        "site": {
+          "file": "client.js",
+          "line": 1,
+          "column": 9,
+          "entry": "fixture-6",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "import"
+        },
+        "bindingRank": 1,
+        "lineRank": 1
+      },
+      {
+        "site": {
+          "file": "client.js",
+          "line": 2,
+          "column": 1,
+          "entry": "fixture-6",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 4,
+        "lineRank": 2
+      },
+      {
+        "site": {
+          "file": "client.js",
+          "line": 3,
+          "column": 1,
+          "entry": "fixture-6",
+          "exportName": "beta",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 5,
+        "lineRank": 3
+      }
+    ]
+  },
+  {
+    "caseId": "6a645a61a23a8f17",
+    "pool": "4b9fdd1f700d69dc16b49375eebf56d54f765fc947d5059ef096c2343de9425e",
+    "top": [
+      {
+        "group": "B",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": "R",
+        "lines": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "group": "C",
+        "lines": [
+          4,
+          3,
+          1
+        ]
+      }
+    ],
+    "lookup": {
+      "caseId": "6a645a61a23a8f17",
+      "lookups": 1,
+      "state": "changed",
+      "changed": true,
+      "firstStatus": "completed",
+      "finalStatus": "completed",
+      "reason": "abstain",
+      "ms": 10,
+      "microCny": 202
+    },
+    "first": [
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 1,
+          "column": 9,
+          "entry": "fixture-7",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "import"
+        },
+        "bindingRank": 1,
+        "lineRank": 1
+      },
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 2,
+          "column": 1,
+          "entry": "fixture-7",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 4,
+        "lineRank": 2
+      },
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 3,
+          "column": 1,
+          "entry": "fixture-7",
+          "exportName": "beta",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 5,
+        "lineRank": 3
+      }
+    ]
+  },
+  {
+    "caseId": "7f9268929bdefb65",
+    "pool": "0bb850d664a9e6c7d2bc41379e2b5e5efe42ee3133e9fa1d0bf4cbc7b24a918a",
+    "top": [
+      {
+        "group": "B",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": "R",
+        "lines": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "group": "C",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "lookup": {
+      "caseId": "7f9268929bdefb65",
+      "lookups": 1,
+      "state": "unchanged",
+      "changed": false,
+      "firstStatus": "completed",
+      "finalStatus": "completed",
+      "reason": "abstain",
+      "ms": 10,
+      "microCny": 202
+    },
+    "first": [
+      {
+        "site": {
+          "file": "client.js",
+          "line": 1,
+          "column": 9,
+          "entry": "fixture-0",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "import"
+        },
+        "bindingRank": 1,
+        "lineRank": 1
+      },
+      {
+        "site": {
+          "file": "client.js",
+          "line": 2,
+          "column": 1,
+          "entry": "fixture-0",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 4,
+        "lineRank": 2
+      },
+      {
+        "site": {
+          "file": "client.js",
+          "line": 3,
+          "column": 1,
+          "entry": "fixture-0",
+          "exportName": "beta",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 5,
+        "lineRank": 3
+      }
+    ]
+  },
+  {
+    "caseId": "c8f2c1536d89fd2c",
+    "pool": "244ccc009f3b62fca0b17a9f276da5ab6c1938843c50d16845567baf6440513b",
+    "top": [
+      {
+        "group": "B",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": "R",
+        "lines": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "group": "C",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "lookup": {
+      "caseId": "c8f2c1536d89fd2c",
+      "lookups": 1,
+      "state": "unchanged",
+      "changed": false,
+      "firstStatus": "completed",
+      "finalStatus": "completed",
+      "reason": "abstain",
+      "ms": 10,
+      "microCny": 202
+    },
+    "first": [
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 1,
+          "column": 9,
+          "entry": "fixture-1",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "import"
+        },
+        "bindingRank": 1,
+        "lineRank": 1
+      },
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 2,
+          "column": 1,
+          "entry": "fixture-1",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 4,
+        "lineRank": 2
+      },
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 3,
+          "column": 1,
+          "entry": "fixture-1",
+          "exportName": "beta",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 5,
+        "lineRank": 3
+      }
+    ]
+  },
+  {
+    "caseId": "a47608638a555c9e",
+    "pool": "9d77fc231aa593f7b35228fcb174f9590101a838e64023b5e8befc798f465c32",
+    "top": [
+      {
+        "group": "B",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": "R",
+        "lines": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "group": "C",
+        "lines": [
+          4,
+          3,
+          1
+        ]
+      }
+    ],
+    "lookup": {
+      "caseId": "a47608638a555c9e",
+      "lookups": 1,
+      "state": "changed",
+      "changed": true,
+      "firstStatus": "completed",
+      "finalStatus": "completed",
+      "reason": "abstain",
+      "ms": 10,
+      "microCny": 202
+    },
+    "first": [
+      {
+        "site": {
+          "file": "client.js",
+          "line": 1,
+          "column": 9,
+          "entry": "fixture-2",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "import"
+        },
+        "bindingRank": 1,
+        "lineRank": 1
+      },
+      {
+        "site": {
+          "file": "client.js",
+          "line": 2,
+          "column": 1,
+          "entry": "fixture-2",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 4,
+        "lineRank": 2
+      },
+      {
+        "site": {
+          "file": "client.js",
+          "line": 3,
+          "column": 1,
+          "entry": "fixture-2",
+          "exportName": "beta",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 5,
+        "lineRank": 3
+      }
+    ]
+  },
+  {
+    "caseId": "8e6bd539a93e5c4f",
+    "pool": "5a9e4b16ac2125a61433426879e68ab6a5b65cf2b390b653e9f246a06d675d8a",
+    "top": [
+      {
+        "group": "B",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": "R",
+        "lines": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "group": "C",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "lookup": {
+      "caseId": "8e6bd539a93e5c4f",
+      "lookups": 1,
+      "state": "unchanged",
+      "changed": false,
+      "firstStatus": "completed",
+      "finalStatus": "completed",
+      "reason": "abstain",
+      "ms": 10,
+      "microCny": 202
+    },
+    "first": [
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 1,
+          "column": 9,
+          "entry": "fixture-3",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "import"
+        },
+        "bindingRank": 1,
+        "lineRank": 1
+      },
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 2,
+          "column": 1,
+          "entry": "fixture-3",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 4,
+        "lineRank": 2
+      },
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 3,
+          "column": 1,
+          "entry": "fixture-3",
+          "exportName": "beta",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 5,
+        "lineRank": 3
+      }
+    ]
+  },
+  {
+    "caseId": "74a85318b7f11325",
+    "pool": "0b9320d21eb898ada1f8cae7f9e49a4789d26b2b688729a8c9b1305c835ea76b",
+    "top": [
+      {
+        "group": "B",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": "R",
+        "lines": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "group": "C",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "lookup": {
+      "caseId": "74a85318b7f11325",
+      "lookups": 1,
+      "state": "unchanged",
+      "changed": false,
+      "firstStatus": "completed",
+      "finalStatus": "completed",
+      "reason": "abstain",
+      "ms": 10,
+      "microCny": 202
+    },
+    "first": [
+      {
+        "site": {
+          "file": "client.js",
+          "line": 1,
+          "column": 9,
+          "entry": "fixture-4",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "import"
+        },
+        "bindingRank": 1,
+        "lineRank": 1
+      },
+      {
+        "site": {
+          "file": "client.js",
+          "line": 2,
+          "column": 1,
+          "entry": "fixture-4",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 4,
+        "lineRank": 2
+      },
+      {
+        "site": {
+          "file": "client.js",
+          "line": 3,
+          "column": 1,
+          "entry": "fixture-4",
+          "exportName": "beta",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 5,
+        "lineRank": 3
+      }
+    ]
+  },
+  {
+    "caseId": "6a69ca73ec87df34",
+    "pool": "8c26e8afb477f8e3f43c75e63097775d676b15eed6c3af561c808e7527d0da65",
+    "top": [
+      {
+        "group": "B",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": "R",
+        "lines": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "group": "C",
+        "lines": [
+          4,
+          3,
+          1
+        ]
+      }
+    ],
+    "lookup": {
+      "caseId": "6a69ca73ec87df34",
+      "lookups": 1,
+      "state": "changed",
+      "changed": true,
+      "firstStatus": "completed",
+      "finalStatus": "completed",
+      "reason": "abstain",
+      "ms": 10,
+      "microCny": 202
+    },
+    "first": [
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 1,
+          "column": 9,
+          "entry": "fixture-5",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "import"
+        },
+        "bindingRank": 1,
+        "lineRank": 1
+      },
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 2,
+          "column": 1,
+          "entry": "fixture-5",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 4,
+        "lineRank": 2
+      },
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 3,
+          "column": 1,
+          "entry": "fixture-5",
+          "exportName": "beta",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 5,
+        "lineRank": 3
+      }
+    ]
+  },
+  {
+    "caseId": "a0550b8f8f452c9b",
+    "pool": "0a2599bef4e0f8566611cbe874b2803096f98f17698aba8bc2d0d56767cc6953",
+    "top": [
+      {
+        "group": "B",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": "R",
+        "lines": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "group": "C",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "lookup": {
+      "caseId": "a0550b8f8f452c9b",
+      "lookups": 1,
+      "state": "unchanged",
+      "changed": false,
+      "firstStatus": "completed",
+      "finalStatus": "completed",
+      "reason": "abstain",
+      "ms": 10,
+      "microCny": 202
+    },
+    "first": [
+      {
+        "site": {
+          "file": "client.js",
+          "line": 1,
+          "column": 9,
+          "entry": "fixture-6",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "import"
+        },
+        "bindingRank": 1,
+        "lineRank": 1
+      },
+      {
+        "site": {
+          "file": "client.js",
+          "line": 2,
+          "column": 1,
+          "entry": "fixture-6",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 4,
+        "lineRank": 2
+      },
+      {
+        "site": {
+          "file": "client.js",
+          "line": 3,
+          "column": 1,
+          "entry": "fixture-6",
+          "exportName": "beta",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 5,
+        "lineRank": 3
+      }
+    ]
+  },
+  {
+    "caseId": "9930519a14cc4f62",
+    "pool": "4b9fdd1f700d69dc16b49375eebf56d54f765fc947d5059ef096c2343de9425e",
+    "top": [
+      {
+        "group": "B",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "group": "R",
+        "lines": [
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "group": "C",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "lookup": {
+      "caseId": "9930519a14cc4f62",
+      "lookups": 1,
+      "state": "unchanged",
+      "changed": false,
+      "firstStatus": "completed",
+      "finalStatus": "completed",
+      "reason": "abstain",
+      "ms": 10,
+      "microCny": 202
+    },
+    "first": [
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 1,
+          "column": 9,
+          "entry": "fixture-7",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "import"
+        },
+        "bindingRank": 1,
+        "lineRank": 1
+      },
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 2,
+          "column": 1,
+          "entry": "fixture-7",
+          "exportName": "alpha",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 4,
+        "lineRank": 2
+      },
+      {
+        "site": {
+          "file": "client.ts",
+          "line": 3,
+          "column": 1,
+          "entry": "fixture-7",
+          "exportName": "beta",
+          "members": [],
+          "kind": "call"
+        },
+        "bindingRank": 5,
+        "lineRank": 3
+      }
+    ]
+  }
+]

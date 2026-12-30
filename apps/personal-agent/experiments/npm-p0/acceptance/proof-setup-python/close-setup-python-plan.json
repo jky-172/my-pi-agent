@@ -1,0 +1,2239 @@
+{
+  "task": "close-setup-python",
+  "grant": {
+    "kind": "project",
+    "projectId": "setup-python",
+    "repo": "actions/setup-python",
+    "sha": "6ca8e8598faa206f7140a65ba31b899bebe16f58",
+    "packageName": "semver",
+    "targetVersion": "7.7.1",
+    "manifest": "f602cb079b917089f4b2a005065822da7c5fcd1a9c2ce070faa7e9fc705cff09",
+    "lock": "7f8407372d9be382496f0af04ee976e4ff92b43efe565dcf38f592b67100ac85"
+  },
+  "input": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+  "check": "jest",
+  "version": "paired-1",
+  "order": [
+    "A1",
+    "B1",
+    "A2",
+    "B2"
+  ],
+  "from": "7.6.0",
+  "to": "7.7.1",
+  "targetSource": "0f1feabada4db307c8f9c3cf09de6b8eb62c2314",
+  "lockB": "27d183f169cf5db2c00062c46408569cd1dbfb0334b07ded8277809cb5ce0a5c",
+  "delta": [
+    {
+      "path": "node_modules/semver",
+      "before": "7.6.0",
+      "after": "7.7.1"
+    },
+    {
+      "path": "node_modules/semver/node_modules/lru-cache",
+      "before": "6.0.0",
+      "after": null
+    },
+    {
+      "path": "node_modules/semver/node_modules/yallist",
+      "before": "4.0.0",
+      "after": null
+    }
+  ],
+  "origin": null,
+  "release": null,
+  "api": {
+    "before": {
+      "name": "semver",
+      "version": "7.6.0",
+      "role": "locked",
+      "registry": "https://registry.npmjs.org/semver/7.6.0",
+      "tarball": "https://registry.npmjs.org/semver/-/semver-7.6.0.tgz",
+      "integrity": "sha512-EnwXhrlwXMk9gKu5/flx5sv/an57AkRplG3hTK68W7FRDN+k+OWBj65M7719OkA82XLBxrcX0KSHj+X5COhOVg==",
+      "sha256": "49ef76bfe28857daa79115d5acc80bfbec8a7852f15dc3c2ac2e6b8777255c0f",
+      "metadataSha256": "ec8440ab4669508090be24c975444222285cea55aef430dd2c46e3faff50c03c",
+      "collectedAt": "2026-12-20T08:32:36.342Z"
+    },
+    "after": {
+      "name": "semver",
+      "version": "7.7.1",
+      "role": "locked",
+      "registry": "https://registry.npmjs.org/semver/7.7.1",
+      "tarball": "https://registry.npmjs.org/semver/-/semver-7.7.1.tgz",
+      "integrity": "sha512-hlq8tAfn0m/61p4BVRcPzIGr6LKiMwo4VM6dGi6pt4qcRkmNzTcWq6eCEjEh+qXjkMDvPlOFFSGwQjoEa6gyMA==",
+      "sha256": "0f1bba66dfcd37f52c62a33a5124e2f2f71c96dbc80207b830ffcbc8cd5b5de5",
+      "metadataSha256": "92f8243d2e10eb75170658b774c6e580f0c8293e119a1243756c73c315760963",
+      "collectedAt": "2026-12-20T08:34:44.594Z"
+    },
+    "entries": [
+      {
+        "packageName": "semver",
+        "entry": "semver",
+        "mode": "require",
+        "before": {
+          "target": {
+            "kind": "resolved",
+            "file": "index.js"
+          },
+          "route": [
+            "main"
+          ],
+          "declarations": [],
+          "format": "commonjs",
+          "exports": [],
+          "unresolved": [],
+          "open": true,
+          "hints": [
+            {
+              "name": "module.exports",
+              "site": {
+                "file": "index.js",
+                "line": 43,
+                "column": 1
+              }
+            },
+            {
+              "name": "parse",
+              "site": {
+                "file": "index.js",
+                "line": 44,
+                "column": 3
+              }
+            },
+            {
+              "name": "valid",
+              "site": {
+                "file": "index.js",
+                "line": 45,
+                "column": 3
+              }
+            },
+            {
+              "name": "clean",
+              "site": {
+                "file": "index.js",
+                "line": 46,
+                "column": 3
+              }
+            },
+            {
+              "name": "inc",
+              "site": {
+                "file": "index.js",
+                "line": 47,
+                "column": 3
+              }
+            },
+            {
+              "name": "diff",
+              "site": {
+                "file": "index.js",
+                "line": 48,
+                "column": 3
+              }
+            },
+            {
+              "name": "major",
+              "site": {
+                "file": "index.js",
+                "line": 49,
+                "column": 3
+              }
+            },
+            {
+              "name": "minor",
+              "site": {
+                "file": "index.js",
+                "line": 50,
+                "column": 3
+              }
+            },
+            {
+              "name": "patch",
+              "site": {
+                "file": "index.js",
+                "line": 51,
+                "column": 3
+              }
+            },
+            {
+              "name": "prerelease",
+              "site": {
+                "file": "index.js",
+                "line": 52,
+                "column": 3
+              }
+            },
+            {
+              "name": "compare",
+              "site": {
+                "file": "index.js",
+                "line": 53,
+                "column": 3
+              }
+            },
+            {
+              "name": "rcompare",
+              "site": {
+                "file": "index.js",
+                "line": 54,
+                "column": 3
+              }
+            },
+            {
+              "name": "compareLoose",
+              "site": {
+                "file": "index.js",
+                "line": 55,
+                "column": 3
+              }
+            },
+            {
+              "name": "compareBuild",
+              "site": {
+                "file": "index.js",
+                "line": 56,
+                "column": 3
+              }
+            },
+            {
+              "name": "sort",
+              "site": {
+                "file": "index.js",
+                "line": 57,
+                "column": 3
+              }
+            },
+            {
+              "name": "rsort",
+              "site": {
+                "file": "index.js",
+                "line": 58,
+                "column": 3
+              }
+            },
+            {
+              "name": "gt",
+              "site": {
+                "file": "index.js",
+                "line": 59,
+                "column": 3
+              }
+            },
+            {
+              "name": "lt",
+              "site": {
+                "file": "index.js",
+                "line": 60,
+                "column": 3
+              }
+            },
+            {
+              "name": "eq",
+              "site": {
+                "file": "index.js",
+                "line": 61,
+                "column": 3
+              }
+            },
+            {
+              "name": "neq",
+              "site": {
+                "file": "index.js",
+                "line": 62,
+                "column": 3
+              }
+            },
+            {
+              "name": "gte",
+              "site": {
+                "file": "index.js",
+                "line": 63,
+                "column": 3
+              }
+            },
+            {
+              "name": "lte",
+              "site": {
+                "file": "index.js",
+                "line": 64,
+                "column": 3
+              }
+            },
+            {
+              "name": "cmp",
+              "site": {
+                "file": "index.js",
+                "line": 65,
+                "column": 3
+              }
+            },
+            {
+              "name": "coerce",
+              "site": {
+                "file": "index.js",
+                "line": 66,
+                "column": 3
+              }
+            },
+            {
+              "name": "Comparator",
+              "site": {
+                "file": "index.js",
+                "line": 67,
+                "column": 3
+              }
+            },
+            {
+              "name": "Range",
+              "site": {
+                "file": "index.js",
+                "line": 68,
+                "column": 3
+              }
+            },
+            {
+              "name": "satisfies",
+              "site": {
+                "file": "index.js",
+                "line": 69,
+                "column": 3
+              }
+            },
+            {
+              "name": "toComparators",
+              "site": {
+                "file": "index.js",
+                "line": 70,
+                "column": 3
+              }
+            },
+            {
+              "name": "maxSatisfying",
+              "site": {
+                "file": "index.js",
+                "line": 71,
+                "column": 3
+              }
+            },
+            {
+              "name": "minSatisfying",
+              "site": {
+                "file": "index.js",
+                "line": 72,
+                "column": 3
+              }
+            },
+            {
+              "name": "minVersion",
+              "site": {
+                "file": "index.js",
+                "line": 73,
+                "column": 3
+              }
+            },
+            {
+              "name": "validRange",
+              "site": {
+                "file": "index.js",
+                "line": 74,
+                "column": 3
+              }
+            },
+            {
+              "name": "outside",
+              "site": {
+                "file": "index.js",
+                "line": 75,
+                "column": 3
+              }
+            },
+            {
+              "name": "gtr",
+              "site": {
+                "file": "index.js",
+                "line": 76,
+                "column": 3
+              }
+            },
+            {
+              "name": "ltr",
+              "site": {
+                "file": "index.js",
+                "line": 77,
+                "column": 3
+              }
+            },
+            {
+              "name": "intersects",
+              "site": {
+                "file": "index.js",
+                "line": 78,
+                "column": 3
+              }
+            },
+            {
+              "name": "simplifyRange",
+              "site": {
+                "file": "index.js",
+                "line": 79,
+                "column": 3
+              }
+            },
+            {
+              "name": "subset",
+              "site": {
+                "file": "index.js",
+                "line": 80,
+                "column": 3
+              }
+            },
+            {
+              "name": "SemVer",
+              "site": {
+                "file": "index.js",
+                "line": 81,
+                "column": 3
+              }
+            },
+            {
+              "name": "re",
+              "site": {
+                "file": "index.js",
+                "line": 82,
+                "column": 3
+              }
+            },
+            {
+              "name": "src",
+              "site": {
+                "file": "index.js",
+                "line": 83,
+                "column": 3
+              }
+            },
+            {
+              "name": "tokens",
+              "site": {
+                "file": "index.js",
+                "line": 84,
+                "column": 3
+              }
+            },
+            {
+              "name": "SEMVER_SPEC_VERSION",
+              "site": {
+                "file": "index.js",
+                "line": 85,
+                "column": 3
+              }
+            },
+            {
+              "name": "RELEASE_TYPES",
+              "site": {
+                "file": "index.js",
+                "line": 86,
+                "column": 3
+              }
+            },
+            {
+              "name": "compareIdentifiers",
+              "site": {
+                "file": "index.js",
+                "line": 87,
+                "column": 3
+              }
+            },
+            {
+              "name": "rcompareIdentifiers",
+              "site": {
+                "file": "index.js",
+                "line": 88,
+                "column": 3
+              }
+            }
+          ],
+          "gaps": [
+            "commonjs_dynamic_members"
+          ]
+        },
+        "after": {
+          "target": {
+            "kind": "resolved",
+            "file": "index.js"
+          },
+          "route": [
+            "main"
+          ],
+          "declarations": [],
+          "format": "commonjs",
+          "exports": [],
+          "unresolved": [],
+          "open": true,
+          "hints": [
+            {
+              "name": "module.exports",
+              "site": {
+                "file": "index.js",
+                "line": 43,
+                "column": 1
+              }
+            },
+            {
+              "name": "parse",
+              "site": {
+                "file": "index.js",
+                "line": 44,
+                "column": 3
+              }
+            },
+            {
+              "name": "valid",
+              "site": {
+                "file": "index.js",
+                "line": 45,
+                "column": 3
+              }
+            },
+            {
+              "name": "clean",
+              "site": {
+                "file": "index.js",
+                "line": 46,
+                "column": 3
+              }
+            },
+            {
+              "name": "inc",
+              "site": {
+                "file": "index.js",
+                "line": 47,
+                "column": 3
+              }
+            },
+            {
+              "name": "diff",
+              "site": {
+                "file": "index.js",
+                "line": 48,
+                "column": 3
+              }
+            },
+            {
+              "name": "major",
+              "site": {
+                "file": "index.js",
+                "line": 49,
+                "column": 3
+              }
+            },
+            {
+              "name": "minor",
+              "site": {
+                "file": "index.js",
+                "line": 50,
+                "column": 3
+              }
+            },
+            {
+              "name": "patch",
+              "site": {
+                "file": "index.js",
+                "line": 51,
+                "column": 3
+              }
+            },
+            {
+              "name": "prerelease",
+              "site": {
+                "file": "index.js",
+                "line": 52,
+                "column": 3
+              }
+            },
+            {
+              "name": "compare",
+              "site": {
+                "file": "index.js",
+                "line": 53,
+                "column": 3
+              }
+            },
+            {
+              "name": "rcompare",
+              "site": {
+                "file": "index.js",
+                "line": 54,
+                "column": 3
+              }
+            },
+            {
+              "name": "compareLoose",
+              "site": {
+                "file": "index.js",
+                "line": 55,
+                "column": 3
+              }
+            },
+            {
+              "name": "compareBuild",
+              "site": {
+                "file": "index.js",
+                "line": 56,
+                "column": 3
+              }
+            },
+            {
+              "name": "sort",
+              "site": {
+                "file": "index.js",
+                "line": 57,
+                "column": 3
+              }
+            },
+            {
+              "name": "rsort",
+              "site": {
+                "file": "index.js",
+                "line": 58,
+                "column": 3
+              }
+            },
+            {
+              "name": "gt",
+              "site": {
+                "file": "index.js",
+                "line": 59,
+                "column": 3
+              }
+            },
+            {
+              "name": "lt",
+              "site": {
+                "file": "index.js",
+                "line": 60,
+                "column": 3
+              }
+            },
+            {
+              "name": "eq",
+              "site": {
+                "file": "index.js",
+                "line": 61,
+                "column": 3
+              }
+            },
+            {
+              "name": "neq",
+              "site": {
+                "file": "index.js",
+                "line": 62,
+                "column": 3
+              }
+            },
+            {
+              "name": "gte",
+              "site": {
+                "file": "index.js",
+                "line": 63,
+                "column": 3
+              }
+            },
+            {
+              "name": "lte",
+              "site": {
+                "file": "index.js",
+                "line": 64,
+                "column": 3
+              }
+            },
+            {
+              "name": "cmp",
+              "site": {
+                "file": "index.js",
+                "line": 65,
+                "column": 3
+              }
+            },
+            {
+              "name": "coerce",
+              "site": {
+                "file": "index.js",
+                "line": 66,
+                "column": 3
+              }
+            },
+            {
+              "name": "Comparator",
+              "site": {
+                "file": "index.js",
+                "line": 67,
+                "column": 3
+              }
+            },
+            {
+              "name": "Range",
+              "site": {
+                "file": "index.js",
+                "line": 68,
+                "column": 3
+              }
+            },
+            {
+              "name": "satisfies",
+              "site": {
+                "file": "index.js",
+                "line": 69,
+                "column": 3
+              }
+            },
+            {
+              "name": "toComparators",
+              "site": {
+                "file": "index.js",
+                "line": 70,
+                "column": 3
+              }
+            },
+            {
+              "name": "maxSatisfying",
+              "site": {
+                "file": "index.js",
+                "line": 71,
+                "column": 3
+              }
+            },
+            {
+              "name": "minSatisfying",
+              "site": {
+                "file": "index.js",
+                "line": 72,
+                "column": 3
+              }
+            },
+            {
+              "name": "minVersion",
+              "site": {
+                "file": "index.js",
+                "line": 73,
+                "column": 3
+              }
+            },
+            {
+              "name": "validRange",
+              "site": {
+                "file": "index.js",
+                "line": 74,
+                "column": 3
+              }
+            },
+            {
+              "name": "outside",
+              "site": {
+                "file": "index.js",
+                "line": 75,
+                "column": 3
+              }
+            },
+            {
+              "name": "gtr",
+              "site": {
+                "file": "index.js",
+                "line": 76,
+                "column": 3
+              }
+            },
+            {
+              "name": "ltr",
+              "site": {
+                "file": "index.js",
+                "line": 77,
+                "column": 3
+              }
+            },
+            {
+              "name": "intersects",
+              "site": {
+                "file": "index.js",
+                "line": 78,
+                "column": 3
+              }
+            },
+            {
+              "name": "simplifyRange",
+              "site": {
+                "file": "index.js",
+                "line": 79,
+                "column": 3
+              }
+            },
+            {
+              "name": "subset",
+              "site": {
+                "file": "index.js",
+                "line": 80,
+                "column": 3
+              }
+            },
+            {
+              "name": "SemVer",
+              "site": {
+                "file": "index.js",
+                "line": 81,
+                "column": 3
+              }
+            },
+            {
+              "name": "re",
+              "site": {
+                "file": "index.js",
+                "line": 82,
+                "column": 3
+              }
+            },
+            {
+              "name": "src",
+              "site": {
+                "file": "index.js",
+                "line": 83,
+                "column": 3
+              }
+            },
+            {
+              "name": "tokens",
+              "site": {
+                "file": "index.js",
+                "line": 84,
+                "column": 3
+              }
+            },
+            {
+              "name": "SEMVER_SPEC_VERSION",
+              "site": {
+                "file": "index.js",
+                "line": 85,
+                "column": 3
+              }
+            },
+            {
+              "name": "RELEASE_TYPES",
+              "site": {
+                "file": "index.js",
+                "line": 86,
+                "column": 3
+              }
+            },
+            {
+              "name": "compareIdentifiers",
+              "site": {
+                "file": "index.js",
+                "line": 87,
+                "column": 3
+              }
+            },
+            {
+              "name": "rcompareIdentifiers",
+              "site": {
+                "file": "index.js",
+                "line": 88,
+                "column": 3
+              }
+            }
+          ],
+          "gaps": [
+            "commonjs_dynamic_members"
+          ]
+        },
+        "changes": []
+      }
+    ]
+  },
+  "ranked": [
+    {
+      "file": "src/find-graalpy.ts",
+      "line": 10,
+      "column": 13,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "abef896d2579e87db3b126f0",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/find-graalpy.ts#L10C13",
+      "kind": "import",
+      "members": [],
+      "risk": null
+    },
+    {
+      "file": "src/find-graalpy.ts",
+      "line": 104,
+      "column": 39,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "f2920371fb06a14567a17113",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/find-graalpy.ts#L104C39",
+      "kind": "call",
+      "members": [
+        "satisfies"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/find-graalpy.ts",
+      "line": 104,
+      "column": 46,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "47b73c9407061b9f5a62f638",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/find-graalpy.ts#L104C46",
+      "kind": "member",
+      "members": [
+        "satisfies"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/find-pypy.ts",
+      "line": 14,
+      "column": 13,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "b8b8d9fa508b430af552e493",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/find-pypy.ts#L14C13",
+      "kind": "import",
+      "members": [],
+      "risk": null
+    },
+    {
+      "file": "src/find-pypy.ts",
+      "line": 122,
+      "column": 36,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "786d99fefbf4569073d18555",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/find-pypy.ts#L122C36",
+      "kind": "call",
+      "members": [
+        "satisfies"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/find-pypy.ts",
+      "line": 122,
+      "column": 43,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "763977aed21d80d1643f4114",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/find-pypy.ts#L122C43",
+      "kind": "member",
+      "members": [
+        "satisfies"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/find-python.ts",
+      "line": 5,
+      "column": 13,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "101f0e13d0ef4f3616cc6c89",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/find-python.ts#L5C13",
+      "kind": "import",
+      "members": [],
+      "risk": null
+    },
+    {
+      "file": "src/find-python.ts",
+      "line": 141,
+      "column": 21,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "2a68720be5e4a9dfbe4c1642",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/find-python.ts#L141C21",
+      "kind": "call",
+      "members": [
+        "major"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/find-python.ts",
+      "line": 141,
+      "column": 28,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "b68ae49f4fc195242286c618",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/find-python.ts#L141C28",
+      "kind": "member",
+      "members": [
+        "major"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/find-python.ts",
+      "line": 142,
+      "column": 21,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "9225a8617846c2a8e88f69e6",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/find-python.ts#L142C21",
+      "kind": "call",
+      "members": [
+        "minor"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/find-python.ts",
+      "line": 142,
+      "column": 28,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "0a6866025c14efb73c90265b",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/find-python.ts#L142C28",
+      "kind": "member",
+      "members": [
+        "minor"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-graalpy.ts",
+      "line": 5,
+      "column": 13,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "34100cf045312ae542f4d8af",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-graalpy.ts#L5C13",
+      "kind": "import",
+      "members": [],
+      "risk": null
+    },
+    {
+      "file": "src/install-graalpy.ts",
+      "line": 140,
+      "column": 19,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "5f7dddd31805c3a724a56c58",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-graalpy.ts#L140C19",
+      "kind": "call",
+      "members": [
+        "coerce"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-graalpy.ts",
+      "line": 140,
+      "column": 26,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "ad49bc0697b844ef5702a6b2",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-graalpy.ts#L140C26",
+      "kind": "member",
+      "members": [
+        "coerce"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-graalpy.ts",
+      "line": 141,
+      "column": 31,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "eedb3408fc8c0174872921b2",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-graalpy.ts#L141C31",
+      "kind": "call",
+      "members": [
+        "major"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-graalpy.ts",
+      "line": 141,
+      "column": 38,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "ce4165e520c7b667063c2119",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-graalpy.ts#L141C38",
+      "kind": "member",
+      "members": [
+        "major"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-graalpy.ts",
+      "line": 142,
+      "column": 23,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "f65cbca00d4cfc5d25c19566",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-graalpy.ts#L142C23",
+      "kind": "call",
+      "members": [
+        "minor"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-graalpy.ts",
+      "line": 142,
+      "column": 30,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "3e0f22ffae7648e061008c1c",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-graalpy.ts#L142C30",
+      "kind": "member",
+      "members": [
+        "minor"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-graalpy.ts",
+      "line": 197,
+      "column": 32,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "79bacac69be0d017f7105f2b",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-graalpy.ts#L197C32",
+      "kind": "call",
+      "members": [
+        "satisfies"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-graalpy.ts",
+      "line": 197,
+      "column": 39,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "cc46dac8f5084e7a9d0f9dc9",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-graalpy.ts#L197C39",
+      "kind": "member",
+      "members": [
+        "satisfies"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-graalpy.ts",
+      "line": 212,
+      "column": 5,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "59dfa1e0e9315558533fa5b6",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-graalpy.ts#L212C5",
+      "kind": "call",
+      "members": [
+        "compare"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-graalpy.ts",
+      "line": 212,
+      "column": 12,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "7f7c90e8a3faef85fca9c713",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-graalpy.ts#L212C12",
+      "kind": "member",
+      "members": [
+        "compare"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-graalpy.ts",
+      "line": 213,
+      "column": 7,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "85d28b1e063fd542a22abb27",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-graalpy.ts#L213C7",
+      "kind": "call",
+      "members": [
+        "coerce"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-graalpy.ts",
+      "line": 213,
+      "column": 14,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "9394d487eda72226b904f49c",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-graalpy.ts#L213C14",
+      "kind": "member",
+      "members": [
+        "coerce"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-graalpy.ts",
+      "line": 214,
+      "column": 7,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "31e9b84e7344798b3fe92eeb",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-graalpy.ts#L214C7",
+      "kind": "call",
+      "members": [
+        "coerce"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-graalpy.ts",
+      "line": 214,
+      "column": 14,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "6c646b01e6a83212bfa18eca",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-graalpy.ts#L214C14",
+      "kind": "member",
+      "members": [
+        "coerce"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-pypy.ts",
+      "line": 5,
+      "column": 13,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "3caca28939401c6e0a6b440c",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-pypy.ts#L5C13",
+      "kind": "import",
+      "members": [],
+      "risk": null
+    },
+    {
+      "file": "src/install-pypy.ts",
+      "line": 145,
+      "column": 19,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "5a6209a2e9937de354b05ec0",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-pypy.ts#L145C19",
+      "kind": "call",
+      "members": [
+        "coerce"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-pypy.ts",
+      "line": 145,
+      "column": 26,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "0ac6a925cf4e2cd7dc62735c",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-pypy.ts#L145C26",
+      "kind": "member",
+      "members": [
+        "coerce"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-pypy.ts",
+      "line": 146,
+      "column": 31,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "fbb37523ccc1647dde9b3daa",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-pypy.ts#L146C31",
+      "kind": "call",
+      "members": [
+        "major"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-pypy.ts",
+      "line": 146,
+      "column": 38,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "e5c5b00687cd1eaf5f327d1a",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-pypy.ts#L146C38",
+      "kind": "member",
+      "members": [
+        "major"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-pypy.ts",
+      "line": 147,
+      "column": 23,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "92d69221f5edfa5eb37604b9",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-pypy.ts#L147C23",
+      "kind": "call",
+      "members": [
+        "minor"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-pypy.ts",
+      "line": 147,
+      "column": 30,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "1de2691975cb5534183dcd0c",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-pypy.ts#L147C30",
+      "kind": "member",
+      "members": [
+        "minor"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-pypy.ts",
+      "line": 194,
+      "column": 38,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "ce0c6ce37aa98bd571f22452",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-pypy.ts#L194C38",
+      "kind": "call",
+      "members": [
+        "satisfies"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-pypy.ts",
+      "line": 194,
+      "column": 45,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "b244436f02204b71efd284ff",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-pypy.ts#L194C45",
+      "kind": "member",
+      "members": [
+        "satisfies"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-pypy.ts",
+      "line": 195,
+      "column": 7,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "f78da6c63ec0882ebe069f6b",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-pypy.ts#L195C7",
+      "kind": "call",
+      "members": [
+        "coerce"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-pypy.ts",
+      "line": 195,
+      "column": 14,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "e1338094cb097d7ce8d25d7f",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-pypy.ts#L195C14",
+      "kind": "member",
+      "members": [
+        "coerce"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-pypy.ts",
+      "line": 202,
+      "column": 7,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "0bb91ba0a1f03f89171c18dc",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-pypy.ts#L202C7",
+      "kind": "call",
+      "members": [
+        "satisfies"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-pypy.ts",
+      "line": 202,
+      "column": 14,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "350d90fa6051786f9d992e7a",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-pypy.ts#L202C14",
+      "kind": "member",
+      "members": [
+        "satisfies"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-pypy.ts",
+      "line": 221,
+      "column": 7,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "5244ea64e624905771987fa0",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-pypy.ts#L221C7",
+      "kind": "call",
+      "members": [
+        "compare"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-pypy.ts",
+      "line": 221,
+      "column": 14,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "ca6b94ab3cfdfe088d44fe11",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-pypy.ts#L221C14",
+      "kind": "member",
+      "members": [
+        "compare"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-pypy.ts",
+      "line": 222,
+      "column": 9,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "c8335d87c088d282f02812df",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-pypy.ts#L222C9",
+      "kind": "call",
+      "members": [
+        "coerce"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-pypy.ts",
+      "line": 222,
+      "column": 16,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "cc4e366a6f352d18fc897055",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-pypy.ts#L222C16",
+      "kind": "member",
+      "members": [
+        "coerce"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-pypy.ts",
+      "line": 223,
+      "column": 9,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "7622987348b08bfc504d32ae",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-pypy.ts#L223C9",
+      "kind": "call",
+      "members": [
+        "coerce"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-pypy.ts",
+      "line": 223,
+      "column": 16,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "461180093b0a7f5a394e8e03",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-pypy.ts#L223C16",
+      "kind": "member",
+      "members": [
+        "coerce"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-pypy.ts",
+      "line": 225,
+      "column": 7,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "0fe5bb6e8035316c6dabcc1d",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-pypy.ts#L225C7",
+      "kind": "call",
+      "members": [
+        "compare"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-pypy.ts",
+      "line": 225,
+      "column": 14,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "154bfd277fbd886d2f030358",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-pypy.ts#L225C14",
+      "kind": "member",
+      "members": [
+        "compare"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-pypy.ts",
+      "line": 226,
+      "column": 9,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "88c0d5ca5843f55e961a3e62",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-pypy.ts#L226C9",
+      "kind": "call",
+      "members": [
+        "coerce"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-pypy.ts",
+      "line": 226,
+      "column": 16,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "30f436f24bdc440d70cf425c",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-pypy.ts#L226C16",
+      "kind": "member",
+      "members": [
+        "coerce"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-pypy.ts",
+      "line": 227,
+      "column": 9,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "07d7f1530aaaf6d450cac156",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-pypy.ts#L227C9",
+      "kind": "call",
+      "members": [
+        "coerce"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/install-pypy.ts",
+      "line": 227,
+      "column": 16,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "eea3b236527f71162ed3188a",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/install-pypy.ts#L227C16",
+      "kind": "member",
+      "members": [
+        "coerce"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/utils.ts",
+      "line": 6,
+      "column": 13,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "6b9735096deab1061a8850f2",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/utils.ts#L6C13",
+      "kind": "import",
+      "members": [],
+      "risk": null
+    },
+    {
+      "file": "src/utils.ts",
+      "line": 68,
+      "column": 47,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "30d5ba4e10140117096f66d0",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/utils.ts#L68C47",
+      "kind": "call",
+      "members": [
+        "validRange"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/utils.ts",
+      "line": 68,
+      "column": 54,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "dc7fd6beda2e161029fca3e3",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/utils.ts#L68C54",
+      "kind": "member",
+      "members": [
+        "validRange"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/utils.ts",
+      "line": 258,
+      "column": 18,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "8d31df710906fef8dd41ec20",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/utils.ts#L258C18",
+      "kind": "call",
+      "members": [
+        "validRange"
+      ],
+      "risk": null
+    },
+    {
+      "file": "src/utils.ts",
+      "line": 258,
+      "column": 25,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "production",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "d35644bc8a53fe5590be7564",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/src/utils.ts#L258C25",
+      "kind": "member",
+      "members": [
+        "validRange"
+      ],
+      "risk": null
+    },
+    {
+      "file": "__tests__/find-graalpy.test.ts",
+      "line": 10,
+      "column": 13,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "test",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "bf9d5361cb5a61bc19e3c01b",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/__tests__/find-graalpy.test.ts#L10C13",
+      "kind": "import",
+      "members": [],
+      "risk": null
+    },
+    {
+      "file": "__tests__/find-graalpy.test.ts",
+      "line": 58,
+      "column": 40,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "test",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "924346c1315941c3ed4b5c7f",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/__tests__/find-graalpy.test.ts#L58C40",
+      "kind": "member",
+      "members": [
+        "Range"
+      ],
+      "risk": null
+    },
+    {
+      "file": "__tests__/find-graalpy.test.ts",
+      "line": 59,
+      "column": 14,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "test",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "af9eb8e9d70029a4cd2ae456",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/__tests__/find-graalpy.test.ts#L59C14",
+      "kind": "call",
+      "members": [
+        "satisfies"
+      ],
+      "risk": null
+    },
+    {
+      "file": "__tests__/find-graalpy.test.ts",
+      "line": 59,
+      "column": 21,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "test",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "d9c185b9323d157ef340a353",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/__tests__/find-graalpy.test.ts#L59C21",
+      "kind": "member",
+      "members": [
+        "satisfies"
+      ],
+      "risk": null
+    },
+    {
+      "file": "__tests__/find-graalpy.test.ts",
+      "line": 160,
+      "column": 38,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "test",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "3c4ea89f5e21264dfc6d0148",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/__tests__/find-graalpy.test.ts#L160C38",
+      "kind": "member",
+      "members": [
+        "Range"
+      ],
+      "risk": null
+    },
+    {
+      "file": "__tests__/find-graalpy.test.ts",
+      "line": 162,
+      "column": 11,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "test",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "237461cb4d437d67b2e013ae",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/__tests__/find-graalpy.test.ts#L162C11",
+      "kind": "call",
+      "members": [
+        "satisfies"
+      ],
+      "risk": null
+    },
+    {
+      "file": "__tests__/find-graalpy.test.ts",
+      "line": 162,
+      "column": 18,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "test",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "5be3125ae033469e7bfb9749",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/__tests__/find-graalpy.test.ts#L162C18",
+      "kind": "member",
+      "members": [
+        "satisfies"
+      ],
+      "risk": null
+    },
+    {
+      "file": "__tests__/find-graalpy.test.ts",
+      "line": 336,
+      "column": 38,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "test",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "4e7dc4a7791b5d92b44c91f5",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/__tests__/find-graalpy.test.ts#L336C38",
+      "kind": "member",
+      "members": [
+        "Range"
+      ],
+      "risk": null
+    },
+    {
+      "file": "__tests__/find-graalpy.test.ts",
+      "line": 338,
+      "column": 11,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "test",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "23adb9908f18c31d145a9e7c",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/__tests__/find-graalpy.test.ts#L338C11",
+      "kind": "call",
+      "members": [
+        "satisfies"
+      ],
+      "risk": null
+    },
+    {
+      "file": "__tests__/find-graalpy.test.ts",
+      "line": 338,
+      "column": 18,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "test",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "555bad5d11cdb75837a89950",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/__tests__/find-graalpy.test.ts#L338C18",
+      "kind": "member",
+      "members": [
+        "satisfies"
+      ],
+      "risk": null
+    },
+    {
+      "file": "__tests__/find-pypy.test.ts",
+      "line": 11,
+      "column": 13,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "test",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "512460eb280b0a0a4f62cea1",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/__tests__/find-pypy.test.ts#L11C13",
+      "kind": "import",
+      "members": [],
+      "risk": null
+    },
+    {
+      "file": "__tests__/find-pypy.test.ts",
+      "line": 94,
+      "column": 40,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "test",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "14a3f0315d9c1972a570d5a7",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/__tests__/find-pypy.test.ts#L94C40",
+      "kind": "member",
+      "members": [
+        "Range"
+      ],
+      "risk": null
+    },
+    {
+      "file": "__tests__/find-pypy.test.ts",
+      "line": 95,
+      "column": 14,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "test",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "8c0d1d5d5ecb6e5c52248967",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/__tests__/find-pypy.test.ts#L95C14",
+      "kind": "call",
+      "members": [
+        "satisfies"
+      ],
+      "risk": null
+    },
+    {
+      "file": "__tests__/find-pypy.test.ts",
+      "line": 95,
+      "column": 21,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "test",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "10d8aa803f2ee53c77a7d402",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/__tests__/find-pypy.test.ts#L95C21",
+      "kind": "member",
+      "members": [
+        "satisfies"
+      ],
+      "risk": null
+    },
+    {
+      "file": "__tests__/find-pypy.test.ts",
+      "line": 212,
+      "column": 38,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "test",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "45c6e3aef4fe6bc00f4bfcb2",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/__tests__/find-pypy.test.ts#L212C38",
+      "kind": "member",
+      "members": [
+        "Range"
+      ],
+      "risk": null
+    },
+    {
+      "file": "__tests__/find-pypy.test.ts",
+      "line": 214,
+      "column": 11,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "test",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "f5d22912a7a692c8892ec74a",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/__tests__/find-pypy.test.ts#L214C11",
+      "kind": "call",
+      "members": [
+        "satisfies"
+      ],
+      "risk": null
+    },
+    {
+      "file": "__tests__/find-pypy.test.ts",
+      "line": 214,
+      "column": 18,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "test",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "e5f8ac76664cf5e0310c02bf",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/__tests__/find-pypy.test.ts#L214C18",
+      "kind": "member",
+      "members": [
+        "satisfies"
+      ],
+      "risk": null
+    },
+    {
+      "file": "__tests__/find-pypy.test.ts",
+      "line": 422,
+      "column": 38,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "test",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "c9fe68498d64a3692a111153",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/__tests__/find-pypy.test.ts#L422C38",
+      "kind": "member",
+      "members": [
+        "Range"
+      ],
+      "risk": null
+    },
+    {
+      "file": "__tests__/find-pypy.test.ts",
+      "line": 424,
+      "column": 11,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "test",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "c23784e97318b7547dbfb40c",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/__tests__/find-pypy.test.ts#L424C11",
+      "kind": "call",
+      "members": [
+        "satisfies"
+      ],
+      "risk": null
+    },
+    {
+      "file": "__tests__/find-pypy.test.ts",
+      "line": 424,
+      "column": 18,
+      "entry": "semver",
+      "mode": "require",
+      "exportName": "*",
+      "localName": "semver",
+      "group": "test",
+      "snapshot": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "id": "0a843ee1cfe433797c90b51c",
+      "evidenceRef": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca/__tests__/find-pypy.test.ts#L424C18",
+      "kind": "member",
+      "members": [
+        "satisfies"
+      ],
+      "risk": null
+    }
+  ],
+  "configRef": null,
+  "scanned": 27,
+  "gaps": [],
+  "status": "located",
+  "jobs": [
+    {
+      "task": "close-setup-python",
+      "projectId": "setup-python",
+      "input": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "label": "A1",
+      "runId": "5054468eb8502834cebc74e1ab090953899fa958c1a8d9bd6faf3aa1b64c17b3"
+    },
+    {
+      "task": "close-setup-python",
+      "projectId": "setup-python",
+      "input": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "label": "B1",
+      "runId": "138da50bdfdc6288e31f1820d1ead49b52a3e930317c856b3b8a7d0b7f714537"
+    },
+    {
+      "task": "close-setup-python",
+      "projectId": "setup-python",
+      "input": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "label": "A2",
+      "runId": "8f8c0545c837938e8db340e49b895753b697aff1f31b17ac6db8a4df5a8864ca"
+    },
+    {
+      "task": "close-setup-python",
+      "projectId": "setup-python",
+      "input": "62a9dd2bb043a55856a98ce80a38590c3bfe427fb314d194f6b23e9e8ba99dca",
+      "label": "B2",
+      "runId": "ccd5ae8a9717ae8a48835920667974156ca59b8764555393ed51d3c2670ae030"
+    }
+  ]
+}

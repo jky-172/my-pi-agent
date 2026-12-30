@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"typecheck\",\"decision\":\"passed\",\"explanation\":\"typecheck 在原锁 7.6.0 与目标锁 7.7.1 各两次运行均通过且无错误，ids 覆盖生产中的 semver satisfies/coerce/compare 调用，但发布说明仅涉及未被使用的 inc 行为变更，故仅表示给定检查通过。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[2,13,21],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 2897,
+    "output": 1128,
+    "total": 4025,
+    "cachedInput": 2688,
+    "reasoning": 1020
+  },
+  "microCny": 38632,
+  "bodyHash": "900141d6e8b909c3559d424193a722a7bfd64fbe51d20a05e2df694b1f27bd47",
+  "strippedHash": "e7820c2e952be53acd94ee3ac8947a0414f3e3af22ab3ea1fe448419faffe975",
+  "bytes": 11643,
+  "ms": 14149
+}

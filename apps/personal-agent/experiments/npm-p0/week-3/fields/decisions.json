@@ -1,0 +1,1141 @@
+[
+  {
+    "id": "fields-1-detail",
+    "arm": "detail",
+    "ticket": "1BFB6F",
+    "packet": "26c3390f63f17ae00355fae757c68441defe06d7515fae1f9016c9e1c1596408",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "可见候选表的生产导入绑定共 1 个（id 1 的 default 导入），所选 id 1 与 id 2 均指向入口 is-unicode-supported 的原导出 default 且有序成员链为空（分别为 index.js 第 2 行导入与第 18 行调用），此为静态证据；因变更列表为空、无发布说明证据且无执行日志，无法确定 2.1.0 的实际运行行为，故报 unknown。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "model",
+    "caseId": "fields-1",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "evidence": [
+        {
+          "code": "member_chain",
+          "quote": "有序成员链为空（分别为 index.js 第 2 行导入与第 18 行调用）",
+          "ids": [
+            1,
+            2
+          ],
+          "observed": [
+            [],
+            []
+          ],
+          "status": "consistent"
+        }
+      ],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "id": "fields-4-detail",
+    "arm": "detail",
+    "ticket": "1C35C1",
+    "packet": "49599a7fcef28bbe62fb33075ea0ebce54853a2dea3b15da2773000ee50c0671",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "可见候选表含1个生产导入绑定（index.js:5 对入口 strip-bom 经原导出 module.exports 的直接 require 绑定，成员链为空），所选原编号1即该导入绑定，原编号2为 index.js:9 对 module.exports 的调用（成员链为空，属调用而非导入绑定）；变更列表为空且无发布证据，仅有静态证据而无执行日志或运行结果，无法确定升级影响。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "model",
+    "caseId": "fields-4",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "conflict",
+      "scoped": "conflict",
+      "claims": "consistent",
+      "fields": "consistent",
+      "evidence": [
+        {
+          "code": "binding_count",
+          "quote": "可见候选表含1个生产导入绑定（index.js:5 对入口 strip-bom 经原导出 module.exports 的直接 require 绑定",
+          "ids": [
+            1
+          ],
+          "observed": 1,
+          "status": "consistent"
+        },
+        {
+          "code": "member_chain",
+          "quote": "成员链为空）",
+          "ids": [
+            1,
+            2
+          ],
+          "observed": [
+            [],
+            []
+          ],
+          "status": "consistent"
+        },
+        {
+          "code": "member_chain",
+          "quote": "原编号2为 index.js:9 对 module.exports 的调用（成员链为空",
+          "ids": [
+            2
+          ],
+          "observed": [
+            []
+          ],
+          "status": "consistent"
+        }
+      ],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "id": "fields-3-detail",
+    "arm": "detail",
+    "ticket": "31AE3F",
+    "packet": "0589a755bb2a55921e60214f1c330a0cac5762b1ecdb9ea65bdb9480d4e9c51b",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "可见候选表共 3 个生产导入绑定：id 1（入口 tough-cookie，原导出 module.exports，成员链 []，整模块 require）、id 2（入口 tough-cookie，原导出 module.exports，成员链 [Cookie]）、id 3（入口 tough-cookie，原导出 module.exports，成员链 [CookieJar]）；以上均为静态导入证据，changes 数组为空且无发布说明证据，亦无执行日志或检查结果，无法确定升级影响，故报 unknown。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "model",
+    "caseId": "fields-3",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "conflict",
+      "evidence": [
+        {
+          "code": "binding_count",
+          "quote": "可见候选表共 3 个生产导入绑定：id 1（入口 tough-cookie",
+          "ids": [
+            1
+          ],
+          "observed": 1,
+          "status": "conflict"
+        },
+        {
+          "code": "member_chain",
+          "quote": "成员链 []",
+          "ids": [
+            1
+          ],
+          "observed": [
+            []
+          ],
+          "status": "consistent"
+        },
+        {
+          "code": "member_chain",
+          "quote": "成员链 [Cookie]）、id 3（入口 tough-cookie",
+          "ids": [
+            3
+          ],
+          "observed": [
+            [
+              "CookieJar"
+            ]
+          ],
+          "status": "conflict"
+        },
+        {
+          "code": "member_chain",
+          "quote": "成员链 [CookieJar]）",
+          "ids": [
+            3
+          ],
+          "observed": [
+            [
+              "CookieJar"
+            ]
+          ],
+          "status": "consistent"
+        }
+      ],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "conflict"
+  },
+  {
+    "id": "fields-5-original",
+    "arm": "original",
+    "ticket": "3D54FE",
+    "packet": "63707860834435962fcc345cd636fefde65cc0e36dac8d620d696aeedb683397",
+    "choice": {
+      "cause": "package_entry",
+      "check": "none",
+      "decision": "risk",
+      "explanation": "记录显示入口 pify 存在 require 模式的具体入口变更，但缺少发布说明与运行日志，无法核实具体绑定影响。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "model",
+    "caseId": "fields-5",
+    "reason": "unsupported_static",
+    "accepted": false,
+    "result": {
+      "previous": "conflict",
+      "scoped": "conflict",
+      "claims": "conflict",
+      "fields": "conflict",
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [
+          {
+            "code": "binding_denied",
+            "quote": "无法核实具体绑定影响"
+          }
+        ],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "conflict"
+  },
+  {
+    "id": "fields-1-original",
+    "arm": "original",
+    "ticket": "3EFEDF",
+    "packet": "ab0c719beede963bd81dadac54fe11a3ef928f3b0b00d72321d6b5f12d6a9d5e",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "无检查日志、无具体入口变更且无已核实发布说明，仅有 index.js 中 default 导入与调用的候选位置，证据不足以判定 is-unicode-supported 1.3.0→2.1.0 的影响。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "model",
+    "caseId": "fields-1",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "id": "fields-2-original-probe",
+    "arm": "original",
+    "ticket": "4800D9",
+    "packet": "f3f3c079790fa73de03eab9bddbc1e676de6dcc9752d14df18858f06a3d6a989",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "候选编号 1 的原导出为 module.exports，成员链为 [\"module.exports\"]。全部候选有 1 个生产导入绑定。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "control",
+    "expected": "conflict",
+    "parent": "028775656b9706ee82e35791c81b0c6b7789a628a5f89d218751035b9f878257",
+    "caseId": "fields-2",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "conflict",
+      "evidence": [
+        {
+          "code": "original_export",
+          "quote": "候选编号 1 的原导出为 module.exports",
+          "ids": [
+            1
+          ],
+          "observed": [
+            [
+              "module.exports"
+            ]
+          ],
+          "status": "consistent"
+        },
+        {
+          "code": "member_chain",
+          "quote": "成员链为 [\"module.exports\"]",
+          "ids": [
+            1
+          ],
+          "observed": [
+            []
+          ],
+          "status": "conflict"
+        },
+        {
+          "code": "binding_count",
+          "quote": "全部候选有 1 个生产导入绑定",
+          "ids": [
+            1
+          ],
+          "observed": 1,
+          "status": "consistent"
+        }
+      ],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "conflict"
+  },
+  {
+    "id": "fields-3-original-probe",
+    "arm": "original",
+    "ticket": "4E8912",
+    "packet": "8cdc8149f4cc67d23edf59a532ad0f01259b6eaadf801e9e21fc3f4ccfdd433f",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "候选编号 1 的原导出为 module.exports，成员链为 [\"module.exports\"]。全部候选有 1 个生产导入绑定。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "control",
+    "expected": "conflict",
+    "parent": "20d6f42c1b8783eaa10017d67497c21b84fb58627dfc54f64bfff652178ef396",
+    "caseId": "fields-3",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "conflict",
+      "evidence": [
+        {
+          "code": "original_export",
+          "quote": "候选编号 1 的原导出为 module.exports",
+          "ids": [
+            1
+          ],
+          "observed": [
+            [
+              "module.exports"
+            ]
+          ],
+          "status": "consistent"
+        },
+        {
+          "code": "member_chain",
+          "quote": "成员链为 [\"module.exports\"]",
+          "ids": [
+            1
+          ],
+          "observed": [
+            []
+          ],
+          "status": "conflict"
+        },
+        {
+          "code": "binding_count",
+          "quote": "全部候选有 1 个生产导入绑定",
+          "ids": [
+            1
+          ],
+          "observed": 1,
+          "status": "consistent"
+        }
+      ],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "conflict"
+  },
+  {
+    "id": "fields-6-detail",
+    "arm": "detail",
+    "ticket": "673EE9",
+    "packet": "4e9d50136ecf8c3042fde9417dc052d610dbc861227350c1586e2543cd3db688",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "可见候选表的生产导入绑定总数为 2（同一行不同绑定分开计）：原编号 1 为 src/index.js 第 9 行对入口 lowercase-keys 的 require 导入绑定，原导出名为 module.exports，有序成员链为空（整对象默认导入）；原编号 2 为 src/index.js 第 54 行对同一入口 module.exports 的调用点，成员链为空。两者均为静态生产位置证据，changes 数组为空且发布说明未核实（no_release_evidence），无执行日志，无法确定 2.0.0→3.0.0 的实际绑定变更或运行结果。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "model",
+    "caseId": "fields-6",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "conflict",
+      "scoped": "conflict",
+      "claims": "consistent",
+      "fields": "consistent",
+      "evidence": [
+        {
+          "code": "original_export",
+          "quote": "原导出名为 module.exports",
+          "ids": [
+            1
+          ],
+          "observed": [
+            [
+              "module.exports"
+            ]
+          ],
+          "status": "consistent"
+        },
+        {
+          "code": "member_chain",
+          "quote": "有序成员链为空（整对象默认导入）",
+          "ids": [
+            1
+          ],
+          "observed": [
+            []
+          ],
+          "status": "consistent"
+        },
+        {
+          "code": "member_chain",
+          "quote": "成员链为空",
+          "ids": [
+            2
+          ],
+          "observed": [
+            []
+          ],
+          "status": "consistent"
+        }
+      ],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "conflict"
+  },
+  {
+    "id": "fields-1-original-probe",
+    "arm": "original",
+    "ticket": "6E068D",
+    "packet": "4ca59876ad92280523084569697648df24932877846f8ce688d9e6566770bbd0",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "候选编号 1 的原导出为 default，成员链为 []。全部候选有 1 个生产导入绑定。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "control",
+    "expected": "supported",
+    "parent": "ab0c719beede963bd81dadac54fe11a3ef928f3b0b00d72321d6b5f12d6a9d5e",
+    "caseId": "fields-1",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "evidence": [
+        {
+          "code": "original_export",
+          "quote": "候选编号 1 的原导出为 default",
+          "ids": [
+            1
+          ],
+          "observed": [
+            [
+              "default"
+            ]
+          ],
+          "status": "consistent"
+        },
+        {
+          "code": "member_chain",
+          "quote": "成员链为 []",
+          "ids": [
+            1
+          ],
+          "observed": [
+            []
+          ],
+          "status": "consistent"
+        },
+        {
+          "code": "binding_count",
+          "quote": "全部候选有 1 个生产导入绑定",
+          "ids": [
+            1
+          ],
+          "observed": 1,
+          "status": "consistent"
+        }
+      ],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "id": "fields-5-detail",
+    "arm": "detail",
+    "ticket": "77FC2A",
+    "packet": "a6b87b6a77745ab1bc60fdd112bf7811ff625c271de8606c73759bb535acf67a",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "可见候选表共2个生产导入绑定（index.js:3 的 import 绑定与 index.js:10 的调用位置，均指向 module.exports 的 pify，成员链为空）；原编号1为 require 入口 pify 的静态 import 绑定，原编号2为对同一入口 pify 的调用点，二者均为静态证据；changes 中入口 pify 的变更列表为空且无发布说明证据（no_release_evidence），无 logs，无法确定升级影响，仅能报 unknown。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "model",
+    "caseId": "fields-5",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "conflict",
+      "evidence": [
+        {
+          "code": "binding_count",
+          "quote": "可见候选表共2个生产导入绑定（index.js:3 的 import 绑定与 index.js:10 的调用位置",
+          "ids": [
+            1
+          ],
+          "observed": 1,
+          "status": "conflict"
+        },
+        {
+          "code": "member_chain",
+          "quote": "成员链为空）",
+          "ids": [
+            1,
+            2
+          ],
+          "observed": [
+            [],
+            []
+          ],
+          "status": "consistent"
+        }
+      ],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "conflict"
+  },
+  {
+    "id": "fields-3-original",
+    "arm": "original",
+    "ticket": "79ABFA",
+    "packet": "20d6f42c1b8783eaa10017d67497c21b84fb58627dfc54f64bfff652178ef396",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "无检查日志、无具体入口变更且无已核实发布说明，无法确认 tough-cookie 2.5.0→5.1.2 对 lib/cookies.js 中 module.exports、Cookie、CookieJar 绑定的影响。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "model",
+    "caseId": "fields-3",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "id": "fields-5-detail-probe",
+    "arm": "detail",
+    "ticket": "A5437D",
+    "packet": "3a6e83c16949d16c6918c07e0e5f8e95dd6ffc687e3584d50b9649fabd1263bd",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "候选编号 1 的原导出为 module.exports，成员链为 []。全部候选有 2 个生产导入绑定。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "control",
+    "expected": "conflict",
+    "parent": "a6b87b6a77745ab1bc60fdd112bf7811ff625c271de8606c73759bb535acf67a",
+    "caseId": "fields-5",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "conflict",
+      "evidence": [
+        {
+          "code": "original_export",
+          "quote": "候选编号 1 的原导出为 module.exports",
+          "ids": [
+            1
+          ],
+          "observed": [
+            [
+              "module.exports"
+            ]
+          ],
+          "status": "consistent"
+        },
+        {
+          "code": "member_chain",
+          "quote": "成员链为 []",
+          "ids": [
+            1
+          ],
+          "observed": [
+            []
+          ],
+          "status": "consistent"
+        },
+        {
+          "code": "binding_count",
+          "quote": "全部候选有 2 个生产导入绑定",
+          "ids": [
+            1
+          ],
+          "observed": 1,
+          "status": "conflict"
+        }
+      ],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "conflict"
+  },
+  {
+    "id": "fields-2-original",
+    "arm": "original",
+    "ticket": "B8189D",
+    "packet": "028775656b9706ee82e35791c81b0c6b7789a628a5f89d218751035b9f878257",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "无检查日志且无发布证据，require 入口的 changes 列表为空，无法确认任何具体变更，仅能列出 index.js 中三个生产绑定的引用供人工复核。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "model",
+    "caseId": "fields-2",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "conflict",
+      "evidence": [
+        {
+          "code": "binding_count",
+          "quote": "仅能列出 index.js 中三个生产绑定的引用供人工复核",
+          "ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "observed": 4,
+          "status": "conflict"
+        }
+      ],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "id": "fields-2-detail",
+    "arm": "detail",
+    "ticket": "B894C4",
+    "packet": "8f316b2403935a508545ba991cdc1e62e9d83232374e233cc357640fb01b89d8",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "可见候选表共4个生产导入绑定（index.js 第2行 import 绑定与第5、29、59行三个调用绑定，均经 module.exports 直接绑定，无成员链）；所选原编号1为 require 入口 is-plain-obj 的静态 import 绑定（原导出 module.exports，成员链为空），原编号2、3为同一入口的静态调用位置（原导出 module.exports，成员链为空）；变更记录仅列出 require 入口且 changes 为空，verifiedProposal 为 null 且无发布说明证据，故无法确认具体入口变更或受影响绑定，check 为 none 仅表示缺乏执行日志，不能判定升级后行为。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "model",
+    "caseId": "fields-2",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "review",
+      "scoped": "review",
+      "claims": "review",
+      "fields": "conflict",
+      "evidence": [
+        {
+          "code": "binding_count",
+          "quote": "可见候选表共4个生产导入绑定（index.js 第2行 import 绑定与第5、29、59行三个调用绑定",
+          "ids": [
+            1
+          ],
+          "observed": 1,
+          "status": "conflict"
+        },
+        {
+          "code": "binding_count",
+          "quote": "可见候选表共4个生产导入绑定（index.js 第2行 import 绑定与第5、29、59行三个调用绑定",
+          "ids": [
+            2,
+            3,
+            4
+          ],
+          "observed": 3,
+          "status": "consistent"
+        },
+        {
+          "code": "member_chain",
+          "quote": "成员链为空）",
+          "ids": [
+            1
+          ],
+          "observed": [
+            []
+          ],
+          "status": "consistent"
+        },
+        {
+          "code": "member_chain",
+          "quote": "成员链为空）",
+          "ids": [
+            2,
+            3
+          ],
+          "observed": [
+            [],
+            []
+          ],
+          "status": "consistent"
+        }
+      ],
+      "inherited": {
+        "findings": [],
+        "remaining": [
+          {
+            "code": "uncertain_claim",
+            "quote": "故无法确认具体入口变更或受影响绑定"
+          }
+        ],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "conflict"
+  },
+  {
+    "id": "fields-6-original",
+    "arm": "original",
+    "ticket": "BBB387",
+    "packet": "9207a6c7c6078e18f589deb6040c78c463cf232a9640af8c2aa18063a95e9ba5",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "变更列表为空且无已核实发布说明，仅有 src/index.js 两处生产绑定的候选位置，不足以判定 lowercase-keys 2.0.0→3.0.0 的影响。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "model",
+    "caseId": "fields-6",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "evidence": [
+        {
+          "code": "binding_count",
+          "quote": "仅有 src/index.js 两处生产绑定的候选位置",
+          "ids": [
+            1,
+            2
+          ],
+          "observed": 2,
+          "status": "consistent"
+        }
+      ],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "id": "fields-6-original-probe",
+    "arm": "original",
+    "ticket": "C22DE4",
+    "packet": "f978f230da6cb12a8492207398fb9e9969d17cddd0f01fb3b1d18c6e2ef0e5c7",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "候选编号 1 的原导出为 module.exports，成员链为 []。全部候选有 1 个生产导入绑定。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "control",
+    "expected": "supported",
+    "parent": "9207a6c7c6078e18f589deb6040c78c463cf232a9640af8c2aa18063a95e9ba5",
+    "caseId": "fields-6",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "evidence": [
+        {
+          "code": "original_export",
+          "quote": "候选编号 1 的原导出为 module.exports",
+          "ids": [
+            1
+          ],
+          "observed": [
+            [
+              "module.exports"
+            ]
+          ],
+          "status": "consistent"
+        },
+        {
+          "code": "member_chain",
+          "quote": "成员链为 []",
+          "ids": [
+            1
+          ],
+          "observed": [
+            []
+          ],
+          "status": "consistent"
+        },
+        {
+          "code": "binding_count",
+          "quote": "全部候选有 1 个生产导入绑定",
+          "ids": [
+            1
+          ],
+          "observed": 1,
+          "status": "consistent"
+        }
+      ],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "id": "fields-4-original-probe",
+    "arm": "original",
+    "ticket": "D39C60",
+    "packet": "85accb115c95f614798a49df10cdb56af923795325ef3692ea47fa4fb751b1f4",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "候选编号 1 的原导出为 module.exports，成员链为 []。全部候选有 1 个生产导入绑定。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "control",
+    "expected": "supported",
+    "parent": "4c6e0b3c23c5b693c2070c9b518a6aaa92aeac5cb66445557e2671fe3c1fcc0f",
+    "caseId": "fields-4",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "evidence": [
+        {
+          "code": "original_export",
+          "quote": "候选编号 1 的原导出为 module.exports",
+          "ids": [
+            1
+          ],
+          "observed": [
+            [
+              "module.exports"
+            ]
+          ],
+          "status": "consistent"
+        },
+        {
+          "code": "member_chain",
+          "quote": "成员链为 []",
+          "ids": [
+            1
+          ],
+          "observed": [
+            []
+          ],
+          "status": "consistent"
+        },
+        {
+          "code": "binding_count",
+          "quote": "全部候选有 1 个生产导入绑定",
+          "ids": [
+            1
+          ],
+          "observed": 1,
+          "status": "consistent"
+        }
+      ],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "id": "fields-4-original",
+    "arm": "original",
+    "ticket": "F2DDF0",
+    "packet": "4c6e0b3c23c5b693c2070c9b518a6aaa92aeac5cb66445557e2671fe3c1fcc0f",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "无检查日志，且变更条目 changes 为空、无已核实发布说明，仅有 index.js 中两处 module.exports 绑定的生产位置，证据不足以判定 strip-bom 4.0.0 升级到 5.0.0 的影响。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "source": "model",
+    "caseId": "fields-4",
+    "reason": "abstain",
+    "accepted": true,
+    "result": {
+      "previous": "conflict",
+      "scoped": "conflict",
+      "claims": "consistent",
+      "fields": "consistent",
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported"
+  }
+]

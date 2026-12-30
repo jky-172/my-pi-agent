@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"package_entry\",\"check\":\"none\",\"decision\":\"risk\",\"explanation\":\"目标版本对 lib/index.js 第13–17行导入的五个 lib/util 子路径标记为 subpath_unavailable，属具体入口变更，但无运行日志或发布说明核实，不能预测执行结果。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,4,6],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 1100,
+    "output": 1109,
+    "total": 2209,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3986,
+  "bodyHash": "eb9e0a6ef9b91aeba61cf662b60f94bbee9c8ad64b19dbe8bcf5ac62911513c1",
+  "strippedHash": "3c9995862ac92344ea54560e4402d359648e2aa2dfda0e071970c9697a709062",
+  "bytes": 5611,
+  "ms": 20115
+}

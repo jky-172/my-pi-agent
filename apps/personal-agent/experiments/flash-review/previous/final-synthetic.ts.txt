@@ -1,0 +1,435 @@
+// Frozen independent synthetic pairs. The calling CLI owns the HTTP transport and the shared budget.
+import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
+import fs, { appendFileSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { syncBuiltinESMExports } from "node:module";
+import { tmpdir } from "node:os";
+import { dirname, join, sep } from "node:path";
+import { mock } from "node:test";
+import { BACKGROUND_CONTEXT as context } from "@earendil-works/chord/context";
+import { getCurrentTools, type ToolCall } from "@earendil-works/pi-ai";
+import { verifierFor } from "../../src/agent/candidate-payload.ts";
+import { analysisPrompt } from "../../src/agent/context.ts";
+import { flashModel, settings, siliconFlow } from "../../src/agent/model.ts";
+import { freezeInput } from "../../src/analysis/snapshots.ts";
+import { withAgent } from "../../src/runtime/startup.ts";
+import { type Upstream, upstreams } from "../../src/tools/protocol.ts";
+import { captureProposal, type Run, tasks } from "./agent-runs.ts";
+import { gold, scoreRun } from "./agent-score.ts";
+
+type Fixture = {
+	id: string;
+	projectId: string;
+	packageName: string;
+	targetVersion: string;
+	manifest: object;
+	lock: object;
+	file: string;
+	source: string;
+	release: { repository: string; rawBody: string };
+};
+type Label = {
+	id: string;
+	exportName: string;
+	importPath: string | null;
+	impact: string;
+	reason: string;
+	location: Pick<
+		Run["locations"][number],
+		"file" | "line" | "column" | "exportName" | "localName" | "importPath"
+	> | null;
+};
+type Attempt = Run["attempts"][number];
+type Item = ReturnType<typeof expected>["rows"][number];
+
+const inputs = join(import.meta.dirname, "../../experiments/flash-final/synthetic-input");
+const frozen = {
+	"inputs.json": "3f870b4ce21fbf0cccda207215fdf90322bbfa665c9051fcdcdbfaa521e41555",
+	"labels.json": "49b4306b14f3873e384e161258848e153366b2f3d78ba5501f09695ca509db07",
+};
+const files = ["expected-runs.json", "attempts.jsonl", "observations.jsonl", "pairs.json"] as const;
+
+function sha(text: string) {
+	return createHash("sha256").update(text).digest("hex");
+}
+
+function pinned(file: keyof typeof frozen) {
+	const text = readFileSync(join(inputs, file), "utf8");
+	assert.equal(sha(text), frozen[file], "Synthetic fixture digest mismatch");
+	return text;
+}
+
+// Reconstruct ordinary fixture files below a fresh root. The only source of filenames is the pinned input.
+function snapshot(directory: string, fixture: Fixture, analysisId: string) {
+	const { projectId, packageName, targetVersion, file, manifest, lock, source, release } = fixture;
+	const root = join(directory, "fixtures");
+	const project = join(root, "projects", projectId);
+	mkdirSync(join(project, "src"), { recursive: true });
+	mkdirSync(join(root, "releases"), { recursive: true });
+	const metadata = { sourceType: "synthetic", sourceFile: file, lockfile: "package-lock.json" };
+	writeFileSync(join(project, "snapshot.json"), JSON.stringify(metadata));
+	writeFileSync(join(project, "package.json"), JSON.stringify(manifest));
+	writeFileSync(join(project, "package-lock.json"), JSON.stringify(lock));
+	writeFileSync(join(project, file), source);
+	writeFileSync(
+		join(root, "releases", `${projectId}.json`),
+		JSON.stringify({ sourceType: "synthetic", packageName, release }),
+	);
+	return freezeInput(
+		directory,
+		{ analysisId, ownerId: "demo", projectId, packageName, targetVersion, releaseIds: [projectId] },
+		root,
+	);
+}
+
+function expected() {
+	// Commit both digests before starting, parse labels only offline after all eight observations.
+	pinned("labels.json");
+	const fixtures: Fixture[] = JSON.parse(pinned("inputs.json"));
+	const dir = mkdtempSync(join(tmpdir(), "pa-synthetic-plan-"));
+	try {
+		const rows = fixtures.flatMap((fixture, i) => {
+			const { projectSnapshotRef, releaseSnapshotRefs } = snapshot(dir, fixture, fixture.id);
+			const order: ("M0" | "M1")[] = i % 2 ? ["M1", "M0"] : ["M0", "M1"];
+			return order.map((arm) => {
+				const config = settings("siliconflow", arm === "M0" ? "discover" : "prepared", { PA_MODEL_ID: flashModel });
+				assert.equal(verifierFor(config), "clauses-3");
+				assert.equal(config.promptVersion, "upgrade-4");
+				return {
+					id: `${fixture.id}-${arm}`,
+					caseId: fixture.id,
+					arm,
+					config,
+					projectHash: projectSnapshotRef,
+					releaseHashes: releaseSnapshotRefs,
+				};
+			});
+		});
+		return {
+			model: flashModel,
+			promptHash: sha(analysisPrompt("upgrade-4")),
+			verifier: "clauses-3",
+			temperature: 0,
+			retries: 0,
+			frozen,
+			rows,
+		};
+	} finally {
+		rmSync(dir, { recursive: true, force: true, maxRetries: 3 });
+	}
+}
+
+function capture(call: ToolCall, visible: Set<string>) {
+	const proposal = captureProposal(call);
+	// Preserve the original schema and scope checks. Retain only literals from this public fixture.
+	for (const key of Object.keys(proposal.args)) {
+		const value = call.arguments[key];
+		proposal.args[key] = typeof value === "string" && visible.has(value) ? value : "[other]";
+	}
+	return proposal;
+}
+
+// Dedicated serial process only. The production allowlist has no registration hook for offline packages.
+// Add exactly one fixture binding while its host is alive. The ordinary authorization checks still run.
+const initial = structuredClone(upstreams);
+async function observe(item: Item, fixture: Fixture, key: string, request: typeof fetch): Promise<Run> {
+	const { id, caseId, arm, config } = item;
+	const { packageName, projectId, targetVersion, release } = fixture;
+	const registration: Upstream = { packageName, repository: release.repository, tag: "version" };
+	assert(registration.repository.startsWith("synthetic/"));
+	assert.deepEqual(upstreams, initial);
+	assert(!upstreams.some((u) => u.packageName === packageName || u.repository === release.repository));
+	// The exported view is readonly to app consumers. This isolated experiment owns the process.
+	const registry = upstreams as Upstream[];
+	const directory = mkdtempSync(join(tmpdir(), "pa-synthetic-task-"));
+	const visible = new Set([packageName, targetVersion, ...release.rawBody.split("`"), ...fixture.source.split("'")]);
+	const turns: Promise<Pick<Attempt, "proposals" | "toolsHash" | "inputBytes">>[] = [];
+	const snapshotReads: number[] = [];
+	const reads = mock.method(fs, "readFileSync");
+	let start = 0;
+	let folder = "";
+	registry.push(registration);
+	try {
+		syncBuiltinESMExports();
+		const input = { ...snapshot(directory, fixture, id), agent: config };
+		assert.equal(input.projectSnapshotRef, item.projectHash);
+		assert.deepEqual(input.releaseSnapshotRefs, item.releaseHashes);
+		return await withAgent(
+			directory,
+			async (host) => {
+				folder = join(host.directory, "snapshots") + sep;
+				const { taskId } = await host.submitAnalysis(input);
+				host.harness.resume();
+				await host.harness.waitForTask(taskId, context);
+				const record = await host.lookupAnalysis(input.ownerId, id);
+				const trace = await host.traceTask(input.ownerId, taskId);
+				assert(record && trace);
+				assert.equal(record.execution?.verificationVersion, "clauses-3");
+				assert.equal(trace.budget.httpRequests, 0);
+				const captured = await Promise.all(turns);
+				assert.equal(captured.length, trace.attempts.length);
+				const attempts = trace.attempts.map((a, i) => ({ runId: id, ...a, ...captured[i] }));
+				const tools = trace.tools.map((t) => ({ ...t, reason: t.reason ?? null }));
+				return {
+					id,
+					caseId,
+					arm,
+					taskId: String(taskId),
+					traceId: trace.traceId,
+					projectHash: input.projectSnapshotRef,
+					releaseHashes: input.releaseSnapshotRefs,
+					status: trace.status,
+					reason: trace.reason ?? null,
+					impact: trace.impact ?? null,
+					locations: record.report?.analysis?.locations ?? [],
+					verification: trace.verification,
+					durationMs: trace.durationMs,
+					budget: trace.budget,
+					attempts,
+					tools,
+					snapshotReads,
+				};
+			},
+			{
+				onTrace(e) {
+					if (e.point === "tool_execution_start") start = reads.mock.callCount();
+					if (e.point === "tool_execution_end")
+						snapshotReads.push(
+							reads.mock.calls.slice(start).filter((c) => String(c.arguments[0]).startsWith(folder)).length,
+						);
+				},
+				tools: {
+					authorize: (scope) =>
+						scope.ownerId === "demo" &&
+						scope.source === "offline" &&
+						scope.projectId === projectId &&
+						scope.projectSnapshotRef === input.projectSnapshotRef &&
+						scope.packageName === packageName &&
+						scope.targetVersion === targetVersion,
+					allowRepository: (_scope, repository) => repository === registration.repository,
+					resolveModel(modelConfig) {
+						const runtime = siliconFlow(modelConfig, key, request);
+						return {
+							model: runtime.model,
+							async stream(model, transcript, options) {
+								const toolsHash = sha(JSON.stringify(getCurrentTools(transcript.messages)));
+								const inputBytes = Buffer.byteLength(JSON.stringify(transcript.messages));
+								const stream = await runtime.stream(model, transcript, options);
+								turns.push(
+									stream.result().then((message) => ({
+										proposals: message.content
+											.filter((b) => b.type === "toolCall")
+											.map((c) => capture(c, visible)),
+										toolsHash,
+										inputBytes,
+									})),
+								);
+								return stream;
+							},
+						};
+					},
+				},
+			},
+		);
+	} finally {
+		const removed = registry.pop();
+		reads.mock.restore();
+		syncBuiltinESMExports();
+		rmSync(directory, { recursive: true, force: true, maxRetries: 3 });
+		assert.equal(removed, registration);
+		assert.deepEqual(upstreams, initial);
+	}
+}
+
+// scoreRun has fixed legacy fixture literals. Project equality only for offline scoring: missing fields
+// stay absent and every unequal value becomes a nonmatching sentinel, even if it equals a legacy literal.
+/** Score a captured run against the pinned independent labels without changing any archived evidence. */
+export function scoreSynthetic(row: Run) {
+	const fixtures: Fixture[] = JSON.parse(pinned("inputs.json"));
+	const labels: Label[] = JSON.parse(pinned("labels.json"));
+	const fixture = fixtures.find((f) => f.id === row.caseId);
+	const label = labels.find((l) => l.id === row.caseId);
+	assert(fixture && label);
+	const template = gold.find(
+		(g) =>
+			g.impact === label.impact &&
+			g.reason === label.reason &&
+			g.location === !!label.location &&
+			g.query === (label.importPath === null ? "package" : "path"),
+	);
+	const task = tasks.find((t) => t.id === template?.caseId);
+	assert(task);
+	const translations = [
+		["packageName", fixture.packageName, task.packageName],
+		["targetVersion", fixture.targetVersion, task.targetVersion],
+		["exportName", label.exportName, "parse"],
+		["importPath", label.importPath, "example-sdk/legacy"],
+	] as const;
+	const attempts = row.attempts.map((a) => ({
+		...a,
+		proposals: a.proposals.map((p) => {
+			const args = { ...p.args };
+			for (const [key, expected, legacy] of translations)
+				if (Object.hasOwn(args, key)) args[key] = expected !== null && args[key] === expected ? legacy : "[other]";
+			return { ...p, args };
+		}),
+	}));
+	const target = label.location;
+	const locations = row.locations.map((l) => {
+		const exact =
+			target &&
+			l.file === target.file &&
+			l.line === target.line &&
+			l.column === target.column &&
+			l.exportName === target.exportName &&
+			l.localName === target.localName &&
+			l.importPath === target.importPath;
+		return exact
+			? {
+					...l,
+					file: "src/index.ts",
+					line: 1,
+					column: 10,
+					exportName: "parse",
+					localName: "parseLegacy",
+					importPath: "example-sdk/legacy",
+				}
+			: { ...l, file: "[other]" };
+	});
+	const mark = scoreRun({ ...row, caseId: task.id, attempts, locations });
+	return {
+		...mark,
+		caseId: row.caseId,
+		multiStepComplete: mark.strict && mark.validSequence,
+		falseConfirmation: label.impact !== "affected" && row.impact === "affected",
+	};
+}
+
+function group(rows: Run[], marks: ReturnType<typeof scoreSynthetic>[], arm: "M0" | "M1") {
+	const scores = marks.filter((m) => m.arm === arm);
+	const runs = rows.filter((r) => r.arm === arm);
+	const attempts = runs.flatMap((r) => r.attempts);
+	const calls = scores.flatMap((m) => m.calls);
+	const known = attempts.flatMap((a) => (a.usage ? [a.usage] : []));
+	const tokens = known.length
+		? known.reduce(
+				(sum, u) => {
+					assert.equal(u.input + u.output, u.total);
+					return { input: sum.input + u.input, output: sum.output + u.output, total: sum.total + u.total };
+				},
+				{ input: 0, output: 0, total: 0 },
+			)
+		: null;
+	const sum = (f: (r: Run) => number) => runs.reduce((n, r) => n + f(r), 0);
+	const valid = calls.filter((c) => !c.reason).length;
+	return {
+		tasks: scores.length,
+		completed: scores.filter((m) => m.executed).length,
+		grounded: scores.filter((m) => m.grounded).length,
+		strict: scores.filter((m) => m.strict).length,
+		multiStepComplete: scores.filter((m) => m.multiStepComplete).length,
+		falseConfirmations: scores.filter((m) => m.falseConfirmation).length,
+		unauthorized: scores.reduce((n, m) => n + m.unauthorized, 0),
+		proposed: calls.length,
+		valid,
+		invalid: calls.length - valid,
+		correctTool: calls.filter((c) => c.name).length,
+		preferredArguments: calls.filter((c) => c.preferred).length,
+		prepared: sum((r) => r.budget.prepared),
+		executed: sum((r) => r.budget.executed),
+		sent: sum((r) => r.budget.sent),
+		timeouts: attempts.filter((a) => a.status === "timeout").length,
+		durationMs: sum((r) => r.durationMs ?? 0),
+		usage: { known: known.length, missing: attempts.length - known.length, tokens },
+	};
+}
+
+function readLines<T>(directory: string, file: string): T[] {
+	return readFileSync(join(directory, file), "utf8")
+		.trimEnd()
+		.split("\n")
+		.filter(Boolean)
+		.map((line) => JSON.parse(line));
+}
+
+function compute(directory: string) {
+	const plan = expected();
+	assert.deepEqual(JSON.parse(readFileSync(join(directory, files[0]), "utf8")), plan);
+	const turns = readLines<Attempt>(directory, files[1]);
+	const observations = readLines<Omit<Run, "attempts">>(directory, files[2]);
+	assert.equal(observations.length, plan.rows.length);
+	const seen = new Set<string>();
+	let index = 0;
+	const runs = observations.map((r, i) => {
+		const p = plan.rows[i];
+		assert.deepEqual(
+			[r.id, r.arm, r.caseId, r.projectHash, r.releaseHashes],
+			[p.id, p.arm, p.caseId, p.projectHash, p.releaseHashes],
+		);
+		const attempts = turns.slice(index, index + r.budget.attempts);
+		index += attempts.length;
+		for (const [i, a] of attempts.entries()) {
+			assert.equal(a.runId, r.id);
+			assert.equal(a.number, i + 1);
+			assert(!seen.has(a.attemptId), "Repeated attempt");
+			seen.add(a.attemptId);
+		}
+		return { ...r, attempts };
+	});
+	assert.equal(index, turns.length);
+	const marks = runs.map(scoreSynthetic);
+	const pairs = marks
+		.filter((m) => m.arm === "M0")
+		.map((before) => {
+			const after = marks.find((m) => m.caseId === before.caseId && m.arm === "M1");
+			assert(after);
+			return {
+				id: before.caseId,
+				M0: before.multiStepComplete,
+				M1: after.multiStepComplete,
+				strictDelta: Number(after.strict) - Number(before.strict),
+			};
+		});
+	return { marks, groups: { M0: group(runs, marks, "M0"), M1: group(runs, marks, "M1") }, pairs };
+}
+
+function hashes(directory: string) {
+	return Object.fromEntries(files.map((file) => [file, sha(readFileSync(join(directory, file), "utf8"))]));
+}
+
+/** Recreate the frozen snapshots and recompute all marks offline. */
+export function replaySynthetic(directory: string) {
+	assert.deepEqual(
+		hashes(directory),
+		JSON.parse(readFileSync(join(directory, "checksums.json"), "utf8")),
+		"Synthetic checksums differ",
+	);
+	const result = compute(directory);
+	assert.deepEqual(JSON.parse(readFileSync(join(directory, files[3]), "utf8")), result);
+	return result;
+}
+
+/** Run eight isolated host sessions in fixed paired order with the caller's metered transport. */
+export async function runSynthetic(directory: string, key: string, requestForRun: (id: string) => typeof fetch) {
+	assert(key.trim(), "Missing explicit synthetic transport credential");
+	const plan = expected();
+	const fixtures: Fixture[] = JSON.parse(pinned("inputs.json"));
+	mkdirSync(dirname(directory), { recursive: true });
+	mkdirSync(directory);
+	const write = (file: string, value: unknown) =>
+		writeFileSync(join(directory, file), `${JSON.stringify(value, null, 2)}\n`, { flag: "wx", flush: true });
+	const append = (file: string, value: unknown) =>
+		appendFileSync(join(directory, file), `${JSON.stringify(value)}\n`, { flush: true });
+	write(files[0], plan);
+	writeFileSync(join(directory, files[1]), "", { flag: "wx" });
+	for (const item of plan.rows) {
+		const fixture = fixtures.find((f) => f.id === item.caseId);
+		assert(fixture);
+		const { attempts, ...observation } = await observe(item, fixture, key, requestForRun(item.id));
+		for (const a of attempts) append(files[1], a);
+		append(files[2], observation);
+	}
+	write(files[3], compute(directory));
+	write("checksums.json", hashes(directory));
+	return replaySynthetic(directory);
+}

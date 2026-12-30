@@ -1,0 +1,338 @@
+[
+  {
+    "caseId": "js-wacz",
+    "from": "8.1.0",
+    "to": "10.3.3",
+    "known": true,
+    "tsNamed": false,
+    "scanned": 10,
+    "pool": 6,
+    "releaseCount": 0,
+    "mentions": 0,
+    "ruleMoves": 0,
+    "delta": 20,
+    "arms": [
+      {
+        "group": "A",
+        "status": "unsupported",
+        "reason": "no_ts_named_import",
+        "decision": "unknown"
+      },
+      {
+        "group": "B",
+        "status": "completed",
+        "reason": "bound_package_change",
+        "decision": "risk"
+      },
+      {
+        "group": "C",
+        "status": "not_run",
+        "reason": "no_shared_proposal_or_paid_grant",
+        "decision": "unknown"
+      },
+      {
+        "group": "D",
+        "status": "completed",
+        "reason": "repeated_new_diagnostic",
+        "decision": "regression"
+      },
+      {
+        "group": "E",
+        "status": "not_run",
+        "reason": "missing_C_and_paid_grant",
+        "decision": "unknown"
+      }
+    ],
+    "B": [
+      "import index.js:9:8",
+      "call index.js:222:28",
+      "import index.test.js:9:8"
+    ],
+    "R": [
+      "import index.js:9:8",
+      "call index.js:222:28",
+      "import index.test.js:9:8"
+    ],
+    "D": [
+      "diagnostic index.js:9:8"
+    ],
+    "outcome": "regression",
+    "independent": false
+  },
+  {
+    "caseId": "setup-go",
+    "from": "7.5.4",
+    "to": "7.7.2",
+    "known": true,
+    "tsNamed": false,
+    "scanned": 17,
+    "pool": 16,
+    "releaseCount": 7,
+    "mentions": 4,
+    "ruleMoves": 9,
+    "delta": 1,
+    "arms": [
+      {
+        "group": "A",
+        "status": "unsupported",
+        "reason": "no_ts_named_import",
+        "decision": "unknown"
+      },
+      {
+        "group": "B",
+        "status": "completed",
+        "reason": "usage_without_proven_removal",
+        "decision": "unknown"
+      },
+      {
+        "group": "C",
+        "status": "not_run",
+        "reason": "no_shared_proposal_or_paid_grant",
+        "decision": "unknown"
+      },
+      {
+        "group": "D",
+        "status": "completed",
+        "reason": "no_new_diagnostic",
+        "decision": "unknown"
+      },
+      {
+        "group": "E",
+        "status": "not_run",
+        "reason": "missing_C_and_paid_grant",
+        "decision": "unknown"
+      }
+    ],
+    "B": [
+      "import src/installer.ts:4:13",
+      "call src/installer.ts:352:9",
+      "call src/installer.ts:399:22"
+    ],
+    "R": [
+      "call src/installer.ts:399:22",
+      "call src/installer.ts:478:32",
+      "import src/installer.ts:4:13"
+    ],
+    "D": [],
+    "outcome": "passed",
+    "independent": false
+  },
+  {
+    "caseId": "checkout",
+    "from": "25.7.0",
+    "to": "28.2.0",
+    "known": true,
+    "tsNamed": false,
+    "scanned": 25,
+    "pool": 0,
+    "releaseCount": 68,
+    "mentions": 0,
+    "ruleMoves": 0,
+    "delta": 24,
+    "arms": [
+      {
+        "group": "A",
+        "status": "unsupported",
+        "reason": "no_ts_named_import",
+        "decision": "unknown"
+      },
+      {
+        "group": "B",
+        "status": "completed",
+        "reason": "configuration_only",
+        "decision": "unknown"
+      },
+      {
+        "group": "C",
+        "status": "not_run",
+        "reason": "no_shared_proposal_or_paid_grant",
+        "decision": "unknown"
+      },
+      {
+        "group": "D",
+        "status": "completed",
+        "reason": "ENOTCACHED",
+        "decision": "unknown"
+      },
+      {
+        "group": "E",
+        "status": "not_run",
+        "reason": "missing_C_and_paid_grant",
+        "decision": "unknown"
+      }
+    ],
+    "B": [
+      "config .eslintrc.json:2:16"
+    ],
+    "R": [
+      "config .eslintrc.json:2:16"
+    ],
+    "D": [],
+    "outcome": "insufficient",
+    "independent": false
+  },
+  {
+    "caseId": "setup-python",
+    "from": "7.6.0",
+    "to": "7.7.1",
+    "known": true,
+    "tsNamed": false,
+    "scanned": 27,
+    "pool": 76,
+    "releaseCount": 5,
+    "mentions": 6,
+    "ruleMoves": 74,
+    "delta": 3,
+    "arms": [
+      {
+        "group": "A",
+        "status": "unsupported",
+        "reason": "no_ts_named_import",
+        "decision": "unknown"
+      },
+      {
+        "group": "B",
+        "status": "completed",
+        "reason": "usage_without_proven_removal",
+        "decision": "unknown"
+      },
+      {
+        "group": "C",
+        "status": "not_run",
+        "reason": "no_shared_proposal_or_paid_grant",
+        "decision": "unknown"
+      },
+      {
+        "group": "D",
+        "status": "completed",
+        "reason": "no_new_diagnostic",
+        "decision": "unknown"
+      },
+      {
+        "group": "E",
+        "status": "not_run",
+        "reason": "missing_C_and_paid_grant",
+        "decision": "unknown"
+      }
+    ],
+    "B": [
+      "import src/find-graalpy.ts:10:13",
+      "call src/find-graalpy.ts:104:39",
+      "import src/find-pypy.ts:14:13"
+    ],
+    "R": [
+      "call src/install-graalpy.ts:212:5",
+      "call src/install-pypy.ts:221:7",
+      "call src/install-pypy.ts:225:7"
+    ],
+    "D": [],
+    "outcome": "passed",
+    "independent": false
+  },
+  {
+    "caseId": "setup-node",
+    "from": "9.0.1",
+    "to": "11.1.0",
+    "known": false,
+    "tsNamed": true,
+    "scanned": 31,
+    "pool": 2,
+    "releaseCount": 7,
+    "mentions": 1,
+    "ruleMoves": 0,
+    "delta": 1,
+    "arms": [
+      {
+        "group": "A",
+        "status": "not_run",
+        "reason": "no_shared_proposal",
+        "decision": "unknown"
+      },
+      {
+        "group": "B",
+        "status": "completed",
+        "reason": "usage_without_proven_removal",
+        "decision": "unknown"
+      },
+      {
+        "group": "C",
+        "status": "not_run",
+        "reason": "no_shared_proposal_or_paid_grant",
+        "decision": "unknown"
+      },
+      {
+        "group": "D",
+        "status": "completed",
+        "reason": "no_new_diagnostic",
+        "decision": "unknown"
+      },
+      {
+        "group": "E",
+        "status": "not_run",
+        "reason": "missing_C_and_paid_grant",
+        "decision": "unknown"
+      }
+    ],
+    "B": [
+      "import src/distributions/base-distribution.ts:1:9",
+      "call src/distributions/base-distribution.ts:175:40"
+    ],
+    "R": [
+      "import src/distributions/base-distribution.ts:1:9",
+      "call src/distributions/base-distribution.ts:175:40"
+    ],
+    "D": [],
+    "outcome": "passed",
+    "independent": false
+  },
+  {
+    "caseId": "stale",
+    "from": "7.3.8",
+    "to": "7.4.0",
+    "known": false,
+    "tsNamed": false,
+    "scanned": 69,
+    "pool": 0,
+    "releaseCount": 1,
+    "mentions": 0,
+    "ruleMoves": 0,
+    "delta": 1,
+    "arms": [
+      {
+        "group": "A",
+        "status": "unsupported",
+        "reason": "no_ts_named_import",
+        "decision": "unknown"
+      },
+      {
+        "group": "B",
+        "status": "completed",
+        "reason": "no_direct_binding",
+        "decision": "unknown"
+      },
+      {
+        "group": "C",
+        "status": "not_run",
+        "reason": "no_shared_proposal_or_paid_grant",
+        "decision": "unknown"
+      },
+      {
+        "group": "D",
+        "status": "completed",
+        "reason": "no_new_diagnostic",
+        "decision": "unknown"
+      },
+      {
+        "group": "E",
+        "status": "not_run",
+        "reason": "missing_C_and_paid_grant",
+        "decision": "unknown"
+      }
+    ],
+    "B": [],
+    "R": [],
+    "D": [],
+    "outcome": "insufficient",
+    "independent": false
+  }
+]

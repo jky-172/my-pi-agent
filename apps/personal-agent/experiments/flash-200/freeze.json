@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-16T11:12:16.842Z",
+  "node": "v24.23.0",
+  "opening": 9527215,
+  "cap": 20000000,
+  "anchors": {
+    "protocol.json": "992caf78f05c9e40eed8519524b14d834694451e9dd2198cad4b60c06e45020d",
+    "sampling.md": "2bcbcbc6944a6ade857b83eaf1eaedad3ac769cff144465a182ca2727a9331cd",
+    "rubric.md": "d90c9b61b31e047e9e3f7764becdd2b39ed5c2c4da8018e67d7890a9dffe81e1",
+    "screening.json": "b31b920dfefaffdf64f29dbdcf3aac8218427fd6ec0f2ba8d417450177d2c475",
+    "inputs.json": "26ca60cba8a4025ea6967e3d063ab8acaa8d26686a8613ac6f0b52e3c366f4cc",
+    "../flash-upstream/checksums.json": "e09bc319993ff0f1d8692c17102bdc373b78638bb259af9b7868ba6e3556b4a9"
+  },
+  "hashes": {
+    "history.json": "f9c86f628d4396f72a2a28b03df7919f3095dbdfad9227a5897e06b02bcd09bc",
+    "review-a.txt": "8db05a641906f16c348fc078b10f5107690f294cbb97ea04184aae01587bc89d",
+    "review-b.txt": "fc59c9f7b9cb58b276946c417718438497e056c7a6e63a58a2b8e504362dcefc",
+    "../../scripts/holdout/catalog.py": "1c7e237f0a964796e914b69c2d643c8c6d43346c08aa5d29695db70c4350be0e",
+    "../../scripts/holdout/collect.ts": "153cc929540669bb19c27edc6f8a9ccd34a0f7a1e9875918b65df465307759aa",
+    "../../scripts/holdout/dispatch.ts": "ce00e07cf240899cfd1fdda3c52673a876c913312c14005e4f4d9ec5fd4b8440",
+    "../../scripts/holdout/diverse.ts": "9c8a9e8df035bf08163b422413d9d3b32565eb24cb49ab011203b9aa5539c24e",
+    "../../scripts/holdout/exclude.ts": "601007999cc83ea8387bf38f8be58cff3ff6e52f74686d071f61b2f91f7af405",
+    "../../scripts/holdout/freeze.ts": "f20fe9f6589e41e63ded051ef45b952100efc6a1899dbdce3189a0f28a004c7f",
+    "../../scripts/holdout/live.ts": "548340d0f306870d8c1e37ae8c220f71014abc6d4b910048e8f754141578c5aa",
+    "../../scripts/holdout/metrics.ts": "ad691e84459bdff532e7cd563920813a46d8d2e4a4e76c590091d0b2b31f0bdc",
+    "../../scripts/holdout/replay.ts": "240048141d91ee1316078ccb4558e5f6b25ec606dfa551aa8c3e282273269d0b",
+    "../../scripts/holdout/reserves.ts": "208f22c2b6866f7f610f4289d49503cc3c454eef4f0c2fdd6a5108b4a3d430d3",
+    "../../scripts/holdout/reviews.ts": "aeb29f05db5c93634aa21a509266ae0fbd4b8125e8696c4dc159f679512e7706",
+    "../../scripts/holdout/screen.ts": "ae40a0359338f45621448f237cd45d6883d3921ab505a769110d0225c2ed30c8",
+    "../../scripts/holdout/select.ts": "36160279e020c1cf7f5cd1f57416f9ad3b7d895eb45aa80dcd3de0e81270ace0",
+    "../../scripts/holdout/sources.ts": "81bd2b4ffdf0581cc815311ca20e5a2b2981ded9e1d197a9224b3892940c3964"
+  }
+}

@@ -1,0 +1,377 @@
+{
+  "binding": {
+    "grant": {
+      "kind": "project",
+      "projectId": "js-wacz",
+      "repo": "harvard-lil/js-wacz",
+      "sha": "167febc84b6183c4c971e5aec743e79406a4f847",
+      "packageName": "glob",
+      "targetVersion": "10.3.3",
+      "manifest": "e79227eb463fbdb883ef257cf4253019da3c1f4b0698805ed2035bf51fef6118",
+      "lock": "10e7dbe49d854b657351169ad0d353a624c22eefbf477b17ede522b144eff432"
+    },
+    "input": {
+      "ownerId": "demo",
+      "analysisId": "js-public",
+      "projectId": "js-wacz",
+      "packageName": "glob",
+      "targetVersion": "10.3.3",
+      "inputVersion": 2,
+      "skillVersion": "static-imports-2",
+      "extractorVersion": "rules-2",
+      "source": "github",
+      "maxPages": 10,
+      "projectSnapshotRef": "1622c7f70a745a68471792d9fed51ec6f2eae62e780d27d773915e49c8319064",
+      "releaseSnapshotRefs": [],
+      "agent": {
+        "provider": "faux",
+        "start": "prepared",
+        "promptVersion": "upgrade-4",
+        "modelId": "faux-1",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 45000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      }
+    },
+    "mode": "faux",
+    "source": {
+      "url": "https://codeload.github.com/harvard-lil/js-wacz/zip/167febc84b6183c4c971e5aec743e79406a4f847",
+      "sha256": "83298ce217a143323722e12ec6ded85d9f67cda06877b3aaef5f1b1927fd6ba3",
+      "collectedAt": "2026-12-19T07:47:37.553Z",
+      "files": {
+        ".github/dependabot.yml": "218073494d4cc4d118562eddf2684d7fcfb8f218ea29d5f533672056ccbac4cf",
+        ".github/workflows/lint.yml": "1ca33e24c20bd2f2586086498c01d0c990b60ba9c1562cc0adc7718daa44c437",
+        ".github/workflows/test.yml": "f34009ee169866a0ff7b6cd0751e39cb4e76fbb52f7fab1b54d82210e95a70e5",
+        ".gitignore": "3a1292325d929343d571d015c1f243a6d233fd39ad35ce9a566a32ce5b75719e",
+        ".services/publish/README.md": "e79a07b11a02a8f3d4e77bfe7ba40dfdedcfa77757b3f2c43151dba2d3dff5a8",
+        ".services/publish/run.sh": "b32994046c02cf6bf2fb48c17277713a1c3969f17c322064c15fa65e475e4279",
+        ".services/signer/README.md": "020a52e21fe4e32bd891120119f2dd583946b2744d7b93a1bbcfa0817633b9ef",
+        ".services/signer/app.py": "2adbebd019ddeb72c05f01401694dc2f822b58cc4ca23262b044c888ae05d122",
+        ".services/signer/poetry.lock": "a93609c36ded4bbd2e181560da256c023470c1ace0ce3527b24ef9f60e6007b1",
+        ".services/signer/pyproject.toml": "f39a2f18359db50e84182aac7344b88e9c3b36baa339af5cb1180f11186631bb",
+        ".services/signer/requirements.txt": "504369270c6f445f4d8df446c7799831c4724f97a5f4172abcf16a0f3cff2df2",
+        ".services/signer/run.sh": "4198f7de57751533a8de0b7cb586a174013a2611290fc8a5135b557131d65124",
+        ".vscode/extensions.json": "98bd4c598cd8720b6f3f99b3e6144cc3a300a092c7ddea9c985e58aadf6796ef",
+        ".vscode/settings.json": "9fea61b6fc9f8945ef3cb93f2b22afe31bb82cf0999759b8b65f686290e2ba83",
+        "LICENSE": "35e6d28e04f7a7f072506df463354480aee1619ea4e78570f46f4341d1ec0fda",
+        "README.md": "fa718d98a07d7f38d533631d1f87da058f47eb0557685416a39601aa903f4b55",
+        "bin/cli.js": "fb090a1c152ccdea9357ec2319ea5a50a01b99eee0c1b22eec82d5be953612db",
+        "bin/cli.test.js": "e1e93cf4859fbecbf8283ef88abd5e6195fd139f7e3333fe79ecf7e69032aca7",
+        "constants.js": "a4354b284570d8b60079d03b17969168d06139bccaa389182a47ebfeb778a9ff",
+        "fixtures/authsign-response.json": "86b915313e127746b3591c8c8ea6f2e6d19a1bd1109aaa8788b3ac3f42b7aa0d",
+        "fixtures/example.pem": "0328e55cfee915c63bb45a0cfaf0d9d0df0ee1122965d38206190b95248958a8",
+        "fixtures/lil-about.warc.gz": "93690cd710d91fb9aeb7d3ce0ee81e42e8d0a4542dd22cdffe9fe5910ac92d07",
+        "fixtures/lil-projects.warc.gz": "cd2bf91e45fb5faebef159e9526f61838cef084050df3a56544480b40b275898",
+        "index.js": "edfb793ba02e8923aba0443d3bbaae453a58fb7389a8af5cfcb80277b544429e",
+        "index.test.js": "38bf2e539fcf649eb83763814ea4cada6575a580a58a30b4309e76247dc40374",
+        "package-lock.json": "10e7dbe49d854b657351169ad0d353a624c22eefbf477b17ede522b144eff432",
+        "package.json": "e79227eb463fbdb883ef257cf4253019da3c1f4b0698805ed2035bf51fef6118",
+        "types.js": "417bb98225a5ea4c3f4ea84eb980c54d8feb574b91fe9824dc0608d358380079",
+        "utils/assertions.js": "5be7b7691a6fd0ef7c22d1b8507250cd0c0bf46ef421c9ea026228b53338f53f",
+        "utils/assertions.test.js": "088b08fe4b0e24e49b49a137c8612976506d5c43e71d7c5860d8c8e6db799878",
+        "workers/indexWARC.js": "6cfcff1a9c73520685567c236fc1184634a2f73897ae88efc41cc2a127f10798",
+        "workers/indexWARC.test.js": "4e3de1a3206a1c0801a4880763d3f2bbeb871f63e666d16cb06fa4b6b061c62b"
+      }
+    }
+  },
+  "info": {
+    "scope": "project",
+    "total": 32,
+    "included": 2,
+    "typescript": 0,
+    "skipped": {
+      "javascript": 10,
+      "config": 0,
+      "excludedOrLimitedTS": 0,
+      "other": 20
+    },
+    "gaps": []
+  },
+  "diagnostic": {
+    "filesScanned": 0,
+    "gaps": [
+      {
+        "reason": "no_typescript_sources"
+      }
+    ]
+  },
+  "taskId": 8,
+  "status": "completed",
+  "restarts": 0,
+  "execution": {
+    "createdAt": 1797666457664,
+    "verificationVersion": "clauses-3",
+    "deadline": 1797666757664,
+    "traceId": "9c061d7e-c157-4e9d-83c7-2e387996e1f8",
+    "runs": [
+      {
+        "id": "c2c510a9-81f0-4baa-b63b-7c7979ef6539",
+        "phase": "read_dependency",
+        "startedAt": "2026-12-19T07:47:37.676Z",
+        "restarts": 0
+      }
+    ],
+    "allowedTools": [
+      "read_dependency",
+      "fetch_release_range",
+      "find_symbol_usage"
+    ]
+  },
+  "journal": {
+    "revision": 9,
+    "denied": [],
+    "facts": {
+      "scope": {
+        "ownerId": "demo",
+        "projectId": "js-wacz",
+        "projectSnapshotRef": "1622c7f70a745a68471792d9fed51ec6f2eae62e780d27d773915e49c8319064",
+        "packageName": "glob",
+        "targetVersion": "10.3.3",
+        "source": "github"
+      },
+      "queries": [],
+      "dependency": {
+        "kind": "ok",
+        "packageName": "glob",
+        "installedVersion": "8.1.0",
+        "dependencyType": "dependencies",
+        "declaredVersion": "^8.1.0",
+        "projectSnapshotRef": "1622c7f70a745a68471792d9fed51ec6f2eae62e780d27d773915e49c8319064",
+        "sourceType": "real",
+        "evidence": {
+          "manifestPath": "package.json",
+          "lockfilePath": "package-lock.json",
+          "lockfileVersion": 3,
+          "packageEntry": "node_modules/glob",
+          "collectedAt": "2026-12-19T07:47:37.708Z",
+          "coverage": "direct"
+        }
+      },
+      "range": {
+        "kind": "ok",
+        "packageName": "glob",
+        "installedVersion": "8.1.0",
+        "targetVersion": "10.3.3",
+        "repository": "isaacs/node-glob",
+        "coverage": {
+          "status": "incomplete",
+          "source": "github",
+          "requests": 1,
+          "pagesFetched": 1,
+          "records": 10,
+          "gaps": [
+            "no_release_evidence",
+            "missing_target"
+          ],
+          "versionHistory": "unverified",
+          "skipped": {
+            "draft": 0,
+            "prerelease": 0,
+            "otherPackage": 0,
+            "invalidTag": 0,
+            "outside": 10
+          }
+        },
+        "releases": []
+      }
+    },
+    "runs": 1,
+    "preparation": [
+      {
+        "executionId": "c2c510a9-81f0-4baa-b63b-7c7979ef6539",
+        "startedAt": "2026-12-19T07:47:37.691Z",
+        "tool": "read_dependency",
+        "status": "ok",
+        "trace": {
+          "toolName": "read_dependency",
+          "startedAt": "2026-12-19T07:47:37.699Z",
+          "endedAt": "2026-12-19T07:47:37.708Z",
+          "durationMs": 8.763999999999214,
+          "kind": "ok",
+          "evidenceCount": 1,
+          "filesScanned": 0,
+          "requests": 0
+        }
+      },
+      {
+        "executionId": "c2c510a9-81f0-4baa-b63b-7c7979ef6539",
+        "startedAt": "2026-12-19T07:47:37.740Z",
+        "tool": "fetch_release_range",
+        "status": "ok",
+        "trace": {
+          "toolName": "fetch_release_range",
+          "startedAt": "2026-12-19T07:47:37.748Z",
+          "endedAt": "2026-12-19T07:47:38.237Z",
+          "durationMs": 488.97769999999946,
+          "kind": "ok",
+          "evidenceCount": 0,
+          "filesScanned": 0,
+          "requests": 1,
+          "reason": "no_release_evidence"
+        }
+      }
+    ],
+    "attempts": [
+      {
+        "attemptId": "117008a5-814f-4588-84be-78b502966859",
+        "executionId": "c2c510a9-81f0-4baa-b63b-7c7979ef6539",
+        "settlement": "settled",
+        "delivery": "sent",
+        "run": 1,
+        "number": 1,
+        "startedAt": "2026-12-19T07:47:38.279Z",
+        "inputBytes": 5459,
+        "injected": {
+          "locks": 1,
+          "releases": 0,
+          "queries": 0,
+          "truncated": false,
+          "omitted": 0,
+          "usagePreviewLimited": false
+        },
+        "status": "stop",
+        "durationMs": 2.8840999999993073,
+        "firstResponseMs": 2.649199999999837,
+        "firstTextMs": 2.6432999999997264,
+        "httpStatus": 200,
+        "endedAt": "2026-12-19T07:47:38.290Z"
+      }
+    ],
+    "calls": [],
+    "issues": [],
+    "startedAt": "2026-12-19T07:47:37.691Z",
+    "endedAt": "2026-12-19T07:47:38.302Z",
+    "coverage": {
+      "reviewed": [],
+      "missing": [],
+      "unknown": [],
+      "duplicate": [],
+      "complete": true,
+      "omitted": [],
+      "outcome": "empty"
+    }
+  },
+  "dependency": {
+    "kind": "ok",
+    "packageName": "glob",
+    "installedVersion": "8.1.0",
+    "dependencyType": "dependencies",
+    "declaredVersion": "^8.1.0",
+    "projectSnapshotRef": "1622c7f70a745a68471792d9fed51ec6f2eae62e780d27d773915e49c8319064",
+    "sourceType": "real",
+    "evidence": {
+      "manifestPath": "package.json",
+      "lockfilePath": "package-lock.json",
+      "lockfileVersion": 3,
+      "packageEntry": "node_modules/glob",
+      "collectedAt": "2026-12-19T07:47:37.708Z",
+      "coverage": "direct"
+    }
+  },
+  "range": {
+    "kind": "ok",
+    "packageName": "glob",
+    "installedVersion": "8.1.0",
+    "targetVersion": "10.3.3",
+    "repository": "isaacs/node-glob",
+    "coverage": {
+      "status": "incomplete",
+      "source": "github",
+      "requests": 1,
+      "pagesFetched": 1,
+      "records": 10,
+      "gaps": [
+        "no_release_evidence",
+        "missing_target"
+      ],
+      "versionHistory": "unverified",
+      "skipped": {
+        "draft": 0,
+        "prerelease": 0,
+        "otherPackage": 0,
+        "invalidTag": 0,
+        "outside": 10
+      }
+    },
+    "releases": []
+  },
+  "report": {
+    "ownerId": "demo",
+    "analysisId": "js-public",
+    "taskId": 8,
+    "reportId": "report-8",
+    "impact": {
+      "kind": "uncertain",
+      "impactLevel": "unknown",
+      "evidenceLevel": "insufficient",
+      "reason": "no_release_evidence"
+    },
+    "evidenceRefs": [
+      "8/read_dependency",
+      "8/load_releases",
+      "8/extract_changes",
+      "8/find_usage",
+      "8/assess_impact"
+    ],
+    "skillVersion": "static-imports-2",
+    "projectId": "js-wacz",
+    "packageName": "glob",
+    "installedVersion": "8.1.0",
+    "targetVersion": "10.3.3",
+    "projectSnapshotRef": "1622c7f70a745a68471792d9fed51ec6f2eae62e780d27d773915e49c8319064",
+    "releaseSnapshotRefs": [],
+    "extractorVersion": "rules-2",
+    "analysis": {
+      "provider": "faux",
+      "modelId": "faux-1",
+      "promptVersion": "upgrade-4",
+      "range": "(8.1.0, 10.3.3]",
+      "issues": [],
+      "attempts": 1,
+      "toolCalls": 2,
+      "programToolCalls": 2,
+      "modelToolCalls": 0,
+      "releases": [],
+      "releaseCoverage": {
+        "status": "incomplete",
+        "source": "github",
+        "requests": 1,
+        "pagesFetched": 1,
+        "records": 10,
+        "gaps": [
+          "no_release_evidence",
+          "missing_target"
+        ],
+        "versionHistory": "unverified",
+        "skipped": {
+          "draft": 0,
+          "prerelease": 0,
+          "otherPackage": 0,
+          "invalidTag": 0,
+          "outside": 10
+        }
+      },
+      "candidateCoverage": {
+        "reviewed": [],
+        "missing": [],
+        "unknown": [],
+        "duplicate": [],
+        "complete": true,
+        "omitted": [],
+        "outcome": "empty"
+      },
+      "changes": [],
+      "changeSource": "none",
+      "locations": [],
+      "scans": [],
+      "advice": "证据不足，请核对上游变更、发布覆盖和项目导入后再决定。"
+    }
+  },
+  "proposal": {
+    "digest": "ce4f90f2656711e9ac24c92c32f51a3a488d05cb23d171bee47d85fa345ca968",
+    "text": "{\"reviewed\":[],\"changes\":[],\"locations\":[]}"
+  }
+}

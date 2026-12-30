@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-19T07:04:44.635810+00:00",
+  "records": 4,
+  "journalSha256": "d8b781f7b3bc83e11f3ce0619d04ca6ddff42199ad1162a5e74c140f118b8e22",
+  "planSha256": "2e76d1415af147ba2fba18be84858cecfcf1198080fb0e4c8dc268edb9cf2407",
+  "logs": {
+    "A1-install.txt": "343f077893519486184c6a534e256d55ab09e5a84c9937f9633f75947699f02d",
+    "B1-install.txt": "c0a903f590e4d1ca215a7c49458e478d4f483f2de58b02e4118affa614a27423",
+    "env-isolation.txt": "649a0d14123f5bfa5794195d58e1d9a34c73f6e73dbe1cd0c30764a5e9e9f191",
+    "env-npm.txt": "457af6bcb860725c02c36308c43603dd9dd50fdae02abe4d09b1f85541b6431f"
+  }
+}

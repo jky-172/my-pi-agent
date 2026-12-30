@@ -1,0 +1,130 @@
+[
+  {
+    "id": "P01",
+    "packageName": "c8",
+    "installedVersion": "7.14.0",
+    "targetVersion": "8.0.0",
+    "repository": "bcoe/c8",
+    "release": {
+      "releaseId": 108406737,
+      "tagName": "v8.0.0",
+      "releaseUrl": "https://github.com/bcoe/c8/releases/tag/v8.0.0",
+      "rawBody": "## [8.0.0](https://github.com/bcoe/c8/compare/v7.14.0...v8.0.0) (2023-06-05)\n\n\n### ⚠ BREAKING CHANGES\n\n* dropped Node 10 support ([#475](https://github.com/bcoe/c8/issues/475))\n\n### Miscellaneous Chores\n\n* dropped Node 10 support ([#475](https://github.com/bcoe/c8/issues/475)) ([f8ee1ff](https://github.com/bcoe/c8/commit/f8ee1ffeba0f7b9b36e328226b23e9999f6481e7))",
+      "publishedAt": "2023-06-13T16:01:44Z",
+      "collectedAt": "2026-12-16T07:31:40.142Z",
+      "repository": "bcoe/c8"
+    }
+  },
+  {
+    "id": "P02",
+    "packageName": "valtio",
+    "installedVersion": "1.2.3",
+    "targetVersion": "1.2.4",
+    "repository": "pmndrs/valtio",
+    "release": {
+      "releaseId": 50636521,
+      "tagName": "v1.2.4",
+      "releaseUrl": "https://github.com/pmndrs/valtio/releases/tag/v1.2.4",
+      "rawBody": "v1.2.3 accidentally requires newer node.js versions. v1.2.4 fixes it by reverting exports format.\r\n\r\n- #247 fix(package): avoid subpath pattern in exports",
+      "publishedAt": "2021-10-01T13:55:13Z",
+      "collectedAt": "2026-12-16T07:31:16.851Z",
+      "repository": "pmndrs/valtio"
+    }
+  },
+  {
+    "id": "P03",
+    "packageName": "d3-shape",
+    "installedVersion": "1.1.1",
+    "targetVersion": "1.2.0",
+    "repository": "d3/d3-shape",
+    "release": {
+      "releaseId": 6403270,
+      "tagName": "v1.2.0",
+      "releaseUrl": "https://github.com/d3/d3-shape/releases/tag/v1.2.0",
+      "rawBody": "* Add [d3.areaRadial](https://github.com/d3/d3-shape/blob/master/README.md#areaRadial); deprecate d3.radialArea.\r\n* Add [d3.lineRadial](https://github.com/d3/d3-shape/blob/master/README.md#lineRadial); deprecate d3.radialLine.\r\n* Add [d3.pointRadial](https://github.com/d3/d3-shape/blob/master/README.md#pointRadial).\r\n",
+      "publishedAt": "2017-05-16T15:06:54Z",
+      "collectedAt": "2026-12-16T07:31:41.109Z",
+      "repository": "d3/d3-shape"
+    }
+  },
+  {
+    "id": "P04",
+    "packageName": "tailwindcss",
+    "installedVersion": "4.0.5",
+    "targetVersion": "4.0.6",
+    "repository": "tailwindlabs/tailwindcss",
+    "release": {
+      "releaseId": 199372623,
+      "tagName": "v4.0.6",
+      "releaseUrl": "https://github.com/tailwindlabs/tailwindcss/releases/tag/v4.0.6",
+      "rawBody": "### Fixed\r\n\r\n- Revert change to no longer include theme variables that aren't used in compiled CSS ([#16403](https://github.com/tailwindlabs/tailwindcss/pull/16403))\r\n",
+      "publishedAt": "2025-02-10T13:21:18Z",
+      "collectedAt": "2026-12-16T07:31:18.152Z",
+      "repository": "tailwindlabs/tailwindcss"
+    }
+  },
+  {
+    "id": "P05",
+    "packageName": "tslib",
+    "installedVersion": "2.3.0",
+    "targetVersion": "2.3.1",
+    "repository": "microsoft/tslib",
+    "release": {
+      "releaseId": 47708791,
+      "tagName": "2.3.1",
+      "releaseUrl": "https://github.com/microsoft/tslib/releases/tag/2.3.1",
+      "rawBody": "This release updates the `__spreadArray` helper for TypeScript 4.4 to correctly operate on collections that are not \"concat-spreadable\" such as the DOM's `NodeList`s and `HTMLCollection`s.",
+      "publishedAt": "2021-08-11T22:55:20Z",
+      "collectedAt": "2026-12-16T07:31:41.573Z",
+      "repository": "microsoft/tslib"
+    }
+  },
+  {
+    "id": "P06",
+    "packageName": "lucide",
+    "installedVersion": "1.90.0",
+    "targetVersion": "1.91.0",
+    "repository": "lucide-icons/lucide",
+    "release": {
+      "releaseId": 479209589,
+      "tagName": "1.91.0",
+      "releaseUrl": "https://github.com/lucide-icons/lucide/releases/tag/1.91.0",
+      "rawBody": "## What's Changed\n* feat(icons): added `big-wave`, `house-crack-ground`, `volcano` icons by @ericfennis in https://github.com/lucide-icons/lucide/pull/5323\n\n\n**Full Changelog**: https://github.com/lucide-icons/lucide/compare/1.90.0...1.91.0",
+      "publishedAt": "2026-12-12T06:05:13Z",
+      "collectedAt": "2026-12-16T07:31:19.474Z",
+      "repository": "lucide-icons/lucide"
+    }
+  },
+  {
+    "id": "P07",
+    "packageName": "fastify-plugin",
+    "installedVersion": "1.2.0",
+    "targetVersion": "1.2.1",
+    "repository": "fastify/fastify-plugin",
+    "release": {
+      "releaseId": 12931748,
+      "tagName": "v1.2.1",
+      "releaseUrl": "https://github.com/fastify/fastify-plugin/releases/tag/v1.2.1",
+      "rawBody": "* Fix broken links in the README #48 ",
+      "publishedAt": "2018-09-17T10:30:10Z",
+      "collectedAt": "2026-12-16T07:31:20.314Z",
+      "repository": "fastify/fastify-plugin"
+    }
+  },
+  {
+    "id": "P08",
+    "packageName": "webpack-cli",
+    "installedVersion": "2.0.0",
+    "targetVersion": "2.0.1",
+    "repository": "webpack/webpack-cli",
+    "release": {
+      "releaseId": 9152892,
+      "tagName": "v2.0.1",
+      "releaseUrl": "https://github.com/webpack/webpack-cli/releases/tag/v2.0.1",
+      "rawBody": "Small release where it's now possible to add `--output` as destination folder",
+      "publishedAt": "2018-01-08T21:50:53Z",
+      "collectedAt": "2026-12-16T07:31:21.167Z",
+      "repository": "webpack/webpack-cli"
+    }
+  }
+]

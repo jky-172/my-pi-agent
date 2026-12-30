@@ -1,0 +1,470 @@
+{
+  "mode": "offline_paired_regression",
+  "labels": "original_two_AI_reviews_consensus_not_human_gold",
+  "newRequests": 0,
+  "newCostMicroCny": 0,
+  "manifests": {
+    "flash-200": "4a345f591a056b27f53006f87cbab78f125c6de9cb557d003c460e66aeecb98e",
+    "flash-regression": "164ef92c4eabe8c7f74575e916953fa07fc5ed4962424ac49389ec36210f32ce",
+    "flash-c8-200": "fe10ec9f2e86de2f585665cc6f7caa7067947e53f707e331cd8efca03171ed83"
+  },
+  "baselineDigest": "e98c9b096b1ed7d61987640245764c89c9a79b47de3547e1c432283736eed971",
+  "batches": [
+    {
+      "archive": "flash-200",
+      "model": "zai-org/GLM-5.3-Flash",
+      "promptVersion": "single-lines-1",
+      "inputs": 200,
+      "completed": 199,
+      "failures": [
+        {
+          "id": "H017",
+          "status": "failed",
+          "reason": "timeout"
+        }
+      ],
+      "targets": 176,
+      "negatives": 75,
+      "pendingLines": 13,
+      "raw": {
+        "proposals": 229,
+        "tp": 155,
+        "fp": 64,
+        "fn": 21,
+        "precision": 0.7077625570776256,
+        "recall": 0.8806818181818182,
+        "f1": 0.7848101265822784,
+        "fnr": 0.11931818181818182,
+        "fpr": null,
+        "unscored": 10,
+        "falseAlarms": 28
+      },
+      "c10": {
+        "tp": 155,
+        "fp": 0,
+        "fn": 21,
+        "precision": 1,
+        "recall": 0.8806818181818182,
+        "f1": 0.9365558912386707,
+        "fnr": 0.11931818181818182,
+        "fpr": null,
+        "unscored": 7,
+        "falseAlarms": 0,
+        "accepted": 162,
+        "insufficient": 146,
+        "symbol_only": 16,
+        "path_verified": 0,
+        "independentSymbols": 0,
+        "rawTargetsLost": 0,
+        "rawTargetsGained": 0,
+        "falseRejectionRate": 0
+      },
+      "c11": {
+        "tp": 155,
+        "fp": 0,
+        "fn": 21,
+        "precision": 1,
+        "recall": 0.8806818181818182,
+        "f1": 0.9365558912386707,
+        "fnr": 0.11931818181818182,
+        "fpr": null,
+        "unscored": 7,
+        "falseAlarms": 0,
+        "accepted": 162,
+        "insufficient": 146,
+        "symbol_only": 16,
+        "path_verified": 0,
+        "independentSymbols": 0,
+        "rawTargetsLost": 0,
+        "rawTargetsGained": 0,
+        "falseRejectionRate": 0
+      },
+      "delta": {
+        "lost": 0,
+        "gained": 0,
+        "wrongRetained": 0,
+        "wrongRemoved": 0,
+        "wrongIntroduced": 0,
+        "newUnscored": 0,
+        "removedUnscored": 0,
+        "newFalseAlarmIds": [],
+        "clearedFalseAlarmIds": []
+      }
+    },
+    {
+      "archive": "flash-c8-200",
+      "model": "zai-org/GLM-5.3-Flash",
+      "promptVersion": "single-lines-1",
+      "inputs": 200,
+      "completed": 200,
+      "failures": [],
+      "targets": 137,
+      "negatives": 89,
+      "pendingLines": 15,
+      "raw": {
+        "proposals": 188,
+        "tp": 121,
+        "fp": 54,
+        "fn": 16,
+        "precision": 0.6914285714285714,
+        "recall": 0.8832116788321168,
+        "f1": 0.7756410256410257,
+        "fnr": 0.11678832116788321,
+        "fpr": null,
+        "unscored": 13,
+        "falseAlarms": 28
+      },
+      "c10": {
+        "tp": 63,
+        "fp": 16,
+        "fn": 74,
+        "precision": 0.7974683544303798,
+        "recall": 0.45985401459854014,
+        "f1": 0.5833333333333334,
+        "fnr": 0.5401459854014599,
+        "fpr": null,
+        "unscored": 6,
+        "falseAlarms": 9,
+        "accepted": 85,
+        "insufficient": 85,
+        "symbol_only": 0,
+        "path_verified": 0,
+        "independentSymbols": 0,
+        "rawTargetsLost": 58,
+        "rawTargetsGained": 0,
+        "falseRejectionRate": 0.4793388429752066
+      },
+      "c11": {
+        "tp": 105,
+        "fp": 4,
+        "fn": 32,
+        "precision": 0.963302752293578,
+        "recall": 0.7664233576642335,
+        "f1": 0.8536585365853658,
+        "fnr": 0.23357664233576642,
+        "fpr": null,
+        "unscored": 6,
+        "falseAlarms": 0,
+        "accepted": 115,
+        "insufficient": 115,
+        "symbol_only": 0,
+        "path_verified": 0,
+        "independentSymbols": 0,
+        "rawTargetsLost": 16,
+        "rawTargetsGained": 0,
+        "falseRejectionRate": 0.1322314049586777
+      },
+      "delta": {
+        "lost": 0,
+        "gained": 42,
+        "wrongRetained": 4,
+        "wrongRemoved": 12,
+        "wrongIntroduced": 0,
+        "newUnscored": 0,
+        "removedUnscored": 0,
+        "newFalseAlarmIds": [],
+        "clearedFalseAlarmIds": [
+          "G006",
+          "G016",
+          "G069",
+          "G087",
+          "G119",
+          "G136",
+          "G151",
+          "G158",
+          "G172"
+        ]
+      }
+    }
+  ],
+  "overall": {
+    "inputs": 400,
+    "completed": 399,
+    "failures": [
+      {
+        "id": "H017",
+        "status": "failed",
+        "reason": "timeout"
+      }
+    ],
+    "targets": 313,
+    "negatives": 164,
+    "pendingLines": 28,
+    "raw": {
+      "proposals": 417,
+      "tp": 276,
+      "fp": 118,
+      "fn": 37,
+      "precision": 0.700507614213198,
+      "recall": 0.8817891373801917,
+      "f1": 0.7807637906647807,
+      "fnr": 0.1182108626198083,
+      "fpr": null,
+      "unscored": 23,
+      "falseAlarms": 56
+    },
+    "c10": {
+      "tp": 218,
+      "fp": 16,
+      "fn": 95,
+      "precision": 0.9316239316239316,
+      "recall": 0.6964856230031949,
+      "f1": 0.7970749542961609,
+      "fnr": 0.3035143769968051,
+      "fpr": null,
+      "unscored": 13,
+      "falseAlarms": 9,
+      "accepted": 247,
+      "insufficient": 231,
+      "symbol_only": 16,
+      "path_verified": 0,
+      "independentSymbols": 0,
+      "rawTargetsLost": 58,
+      "rawTargetsGained": 0,
+      "falseRejectionRate": 0.21014492753623187
+    },
+    "c11": {
+      "tp": 260,
+      "fp": 4,
+      "fn": 53,
+      "precision": 0.9848484848484849,
+      "recall": 0.8306709265175719,
+      "f1": 0.901213171577123,
+      "fnr": 0.16932907348242812,
+      "fpr": null,
+      "unscored": 13,
+      "falseAlarms": 0,
+      "accepted": 277,
+      "insufficient": 261,
+      "symbol_only": 16,
+      "path_verified": 0,
+      "independentSymbols": 0,
+      "rawTargetsLost": 16,
+      "rawTargetsGained": 0,
+      "falseRejectionRate": 0.057971014492753624
+    },
+    "delta": {
+      "lost": 0,
+      "gained": 42,
+      "wrongRetained": 4,
+      "wrongRemoved": 12,
+      "wrongIntroduced": 0,
+      "newUnscored": 0,
+      "removedUnscored": 0,
+      "newFalseAlarmIds": [],
+      "clearedFalseAlarmIds": [
+        "G006",
+        "G016",
+        "G069",
+        "G087",
+        "G119",
+        "G136",
+        "G151",
+        "G158",
+        "G172"
+      ]
+    }
+  },
+  "sensitivity": {
+    "first": {
+      "inputs": 400,
+      "completed": 399,
+      "failures": [
+        {
+          "id": "H017",
+          "status": "failed",
+          "reason": "timeout"
+        }
+      ],
+      "targets": 329,
+      "negatives": 170,
+      "pendingLines": 2,
+      "raw": {
+        "proposals": 417,
+        "tp": 284,
+        "fp": 131,
+        "fn": 45,
+        "precision": 0.6843373493975904,
+        "recall": 0.8632218844984803,
+        "f1": 0.7634408602150538,
+        "fnr": 0.13677811550151975,
+        "fpr": null,
+        "unscored": 2,
+        "falseAlarms": 61
+      },
+      "c10": {
+        "tp": 224,
+        "fp": 23,
+        "fn": 105,
+        "precision": 0.9068825910931174,
+        "recall": 0.6808510638297872,
+        "f1": 0.7777777777777778,
+        "fnr": 0.3191489361702128,
+        "fpr": null,
+        "unscored": 0,
+        "falseAlarms": 13,
+        "accepted": 247,
+        "insufficient": 231,
+        "symbol_only": 16,
+        "path_verified": 0,
+        "independentSymbols": 0,
+        "rawTargetsLost": 60,
+        "rawTargetsGained": 0,
+        "falseRejectionRate": 0.2112676056338028
+      },
+      "c11": {
+        "tp": 266,
+        "fp": 11,
+        "fn": 63,
+        "precision": 0.9602888086642599,
+        "recall": 0.8085106382978723,
+        "f1": 0.8778877887788779,
+        "fnr": 0.19148936170212766,
+        "fpr": null,
+        "unscored": 0,
+        "falseAlarms": 4,
+        "accepted": 277,
+        "insufficient": 261,
+        "symbol_only": 16,
+        "path_verified": 0,
+        "independentSymbols": 0,
+        "rawTargetsLost": 18,
+        "rawTargetsGained": 0,
+        "falseRejectionRate": 0.06338028169014084
+      },
+      "delta": {
+        "lost": 0,
+        "gained": 42,
+        "wrongRetained": 11,
+        "wrongRemoved": 12,
+        "wrongIntroduced": 0,
+        "newUnscored": 0,
+        "removedUnscored": 0,
+        "newFalseAlarmIds": [],
+        "clearedFalseAlarmIds": [
+          "G006",
+          "G016",
+          "G069",
+          "G087",
+          "G119",
+          "G136",
+          "G151",
+          "G158",
+          "G172"
+        ]
+      }
+    },
+    "second": {
+      "inputs": 400,
+      "completed": 399,
+      "failures": [
+        {
+          "id": "H017",
+          "status": "failed",
+          "reason": "timeout"
+        }
+      ],
+      "targets": 333,
+      "negatives": 167,
+      "pendingLines": 2,
+      "raw": {
+        "proposals": 417,
+        "tp": 288,
+        "fp": 127,
+        "fn": 45,
+        "precision": 0.6939759036144578,
+        "recall": 0.8648648648648649,
+        "f1": 0.7700534759358288,
+        "fnr": 0.13513513513513514,
+        "fpr": null,
+        "unscored": 2,
+        "falseAlarms": 58
+      },
+      "c10": {
+        "tp": 225,
+        "fp": 22,
+        "fn": 108,
+        "precision": 0.9109311740890689,
+        "recall": 0.6756756756756757,
+        "f1": 0.7758620689655172,
+        "fnr": 0.32432432432432434,
+        "fpr": null,
+        "unscored": 0,
+        "falseAlarms": 11,
+        "accepted": 247,
+        "insufficient": 231,
+        "symbol_only": 16,
+        "path_verified": 0,
+        "independentSymbols": 0,
+        "rawTargetsLost": 63,
+        "rawTargetsGained": 0,
+        "falseRejectionRate": 0.21875
+      },
+      "c11": {
+        "tp": 267,
+        "fp": 10,
+        "fn": 66,
+        "precision": 0.9638989169675091,
+        "recall": 0.8018018018018018,
+        "f1": 0.8754098360655738,
+        "fnr": 0.1981981981981982,
+        "fpr": null,
+        "unscored": 0,
+        "falseAlarms": 2,
+        "accepted": 277,
+        "insufficient": 261,
+        "symbol_only": 16,
+        "path_verified": 0,
+        "independentSymbols": 0,
+        "rawTargetsLost": 21,
+        "rawTargetsGained": 0,
+        "falseRejectionRate": 0.07291666666666667
+      },
+      "delta": {
+        "lost": 0,
+        "gained": 42,
+        "wrongRetained": 10,
+        "wrongRemoved": 12,
+        "wrongIntroduced": 0,
+        "newUnscored": 0,
+        "removedUnscored": 0,
+        "newFalseAlarmIds": [],
+        "clearedFalseAlarmIds": [
+          "G006",
+          "G016",
+          "G069",
+          "G087",
+          "G119",
+          "G136",
+          "G151",
+          "G158",
+          "G172"
+        ]
+      }
+    }
+  },
+  "classification": [
+    {
+      "category": "verifier",
+      "total": 43,
+      "recovered": 42,
+      "remaining": 1
+    },
+    {
+      "category": "annotation",
+      "total": 5,
+      "recovered": 0,
+      "remaining": 5
+    },
+    {
+      "category": "insufficient",
+      "total": 10,
+      "recovered": 0,
+      "remaining": 10
+    }
+  ],
+  "reviewDigests": [
+    "bbe729b6a3cbf0997285c84e19ad167e3e7e006a5e7e8ebc07bf5804a0fb732c",
+    "e71624db4eef03fc1efb134e95b84d2e48b258352ec5b06aef3084ef20485258"
+  ]
+}

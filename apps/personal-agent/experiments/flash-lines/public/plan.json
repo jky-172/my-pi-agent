@@ -1,0 +1,104 @@
+{
+  "data": {
+    "inputs.json": "5501cd80d3f5b18c27edf0059ec60281004dee02886598eb6973d07846721ee0",
+    "labels.json": "e7e98b88eb5c327e192b2f8371e53410d12958774299d4f90610f0f88cc14898",
+    "review-b.json": "e7e98b88eb5c327e192b2f8371e53410d12958774299d4f90610f0f88cc14898",
+    "sources.md": "480850ab99fe183d5f17b2dd46fe0928cd7e67eef6f81aa69cd05d07f880853e"
+  },
+  "model": "zai-org/GLM-5.3-Flash",
+  "verifier": "clauses-6",
+  "comparison": "clauses-6",
+  "quote": "lines",
+  "policy": "optimized",
+  "rows": [
+    {
+      "id": "P01",
+      "cohort": "public",
+      "repository": "nodejs/readable-stream",
+      "input": "d1feeab3e8cc653a6447c6b592c3ffee3edc6c8dab95da0019a2afd452b30156",
+      "promptVersion": "single-lines-1",
+      "promptSha256": "40c8844120f687d36c4cdab019d70cca68cc3c8aab8640a7dcd112b3e5eeeb0f",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P02",
+      "cohort": "public",
+      "repository": "graphql/graphql-js",
+      "input": "334a5fd4164106d30997516e91be5ef8856b8248066fad94c088f554f69c66f6",
+      "promptVersion": "single-lines-1",
+      "promptSha256": "40c8844120f687d36c4cdab019d70cca68cc3c8aab8640a7dcd112b3e5eeeb0f",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P03",
+      "cohort": "public",
+      "repository": "markedjs/marked-highlight",
+      "input": "a2ab9aa4968bdf7bda5cb932f9ced50ca3b474f4e2a8b35ddf8bd6ad7b55a11b",
+      "promptVersion": "single-lines-1",
+      "promptSha256": "40c8844120f687d36c4cdab019d70cca68cc3c8aab8640a7dcd112b3e5eeeb0f",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P04",
+      "cohort": "public",
+      "repository": "cheeriojs/cheerio",
+      "input": "2d6f5128fa0f62eabb622605031df301e4efc07adacc144e04d775f58476f534",
+      "promptVersion": "single-lines-1",
+      "promptSha256": "40c8844120f687d36c4cdab019d70cca68cc3c8aab8640a7dcd112b3e5eeeb0f",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P05",
+      "cohort": "public",
+      "repository": "react-hookz/web",
+      "input": "7649ba4554ad04df330f3fec8a33f1c2378cf2bc1b2d0f34394e6bb9993ccc6d",
+      "promptVersion": "single-lines-1",
+      "promptSha256": "40c8844120f687d36c4cdab019d70cca68cc3c8aab8640a7dcd112b3e5eeeb0f",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P06",
+      "cohort": "public",
+      "repository": "recharts/recharts",
+      "input": "67ba209b45461f42014942c43c2c91fda4dc3c8cc8a0d3eecce0e70cb5d99813",
+      "promptVersion": "single-lines-1",
+      "promptSha256": "40c8844120f687d36c4cdab019d70cca68cc3c8aab8640a7dcd112b3e5eeeb0f",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P07",
+      "cohort": "public",
+      "repository": "fastify/fastify-cors",
+      "input": "096e597fa2b0c7131b41cd02c9c54f9baefff01e0b2e6bd80efcd2707aa3b31c",
+      "promptVersion": "single-lines-1",
+      "promptSha256": "40c8844120f687d36c4cdab019d70cca68cc3c8aab8640a7dcd112b3e5eeeb0f",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P08",
+      "cohort": "public",
+      "repository": "postcss/postcss-load-config",
+      "input": "3a0323a8d8ac14ccc852696b5331a19769bec281cc423d1b55329434034ae17c",
+      "promptVersion": "single-lines-1",
+      "promptSha256": "40c8844120f687d36c4cdab019d70cca68cc3c8aab8640a7dcd112b3e5eeeb0f",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    }
+  ],
+  "disagreements": "pending-by-line"
+}

@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "scope": "manifest_only",
+  "inputHash": "76846bf83ac777297b10c440ce8bc0564910f3b030a27a157cfef98807d9873a",
+  "activeSequence": [
+    "V1",
+    "V2",
+    "V1"
+  ],
+  "events": [
+    {
+      "event": "E1",
+      "pinned": "V1",
+      "active": "V2",
+      "impact": "affected",
+      "notification": "send"
+    },
+    {
+      "event": "E2",
+      "pinned": "V2",
+      "active": "V1",
+      "impact": "not_found",
+      "notification": "skip"
+    },
+    {
+      "event": "E3",
+      "pinned": "V1",
+      "active": "V1",
+      "impact": "affected",
+      "notification": "send"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+仓库根目录，PowerShell 7。Node v24.23.0，联网采集还需 python 3.11 和已有工作区依赖。分析期间不安装或执行目标仓库代码。
+
+[已运行，接续与定向检查]
+git status --short --branch
+node apps/personal-agent/scripts/npm-p0/replay.ts
+npm view glob@10.3.3 repository --offline
+npm view semver@7.7.2 repository --offline
+npm run check
+npm run check --workspace apps/personal-agent
+npm run test:tools --workspace apps/personal-agent
+npm run test:agent --workspace apps/personal-agent
+npm run test:governance --workspace apps/personal-agent
+node --test apps/personal-agent/test/npm-p0.test.ts
+node --conditions=source --test apps/personal-agent/test/npm-p0-live.test.ts
+
+[已运行，采集与替身，网络失败后原 ID 重试。任务存在时同输入只读原结果]
+$entry = "apps/personal-agent/scripts/npm-p0/project.ts"
+node --conditions=source $entry analyze pi-offline pi faux
+node --conditions=source $entry analyze go-public setup-go faux
+node --conditions=source $entry analyze js-public js-wacz faux
+
+[已运行一次，留作审计，不要再次发起付费实验]
+node --conditions=source $entry analyze go-flash setup-go live
+# 任务返回 1，invalid_release_review。已消耗本轮唯一任务。无需密钥即可执行下方 replay。
+
+[已运行，原机恢复。签出副本没有私有 SQLite，请用 replay]
+node --conditions=source $entry resume go-public
+node --conditions=source $entry resume js-public
+node --conditions=source $entry resume pi-offline
+node --conditions=source $entry resume go-flash
+# 最后一条返回既有失败，退出码 1，未重新发送。未完成的 live 任务才可能继续消耗原授权和剩余配额。
+
+[已运行，离线，匹配原失败也视为复算成功]
+node --conditions=source $entry replay go-flash
+node --conditions=source $entry replay go-public
+node --conditions=source $entry replay js-public
+node --conditions=source $entry replay pi-offline
+
+[已运行，Node 只开放文件读取，测试中另有 fetch 禁网断言]
+foreach ($id in 'go-flash','go-public','js-public','pi-offline') {
+    node --permission '--allow-fs-read=*' --conditions=source $entry replay $id
+    if ($LASTEXITCODE -ne 0) { throw $id }
+}
+
+[完整归档校验，仓库根目录]
+$base = 'apps/personal-agent/experiments/npm-p0/days-3-5'
+$sums = Get-Content -Raw (Join-Path $base checksums.json) | ConvertFrom-Json -AsHashtable
+foreach ($name in $sums.Keys) {
+    if ((Get-FileHash -Algorithm SHA256 -LiteralPath (Join-Path $base $name)).Hash -ne $sums[$name]) { throw $name }
+}
+
+[可选，新环境重新下载，仅替身，未以这两个新 ID 实跑]
+node --conditions=source $entry analyze go-new setup-go faux
+node --conditions=source $entry analyze js-new js-wacz faux
+# 授权源不可用且尚未冻结输入时可重发同一 analyze。已提交的任务用 resume。缺失或损坏原快照时停止。
+# 新任务另建归档。外部 Release 可编辑，采集时间与快照引用会变化。历史一致性用原归档验证。

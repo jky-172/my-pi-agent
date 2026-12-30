@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"无检查日志且五个入口的变更列表均为空、发布说明证据缺失，无法核实 11.0.2→13.3.6 对 CID.parse、base32/base58btc.decode 及 digest 绑定的实际影响。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[6,10,18],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 1196,
+    "output": 1114,
+    "total": 2310,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 4076,
+  "bodyHash": "59c4f417e164e807c4f0be70a0562ad4adf86a5b63cc5766fc55c58fbdc3305e",
+  "strippedHash": "e5f242e36103ea4ca5d3162d1e0cdbea261931c948126519489734f3f1b2facb",
+  "bytes": 5799,
+  "ms": 23090
+}

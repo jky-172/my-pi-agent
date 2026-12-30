@@ -1,0 +1,138 @@
+{
+  "state": {
+    "runId": "api-study-faux-js-wacz",
+    "seal": "227c7d1b7e2f57f875e6c413931a383ea2dbce525d692085fd98e67ed27124e5",
+    "config": {
+      "provider": "faux",
+      "start": "prepared",
+      "promptVersion": "upgrade-4",
+      "modelId": "faux-1",
+      "maxModelAttempts": 4,
+      "maxToolCalls": 8,
+      "maxOutputTokens": 2048,
+      "requestTimeoutMs": 45000,
+      "toolTimeoutMs": 30000,
+      "taskTimeoutMs": 300000
+    },
+    "revision": 8,
+    "deadline": 1797672384873,
+    "journal": {
+      "revision": 0,
+      "denied": [],
+      "facts": {
+        "scope": {
+          "ownerId": "demo",
+          "projectId": "js-wacz",
+          "projectSnapshotRef": "1622c7f70a745a68471792d9fed51ec6f2eae62e780d27d773915e49c8319064",
+          "packageName": "glob",
+          "targetVersion": "10.3.3",
+          "source": "github"
+        },
+        "queries": []
+      },
+      "runs": 1,
+      "preparation": [],
+      "attempts": [
+        {
+          "attemptId": "799f8e58-b3ec-46d1-bcaa-df37c1305804",
+          "executionId": "444ae383-aaee-46c7-8116-23f961cc886b",
+          "run": 1,
+          "number": 1,
+          "startedAt": "2026-12-19T09:21:24.874Z",
+          "inputBytes": 1284,
+          "injected": {
+            "locks": 1,
+            "releases": 0,
+            "queries": 0,
+            "truncated": false,
+            "omitted": 0,
+            "usagePreviewLimited": false
+          },
+          "status": "stop",
+          "settlement": "settled",
+          "delivery": "sent",
+          "durationMs": 3.6195999999999913,
+          "httpStatus": 200,
+          "endedAt": "2026-12-19T09:21:24.889Z"
+        },
+        {
+          "attemptId": "32bde391-2604-4df3-81f5-ea782accc44f",
+          "executionId": "444ae383-aaee-46c7-8116-23f961cc886b",
+          "run": 1,
+          "number": 2,
+          "startedAt": "2026-12-19T09:21:24.892Z",
+          "inputBytes": 1430,
+          "injected": {
+            "locks": 1,
+            "releases": 0,
+            "queries": 0,
+            "truncated": false,
+            "omitted": 0,
+            "usagePreviewLimited": false
+          },
+          "status": "toolUse",
+          "settlement": "settled",
+          "delivery": "sent",
+          "durationMs": 5.875299999999697,
+          "httpStatus": 200,
+          "endedAt": "2026-12-19T09:21:24.899Z"
+        },
+        {
+          "attemptId": "796adca8-ef51-4c7a-9aa7-33128ff7b179",
+          "executionId": "444ae383-aaee-46c7-8116-23f961cc886b",
+          "run": 1,
+          "number": 3,
+          "startedAt": "2026-12-19T09:21:24.900Z",
+          "inputBytes": 1645,
+          "injected": {
+            "locks": 1,
+            "releases": 0,
+            "queries": 1,
+            "truncated": false,
+            "omitted": 0,
+            "usagePreviewLimited": false
+          },
+          "status": "stop",
+          "settlement": "settled",
+          "delivery": "sent",
+          "durationMs": 0.605199999999968,
+          "httpStatus": 200,
+          "endedAt": "2026-12-19T09:21:24.903Z"
+        }
+      ],
+      "calls": [],
+      "issues": [],
+      "startedAt": "2026-12-19T09:21:24.873Z",
+      "endedAt": "2026-12-19T09:21:24.904Z"
+    },
+    "queries": [
+      {
+        "query": {
+          "packageName": "glob",
+          "exportName": "sync",
+          "importPath": "glob"
+        },
+        "ids": [
+          "d7dea0e2ab8e03cfbc43a573",
+          "b78057c55fd4353b90e2da8c",
+          "6e2b729fceb65fb305046115",
+          "a9344388f6160dfa84901f61"
+        ],
+        "attempt": 2,
+        "reused": false
+      }
+    ],
+    "elapsedMs": 29.908300000000054,
+    "same": [
+      "b78057c55fd4353b90e2da8c",
+      "d7dea0e2ab8e03cfbc43a573",
+      "28c6bb10d5b34ea2270dfcbb"
+    ],
+    "final": [
+      "28c6bb10d5b34ea2270dfcbb",
+      "d7dea0e2ab8e03cfbc43a573",
+      "b78057c55fd4353b90e2da8c"
+    ]
+  },
+  "wire": []
+}

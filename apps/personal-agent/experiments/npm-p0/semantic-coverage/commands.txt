@@ -1,0 +1,37 @@
+# PowerShell 7.7.0 · Node v24.23.0 · npm 11.21.3
+# 在仓库根目录运行，使用现有工作区依赖与归档。无需密钥、网络、部署或重新安装。
+npm run check
+npm run check --workspace apps/personal-agent
+Set-Location apps/personal-agent
+
+# 先复核三版历史基线，再对四版的最后两版做配对对照。两条 replay 命令都应输出 matched。
+node --permission '--allow-fs-read=*' --conditions=source scripts/npm-p0/semantic-recheck.ts replay
+node --permission '--allow-fs-read=*' --conditions=source scripts/npm-p0/coverage-replay.ts replay
+
+# 单独看原始分母、配对增减、仍被拒绝的目标及新增误收。此命令不加载复核意见。
+node --permission '--allow-fs-read=*' --conditions=source scripts/npm-p0/semantic-coverage.ts
+
+# 逐条查看 G113 的上游原文、提案、两份预标、计分目标、核验结论与复核意见。样本 ID 可改。
+$items = Get-Content -Raw -Encoding UTF8 experiments/npm-p0/semantic-coverage/audit.json | ConvertFrom-Json
+$items | Where-Object id -eq G113 | ConvertTo-Json -Depth 10
+$items | Group-Object category,recovered | Select-Object Name,Count
+
+# 在本地按原断言逐文件执行，避免并行检查和多子进程争用。
+node --conditions=source --test --test-concurrency=1 test/verification-semantic.test.ts test/verification-upstream.test.ts test/verification-grounded.test.ts test/verification-natural.test.ts test/verification-facts.test.ts test/line-evidence.test.ts test/release-review.test.ts test/agent-early.test.ts test/analysis-input.test.ts test/npm-p0-live.test.ts test/npm-p0.test.ts test/closeout.test.ts test/semantic-history.test.ts test/semantic-packages.test.ts test/package-api.test.ts test/semantic-recheck.test.ts test/semantic-coverage.test.ts test/release-effects.test.ts
+npm run test:agent
+npm run test:governance
+
+# 在 apps/personal-agent 目录核对各阶段既有归档和本次七项文件。
+$ErrorActionPreference = "Stop"
+foreach ($file in Get-ChildItem -Path "experiments/npm-p0/*/checksums.json") {
+    $digests = Get-Content -Raw -LiteralPath $file.FullName -Encoding UTF8 | ConvertFrom-Json -AsHashtable
+    foreach ($key in $digests.Keys) {
+        $item = Join-Path $file.DirectoryName $key
+        if ((Get-FileHash -LiteralPath $item -Algorithm SHA256).Hash -ne $digests[$key]) { throw $item }
+    }
+    Write-Output "$($file.Directory.Name) $($digests.Count) OK"
+}
+
+# 首次归档用 node --conditions=source scripts/npm-p0/coverage-replay.ts seal，仅写一次。复算不运行 seal。
+# coverage-replay 额外核对上一版 history.json 和 comparison.json 的固定 SHA-256、
+# 每个历史快照、原始提案和评分。检查结果见 validation.json。

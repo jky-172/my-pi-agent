@@ -1,0 +1,173 @@
+{
+  "projection": {
+    "request": "72415817e29b422298ba8b054bf5399bbe0bf39d79435fb577885c57babf4d79",
+    "result": {
+      "query": {
+        "packageName": "glob",
+        "importPath": "glob",
+        "exportName": "sync"
+      },
+      "ids": [
+        "3d63812ab47e8493d836f397",
+        "6a402739c9c25bb1d7b8f19d",
+        "86e7bc73f835bac547ac6941",
+        "073d6bf62ee21ad70609bf5e"
+      ],
+      "attempt": 2,
+      "reused": false
+    },
+    "c": {
+      "cause": "package_entry",
+      "decision": "unknown",
+      "explanation": "包入口证据显示 glob 10.3.3 不再提供默认导出，index.js:222 的 glob.sync 生产调用及 index.js:9、index.test.js:9 的默认导入绑定将无法解析，但无运行日志，实际影响程度未知。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        2,
+        1,
+        4
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "verified": {
+      "sites": [
+        {
+          "kind": "call",
+          "file": "index.js",
+          "line": 222,
+          "column": 28,
+          "entry": "glob",
+          "exportName": "default",
+          "members": [
+            "sync"
+          ]
+        },
+        {
+          "kind": "import",
+          "file": "index.js",
+          "line": 9,
+          "column": 8,
+          "entry": "glob",
+          "exportName": "default",
+          "members": []
+        },
+        {
+          "kind": "import",
+          "file": "index.test.js",
+          "line": 9,
+          "column": 8,
+          "entry": "glob",
+          "exportName": "default",
+          "members": []
+        }
+      ],
+      "decision": "unknown",
+      "reason": "abstain",
+      "claims": []
+    }
+  },
+  "observation": {
+    "request": "ce6b1923e10e3c8b1fa7e6924bfb1c8873b7840f4541641f00c0a54dfbfa5d61",
+    "log": "2bb48baeb0fbcb1e6f512b02e1a46ee4caa35dd2b35711b8158bd7afe96bf446",
+    "e": {
+      "cause": "package_entry",
+      "decision": "regression",
+      "explanation": "两次原锁 8.1.0 均加载成功，两次目标锁 10.3.3 均在 index.js:9 因 glob 缺少 default 导出抛出同一 SyntaxError，构成加载期回归；证据仅覆盖加载检查，未验证运行时行为。",
+      "file": "index.js",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        4
+      ],
+      "line": 9,
+      "signature": "SyntaxError: The requested module 'glob' does not provide an export named 'default'"
+    },
+    "verified": {
+      "sites": [
+        {
+          "kind": "import",
+          "file": "index.js",
+          "line": 9,
+          "column": 8,
+          "entry": "glob",
+          "exportName": "default",
+          "members": []
+        },
+        {
+          "kind": "call",
+          "file": "index.js",
+          "line": 222,
+          "column": 28,
+          "entry": "glob",
+          "exportName": "default",
+          "members": [
+            "sync"
+          ]
+        },
+        {
+          "kind": "import",
+          "file": "index.test.js",
+          "line": 9,
+          "column": 8,
+          "entry": "glob",
+          "exportName": "default",
+          "members": []
+        }
+      ],
+      "decision": "unknown",
+      "reason": "unsupported_execution",
+      "claims": []
+    }
+  },
+  "additional": [
+    {
+      "phase": "follow",
+      "request": "72415817e29b422298ba8b054bf5399bbe0bf39d79435fb577885c57babf4d79",
+      "receipt": {
+        "status": "stop",
+        "text": "{\"cause\":\"package_entry\",\"decision\":\"unknown\",\"explanation\":\"包入口证据显示 glob 10.3.3 不再提供默认导出，index.js:222 的 glob.sync 生产调用及 index.js:9、index.test.js:9 的默认导入绑定将无法解析，但无运行日志，实际影响程度未知。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[2,1,4],\"line\":0,\"signature\":\"\"}",
+        "httpStatus": 200,
+        "usage": {
+          "input": 679,
+          "output": 1117,
+          "total": 1796,
+          "cachedInput": 0,
+          "reasoning": 1025
+        },
+        "microCny": 3671,
+        "bodyHash": "3a110d896318a79ad73313d8f829bff1cc3dff38c4b4cfe14a41f1c1c4a06810",
+        "bytes": 3896,
+        "ms": 20394
+      }
+    },
+    {
+      "phase": "explain",
+      "request": "ce6b1923e10e3c8b1fa7e6924bfb1c8873b7840f4541641f00c0a54dfbfa5d61",
+      "receipt": {
+        "status": "stop",
+        "text": "{\"cause\":\"package_entry\",\"decision\":\"regression\",\"explanation\":\"两次原锁 8.1.0 均加载成功，两次目标锁 10.3.3 均在 index.js:9 因 glob 缺少 default 导出抛出同一 SyntaxError，构成加载期回归；证据仅覆盖加载检查，未验证运行时行为。\",\"file\":\"index.js\",\"find_call_usage\":[],\"ids\":[1,2,4],\"line\":9,\"signature\":\"SyntaxError: The requested module 'glob' does not provide an export named 'default'\"}",
+        "httpStatus": 200,
+        "usage": {
+          "input": 1154,
+          "output": 1146,
+          "total": 2300,
+          "cachedInput": 0,
+          "reasoning": 1025
+        },
+        "microCny": 4132,
+        "bodyHash": "82966604325683503706a58175f17242a57b601c64d3fb8c4505fcd0624b7f11",
+        "bytes": 5586,
+        "ms": 20347
+      }
+    }
+  ],
+  "total": {
+    "ms": 78543,
+    "microCny": 15044,
+    "tools": 3,
+    "requests": 4,
+    "unconfirmed": 0
+  }
+}

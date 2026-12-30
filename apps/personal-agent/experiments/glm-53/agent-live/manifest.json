@@ -1,0 +1,47 @@
+{
+  "commit": "880f49ebc2f41edb82511ab0406df48f84d3be61",
+  "durable": "b20f3f2b9571f2aeadb931a5757940ab31f26b45",
+  "lock": "4129c729056b96f186594e3dd78a8e72356e7f224ac5d47ced044b5446f54aad",
+  "sourceSha256": {
+    "scripts/evaluation/agent.ts": "3ccd549332c67eaba78694de0fbce2fdc4aa9a5338b3671f1682707f15161c98",
+    "scripts/evaluation/agent-governance.ts": "a391ffb1dec863af21ba0705c75715fe28fc67b9f684788de67ceb7b578e249f",
+    "scripts/evaluation/agent-report.ts": "0ae526d9bb9997d0cf0bc9250b1c6739f84ffaf7cb2df3b586ca6331c4cf2bad",
+    "scripts/evaluation/agent-runs.ts": "f25780127e437bdb30af5455a015551ac9ce4fb5d2753f81d32cdcb38556758f",
+    "scripts/evaluation/agent-score.ts": "42430f17e3dd311fd3faeabb1f7ad488bfb51b2955ef1d31785950cc8cfe2359",
+    "src/agent/model.ts": "5a6e99715d45c475848febb8cdecfafef290410b293b0172767d88cc8e73126d",
+    "src/agent/context.ts": "2327a21112f1388d4f39d9243e59361fb02af3e37a72b0932c4186fa6985f4e8",
+    "src/agent/analysis-agent.ts": "6475eeca69cd634e72214792348625c37d9ce288f959a56a65585af6d77b3ab5",
+    "src/agent/faux.ts": "1597cfc9c641b72429f32b1d50562ca1f85d8f8e12d104a893033ba9b99bfee4",
+    "src/tools/agent-tools.ts": "c3e298e5dc971c3f24dba0e5b5a00ca1cd7a02c3b8a91518fec766208d5a7907"
+  },
+  "os": "win32 10.0.26300 x64",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12500H",
+  "memory": 16892026880,
+  "node": "v24.23.0",
+  "sqlite": "3.54.1",
+  "versions": {
+    "inputVersion": 2,
+    "skillVersion": "static-imports-2",
+    "extractorVersion": "rules-2"
+  },
+  "promptHash": "01d2b00248caa19111bb0719ad454b6ffd843dd5e18d36a72b40bf2439e6d7e5",
+  "releaseOrder": "one frozen release per task",
+  "repetitions": 1,
+  "startedAt": "2026-12-15T14:05:48.192Z",
+  "provider": "siliconflow",
+  "modelId": "zai-org/GLM-5.3",
+  "permitM2": false,
+  "generation": {
+    "temperature": 0,
+    "requestedThinking": false,
+    "retries": 0
+  },
+  "finishedAt": "2026-12-15T14:10:29.914Z",
+  "files": {
+    "expected-runs.json": "664e2ffd98a84e7e5ebc09d61f1e02b7f20ee39b5a6a0cd72c15d1ec7e815435",
+    "observations.jsonl": "2a817dd1239e2fa5c22f6578383c7c709099223a02d9990b3a35348951ae9bb3",
+    "attempts.jsonl": "0a229b6b7e37dc9d45efbf6763af2f326ea2363151ab65c0a4b3e3b67c4fd006",
+    "pairs.json": "8c06cd1bbd086a7c96b61399bbe99a5384b9ae340c7e05c6cd3286d6d935aeda",
+    "report.md": "d82102120ac200502acba51a42415d4587e621f4a921df7ab0dac9828e03cba3"
+  }
+}

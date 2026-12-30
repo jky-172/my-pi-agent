@@ -60,6 +60,7 @@ export function scheduler(
 	policy: ToolPolicy,
 	admit: AdmitAnalysis,
 	options: SchedulerOptions = {},
+	admitLearning?: (signal: AbortSignal) => Promise<TaskId | undefined>,
 ) {
 	const { now = Date.now, pollMs = 30000, timeoutMs = 30000, offlineRequest, onCheck } = options;
 	function observe(kind: Admission["kind"], subscriptionId: string, event: Mapping) {
@@ -114,6 +115,7 @@ export function scheduler(
 		}
 		// A failed storage call must not let shutdown close the Harness under another running check.
 		const results = await Promise.allSettled(checks);
+		if (!checks.length && !running.size && !signal.aborted) await admitLearning?.(signal);
 		return results.map((result) => {
 			if (result.status === "rejected") throw result.reason;
 			return result.value;

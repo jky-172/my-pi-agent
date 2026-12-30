@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-19",
+  "node": "v24.23.0",
+  "paidRequests": 0,
+  "checks": {
+    "rootExit": 0,
+    "appExit": 0
+  },
+  "passed": 346,
+  "runs": [
+    {
+      "suite": "targeted",
+      "tests": 108,
+      "suites": 0,
+      "pass": 108,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "duration_ms": 51119.6287
+    },
+    {
+      "suite": "agent",
+      "tests": 102,
+      "suites": 0,
+      "pass": 102,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "duration_ms": 66293.6578
+    },
+    {
+      "suite": "governance",
+      "tests": 42,
+      "suites": 0,
+      "pass": 42,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "duration_ms": 44442.4635
+    },
+    {
+      "suite": "tools",
+      "tests": 94,
+      "suites": 0,
+      "pass": 94,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "duration_ms": 6779.3573
+    }
+  ],
+  "offline": {
+    "goFlash": "rejected",
+    "goFlashV5": "matched",
+    "comparisonRunsIdentical": true,
+    "originalArchiveFilesChecked": 37,
+    "retestArchiveFilesChecked": 15
+  },
+  "intermediateFailure": {
+    "case": "Do not preserve build metadata in versions.",
+    "initial": "accepted",
+    "final": "rejected"
+  }
+}

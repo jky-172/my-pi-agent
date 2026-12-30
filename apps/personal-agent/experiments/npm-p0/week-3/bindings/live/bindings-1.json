@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\n  \"cause\": \"package_entry\",\n  \"check\": \"none\",\n  \"decision\": \"risk\",\n  \"explanation\": \"入口变更显示 fetch-blob 与 fetch-blob/file.js 的 default 导出在 4.0.0 不可用，esm.min.js 第3、4行的生产 default 导入与之对应，但无运行日志或已核实发布说明确认实际加载失败。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [1, 2],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 552,
+    "output": 1148,
+    "total": 1700,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3656,
+  "bodyHash": "efe51b6af196c93d1a6ce7a2bb2447ad2e9ec84b2c9df704ca1b6bb9a7c84811",
+  "strippedHash": "129470e17a6c5bfc566fe70424fa549f9afc9641a71d02737b1304b19d499591",
+  "bytes": 3471,
+  "ms": 24291
+}

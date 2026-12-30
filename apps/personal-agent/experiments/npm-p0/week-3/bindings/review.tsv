@@ -1,0 +1,13 @@
+第三周助手开发复核	87ec648d6e4e2839ce621d473b39f1a346d0185d717f77a6df0424ae7a277d01
+0FBFF8	支持	13.0.1 的 import 变更列有 protocols。id1、2 在 dist/src/autonat.js 第9行导入、第280行调用，未把第222行的 multiaddr 说成受影响。没有断言实际故障。
+1E8561	支持	protocols 确在移除列表，id1–3 对应 parse-multiaddr.js 第3行导入及第17、21行调用。无日志，解释保留加载结果的不确定性。
+2EC0F4	支持	同一完整路径有 import、require 两条入口记录，两个 changes 均空。id25、27、28 为所列三项生产调用。将“等”读作举例，表中另有 internal/dist/index.mjs 的 id56、58，不能推为只有一个文件或两条不同路径。
+3EE232	支持	/test 的 import 记录确实移除所列四项。全表无对应导出或成员，id116、117、118、121、122 只涉及流转换、mockId 或整体导入。解释明确未命中。报 risk 与缺少对应绑定的规则问题另计。
+3FC41C	证据不足	六条 import 变更均为空。id1、3 是导入，id10 是 CID.createV1 调用，但无风险标记或执行日志证实“阻止加载的导入绑定”。后文说不能预测结果，仍无法核实这一限定。
+4077DE	支持	同一路径的 import 和 require 两条入口记录均无变化。id34、36 是前两个生产调用，完整表 id40、44、52 有 postJsonToApi。原文没有说它是所选 id37，也未声称两条不同路径。
+44A7A8	支持	protocols 在移除列表，候选1–4 在 identify-push.js 及 identify.js 各有一次导入和调用，均为生产位置。原文说候选而非已选四行，没有将5–9的 multiaddr 归入移除项。
+7C6733	支持	七个被移除的名字与变更清单逐项一致。id1–3 只导入或调用 multiaddr，该名未列入移除项，解释没有据此保证兼容。
+7FBA52	支持	五条变更均空，无发布和检查证据。id6、10、18 有 digest.decode、CID.parse、base58btc.decode，id12、14 有 base32.decode。表述针对全表。
+8946E3	支持	del 7.1.0 默认导出标记为不可用。cli.js 第3行导入及第37行调用分别为 id1、2，均有该标记。解释未认定运行失败。
+9DD9F0	支持	两个入口的 default 均标不可用，id1、2 是 esm.min.js 第3、4行对应的生产导入。“无……确认实际加载失败”说明证据限制，未断言已经失败。
+BE8D77	支持	两个 require 记录均无变更。id56、87 有 CID，完整表 id6–8 的成员链含 bytes。无日志与发布证据，解释未把模式不明的引用当作已核实的行为变化。

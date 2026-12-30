@@ -1,0 +1,20 @@
+{
+  "slot": "first",
+  "request": "063203c74c3865e88eae9e3711641ec110cd4d96a99ff4a08118b671d577e516",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"无日志且 changes 中入口 semver 无具体绑定变更、verifiedProposal 为空，缺乏可归因证据，仅能报告 unknown。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 439,
+      "output": 1089,
+      "total": 1528,
+      "cachedInput": 0,
+      "reasoning": 1025
+    },
+    "microCny": 3401,
+    "bodyHash": "92e35b317b8515b984d6b54cf23aaedebc594b5ac65c3e3135b8f90ba287c506",
+    "bytes": 2987,
+    "ms": 19387
+  }
+}

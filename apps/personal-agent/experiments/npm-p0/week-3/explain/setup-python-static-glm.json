@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"无运行日志且入口无变更，发布说明仅涉及 inc 而项目绑定使用 satisfies/coerce/compare 等无对应成员，证据不足。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[2,13,21],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 2753,
+    "output": 1094,
+    "total": 3847,
+    "cachedInput": 0,
+    "reasoning": 1020
+  },
+  "microCny": 52656,
+  "bodyHash": "d6067bc7eb5f1efe27639687d0ae6de7946fe621a545f8dc32da0bb23a752cbd",
+  "strippedHash": "8510522bfeac139cc3578a1794e2d8f2e630eb17ff4fe4009304b8e4b49da775",
+  "bytes": 11088,
+  "ms": 11027
+}

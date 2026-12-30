@@ -1,0 +1,14 @@
+{
+  "failed": "keyv-4.5.4.json",
+  "sha256": "ffab3db34a489b82336ec6c2ec598acb5735d58b1092cc6f8c5d6ca758c9303a",
+  "reason": "tar_type",
+  "index": 5,
+  "replacement": [
+    "cacheable-request",
+    "7.0.4",
+    "lowercase-keys",
+    "2.0.0",
+    "3.0.0"
+  ],
+  "attempts": 0
+}

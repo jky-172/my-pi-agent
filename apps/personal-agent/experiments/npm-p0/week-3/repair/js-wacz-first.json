@@ -1,0 +1,20 @@
+{
+  "slot": "first",
+  "request": "d219ff0c0bfa561c25ea0711ec2359cc2488fa3ebce6a627e3d5a81677970a16",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"变更记录显示 glob 10.3.3 的默认导出不可用，影响 index.js:9 的导入绑定及 index.js:222 的 glob.sync 调用，但无运行日志或已核实的发布说明，无法归因。\",\"file\":\"\",\"find_call_usage\":[2],\"ids\":[1,2,5],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 658,
+      "output": 1119,
+      "total": 1777,
+      "cachedInput": 0,
+      "reasoning": 1025
+    },
+    "microCny": 3660,
+    "bodyHash": "45ded2fb2ba5f1ced8395e94746bae5c300b840b93a778c68f18606dfe59c418",
+    "bytes": 3845,
+    "ms": 17713
+  }
+}

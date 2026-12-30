@@ -1,0 +1,10 @@
+{"id":"200","attempt":1,"sequence":1,"kind":"reserved","reserveMicroCny":8445952,"spentBeforeMicroCny":0,"time":"2026-12-15T13:58:10.153Z","bodySha256":"5f1e78253b49e2f2e936f368c2d11471136665c7abaf50b3127d100a32b68edf"}
+{"id":"200","attempt":1,"sequence":1,"kind":"settled","status":200,"usage":{"input":427,"output":1083,"total":1510,"cachedInput":0,"reasoning":1023},"mismatch":false,"microCny":33740,"modelSeen":true}
+{"id":"110","attempt":1,"sequence":2,"kind":"reserved","reserveMicroCny":8445952,"spentBeforeMicroCny":33740,"time":"2026-12-15T13:58:20.027Z","bodySha256":"e19645bd5f3116486e14e87dfad45c06cc13a49f2b852a029f75191327802fb8"}
+{"id":"110","attempt":1,"sequence":2,"kind":"settled","status":200,"usage":{"input":420,"output":831,"total":1251,"cachedInput":0,"reasoning":781},"mismatch":false,"microCny":26628,"modelSeen":true}
+{"id":"120","attempt":1,"sequence":3,"kind":"reserved","reserveMicroCny":8445952,"spentBeforeMicroCny":60368,"time":"2026-12-15T13:58:29.455Z","bodySha256":"107b78bf2dc856aad7f6d5868877cfd81ee5da3a70816979d1ab09173667af2c"}
+{"id":"120","attempt":1,"sequence":3,"kind":"settled","status":200,"usage":{"input":428,"output":423,"total":851,"cachedInput":320,"reasoning":410},"mismatch":false,"microCny":13348,"modelSeen":true}
+{"id":"150","attempt":1,"sequence":4,"kind":"reserved","reserveMicroCny":8445952,"spentBeforeMicroCny":73716,"time":"2026-12-15T13:58:34.074Z","bodySha256":"57d0022f1397245ca1aeea5175ca1c02f2fd4c680c3a601df6e1f1fa1be8a63e"}
+{"id":"150","attempt":1,"sequence":4,"kind":"settled","status":200,"usage":{"input":420,"output":486,"total":906,"cachedInput":320,"reasoning":473},"mismatch":false,"microCny":15048,"modelSeen":true}
+{"id":"387316667","attempt":1,"sequence":5,"kind":"reserved","reserveMicroCny":8445952,"spentBeforeMicroCny":88764,"time":"2026-12-15T13:58:39.226Z","bodySha256":"c918c0ca9faf05337904e50bdfed416ed59c78107d484feefbf2368a15bf3b24"}
+{"id":"387316667","attempt":1,"sequence":5,"kind":"unconfirmed","status":200,"usage":{"input":448,"output":3401,"total":3849,"cachedInput":320,"reasoning":3292},"mismatch":false,"microCny":8445952,"modelSeen":true}

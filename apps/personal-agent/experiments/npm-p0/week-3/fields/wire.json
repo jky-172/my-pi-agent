@@ -1,0 +1,444 @@
+{
+  "freeze": "97bcc9b03c581268eec18809af0aeb7aebabcb1a1745bc18604b6ff71bab2154",
+  "code": {
+    "source.ts": "ca3b956be38c8ec0953f34155257aa15fd421186197ab575a1b189f5bfc7fbe0",
+    "cases.ts": "ff831ce79b9be43131dad30279ca542bcec3c0bb77256bfd9de3e86c125b2a06",
+    "dispatch.ts": "7a39f0fef29d2e95535c5e7bbae681a338086f8f23652beb28eeea19caa46c10",
+    "../registry.ts": "cb1bea2aac8083d2fbec8b0b385fa37e0cf4a8b191aaa38dc0c20db920c59b48",
+    "../../evaluation/flash-budget.ts": "ed28bf95a2210980d990ffb17798ce9a60e79f29f6b8ee0768d06bc1a4455c66",
+    "../../../src/agent/model.ts": "faaddcb56b65be9a11d1443f66b4efc78ccc0432c0286867740e678be7e0c7ba",
+    "../../../src/analysis/frozen-program.ts": "b350717d606535098578924e37152607ef427fbd0d03b6399adf458d55f818e9"
+  },
+  "exclude": {
+    "packages": [
+      "log-symbols",
+      "is-unicode-supported",
+      "sort-keys",
+      "is-plain-obj",
+      "request",
+      "tough-cookie",
+      "load-json-file",
+      "strip-bom",
+      "path-type",
+      "pify",
+      "cacheable-request",
+      "lowercase-keys"
+    ],
+    "repositories": [
+      "sindresorhus/log-symbols",
+      "sindresorhus/is-unicode-supported",
+      "sindresorhus/sort-keys",
+      "sindresorhus/is-plain-obj",
+      "request/request",
+      "salesforce/tough-cookie",
+      "sindresorhus/load-json-file",
+      "sindresorhus/strip-bom",
+      "sindresorhus/path-type",
+      "sindresorhus/pify",
+      "lukechilds/cacheable-request",
+      "sindresorhus/lowercase-keys"
+    ],
+    "screenedNames": [
+      "sort-keys"
+    ]
+  },
+  "sources": [
+    {
+      "caseId": "fields-1",
+      "client": "log-symbols",
+      "version": "5.1.0",
+      "packageName": "is-unicode-supported",
+      "range": "^1.1.0",
+      "from": "1.3.0",
+      "to": "2.1.0",
+      "downstream": {
+        "name": "log-symbols",
+        "version": "5.1.0",
+        "registry": "https://registry.npmjs.org/log-symbols/5.1.0",
+        "tarball": "https://registry.npmjs.org/log-symbols/-/log-symbols-5.1.0.tgz",
+        "integrity": "sha512-l0x2DvrW294C9uDCoQe1VSU4gf529FkSZ6leBl4TiqZH/e+0R7hSfHQBNut2mNygDgHwvYHfFLn6Oxb3VWj2rA==",
+        "sha256": "0c4d6f6343b6770e5ed44da381280e737db79196b8fb6dfdb7732e2dbb5fc728",
+        "metadataSha256": "6b0b8f3d1149ada0460cbcc097f049e69f01041a1e5a3071b39392c06abefe94",
+        "collectedAt": "2026-12-20T13:44:04.035Z",
+        "repo": "sindresorhus/log-symbols"
+      },
+      "before": {
+        "name": "is-unicode-supported",
+        "version": "1.3.0",
+        "registry": "https://registry.npmjs.org/is-unicode-supported/1.3.0",
+        "tarball": "https://registry.npmjs.org/is-unicode-supported/-/is-unicode-supported-1.3.0.tgz",
+        "integrity": "sha512-43r2mRvz+8JRIKnWJ+3j8JtjRKZ6GmjzfaE/qiBJnikNnYv/6bagRJ1kUhNk8R5EX/GkobD+r+sfxCPJsiKBLQ==",
+        "sha256": "3cd36095f00762b880a1385517b2e3f7491c2cbf8c9db82dd8846ddbaeeb89cf",
+        "metadataSha256": "171655515d0f52c427b483284f70e2b947c50cc0b16ff41b6dc65789b0d7fbb9",
+        "collectedAt": "2026-12-20T13:44:05.410Z",
+        "repo": "sindresorhus/is-unicode-supported"
+      },
+      "after": {
+        "name": "is-unicode-supported",
+        "version": "2.1.0",
+        "registry": "https://registry.npmjs.org/is-unicode-supported/2.1.0",
+        "tarball": "https://registry.npmjs.org/is-unicode-supported/-/is-unicode-supported-2.1.0.tgz",
+        "integrity": "sha512-mE00Gnza5EEB3Ds0HfMyllZzbBrmLOX3vfWoj9A9PEnTfratQ/BcaJOuMhnkhjXvb2+FkY3VuHqtAGpTPmglFQ==",
+        "sha256": "5926c0400ee62ff9cb7b4658e73217028aa6070799ddf5a14249e53e21fdd362",
+        "metadataSha256": "309754f50bc6138a04aaf3a9ca733d0eac93234b99751cd49749fa1f54a04f5d",
+        "collectedAt": "2026-12-20T13:44:06.230Z",
+        "repo": "sindresorhus/is-unicode-supported"
+      },
+      "files": [
+        "browser.js",
+        "index.js"
+      ],
+      "pool": 2,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset"
+      ]
+    },
+    {
+      "caseId": "fields-2",
+      "client": "sort-keys",
+      "version": "4.2.0",
+      "packageName": "is-plain-obj",
+      "range": "^2.0.0",
+      "from": "2.1.0",
+      "to": "4.1.0",
+      "downstream": {
+        "name": "sort-keys",
+        "version": "4.2.0",
+        "registry": "https://registry.npmjs.org/sort-keys/4.2.0",
+        "tarball": "https://registry.npmjs.org/sort-keys/-/sort-keys-4.2.0.tgz",
+        "integrity": "sha512-aUYIEU/UviqPgc8mHR6IW1EGxkAXpeRETYcrzg8cLAvUPZcpAlleSXHV2mY7G12GphSH6Gzv+4MMVSSkbdteHg==",
+        "sha256": "2496092a3b19355b2d01771adc27e53c5d90396d7b8e03f0bd6fb5f4d225058e",
+        "metadataSha256": "7572821a2cd0c59683609456b2cf3026ca540a7ce2b6cb5e17cdf57cf83ad1e0",
+        "collectedAt": "2026-12-20T13:44:07.281Z",
+        "repo": "sindresorhus/sort-keys"
+      },
+      "before": {
+        "name": "is-plain-obj",
+        "version": "2.1.0",
+        "registry": "https://registry.npmjs.org/is-plain-obj/2.1.0",
+        "tarball": "https://registry.npmjs.org/is-plain-obj/-/is-plain-obj-2.1.0.tgz",
+        "integrity": "sha512-YWnfyRwxL/+SsrWYfOpUtz5b3YD+nyfkHvjbcanzk8zgyO4ASD67uVMRt8k5bM4lLMDnXfriRhOpemw+NfT1eA==",
+        "sha256": "6b6423e1b1aa7427594b9d5a69d430ab309d47ed71a31cfc0306f2b47e070fb5",
+        "metadataSha256": "992fa5ed56a9f03713f5604afeaee03d82d40354b00fdb6d686e985b26e97f70",
+        "collectedAt": "2026-12-20T13:44:07.973Z",
+        "repo": "sindresorhus/is-plain-obj"
+      },
+      "after": {
+        "name": "is-plain-obj",
+        "version": "4.1.0",
+        "registry": "https://registry.npmjs.org/is-plain-obj/4.1.0",
+        "tarball": "https://registry.npmjs.org/is-plain-obj/-/is-plain-obj-4.1.0.tgz",
+        "integrity": "sha512-+Pgi+vMuUNkJyExiMBt5IlFoMyKnr5zhJ4Uspz58WOhBF5QoIZkFyNHIbBAtHwzVAgk5RtndVNsDRN61/mmDqg==",
+        "sha256": "c71d874f7ab7cd560329b080ce790f9768dea503337fe2e2719a18e28be621f7",
+        "metadataSha256": "48af83d91fff6d3d2e5d15b38002841abff3a3fa81440a8aaeed2037620ef120",
+        "collectedAt": "2026-12-20T13:44:08.618Z",
+        "repo": "sindresorhus/is-plain-obj"
+      },
+      "files": [
+        "index.js"
+      ],
+      "pool": 4,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "caseId": "fields-3",
+      "client": "request",
+      "version": "2.88.2",
+      "packageName": "tough-cookie",
+      "range": "~2.5.0",
+      "from": "2.5.0",
+      "to": "5.1.2",
+      "downstream": {
+        "name": "request",
+        "version": "2.88.2",
+        "registry": "https://registry.npmjs.org/request/2.88.2",
+        "tarball": "https://registry.npmjs.org/request/-/request-2.88.2.tgz",
+        "integrity": "sha512-MsvtOrfG9ZcrOwAW+Qi+F6HbD0CWXEh9ou77uOb7FM2WPhwT7smM833PzanhJLsgXjN89Ir6V2PczXNnMpwKhw==",
+        "sha256": "e86dae884084b90a300096972f5954c815ebe5877c590df7fd170e8b71724242",
+        "metadataSha256": "ff7792bf3b4b293e07479a935fd38f547839fcbb1f22ace53f100789dc2deb2a",
+        "collectedAt": "2026-12-20T13:44:09.504Z",
+        "repo": "request/request"
+      },
+      "before": {
+        "name": "tough-cookie",
+        "version": "2.5.0",
+        "registry": "https://registry.npmjs.org/tough-cookie/2.5.0",
+        "tarball": "https://registry.npmjs.org/tough-cookie/-/tough-cookie-2.5.0.tgz",
+        "integrity": "sha512-nlLsUzgm1kfLXSXfRZMc1KLAugd4hqJHDTvc2hDIwS3mZAfMEuMbc03SujMF+GEcpaX/qboeycw6iO8JwVv2+g==",
+        "sha256": "f0ab8738d11c6189efba829ee4b8a1aaf99c45fe5241746046c8d6424d6dda4e",
+        "metadataSha256": "11e92013f7982224aa61feb7a5f9750d8df9951d716f61c8c3a1a0f825198508",
+        "collectedAt": "2026-12-20T13:44:10.265Z",
+        "repo": "salesforce/tough-cookie"
+      },
+      "after": {
+        "name": "tough-cookie",
+        "version": "5.1.2",
+        "registry": "https://registry.npmjs.org/tough-cookie/5.1.2",
+        "tarball": "https://registry.npmjs.org/tough-cookie/-/tough-cookie-5.1.2.tgz",
+        "integrity": "sha512-FVDYdxtnj0G6Qm/DhNPSb8Ju59ULcup3tuJxkFb5K8Bv2pUXILbf0xZWU8PX8Ov19OXljbUyveOFwRMwkXzO+A==",
+        "sha256": "73baea52c8cdd34f301126e7b4e47c19ec43e228d49c9db5230b1dc3039ac43b",
+        "metadataSha256": "51b5e4a99ec4db9761d839bf5a48102d67e576cefa6523964e5f371cdcdc2b37",
+        "collectedAt": "2026-12-20T13:44:11.061Z",
+        "repo": "salesforce/tough-cookie"
+      },
+      "files": [
+        "lib/auth.js",
+        "lib/cookies.js",
+        "lib/getProxyFromURI.js",
+        "lib/har.js",
+        "lib/hawk.js",
+        "lib/helpers.js",
+        "index.js",
+        "lib/multipart.js",
+        "lib/oauth.js",
+        "lib/querystring.js",
+        "lib/redirect.js",
+        "request.js",
+        "lib/tunnel.js"
+      ],
+      "pool": 3,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "caseId": "fields-4",
+      "client": "load-json-file",
+      "version": "6.2.0",
+      "packageName": "strip-bom",
+      "range": "^4.0.0",
+      "from": "4.0.0",
+      "to": "5.0.0",
+      "downstream": {
+        "name": "load-json-file",
+        "version": "6.2.0",
+        "registry": "https://registry.npmjs.org/load-json-file/6.2.0",
+        "tarball": "https://registry.npmjs.org/load-json-file/-/load-json-file-6.2.0.tgz",
+        "integrity": "sha512-gUD/epcRms75Cw8RT1pUdHugZYM5ce64ucs2GEISABwkRsOQr0q2wm/MV2TKThycIe5e0ytRweW2RZxclogCdQ==",
+        "sha256": "705c1cfc9c4bc05a0b4962aceee7704745c95fcd20ded3193a68fddbdb62f215",
+        "metadataSha256": "0bdd182cdab601fa64273b78b5a299240208feac430fe6d59ac426f3af2f2b2e",
+        "collectedAt": "2026-12-20T13:44:11.795Z",
+        "repo": "sindresorhus/load-json-file"
+      },
+      "before": {
+        "name": "strip-bom",
+        "version": "4.0.0",
+        "registry": "https://registry.npmjs.org/strip-bom/4.0.0",
+        "tarball": "https://registry.npmjs.org/strip-bom/-/strip-bom-4.0.0.tgz",
+        "integrity": "sha512-3xurFv5tEgii33Zi8Jtp55wEIILR9eh34FAW00PZf+JnSsTmV/ioewSgQl97JHvgjoRGwPShsWm+IdrxB35d0w==",
+        "sha256": "8880c5faaa4073b8236a50470b966eecf11ee63d5026299e4bb21e5147e3dcab",
+        "metadataSha256": "bcaa0edb08ebde7d04467e61d265002ebaf764de5900603307dab05f4c036540",
+        "collectedAt": "2026-12-20T13:44:12.418Z",
+        "repo": "sindresorhus/strip-bom"
+      },
+      "after": {
+        "name": "strip-bom",
+        "version": "5.0.0",
+        "registry": "https://registry.npmjs.org/strip-bom/5.0.0",
+        "tarball": "https://registry.npmjs.org/strip-bom/-/strip-bom-5.0.0.tgz",
+        "integrity": "sha512-p+byADHF7SzEcVnLvc/r3uognM1hUhObuHXxJcgLCfD194XAkaLbjq3Wzb0N5G2tgIjH0dgT708Z51QxMeu60A==",
+        "sha256": "2564be0b0df95f034f085530e554e507833146923cbed55e50c15c01d6c3ed2d",
+        "metadataSha256": "cc0425c4fa0c01315e5df4ba91f290565bcbe320c3725ca7db8050968637b98c",
+        "collectedAt": "2026-12-20T13:44:13.038Z",
+        "repo": "sindresorhus/strip-bom"
+      },
+      "files": [
+        "index.js"
+      ],
+      "pool": 2,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "caseId": "fields-5",
+      "client": "path-type",
+      "version": "3.0.0",
+      "packageName": "pify",
+      "range": "^3.0.0",
+      "from": "3.0.0",
+      "to": "6.1.0",
+      "downstream": {
+        "name": "path-type",
+        "version": "3.0.0",
+        "registry": "https://registry.npmjs.org/path-type/3.0.0",
+        "tarball": "https://registry.npmjs.org/path-type/-/path-type-3.0.0.tgz",
+        "integrity": "sha512-T2ZUsdZFHgA3u4e5PfPbjd7HDDpxPnQb5jN0SrDsjNSuVXHJqtwTnWqG0B1jZrgmJ/7lj1EmVIByWt1gxGkWvg==",
+        "sha256": "fe60b79549086633b6bc578cb1be2dcaaa051d5b0dd727ccf2b44bf2c2955816",
+        "metadataSha256": "b21ecadf192b006725a3dd6ff3df09a990dc2d80a134f88bec8ea2b2b6be7f63",
+        "collectedAt": "2026-12-20T13:44:14.031Z",
+        "repo": "sindresorhus/path-type"
+      },
+      "before": {
+        "name": "pify",
+        "version": "3.0.0",
+        "registry": "https://registry.npmjs.org/pify/3.0.0",
+        "tarball": "https://registry.npmjs.org/pify/-/pify-3.0.0.tgz",
+        "integrity": "sha512-C3FsVNH1udSEX48gGX1xfvwTWfsYWj5U+8/uK15BGzIGrKoUpghX8hWZwa/OFnakBiiVNmBvemTJR5mcy7iPcg==",
+        "sha256": "591cd1f9937cb8e65dba3c319acafd6892e38d4acdfe4ab896f74f040199043c",
+        "metadataSha256": "8c2c96e7e0979be6704b54a170f5f3a3c1ab6b26926ae1eb7b4d040ec7a12897",
+        "collectedAt": "2026-12-20T13:44:14.646Z",
+        "repo": "sindresorhus/pify"
+      },
+      "after": {
+        "name": "pify",
+        "version": "6.1.0",
+        "registry": "https://registry.npmjs.org/pify/6.1.0",
+        "tarball": "https://registry.npmjs.org/pify/-/pify-6.1.0.tgz",
+        "integrity": "sha512-KocF8ve28eFjjuBKKGvzOBGzG8ew2OqOOSxTTZhirkzH7h3BI1vyzqlR0qbfcDBve1Yzo3FVlWUAtCRrbVN8Fw==",
+        "sha256": "38fb128754209e4272ba237c0d560cc83df7ab200f22830084824896f1535b77",
+        "metadataSha256": "0def04cde2dee04c504cac25f08105059988166da029f825c4f2443ca6e5df53",
+        "collectedAt": "2026-12-20T13:44:15.312Z",
+        "repo": "sindresorhus/pify"
+      },
+      "files": [
+        "index.js"
+      ],
+      "pool": 2,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "caseId": "fields-6",
+      "client": "cacheable-request",
+      "version": "7.0.4",
+      "packageName": "lowercase-keys",
+      "range": "^2.0.0",
+      "from": "2.0.0",
+      "to": "3.0.0",
+      "downstream": {
+        "name": "cacheable-request",
+        "version": "7.0.4",
+        "registry": "https://registry.npmjs.org/cacheable-request/7.0.4",
+        "tarball": "https://registry.npmjs.org/cacheable-request/-/cacheable-request-7.0.4.tgz",
+        "integrity": "sha512-v+p6ongsrp0yTGbJXjgxPow2+DL93DASP4kXCDKb8/bwRtt9OEF3whggkkDkGNzgcWy2XaF4a8nZglC7uElscg==",
+        "sha256": "bb7267cb558ff8929edd5cfc09d9e592239acd743d85f31a52d587b13c1e898e",
+        "metadataSha256": "737e237f5a2be75af1534859dcfc768fa1e85b2b65250774c0a53df87443028c",
+        "collectedAt": "2026-12-20T13:44:15.964Z",
+        "repo": "lukechilds/cacheable-request"
+      },
+      "before": {
+        "name": "lowercase-keys",
+        "version": "2.0.0",
+        "registry": "https://registry.npmjs.org/lowercase-keys/2.0.0",
+        "tarball": "https://registry.npmjs.org/lowercase-keys/-/lowercase-keys-2.0.0.tgz",
+        "integrity": "sha512-tqNXrS78oMOE73NMxK4EMLQsQowWf8jKooH9g7xPavRT706R6bkQJ6DY2Te7QukaZsulxa30wQ7bk0pm4XiHmA==",
+        "sha256": "43c680c2633b9259ef6b27fc233ec01589b0c684d20a0a34e230fc7faa703b51",
+        "metadataSha256": "13bb97866f33f3ce518e37937eb86b22f420c7700ee9c737ebfca9217b9cf51c",
+        "collectedAt": "2026-12-20T13:45:02.884Z",
+        "repo": "sindresorhus/lowercase-keys"
+      },
+      "after": {
+        "name": "lowercase-keys",
+        "version": "3.0.0",
+        "registry": "https://registry.npmjs.org/lowercase-keys/3.0.0",
+        "tarball": "https://registry.npmjs.org/lowercase-keys/-/lowercase-keys-3.0.0.tgz",
+        "integrity": "sha512-ozCC6gdQ+glXOQsveKD0YsDy8DSQFjDTz4zyzEHNV5+JP5D62LmfDZ6o1cycFx9ouG940M5dE8C8CTewdj2YWQ==",
+        "sha256": "ac56828edc1271b0c9e740bae1c17e54591d7d0f996cbc79e796c673429d0e71",
+        "metadataSha256": "282d82d6d1df84cd4e042699a0897ca8b8b0bf11ea5e819d748e1296569a62e0",
+        "collectedAt": "2026-12-20T13:45:03.851Z",
+        "repo": "sindresorhus/lowercase-keys"
+      },
+      "files": [
+        "src/index.js"
+      ],
+      "pool": 2,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "id": "fields-1-original",
+      "request": "4da63753d5ea45dfbd3c37ad9cff2f58f5d28a939d0d35af43f0d17a6ff0bcfe",
+      "body": "cfc3dd469a2a2ea646df483aa416cd62fbeae8288a79416f73f86bff75b83b11",
+      "bytes": 3245
+    },
+    {
+      "id": "fields-1-detail",
+      "request": "1f67f788752ee48223d7565010fa4d9b07a6953e495ad8c4b9d082aa7635d914",
+      "body": "a570d8193ff75663812144bb96c8b11e593bede9710a28ae8036bf73e4dca900",
+      "bytes": 3491
+    },
+    {
+      "id": "fields-2-original",
+      "request": "ba3e71003f832763fd630f1ba830e53fcc7ce4dd2d1f142ac2ff284a8c7f71f2",
+      "body": "a0bc67865cae7f3296a4f05f0bd82bbe19cf8d521cec9874a2723c170cb8ff4d",
+      "bytes": 3469
+    },
+    {
+      "id": "fields-2-detail",
+      "request": "273f233078419c5c3c5aa5d9335bcdfb8d3271ecaf24ce908d77e93c7279cda9",
+      "body": "b290af520cb0947027e514995a6567f7bc82838bad3d919c3cc8eef438fce5b1",
+      "bytes": 3715
+    },
+    {
+      "id": "fields-3-original",
+      "request": "3312c516b9a94af691e32de516c7a779c72fd87db3141d0720212c92243f209a",
+      "body": "99dac6075e07f6a7f1749271492022502ba6a36c54f295c90d8aa571b3bff70d",
+      "bytes": 3420
+    },
+    {
+      "id": "fields-3-detail",
+      "request": "9bfca830f7aee501d96767ee67157732653df3e8aef52d2f55671091b247a2a2",
+      "body": "1b8e088956db7fe26fed32af144ed24998ee9be424cd20b3fc7c78d4c02d1ad9",
+      "bytes": 3666
+    },
+    {
+      "id": "fields-4-original",
+      "request": "b3f5052c32c5860572a5671ffe2b2cf6993efeb4636cf50a982bd8eac2de2a79",
+      "body": "cfdaa3528fa9196f4b778d2fa86757dd8368b95b08f784a128255e8430f93c9d",
+      "bytes": 3268
+    },
+    {
+      "id": "fields-4-detail",
+      "request": "595c2a6c46eb596aed0f516ed6393a3fb3f462e5f6081723652899fbc0f76d3a",
+      "body": "c73f2c97fd051ed6a006ee53de16823ae5e8af9eeabd600914066a3102214ae3",
+      "bytes": 3514
+    },
+    {
+      "id": "fields-5-original",
+      "request": "7c12150bcb8f0c7a9ca80042b36a946980b478e2c2f324dcfd4cf97f8476cfa9",
+      "body": "85048bdc50aa414d18bad58185e0242ebfdea2e22ed866770721dbd85044a556",
+      "bytes": 3249
+    },
+    {
+      "id": "fields-5-detail",
+      "request": "613f05c40995f968386cfcc8b1ff66a53681e4348e927bc13731ffdee9347fa9",
+      "body": "8e256592da8f59bacf6c86215f20a2862942d911809ce771b1519773f9a45e75",
+      "bytes": 3495
+    },
+    {
+      "id": "fields-6-original",
+      "request": "1e38c81762e507fede5f7f1a45c6803b0a76df5060106928112357eac67dc7b8",
+      "body": "d3dfb7a114294c654671ab55cbcae00ca1df9df9477e29008cb140842f08e1f0",
+      "bytes": 3298
+    },
+    {
+      "id": "fields-6-detail",
+      "request": "421b3e3ba33f6ba8950fb9af11ff57806d816cc5414a2db04421004d956048a1",
+      "body": "2b58be95cee72b2dfe384db7a4b1a8d8dd2c25b913c93e9d3734759d7a4e0b9d",
+      "bytes": 3544
+    }
+  ]
+}

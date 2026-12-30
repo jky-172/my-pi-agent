@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"package_entry\",\"check\":\"none\",\"decision\":\"risk\",\"explanation\":\"Changes 记录 html/svg/find 三个 require 子路径在 7.0.0 不可用，index.js 第 4、5、6 行的导入及第 76 行对 find 的调用直接命中这些入口，但无运行日志或发布说明佐证实际故障表现。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,3],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 638,
+    "output": 1127,
+    "total": 1765,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3666,
+  "bodyHash": "090a5a4cd3ce840769e0b8f8b1190eb27d1cfb459dd95def3120c3586f92808c",
+  "strippedHash": "2166743f074e92b956869fc7c38003a1f40e2dbb48d05167cdbcff9c0376d8bb",
+  "bytes": 3937,
+  "ms": 21709
+}

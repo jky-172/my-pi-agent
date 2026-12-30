@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"无具体入口变更且无发布说明证据，仅见 lib/lockfile.js 生产代码对 signal-exit 的 require 导入与调用，无法判定升级影响。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 513,
+    "output": 657,
+    "total": 1170,
+    "cachedInput": 0,
+    "reasoning": 582
+  },
+  "microCny": 2250,
+  "bodyHash": "5dcb2b7098efea1ff8fa4087d5de078a869cc1d1fe3b52e70f25db58a3d5aed3",
+  "strippedHash": "e1cbf2a8c65f44881a9f1a6c74ca1a35b27517d9cce34473c645018fba86de40",
+  "bytes": 3268,
+  "ms": 13590
+}

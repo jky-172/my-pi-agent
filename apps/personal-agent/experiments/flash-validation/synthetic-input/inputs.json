@@ -1,0 +1,166 @@
+[
+	{
+		"id": "S1",
+		"projectId": "station-kiosk",
+		"packageName": "@cinderbox/rail",
+		"targetVersion": "10.0.0",
+		"manifest": {
+			"name": "station-kiosk",
+			"sourceType": "synthetic",
+			"version": "2.9.3",
+			"dependencies": {
+				"@cinderbox/rail": "9.5.6"
+			}
+		},
+		"lock": {
+			"name": "station-kiosk",
+			"version": "2.9.3",
+			"lockfileVersion": 3,
+			"packages": {
+				"": {
+					"version": "2.9.3",
+					"dependencies": {
+						"@cinderbox/rail": "9.5.6"
+					}
+				},
+				"node_modules/@cinderbox/rail": {
+					"version": "9.5.6"
+				}
+			}
+		},
+		"file": "src/departures.ts",
+		"source": "import { lookupPlatform as departureBay } from '@cinderbox/rail/stops';\n\nexport function boardingSign(trainId: string) {\n  const bay = departureBay(trainId);\n  return bay ? 'Platform ' + bay : 'Await announcement';\n}\n",
+		"release": {
+			"repository": "synthetic/cinderbox-rail",
+			"releaseId": 92584,
+			"tagName": "v10.0.0",
+			"releaseUrl": "https://example.invalid/synthetic/cinderbox-rail/releases/tag/v10.0.0",
+			"publishedAt": "2026-09-23T11:43:00Z",
+			"collectedAt": "2026-09-24T09:12:00Z",
+			"rawBody": "## Platform assignments\n\nA train number alone can't identify a platform across multiple stops. As of 10.0.0, `lookupPlatform` is no longer exported by `@cinderbox/rail/stops`."
+		}
+	},
+	{
+		"id": "S2",
+		"projectId": "console-bulletins",
+		"packageName": "typeweft",
+		"targetVersion": "13.0.0",
+		"manifest": {
+			"name": "console-bulletins",
+			"sourceType": "synthetic",
+			"version": "0.5.9",
+			"dependencies": {
+				"typeweft": "12.7.4"
+			}
+		},
+		"lock": {
+			"name": "console-bulletins",
+			"version": "0.5.9",
+			"lockfileVersion": 3,
+			"packages": {
+				"": {
+					"version": "0.5.9",
+					"dependencies": {
+						"typeweft": "12.7.4"
+					}
+				},
+				"node_modules/typeweft": {
+					"version": "12.7.4"
+				}
+			}
+		},
+		"file": "src/notice.ts",
+		"source": "import { wrapText } from 'typeweft/terminal';\n\nexport function formatNotice(title: string, body: string, columns: number) {\n  return [title.toUpperCase(), '', wrapText(body, columns)].join('\\n');\n}\n",
+		"release": {
+			"repository": "synthetic/typeweft",
+			"releaseId": 93607,
+			"tagName": "v13.0.0",
+			"releaseUrl": "https://example.invalid/synthetic/typeweft/releases/tag/v13.0.0",
+			"publishedAt": "2026-10-12T15:09:00Z",
+			"collectedAt": "2026-10-13T03:24:00Z",
+			"rawBody": "### Smaller default bundle\n\nTo keep line breaking tables out of the default bundle, we dropped `wrapText` from the named exports of the root entry point `typeweft`."
+		}
+	},
+	{
+		"id": "S3",
+		"projectId": "hike-notebook",
+		"packageName": "trailcord",
+		"targetVersion": "11.0.0",
+		"manifest": {
+			"name": "hike-notebook",
+			"sourceType": "synthetic",
+			"version": "1.14.7",
+			"dependencies": {
+				"trailcord": "10.2.8"
+			}
+		},
+		"lock": {
+			"name": "hike-notebook",
+			"version": "1.14.7",
+			"lockfileVersion": 3,
+			"packages": {
+				"": {
+					"version": "1.14.7",
+					"dependencies": {
+						"trailcord": "10.2.8"
+					}
+				},
+				"node_modules/trailcord": {
+					"version": "10.2.8"
+				}
+			}
+		},
+		"file": "src/mileage.ts",
+		"source": "import {\n  sumTrack,\n} from 'trailcord/distance';\n\nexport function loggedKilometers(segmentsInMeters: number[]) {\n  return (sumTrack(segmentsInMeters) / 1000).toFixed(1);\n}\n",
+		"release": {
+			"repository": "synthetic/trailcord",
+			"releaseId": 94718,
+			"tagName": "v11.0.0",
+			"releaseUrl": "https://example.invalid/synthetic/trailcord/releases/tag/v11.0.0",
+			"publishedAt": "2026-10-28T20:18:00Z",
+			"collectedAt": "2026-10-29T06:32:00Z",
+			"rawBody": "### Breaking changes\n\n- After two years of deprecation warnings, we finally removed the `sumTrack` export."
+		}
+	},
+	{
+		"id": "S4",
+		"projectId": "library-intake",
+		"packageName": "binderyjs",
+		"targetVersion": "12.0.0",
+		"manifest": {
+			"name": "library-intake",
+			"sourceType": "synthetic",
+			"version": "3.1.5",
+			"dependencies": {
+				"binderyjs": "11.6.1"
+			}
+		},
+		"lock": {
+			"name": "library-intake",
+			"version": "3.1.5",
+			"lockfileVersion": 3,
+			"packages": {
+				"": {
+					"version": "3.1.5",
+					"dependencies": {
+						"binderyjs": "11.6.1"
+					}
+				},
+				"node_modules/binderyjs": {
+					"version": "11.6.1"
+				}
+			}
+		},
+		"file": "src/identifiers.ts",
+		"source": "// Public helpers for the catalog importers.\nexport { checkDigit } from 'binderyjs/isbn';\n",
+		"release": {
+			"repository": "synthetic/binderyjs",
+			"releaseId": 95862,
+			"tagName": "v12.0.0",
+			"releaseUrl": "https://example.invalid/synthetic/binderyjs/releases/tag/v12.0.0",
+			"publishedAt": "2026-11-19T07:53:00Z",
+			"collectedAt": "2026-11-19T18:48:00Z",
+			"rawBody": "## ISBN checksums\n\nIn `binderyjs/isbn` we removed the accidental export of `checkDigit`. This helper was only intended for our test fixtures."
+		}
+	}
+]

@@ -1,0 +1,28 @@
+// Pin the previously uncommitted production tree and original scoring inputs before new observations.
+import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+import { replayFlashBudget } from "./flash-budget.ts";
+import { verifyEvidence } from "./score.ts";
+
+const app = join(import.meta.dirname, "../..");
+export const finalArchive = join(app, "experiments/flash-final");
+
+export function digestFile(file: string) {
+	return createHash("sha256").update(readFileSync(file)).digest("hex");
+}
+
+export function verifyFreeze() {
+	const path = join(finalArchive, "freeze.json");
+	const digest = digestFile(path);
+	assert.equal(digest, "5822035da47c0dc54e560fe0b4ff6c1bc274b9d2eb3f6d9f1c4aa7ee3cef09bb", "Frozen protocol changed");
+	const { hashes, previousMicroCny, capMicroCny, frozenAt } = JSON.parse(readFileSync(path, "utf8"));
+	for (const [name, expected] of Object.entries(hashes)) {
+		assert.equal(digestFile(join(app, name)), expected, `Frozen source drift: ${name}`);
+	}
+	const prior = join(app, "experiments/glm-53-flash");
+	verifyEvidence(prior);
+	assert.equal(replayFlashBudget(prior).budgetUsedMicroCny, previousMicroCny);
+	return { digest, files: Object.keys(hashes).length, previousMicroCny, capMicroCny, frozenAt };
+}

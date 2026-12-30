@@ -1,0 +1,3297 @@
+{
+  "screened": [
+    {
+      "entries": [
+        "micromark/dist/constant/assign",
+        "micromark/dist/constant/has-own-property",
+        "micromark/dist/util/normalize-identifier",
+        "micromark/dist/util/safe-from-int",
+        "micromark/dist/parse",
+        "micromark/dist/preprocess",
+        "micromark/dist/postprocess",
+        "micromark/dist/character/codes",
+        "micromark/dist/constant/constants",
+        "micromark/dist/constant/types"
+      ],
+      "kinds": [
+        "import",
+        "call",
+        "member"
+      ],
+      "changes": [
+        {
+          "entry": "micromark/dist/constant/assign",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/constant/has-own-property",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/util/normalize-identifier",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/util/safe-from-int",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/parse",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/preprocess",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/postprocess",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/character/codes",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/constant/constants",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/constant/types",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-1",
+      "client": "mdast-util-from-markdown",
+      "version": "0.8.5",
+      "packageName": "micromark",
+      "range": "~2.11.0",
+      "from": "2.11.4",
+      "to": "4.0.2",
+      "downstream": {
+        "name": "mdast-util-from-markdown",
+        "version": "0.8.5",
+        "registry": "https://registry.npmjs.org/mdast-util-from-markdown/0.8.5",
+        "tarball": "https://registry.npmjs.org/mdast-util-from-markdown/-/mdast-util-from-markdown-0.8.5.tgz",
+        "integrity": "sha512-2hkTXtYYnr+NubD/g6KGBS/0mFmBcifAsI0yIWRiRo0PjVs6SSOSOdtzbp6kSGnShDN6G5aWZpKQ2lWRy27mWQ==",
+        "sha256": "822c6c4d5db31ac2080aee4580a3103f7aa0502fbe3ecd3f9d568273772591a4",
+        "metadataSha256": "09699d06f65784f208459a11f4a92eafc59c51766806f8c67f72fe1e8dc3c048",
+        "collectedAt": "2026-12-20T14:23:26.520Z",
+        "repo": "syntax-tree/mdast-util-from-markdown"
+      },
+      "before": {
+        "name": "micromark",
+        "version": "2.11.4",
+        "registry": "https://registry.npmjs.org/micromark/2.11.4",
+        "tarball": "https://registry.npmjs.org/micromark/-/micromark-2.11.4.tgz",
+        "integrity": "sha512-+WoovN/ppKolQOFIAajxi7Lu9kInbPxFuTBVEavFcL8eAfVstoc5MocPmqBeAdBOJV00uaVjegzH4+MA0DN/uA==",
+        "sha256": "45d95b57f9d9c4353c19c672a32c432020e35e09459cdade51a9abde96936db7",
+        "metadataSha256": "993ec33f1ccd7f9fab4b36867edcef72e13ce3b356aae11728f3f6d2dc789464",
+        "collectedAt": "2026-12-20T14:23:28.702Z",
+        "repo": "micromark/micromark"
+      },
+      "after": {
+        "name": "micromark",
+        "version": "4.0.2",
+        "registry": "https://registry.npmjs.org/micromark/4.0.2",
+        "tarball": "https://registry.npmjs.org/micromark/-/micromark-4.0.2.tgz",
+        "integrity": "sha512-zpe98Q6kvavpCr1NPVSCMebCKfD7CA2NqZ+rykeNhONIJBpc1tFKt9hucLGwha3jNTNI8lHpctWJWoimVF4PfA==",
+        "sha256": "ddbea34c618d8b869600f2fdde7398526c40f6caf511fc6393877796459a7e66",
+        "metadataSha256": "c23b31cd9d8ed3dc753db99cf388d16b530809dfb03b30a5d5d491d31e664946",
+        "collectedAt": "2026-12-20T14:23:29.647Z",
+        "repo": "micromark/micromark.git#main"
+      },
+      "files": [
+        "dist/index.js",
+        "index.js",
+        "lib/index.js"
+      ],
+      "pool": 70,
+      "risks": 70,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "entries": [
+        "micromark/dist/util/normalize-uri",
+        "micromark/dist/character/ascii-alpha",
+        "micromark/dist/character/ascii-alphanumeric",
+        "micromark/dist/character/ascii-control",
+        "micromark/dist/character/markdown-line-ending",
+        "micromark/dist/character/unicode-punctuation",
+        "micromark/dist/character/unicode-whitespace"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "micromark/dist/util/normalize-uri",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/character/ascii-alpha",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/character/ascii-alphanumeric",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/character/ascii-control",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/character/markdown-line-ending",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/character/unicode-punctuation",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/character/unicode-whitespace",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-4",
+      "client": "micromark-extension-gfm-autolink-literal",
+      "version": "0.5.7",
+      "packageName": "micromark",
+      "range": "~2.11.3",
+      "from": "2.11.4",
+      "to": "4.0.2",
+      "downstream": {
+        "name": "micromark-extension-gfm-autolink-literal",
+        "version": "0.5.7",
+        "registry": "https://registry.npmjs.org/micromark-extension-gfm-autolink-literal/0.5.7",
+        "tarball": "https://registry.npmjs.org/micromark-extension-gfm-autolink-literal/-/micromark-extension-gfm-autolink-literal-0.5.7.tgz",
+        "integrity": "sha512-ePiDGH0/lhcngCe8FtH4ARFoxKTUelMp4L7Gg2pujYD5CSMb9PbblnyL+AAMud/SNMyusbS2XDSiPIRcQoNFAw==",
+        "sha256": "84403a9499cef346520e51c0e672f68c410d0a8017521813fce5efe191dab3d6",
+        "metadataSha256": "9c7471a30f152b6f79e11b463ed6a08e88e164554cd95968b1b92b89e4708b18",
+        "collectedAt": "2026-12-20T14:23:33.001Z",
+        "repo": "micromark/micromark-extension-gfm-autolink-literal"
+      },
+      "before": {
+        "name": "micromark",
+        "version": "2.11.4",
+        "registry": "https://registry.npmjs.org/micromark/2.11.4",
+        "tarball": "https://registry.npmjs.org/micromark/-/micromark-2.11.4.tgz",
+        "integrity": "sha512-+WoovN/ppKolQOFIAajxi7Lu9kInbPxFuTBVEavFcL8eAfVstoc5MocPmqBeAdBOJV00uaVjegzH4+MA0DN/uA==",
+        "sha256": "45d95b57f9d9c4353c19c672a32c432020e35e09459cdade51a9abde96936db7",
+        "metadataSha256": "993ec33f1ccd7f9fab4b36867edcef72e13ce3b356aae11728f3f6d2dc789464",
+        "collectedAt": "2026-12-20T14:23:28.702Z",
+        "repo": "micromark/micromark"
+      },
+      "after": {
+        "name": "micromark",
+        "version": "4.0.2",
+        "registry": "https://registry.npmjs.org/micromark/4.0.2",
+        "tarball": "https://registry.npmjs.org/micromark/-/micromark-4.0.2.tgz",
+        "integrity": "sha512-zpe98Q6kvavpCr1NPVSCMebCKfD7CA2NqZ+rykeNhONIJBpc1tFKt9hucLGwha3jNTNI8lHpctWJWoimVF4PfA==",
+        "sha256": "ddbea34c618d8b869600f2fdde7398526c40f6caf511fc6393877796459a7e66",
+        "metadataSha256": "c23b31cd9d8ed3dc753db99cf388d16b530809dfb03b30a5d5d491d31e664946",
+        "collectedAt": "2026-12-20T14:23:29.647Z",
+        "repo": "micromark/micromark.git#main"
+      },
+      "files": [
+        "html.js",
+        "index.js",
+        "syntax.js"
+      ],
+      "pool": 19,
+      "risks": 19,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "entries": [
+        "mdast-util-to-markdown/lib/util/association.js",
+        "mdast-util-to-markdown/lib/util/container-flow.js",
+        "mdast-util-to-markdown/lib/util/indent-lines.js",
+        "mdast-util-to-markdown/lib/util/safe.js",
+        "mdast-util-to-markdown/lib/util/track.js"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "mdast-util-to-markdown/lib/util/association.js",
+          "mode": "import",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "mdast-util-to-markdown/lib/util/container-flow.js",
+          "mode": "import",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "mdast-util-to-markdown/lib/util/indent-lines.js",
+          "mode": "import",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "mdast-util-to-markdown/lib/util/safe.js",
+          "mode": "import",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "mdast-util-to-markdown/lib/util/track.js",
+          "mode": "import",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-12",
+      "client": "mdast-util-gfm-footnote",
+      "version": "1.0.2",
+      "packageName": "mdast-util-to-markdown",
+      "range": "^1.3.0",
+      "from": "1.5.0",
+      "to": "2.1.2",
+      "downstream": {
+        "name": "mdast-util-gfm-footnote",
+        "version": "1.0.2",
+        "registry": "https://registry.npmjs.org/mdast-util-gfm-footnote/1.0.2",
+        "tarball": "https://registry.npmjs.org/mdast-util-gfm-footnote/-/mdast-util-gfm-footnote-1.0.2.tgz",
+        "integrity": "sha512-56D19KOGbE00uKVj3sgIykpwKL179QsVFwx/DCW0u/0+URsryacI4MAdNJl0dh+u2PSsD9FtxPFbHCzJ78qJFQ==",
+        "sha256": "340998f65933d1ce4346eef323fefba55a5d775e79f5670ae2063b7762801c5f",
+        "metadataSha256": "ee98eb12db1b50742dcb2641165f82da0be9890f4f0b08c6b912881ffcde9681",
+        "collectedAt": "2026-12-20T14:23:43.005Z",
+        "repo": "syntax-tree/mdast-util-gfm-footnote"
+      },
+      "before": {
+        "name": "mdast-util-to-markdown",
+        "version": "1.5.0",
+        "registry": "https://registry.npmjs.org/mdast-util-to-markdown/1.5.0",
+        "tarball": "https://registry.npmjs.org/mdast-util-to-markdown/-/mdast-util-to-markdown-1.5.0.tgz",
+        "integrity": "sha512-bbv7TPv/WC49thZPg3jXuqzuvI45IL2EVAr/KxF0BSdHsU0ceFHOmwQn6evxAh1GaoK/6GQ1wp4R4oW2+LFL/A==",
+        "sha256": "0deccd60207f7385e4d09b7e128ceb113e847c1c0b4d4497fcc2f0a15cd38067",
+        "metadataSha256": "7f845d27bb67b044530872d38d2707447e8fd723a9cadc8cf37469d2e211cbba",
+        "collectedAt": "2026-12-20T14:23:41.656Z",
+        "repo": "syntax-tree/mdast-util-to-markdown"
+      },
+      "after": {
+        "name": "mdast-util-to-markdown",
+        "version": "2.1.2",
+        "registry": "https://registry.npmjs.org/mdast-util-to-markdown/2.1.2",
+        "tarball": "https://registry.npmjs.org/mdast-util-to-markdown/-/mdast-util-to-markdown-2.1.2.tgz",
+        "integrity": "sha512-xj68wMTvGXVOKonmog6LwyJKrYXZPvlwabaryTjLh9LuvovB/KAH+kvi8Gjj+7rJjsFi23nkUxRQv1KqSroMqA==",
+        "sha256": "a6a431a90230e4d57ccb7440e5f2e62c84022b241f10ff64b7fa6f32d9e6ac95",
+        "metadataSha256": "ab900e8ed93f882ef7f0f2b6396c2e71c795293aeb712091d695146b997e3959",
+        "collectedAt": "2026-12-20T14:23:38.549Z",
+        "repo": "syntax-tree/mdast-util-to-markdown"
+      },
+      "files": [
+        "index.js",
+        "lib/index.js"
+      ],
+      "pool": 13,
+      "risks": 13,
+      "gaps": [
+        "published_js_subset"
+      ]
+    },
+    {
+      "entries": [
+        "property-information/find",
+        "property-information/normalize",
+        "property-information/html",
+        "property-information/svg"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "property-information/find",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "property-information/normalize",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "property-information/html",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "property-information/svg",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-13",
+      "client": "hastscript",
+      "version": "6.0.0",
+      "packageName": "property-information",
+      "range": "^5.0.0",
+      "from": "5.6.0",
+      "to": "7.0.0",
+      "downstream": {
+        "name": "hastscript",
+        "version": "6.0.0",
+        "registry": "https://registry.npmjs.org/hastscript/6.0.0",
+        "tarball": "https://registry.npmjs.org/hastscript/-/hastscript-6.0.0.tgz",
+        "integrity": "sha512-nDM6bvd7lIqDUiYEiu5Sl/+6ReP0BMk/2f4U/Rooccxkj0P5nm+acM5PrGJ/t5I8qPGiqZSE6hVAwZEdZIvP4w==",
+        "sha256": "81f0310d1665c0630b3d73cf97d4ed5970bbad66f6d264ad94c8310f252030b1",
+        "metadataSha256": "cc9ae0baa1c0a06cc50eeaafb9251ab7a8bb50367bd42f43de317c1698bcf2dd",
+        "collectedAt": "2026-12-20T14:23:43.954Z",
+        "repo": "syntax-tree/hastscript"
+      },
+      "before": {
+        "name": "property-information",
+        "version": "5.6.0",
+        "registry": "https://registry.npmjs.org/property-information/5.6.0",
+        "tarball": "https://registry.npmjs.org/property-information/-/property-information-5.6.0.tgz",
+        "integrity": "sha512-YUHSPk+A30YPv+0Qf8i9Mbfe/C0hdPXk1s1jPVToV8pk8BQtpw10ct89Eo7OWkutrwqvT0eicAxlOg3dOAu8JA==",
+        "sha256": "50829cc14003ccababc0738caab4035193685520e824a82bccf92f14143cac68",
+        "metadataSha256": "f5a03c38b37c5a0f428a9d026cfa85d5665b51a65d76f4e8290b1c44097fa5b8",
+        "collectedAt": "2026-12-20T14:23:44.601Z",
+        "repo": "wooorm/property-information"
+      },
+      "after": {
+        "name": "property-information",
+        "version": "7.0.0",
+        "registry": "https://registry.npmjs.org/property-information/7.0.0",
+        "tarball": "https://registry.npmjs.org/property-information/-/property-information-7.0.0.tgz",
+        "integrity": "sha512-7D/qOz/+Y4X/rzSB6jKxKUsQnphO046ei8qxG59mtM3RG3DHgTK81HrxrmoDVINJb8NKT5ZsRbwHvQ6B68Iyhg==",
+        "sha256": "e9c9fc56b2d73b742e4a8eacf3a2da8315b139ae27983db6d5ca58c3c00a7043",
+        "metadataSha256": "5ce634f01c410d7d27c0038b28fe490f66aa9548323dfa8356eaf380f2543019",
+        "collectedAt": "2026-12-20T14:23:45.306Z",
+        "repo": "wooorm/property-information"
+      },
+      "files": [
+        "factory.js",
+        "html.js",
+        "index.js",
+        "svg.js"
+      ],
+      "pool": 7,
+      "risks": 7,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "entries": [
+        "micromark/dist/character/markdown-line-ending-or-space",
+        "micromark/dist/tokenize/factory-space",
+        "micromark/dist/util/prefix-size"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "micromark/dist/character/markdown-line-ending-or-space",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/tokenize/factory-space",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/util/prefix-size",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-3",
+      "client": "micromark-extension-gfm-task-list-item",
+      "version": "0.3.3",
+      "packageName": "micromark",
+      "range": "~2.11.0",
+      "from": "2.11.4",
+      "to": "4.0.2",
+      "downstream": {
+        "name": "micromark-extension-gfm-task-list-item",
+        "version": "0.3.3",
+        "registry": "https://registry.npmjs.org/micromark-extension-gfm-task-list-item/0.3.3",
+        "tarball": "https://registry.npmjs.org/micromark-extension-gfm-task-list-item/-/micromark-extension-gfm-task-list-item-0.3.3.tgz",
+        "integrity": "sha512-0zvM5iSLKrc/NQl84pZSjGo66aTGd57C1idmlWmE87lkMcXrTxg1uXa/nXomxJytoje9trP0NDLvw4bZ/Z/XCQ==",
+        "sha256": "5bcd9849934244045da67b99e772adf3d23e99b57100d73b1ac0e476eeb71d4b",
+        "metadataSha256": "1434eb879dd49233c531efa92ae422c465514346879bce33f12d9dcebec91acf",
+        "collectedAt": "2026-12-20T14:23:31.801Z",
+        "repo": "micromark/micromark-extension-gfm-task-list-item"
+      },
+      "before": {
+        "name": "micromark",
+        "version": "2.11.4",
+        "registry": "https://registry.npmjs.org/micromark/2.11.4",
+        "tarball": "https://registry.npmjs.org/micromark/-/micromark-2.11.4.tgz",
+        "integrity": "sha512-+WoovN/ppKolQOFIAajxi7Lu9kInbPxFuTBVEavFcL8eAfVstoc5MocPmqBeAdBOJV00uaVjegzH4+MA0DN/uA==",
+        "sha256": "45d95b57f9d9c4353c19c672a32c432020e35e09459cdade51a9abde96936db7",
+        "metadataSha256": "993ec33f1ccd7f9fab4b36867edcef72e13ce3b356aae11728f3f6d2dc789464",
+        "collectedAt": "2026-12-20T14:23:28.702Z",
+        "repo": "micromark/micromark"
+      },
+      "after": {
+        "name": "micromark",
+        "version": "4.0.2",
+        "registry": "https://registry.npmjs.org/micromark/4.0.2",
+        "tarball": "https://registry.npmjs.org/micromark/-/micromark-4.0.2.tgz",
+        "integrity": "sha512-zpe98Q6kvavpCr1NPVSCMebCKfD7CA2NqZ+rykeNhONIJBpc1tFKt9hucLGwha3jNTNI8lHpctWJWoimVF4PfA==",
+        "sha256": "ddbea34c618d8b869600f2fdde7398526c40f6caf511fc6393877796459a7e66",
+        "metadataSha256": "c23b31cd9d8ed3dc753db99cf388d16b530809dfb03b30a5d5d491d31e664946",
+        "collectedAt": "2026-12-20T14:23:29.647Z",
+        "repo": "micromark/micromark.git#main"
+      },
+      "files": [
+        "html.js",
+        "index.js",
+        "syntax.js"
+      ],
+      "pool": 6,
+      "risks": 6,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "entries": [
+        "mdast-util-to-markdown/lib/util/container-flow",
+        "mdast-util-to-markdown/lib/util/container-phrasing",
+        "mdast-util-to-markdown/lib/util/check-quote"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "mdast-util-to-markdown/lib/util/container-flow",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "mdast-util-to-markdown/lib/util/container-phrasing",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "mdast-util-to-markdown/lib/util/check-quote",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-9",
+      "client": "mdast-util-mdx-jsx",
+      "version": "0.1.4",
+      "packageName": "mdast-util-to-markdown",
+      "range": "^0.6.0",
+      "from": "0.6.5",
+      "to": "2.1.2",
+      "downstream": {
+        "name": "mdast-util-mdx-jsx",
+        "version": "0.1.4",
+        "registry": "https://registry.npmjs.org/mdast-util-mdx-jsx/0.1.4",
+        "tarball": "https://registry.npmjs.org/mdast-util-mdx-jsx/-/mdast-util-mdx-jsx-0.1.4.tgz",
+        "integrity": "sha512-67KOAvCmypBSpr+AJEAVQg1Obig5Wnguo4ETTxASe5WVP4TLt57bZjDX/9EW5sWYQsO4gPqLxkUOlypVn5rkhg==",
+        "sha256": "905ee783ccd4465eb2a9ebe99455d5df40759e03126cb470496dacee46b8d892",
+        "metadataSha256": "063a1a26f350c0ac14003ec56b616beb84ad60cc4aae209c3f337a8fcde9bf91",
+        "collectedAt": "2026-12-20T14:23:40.179Z",
+        "repo": "syntax-tree/mdast-util-mdx-jsx"
+      },
+      "before": {
+        "name": "mdast-util-to-markdown",
+        "version": "0.6.5",
+        "registry": "https://registry.npmjs.org/mdast-util-to-markdown/0.6.5",
+        "tarball": "https://registry.npmjs.org/mdast-util-to-markdown/-/mdast-util-to-markdown-0.6.5.tgz",
+        "integrity": "sha512-XeV9sDE7ZlOQvs45C9UKMtfTcctcaj/pGwH8YLbMHoMOXNNCn2LsqVQOqrF1+/NU8lKDAqozme9SCXWyo9oAcQ==",
+        "sha256": "7aaaef587b67c72c2df2c613c965e79c6906e30b72b0f1234ea8aed604c509a7",
+        "metadataSha256": "8e630b733151b158d5fcbcbd45a3ef7f9098f7af6f0a1d985de8f8e1c0c23ac3",
+        "collectedAt": "2026-12-20T14:23:37.118Z",
+        "repo": "syntax-tree/mdast-util-to-markdown"
+      },
+      "after": {
+        "name": "mdast-util-to-markdown",
+        "version": "2.1.2",
+        "registry": "https://registry.npmjs.org/mdast-util-to-markdown/2.1.2",
+        "tarball": "https://registry.npmjs.org/mdast-util-to-markdown/-/mdast-util-to-markdown-2.1.2.tgz",
+        "integrity": "sha512-xj68wMTvGXVOKonmog6LwyJKrYXZPvlwabaryTjLh9LuvovB/KAH+kvi8Gjj+7rJjsFi23nkUxRQv1KqSroMqA==",
+        "sha256": "a6a431a90230e4d57ccb7440e5f2e62c84022b241f10ff64b7fa6f32d9e6ac95",
+        "metadataSha256": "ab900e8ed93f882ef7f0f2b6396c2e71c795293aeb712091d695146b997e3959",
+        "collectedAt": "2026-12-20T14:23:38.549Z",
+        "repo": "syntax-tree/mdast-util-to-markdown"
+      },
+      "files": [
+        "from-markdown.js",
+        "index.js",
+        "to-markdown.js"
+      ],
+      "pool": 6,
+      "risks": 6,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "entries": [
+        "mdast-util-to-markdown/lib/util/safe.js",
+        "mdast-util-to-markdown/lib/util/track.js",
+        "mdast-util-to-markdown/lib/util/pattern-compile.js"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "mdast-util-to-markdown/lib/util/safe.js",
+          "mode": "import",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "mdast-util-to-markdown/lib/util/track.js",
+          "mode": "import",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "mdast-util-to-markdown/lib/util/pattern-compile.js",
+          "mode": "import",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-11",
+      "client": "mdast-util-math",
+      "version": "2.0.2",
+      "packageName": "mdast-util-to-markdown",
+      "range": "^1.3.0",
+      "from": "1.5.0",
+      "to": "2.1.2",
+      "downstream": {
+        "name": "mdast-util-math",
+        "version": "2.0.2",
+        "registry": "https://registry.npmjs.org/mdast-util-math/2.0.2",
+        "tarball": "https://registry.npmjs.org/mdast-util-math/-/mdast-util-math-2.0.2.tgz",
+        "integrity": "sha512-8gmkKVp9v6+Tgjtq6SYx9kGPpTf6FVYRa53/DLh479aldR9AyP48qeVOgNZ5X7QUK7nOy4yw7vg6mbiGcs9jWQ==",
+        "sha256": "6600e5badd1e230dc07741304dae98a23b5ef35a40acc85510d5950eb2c673aa",
+        "metadataSha256": "382072c087e74fbb9976a6ad5d650860bc219d8ad650bbb39e0fed19e2084708",
+        "collectedAt": "2026-12-20T14:23:42.359Z",
+        "repo": "syntax-tree/mdast-util-math"
+      },
+      "before": {
+        "name": "mdast-util-to-markdown",
+        "version": "1.5.0",
+        "registry": "https://registry.npmjs.org/mdast-util-to-markdown/1.5.0",
+        "tarball": "https://registry.npmjs.org/mdast-util-to-markdown/-/mdast-util-to-markdown-1.5.0.tgz",
+        "integrity": "sha512-bbv7TPv/WC49thZPg3jXuqzuvI45IL2EVAr/KxF0BSdHsU0ceFHOmwQn6evxAh1GaoK/6GQ1wp4R4oW2+LFL/A==",
+        "sha256": "0deccd60207f7385e4d09b7e128ceb113e847c1c0b4d4497fcc2f0a15cd38067",
+        "metadataSha256": "7f845d27bb67b044530872d38d2707447e8fd723a9cadc8cf37469d2e211cbba",
+        "collectedAt": "2026-12-20T14:23:41.656Z",
+        "repo": "syntax-tree/mdast-util-to-markdown"
+      },
+      "after": {
+        "name": "mdast-util-to-markdown",
+        "version": "2.1.2",
+        "registry": "https://registry.npmjs.org/mdast-util-to-markdown/2.1.2",
+        "tarball": "https://registry.npmjs.org/mdast-util-to-markdown/-/mdast-util-to-markdown-2.1.2.tgz",
+        "integrity": "sha512-xj68wMTvGXVOKonmog6LwyJKrYXZPvlwabaryTjLh9LuvovB/KAH+kvi8Gjj+7rJjsFi23nkUxRQv1KqSroMqA==",
+        "sha256": "a6a431a90230e4d57ccb7440e5f2e62c84022b241f10ff64b7fa6f32d9e6ac95",
+        "metadataSha256": "ab900e8ed93f882ef7f0f2b6396c2e71c795293aeb712091d695146b997e3959",
+        "collectedAt": "2026-12-20T14:23:38.549Z",
+        "repo": "syntax-tree/mdast-util-to-markdown"
+      },
+      "files": [
+        "index.js",
+        "lib/index.js"
+      ],
+      "pool": 6,
+      "risks": 6,
+      "gaps": [
+        "published_js_subset"
+      ]
+    },
+    {
+      "entries": [
+        "property-information/svg",
+        "property-information/find",
+        "property-information/html"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "property-information/svg",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "property-information/find",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "property-information/html",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-14",
+      "client": "hast-util-to-html",
+      "version": "7.1.3",
+      "packageName": "property-information",
+      "range": "^5.0.0",
+      "from": "5.6.0",
+      "to": "7.0.0",
+      "downstream": {
+        "name": "hast-util-to-html",
+        "version": "7.1.3",
+        "registry": "https://registry.npmjs.org/hast-util-to-html/7.1.3",
+        "tarball": "https://registry.npmjs.org/hast-util-to-html/-/hast-util-to-html-7.1.3.tgz",
+        "integrity": "sha512-yk2+1p3EJTEE9ZEUkgHsUSVhIpCsL/bvT8E5GzmWc+N1Po5gBw+0F8bo7dpxXR0nu0bQVxVZGX2lBGF21CmeDw==",
+        "sha256": "4e08c6c664d10b95c0c950da57913b722d8b05ed1ba25c8efb46251e7a0c9dd7",
+        "metadataSha256": "855c7516b711e3dab53bccd28916a16769cced0104c325d51adf1a0c64c7e391",
+        "collectedAt": "2026-12-20T14:23:46.089Z",
+        "repo": "syntax-tree/hast-util-to-html"
+      },
+      "before": {
+        "name": "property-information",
+        "version": "5.6.0",
+        "registry": "https://registry.npmjs.org/property-information/5.6.0",
+        "tarball": "https://registry.npmjs.org/property-information/-/property-information-5.6.0.tgz",
+        "integrity": "sha512-YUHSPk+A30YPv+0Qf8i9Mbfe/C0hdPXk1s1jPVToV8pk8BQtpw10ct89Eo7OWkutrwqvT0eicAxlOg3dOAu8JA==",
+        "sha256": "50829cc14003ccababc0738caab4035193685520e824a82bccf92f14143cac68",
+        "metadataSha256": "f5a03c38b37c5a0f428a9d026cfa85d5665b51a65d76f4e8290b1c44097fa5b8",
+        "collectedAt": "2026-12-20T14:23:44.601Z",
+        "repo": "wooorm/property-information"
+      },
+      "after": {
+        "name": "property-information",
+        "version": "7.0.0",
+        "registry": "https://registry.npmjs.org/property-information/7.0.0",
+        "tarball": "https://registry.npmjs.org/property-information/-/property-information-7.0.0.tgz",
+        "integrity": "sha512-7D/qOz/+Y4X/rzSB6jKxKUsQnphO046ei8qxG59mtM3RG3DHgTK81HrxrmoDVINJb8NKT5ZsRbwHvQ6B68Iyhg==",
+        "sha256": "e9c9fc56b2d73b742e4a8eacf3a2da8315b139ae27983db6d5ca58c3c00a7043",
+        "metadataSha256": "5ce634f01c410d7d27c0038b28fe490f66aa9548323dfa8356eaf380f2543019",
+        "collectedAt": "2026-12-20T14:23:45.306Z",
+        "repo": "wooorm/property-information"
+      },
+      "files": [
+        "lib/all.js",
+        "lib/omission/closing.js",
+        "lib/comment.js",
+        "lib/omission/util/comment.js",
+        "lib/constants.js",
+        "lib/doctype.js",
+        "lib/element.js",
+        "index.js",
+        "lib/index.js",
+        "lib/omission/index.js",
+        "lib/omission/omission.js",
+        "lib/one.js",
+        "lib/omission/opening.js",
+        "lib/raw.js",
+        "lib/omission/util/siblings.js",
+        "lib/text.js",
+        "lib/omission/util/white-space-start.js"
+      ],
+      "pool": 5,
+      "risks": 5,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "entries": [
+        "property-information/find",
+        "property-information/html",
+        "property-information/svg"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "property-information/find",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "property-information/html",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "property-information/svg",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-15",
+      "client": "hast-util-from-parse5",
+      "version": "6.0.1",
+      "packageName": "property-information",
+      "range": "^5.0.0",
+      "from": "5.6.0",
+      "to": "7.0.0",
+      "downstream": {
+        "name": "hast-util-from-parse5",
+        "version": "6.0.1",
+        "registry": "https://registry.npmjs.org/hast-util-from-parse5/6.0.1",
+        "tarball": "https://registry.npmjs.org/hast-util-from-parse5/-/hast-util-from-parse5-6.0.1.tgz",
+        "integrity": "sha512-jeJUWiN5pSxW12Rh01smtVkZgZr33wBokLzKLwinYOUfSzm1Nl/c3GUGebDyOKjdsRgMvoVbV0VpAcpjF4NrJA==",
+        "sha256": "2777bd0ba7a7403d9b4a4def96523136425a69c78ba29febce185df64d9e0475",
+        "metadataSha256": "13a6e81b215ca2a44b82f4364e257e9da1e520f045b06d37d13c05ff1df74776",
+        "collectedAt": "2026-12-20T14:23:47.014Z",
+        "repo": "syntax-tree/hast-util-from-parse5"
+      },
+      "before": {
+        "name": "property-information",
+        "version": "5.6.0",
+        "registry": "https://registry.npmjs.org/property-information/5.6.0",
+        "tarball": "https://registry.npmjs.org/property-information/-/property-information-5.6.0.tgz",
+        "integrity": "sha512-YUHSPk+A30YPv+0Qf8i9Mbfe/C0hdPXk1s1jPVToV8pk8BQtpw10ct89Eo7OWkutrwqvT0eicAxlOg3dOAu8JA==",
+        "sha256": "50829cc14003ccababc0738caab4035193685520e824a82bccf92f14143cac68",
+        "metadataSha256": "f5a03c38b37c5a0f428a9d026cfa85d5665b51a65d76f4e8290b1c44097fa5b8",
+        "collectedAt": "2026-12-20T14:23:44.601Z",
+        "repo": "wooorm/property-information"
+      },
+      "after": {
+        "name": "property-information",
+        "version": "7.0.0",
+        "registry": "https://registry.npmjs.org/property-information/7.0.0",
+        "tarball": "https://registry.npmjs.org/property-information/-/property-information-7.0.0.tgz",
+        "integrity": "sha512-7D/qOz/+Y4X/rzSB6jKxKUsQnphO046ei8qxG59mtM3RG3DHgTK81HrxrmoDVINJb8NKT5ZsRbwHvQ6B68Iyhg==",
+        "sha256": "e9c9fc56b2d73b742e4a8eacf3a2da8315b139ae27983db6d5ca58c3c00a7043",
+        "metadataSha256": "5ce634f01c410d7d27c0038b28fe490f66aa9548323dfa8356eaf380f2543019",
+        "collectedAt": "2026-12-20T14:23:45.306Z",
+        "repo": "wooorm/property-information"
+      },
+      "files": [
+        "index.js"
+      ],
+      "pool": 4,
+      "risks": 4,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "entries": [
+        "property-information/html",
+        "property-information/svg",
+        "property-information/find"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "property-information/html",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "property-information/svg",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "property-information/find",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-16",
+      "client": "hast-util-to-parse5",
+      "version": "6.0.0",
+      "packageName": "property-information",
+      "range": "^5.0.0",
+      "from": "5.6.0",
+      "to": "7.0.0",
+      "downstream": {
+        "name": "hast-util-to-parse5",
+        "version": "6.0.0",
+        "registry": "https://registry.npmjs.org/hast-util-to-parse5/6.0.0",
+        "tarball": "https://registry.npmjs.org/hast-util-to-parse5/-/hast-util-to-parse5-6.0.0.tgz",
+        "integrity": "sha512-Lu5m6Lgm/fWuz8eWnrKezHtVY83JeRGaNQ2kn9aJgqaxvVkFCZQBEhgodZUDUvoodgyROHDb3r5IxAEdl6suJQ==",
+        "sha256": "bd4a1f3ef62d184b6cfdc87d1ae785b5efe65bd803fd9414049bfdf334573705",
+        "metadataSha256": "dd2c1084c9d5bd665e0b4571c4088d258245e7d694736a582661a5b76b768682",
+        "collectedAt": "2026-12-20T14:23:47.694Z",
+        "repo": "syntax-tree/hast-util-to-parse5"
+      },
+      "before": {
+        "name": "property-information",
+        "version": "5.6.0",
+        "registry": "https://registry.npmjs.org/property-information/5.6.0",
+        "tarball": "https://registry.npmjs.org/property-information/-/property-information-5.6.0.tgz",
+        "integrity": "sha512-YUHSPk+A30YPv+0Qf8i9Mbfe/C0hdPXk1s1jPVToV8pk8BQtpw10ct89Eo7OWkutrwqvT0eicAxlOg3dOAu8JA==",
+        "sha256": "50829cc14003ccababc0738caab4035193685520e824a82bccf92f14143cac68",
+        "metadataSha256": "f5a03c38b37c5a0f428a9d026cfa85d5665b51a65d76f4e8290b1c44097fa5b8",
+        "collectedAt": "2026-12-20T14:23:44.601Z",
+        "repo": "wooorm/property-information"
+      },
+      "after": {
+        "name": "property-information",
+        "version": "7.0.0",
+        "registry": "https://registry.npmjs.org/property-information/7.0.0",
+        "tarball": "https://registry.npmjs.org/property-information/-/property-information-7.0.0.tgz",
+        "integrity": "sha512-7D/qOz/+Y4X/rzSB6jKxKUsQnphO046ei8qxG59mtM3RG3DHgTK81HrxrmoDVINJb8NKT5ZsRbwHvQ6B68Iyhg==",
+        "sha256": "e9c9fc56b2d73b742e4a8eacf3a2da8315b139ae27983db6d5ca58c3c00a7043",
+        "metadataSha256": "5ce634f01c410d7d27c0038b28fe490f66aa9548323dfa8356eaf380f2543019",
+        "collectedAt": "2026-12-20T14:23:45.306Z",
+        "repo": "wooorm/property-information"
+      },
+      "files": [
+        "index.js"
+      ],
+      "pool": 4,
+      "risks": 4,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "entries": [
+        "micromark/dist/util/prefix-size",
+        "micromark/dist/tokenize/factory-space"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "micromark/dist/util/prefix-size",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/tokenize/factory-space",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-5",
+      "client": "micromark-extension-math",
+      "version": "0.1.2",
+      "packageName": "micromark",
+      "range": "~2.11.0",
+      "from": "2.11.4",
+      "to": "4.0.2",
+      "downstream": {
+        "name": "micromark-extension-math",
+        "version": "0.1.2",
+        "registry": "https://registry.npmjs.org/micromark-extension-math/0.1.2",
+        "tarball": "https://registry.npmjs.org/micromark-extension-math/-/micromark-extension-math-0.1.2.tgz",
+        "integrity": "sha512-ZJXsT2eVPM8VTmcw0CPSDeyonOn9SziGK3Z+nkf9Vb6xMPeU+4JMEnO6vzDL10562Favw8Vste74f54rxJ/i6Q==",
+        "sha256": "60d391360fd1bd4e5f5ccda8cdecf06f097c6311f4d385ba92b6b7463c2b396b",
+        "metadataSha256": "7c1366a351133e0f5937223d4cd6b9536fed4289d0f5980e2c61749f528db861",
+        "collectedAt": "2026-12-20T14:23:34.737Z",
+        "repo": "micromark/micromark-extension-math"
+      },
+      "before": {
+        "name": "micromark",
+        "version": "2.11.4",
+        "registry": "https://registry.npmjs.org/micromark/2.11.4",
+        "tarball": "https://registry.npmjs.org/micromark/-/micromark-2.11.4.tgz",
+        "integrity": "sha512-+WoovN/ppKolQOFIAajxi7Lu9kInbPxFuTBVEavFcL8eAfVstoc5MocPmqBeAdBOJV00uaVjegzH4+MA0DN/uA==",
+        "sha256": "45d95b57f9d9c4353c19c672a32c432020e35e09459cdade51a9abde96936db7",
+        "metadataSha256": "993ec33f1ccd7f9fab4b36867edcef72e13ce3b356aae11728f3f6d2dc789464",
+        "collectedAt": "2026-12-20T14:23:28.702Z",
+        "repo": "micromark/micromark"
+      },
+      "after": {
+        "name": "micromark",
+        "version": "4.0.2",
+        "registry": "https://registry.npmjs.org/micromark/4.0.2",
+        "tarball": "https://registry.npmjs.org/micromark/-/micromark-4.0.2.tgz",
+        "integrity": "sha512-zpe98Q6kvavpCr1NPVSCMebCKfD7CA2NqZ+rykeNhONIJBpc1tFKt9hucLGwha3jNTNI8lHpctWJWoimVF4PfA==",
+        "sha256": "ddbea34c618d8b869600f2fdde7398526c40f6caf511fc6393877796459a7e66",
+        "metadataSha256": "c23b31cd9d8ed3dc753db99cf388d16b530809dfb03b30a5d5d491d31e664946",
+        "collectedAt": "2026-12-20T14:23:29.647Z",
+        "repo": "micromark/micromark.git#main"
+      },
+      "files": [
+        "html.js",
+        "lib/html.js",
+        "index.js",
+        "lib/index.js",
+        "lib/syntax.js",
+        "lib/tokenize-math-flow.js",
+        "lib/tokenize-math-text.js"
+      ],
+      "pool": 7,
+      "risks": 7,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "entries": [
+        "mdast-util-to-markdown/lib/util/container-phrasing",
+        "mdast-util-to-markdown/lib/handle/inline-code"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "mdast-util-to-markdown/lib/util/container-phrasing",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "mdast-util-to-markdown/lib/handle/inline-code",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-7",
+      "client": "mdast-util-gfm-table",
+      "version": "0.1.6",
+      "packageName": "mdast-util-to-markdown",
+      "range": "~0.6.0",
+      "from": "0.6.5",
+      "to": "2.1.2",
+      "downstream": {
+        "name": "mdast-util-gfm-table",
+        "version": "0.1.6",
+        "registry": "https://registry.npmjs.org/mdast-util-gfm-table/0.1.6",
+        "tarball": "https://registry.npmjs.org/mdast-util-gfm-table/-/mdast-util-gfm-table-0.1.6.tgz",
+        "integrity": "sha512-j4yDxQ66AJSBwGkbpFEp9uG/LS1tZV3P33fN1gkyRB2LoRL+RR3f76m0HPHaby6F4Z5xr9Fv1URmATlRRUIpRQ==",
+        "sha256": "99fcc68996b961bb740d1fff1c2c17e4c2df9cd7b11415e32111bcb1331b7bf9",
+        "metadataSha256": "53455639fbe8f849efe2746d81839aa6f90f2d069944339c0264d7e08b1f15a9",
+        "collectedAt": "2026-12-20T14:23:36.447Z",
+        "repo": "syntax-tree/mdast-util-gfm-table"
+      },
+      "before": {
+        "name": "mdast-util-to-markdown",
+        "version": "0.6.5",
+        "registry": "https://registry.npmjs.org/mdast-util-to-markdown/0.6.5",
+        "tarball": "https://registry.npmjs.org/mdast-util-to-markdown/-/mdast-util-to-markdown-0.6.5.tgz",
+        "integrity": "sha512-XeV9sDE7ZlOQvs45C9UKMtfTcctcaj/pGwH8YLbMHoMOXNNCn2LsqVQOqrF1+/NU8lKDAqozme9SCXWyo9oAcQ==",
+        "sha256": "7aaaef587b67c72c2df2c613c965e79c6906e30b72b0f1234ea8aed604c509a7",
+        "metadataSha256": "8e630b733151b158d5fcbcbd45a3ef7f9098f7af6f0a1d985de8f8e1c0c23ac3",
+        "collectedAt": "2026-12-20T14:23:37.118Z",
+        "repo": "syntax-tree/mdast-util-to-markdown"
+      },
+      "after": {
+        "name": "mdast-util-to-markdown",
+        "version": "2.1.2",
+        "registry": "https://registry.npmjs.org/mdast-util-to-markdown/2.1.2",
+        "tarball": "https://registry.npmjs.org/mdast-util-to-markdown/-/mdast-util-to-markdown-2.1.2.tgz",
+        "integrity": "sha512-xj68wMTvGXVOKonmog6LwyJKrYXZPvlwabaryTjLh9LuvovB/KAH+kvi8Gjj+7rJjsFi23nkUxRQv1KqSroMqA==",
+        "sha256": "a6a431a90230e4d57ccb7440e5f2e62c84022b241f10ff64b7fa6f32d9e6ac95",
+        "metadataSha256": "ab900e8ed93f882ef7f0f2b6396c2e71c795293aeb712091d695146b997e3959",
+        "collectedAt": "2026-12-20T14:23:38.549Z",
+        "repo": "syntax-tree/mdast-util-to-markdown"
+      },
+      "files": [
+        "from-markdown.js",
+        "index.js",
+        "to-markdown.js"
+      ],
+      "pool": 4,
+      "risks": 4,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "entries": [
+        "property-information"
+      ],
+      "kinds": [
+        "import",
+        "call",
+        "member"
+      ],
+      "changes": [
+        {
+          "entry": "property-information",
+          "mode": "import",
+          "changes": [
+            {
+              "kind": "default_unavailable",
+              "exportName": "default"
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-18",
+      "client": "hast-util-to-dom",
+      "version": "2.0.0",
+      "packageName": "property-information",
+      "range": "^5.1.0",
+      "from": "5.6.0",
+      "to": "7.0.0",
+      "downstream": {
+        "name": "hast-util-to-dom",
+        "version": "2.0.0",
+        "registry": "https://registry.npmjs.org/hast-util-to-dom/2.0.0",
+        "tarball": "https://registry.npmjs.org/hast-util-to-dom/-/hast-util-to-dom-2.0.0.tgz",
+        "integrity": "sha512-yUf+w4VeqLzW0S6FJDBzrPZpFSA0ivMhR0NyfyON6bnsfwskdSUesXQbJC+lmFaoJOu3nWpoj7LSiQB4rZva/g==",
+        "sha256": "928a34df8c10b1bbd103c01d4d9667e459a324c529de6059a9485a437caf5ad0",
+        "metadataSha256": "b977570bb1aefd9bd6934ffa64287db20cf305d2f95e1253a65a9ad38a79a165",
+        "collectedAt": "2026-12-20T14:23:49.484Z",
+        "repo": "syntax-tree/hast-util-to-dom"
+      },
+      "before": {
+        "name": "property-information",
+        "version": "5.6.0",
+        "registry": "https://registry.npmjs.org/property-information/5.6.0",
+        "tarball": "https://registry.npmjs.org/property-information/-/property-information-5.6.0.tgz",
+        "integrity": "sha512-YUHSPk+A30YPv+0Qf8i9Mbfe/C0hdPXk1s1jPVToV8pk8BQtpw10ct89Eo7OWkutrwqvT0eicAxlOg3dOAu8JA==",
+        "sha256": "50829cc14003ccababc0738caab4035193685520e824a82bccf92f14143cac68",
+        "metadataSha256": "f5a03c38b37c5a0f428a9d026cfa85d5665b51a65d76f4e8290b1c44097fa5b8",
+        "collectedAt": "2026-12-20T14:23:44.601Z",
+        "repo": "wooorm/property-information"
+      },
+      "after": {
+        "name": "property-information",
+        "version": "7.0.0",
+        "registry": "https://registry.npmjs.org/property-information/7.0.0",
+        "tarball": "https://registry.npmjs.org/property-information/-/property-information-7.0.0.tgz",
+        "integrity": "sha512-7D/qOz/+Y4X/rzSB6jKxKUsQnphO046ei8qxG59mtM3RG3DHgTK81HrxrmoDVINJb8NKT5ZsRbwHvQ6B68Iyhg==",
+        "sha256": "e9c9fc56b2d73b742e4a8eacf3a2da8315b139ae27983db6d5ca58c3c00a7043",
+        "metadataSha256": "5ce634f01c410d7d27c0038b28fe490f66aa9548323dfa8356eaf380f2543019",
+        "collectedAt": "2026-12-20T14:23:45.306Z",
+        "repo": "wooorm/property-information"
+      },
+      "files": [
+        "dist/hast-util-to-dom.js",
+        "dist/hast-util-to-dom.mjs"
+      ],
+      "pool": 4,
+      "risks": 4,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "entries": [
+        "micromark/dist/tokenize/factory-space"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "micromark/dist/tokenize/factory-space",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-2",
+      "client": "micromark-extension-gfm-table",
+      "version": "0.4.3",
+      "packageName": "micromark",
+      "range": "~2.11.0",
+      "from": "2.11.4",
+      "to": "4.0.2",
+      "downstream": {
+        "name": "micromark-extension-gfm-table",
+        "version": "0.4.3",
+        "registry": "https://registry.npmjs.org/micromark-extension-gfm-table/0.4.3",
+        "tarball": "https://registry.npmjs.org/micromark-extension-gfm-table/-/micromark-extension-gfm-table-0.4.3.tgz",
+        "integrity": "sha512-hVGvESPq0fk6ALWtomcwmgLvH8ZSVpcPjzi0AjPclB9FsVRgMtGZkUcpE0zgjOCFAznKepF4z3hX8z6e3HODdA==",
+        "sha256": "0db609a7c236b9722199dd1d2550538a11626c8509ec157d9aa4c5e38a6044a5",
+        "metadataSha256": "08bda271f071c72bf40ce3a0d224182adbac15d7b2d861d23429f0728132b39c",
+        "collectedAt": "2026-12-20T14:23:30.758Z",
+        "repo": "micromark/micromark-extension-gfm-table"
+      },
+      "before": {
+        "name": "micromark",
+        "version": "2.11.4",
+        "registry": "https://registry.npmjs.org/micromark/2.11.4",
+        "tarball": "https://registry.npmjs.org/micromark/-/micromark-2.11.4.tgz",
+        "integrity": "sha512-+WoovN/ppKolQOFIAajxi7Lu9kInbPxFuTBVEavFcL8eAfVstoc5MocPmqBeAdBOJV00uaVjegzH4+MA0DN/uA==",
+        "sha256": "45d95b57f9d9c4353c19c672a32c432020e35e09459cdade51a9abde96936db7",
+        "metadataSha256": "993ec33f1ccd7f9fab4b36867edcef72e13ce3b356aae11728f3f6d2dc789464",
+        "collectedAt": "2026-12-20T14:23:28.702Z",
+        "repo": "micromark/micromark"
+      },
+      "after": {
+        "name": "micromark",
+        "version": "4.0.2",
+        "registry": "https://registry.npmjs.org/micromark/4.0.2",
+        "tarball": "https://registry.npmjs.org/micromark/-/micromark-4.0.2.tgz",
+        "integrity": "sha512-zpe98Q6kvavpCr1NPVSCMebCKfD7CA2NqZ+rykeNhONIJBpc1tFKt9hucLGwha3jNTNI8lHpctWJWoimVF4PfA==",
+        "sha256": "ddbea34c618d8b869600f2fdde7398526c40f6caf511fc6393877796459a7e66",
+        "metadataSha256": "c23b31cd9d8ed3dc753db99cf388d16b530809dfb03b30a5d5d491d31e664946",
+        "collectedAt": "2026-12-20T14:23:29.647Z",
+        "repo": "micromark/micromark.git#main"
+      },
+      "files": [
+        "html.js",
+        "index.js",
+        "syntax.js"
+      ],
+      "pool": 4,
+      "risks": 4,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "entries": [
+        "mdast-util-to-markdown/lib/handle/list-item"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "mdast-util-to-markdown/lib/handle/list-item",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-8",
+      "client": "mdast-util-gfm-task-list-item",
+      "version": "0.1.6",
+      "packageName": "mdast-util-to-markdown",
+      "range": "~0.6.0",
+      "from": "0.6.5",
+      "to": "2.1.2",
+      "downstream": {
+        "name": "mdast-util-gfm-task-list-item",
+        "version": "0.1.6",
+        "registry": "https://registry.npmjs.org/mdast-util-gfm-task-list-item/0.1.6",
+        "tarball": "https://registry.npmjs.org/mdast-util-gfm-task-list-item/-/mdast-util-gfm-task-list-item-0.1.6.tgz",
+        "integrity": "sha512-/d51FFIfPsSmCIRNp7E6pozM9z1GYPIkSy1urQ8s/o4TC22BZ7DqfHFWiqBD23bc7J3vV1Fc9O4QIHBlfuit8A==",
+        "sha256": "8b7bc792a649fd661ce46bbb19d3fc278c500f958ebfcb58c72965f8c270ce8b",
+        "metadataSha256": "705f1e1fa40b2cbfe3348b620dfdd7350193bba7e61cb3375c61b181e8194055",
+        "collectedAt": "2026-12-20T14:23:39.391Z",
+        "repo": "syntax-tree/mdast-util-gfm-task-list-item"
+      },
+      "before": {
+        "name": "mdast-util-to-markdown",
+        "version": "0.6.5",
+        "registry": "https://registry.npmjs.org/mdast-util-to-markdown/0.6.5",
+        "tarball": "https://registry.npmjs.org/mdast-util-to-markdown/-/mdast-util-to-markdown-0.6.5.tgz",
+        "integrity": "sha512-XeV9sDE7ZlOQvs45C9UKMtfTcctcaj/pGwH8YLbMHoMOXNNCn2LsqVQOqrF1+/NU8lKDAqozme9SCXWyo9oAcQ==",
+        "sha256": "7aaaef587b67c72c2df2c613c965e79c6906e30b72b0f1234ea8aed604c509a7",
+        "metadataSha256": "8e630b733151b158d5fcbcbd45a3ef7f9098f7af6f0a1d985de8f8e1c0c23ac3",
+        "collectedAt": "2026-12-20T14:23:37.118Z",
+        "repo": "syntax-tree/mdast-util-to-markdown"
+      },
+      "after": {
+        "name": "mdast-util-to-markdown",
+        "version": "2.1.2",
+        "registry": "https://registry.npmjs.org/mdast-util-to-markdown/2.1.2",
+        "tarball": "https://registry.npmjs.org/mdast-util-to-markdown/-/mdast-util-to-markdown-2.1.2.tgz",
+        "integrity": "sha512-xj68wMTvGXVOKonmog6LwyJKrYXZPvlwabaryTjLh9LuvovB/KAH+kvi8Gjj+7rJjsFi23nkUxRQv1KqSroMqA==",
+        "sha256": "a6a431a90230e4d57ccb7440e5f2e62c84022b241f10ff64b7fa6f32d9e6ac95",
+        "metadataSha256": "ab900e8ed93f882ef7f0f2b6396c2e71c795293aeb712091d695146b997e3959",
+        "collectedAt": "2026-12-20T14:23:38.549Z",
+        "repo": "syntax-tree/mdast-util-to-markdown"
+      },
+      "files": [
+        "from-markdown.js",
+        "index.js",
+        "to-markdown.js"
+      ],
+      "pool": 2,
+      "risks": 2,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "entries": [
+        "hast-util-is-element"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "hast-util-is-element",
+          "mode": "import",
+          "changes": []
+        }
+      ],
+      "caseId": "entries-19",
+      "client": "hast-util-to-text",
+      "version": "3.1.2",
+      "packageName": "hast-util-is-element",
+      "range": "^2.0.0",
+      "from": "2.1.3",
+      "to": "3.0.0",
+      "downstream": {
+        "name": "hast-util-to-text",
+        "version": "3.1.2",
+        "registry": "https://registry.npmjs.org/hast-util-to-text/3.1.2",
+        "tarball": "https://registry.npmjs.org/hast-util-to-text/-/hast-util-to-text-3.1.2.tgz",
+        "integrity": "sha512-tcllLfp23dJJ+ju5wCCZHVpzsQQ43+moJbqVX3jNWPB7z/KFC4FyZD6R7y94cHL6MQ33YtMZL8Z0aIXXI4XFTw==",
+        "sha256": "82e8af317f978807675d483d338a5dee7b21c67e717d01d4e72b07696185a2a8",
+        "metadataSha256": "2b8d9772fc50a65d0af847853a99dbc9265467efed5fc8ad5fe7f3d064105db2",
+        "collectedAt": "2026-12-20T14:23:50.370Z",
+        "repo": "syntax-tree/hast-util-to-text"
+      },
+      "before": {
+        "name": "hast-util-is-element",
+        "version": "2.1.3",
+        "registry": "https://registry.npmjs.org/hast-util-is-element/2.1.3",
+        "tarball": "https://registry.npmjs.org/hast-util-is-element/-/hast-util-is-element-2.1.3.tgz",
+        "integrity": "sha512-O1bKah6mhgEq2WtVMk+Ta5K7pPMqsBBlmzysLdcwKVrqzZQ0CHqUPiIVspNhAG1rvxpvJjtGee17XfauZYKqVA==",
+        "sha256": "5f42b7bc9dc23c9ed161f843b7af4f95a4b90327a296ca7b27a5440060182f3d",
+        "metadataSha256": "524502828f938f65398abc2d24abdf98aed21c8c9a606914f1dab004680dfe8c",
+        "collectedAt": "2026-12-20T14:23:51.986Z",
+        "repo": "syntax-tree/hast-util-is-element"
+      },
+      "after": {
+        "name": "hast-util-is-element",
+        "version": "3.0.0",
+        "registry": "https://registry.npmjs.org/hast-util-is-element/3.0.0",
+        "tarball": "https://registry.npmjs.org/hast-util-is-element/-/hast-util-is-element-3.0.0.tgz",
+        "integrity": "sha512-Val9mnv2IWpLbNPqc/pUem+a7Ipj2aHacCwgNfTiK0vJKl0LF+4Ba4+v1oPHFpf3bLYmreq0/l3Gud9S5OH42g==",
+        "sha256": "7cae5b84402bfed675a0c2c25cf8b3c7d09487e87fa715ae467771f8d150ddee",
+        "metadataSha256": "0db18ff4513c0619d080e118d5fae672bd2b3d0b107253de6c7c8abe50f3acdc",
+        "collectedAt": "2026-12-20T14:23:53.759Z",
+        "repo": "syntax-tree/hast-util-is-element"
+      },
+      "files": [
+        "index.js",
+        "lib/index.js"
+      ],
+      "pool": 7,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset"
+      ]
+    },
+    {
+      "entries": [
+        "bcp-47-match"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "bcp-47-match",
+          "mode": "import",
+          "changes": []
+        }
+      ],
+      "caseId": "entries-20",
+      "client": "hast-util-select",
+      "version": "5.0.5",
+      "packageName": "bcp-47-match",
+      "range": "^2.0.0",
+      "from": "2.0.3",
+      "to": "3.0.0",
+      "downstream": {
+        "name": "hast-util-select",
+        "version": "5.0.5",
+        "registry": "https://registry.npmjs.org/hast-util-select/5.0.5",
+        "tarball": "https://registry.npmjs.org/hast-util-select/-/hast-util-select-5.0.5.tgz",
+        "integrity": "sha512-QQhWMhgTFRhCaQdgTKzZ5g31GLQ9qRb1hZtDPMqQaOhpLBziWcshUS0uCR5IJ0U1jrK/mxg35fmcq+Dp/Cy2Aw==",
+        "sha256": "86c0024813029676469e4edfddbedee40905e6ed0a06aab8915ba8faeb2d4926",
+        "metadataSha256": "a846029365f5206921f7de4f80fe410bed190cc02b71c8cb687c04baf8f9a311",
+        "collectedAt": "2026-12-20T14:23:54.878Z",
+        "repo": "syntax-tree/hast-util-select"
+      },
+      "before": {
+        "name": "bcp-47-match",
+        "version": "2.0.3",
+        "registry": "https://registry.npmjs.org/bcp-47-match/2.0.3",
+        "tarball": "https://registry.npmjs.org/bcp-47-match/-/bcp-47-match-2.0.3.tgz",
+        "integrity": "sha512-JtTezzbAibu8G0R9op9zb3vcWZd9JF6M0xOYGPn0fNCd7wOpRB1mU2mH9T8gaBGbAAyIIVgB2G7xG0GP98zMAQ==",
+        "sha256": "7e6ccde5bbfe3e633dd154fe74ca2130caf1de11b640febada3fce2852cd1ce6",
+        "metadataSha256": "a1454de181cff78cc7a9122798028123dfd7b5c637f456f62b3770f754d2971a",
+        "collectedAt": "2026-12-20T14:23:55.888Z",
+        "repo": "wooorm/bcp-47-match"
+      },
+      "after": {
+        "name": "bcp-47-match",
+        "version": "3.0.0",
+        "registry": "https://registry.npmjs.org/bcp-47-match/3.0.0",
+        "tarball": "https://registry.npmjs.org/bcp-47-match/-/bcp-47-match-3.0.0.tgz",
+        "integrity": "sha512-uwPxc1+D4ARZZXFRL5PDUv4QwUXVTXM58FarV9lL0I1iOmSBqWEaRyjxYHtDAb5ine+cOmX2WxqJAz1JRQ8yyQ==",
+        "sha256": "6a437202c71aef0b26e8534eb5b1af664254fb23aad0edfd5ca943c3d22b7578",
+        "metadataSha256": "b0cacb2be5701c095e4c5cfbbabe31c3ec53bf53f9120f32cb0b8c5af511a067",
+        "collectedAt": "2026-12-20T14:23:57.480Z",
+        "repo": "wooorm/bcp-47-match"
+      },
+      "files": [
+        "lib/attribute.js",
+        "lib/class-name.js",
+        "lib/enter-state.js",
+        "lib/id.js",
+        "index.js",
+        "lib/index.js",
+        "lib/name.js",
+        "lib/parse.js",
+        "lib/pseudo.js",
+        "lib/test.js",
+        "lib/types.js",
+        "lib/walk.js"
+      ],
+      "pool": 2,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset",
+        "reexport"
+      ]
+    },
+    {
+      "entries": [
+        "unist-util-is"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "unist-util-is",
+          "mode": "import",
+          "changes": []
+        }
+      ],
+      "caseId": "entries-21",
+      "client": "unist-util-visit-parents",
+      "version": "5.1.3",
+      "packageName": "unist-util-is",
+      "range": "^5.0.0",
+      "from": "5.2.1",
+      "to": "6.0.0",
+      "downstream": {
+        "name": "unist-util-visit-parents",
+        "version": "5.1.3",
+        "registry": "https://registry.npmjs.org/unist-util-visit-parents/5.1.3",
+        "tarball": "https://registry.npmjs.org/unist-util-visit-parents/-/unist-util-visit-parents-5.1.3.tgz",
+        "integrity": "sha512-x6+y8g7wWMyQhL1iZfhIPhDAs7Xwbn9nRosDXl7qoPTSCy0yNxnKc+hWokFifWQIDGi154rdUqKvbCa4+1kLhg==",
+        "sha256": "922b00076ef940ca9daa6bce4aad02a0e137190db6becf17e1daaee76b273af8",
+        "metadataSha256": "fbe87bd818a8601b6056f9fff3b968c1ad492923c526d59463398c8b743ce6a1",
+        "collectedAt": "2026-12-20T14:23:58.401Z",
+        "repo": "syntax-tree/unist-util-visit-parents"
+      },
+      "before": {
+        "name": "unist-util-is",
+        "version": "5.2.1",
+        "registry": "https://registry.npmjs.org/unist-util-is/5.2.1",
+        "tarball": "https://registry.npmjs.org/unist-util-is/-/unist-util-is-5.2.1.tgz",
+        "integrity": "sha512-u9njyyfEh43npf1M+yGKDGVPbY/JWEemg5nH05ncKPfi+kBbKBJoTdsogMu33uhytuLlv9y0O7GH7fEdwLdLQw==",
+        "sha256": "09f7c0515a6fcb0801d699bb5843f2899f101708013e6d275263333b900e3e39",
+        "metadataSha256": "65179e7deae78b20916f9a9e38f3a7753640cf7dd7aecb4bfd97d588746043d2",
+        "collectedAt": "2026-12-20T14:23:59.606Z",
+        "repo": "syntax-tree/unist-util-is"
+      },
+      "after": {
+        "name": "unist-util-is",
+        "version": "6.0.0",
+        "registry": "https://registry.npmjs.org/unist-util-is/6.0.0",
+        "tarball": "https://registry.npmjs.org/unist-util-is/-/unist-util-is-6.0.0.tgz",
+        "integrity": "sha512-2qCTHimwdxLfz+YzdGfkqNlH0tLi9xjTnHddPmJwtIG9MGsdbutfTc4P+haPD7l7Cjxf/WZj+we5qfVPvvxfYw==",
+        "sha256": "36e2b27cf1e9e2096f6fdec2d0aa19890b8b1557b292e4a87e4f329fc1bd8cb8",
+        "metadataSha256": "66234a512b0e288dbef20988609c244744322b3ac1c71f793d0e6b4570f034c5",
+        "collectedAt": "2026-12-20T14:24:00.277Z",
+        "repo": "syntax-tree/unist-util-is"
+      },
+      "files": [
+        "lib/color.browser.js",
+        "lib/color.js",
+        "index.js",
+        "lib/index.js"
+      ],
+      "pool": 2,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset"
+      ]
+    },
+    {
+      "entries": [
+        "mdast-util-definitions"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "mdast-util-definitions",
+          "mode": "import",
+          "changes": []
+        }
+      ],
+      "caseId": "entries-23",
+      "client": "mdast-util-to-hast",
+      "version": "12.3.0",
+      "packageName": "mdast-util-definitions",
+      "range": "^5.0.0",
+      "from": "5.1.2",
+      "to": "6.0.0",
+      "downstream": {
+        "name": "mdast-util-to-hast",
+        "version": "12.3.0",
+        "registry": "https://registry.npmjs.org/mdast-util-to-hast/12.3.0",
+        "tarball": "https://registry.npmjs.org/mdast-util-to-hast/-/mdast-util-to-hast-12.3.0.tgz",
+        "integrity": "sha512-pits93r8PhnIoU4Vy9bjW39M2jJ6/tdHyja9rrot9uujkN7UTU9SDnE6WNJz/IGyQk3XHX6yNNtrBH6cQzm8Hw==",
+        "sha256": "6e965000c0f87fc94b36f3efd2f091fefdfa766fe5dce941ce1ccddd143cd165",
+        "metadataSha256": "1bea27b0c53524a9e587609a5e7fc04d70e1f0450ffbbc85103df83bf33751ef",
+        "collectedAt": "2026-12-20T14:24:03.744Z",
+        "repo": "syntax-tree/mdast-util-to-hast"
+      },
+      "before": {
+        "name": "mdast-util-definitions",
+        "version": "5.1.2",
+        "registry": "https://registry.npmjs.org/mdast-util-definitions/5.1.2",
+        "tarball": "https://registry.npmjs.org/mdast-util-definitions/-/mdast-util-definitions-5.1.2.tgz",
+        "integrity": "sha512-8SVPMuHqlPME/z3gqVwWY4zVXn8lqKv/pAhC57FuJ40ImXyBpmO5ukh98zB2v7Blql2FiHjHv9LVztSIqjY+MA==",
+        "sha256": "eef7f46abe9793361cd5b82f34b5fa9edaa9544a906af13bdaefdc66c97950eb",
+        "metadataSha256": "c69fa3d2921ad7b166e9bfc8257f83a330ad99ba03ac45004c8599df10fe3f94",
+        "collectedAt": "2026-12-20T14:24:05.416Z",
+        "repo": "syntax-tree/mdast-util-definitions"
+      },
+      "after": {
+        "name": "mdast-util-definitions",
+        "version": "6.0.0",
+        "registry": "https://registry.npmjs.org/mdast-util-definitions/6.0.0",
+        "tarball": "https://registry.npmjs.org/mdast-util-definitions/-/mdast-util-definitions-6.0.0.tgz",
+        "integrity": "sha512-scTllyX6pnYNZH/AIp/0ePz6s4cZtARxImwoPJ7kS42n+MnVsI4XbnG6d4ibehRIldYMWM2LD7ImQblVhUejVQ==",
+        "sha256": "54b920d2fd3990dfcdd1161035ac612f33c42288f890587077c9f0bf351e4153",
+        "metadataSha256": "22b4026277f24620ac774eb74e7cff2dc8e23be8cc37c345691f73987e475eb7",
+        "collectedAt": "2026-12-20T14:24:06.686Z",
+        "repo": "syntax-tree/mdast-util-definitions"
+      },
+      "files": [
+        "lib/handlers/blockquote.js",
+        "lib/handlers/break.js",
+        "lib/handlers/code.js",
+        "lib/handlers/delete.js",
+        "lib/handlers/emphasis.js",
+        "lib/footer.js",
+        "lib/handlers/footnote-reference.js",
+        "lib/handlers/footnote.js",
+        "lib/handlers/heading.js",
+        "lib/handlers/html.js",
+        "lib/handlers/image-reference.js",
+        "lib/handlers/image.js",
+        "index.js",
+        "lib/handlers/index.js",
+        "lib/index.js",
+        "lib/handlers/inline-code.js",
+        "lib/handlers/link-reference.js",
+        "lib/handlers/link.js",
+        "lib/handlers/list-item.js",
+        "lib/handlers/list.js",
+        "lib/handlers/paragraph.js",
+        "lib/revert.js",
+        "lib/handlers/root.js",
+        "lib/state.js",
+        "lib/handlers/strong.js",
+        "lib/handlers/table-cell.js",
+        "lib/handlers/table-row.js",
+        "lib/handlers/table.js",
+        "lib/handlers/text.js",
+        "lib/handlers/thematic-break.js"
+      ],
+      "pool": 2,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset"
+      ]
+    },
+    {
+      "entries": [
+        "mdast-util-from-markdown"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "mdast-util-from-markdown",
+          "mode": "import",
+          "changes": []
+        }
+      ],
+      "caseId": "entries-24",
+      "client": "remark-parse",
+      "version": "10.0.2",
+      "packageName": "mdast-util-from-markdown",
+      "range": "^1.0.0",
+      "from": "1.3.1",
+      "to": "2.0.2",
+      "downstream": {
+        "name": "remark-parse",
+        "version": "10.0.2",
+        "registry": "https://registry.npmjs.org/remark-parse/10.0.2",
+        "tarball": "https://registry.npmjs.org/remark-parse/-/remark-parse-10.0.2.tgz",
+        "integrity": "sha512-3ydxgHa/ZQzG8LvC7jTXccARYDcRld3VfcgIIFs7bI6vbRSxJJmzgLEIIoYKyrfhaY+ujuWaf/PJiMZXoiCXgw==",
+        "sha256": "bef13218fb34e4fe86297c1963e9b99f432c21a7d294473e9697bed0a327e375",
+        "metadataSha256": "f416547e001d63c65bb779ff086c6e9aca6d2257ec68b8c588bb0c954dd06e43",
+        "collectedAt": "2026-12-20T14:24:07.696Z",
+        "repo": "remarkjs/remark.git#main"
+      },
+      "before": {
+        "name": "mdast-util-from-markdown",
+        "version": "1.3.1",
+        "registry": "https://registry.npmjs.org/mdast-util-from-markdown/1.3.1",
+        "tarball": "https://registry.npmjs.org/mdast-util-from-markdown/-/mdast-util-from-markdown-1.3.1.tgz",
+        "integrity": "sha512-4xTO/M8c82qBcnQc1tgpNtubGUW/Y1tBQ1B0i5CtSoelOLKFYlElIr3bvgREYYO5iRqbMY1YuqZng0GVOI8Qww==",
+        "sha256": "bf465a7f059ef7d69f86bacb7f1121817e892a29dff78907bf2c54ca723cd477",
+        "metadataSha256": "adcec0e53d5da6bdb6a8b58588a4285f6b3a8e746dc5195db61b9dfac2f3e6c1",
+        "collectedAt": "2026-12-20T14:24:08.536Z",
+        "repo": "syntax-tree/mdast-util-from-markdown"
+      },
+      "after": {
+        "name": "mdast-util-from-markdown",
+        "version": "2.0.2",
+        "registry": "https://registry.npmjs.org/mdast-util-from-markdown/2.0.2",
+        "tarball": "https://registry.npmjs.org/mdast-util-from-markdown/-/mdast-util-from-markdown-2.0.2.tgz",
+        "integrity": "sha512-uZhTV/8NBuw0WHkPTrCqDOl0zVe1BIng5ZtHoDk49ME1qqcjYmmLmOf0gELgcRMxN4w2iuIeVso5/6QymSrgmA==",
+        "sha256": "659d23cf18c294fc0a421c29cd83ee7cb18567eb7df20d4d4e07d1d3dc1dff90",
+        "metadataSha256": "9c4e3ed2fa979a7d02d0331e2dde3f979e2c501fb7b653c5e25baaaa18295ea9",
+        "collectedAt": "2026-12-20T14:24:09.332Z",
+        "repo": "syntax-tree/mdast-util-from-markdown"
+      },
+      "files": [
+        "index.js",
+        "lib/index.js"
+      ],
+      "pool": 2,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "client": "micromark-extension-frontmatter",
+      "reason": "range"
+    },
+    {
+      "client": "mdast-util-directive",
+      "reason": "range"
+    },
+    {
+      "client": "hast-util-to-hyperscript",
+      "reason": "registry_failed"
+    },
+    {
+      "client": "hast-util-to-mdast",
+      "reason": "range"
+    }
+  ],
+  "freeze": "b168b8ad7bb02c4b80af5cff522ee0473f30ece28881f2cf70f52cd782043418",
+  "code": {
+    "source.ts": "c6d20fbcca5cb71cda05c223cea8b72822226d9a18a84d5234ca12a92434e888",
+    "cases.ts": "039dd48494b99d9544950556355e91dee72dc79876b1035e28f20e46dda8280a",
+    "dispatch.ts": "7a39f0fef29d2e95535c5e7bbae681a338086f8f23652beb28eeea19caa46c10",
+    "../registry.ts": "cb1bea2aac8083d2fbec8b0b385fa37e0cf4a8b191aaa38dc0c20db920c59b48",
+    "../../evaluation/flash-budget.ts": "ed28bf95a2210980d990ffb17798ce9a60e79f29f6b8ee0768d06bc1a4455c66",
+    "../../../src/agent/model.ts": "faaddcb56b65be9a11d1443f66b4efc78ccc0432c0286867740e678be7e0c7ba",
+    "../../../src/analysis/frozen-program.ts": "b350717d606535098578924e37152607ef427fbd0d03b6399adf458d55f818e9"
+  },
+  "exclude": {
+    "packages": [
+      "mdast-util-from-markdown",
+      "micromark",
+      "micromark-extension-gfm-autolink-literal",
+      "mdast-util-gfm-footnote",
+      "mdast-util-to-markdown",
+      "hastscript",
+      "property-information",
+      "micromark-extension-gfm-task-list-item",
+      "mdast-util-mdx-jsx",
+      "mdast-util-math",
+      "hast-util-to-html",
+      "hast-util-from-parse5",
+      "hast-util-to-parse5",
+      "micromark-extension-math",
+      "mdast-util-gfm-table"
+    ],
+    "repositories": [
+      "syntax-tree/mdast-util-from-markdown",
+      "micromark/micromark",
+      "micromark/micromark.git#main",
+      "micromark/micromark-extension-gfm-autolink-literal",
+      "syntax-tree/mdast-util-gfm-footnote",
+      "syntax-tree/mdast-util-to-markdown",
+      "syntax-tree/hastscript",
+      "wooorm/property-information",
+      "micromark/micromark-extension-gfm-task-list-item",
+      "syntax-tree/mdast-util-mdx-jsx",
+      "syntax-tree/mdast-util-math",
+      "syntax-tree/hast-util-to-html",
+      "syntax-tree/hast-util-from-parse5",
+      "syntax-tree/hast-util-to-parse5",
+      "micromark/micromark-extension-math",
+      "syntax-tree/mdast-util-gfm-table"
+    ],
+    "screenedNames": [
+      "micromark"
+    ]
+  },
+  "sources": [
+    {
+      "entries": [
+        "micromark/dist/constant/assign",
+        "micromark/dist/constant/has-own-property",
+        "micromark/dist/util/normalize-identifier",
+        "micromark/dist/util/safe-from-int",
+        "micromark/dist/parse",
+        "micromark/dist/preprocess",
+        "micromark/dist/postprocess",
+        "micromark/dist/character/codes",
+        "micromark/dist/constant/constants",
+        "micromark/dist/constant/types"
+      ],
+      "kinds": [
+        "import",
+        "call",
+        "member"
+      ],
+      "changes": [
+        {
+          "entry": "micromark/dist/constant/assign",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/constant/has-own-property",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/util/normalize-identifier",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/util/safe-from-int",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/parse",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/preprocess",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/postprocess",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/character/codes",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/constant/constants",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/constant/types",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-1",
+      "client": "mdast-util-from-markdown",
+      "version": "0.8.5",
+      "packageName": "micromark",
+      "range": "~2.11.0",
+      "from": "2.11.4",
+      "to": "4.0.2",
+      "downstream": {
+        "name": "mdast-util-from-markdown",
+        "version": "0.8.5",
+        "registry": "https://registry.npmjs.org/mdast-util-from-markdown/0.8.5",
+        "tarball": "https://registry.npmjs.org/mdast-util-from-markdown/-/mdast-util-from-markdown-0.8.5.tgz",
+        "integrity": "sha512-2hkTXtYYnr+NubD/g6KGBS/0mFmBcifAsI0yIWRiRo0PjVs6SSOSOdtzbp6kSGnShDN6G5aWZpKQ2lWRy27mWQ==",
+        "sha256": "822c6c4d5db31ac2080aee4580a3103f7aa0502fbe3ecd3f9d568273772591a4",
+        "metadataSha256": "09699d06f65784f208459a11f4a92eafc59c51766806f8c67f72fe1e8dc3c048",
+        "collectedAt": "2026-12-20T14:23:26.520Z",
+        "repo": "syntax-tree/mdast-util-from-markdown"
+      },
+      "before": {
+        "name": "micromark",
+        "version": "2.11.4",
+        "registry": "https://registry.npmjs.org/micromark/2.11.4",
+        "tarball": "https://registry.npmjs.org/micromark/-/micromark-2.11.4.tgz",
+        "integrity": "sha512-+WoovN/ppKolQOFIAajxi7Lu9kInbPxFuTBVEavFcL8eAfVstoc5MocPmqBeAdBOJV00uaVjegzH4+MA0DN/uA==",
+        "sha256": "45d95b57f9d9c4353c19c672a32c432020e35e09459cdade51a9abde96936db7",
+        "metadataSha256": "993ec33f1ccd7f9fab4b36867edcef72e13ce3b356aae11728f3f6d2dc789464",
+        "collectedAt": "2026-12-20T14:23:28.702Z",
+        "repo": "micromark/micromark"
+      },
+      "after": {
+        "name": "micromark",
+        "version": "4.0.2",
+        "registry": "https://registry.npmjs.org/micromark/4.0.2",
+        "tarball": "https://registry.npmjs.org/micromark/-/micromark-4.0.2.tgz",
+        "integrity": "sha512-zpe98Q6kvavpCr1NPVSCMebCKfD7CA2NqZ+rykeNhONIJBpc1tFKt9hucLGwha3jNTNI8lHpctWJWoimVF4PfA==",
+        "sha256": "ddbea34c618d8b869600f2fdde7398526c40f6caf511fc6393877796459a7e66",
+        "metadataSha256": "c23b31cd9d8ed3dc753db99cf388d16b530809dfb03b30a5d5d491d31e664946",
+        "collectedAt": "2026-12-20T14:23:29.647Z",
+        "repo": "micromark/micromark.git#main"
+      },
+      "files": [
+        "dist/index.js",
+        "index.js",
+        "lib/index.js"
+      ],
+      "pool": 70,
+      "risks": 70,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "entries": [
+        "micromark/dist/util/normalize-uri",
+        "micromark/dist/character/ascii-alpha",
+        "micromark/dist/character/ascii-alphanumeric",
+        "micromark/dist/character/ascii-control",
+        "micromark/dist/character/markdown-line-ending",
+        "micromark/dist/character/unicode-punctuation",
+        "micromark/dist/character/unicode-whitespace"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "micromark/dist/util/normalize-uri",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/character/ascii-alpha",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/character/ascii-alphanumeric",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/character/ascii-control",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/character/markdown-line-ending",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/character/unicode-punctuation",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/character/unicode-whitespace",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-4",
+      "client": "micromark-extension-gfm-autolink-literal",
+      "version": "0.5.7",
+      "packageName": "micromark",
+      "range": "~2.11.3",
+      "from": "2.11.4",
+      "to": "4.0.2",
+      "downstream": {
+        "name": "micromark-extension-gfm-autolink-literal",
+        "version": "0.5.7",
+        "registry": "https://registry.npmjs.org/micromark-extension-gfm-autolink-literal/0.5.7",
+        "tarball": "https://registry.npmjs.org/micromark-extension-gfm-autolink-literal/-/micromark-extension-gfm-autolink-literal-0.5.7.tgz",
+        "integrity": "sha512-ePiDGH0/lhcngCe8FtH4ARFoxKTUelMp4L7Gg2pujYD5CSMb9PbblnyL+AAMud/SNMyusbS2XDSiPIRcQoNFAw==",
+        "sha256": "84403a9499cef346520e51c0e672f68c410d0a8017521813fce5efe191dab3d6",
+        "metadataSha256": "9c7471a30f152b6f79e11b463ed6a08e88e164554cd95968b1b92b89e4708b18",
+        "collectedAt": "2026-12-20T14:23:33.001Z",
+        "repo": "micromark/micromark-extension-gfm-autolink-literal"
+      },
+      "before": {
+        "name": "micromark",
+        "version": "2.11.4",
+        "registry": "https://registry.npmjs.org/micromark/2.11.4",
+        "tarball": "https://registry.npmjs.org/micromark/-/micromark-2.11.4.tgz",
+        "integrity": "sha512-+WoovN/ppKolQOFIAajxi7Lu9kInbPxFuTBVEavFcL8eAfVstoc5MocPmqBeAdBOJV00uaVjegzH4+MA0DN/uA==",
+        "sha256": "45d95b57f9d9c4353c19c672a32c432020e35e09459cdade51a9abde96936db7",
+        "metadataSha256": "993ec33f1ccd7f9fab4b36867edcef72e13ce3b356aae11728f3f6d2dc789464",
+        "collectedAt": "2026-12-20T14:23:28.702Z",
+        "repo": "micromark/micromark"
+      },
+      "after": {
+        "name": "micromark",
+        "version": "4.0.2",
+        "registry": "https://registry.npmjs.org/micromark/4.0.2",
+        "tarball": "https://registry.npmjs.org/micromark/-/micromark-4.0.2.tgz",
+        "integrity": "sha512-zpe98Q6kvavpCr1NPVSCMebCKfD7CA2NqZ+rykeNhONIJBpc1tFKt9hucLGwha3jNTNI8lHpctWJWoimVF4PfA==",
+        "sha256": "ddbea34c618d8b869600f2fdde7398526c40f6caf511fc6393877796459a7e66",
+        "metadataSha256": "c23b31cd9d8ed3dc753db99cf388d16b530809dfb03b30a5d5d491d31e664946",
+        "collectedAt": "2026-12-20T14:23:29.647Z",
+        "repo": "micromark/micromark.git#main"
+      },
+      "files": [
+        "html.js",
+        "index.js",
+        "syntax.js"
+      ],
+      "pool": 19,
+      "risks": 19,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "entries": [
+        "mdast-util-to-markdown/lib/util/association.js",
+        "mdast-util-to-markdown/lib/util/container-flow.js",
+        "mdast-util-to-markdown/lib/util/indent-lines.js",
+        "mdast-util-to-markdown/lib/util/safe.js",
+        "mdast-util-to-markdown/lib/util/track.js"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "mdast-util-to-markdown/lib/util/association.js",
+          "mode": "import",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "mdast-util-to-markdown/lib/util/container-flow.js",
+          "mode": "import",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "mdast-util-to-markdown/lib/util/indent-lines.js",
+          "mode": "import",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "mdast-util-to-markdown/lib/util/safe.js",
+          "mode": "import",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "mdast-util-to-markdown/lib/util/track.js",
+          "mode": "import",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-12",
+      "client": "mdast-util-gfm-footnote",
+      "version": "1.0.2",
+      "packageName": "mdast-util-to-markdown",
+      "range": "^1.3.0",
+      "from": "1.5.0",
+      "to": "2.1.2",
+      "downstream": {
+        "name": "mdast-util-gfm-footnote",
+        "version": "1.0.2",
+        "registry": "https://registry.npmjs.org/mdast-util-gfm-footnote/1.0.2",
+        "tarball": "https://registry.npmjs.org/mdast-util-gfm-footnote/-/mdast-util-gfm-footnote-1.0.2.tgz",
+        "integrity": "sha512-56D19KOGbE00uKVj3sgIykpwKL179QsVFwx/DCW0u/0+URsryacI4MAdNJl0dh+u2PSsD9FtxPFbHCzJ78qJFQ==",
+        "sha256": "340998f65933d1ce4346eef323fefba55a5d775e79f5670ae2063b7762801c5f",
+        "metadataSha256": "ee98eb12db1b50742dcb2641165f82da0be9890f4f0b08c6b912881ffcde9681",
+        "collectedAt": "2026-12-20T14:23:43.005Z",
+        "repo": "syntax-tree/mdast-util-gfm-footnote"
+      },
+      "before": {
+        "name": "mdast-util-to-markdown",
+        "version": "1.5.0",
+        "registry": "https://registry.npmjs.org/mdast-util-to-markdown/1.5.0",
+        "tarball": "https://registry.npmjs.org/mdast-util-to-markdown/-/mdast-util-to-markdown-1.5.0.tgz",
+        "integrity": "sha512-bbv7TPv/WC49thZPg3jXuqzuvI45IL2EVAr/KxF0BSdHsU0ceFHOmwQn6evxAh1GaoK/6GQ1wp4R4oW2+LFL/A==",
+        "sha256": "0deccd60207f7385e4d09b7e128ceb113e847c1c0b4d4497fcc2f0a15cd38067",
+        "metadataSha256": "7f845d27bb67b044530872d38d2707447e8fd723a9cadc8cf37469d2e211cbba",
+        "collectedAt": "2026-12-20T14:23:41.656Z",
+        "repo": "syntax-tree/mdast-util-to-markdown"
+      },
+      "after": {
+        "name": "mdast-util-to-markdown",
+        "version": "2.1.2",
+        "registry": "https://registry.npmjs.org/mdast-util-to-markdown/2.1.2",
+        "tarball": "https://registry.npmjs.org/mdast-util-to-markdown/-/mdast-util-to-markdown-2.1.2.tgz",
+        "integrity": "sha512-xj68wMTvGXVOKonmog6LwyJKrYXZPvlwabaryTjLh9LuvovB/KAH+kvi8Gjj+7rJjsFi23nkUxRQv1KqSroMqA==",
+        "sha256": "a6a431a90230e4d57ccb7440e5f2e62c84022b241f10ff64b7fa6f32d9e6ac95",
+        "metadataSha256": "ab900e8ed93f882ef7f0f2b6396c2e71c795293aeb712091d695146b997e3959",
+        "collectedAt": "2026-12-20T14:23:38.549Z",
+        "repo": "syntax-tree/mdast-util-to-markdown"
+      },
+      "files": [
+        "index.js",
+        "lib/index.js"
+      ],
+      "pool": 13,
+      "risks": 13,
+      "gaps": [
+        "published_js_subset"
+      ]
+    },
+    {
+      "entries": [
+        "property-information/find",
+        "property-information/normalize",
+        "property-information/html",
+        "property-information/svg"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "property-information/find",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "property-information/normalize",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "property-information/html",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "property-information/svg",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-13",
+      "client": "hastscript",
+      "version": "6.0.0",
+      "packageName": "property-information",
+      "range": "^5.0.0",
+      "from": "5.6.0",
+      "to": "7.0.0",
+      "downstream": {
+        "name": "hastscript",
+        "version": "6.0.0",
+        "registry": "https://registry.npmjs.org/hastscript/6.0.0",
+        "tarball": "https://registry.npmjs.org/hastscript/-/hastscript-6.0.0.tgz",
+        "integrity": "sha512-nDM6bvd7lIqDUiYEiu5Sl/+6ReP0BMk/2f4U/Rooccxkj0P5nm+acM5PrGJ/t5I8qPGiqZSE6hVAwZEdZIvP4w==",
+        "sha256": "81f0310d1665c0630b3d73cf97d4ed5970bbad66f6d264ad94c8310f252030b1",
+        "metadataSha256": "cc9ae0baa1c0a06cc50eeaafb9251ab7a8bb50367bd42f43de317c1698bcf2dd",
+        "collectedAt": "2026-12-20T14:23:43.954Z",
+        "repo": "syntax-tree/hastscript"
+      },
+      "before": {
+        "name": "property-information",
+        "version": "5.6.0",
+        "registry": "https://registry.npmjs.org/property-information/5.6.0",
+        "tarball": "https://registry.npmjs.org/property-information/-/property-information-5.6.0.tgz",
+        "integrity": "sha512-YUHSPk+A30YPv+0Qf8i9Mbfe/C0hdPXk1s1jPVToV8pk8BQtpw10ct89Eo7OWkutrwqvT0eicAxlOg3dOAu8JA==",
+        "sha256": "50829cc14003ccababc0738caab4035193685520e824a82bccf92f14143cac68",
+        "metadataSha256": "f5a03c38b37c5a0f428a9d026cfa85d5665b51a65d76f4e8290b1c44097fa5b8",
+        "collectedAt": "2026-12-20T14:23:44.601Z",
+        "repo": "wooorm/property-information"
+      },
+      "after": {
+        "name": "property-information",
+        "version": "7.0.0",
+        "registry": "https://registry.npmjs.org/property-information/7.0.0",
+        "tarball": "https://registry.npmjs.org/property-information/-/property-information-7.0.0.tgz",
+        "integrity": "sha512-7D/qOz/+Y4X/rzSB6jKxKUsQnphO046ei8qxG59mtM3RG3DHgTK81HrxrmoDVINJb8NKT5ZsRbwHvQ6B68Iyhg==",
+        "sha256": "e9c9fc56b2d73b742e4a8eacf3a2da8315b139ae27983db6d5ca58c3c00a7043",
+        "metadataSha256": "5ce634f01c410d7d27c0038b28fe490f66aa9548323dfa8356eaf380f2543019",
+        "collectedAt": "2026-12-20T14:23:45.306Z",
+        "repo": "wooorm/property-information"
+      },
+      "files": [
+        "factory.js",
+        "html.js",
+        "index.js",
+        "svg.js"
+      ],
+      "pool": 7,
+      "risks": 7,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "entries": [
+        "micromark/dist/character/markdown-line-ending-or-space",
+        "micromark/dist/tokenize/factory-space",
+        "micromark/dist/util/prefix-size"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "micromark/dist/character/markdown-line-ending-or-space",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/tokenize/factory-space",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/util/prefix-size",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-3",
+      "client": "micromark-extension-gfm-task-list-item",
+      "version": "0.3.3",
+      "packageName": "micromark",
+      "range": "~2.11.0",
+      "from": "2.11.4",
+      "to": "4.0.2",
+      "downstream": {
+        "name": "micromark-extension-gfm-task-list-item",
+        "version": "0.3.3",
+        "registry": "https://registry.npmjs.org/micromark-extension-gfm-task-list-item/0.3.3",
+        "tarball": "https://registry.npmjs.org/micromark-extension-gfm-task-list-item/-/micromark-extension-gfm-task-list-item-0.3.3.tgz",
+        "integrity": "sha512-0zvM5iSLKrc/NQl84pZSjGo66aTGd57C1idmlWmE87lkMcXrTxg1uXa/nXomxJytoje9trP0NDLvw4bZ/Z/XCQ==",
+        "sha256": "5bcd9849934244045da67b99e772adf3d23e99b57100d73b1ac0e476eeb71d4b",
+        "metadataSha256": "1434eb879dd49233c531efa92ae422c465514346879bce33f12d9dcebec91acf",
+        "collectedAt": "2026-12-20T14:23:31.801Z",
+        "repo": "micromark/micromark-extension-gfm-task-list-item"
+      },
+      "before": {
+        "name": "micromark",
+        "version": "2.11.4",
+        "registry": "https://registry.npmjs.org/micromark/2.11.4",
+        "tarball": "https://registry.npmjs.org/micromark/-/micromark-2.11.4.tgz",
+        "integrity": "sha512-+WoovN/ppKolQOFIAajxi7Lu9kInbPxFuTBVEavFcL8eAfVstoc5MocPmqBeAdBOJV00uaVjegzH4+MA0DN/uA==",
+        "sha256": "45d95b57f9d9c4353c19c672a32c432020e35e09459cdade51a9abde96936db7",
+        "metadataSha256": "993ec33f1ccd7f9fab4b36867edcef72e13ce3b356aae11728f3f6d2dc789464",
+        "collectedAt": "2026-12-20T14:23:28.702Z",
+        "repo": "micromark/micromark"
+      },
+      "after": {
+        "name": "micromark",
+        "version": "4.0.2",
+        "registry": "https://registry.npmjs.org/micromark/4.0.2",
+        "tarball": "https://registry.npmjs.org/micromark/-/micromark-4.0.2.tgz",
+        "integrity": "sha512-zpe98Q6kvavpCr1NPVSCMebCKfD7CA2NqZ+rykeNhONIJBpc1tFKt9hucLGwha3jNTNI8lHpctWJWoimVF4PfA==",
+        "sha256": "ddbea34c618d8b869600f2fdde7398526c40f6caf511fc6393877796459a7e66",
+        "metadataSha256": "c23b31cd9d8ed3dc753db99cf388d16b530809dfb03b30a5d5d491d31e664946",
+        "collectedAt": "2026-12-20T14:23:29.647Z",
+        "repo": "micromark/micromark.git#main"
+      },
+      "files": [
+        "html.js",
+        "index.js",
+        "syntax.js"
+      ],
+      "pool": 6,
+      "risks": 6,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "entries": [
+        "mdast-util-to-markdown/lib/util/container-flow",
+        "mdast-util-to-markdown/lib/util/container-phrasing",
+        "mdast-util-to-markdown/lib/util/check-quote"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "mdast-util-to-markdown/lib/util/container-flow",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "mdast-util-to-markdown/lib/util/container-phrasing",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "mdast-util-to-markdown/lib/util/check-quote",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-9",
+      "client": "mdast-util-mdx-jsx",
+      "version": "0.1.4",
+      "packageName": "mdast-util-to-markdown",
+      "range": "^0.6.0",
+      "from": "0.6.5",
+      "to": "2.1.2",
+      "downstream": {
+        "name": "mdast-util-mdx-jsx",
+        "version": "0.1.4",
+        "registry": "https://registry.npmjs.org/mdast-util-mdx-jsx/0.1.4",
+        "tarball": "https://registry.npmjs.org/mdast-util-mdx-jsx/-/mdast-util-mdx-jsx-0.1.4.tgz",
+        "integrity": "sha512-67KOAvCmypBSpr+AJEAVQg1Obig5Wnguo4ETTxASe5WVP4TLt57bZjDX/9EW5sWYQsO4gPqLxkUOlypVn5rkhg==",
+        "sha256": "905ee783ccd4465eb2a9ebe99455d5df40759e03126cb470496dacee46b8d892",
+        "metadataSha256": "063a1a26f350c0ac14003ec56b616beb84ad60cc4aae209c3f337a8fcde9bf91",
+        "collectedAt": "2026-12-20T14:23:40.179Z",
+        "repo": "syntax-tree/mdast-util-mdx-jsx"
+      },
+      "before": {
+        "name": "mdast-util-to-markdown",
+        "version": "0.6.5",
+        "registry": "https://registry.npmjs.org/mdast-util-to-markdown/0.6.5",
+        "tarball": "https://registry.npmjs.org/mdast-util-to-markdown/-/mdast-util-to-markdown-0.6.5.tgz",
+        "integrity": "sha512-XeV9sDE7ZlOQvs45C9UKMtfTcctcaj/pGwH8YLbMHoMOXNNCn2LsqVQOqrF1+/NU8lKDAqozme9SCXWyo9oAcQ==",
+        "sha256": "7aaaef587b67c72c2df2c613c965e79c6906e30b72b0f1234ea8aed604c509a7",
+        "metadataSha256": "8e630b733151b158d5fcbcbd45a3ef7f9098f7af6f0a1d985de8f8e1c0c23ac3",
+        "collectedAt": "2026-12-20T14:23:37.118Z",
+        "repo": "syntax-tree/mdast-util-to-markdown"
+      },
+      "after": {
+        "name": "mdast-util-to-markdown",
+        "version": "2.1.2",
+        "registry": "https://registry.npmjs.org/mdast-util-to-markdown/2.1.2",
+        "tarball": "https://registry.npmjs.org/mdast-util-to-markdown/-/mdast-util-to-markdown-2.1.2.tgz",
+        "integrity": "sha512-xj68wMTvGXVOKonmog6LwyJKrYXZPvlwabaryTjLh9LuvovB/KAH+kvi8Gjj+7rJjsFi23nkUxRQv1KqSroMqA==",
+        "sha256": "a6a431a90230e4d57ccb7440e5f2e62c84022b241f10ff64b7fa6f32d9e6ac95",
+        "metadataSha256": "ab900e8ed93f882ef7f0f2b6396c2e71c795293aeb712091d695146b997e3959",
+        "collectedAt": "2026-12-20T14:23:38.549Z",
+        "repo": "syntax-tree/mdast-util-to-markdown"
+      },
+      "files": [
+        "from-markdown.js",
+        "index.js",
+        "to-markdown.js"
+      ],
+      "pool": 6,
+      "risks": 6,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "entries": [
+        "mdast-util-to-markdown/lib/util/safe.js",
+        "mdast-util-to-markdown/lib/util/track.js",
+        "mdast-util-to-markdown/lib/util/pattern-compile.js"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "mdast-util-to-markdown/lib/util/safe.js",
+          "mode": "import",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "mdast-util-to-markdown/lib/util/track.js",
+          "mode": "import",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "mdast-util-to-markdown/lib/util/pattern-compile.js",
+          "mode": "import",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-11",
+      "client": "mdast-util-math",
+      "version": "2.0.2",
+      "packageName": "mdast-util-to-markdown",
+      "range": "^1.3.0",
+      "from": "1.5.0",
+      "to": "2.1.2",
+      "downstream": {
+        "name": "mdast-util-math",
+        "version": "2.0.2",
+        "registry": "https://registry.npmjs.org/mdast-util-math/2.0.2",
+        "tarball": "https://registry.npmjs.org/mdast-util-math/-/mdast-util-math-2.0.2.tgz",
+        "integrity": "sha512-8gmkKVp9v6+Tgjtq6SYx9kGPpTf6FVYRa53/DLh479aldR9AyP48qeVOgNZ5X7QUK7nOy4yw7vg6mbiGcs9jWQ==",
+        "sha256": "6600e5badd1e230dc07741304dae98a23b5ef35a40acc85510d5950eb2c673aa",
+        "metadataSha256": "382072c087e74fbb9976a6ad5d650860bc219d8ad650bbb39e0fed19e2084708",
+        "collectedAt": "2026-12-20T14:23:42.359Z",
+        "repo": "syntax-tree/mdast-util-math"
+      },
+      "before": {
+        "name": "mdast-util-to-markdown",
+        "version": "1.5.0",
+        "registry": "https://registry.npmjs.org/mdast-util-to-markdown/1.5.0",
+        "tarball": "https://registry.npmjs.org/mdast-util-to-markdown/-/mdast-util-to-markdown-1.5.0.tgz",
+        "integrity": "sha512-bbv7TPv/WC49thZPg3jXuqzuvI45IL2EVAr/KxF0BSdHsU0ceFHOmwQn6evxAh1GaoK/6GQ1wp4R4oW2+LFL/A==",
+        "sha256": "0deccd60207f7385e4d09b7e128ceb113e847c1c0b4d4497fcc2f0a15cd38067",
+        "metadataSha256": "7f845d27bb67b044530872d38d2707447e8fd723a9cadc8cf37469d2e211cbba",
+        "collectedAt": "2026-12-20T14:23:41.656Z",
+        "repo": "syntax-tree/mdast-util-to-markdown"
+      },
+      "after": {
+        "name": "mdast-util-to-markdown",
+        "version": "2.1.2",
+        "registry": "https://registry.npmjs.org/mdast-util-to-markdown/2.1.2",
+        "tarball": "https://registry.npmjs.org/mdast-util-to-markdown/-/mdast-util-to-markdown-2.1.2.tgz",
+        "integrity": "sha512-xj68wMTvGXVOKonmog6LwyJKrYXZPvlwabaryTjLh9LuvovB/KAH+kvi8Gjj+7rJjsFi23nkUxRQv1KqSroMqA==",
+        "sha256": "a6a431a90230e4d57ccb7440e5f2e62c84022b241f10ff64b7fa6f32d9e6ac95",
+        "metadataSha256": "ab900e8ed93f882ef7f0f2b6396c2e71c795293aeb712091d695146b997e3959",
+        "collectedAt": "2026-12-20T14:23:38.549Z",
+        "repo": "syntax-tree/mdast-util-to-markdown"
+      },
+      "files": [
+        "index.js",
+        "lib/index.js"
+      ],
+      "pool": 6,
+      "risks": 6,
+      "gaps": [
+        "published_js_subset"
+      ]
+    },
+    {
+      "entries": [
+        "property-information/svg",
+        "property-information/find",
+        "property-information/html"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "property-information/svg",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "property-information/find",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "property-information/html",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-14",
+      "client": "hast-util-to-html",
+      "version": "7.1.3",
+      "packageName": "property-information",
+      "range": "^5.0.0",
+      "from": "5.6.0",
+      "to": "7.0.0",
+      "downstream": {
+        "name": "hast-util-to-html",
+        "version": "7.1.3",
+        "registry": "https://registry.npmjs.org/hast-util-to-html/7.1.3",
+        "tarball": "https://registry.npmjs.org/hast-util-to-html/-/hast-util-to-html-7.1.3.tgz",
+        "integrity": "sha512-yk2+1p3EJTEE9ZEUkgHsUSVhIpCsL/bvT8E5GzmWc+N1Po5gBw+0F8bo7dpxXR0nu0bQVxVZGX2lBGF21CmeDw==",
+        "sha256": "4e08c6c664d10b95c0c950da57913b722d8b05ed1ba25c8efb46251e7a0c9dd7",
+        "metadataSha256": "855c7516b711e3dab53bccd28916a16769cced0104c325d51adf1a0c64c7e391",
+        "collectedAt": "2026-12-20T14:23:46.089Z",
+        "repo": "syntax-tree/hast-util-to-html"
+      },
+      "before": {
+        "name": "property-information",
+        "version": "5.6.0",
+        "registry": "https://registry.npmjs.org/property-information/5.6.0",
+        "tarball": "https://registry.npmjs.org/property-information/-/property-information-5.6.0.tgz",
+        "integrity": "sha512-YUHSPk+A30YPv+0Qf8i9Mbfe/C0hdPXk1s1jPVToV8pk8BQtpw10ct89Eo7OWkutrwqvT0eicAxlOg3dOAu8JA==",
+        "sha256": "50829cc14003ccababc0738caab4035193685520e824a82bccf92f14143cac68",
+        "metadataSha256": "f5a03c38b37c5a0f428a9d026cfa85d5665b51a65d76f4e8290b1c44097fa5b8",
+        "collectedAt": "2026-12-20T14:23:44.601Z",
+        "repo": "wooorm/property-information"
+      },
+      "after": {
+        "name": "property-information",
+        "version": "7.0.0",
+        "registry": "https://registry.npmjs.org/property-information/7.0.0",
+        "tarball": "https://registry.npmjs.org/property-information/-/property-information-7.0.0.tgz",
+        "integrity": "sha512-7D/qOz/+Y4X/rzSB6jKxKUsQnphO046ei8qxG59mtM3RG3DHgTK81HrxrmoDVINJb8NKT5ZsRbwHvQ6B68Iyhg==",
+        "sha256": "e9c9fc56b2d73b742e4a8eacf3a2da8315b139ae27983db6d5ca58c3c00a7043",
+        "metadataSha256": "5ce634f01c410d7d27c0038b28fe490f66aa9548323dfa8356eaf380f2543019",
+        "collectedAt": "2026-12-20T14:23:45.306Z",
+        "repo": "wooorm/property-information"
+      },
+      "files": [
+        "lib/all.js",
+        "lib/omission/closing.js",
+        "lib/comment.js",
+        "lib/omission/util/comment.js",
+        "lib/constants.js",
+        "lib/doctype.js",
+        "lib/element.js",
+        "index.js",
+        "lib/index.js",
+        "lib/omission/index.js",
+        "lib/omission/omission.js",
+        "lib/one.js",
+        "lib/omission/opening.js",
+        "lib/raw.js",
+        "lib/omission/util/siblings.js",
+        "lib/text.js",
+        "lib/omission/util/white-space-start.js"
+      ],
+      "pool": 5,
+      "risks": 5,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "entries": [
+        "property-information/find",
+        "property-information/html",
+        "property-information/svg"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "property-information/find",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "property-information/html",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "property-information/svg",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-15",
+      "client": "hast-util-from-parse5",
+      "version": "6.0.1",
+      "packageName": "property-information",
+      "range": "^5.0.0",
+      "from": "5.6.0",
+      "to": "7.0.0",
+      "downstream": {
+        "name": "hast-util-from-parse5",
+        "version": "6.0.1",
+        "registry": "https://registry.npmjs.org/hast-util-from-parse5/6.0.1",
+        "tarball": "https://registry.npmjs.org/hast-util-from-parse5/-/hast-util-from-parse5-6.0.1.tgz",
+        "integrity": "sha512-jeJUWiN5pSxW12Rh01smtVkZgZr33wBokLzKLwinYOUfSzm1Nl/c3GUGebDyOKjdsRgMvoVbV0VpAcpjF4NrJA==",
+        "sha256": "2777bd0ba7a7403d9b4a4def96523136425a69c78ba29febce185df64d9e0475",
+        "metadataSha256": "13a6e81b215ca2a44b82f4364e257e9da1e520f045b06d37d13c05ff1df74776",
+        "collectedAt": "2026-12-20T14:23:47.014Z",
+        "repo": "syntax-tree/hast-util-from-parse5"
+      },
+      "before": {
+        "name": "property-information",
+        "version": "5.6.0",
+        "registry": "https://registry.npmjs.org/property-information/5.6.0",
+        "tarball": "https://registry.npmjs.org/property-information/-/property-information-5.6.0.tgz",
+        "integrity": "sha512-YUHSPk+A30YPv+0Qf8i9Mbfe/C0hdPXk1s1jPVToV8pk8BQtpw10ct89Eo7OWkutrwqvT0eicAxlOg3dOAu8JA==",
+        "sha256": "50829cc14003ccababc0738caab4035193685520e824a82bccf92f14143cac68",
+        "metadataSha256": "f5a03c38b37c5a0f428a9d026cfa85d5665b51a65d76f4e8290b1c44097fa5b8",
+        "collectedAt": "2026-12-20T14:23:44.601Z",
+        "repo": "wooorm/property-information"
+      },
+      "after": {
+        "name": "property-information",
+        "version": "7.0.0",
+        "registry": "https://registry.npmjs.org/property-information/7.0.0",
+        "tarball": "https://registry.npmjs.org/property-information/-/property-information-7.0.0.tgz",
+        "integrity": "sha512-7D/qOz/+Y4X/rzSB6jKxKUsQnphO046ei8qxG59mtM3RG3DHgTK81HrxrmoDVINJb8NKT5ZsRbwHvQ6B68Iyhg==",
+        "sha256": "e9c9fc56b2d73b742e4a8eacf3a2da8315b139ae27983db6d5ca58c3c00a7043",
+        "metadataSha256": "5ce634f01c410d7d27c0038b28fe490f66aa9548323dfa8356eaf380f2543019",
+        "collectedAt": "2026-12-20T14:23:45.306Z",
+        "repo": "wooorm/property-information"
+      },
+      "files": [
+        "index.js"
+      ],
+      "pool": 4,
+      "risks": 4,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "entries": [
+        "property-information/html",
+        "property-information/svg",
+        "property-information/find"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "property-information/html",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "property-information/svg",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "property-information/find",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-16",
+      "client": "hast-util-to-parse5",
+      "version": "6.0.0",
+      "packageName": "property-information",
+      "range": "^5.0.0",
+      "from": "5.6.0",
+      "to": "7.0.0",
+      "downstream": {
+        "name": "hast-util-to-parse5",
+        "version": "6.0.0",
+        "registry": "https://registry.npmjs.org/hast-util-to-parse5/6.0.0",
+        "tarball": "https://registry.npmjs.org/hast-util-to-parse5/-/hast-util-to-parse5-6.0.0.tgz",
+        "integrity": "sha512-Lu5m6Lgm/fWuz8eWnrKezHtVY83JeRGaNQ2kn9aJgqaxvVkFCZQBEhgodZUDUvoodgyROHDb3r5IxAEdl6suJQ==",
+        "sha256": "bd4a1f3ef62d184b6cfdc87d1ae785b5efe65bd803fd9414049bfdf334573705",
+        "metadataSha256": "dd2c1084c9d5bd665e0b4571c4088d258245e7d694736a582661a5b76b768682",
+        "collectedAt": "2026-12-20T14:23:47.694Z",
+        "repo": "syntax-tree/hast-util-to-parse5"
+      },
+      "before": {
+        "name": "property-information",
+        "version": "5.6.0",
+        "registry": "https://registry.npmjs.org/property-information/5.6.0",
+        "tarball": "https://registry.npmjs.org/property-information/-/property-information-5.6.0.tgz",
+        "integrity": "sha512-YUHSPk+A30YPv+0Qf8i9Mbfe/C0hdPXk1s1jPVToV8pk8BQtpw10ct89Eo7OWkutrwqvT0eicAxlOg3dOAu8JA==",
+        "sha256": "50829cc14003ccababc0738caab4035193685520e824a82bccf92f14143cac68",
+        "metadataSha256": "f5a03c38b37c5a0f428a9d026cfa85d5665b51a65d76f4e8290b1c44097fa5b8",
+        "collectedAt": "2026-12-20T14:23:44.601Z",
+        "repo": "wooorm/property-information"
+      },
+      "after": {
+        "name": "property-information",
+        "version": "7.0.0",
+        "registry": "https://registry.npmjs.org/property-information/7.0.0",
+        "tarball": "https://registry.npmjs.org/property-information/-/property-information-7.0.0.tgz",
+        "integrity": "sha512-7D/qOz/+Y4X/rzSB6jKxKUsQnphO046ei8qxG59mtM3RG3DHgTK81HrxrmoDVINJb8NKT5ZsRbwHvQ6B68Iyhg==",
+        "sha256": "e9c9fc56b2d73b742e4a8eacf3a2da8315b139ae27983db6d5ca58c3c00a7043",
+        "metadataSha256": "5ce634f01c410d7d27c0038b28fe490f66aa9548323dfa8356eaf380f2543019",
+        "collectedAt": "2026-12-20T14:23:45.306Z",
+        "repo": "wooorm/property-information"
+      },
+      "files": [
+        "index.js"
+      ],
+      "pool": 4,
+      "risks": 4,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "entries": [
+        "micromark/dist/util/prefix-size",
+        "micromark/dist/tokenize/factory-space"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "micromark/dist/util/prefix-size",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "micromark/dist/tokenize/factory-space",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-5",
+      "client": "micromark-extension-math",
+      "version": "0.1.2",
+      "packageName": "micromark",
+      "range": "~2.11.0",
+      "from": "2.11.4",
+      "to": "4.0.2",
+      "downstream": {
+        "name": "micromark-extension-math",
+        "version": "0.1.2",
+        "registry": "https://registry.npmjs.org/micromark-extension-math/0.1.2",
+        "tarball": "https://registry.npmjs.org/micromark-extension-math/-/micromark-extension-math-0.1.2.tgz",
+        "integrity": "sha512-ZJXsT2eVPM8VTmcw0CPSDeyonOn9SziGK3Z+nkf9Vb6xMPeU+4JMEnO6vzDL10562Favw8Vste74f54rxJ/i6Q==",
+        "sha256": "60d391360fd1bd4e5f5ccda8cdecf06f097c6311f4d385ba92b6b7463c2b396b",
+        "metadataSha256": "7c1366a351133e0f5937223d4cd6b9536fed4289d0f5980e2c61749f528db861",
+        "collectedAt": "2026-12-20T14:23:34.737Z",
+        "repo": "micromark/micromark-extension-math"
+      },
+      "before": {
+        "name": "micromark",
+        "version": "2.11.4",
+        "registry": "https://registry.npmjs.org/micromark/2.11.4",
+        "tarball": "https://registry.npmjs.org/micromark/-/micromark-2.11.4.tgz",
+        "integrity": "sha512-+WoovN/ppKolQOFIAajxi7Lu9kInbPxFuTBVEavFcL8eAfVstoc5MocPmqBeAdBOJV00uaVjegzH4+MA0DN/uA==",
+        "sha256": "45d95b57f9d9c4353c19c672a32c432020e35e09459cdade51a9abde96936db7",
+        "metadataSha256": "993ec33f1ccd7f9fab4b36867edcef72e13ce3b356aae11728f3f6d2dc789464",
+        "collectedAt": "2026-12-20T14:23:28.702Z",
+        "repo": "micromark/micromark"
+      },
+      "after": {
+        "name": "micromark",
+        "version": "4.0.2",
+        "registry": "https://registry.npmjs.org/micromark/4.0.2",
+        "tarball": "https://registry.npmjs.org/micromark/-/micromark-4.0.2.tgz",
+        "integrity": "sha512-zpe98Q6kvavpCr1NPVSCMebCKfD7CA2NqZ+rykeNhONIJBpc1tFKt9hucLGwha3jNTNI8lHpctWJWoimVF4PfA==",
+        "sha256": "ddbea34c618d8b869600f2fdde7398526c40f6caf511fc6393877796459a7e66",
+        "metadataSha256": "c23b31cd9d8ed3dc753db99cf388d16b530809dfb03b30a5d5d491d31e664946",
+        "collectedAt": "2026-12-20T14:23:29.647Z",
+        "repo": "micromark/micromark.git#main"
+      },
+      "files": [
+        "html.js",
+        "lib/html.js",
+        "index.js",
+        "lib/index.js",
+        "lib/syntax.js",
+        "lib/tokenize-math-flow.js",
+        "lib/tokenize-math-text.js"
+      ],
+      "pool": 7,
+      "risks": 7,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "entries": [
+        "mdast-util-to-markdown/lib/util/container-phrasing",
+        "mdast-util-to-markdown/lib/handle/inline-code"
+      ],
+      "kinds": [
+        "import",
+        "call"
+      ],
+      "changes": [
+        {
+          "entry": "mdast-util-to-markdown/lib/util/container-phrasing",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        },
+        {
+          "entry": "mdast-util-to-markdown/lib/handle/inline-code",
+          "mode": "require",
+          "changes": [
+            {
+              "kind": "subpath_unavailable",
+              "exportName": null
+            }
+          ]
+        }
+      ],
+      "caseId": "entries-7",
+      "client": "mdast-util-gfm-table",
+      "version": "0.1.6",
+      "packageName": "mdast-util-to-markdown",
+      "range": "~0.6.0",
+      "from": "0.6.5",
+      "to": "2.1.2",
+      "downstream": {
+        "name": "mdast-util-gfm-table",
+        "version": "0.1.6",
+        "registry": "https://registry.npmjs.org/mdast-util-gfm-table/0.1.6",
+        "tarball": "https://registry.npmjs.org/mdast-util-gfm-table/-/mdast-util-gfm-table-0.1.6.tgz",
+        "integrity": "sha512-j4yDxQ66AJSBwGkbpFEp9uG/LS1tZV3P33fN1gkyRB2LoRL+RR3f76m0HPHaby6F4Z5xr9Fv1URmATlRRUIpRQ==",
+        "sha256": "99fcc68996b961bb740d1fff1c2c17e4c2df9cd7b11415e32111bcb1331b7bf9",
+        "metadataSha256": "53455639fbe8f849efe2746d81839aa6f90f2d069944339c0264d7e08b1f15a9",
+        "collectedAt": "2026-12-20T14:23:36.447Z",
+        "repo": "syntax-tree/mdast-util-gfm-table"
+      },
+      "before": {
+        "name": "mdast-util-to-markdown",
+        "version": "0.6.5",
+        "registry": "https://registry.npmjs.org/mdast-util-to-markdown/0.6.5",
+        "tarball": "https://registry.npmjs.org/mdast-util-to-markdown/-/mdast-util-to-markdown-0.6.5.tgz",
+        "integrity": "sha512-XeV9sDE7ZlOQvs45C9UKMtfTcctcaj/pGwH8YLbMHoMOXNNCn2LsqVQOqrF1+/NU8lKDAqozme9SCXWyo9oAcQ==",
+        "sha256": "7aaaef587b67c72c2df2c613c965e79c6906e30b72b0f1234ea8aed604c509a7",
+        "metadataSha256": "8e630b733151b158d5fcbcbd45a3ef7f9098f7af6f0a1d985de8f8e1c0c23ac3",
+        "collectedAt": "2026-12-20T14:23:37.118Z",
+        "repo": "syntax-tree/mdast-util-to-markdown"
+      },
+      "after": {
+        "name": "mdast-util-to-markdown",
+        "version": "2.1.2",
+        "registry": "https://registry.npmjs.org/mdast-util-to-markdown/2.1.2",
+        "tarball": "https://registry.npmjs.org/mdast-util-to-markdown/-/mdast-util-to-markdown-2.1.2.tgz",
+        "integrity": "sha512-xj68wMTvGXVOKonmog6LwyJKrYXZPvlwabaryTjLh9LuvovB/KAH+kvi8Gjj+7rJjsFi23nkUxRQv1KqSroMqA==",
+        "sha256": "a6a431a90230e4d57ccb7440e5f2e62c84022b241f10ff64b7fa6f32d9e6ac95",
+        "metadataSha256": "ab900e8ed93f882ef7f0f2b6396c2e71c795293aeb712091d695146b997e3959",
+        "collectedAt": "2026-12-20T14:23:38.549Z",
+        "repo": "syntax-tree/mdast-util-to-markdown"
+      },
+      "files": [
+        "from-markdown.js",
+        "index.js",
+        "to-markdown.js"
+      ],
+      "pool": 4,
+      "risks": 4,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "id": "entries-1",
+      "request": "46d23a6c3bbd8b797c96b53e1dea8554615f33218bdd88263d0d633829dfd0a9",
+      "body": "2ec0bf4a6b892664f8baef147d68b8955fbeca56a0bf4ee38557e971f35735c3",
+      "bytes": 14919
+    },
+    {
+      "id": "entries-4",
+      "request": "f6a24f3359bc3346940ea04d5fa6ade38a080a5eeccfb998b6aacb3ae0c2015d",
+      "body": "7848c994603c48dc1d52dc9c6800b059af4272a6162c8cd1123a6088b3fef1cc",
+      "bytes": 6811
+    },
+    {
+      "id": "entries-12",
+      "request": "2454613491b59cf2d32be8b89ea60f5242dff19733ca1319c5d979b96d4cfe42",
+      "body": "eb9e0a6ef9b91aeba61cf662b60f94bbee9c8ad64b19dbe8bcf5ac62911513c1",
+      "bytes": 5611
+    },
+    {
+      "id": "entries-13",
+      "request": "0e2951345d928bf839a1522550491282b73d666fba54024f05f867c660822fa3",
+      "body": "2ea3bf120666f662553ab0d5beb58eb947cfff47d2c95511dfab4388a3312838",
+      "bytes": 4475
+    },
+    {
+      "id": "entries-3",
+      "request": "725c707548abbd4c7b3a9f9b34ada4dfd28df0c2a4608a031159e021f610c8aa",
+      "body": "9f4252d09e59f99abe3b378a9da1ce40d9a46f1fe98f40200d7e0a9da24ba561",
+      "bytes": 4329
+    },
+    {
+      "id": "entries-9",
+      "request": "2c74947953123e5223681af15a1d7b71ebf1742add2dbdb386d30028f2c7e5cc",
+      "body": "d9e4df22f702160159c2858eca823e3af67dd8470d0fe5ac1f9ba3da946bd7ad",
+      "bytes": 4426
+    },
+    {
+      "id": "entries-11",
+      "request": "2f8c85b21aa9d0757157200b70325a2064df7df55801fdcb5052e1844a3d3186",
+      "body": "7096862f2d956660fe2dc9ebdc91529863aaa598adb3ec680fd13a306f1aa295",
+      "bytes": 4291
+    },
+    {
+      "id": "entries-14",
+      "request": "6deb67d245e0dc3a5386fbb1b9f45b985eb720144a6328d1d2dc569583f69f3f",
+      "body": "d033635c74ad71698e8323a2087d5c5206cd5a006bb96387a33691465c91d9f0",
+      "bytes": 4090
+    },
+    {
+      "id": "entries-15",
+      "request": "ca2a15b8b5c3d73df0af918dac9c0f2a7d72fe445ac4ec3249ae6d9332a71e61",
+      "body": "52ca213008b7ef49d6a0018e396cd1df5bfbca3fd6ae023c73e55eeeaa6809d4",
+      "bytes": 3938
+    },
+    {
+      "id": "entries-16",
+      "request": "8ab3fba48d6bfed5d8c687e1946cfeaa6ff49061e66661f3620a3e2009137d46",
+      "body": "090a5a4cd3ce840769e0b8f8b1190eb27d1cfb459dd95def3120c3586f92808c",
+      "bytes": 3937
+    },
+    {
+      "id": "entries-5",
+      "request": "e3f181c2f6986b0d9c00e9dea11b1ad591cc44c5a6f31603a60296cb5461a04f",
+      "body": "9f43675c6eda22389cc16f1af3b4684db799e2547c8758972c52b65ed727e414",
+      "bytes": 4388
+    },
+    {
+      "id": "entries-7",
+      "request": "a0b1f56464685b365da8fc302bef3feac76b67ec9dd87c28af488e84a728ada6",
+      "body": "6f6e4560b654ef6b3ab72187d8e3711b4420a2e71aa2bc6009708f6bf8f0ff16",
+      "bytes": 3969
+    }
+  ]
+}

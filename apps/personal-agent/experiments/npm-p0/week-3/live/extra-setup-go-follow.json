@@ -1,0 +1,20 @@
+{
+  "phase": "follow",
+  "request": "c071a0c44f8a967a3dcb1e959e16e922613ceeb50ac20ec0c8bec72f0fb9bc85",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"insufficient\",\"decision\":\"unknown\",\"explanation\":\"变更列表为空，release 提案仅涉及 inc 而候选绑定均未引用 inc，无对应绑定且无检查日志，无法给出风险或回归结论。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[2,4,6],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 877,
+      "output": 1098,
+      "total": 1975,
+      "cachedInput": 0,
+      "reasoning": 1025
+    },
+    "microCny": 3776,
+    "bodyHash": "23bbfcc642685fa37ab2ea34378d790b1a92d4ef8cf4ed9a53ba686812dca4dc",
+    "bytes": 4485,
+    "ms": 20315
+  }
+}

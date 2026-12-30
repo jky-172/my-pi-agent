@@ -1,0 +1,1522 @@
+{
+  "experimentId": "8d39b23f-45b8-4410-bcd8-fc79574e7e18",
+  "manifestSha256": "5f296f2414c5b427671f1023c0215eb8d66daef474f7aa064bb9bff6f397c6d1",
+  "observationsSha256": "fd0dbe8ecfe9c02a447472d433c3cdf6299e489fe6ab4c50583f1a1d8c562f5d",
+  "summary": {
+    "R1": {
+      "planned": 24,
+      "passed": 24
+    },
+    "R2": {
+      "planned": 9,
+      "passed": 9
+    },
+    "A": {
+      "repeated": 52,
+      "necessary": 20,
+      "receipts": 8,
+      "pages": 24,
+      "totalMs": {
+        "n": 24,
+        "median": 2299.8324999958277,
+        "p95": 2775.0509999990463
+      },
+      "takeoverMs": {
+        "n": 24,
+        "median": 2168.0395000055432,
+        "p95": 2624.5479999929667
+      },
+      "schedulingMs": {
+        "n": 24,
+        "median": 54.162999995052814,
+        "p95": 104.13800001144409
+      },
+      "replayMs": {
+        "n": 24,
+        "median": 13.45550000667572,
+        "p95": 32.19800001382828
+      },
+      "cpuMs": {
+        "n": 24,
+        "median": 2538.5,
+        "p95": 2983
+      },
+      "peakKiB": {
+        "n": 24,
+        "median": 140762,
+        "p95": 147016
+      },
+      "databaseBytes": {
+        "n": 24,
+        "median": 0,
+        "p95": 0
+      },
+      "walBytes": {
+        "n": 24,
+        "median": 263680,
+        "p95": 453200
+      },
+      "snapshotBytes": {
+        "n": 24,
+        "median": 0,
+        "p95": 0
+      },
+      "telemetryBytes": {
+        "n": 24,
+        "median": 0,
+        "p95": 0
+      }
+    },
+    "B": {
+      "repeated": 0,
+      "necessary": 20,
+      "receipts": 8,
+      "pages": 24,
+      "totalMs": {
+        "n": 24,
+        "median": 2292.1274999901652,
+        "p95": 2965.722000002861
+      },
+      "takeoverMs": {
+        "n": 24,
+        "median": 2163.3394999951124,
+        "p95": 2784.612000003457
+      },
+      "schedulingMs": {
+        "n": 24,
+        "median": 64.76850000023842,
+        "p95": 108.19999998807907
+      },
+      "replayMs": {
+        "n": 24,
+        "median": 0,
+        "p95": 0
+      },
+      "cpuMs": {
+        "n": 24,
+        "median": 2452.5,
+        "p95": 3187
+      },
+      "peakKiB": {
+        "n": 24,
+        "median": 144852,
+        "p95": 147468
+      },
+      "databaseBytes": {
+        "n": 24,
+        "median": 0,
+        "p95": 0
+      },
+      "walBytes": {
+        "n": 24,
+        "median": 263680,
+        "p95": 453200
+      },
+      "snapshotBytes": {
+        "n": 24,
+        "median": 0,
+        "p95": 0
+      },
+      "telemetryBytes": {
+        "n": 24,
+        "median": 0,
+        "p95": 0
+      }
+    },
+    "deltas": {
+      "totalMs": {
+        "n": 24,
+        "median": -72.38700000196695,
+        "p95": 243.0389999896288,
+        "negative": 15,
+        "positive": 9,
+        "tied": 0
+      },
+      "takeoverMs": {
+        "n": 24,
+        "median": -50.40050000697374,
+        "p95": 202.66400000452995,
+        "negative": 14,
+        "positive": 10,
+        "tied": 0
+      },
+      "schedulingMs": {
+        "n": 24,
+        "median": 7.7650000005960464,
+        "p95": 35.002000004053116,
+        "negative": 5,
+        "positive": 19,
+        "tied": 0
+      },
+      "replayMs": {
+        "n": 24,
+        "median": -13.45550000667572,
+        "p95": -5.835999995470047,
+        "negative": 24,
+        "positive": 0,
+        "tied": 0
+      },
+      "cpuMs": {
+        "n": 24,
+        "median": -70.5,
+        "p95": 312,
+        "negative": 13,
+        "positive": 10,
+        "tied": 1
+      },
+      "peakKiB": {
+        "n": 24,
+        "median": 272,
+        "p95": 7312,
+        "negative": 10,
+        "positive": 14,
+        "tied": 0
+      },
+      "databaseBytes": {
+        "n": 24,
+        "median": 0,
+        "p95": 0,
+        "negative": 0,
+        "positive": 0,
+        "tied": 24
+      },
+      "walBytes": {
+        "n": 24,
+        "median": 0,
+        "p95": 0,
+        "negative": 0,
+        "positive": 0,
+        "tied": 24
+      },
+      "snapshotBytes": {
+        "n": 24,
+        "median": 0,
+        "p95": 0,
+        "negative": 0,
+        "positive": 0,
+        "tied": 24
+      },
+      "telemetryBytes": {
+        "n": 24,
+        "median": 0,
+        "p95": 0,
+        "negative": 0,
+        "positive": 0,
+        "tied": 24
+      }
+    }
+  },
+  "pairs": [
+    {
+      "kind": "R1",
+      "point": "read_dependency",
+      "order": "AB",
+      "id": "R1-read_dependency-1",
+      "A": {
+        "repeated": 1,
+        "necessary": 2,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2853.6219999939203,
+        "takeoverMs": 2753.4809999912977,
+        "schedulingMs": 59.083000004291534,
+        "replayMs": 5.159000009298325,
+        "cpuMs": 2983,
+        "peakKiB": 141388,
+        "databaseBytes": 0,
+        "walBytes": 325480,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "B": {
+        "repeated": 0,
+        "necessary": 2,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2082.1769999861717,
+        "takeoverMs": 1949.7189999967813,
+        "schedulingMs": 71.86299999058247,
+        "replayMs": 0,
+        "cpuMs": 2093,
+        "peakKiB": 146008,
+        "databaseBytes": 0,
+        "walBytes": 325480,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "delta": {
+        "totalMs": -771.4450000077486,
+        "takeoverMs": -803.7619999945164,
+        "schedulingMs": 12.779999986290932,
+        "replayMs": -5.159000009298325,
+        "cpuMs": -890,
+        "peakKiB": 4620,
+        "databaseBytes": 0,
+        "walBytes": 0,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      }
+    },
+    {
+      "kind": "R1",
+      "point": "read_dependency",
+      "order": "BA",
+      "id": "R1-read_dependency-2",
+      "A": {
+        "repeated": 1,
+        "necessary": 2,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2418.305999994278,
+        "takeoverMs": 2304.9259999990463,
+        "schedulingMs": 58.88699999451637,
+        "replayMs": 6.605999991297722,
+        "cpuMs": 2593,
+        "peakKiB": 147016,
+        "databaseBytes": 0,
+        "walBytes": 325480,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "B": {
+        "repeated": 0,
+        "necessary": 2,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2288.376999989152,
+        "takeoverMs": 2179.092999994755,
+        "schedulingMs": 66.3669999986887,
+        "replayMs": 0,
+        "cpuMs": 2358,
+        "peakKiB": 146624,
+        "databaseBytes": 0,
+        "walBytes": 325480,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "delta": {
+        "totalMs": -129.929000005126,
+        "takeoverMs": -125.83300000429153,
+        "schedulingMs": 7.480000004172325,
+        "replayMs": -6.605999991297722,
+        "cpuMs": -235,
+        "peakKiB": -392,
+        "databaseBytes": 0,
+        "walBytes": 0,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      }
+    },
+    {
+      "kind": "R1",
+      "point": "read_dependency",
+      "order": "BA",
+      "id": "R1-read_dependency-3",
+      "A": {
+        "repeated": 1,
+        "necessary": 2,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2298.8849999904633,
+        "takeoverMs": 2189.9079999923706,
+        "schedulingMs": 58.69099999964237,
+        "replayMs": 7.521000012755394,
+        "cpuMs": 2624,
+        "peakKiB": 139708,
+        "databaseBytes": 0,
+        "walBytes": 325480,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "B": {
+        "repeated": 0,
+        "necessary": 2,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2485.543000012636,
+        "takeoverMs": 2337.2939999997616,
+        "schedulingMs": 83.16500000655651,
+        "replayMs": 0,
+        "cpuMs": 2718,
+        "peakKiB": 139656,
+        "databaseBytes": 0,
+        "walBytes": 325480,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "delta": {
+        "totalMs": 186.65800002217293,
+        "takeoverMs": 147.38600000739098,
+        "schedulingMs": 24.47400000691414,
+        "replayMs": -7.521000012755394,
+        "cpuMs": 94,
+        "peakKiB": -52,
+        "databaseBytes": 0,
+        "walBytes": 0,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      }
+    },
+    {
+      "kind": "R1",
+      "point": "read_dependency",
+      "order": "AB",
+      "id": "R1-read_dependency-4",
+      "A": {
+        "repeated": 1,
+        "necessary": 2,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2468.7509999871254,
+        "takeoverMs": 2346.9659999907017,
+        "schedulingMs": 55.74899999797344,
+        "replayMs": 5.835999995470047,
+        "cpuMs": 2781,
+        "peakKiB": 139612,
+        "databaseBytes": 0,
+        "walBytes": 325480,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "B": {
+        "repeated": 0,
+        "necessary": 2,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2385.7459999918938,
+        "takeoverMs": 2279.622999995947,
+        "schedulingMs": 66.38199999928474,
+        "replayMs": 0,
+        "cpuMs": 2484,
+        "peakKiB": 145560,
+        "databaseBytes": 0,
+        "walBytes": 325480,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "delta": {
+        "totalMs": -83.00499999523163,
+        "takeoverMs": -67.34299999475479,
+        "schedulingMs": 10.633000001311302,
+        "replayMs": -5.835999995470047,
+        "cpuMs": -297,
+        "peakKiB": 5948,
+        "databaseBytes": 0,
+        "walBytes": 0,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      }
+    },
+    {
+      "kind": "R1",
+      "point": "load_releases",
+      "order": "AB",
+      "id": "R1-load_releases-1",
+      "A": {
+        "repeated": 2,
+        "necessary": 1,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2075.3369999974966,
+        "takeoverMs": 1974.305999994278,
+        "schedulingMs": 50.1000000089407,
+        "replayMs": 9.457000002264977,
+        "cpuMs": 2484,
+        "peakKiB": 138120,
+        "databaseBytes": 0,
+        "walBytes": 284280,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "B": {
+        "repeated": 0,
+        "necessary": 1,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2089.7489999979734,
+        "takeoverMs": 1998.1280000060797,
+        "schedulingMs": 49.0629999935627,
+        "replayMs": 0,
+        "cpuMs": 2218,
+        "peakKiB": 138320,
+        "databaseBytes": 0,
+        "walBytes": 284280,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "delta": {
+        "totalMs": 14.412000000476837,
+        "takeoverMs": 23.82200001180172,
+        "schedulingMs": -1.0370000153779984,
+        "replayMs": -9.457000002264977,
+        "cpuMs": -266,
+        "peakKiB": 200,
+        "databaseBytes": 0,
+        "walBytes": 0,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      }
+    },
+    {
+      "kind": "R1",
+      "point": "load_releases",
+      "order": "BA",
+      "id": "R1-load_releases-2",
+      "A": {
+        "repeated": 2,
+        "necessary": 1,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2120.625,
+        "takeoverMs": 1964.1990000009537,
+        "schedulingMs": 90.1410000026226,
+        "replayMs": 12.276000007987022,
+        "cpuMs": 2281,
+        "peakKiB": 143080,
+        "databaseBytes": 0,
+        "walBytes": 284280,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "B": {
+        "repeated": 0,
+        "necessary": 1,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2022.3630000054836,
+        "takeoverMs": 1852.3869999945164,
+        "schedulingMs": 90.40000000596046,
+        "replayMs": 0,
+        "cpuMs": 2328,
+        "peakKiB": 138160,
+        "databaseBytes": 0,
+        "walBytes": 284280,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "delta": {
+        "totalMs": -98.26199999451637,
+        "takeoverMs": -111.8120000064373,
+        "schedulingMs": 0.2590000033378601,
+        "replayMs": -12.276000007987022,
+        "cpuMs": 47,
+        "peakKiB": -4920,
+        "databaseBytes": 0,
+        "walBytes": 0,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      }
+    },
+    {
+      "kind": "R1",
+      "point": "load_releases",
+      "order": "BA",
+      "id": "R1-load_releases-3",
+      "A": {
+        "repeated": 2,
+        "necessary": 1,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2570.267000004649,
+        "takeoverMs": 2431.4619999974966,
+        "schedulingMs": 62.35400000214577,
+        "replayMs": 10.921999990940094,
+        "cpuMs": 2890,
+        "peakKiB": 138496,
+        "databaseBytes": 0,
+        "walBytes": 284280,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "B": {
+        "repeated": 0,
+        "necessary": 1,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2552.0640000104904,
+        "takeoverMs": 2434.8420000076294,
+        "schedulingMs": 63.17000000178814,
+        "replayMs": 0,
+        "cpuMs": 2625,
+        "peakKiB": 145700,
+        "databaseBytes": 0,
+        "walBytes": 284280,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "delta": {
+        "totalMs": -18.202999994158745,
+        "takeoverMs": 3.3800000101327896,
+        "schedulingMs": 0.8159999996423721,
+        "replayMs": -10.921999990940094,
+        "cpuMs": -265,
+        "peakKiB": 7204,
+        "databaseBytes": 0,
+        "walBytes": 0,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      }
+    },
+    {
+      "kind": "R1",
+      "point": "load_releases",
+      "order": "AB",
+      "id": "R1-load_releases-4",
+      "A": {
+        "repeated": 2,
+        "necessary": 1,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2336.9390000104904,
+        "takeoverMs": 2232.416000008583,
+        "schedulingMs": 50.087000012397766,
+        "replayMs": 8.685000002384186,
+        "cpuMs": 2390,
+        "peakKiB": 137672,
+        "databaseBytes": 0,
+        "walBytes": 284280,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "B": {
+        "repeated": 0,
+        "necessary": 1,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2364.3819999992847,
+        "takeoverMs": 2225.8350000083447,
+        "schedulingMs": 71.31099998950958,
+        "replayMs": 0,
+        "cpuMs": 2578,
+        "peakKiB": 145636,
+        "databaseBytes": 0,
+        "walBytes": 284280,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "delta": {
+        "totalMs": 27.442999988794327,
+        "takeoverMs": -6.581000000238419,
+        "schedulingMs": 21.223999977111816,
+        "replayMs": -8.685000002384186,
+        "cpuMs": 188,
+        "peakKiB": 7964,
+        "databaseBytes": 0,
+        "walBytes": 0,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      }
+    },
+    {
+      "kind": "R1",
+      "point": "extract_changes",
+      "order": "AB",
+      "id": "R1-extract_changes-1",
+      "A": {
+        "repeated": 2,
+        "necessary": 1,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2135.9019999951124,
+        "takeoverMs": 2034.7730000019073,
+        "schedulingMs": 44.516999989748,
+        "replayMs": 16.524000003933907,
+        "cpuMs": 2342,
+        "peakKiB": 141200,
+        "databaseBytes": 0,
+        "walBytes": 243080,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "B": {
+        "repeated": 0,
+        "necessary": 1,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2337.4220000058413,
+        "takeoverMs": 2237.4370000064373,
+        "schedulingMs": 47.881999999284744,
+        "replayMs": 0,
+        "cpuMs": 2515,
+        "peakKiB": 138424,
+        "databaseBytes": 0,
+        "walBytes": 243080,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "delta": {
+        "totalMs": 201.52000001072884,
+        "takeoverMs": 202.66400000452995,
+        "schedulingMs": 3.365000009536743,
+        "replayMs": -16.524000003933907,
+        "cpuMs": 173,
+        "peakKiB": -2776,
+        "databaseBytes": 0,
+        "walBytes": 0,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      }
+    },
+    {
+      "kind": "R1",
+      "point": "extract_changes",
+      "order": "BA",
+      "id": "R1-extract_changes-2",
+      "A": {
+        "repeated": 2,
+        "necessary": 1,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2230.0080000013113,
+        "takeoverMs": 2111.140000000596,
+        "schedulingMs": 52.57699999213219,
+        "replayMs": 15.421999990940094,
+        "cpuMs": 2437,
+        "peakKiB": 145956,
+        "databaseBytes": 0,
+        "walBytes": 243080,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "B": {
+        "repeated": 0,
+        "necessary": 1,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2295.8779999911785,
+        "takeoverMs": 2147.58599999547,
+        "schedulingMs": 87.5789999961853,
+        "replayMs": 0,
+        "cpuMs": 2437,
+        "peakKiB": 146512,
+        "databaseBytes": 0,
+        "walBytes": 243080,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "delta": {
+        "totalMs": 65.86999998986721,
+        "takeoverMs": 36.445999994874,
+        "schedulingMs": 35.002000004053116,
+        "replayMs": -15.421999990940094,
+        "cpuMs": 0,
+        "peakKiB": 556,
+        "databaseBytes": 0,
+        "walBytes": 0,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      }
+    },
+    {
+      "kind": "R1",
+      "point": "extract_changes",
+      "order": "BA",
+      "id": "R1-extract_changes-3",
+      "A": {
+        "repeated": 2,
+        "necessary": 1,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2736.723999992013,
+        "takeoverMs": 2624.5479999929667,
+        "schedulingMs": 49.644999995827675,
+        "replayMs": 15.590000003576279,
+        "cpuMs": 2874,
+        "peakKiB": 146720,
+        "databaseBytes": 0,
+        "walBytes": 243080,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "B": {
+        "repeated": 0,
+        "necessary": 1,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2372.627000004053,
+        "takeoverMs": 2272.6729999929667,
+        "schedulingMs": 53.49500000476837,
+        "replayMs": 0,
+        "cpuMs": 2593,
+        "peakKiB": 139108,
+        "databaseBytes": 0,
+        "walBytes": 243080,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "delta": {
+        "totalMs": -364.09699998795986,
+        "takeoverMs": -351.875,
+        "schedulingMs": 3.8500000089406967,
+        "replayMs": -15.590000003576279,
+        "cpuMs": -281,
+        "peakKiB": -7612,
+        "databaseBytes": 0,
+        "walBytes": 0,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      }
+    },
+    {
+      "kind": "R1",
+      "point": "extract_changes",
+      "order": "AB",
+      "id": "R1-extract_changes-4",
+      "A": {
+        "repeated": 2,
+        "necessary": 1,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2722.6830000132322,
+        "takeoverMs": 2582.8070000112057,
+        "schedulingMs": 58.57600000500679,
+        "replayMs": 14.635000005364418,
+        "cpuMs": 2984,
+        "peakKiB": 139912,
+        "databaseBytes": 0,
+        "walBytes": 243080,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "B": {
+        "repeated": 0,
+        "necessary": 1,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2965.722000002861,
+        "takeoverMs": 2784.612000003457,
+        "schedulingMs": 104.06000000238419,
+        "replayMs": 0,
+        "cpuMs": 3187,
+        "peakKiB": 147216,
+        "databaseBytes": 0,
+        "walBytes": 243080,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "delta": {
+        "totalMs": 243.0389999896288,
+        "takeoverMs": 201.8049999922514,
+        "schedulingMs": 45.483999997377396,
+        "replayMs": -14.635000005364418,
+        "cpuMs": 203,
+        "peakKiB": 7304,
+        "databaseBytes": 0,
+        "walBytes": 0,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      }
+    },
+    {
+      "kind": "R1",
+      "point": "find_usage",
+      "order": "AB",
+      "id": "R1-find_usage-1",
+      "A": {
+        "repeated": 3,
+        "necessary": 0,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2576.9860000014305,
+        "takeoverMs": 2434.2290000021458,
+        "schedulingMs": 24.26399999856949,
+        "replayMs": 32.19800001382828,
+        "cpuMs": 2749,
+        "peakKiB": 139696,
+        "databaseBytes": 0,
+        "walBytes": 201880,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "B": {
+        "repeated": 0,
+        "necessary": 0,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2381.0810000002384,
+        "takeoverMs": 2280.865999996662,
+        "schedulingMs": 39.583000004291534,
+        "replayMs": 0,
+        "cpuMs": 2468,
+        "peakKiB": 146888,
+        "databaseBytes": 0,
+        "walBytes": 201880,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "delta": {
+        "totalMs": -195.9050000011921,
+        "takeoverMs": -153.36300000548363,
+        "schedulingMs": 15.319000005722046,
+        "replayMs": -32.19800001382828,
+        "cpuMs": -281,
+        "peakKiB": 7192,
+        "databaseBytes": 0,
+        "walBytes": 0,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      }
+    },
+    {
+      "kind": "R1",
+      "point": "find_usage",
+      "order": "BA",
+      "id": "R1-find_usage-2",
+      "A": {
+        "repeated": 3,
+        "necessary": 0,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2173.6050000041723,
+        "takeoverMs": 2044.222000002861,
+        "schedulingMs": 38.840999990701675,
+        "replayMs": 30.097000002861023,
+        "cpuMs": 2358,
+        "peakKiB": 139488,
+        "databaseBytes": 0,
+        "walBytes": 201880,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "B": {
+        "repeated": 0,
+        "necessary": 0,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 1846.871000006795,
+        "takeoverMs": 1779.6749999970198,
+        "schedulingMs": 28.966000005602837,
+        "replayMs": 0,
+        "cpuMs": 2077,
+        "peakKiB": 140108,
+        "databaseBytes": 0,
+        "walBytes": 201880,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "delta": {
+        "totalMs": -326.7339999973774,
+        "takeoverMs": -264.54700000584126,
+        "schedulingMs": -9.874999985098839,
+        "replayMs": -30.097000002861023,
+        "cpuMs": -281,
+        "peakKiB": 620,
+        "databaseBytes": 0,
+        "walBytes": 0,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      }
+    },
+    {
+      "kind": "R1",
+      "point": "find_usage",
+      "order": "BA",
+      "id": "R1-find_usage-3",
+      "A": {
+        "repeated": 3,
+        "necessary": 0,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2094.1500000059605,
+        "takeoverMs": 2008.524000003934,
+        "schedulingMs": 20.658999994397163,
+        "replayMs": 23.52700001001358,
+        "cpuMs": 2343,
+        "peakKiB": 146596,
+        "databaseBytes": 0,
+        "walBytes": 201880,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "B": {
+        "repeated": 0,
+        "necessary": 0,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2076.2589999884367,
+        "takeoverMs": 2013.3039999902248,
+        "schedulingMs": 22.83899998664856,
+        "replayMs": 0,
+        "cpuMs": 2374,
+        "peakKiB": 146732,
+        "databaseBytes": 0,
+        "walBytes": 201880,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "delta": {
+        "totalMs": -17.891000017523766,
+        "takeoverMs": 4.779999986290932,
+        "schedulingMs": 2.179999992251396,
+        "replayMs": -23.52700001001358,
+        "cpuMs": 31,
+        "peakKiB": 136,
+        "databaseBytes": 0,
+        "walBytes": 0,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      }
+    },
+    {
+      "kind": "R1",
+      "point": "find_usage",
+      "order": "AB",
+      "id": "R1-find_usage-4",
+      "A": {
+        "repeated": 3,
+        "necessary": 0,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2330.060000002384,
+        "takeoverMs": 2159.405000001192,
+        "schedulingMs": 59.572999998927116,
+        "replayMs": 55.51800000667572,
+        "cpuMs": 2359,
+        "peakKiB": 141364,
+        "databaseBytes": 0,
+        "walBytes": 201880,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "B": {
+        "repeated": 0,
+        "necessary": 0,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2194.5479999929667,
+        "takeoverMs": 2116.442000001669,
+        "schedulingMs": 23.739999994635582,
+        "replayMs": 0,
+        "cpuMs": 2421,
+        "peakKiB": 140092,
+        "databaseBytes": 0,
+        "walBytes": 201880,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "delta": {
+        "totalMs": -135.51200000941753,
+        "takeoverMs": -42.96299999952316,
+        "schedulingMs": -35.833000004291534,
+        "replayMs": -55.51800000667572,
+        "cpuMs": 62,
+        "peakKiB": -1272,
+        "databaseBytes": 0,
+        "walBytes": 0,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      }
+    },
+    {
+      "kind": "R1",
+      "point": "prepared",
+      "order": "AB",
+      "id": "R1-prepared-1",
+      "A": {
+        "repeated": 2,
+        "necessary": 1,
+        "receipts": 2,
+        "pages": 1,
+        "totalMs": 2287.8810000121593,
+        "takeoverMs": 2176.6740000098944,
+        "schedulingMs": 61.829000011086464,
+        "replayMs": 6.790999993681908,
+        "cpuMs": 2593,
+        "peakKiB": 139436,
+        "databaseBytes": 0,
+        "walBytes": 453200,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "B": {
+        "repeated": 0,
+        "necessary": 1,
+        "receipts": 2,
+        "pages": 1,
+        "totalMs": 2226.112000003457,
+        "takeoverMs": 2118.83599999547,
+        "schedulingMs": 69.87900000810623,
+        "replayMs": 0,
+        "cpuMs": 2312,
+        "peakKiB": 144144,
+        "databaseBytes": 0,
+        "walBytes": 453200,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "delta": {
+        "totalMs": -61.76900000870228,
+        "takeoverMs": -57.838000014424324,
+        "schedulingMs": 8.049999997019768,
+        "replayMs": -6.790999993681908,
+        "cpuMs": -281,
+        "peakKiB": 4708,
+        "databaseBytes": 0,
+        "walBytes": 0,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      }
+    },
+    {
+      "kind": "R1",
+      "point": "prepared",
+      "order": "BA",
+      "id": "R1-prepared-2",
+      "A": {
+        "repeated": 2,
+        "necessary": 1,
+        "receipts": 2,
+        "pages": 1,
+        "totalMs": 2775.0509999990463,
+        "takeoverMs": 2614.478000000119,
+        "schedulingMs": 104.13800001144409,
+        "replayMs": 7.531000003218651,
+        "cpuMs": 2812,
+        "peakKiB": 146544,
+        "databaseBytes": 0,
+        "walBytes": 453200,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "B": {
+        "repeated": 0,
+        "necessary": 1,
+        "receipts": 2,
+        "pages": 1,
+        "totalMs": 2990.518999993801,
+        "takeoverMs": 2812.6429999917746,
+        "schedulingMs": 114.93999999761581,
+        "replayMs": 0,
+        "cpuMs": 3264,
+        "peakKiB": 139716,
+        "databaseBytes": 0,
+        "walBytes": 453200,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "delta": {
+        "totalMs": 215.4679999947548,
+        "takeoverMs": 198.16499999165535,
+        "schedulingMs": 10.801999986171722,
+        "replayMs": -7.531000003218651,
+        "cpuMs": 452,
+        "peakKiB": -6828,
+        "databaseBytes": 0,
+        "walBytes": 0,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      }
+    },
+    {
+      "kind": "R1",
+      "point": "prepared",
+      "order": "BA",
+      "id": "R1-prepared-3",
+      "A": {
+        "repeated": 2,
+        "necessary": 1,
+        "receipts": 2,
+        "pages": 1,
+        "totalMs": 2641.7450000047684,
+        "takeoverMs": 2530.9769999980927,
+        "schedulingMs": 68.87000000476837,
+        "replayMs": 8.722000002861023,
+        "cpuMs": 2874,
+        "peakKiB": 142472,
+        "databaseBytes": 0,
+        "walBytes": 453200,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "B": {
+        "repeated": 0,
+        "necessary": 1,
+        "receipts": 2,
+        "pages": 1,
+        "totalMs": 2267.6969999969006,
+        "takeoverMs": 2121.6389999985695,
+        "schedulingMs": 96.73999999463558,
+        "replayMs": 0,
+        "cpuMs": 2593,
+        "peakKiB": 146608,
+        "databaseBytes": 0,
+        "walBytes": 453200,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "delta": {
+        "totalMs": -374.0480000078678,
+        "takeoverMs": -409.33799999952316,
+        "schedulingMs": 27.86999998986721,
+        "replayMs": -8.722000002861023,
+        "cpuMs": -281,
+        "peakKiB": 4136,
+        "databaseBytes": 0,
+        "walBytes": 0,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      }
+    },
+    {
+      "kind": "R1",
+      "point": "prepared",
+      "order": "AB",
+      "id": "R1-prepared-4",
+      "A": {
+        "repeated": 2,
+        "necessary": 1,
+        "receipts": 2,
+        "pages": 1,
+        "totalMs": 2300.780000001192,
+        "takeoverMs": 2140.065000012517,
+        "schedulingMs": 108.02399998903275,
+        "replayMs": 8.41099999845028,
+        "cpuMs": 2483,
+        "peakKiB": 144708,
+        "databaseBytes": 0,
+        "walBytes": 453200,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "B": {
+        "repeated": 0,
+        "necessary": 1,
+        "receipts": 2,
+        "pages": 1,
+        "totalMs": 2360.0719999969006,
+        "takeoverMs": 2196.140000000596,
+        "schedulingMs": 108.19999998807907,
+        "replayMs": 0,
+        "cpuMs": 2640,
+        "peakKiB": 140220,
+        "databaseBytes": 0,
+        "walBytes": 453200,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "delta": {
+        "totalMs": 59.291999995708466,
+        "takeoverMs": 56.07499998807907,
+        "schedulingMs": 0.17599999904632568,
+        "replayMs": -8.41099999845028,
+        "cpuMs": 157,
+        "peakKiB": -4488,
+        "databaseBytes": 0,
+        "walBytes": 0,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      }
+    },
+    {
+      "kind": "R1",
+      "point": "agent_analysis",
+      "order": "AB",
+      "id": "R1-agent_analysis-1",
+      "A": {
+        "repeated": 3,
+        "necessary": 0,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2113.4150000065565,
+        "takeoverMs": 2024.6759999990463,
+        "schedulingMs": 23.173000007867813,
+        "replayMs": 22.30799999833107,
+        "cpuMs": 2265,
+        "peakKiB": 140208,
+        "databaseBytes": 0,
+        "walBytes": 214240,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "B": {
+        "repeated": 0,
+        "necessary": 0,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 1867.1330000013113,
+        "takeoverMs": 1777.2260000109673,
+        "schedulingMs": 36.08900000154972,
+        "replayMs": 0,
+        "cpuMs": 2264,
+        "peakKiB": 147520,
+        "databaseBytes": 0,
+        "walBytes": 214240,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "delta": {
+        "totalMs": -246.2820000052452,
+        "takeoverMs": -247.44999998807907,
+        "schedulingMs": 12.915999993681908,
+        "replayMs": -22.30799999833107,
+        "cpuMs": -1,
+        "peakKiB": 7312,
+        "databaseBytes": 0,
+        "walBytes": 0,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      }
+    },
+    {
+      "kind": "R1",
+      "point": "agent_analysis",
+      "order": "BA",
+      "id": "R1-agent_analysis-2",
+      "A": {
+        "repeated": 3,
+        "necessary": 0,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2215.663999989629,
+        "takeoverMs": 2108.71099999547,
+        "schedulingMs": 29.384999990463257,
+        "replayMs": 27.439999997615814,
+        "cpuMs": 2389,
+        "peakKiB": 147124,
+        "databaseBytes": 0,
+        "walBytes": 214240,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "B": {
+        "repeated": 0,
+        "necessary": 0,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2116.423000007868,
+        "takeoverMs": 2040.0499999970198,
+        "schedulingMs": 27.684000000357628,
+        "replayMs": 0,
+        "cpuMs": 2249,
+        "peakKiB": 147468,
+        "databaseBytes": 0,
+        "walBytes": 214240,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "delta": {
+        "totalMs": -99.24099998176098,
+        "takeoverMs": -68.66099999845028,
+        "schedulingMs": -1.700999990105629,
+        "replayMs": -27.439999997615814,
+        "cpuMs": -140,
+        "peakKiB": 344,
+        "databaseBytes": 0,
+        "walBytes": 0,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      }
+    },
+    {
+      "kind": "R1",
+      "point": "agent_analysis",
+      "order": "BA",
+      "id": "R1-agent_analysis-3",
+      "A": {
+        "repeated": 3,
+        "necessary": 0,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2242.826000005007,
+        "takeoverMs": 2132.2489999979734,
+        "schedulingMs": 36.175999999046326,
+        "replayMs": 25.974999994039536,
+        "cpuMs": 2921,
+        "peakKiB": 140296,
+        "databaseBytes": 0,
+        "walBytes": 214240,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "B": {
+        "repeated": 0,
+        "necessary": 0,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2080.767000004649,
+        "takeoverMs": 1989.2660000026226,
+        "schedulingMs": 24.210999995470047,
+        "replayMs": 0,
+        "cpuMs": 2343,
+        "peakKiB": 139784,
+        "databaseBytes": 0,
+        "walBytes": 214240,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "delta": {
+        "totalMs": -162.05900000035763,
+        "takeoverMs": -142.98299999535084,
+        "schedulingMs": -11.965000003576279,
+        "replayMs": -25.974999994039536,
+        "cpuMs": -578,
+        "peakKiB": -512,
+        "databaseBytes": 0,
+        "walBytes": 0,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      }
+    },
+    {
+      "kind": "R1",
+      "point": "agent_analysis",
+      "order": "AB",
+      "id": "R1-agent_analysis-4",
+      "A": {
+        "repeated": 3,
+        "necessary": 0,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2074.9789999872446,
+        "takeoverMs": 1964.2919999957085,
+        "schedulingMs": 32.36199998855591,
+        "replayMs": 25.542000010609627,
+        "cpuMs": 2265,
+        "peakKiB": 140324,
+        "databaseBytes": 0,
+        "walBytes": 214240,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "B": {
+        "repeated": 0,
+        "necessary": 0,
+        "receipts": 0,
+        "pages": 1,
+        "totalMs": 2455.8139999955893,
+        "takeoverMs": 2332.7000000029802,
+        "schedulingMs": 52.42499999701977,
+        "replayMs": 0,
+        "cpuMs": 2577,
+        "peakKiB": 139904,
+        "databaseBytes": 0,
+        "walBytes": 214240,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      },
+      "delta": {
+        "totalMs": 380.83500000834465,
+        "takeoverMs": 368.40800000727177,
+        "schedulingMs": 20.06300000846386,
+        "replayMs": -25.542000010609627,
+        "cpuMs": 312,
+        "peakKiB": -420,
+        "databaseBytes": 0,
+        "walBytes": 0,
+        "snapshotBytes": 0,
+        "telemetryBytes": 0
+      }
+    }
+  ],
+  "windows": [
+    {
+      "kind": "R2",
+      "point": "response_received",
+      "order": "B",
+      "id": "R2-response_received-1",
+      "receipts": [
+        2,
+        1
+      ],
+      "retry": "interrupted_request",
+      "unknown": 1
+    },
+    {
+      "kind": "R2",
+      "point": "response_received",
+      "order": "B",
+      "id": "R2-response_received-2",
+      "receipts": [
+        2,
+        1
+      ],
+      "retry": "interrupted_request",
+      "unknown": 1
+    },
+    {
+      "kind": "R2",
+      "point": "response_received",
+      "order": "B",
+      "id": "R2-response_received-3",
+      "receipts": [
+        2,
+        1
+      ],
+      "retry": "interrupted_request",
+      "unknown": 1
+    },
+    {
+      "kind": "R2",
+      "point": "settled",
+      "order": "B",
+      "id": "R2-settled-1",
+      "receipts": [
+        2,
+        1
+      ],
+      "retry": "interrupted_phase",
+      "unknown": 0
+    },
+    {
+      "kind": "R2",
+      "point": "settled",
+      "order": "B",
+      "id": "R2-settled-2",
+      "receipts": [
+        2,
+        1
+      ],
+      "retry": "interrupted_phase",
+      "unknown": 0
+    },
+    {
+      "kind": "R2",
+      "point": "settled",
+      "order": "B",
+      "id": "R2-settled-3",
+      "receipts": [
+        2,
+        1
+      ],
+      "retry": "interrupted_phase",
+      "unknown": 0
+    },
+    {
+      "kind": "R2",
+      "point": "agent_analysis",
+      "order": "B",
+      "id": "R2-agent_analysis-1",
+      "receipts": [
+        2,
+        0
+      ],
+      "retry": null,
+      "unknown": 0
+    },
+    {
+      "kind": "R2",
+      "point": "agent_analysis",
+      "order": "B",
+      "id": "R2-agent_analysis-2",
+      "receipts": [
+        2,
+        0
+      ],
+      "retry": null,
+      "unknown": 0
+    },
+    {
+      "kind": "R2",
+      "point": "agent_analysis",
+      "order": "B",
+      "id": "R2-agent_analysis-3",
+      "receipts": [
+        2,
+        0
+      ],
+      "retry": null,
+      "unknown": 0
+    }
+  ],
+  "failures": []
+}

@@ -3,7 +3,7 @@ import { defineDocFamily } from "@earendil-works/pi-durable";
 import type { Usage } from "../analysis/impact.ts";
 import type { NamedImport } from "../analysis/import-index.ts";
 import type { AnalysisReport } from "../analysis/task.ts";
-import type { Change } from "../extraction.ts";
+import { type Change, evidenceText } from "../extraction.ts";
 import type { Trigger } from "../subscriptions/subscription.ts";
 import type { ReleaseRange } from "../tools/fetch-release-range.ts";
 import type { ProjectScope } from "../tools/protocol.ts";
@@ -78,7 +78,7 @@ export function decide(
 			kind: "review",
 			reason: impact.reason,
 			releaseUrl,
-			...(uncertain && { evidenceSnippet: uncertain.evidenceSnippet }),
+			...(uncertain && { evidenceSnippet: evidenceText(uncertain) }),
 		};
 	}
 	if (impact.kind === "not_found") return { ...reference, kind: "skip", reason: impact.reason };

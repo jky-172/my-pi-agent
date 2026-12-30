@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"package_entry\",\"check\":\"none\",\"decision\":\"risk\",\"explanation\":\"glob 8.1.0 升 10.3.3 的入口变更显示 default 导出不可用，而 index.js 第 9 行生产导入及第 222 行 glob.sync 生产调用均依赖该默认导出，存在发布包风险；无日志证据，不能预测实际执行结果。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,4],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 639,
+    "output": 1126,
+    "total": 1765,
+    "cachedInput": 0,
+    "reasoning": 1020
+  },
+  "microCny": 36640,
+  "bodyHash": "85fc298a68264d5520abecad434a854bcd3acf4484ee2b346c84757172eebe12",
+  "strippedHash": "dab5611e5cdf00cc54dac4a09887a0766c51178d6b3f46a3e49de0aebc869fef",
+  "bytes": 3781,
+  "ms": 11781
+}

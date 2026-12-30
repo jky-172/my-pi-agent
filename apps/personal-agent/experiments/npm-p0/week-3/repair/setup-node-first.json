@@ -1,0 +1,20 @@
+{
+  "slot": "first",
+  "request": "2e7b70dcf91d97189235f302de6f43bc235bc3d57c7beb19a86bc67908314c68",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"入口 uuid 的变更列表为空且无发布说明或运行日志，无法核实 v4 绑定在 11.1.0 下的行为，故不做结论。\",\"file\":\"\",\"find_call_usage\":[2],\"ids\":[1,2],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 539,
+      "output": 1104,
+      "total": 1643,
+      "cachedInput": 0,
+      "reasoning": 1025
+    },
+    "microCny": 3523,
+    "bodyHash": "0b7ad19abddf03a3cbce9bb783f33e7c31c45dd31a38f57cafe938557cb47153",
+    "bytes": 3348,
+    "ms": 17998
+  }
+}

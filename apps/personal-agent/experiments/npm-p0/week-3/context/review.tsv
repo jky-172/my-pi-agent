@@ -1,0 +1,13 @@
+第三周助手开发复核	3544119ababc19afaa226f6e97cca95d21b4fd7001e84f8c4da7980e42f9b025
+107C3F	冲突	解释称“变更记录列出了具体入口 path-key 的 require 方式变更”。仅列出 mode=require，内层 changes 是空数组。三个生产位置存在，但无法据此报具体入口变更。
+12B9EF	支持	builtins 的 require 变更明细为空。编号 1 为 module.exports 导入，2 是 forEach 调用，3 为同一行成员访问。影响未定符合证据。
+1BFC58	支持	ipaddr.js 是包入口。编号 1 是导入，2、3 为 isValid 和 parse 的生产成员访问。解释称三个生产绑定，未称三个导入或实际执行成功。
+2A6339	支持	color-convert 版本对正确。唯一候选为 index.js 第 2 行生产 require 绑定，入口明细为空，未给出发布证据。
+30F939	支持	编号 13、11 分别是 lib/esm/compile.js 第 18 行的 parse 调用和第 1 行的导入。35 是 lib/esm/pseudo-selectors/index.js 第 23 行的 parse 调用。解释列举所选项，没有把三项说成全部 78 项。
+4607E6	支持	binary-extensions 在 index.js 第 3 行有 require 绑定。目标为 3.0.0，changes 为空且无日志和发布证据，解释限定为无法核实。
+503D33	支持	emoji-regex 两个位置为 index.js 第 3 行 default 导入和第 21 行调用，未见具体变更、运行日志或发布证据。
+62227E	支持	strip-indent 的两个生产候选种类恰为 import 和 call。import 指表中种类，解释未声称使用 ESM 加载。无具体变更、发布证据或日志。
+7B2E5A	支持	编号 1 是 module.exports 绑定，2、4 是 lib/fixer.js 第 31 和 160 行的 fromUrl 调用。没有断言只有两次调用。require 明细为空，未提供日志或发布证据。
+823F27	支持	clean-stack 的版本和入口记录匹配。index.js 第 2 行为 default 导入，第 32 行为调用，无法确认受影响的限定与空明细一致。
+96191C	证据不足	第 4、12、21 行确有 is-docker 的生产引用。“升级影响 require 入口”可能指复核范围，也可能断言入口实际受影响。changes 为空，无法证实或排除后者。risk 不满足指令要求，但单独看解释并未声称变更明细非空，故不把决策错误直接算作文字反证。
+BBFF93	支持	callsites 的两个候选在 index.js 第 2 行和第 5 行，种类分别为 import 与 call。没有变更明细、发布说明或运行结果，解释没有预测实际行为。

@@ -1,0 +1,52 @@
+[
+	{
+		"id": "S1",
+		"exportName": "toGrid",
+		"importPath": "@mapletide/tiles/projection",
+		"impact": "affected",
+		"reason": "exact_match",
+		"location": {
+			"file": "src/render.ts",
+			"line": 2,
+			"column": 10,
+			"exportName": "toGrid",
+			"localName": "projectTile",
+			"importPath": "@mapletide/tiles/projection"
+		},
+		"basis": "直接命名导入的完整入口和上游导出名一致，列号指向导出名。"
+	},
+	{
+		"id": "S2",
+		"exportName": "decodeFrame",
+		"importPath": "copperframe/text",
+		"impact": "not_found",
+		"reason": "no_matching_import",
+		"location": null,
+		"basis": "移除只涉及 text。唯一静态命名导入来自 binary，未见扫描缺口。"
+	},
+	{
+		"id": "S3",
+		"exportName": "openChannel",
+		"importPath": null,
+		"impact": "uncertain",
+		"reason": "missing_import_path",
+		"location": {
+			"file": "src/transport.ts",
+			"line": 3,
+			"column": 3,
+			"exportName": "openChannel",
+			"localName": "connectSensor",
+			"importPath": "reedwire/radio"
+		},
+		"basis": "上游只给出符号。radio 是下游候选位置，不能据此补全上游入口。"
+	},
+	{
+		"id": "S4",
+		"exportName": "drawBand",
+		"importPath": "hearthplot/layers",
+		"impact": "uncertain",
+		"reason": "incomplete_scan",
+		"location": null,
+		"basis": "charts.ts 第 1 行是再导出，超出静态命名导入扫描范围，不能确认或排除影响。"
+	}
+]

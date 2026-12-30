@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"typecheck\",\"decision\":\"passed\",\"explanation\":\"A1/A2 与 B1/B2 四次 typecheck 均以退出码 0 通过，且 ids 含生产代码中直接相关的 semver 调用绑定，但通过结果仅代表给定检查通过，不排除 inc 行为变更的潜在影响。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[2,5,8],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 2897,
+    "output": 1126,
+    "total": 4023,
+    "cachedInput": 2816,
+    "reasoning": 1025
+  },
+  "microCny": 3866,
+  "bodyHash": "764fd5af9c058e11b0026e39f061ea49806a786b1992fff63200f0b45ff16a54",
+  "strippedHash": "e7820c2e952be53acd94ee3ac8947a0414f3e3af22ab3ea1fe448419faffe975",
+  "bytes": 11649,
+  "ms": 19186
+}

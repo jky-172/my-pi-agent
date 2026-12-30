@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"无检查日志且入口变更列表为空、无已核实发布说明，无法确认 slice-ansi 5.0.0→7.1.0 对 index.js 中 default 导入及调用点的影响。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,3],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 672,
+    "output": 1112,
+    "total": 1784,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3652,
+  "bodyHash": "ed75ad90614538547dcafd7a9b9186824af6ee677e2a8a38aaea06e6ea61e5f4",
+  "strippedHash": "3077d9f63c876b59c54f2838acdf8b340dfe9430071187c3474226a451699687",
+  "bytes": 3801,
+  "ms": 19806
+}

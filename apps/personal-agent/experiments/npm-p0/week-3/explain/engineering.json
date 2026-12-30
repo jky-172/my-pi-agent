@@ -1,0 +1,151 @@
+[
+  {
+    "caseId": "js-wacz",
+    "stage": "static",
+    "decision": "risk",
+    "before": true,
+    "after": true,
+    "original": "入口变更记录显示 glob 10.3.3 移除了默认导出，而 index.js 第 9 行的默认导入会阻止加载、第 222 行的 glob.sync 生产调用受影响，但无运行日志无法确认实际故障。",
+    "check": {
+      "status": "consistent",
+      "issues": []
+    }
+  },
+  {
+    "caseId": "js-wacz",
+    "stage": "public",
+    "decision": "regression",
+    "before": true,
+    "after": false,
+    "original": "两次原锁加载均通过，两次目标锁均在 index.js 第 9 行因 glob 10.3.3 缺少 default 导出而以相同 SyntaxError 阻止加载，与 default_unavailable 入口变更一致；但该行无发布包风险证据，归因依据不足。",
+    "check": {
+      "status": "conflict",
+      "issues": [
+        {
+          "code": "entry_risk_denied",
+          "quote": "该行无发布包风险证据"
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "setup-go",
+    "stage": "static",
+    "decision": "unknown",
+    "before": true,
+    "after": true,
+    "original": "入口 semver 的 require 变更列表为空，已核实发布说明仅涉及 exportName inc 而代码中无对应绑定，且无检查日志，故证据不足。",
+    "check": {
+      "status": "consistent",
+      "issues": []
+    }
+  },
+  {
+    "caseId": "setup-go",
+    "stage": "public",
+    "decision": "passed",
+    "before": true,
+    "after": true,
+    "original": "typecheck 在 7.5.4 与 7.7.2 的各两次运行（A1/A2/B1/B2）均以退出码 0 通过，且 ids 包含生产调用绑定（satisfies/coerce/lt），但该结果仅表示给定检查通过；已核实的 inc 行为变更无对应生产绑定，未验证运行时行为。",
+    "check": {
+      "status": "consistent",
+      "issues": []
+    }
+  },
+  {
+    "caseId": "checkout",
+    "stage": "static",
+    "decision": "unknown",
+    "before": true,
+    "after": true,
+    "original": "入口 eslint-plugin-jest 的变更列表为空且无已核实的发布说明或对应绑定，仅有 .eslintrc.json 第 2 行的配置引用，证据不足以判定 25.7.0→28.2.0 升级的影响。",
+    "check": {
+      "status": "consistent",
+      "issues": []
+    }
+  },
+  {
+    "caseId": "checkout",
+    "stage": "public",
+    "decision": "unknown",
+    "before": true,
+    "after": true,
+    "original": "原锁 25.7.0 两次 typecheck 均通过，但目标锁两次均以 ENOTCACHED 安装失败终止，目标版本未能安装，无法完成升级验证。",
+    "check": {
+      "status": "consistent",
+      "issues": []
+    }
+  },
+  {
+    "caseId": "setup-python",
+    "stage": "static",
+    "decision": "unknown",
+    "before": true,
+    "after": true,
+    "original": "无日志且变更列表为空，verifiedProposal 指向 inc 行为变更但候选中无任何 inc 绑定，无法核实对应绑定影响，仅能标注生产调用点供人工复核。",
+    "check": {
+      "status": "consistent",
+      "issues": []
+    }
+  },
+  {
+    "caseId": "setup-python",
+    "stage": "public",
+    "decision": "passed",
+    "before": true,
+    "after": true,
+    "original": "typecheck 在 7.6.0 与 7.7.1 各两次运行均通过，但已核实的 inc 行为变更在本仓库无对应绑定，结论仅代表给定检查通过。",
+    "check": {
+      "status": "consistent",
+      "issues": []
+    }
+  },
+  {
+    "caseId": "setup-node",
+    "stage": "static",
+    "decision": "unknown",
+    "before": true,
+    "after": true,
+    "original": "入口 uuid 的变更列表为空且无已核实发布说明及对应绑定，仅有两处生产 v4 引用，证据不足以判定升级风险。",
+    "check": {
+      "status": "consistent",
+      "issues": []
+    }
+  },
+  {
+    "caseId": "setup-node",
+    "stage": "public",
+    "decision": "passed",
+    "before": true,
+    "after": true,
+    "original": "原锁 9.0.1 与目标锁 11.1.0 各两次 typecheck 均以 exit 0 通过，ids 覆盖 uuid/v4 的生产导入与调用绑定，但该结论仅表示给定检查通过，不证明升级后运行时行为无变化。",
+    "check": {
+      "status": "consistent",
+      "issues": []
+    }
+  },
+  {
+    "caseId": "stale",
+    "stage": "static",
+    "decision": "unknown",
+    "before": true,
+    "after": true,
+    "original": "入口 semver 的变更列表为空，且无候选绑定、已核实发布说明或日志证据，不足以判定升级风险。",
+    "check": {
+      "status": "consistent",
+      "issues": []
+    }
+  },
+  {
+    "caseId": "stale",
+    "stage": "public",
+    "decision": "unknown",
+    "before": true,
+    "after": true,
+    "original": "typecheck 在原锁 7.3.8 与目标锁 7.4.0 各两次运行均通过，但候选列表为空且无相关绑定，无法确认升级影响。",
+    "check": {
+      "status": "consistent",
+      "issues": []
+    }
+  }
+]

@@ -1,0 +1,1493 @@
+{
+  "version": "package-evidence-1",
+  "key": {
+    "packageName": "semver",
+    "before": "12678d9c1198f4a2b5892baa8362c6d88b0a95390efaf69ad70490f4199ac1c0",
+    "after": "290a29b26644b16ad172c21797c5523788b537a7784ffd175607c4812653504e",
+    "analyzer": "node18-1",
+    "typescript": "5.9.3",
+    "conditions": [
+      {
+        "entry": "semver",
+        "mode": "require",
+        "before": [
+          "main"
+        ],
+        "after": [
+          "main"
+        ]
+      }
+    ],
+    "checker": "ts-declarations-1",
+    "config": "6ff22b00aae8b0062b3b3980154e67309d07910128d5b2f69c2106942faeb2fe",
+    "library": "f51095df03a82c6a30cfdd7d492d8323b19c6517b01d1a2e329ca170b79bf6fe",
+    "companion": "3f632173d5a39f65877fa0540d344aecedc72b8dba135afcf98abeb23c81e03e",
+    "declarations": "2643a408bda338ebf1e0bfa4ead78e05cac488be9f7c13993c17522b8fd935d2",
+    "client": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65"
+  },
+  "before": {
+    "name": "semver",
+    "version": "7.5.4",
+    "role": "locked",
+    "registry": "https://registry.npmjs.org/semver/7.5.4",
+    "tarball": "https://registry.npmjs.org/semver/-/semver-7.5.4.tgz",
+    "integrity": "sha512-1bCSESV6Pv+i21Hvpxp3Dx+pSD8lIPt8uVjRrxAUt/nbswYc+tK6Y2btiULjd4+fnq15PX+nqQDC7Oft7WkwcA==",
+    "sha256": "12678d9c1198f4a2b5892baa8362c6d88b0a95390efaf69ad70490f4199ac1c0",
+    "metadataSha256": "8adff60ddaa16fc7c57d97bce6f6aec23e6ce5318ed4741ace53602413cf0c86",
+    "collectedAt": "2026-12-20T05:58:25.768Z"
+  },
+  "after": {
+    "name": "semver",
+    "version": "7.7.2",
+    "role": "locked",
+    "registry": "https://registry.npmjs.org/semver/7.7.2",
+    "tarball": "https://registry.npmjs.org/semver/-/semver-7.7.2.tgz",
+    "integrity": "sha512-RF0Fw+rO5AMf9MAyaRXI4AV0Ulj5lMHqVxxdSgiVbixSCXoEmmX/jk0CuJw4+3SqroYO9VoUh+HcuJivvtJemA==",
+    "sha256": "290a29b26644b16ad172c21797c5523788b537a7784ffd175607c4812653504e",
+    "metadataSha256": "08d204b25dd93e13076a71bd158c00adb0b388aa327679120773237e2ddbb9b7",
+    "collectedAt": "2026-12-20T05:58:26.507Z"
+  },
+  "entries": [
+    {
+      "packageName": "semver",
+      "entry": "semver",
+      "mode": "require",
+      "before": {
+        "target": {
+          "kind": "resolved",
+          "file": "index.js"
+        },
+        "route": [
+          "main"
+        ],
+        "declarations": [],
+        "format": "commonjs",
+        "exports": [],
+        "unresolved": [],
+        "open": true,
+        "hints": [
+          {
+            "name": "module.exports",
+            "site": {
+              "file": "index.js",
+              "line": 43,
+              "column": 1
+            }
+          },
+          {
+            "name": "parse",
+            "site": {
+              "file": "index.js",
+              "line": 44,
+              "column": 3
+            }
+          },
+          {
+            "name": "valid",
+            "site": {
+              "file": "index.js",
+              "line": 45,
+              "column": 3
+            }
+          },
+          {
+            "name": "clean",
+            "site": {
+              "file": "index.js",
+              "line": 46,
+              "column": 3
+            }
+          },
+          {
+            "name": "inc",
+            "site": {
+              "file": "index.js",
+              "line": 47,
+              "column": 3
+            }
+          },
+          {
+            "name": "diff",
+            "site": {
+              "file": "index.js",
+              "line": 48,
+              "column": 3
+            }
+          },
+          {
+            "name": "major",
+            "site": {
+              "file": "index.js",
+              "line": 49,
+              "column": 3
+            }
+          },
+          {
+            "name": "minor",
+            "site": {
+              "file": "index.js",
+              "line": 50,
+              "column": 3
+            }
+          },
+          {
+            "name": "patch",
+            "site": {
+              "file": "index.js",
+              "line": 51,
+              "column": 3
+            }
+          },
+          {
+            "name": "prerelease",
+            "site": {
+              "file": "index.js",
+              "line": 52,
+              "column": 3
+            }
+          },
+          {
+            "name": "compare",
+            "site": {
+              "file": "index.js",
+              "line": 53,
+              "column": 3
+            }
+          },
+          {
+            "name": "rcompare",
+            "site": {
+              "file": "index.js",
+              "line": 54,
+              "column": 3
+            }
+          },
+          {
+            "name": "compareLoose",
+            "site": {
+              "file": "index.js",
+              "line": 55,
+              "column": 3
+            }
+          },
+          {
+            "name": "compareBuild",
+            "site": {
+              "file": "index.js",
+              "line": 56,
+              "column": 3
+            }
+          },
+          {
+            "name": "sort",
+            "site": {
+              "file": "index.js",
+              "line": 57,
+              "column": 3
+            }
+          },
+          {
+            "name": "rsort",
+            "site": {
+              "file": "index.js",
+              "line": 58,
+              "column": 3
+            }
+          },
+          {
+            "name": "gt",
+            "site": {
+              "file": "index.js",
+              "line": 59,
+              "column": 3
+            }
+          },
+          {
+            "name": "lt",
+            "site": {
+              "file": "index.js",
+              "line": 60,
+              "column": 3
+            }
+          },
+          {
+            "name": "eq",
+            "site": {
+              "file": "index.js",
+              "line": 61,
+              "column": 3
+            }
+          },
+          {
+            "name": "neq",
+            "site": {
+              "file": "index.js",
+              "line": 62,
+              "column": 3
+            }
+          },
+          {
+            "name": "gte",
+            "site": {
+              "file": "index.js",
+              "line": 63,
+              "column": 3
+            }
+          },
+          {
+            "name": "lte",
+            "site": {
+              "file": "index.js",
+              "line": 64,
+              "column": 3
+            }
+          },
+          {
+            "name": "cmp",
+            "site": {
+              "file": "index.js",
+              "line": 65,
+              "column": 3
+            }
+          },
+          {
+            "name": "coerce",
+            "site": {
+              "file": "index.js",
+              "line": 66,
+              "column": 3
+            }
+          },
+          {
+            "name": "Comparator",
+            "site": {
+              "file": "index.js",
+              "line": 67,
+              "column": 3
+            }
+          },
+          {
+            "name": "Range",
+            "site": {
+              "file": "index.js",
+              "line": 68,
+              "column": 3
+            }
+          },
+          {
+            "name": "satisfies",
+            "site": {
+              "file": "index.js",
+              "line": 69,
+              "column": 3
+            }
+          },
+          {
+            "name": "toComparators",
+            "site": {
+              "file": "index.js",
+              "line": 70,
+              "column": 3
+            }
+          },
+          {
+            "name": "maxSatisfying",
+            "site": {
+              "file": "index.js",
+              "line": 71,
+              "column": 3
+            }
+          },
+          {
+            "name": "minSatisfying",
+            "site": {
+              "file": "index.js",
+              "line": 72,
+              "column": 3
+            }
+          },
+          {
+            "name": "minVersion",
+            "site": {
+              "file": "index.js",
+              "line": 73,
+              "column": 3
+            }
+          },
+          {
+            "name": "validRange",
+            "site": {
+              "file": "index.js",
+              "line": 74,
+              "column": 3
+            }
+          },
+          {
+            "name": "outside",
+            "site": {
+              "file": "index.js",
+              "line": 75,
+              "column": 3
+            }
+          },
+          {
+            "name": "gtr",
+            "site": {
+              "file": "index.js",
+              "line": 76,
+              "column": 3
+            }
+          },
+          {
+            "name": "ltr",
+            "site": {
+              "file": "index.js",
+              "line": 77,
+              "column": 3
+            }
+          },
+          {
+            "name": "intersects",
+            "site": {
+              "file": "index.js",
+              "line": 78,
+              "column": 3
+            }
+          },
+          {
+            "name": "simplifyRange",
+            "site": {
+              "file": "index.js",
+              "line": 79,
+              "column": 3
+            }
+          },
+          {
+            "name": "subset",
+            "site": {
+              "file": "index.js",
+              "line": 80,
+              "column": 3
+            }
+          },
+          {
+            "name": "SemVer",
+            "site": {
+              "file": "index.js",
+              "line": 81,
+              "column": 3
+            }
+          },
+          {
+            "name": "re",
+            "site": {
+              "file": "index.js",
+              "line": 82,
+              "column": 3
+            }
+          },
+          {
+            "name": "src",
+            "site": {
+              "file": "index.js",
+              "line": 83,
+              "column": 3
+            }
+          },
+          {
+            "name": "tokens",
+            "site": {
+              "file": "index.js",
+              "line": 84,
+              "column": 3
+            }
+          },
+          {
+            "name": "SEMVER_SPEC_VERSION",
+            "site": {
+              "file": "index.js",
+              "line": 85,
+              "column": 3
+            }
+          },
+          {
+            "name": "RELEASE_TYPES",
+            "site": {
+              "file": "index.js",
+              "line": 86,
+              "column": 3
+            }
+          },
+          {
+            "name": "compareIdentifiers",
+            "site": {
+              "file": "index.js",
+              "line": 87,
+              "column": 3
+            }
+          },
+          {
+            "name": "rcompareIdentifiers",
+            "site": {
+              "file": "index.js",
+              "line": 88,
+              "column": 3
+            }
+          }
+        ],
+        "gaps": [
+          "commonjs_dynamic_members"
+        ]
+      },
+      "after": {
+        "target": {
+          "kind": "resolved",
+          "file": "index.js"
+        },
+        "route": [
+          "main"
+        ],
+        "declarations": [],
+        "format": "commonjs",
+        "exports": [],
+        "unresolved": [],
+        "open": true,
+        "hints": [
+          {
+            "name": "module.exports",
+            "site": {
+              "file": "index.js",
+              "line": 45,
+              "column": 1
+            }
+          },
+          {
+            "name": "parse",
+            "site": {
+              "file": "index.js",
+              "line": 46,
+              "column": 3
+            }
+          },
+          {
+            "name": "valid",
+            "site": {
+              "file": "index.js",
+              "line": 47,
+              "column": 3
+            }
+          },
+          {
+            "name": "clean",
+            "site": {
+              "file": "index.js",
+              "line": 48,
+              "column": 3
+            }
+          },
+          {
+            "name": "inc",
+            "site": {
+              "file": "index.js",
+              "line": 49,
+              "column": 3
+            }
+          },
+          {
+            "name": "diff",
+            "site": {
+              "file": "index.js",
+              "line": 50,
+              "column": 3
+            }
+          },
+          {
+            "name": "major",
+            "site": {
+              "file": "index.js",
+              "line": 51,
+              "column": 3
+            }
+          },
+          {
+            "name": "minor",
+            "site": {
+              "file": "index.js",
+              "line": 52,
+              "column": 3
+            }
+          },
+          {
+            "name": "patch",
+            "site": {
+              "file": "index.js",
+              "line": 53,
+              "column": 3
+            }
+          },
+          {
+            "name": "prerelease",
+            "site": {
+              "file": "index.js",
+              "line": 54,
+              "column": 3
+            }
+          },
+          {
+            "name": "compare",
+            "site": {
+              "file": "index.js",
+              "line": 55,
+              "column": 3
+            }
+          },
+          {
+            "name": "rcompare",
+            "site": {
+              "file": "index.js",
+              "line": 56,
+              "column": 3
+            }
+          },
+          {
+            "name": "compareLoose",
+            "site": {
+              "file": "index.js",
+              "line": 57,
+              "column": 3
+            }
+          },
+          {
+            "name": "compareBuild",
+            "site": {
+              "file": "index.js",
+              "line": 58,
+              "column": 3
+            }
+          },
+          {
+            "name": "sort",
+            "site": {
+              "file": "index.js",
+              "line": 59,
+              "column": 3
+            }
+          },
+          {
+            "name": "rsort",
+            "site": {
+              "file": "index.js",
+              "line": 60,
+              "column": 3
+            }
+          },
+          {
+            "name": "gt",
+            "site": {
+              "file": "index.js",
+              "line": 61,
+              "column": 3
+            }
+          },
+          {
+            "name": "lt",
+            "site": {
+              "file": "index.js",
+              "line": 62,
+              "column": 3
+            }
+          },
+          {
+            "name": "eq",
+            "site": {
+              "file": "index.js",
+              "line": 63,
+              "column": 3
+            }
+          },
+          {
+            "name": "neq",
+            "site": {
+              "file": "index.js",
+              "line": 64,
+              "column": 3
+            }
+          },
+          {
+            "name": "gte",
+            "site": {
+              "file": "index.js",
+              "line": 65,
+              "column": 3
+            }
+          },
+          {
+            "name": "lte",
+            "site": {
+              "file": "index.js",
+              "line": 66,
+              "column": 3
+            }
+          },
+          {
+            "name": "cmp",
+            "site": {
+              "file": "index.js",
+              "line": 67,
+              "column": 3
+            }
+          },
+          {
+            "name": "coerce",
+            "site": {
+              "file": "index.js",
+              "line": 68,
+              "column": 3
+            }
+          },
+          {
+            "name": "Comparator",
+            "site": {
+              "file": "index.js",
+              "line": 69,
+              "column": 3
+            }
+          },
+          {
+            "name": "Range",
+            "site": {
+              "file": "index.js",
+              "line": 70,
+              "column": 3
+            }
+          },
+          {
+            "name": "satisfies",
+            "site": {
+              "file": "index.js",
+              "line": 71,
+              "column": 3
+            }
+          },
+          {
+            "name": "toComparators",
+            "site": {
+              "file": "index.js",
+              "line": 72,
+              "column": 3
+            }
+          },
+          {
+            "name": "maxSatisfying",
+            "site": {
+              "file": "index.js",
+              "line": 73,
+              "column": 3
+            }
+          },
+          {
+            "name": "minSatisfying",
+            "site": {
+              "file": "index.js",
+              "line": 74,
+              "column": 3
+            }
+          },
+          {
+            "name": "minVersion",
+            "site": {
+              "file": "index.js",
+              "line": 75,
+              "column": 3
+            }
+          },
+          {
+            "name": "validRange",
+            "site": {
+              "file": "index.js",
+              "line": 76,
+              "column": 3
+            }
+          },
+          {
+            "name": "outside",
+            "site": {
+              "file": "index.js",
+              "line": 77,
+              "column": 3
+            }
+          },
+          {
+            "name": "gtr",
+            "site": {
+              "file": "index.js",
+              "line": 78,
+              "column": 3
+            }
+          },
+          {
+            "name": "ltr",
+            "site": {
+              "file": "index.js",
+              "line": 79,
+              "column": 3
+            }
+          },
+          {
+            "name": "intersects",
+            "site": {
+              "file": "index.js",
+              "line": 80,
+              "column": 3
+            }
+          },
+          {
+            "name": "simplifyRange",
+            "site": {
+              "file": "index.js",
+              "line": 81,
+              "column": 3
+            }
+          },
+          {
+            "name": "subset",
+            "site": {
+              "file": "index.js",
+              "line": 82,
+              "column": 3
+            }
+          },
+          {
+            "name": "SemVer",
+            "site": {
+              "file": "index.js",
+              "line": 83,
+              "column": 3
+            }
+          },
+          {
+            "name": "re",
+            "site": {
+              "file": "index.js",
+              "line": 84,
+              "column": 3
+            }
+          },
+          {
+            "name": "src",
+            "site": {
+              "file": "index.js",
+              "line": 85,
+              "column": 3
+            }
+          },
+          {
+            "name": "tokens",
+            "site": {
+              "file": "index.js",
+              "line": 86,
+              "column": 3
+            }
+          },
+          {
+            "name": "SEMVER_SPEC_VERSION",
+            "site": {
+              "file": "index.js",
+              "line": 87,
+              "column": 3
+            }
+          },
+          {
+            "name": "RELEASE_TYPES",
+            "site": {
+              "file": "index.js",
+              "line": 88,
+              "column": 3
+            }
+          },
+          {
+            "name": "compareIdentifiers",
+            "site": {
+              "file": "index.js",
+              "line": 89,
+              "column": 3
+            }
+          },
+          {
+            "name": "rcompareIdentifiers",
+            "site": {
+              "file": "index.js",
+              "line": 90,
+              "column": 3
+            }
+          }
+        ],
+        "gaps": [
+          "commonjs_dynamic_members"
+        ]
+      },
+      "changes": []
+    }
+  ],
+  "companion": {
+    "name": "@types/semver",
+    "version": "7.5.6",
+    "role": "locked",
+    "registry": "https://registry.npmjs.org/@types%2fsemver/7.5.6",
+    "tarball": "https://registry.npmjs.org/@types/semver/-/semver-7.5.6.tgz",
+    "integrity": "sha512-dn1l8LaMea/IjDoHNd9J52uBbInB796CDffS6VdIxvqYCPSG0V0DzHp76GpaWnlhg88uYyPbXCDIowa86ybd5A==",
+    "sha256": "3f632173d5a39f65877fa0540d344aecedc72b8dba135afcf98abeb23c81e03e",
+    "metadataSha256": "62b5afb6e22da2a17ae26f54c9248de83d61242745bd6a430e1fb816f0d1aee0",
+    "collectedAt": "2026-12-20T08:03:38.271Z"
+  },
+  "types": {
+    "version": "ts-declarations-1",
+    "typescript": "5.9.3",
+    "packageName": "semver",
+    "snapshot": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65",
+    "declarationCacheSha256": "2643a408bda338ebf1e0bfa4ead78e05cac488be9f7c13993c17522b8fd935d2",
+    "comparison": {
+      "pairedCalls": [
+        {
+          "id": "0dc8aa6b4193d5b841f42bfa",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ],
+          "evidenceRef": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L352C9",
+          "file": "src/installer.ts",
+          "line": 352,
+          "column": 9,
+          "before": [
+            {
+              "file": "functions/satisfies.d.ts",
+              "line": 8,
+              "column": 1,
+              "packageName": "@types/semver",
+              "signature": "(version: string | semver.SemVer, range: string | semver.Range, optionsOrLoose?: boolean | semver.RangeOptions): boolean"
+            }
+          ],
+          "after": [
+            {
+              "file": "functions/satisfies.d.ts",
+              "line": 8,
+              "column": 1,
+              "packageName": "@types/semver",
+              "signature": "(version: string | semver.SemVer, range: string | semver.Range, optionsOrLoose?: boolean | semver.RangeOptions): boolean"
+            }
+          ],
+          "diagnostics": [],
+          "changed": false
+        },
+        {
+          "id": "09ed4fbf1e278fd5731e0a89",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ],
+          "evidenceRef": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L399C22",
+          "file": "src/installer.ts",
+          "line": 399,
+          "column": 22,
+          "before": [
+            {
+              "file": "functions/coerce.d.ts",
+              "line": 7,
+              "column": 1,
+              "packageName": "@types/semver",
+              "signature": "(version: string | number | semver.SemVer | null | undefined, options?: semver.CoerceOptions): semver.SemVer | null"
+            }
+          ],
+          "after": [
+            {
+              "file": "functions/coerce.d.ts",
+              "line": 7,
+              "column": 1,
+              "packageName": "@types/semver",
+              "signature": "(version: string | number | semver.SemVer | null | undefined, options?: semver.CoerceOptions): semver.SemVer | null"
+            }
+          ],
+          "diagnostics": [],
+          "changed": false
+        },
+        {
+          "id": "b5fd9135ccd3b86b8f6916ca",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "valid"
+          ],
+          "evidenceRef": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L410C23",
+          "file": "src/installer.ts",
+          "line": 410,
+          "column": 23,
+          "before": [
+            {
+              "file": "functions/valid.d.ts",
+              "line": 6,
+              "column": 1,
+              "packageName": "@types/semver",
+              "signature": "(version: string | semver.SemVer | null | undefined, optionsOrLoose?: boolean | semver.Options): string | null"
+            }
+          ],
+          "after": [
+            {
+              "file": "functions/valid.d.ts",
+              "line": 6,
+              "column": 1,
+              "packageName": "@types/semver",
+              "signature": "(version: string | semver.SemVer | null | undefined, optionsOrLoose?: boolean | semver.Options): string | null"
+            }
+          ],
+          "diagnostics": [],
+          "changed": false
+        },
+        {
+          "id": "5cb36e8fbc7f5a2817f7cf82",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "prerelease"
+          ],
+          "evidenceRef": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L478C32",
+          "file": "src/installer.ts",
+          "line": 478,
+          "column": 32,
+          "before": [
+            {
+              "file": "functions/prerelease.d.ts",
+              "line": 7,
+              "column": 1,
+              "packageName": "@types/semver",
+              "signature": "(version: string | semver.SemVer, optionsOrLoose?: boolean | semver.Options): ReadonlyArray<string | number> | null"
+            }
+          ],
+          "after": [
+            {
+              "file": "functions/prerelease.d.ts",
+              "line": 7,
+              "column": 1,
+              "packageName": "@types/semver",
+              "signature": "(version: string | semver.SemVer, optionsOrLoose?: boolean | semver.Options): ReadonlyArray<string | number> | null"
+            }
+          ],
+          "diagnostics": [],
+          "changed": false
+        },
+        {
+          "id": "ea22052a9667df9a7a128be3",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "major"
+          ],
+          "evidenceRef": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L484C21",
+          "file": "src/installer.ts",
+          "line": 484,
+          "column": 21,
+          "before": [
+            {
+              "file": "functions/major.d.ts",
+              "line": 7,
+              "column": 1,
+              "packageName": "@types/semver",
+              "signature": "(version: string | semver.SemVer, optionsOrLoose?: boolean | semver.Options): number"
+            }
+          ],
+          "after": [
+            {
+              "file": "functions/major.d.ts",
+              "line": 7,
+              "column": 1,
+              "packageName": "@types/semver",
+              "signature": "(version: string | semver.SemVer, optionsOrLoose?: boolean | semver.Options): number"
+            }
+          ],
+          "diagnostics": [],
+          "changed": false
+        },
+        {
+          "id": "e3f455d0d2bc8fe91056b626",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "minor"
+          ],
+          "evidenceRef": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L484C46",
+          "file": "src/installer.ts",
+          "line": 484,
+          "column": 46,
+          "before": [
+            {
+              "file": "functions/minor.d.ts",
+              "line": 7,
+              "column": 1,
+              "packageName": "@types/semver",
+              "signature": "(version: string | semver.SemVer, optionsOrLoose?: boolean | semver.Options): number"
+            }
+          ],
+          "after": [
+            {
+              "file": "functions/minor.d.ts",
+              "line": 7,
+              "column": 1,
+              "packageName": "@types/semver",
+              "signature": "(version: string | semver.SemVer, optionsOrLoose?: boolean | semver.Options): number"
+            }
+          ],
+          "diagnostics": [],
+          "changed": false
+        },
+        {
+          "id": "488aa006085048be688ec43c",
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "lt"
+          ],
+          "evidenceRef": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/main.ts#L49C11",
+          "file": "src/main.ts",
+          "line": 49,
+          "column": 11,
+          "before": [
+            {
+              "file": "functions/lt.d.ts",
+              "line": 7,
+              "column": 1,
+              "packageName": "@types/semver",
+              "signature": "(v1: string | semver.SemVer, v2: string | semver.SemVer, optionsOrLoose?: boolean | semver.Options): boolean"
+            }
+          ],
+          "after": [
+            {
+              "file": "functions/lt.d.ts",
+              "line": 7,
+              "column": 1,
+              "packageName": "@types/semver",
+              "signature": "(v1: string | semver.SemVer, v2: string | semver.SemVer, optionsOrLoose?: boolean | semver.Options): boolean"
+            }
+          ],
+          "diagnostics": [],
+          "changed": false
+        }
+      ],
+      "signatureChanges": 0,
+      "addedDiagnostics": [],
+      "sharedDeclarationErrors": [
+        {
+          "file": "node_modules/@types/node/buffer.d.ts",
+          "line": 631,
+          "column": 19,
+          "code": 2430,
+          "message": "Interface 'Buffer' incorrectly extends interface 'Uint8Array<ArrayBufferLike>'.\n  The types of 'slice(...).buffer' are incompatible between these types.\n    Type 'ArrayBufferLike' is not assignable to type 'ArrayBuffer'.\n      Type 'SharedArrayBuffer' is not assignable to type 'ArrayBuffer'.\n        Types of property '[Symbol.toStringTag]' are incompatible.\n          Type '\"SharedArrayBuffer\"' is not assignable to type '\"ArrayBuffer\"'."
+        },
+        {
+          "file": "node_modules/@types/node/fs/promises.d.ts",
+          "line": 56,
+          "column": 66,
+          "code": 2344,
+          "message": "Type 'Buffer' does not satisfy the constraint 'ArrayBufferView'.\n  Type 'Buffer' is not assignable to type 'Uint8Array<ArrayBufferLike> | DataView<ArrayBufferLike>'.\n    Type 'Buffer' is not assignable to type 'Uint8Array<ArrayBufferLike>'.\n      The types of 'slice(...).buffer' are incompatible between these types.\n        Type 'ArrayBufferLike' is not assignable to type 'ArrayBuffer'.\n          Type 'SharedArrayBuffer' is not assignable to type 'ArrayBuffer'.\n            Types of property '[Symbol.toStringTag]' are incompatible.\n              Type '\"SharedArrayBuffer\"' is not assignable to type '\"ArrayBuffer\"'."
+        },
+        {
+          "file": "node_modules/@types/node/fs/promises.d.ts",
+          "line": 238,
+          "column": 49,
+          "code": 2344,
+          "message": "Type 'Buffer' does not satisfy the constraint 'ArrayBufferView'.\n  Type 'Buffer' is not assignable to type 'Uint8Array<ArrayBufferLike> | DataView<ArrayBufferLike>'.\n    Type 'Buffer' is not assignable to type 'Uint8Array<ArrayBufferLike>'.\n      The types of 'slice(...).buffer' are incompatible between these types.\n        Type 'ArrayBufferLike' is not assignable to type 'ArrayBuffer'.\n          Type 'SharedArrayBuffer' is not assignable to type 'ArrayBuffer'.\n            Types of property '[Symbol.toStringTag]' are incompatible.\n              Type '\"SharedArrayBuffer\"' is not assignable to type '\"ArrayBuffer\"'."
+        }
+      ]
+    },
+    "sourceGaps": [
+      "tsconfig_alias"
+    ],
+    "configSha256": "6ff22b00aae8b0062b3b3980154e67309d07910128d5b2f69c2106942faeb2fe",
+    "standardLibrarySha256": "f51095df03a82c6a30cfdd7d492d8323b19c6517b01d1a2e329ca170b79bf6fe",
+    "roots": [
+      "src/cache-restore.ts",
+      "src/cache-save.ts",
+      "src/cache-utils.ts",
+      "src/constants.ts",
+      "src/installer.ts",
+      "src/main.ts",
+      "src/package-managers.ts",
+      "src/setup-go.ts",
+      "src/system.ts",
+      "src/utils.ts"
+    ],
+    "before": {
+      "declarations": [
+        "@actions/cache/lib/cache.d.ts",
+        "@actions/cache/lib/options.d.ts",
+        "@actions/core/lib/core.d.ts",
+        "@actions/core/lib/path-utils.d.ts",
+        "@actions/core/lib/summary.d.ts",
+        "@actions/exec/lib/exec.d.ts",
+        "@actions/exec/lib/interfaces.d.ts",
+        "@actions/glob/lib/glob.d.ts",
+        "@actions/glob/lib/internal-glob-options.d.ts",
+        "@actions/glob/lib/internal-globber.d.ts",
+        "@actions/glob/lib/internal-hash-file-options.d.ts",
+        "@actions/http-client/lib/index.d.ts",
+        "@actions/http-client/lib/interfaces.d.ts",
+        "@actions/io/lib/io.d.ts",
+        "@actions/tool-cache/lib/manifest.d.ts",
+        "@actions/tool-cache/lib/tool-cache.d.ts",
+        "@types/node/assert.d.ts",
+        "@types/node/assert/strict.d.ts",
+        "@types/node/async_hooks.d.ts",
+        "@types/node/buffer.d.ts",
+        "@types/node/child_process.d.ts",
+        "@types/node/cluster.d.ts",
+        "@types/node/console.d.ts",
+        "@types/node/constants.d.ts",
+        "@types/node/crypto.d.ts",
+        "@types/node/dgram.d.ts",
+        "@types/node/diagnostics_channel.d.ts",
+        "@types/node/dns.d.ts",
+        "@types/node/dns/promises.d.ts",
+        "@types/node/dom-events.d.ts",
+        "@types/node/domain.d.ts",
+        "@types/node/events.d.ts",
+        "@types/node/fs.d.ts",
+        "@types/node/fs/promises.d.ts",
+        "@types/node/globals.d.ts",
+        "@types/node/globals.global.d.ts",
+        "@types/node/http.d.ts",
+        "@types/node/http2.d.ts",
+        "@types/node/https.d.ts",
+        "@types/node/index.d.ts",
+        "@types/node/inspector.d.ts",
+        "@types/node/module.d.ts",
+        "@types/node/net.d.ts",
+        "@types/node/os.d.ts",
+        "@types/node/path.d.ts",
+        "@types/node/perf_hooks.d.ts",
+        "@types/node/process.d.ts",
+        "@types/node/punycode.d.ts",
+        "@types/node/querystring.d.ts",
+        "@types/node/readline.d.ts",
+        "@types/node/readline/promises.d.ts",
+        "@types/node/repl.d.ts",
+        "@types/node/stream.d.ts",
+        "@types/node/stream/consumers.d.ts",
+        "@types/node/stream/promises.d.ts",
+        "@types/node/stream/web.d.ts",
+        "@types/node/string_decoder.d.ts",
+        "@types/node/test.d.ts",
+        "@types/node/timers.d.ts",
+        "@types/node/timers/promises.d.ts",
+        "@types/node/tls.d.ts",
+        "@types/node/trace_events.d.ts",
+        "@types/node/tty.d.ts",
+        "@types/node/url.d.ts",
+        "@types/node/util.d.ts",
+        "@types/node/v8.d.ts",
+        "@types/node/vm.d.ts",
+        "@types/node/wasi.d.ts",
+        "@types/node/worker_threads.d.ts",
+        "@types/node/zlib.d.ts",
+        "@types/semver/classes/comparator.d.ts",
+        "@types/semver/classes/range.d.ts",
+        "@types/semver/classes/semver.d.ts",
+        "@types/semver/functions/clean.d.ts",
+        "@types/semver/functions/cmp.d.ts",
+        "@types/semver/functions/coerce.d.ts",
+        "@types/semver/functions/compare-build.d.ts",
+        "@types/semver/functions/compare-loose.d.ts",
+        "@types/semver/functions/compare.d.ts",
+        "@types/semver/functions/diff.d.ts",
+        "@types/semver/functions/eq.d.ts",
+        "@types/semver/functions/gt.d.ts",
+        "@types/semver/functions/gte.d.ts",
+        "@types/semver/functions/inc.d.ts",
+        "@types/semver/functions/lt.d.ts",
+        "@types/semver/functions/lte.d.ts",
+        "@types/semver/functions/major.d.ts",
+        "@types/semver/functions/minor.d.ts",
+        "@types/semver/functions/neq.d.ts",
+        "@types/semver/functions/parse.d.ts",
+        "@types/semver/functions/patch.d.ts",
+        "@types/semver/functions/prerelease.d.ts",
+        "@types/semver/functions/rcompare.d.ts",
+        "@types/semver/functions/rsort.d.ts",
+        "@types/semver/functions/satisfies.d.ts",
+        "@types/semver/functions/sort.d.ts",
+        "@types/semver/functions/valid.d.ts",
+        "@types/semver/index.d.ts",
+        "@types/semver/internals/identifiers.d.ts",
+        "@types/semver/ranges/gtr.d.ts",
+        "@types/semver/ranges/intersects.d.ts",
+        "@types/semver/ranges/ltr.d.ts",
+        "@types/semver/ranges/max-satisfying.d.ts",
+        "@types/semver/ranges/min-satisfying.d.ts",
+        "@types/semver/ranges/min-version.d.ts",
+        "@types/semver/ranges/outside.d.ts",
+        "@types/semver/ranges/simplify.d.ts",
+        "@types/semver/ranges/subset.d.ts",
+        "@types/semver/ranges/to-comparators.d.ts",
+        "@types/semver/ranges/valid.d.ts",
+        "undici-types/agent.d.ts",
+        "undici-types/api.d.ts",
+        "undici-types/balanced-pool.d.ts",
+        "undici-types/cache.d.ts",
+        "undici-types/client.d.ts",
+        "undici-types/connector.d.ts",
+        "undici-types/content-type.d.ts",
+        "undici-types/cookies.d.ts",
+        "undici-types/diagnostics-channel.d.ts",
+        "undici-types/dispatcher.d.ts",
+        "undici-types/errors.d.ts",
+        "undici-types/fetch.d.ts",
+        "undici-types/file.d.ts",
+        "undici-types/filereader.d.ts",
+        "undici-types/formdata.d.ts",
+        "undici-types/global-dispatcher.d.ts",
+        "undici-types/global-origin.d.ts",
+        "undici-types/handlers.d.ts",
+        "undici-types/header.d.ts",
+        "undici-types/index.d.ts",
+        "undici-types/interceptors.d.ts",
+        "undici-types/mock-agent.d.ts",
+        "undici-types/mock-client.d.ts",
+        "undici-types/mock-errors.d.ts",
+        "undici-types/mock-interceptor.d.ts",
+        "undici-types/mock-pool.d.ts",
+        "undici-types/patch.d.ts",
+        "undici-types/pool-stats.d.ts",
+        "undici-types/pool.d.ts",
+        "undici-types/proxy-agent.d.ts",
+        "undici-types/readable.d.ts",
+        "undici-types/websocket.d.ts",
+        "undici/index.d.ts",
+        "undici/types/agent.d.ts",
+        "undici/types/api.d.ts",
+        "undici/types/balanced-pool.d.ts",
+        "undici/types/cache.d.ts",
+        "undici/types/client.d.ts",
+        "undici/types/connector.d.ts",
+        "undici/types/content-type.d.ts",
+        "undici/types/cookies.d.ts",
+        "undici/types/diagnostics-channel.d.ts",
+        "undici/types/dispatcher.d.ts",
+        "undici/types/errors.d.ts",
+        "undici/types/fetch.d.ts",
+        "undici/types/file.d.ts",
+        "undici/types/filereader.d.ts",
+        "undici/types/formdata.d.ts",
+        "undici/types/global-dispatcher.d.ts",
+        "undici/types/global-origin.d.ts",
+        "undici/types/handlers.d.ts",
+        "undici/types/header.d.ts",
+        "undici/types/index.d.ts",
+        "undici/types/interceptors.d.ts",
+        "undici/types/mock-agent.d.ts",
+        "undici/types/mock-client.d.ts",
+        "undici/types/mock-errors.d.ts",
+        "undici/types/mock-interceptor.d.ts",
+        "undici/types/mock-pool.d.ts",
+        "undici/types/patch.d.ts",
+        "undici/types/pool-stats.d.ts",
+        "undici/types/pool.d.ts",
+        "undici/types/proxy-agent.d.ts",
+        "undici/types/readable.d.ts",
+        "undici/types/retry-handler.d.ts",
+        "undici/types/websocket.d.ts"
+      ],
+      "resolvedCalls": 7,
+      "diagnosticCount": 0
+    },
+    "after": {
+      "declarations": [
+        "@actions/cache/lib/cache.d.ts",
+        "@actions/cache/lib/options.d.ts",
+        "@actions/core/lib/core.d.ts",
+        "@actions/core/lib/path-utils.d.ts",
+        "@actions/core/lib/summary.d.ts",
+        "@actions/exec/lib/exec.d.ts",
+        "@actions/exec/lib/interfaces.d.ts",
+        "@actions/glob/lib/glob.d.ts",
+        "@actions/glob/lib/internal-glob-options.d.ts",
+        "@actions/glob/lib/internal-globber.d.ts",
+        "@actions/glob/lib/internal-hash-file-options.d.ts",
+        "@actions/http-client/lib/index.d.ts",
+        "@actions/http-client/lib/interfaces.d.ts",
+        "@actions/io/lib/io.d.ts",
+        "@actions/tool-cache/lib/manifest.d.ts",
+        "@actions/tool-cache/lib/tool-cache.d.ts",
+        "@types/node/assert.d.ts",
+        "@types/node/assert/strict.d.ts",
+        "@types/node/async_hooks.d.ts",
+        "@types/node/buffer.d.ts",
+        "@types/node/child_process.d.ts",
+        "@types/node/cluster.d.ts",
+        "@types/node/console.d.ts",
+        "@types/node/constants.d.ts",
+        "@types/node/crypto.d.ts",
+        "@types/node/dgram.d.ts",
+        "@types/node/diagnostics_channel.d.ts",
+        "@types/node/dns.d.ts",
+        "@types/node/dns/promises.d.ts",
+        "@types/node/dom-events.d.ts",
+        "@types/node/domain.d.ts",
+        "@types/node/events.d.ts",
+        "@types/node/fs.d.ts",
+        "@types/node/fs/promises.d.ts",
+        "@types/node/globals.d.ts",
+        "@types/node/globals.global.d.ts",
+        "@types/node/http.d.ts",
+        "@types/node/http2.d.ts",
+        "@types/node/https.d.ts",
+        "@types/node/index.d.ts",
+        "@types/node/inspector.d.ts",
+        "@types/node/module.d.ts",
+        "@types/node/net.d.ts",
+        "@types/node/os.d.ts",
+        "@types/node/path.d.ts",
+        "@types/node/perf_hooks.d.ts",
+        "@types/node/process.d.ts",
+        "@types/node/punycode.d.ts",
+        "@types/node/querystring.d.ts",
+        "@types/node/readline.d.ts",
+        "@types/node/readline/promises.d.ts",
+        "@types/node/repl.d.ts",
+        "@types/node/stream.d.ts",
+        "@types/node/stream/consumers.d.ts",
+        "@types/node/stream/promises.d.ts",
+        "@types/node/stream/web.d.ts",
+        "@types/node/string_decoder.d.ts",
+        "@types/node/test.d.ts",
+        "@types/node/timers.d.ts",
+        "@types/node/timers/promises.d.ts",
+        "@types/node/tls.d.ts",
+        "@types/node/trace_events.d.ts",
+        "@types/node/tty.d.ts",
+        "@types/node/url.d.ts",
+        "@types/node/util.d.ts",
+        "@types/node/v8.d.ts",
+        "@types/node/vm.d.ts",
+        "@types/node/wasi.d.ts",
+        "@types/node/worker_threads.d.ts",
+        "@types/node/zlib.d.ts",
+        "@types/semver/classes/comparator.d.ts",
+        "@types/semver/classes/range.d.ts",
+        "@types/semver/classes/semver.d.ts",
+        "@types/semver/functions/clean.d.ts",
+        "@types/semver/functions/cmp.d.ts",
+        "@types/semver/functions/coerce.d.ts",
+        "@types/semver/functions/compare-build.d.ts",
+        "@types/semver/functions/compare-loose.d.ts",
+        "@types/semver/functions/compare.d.ts",
+        "@types/semver/functions/diff.d.ts",
+        "@types/semver/functions/eq.d.ts",
+        "@types/semver/functions/gt.d.ts",
+        "@types/semver/functions/gte.d.ts",
+        "@types/semver/functions/inc.d.ts",
+        "@types/semver/functions/lt.d.ts",
+        "@types/semver/functions/lte.d.ts",
+        "@types/semver/functions/major.d.ts",
+        "@types/semver/functions/minor.d.ts",
+        "@types/semver/functions/neq.d.ts",
+        "@types/semver/functions/parse.d.ts",
+        "@types/semver/functions/patch.d.ts",
+        "@types/semver/functions/prerelease.d.ts",
+        "@types/semver/functions/rcompare.d.ts",
+        "@types/semver/functions/rsort.d.ts",
+        "@types/semver/functions/satisfies.d.ts",
+        "@types/semver/functions/sort.d.ts",
+        "@types/semver/functions/valid.d.ts",
+        "@types/semver/index.d.ts",
+        "@types/semver/internals/identifiers.d.ts",
+        "@types/semver/ranges/gtr.d.ts",
+        "@types/semver/ranges/intersects.d.ts",
+        "@types/semver/ranges/ltr.d.ts",
+        "@types/semver/ranges/max-satisfying.d.ts",
+        "@types/semver/ranges/min-satisfying.d.ts",
+        "@types/semver/ranges/min-version.d.ts",
+        "@types/semver/ranges/outside.d.ts",
+        "@types/semver/ranges/simplify.d.ts",
+        "@types/semver/ranges/subset.d.ts",
+        "@types/semver/ranges/to-comparators.d.ts",
+        "@types/semver/ranges/valid.d.ts",
+        "undici-types/agent.d.ts",
+        "undici-types/api.d.ts",
+        "undici-types/balanced-pool.d.ts",
+        "undici-types/cache.d.ts",
+        "undici-types/client.d.ts",
+        "undici-types/connector.d.ts",
+        "undici-types/content-type.d.ts",
+        "undici-types/cookies.d.ts",
+        "undici-types/diagnostics-channel.d.ts",
+        "undici-types/dispatcher.d.ts",
+        "undici-types/errors.d.ts",
+        "undici-types/fetch.d.ts",
+        "undici-types/file.d.ts",
+        "undici-types/filereader.d.ts",
+        "undici-types/formdata.d.ts",
+        "undici-types/global-dispatcher.d.ts",
+        "undici-types/global-origin.d.ts",
+        "undici-types/handlers.d.ts",
+        "undici-types/header.d.ts",
+        "undici-types/index.d.ts",
+        "undici-types/interceptors.d.ts",
+        "undici-types/mock-agent.d.ts",
+        "undici-types/mock-client.d.ts",
+        "undici-types/mock-errors.d.ts",
+        "undici-types/mock-interceptor.d.ts",
+        "undici-types/mock-pool.d.ts",
+        "undici-types/patch.d.ts",
+        "undici-types/pool-stats.d.ts",
+        "undici-types/pool.d.ts",
+        "undici-types/proxy-agent.d.ts",
+        "undici-types/readable.d.ts",
+        "undici-types/websocket.d.ts",
+        "undici/index.d.ts",
+        "undici/types/agent.d.ts",
+        "undici/types/api.d.ts",
+        "undici/types/balanced-pool.d.ts",
+        "undici/types/cache.d.ts",
+        "undici/types/client.d.ts",
+        "undici/types/connector.d.ts",
+        "undici/types/content-type.d.ts",
+        "undici/types/cookies.d.ts",
+        "undici/types/diagnostics-channel.d.ts",
+        "undici/types/dispatcher.d.ts",
+        "undici/types/errors.d.ts",
+        "undici/types/fetch.d.ts",
+        "undici/types/file.d.ts",
+        "undici/types/filereader.d.ts",
+        "undici/types/formdata.d.ts",
+        "undici/types/global-dispatcher.d.ts",
+        "undici/types/global-origin.d.ts",
+        "undici/types/handlers.d.ts",
+        "undici/types/header.d.ts",
+        "undici/types/index.d.ts",
+        "undici/types/interceptors.d.ts",
+        "undici/types/mock-agent.d.ts",
+        "undici/types/mock-client.d.ts",
+        "undici/types/mock-errors.d.ts",
+        "undici/types/mock-interceptor.d.ts",
+        "undici/types/mock-pool.d.ts",
+        "undici/types/patch.d.ts",
+        "undici/types/pool-stats.d.ts",
+        "undici/types/pool.d.ts",
+        "undici/types/proxy-agent.d.ts",
+        "undici/types/readable.d.ts",
+        "undici/types/retry-handler.d.ts",
+        "undici/types/websocket.d.ts"
+      ],
+      "resolvedCalls": 7,
+      "diagnosticCount": 0
+    },
+    "candidates": [],
+    "addedDiagnostics": [],
+    "status": "unknown",
+    "gaps": [
+      "after:declaration:TS2344",
+      "after:declaration:TS2430",
+      "before:declaration:TS2344",
+      "before:declaration:TS2430"
+    ]
+  }
+}

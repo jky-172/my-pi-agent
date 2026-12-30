@@ -1,0 +1,20 @@
+{
+  "phase": "first",
+  "request": "8650ebcb790d28d168c76435263bef3442bc28880838ca6fd929f3336362ba49",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"insufficient\",\"decision\":\"unknown\",\"explanation\":\"无 logs 且变更清单为空，缺少具体变更与对应绑定证据，无法判定风险或回归。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 434,
+      "output": 1080,
+      "total": 1514,
+      "cachedInput": 0,
+      "reasoning": 1025
+    },
+    "microCny": 3372,
+    "bodyHash": "a2bd9f7574c459945599f5348303273d5c7a565c74a1297707ce8b8bcc24cd22",
+    "bytes": 2856,
+    "ms": 21251
+  }
+}

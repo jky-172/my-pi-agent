@@ -1,0 +1,88 @@
+{
+  "sharedMs": 1718.2775,
+  "timing": [
+    {
+      "task": "ab-js-wacz",
+      "replayMs": 20.39969999999994
+    },
+    {
+      "task": "ab-setup-go",
+      "replayMs": 17.24420000000009
+    },
+    {
+      "task": "ab-checkout",
+      "replayMs": 23.013900000000376
+    }
+  ],
+  "costs": [
+    {
+      "task": "ab-js-wacz",
+      "installMs": 21867,
+      "treeMs": 426,
+      "checkMs": 3338,
+      "elapsedMs": 40501,
+      "diskBytes": [
+        42259797,
+        45218607,
+        42259797,
+        45218607
+      ],
+      "receiptBytes": 96772,
+      "modelRequests": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "modelMs": 0,
+      "modelCny": 0,
+      "coldMs": 64199,
+      "warmMs": 302,
+      "coldResources": 318,
+      "networkAttempts": null
+    },
+    {
+      "task": "ab-setup-go",
+      "installMs": 30502,
+      "treeMs": 486,
+      "checkMs": 33922,
+      "elapsedMs": 79130,
+      "diskBytes": [
+        128164129,
+        128168019,
+        128164129,
+        128168019
+      ],
+      "receiptBytes": 212426,
+      "modelRequests": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "modelMs": 0,
+      "modelCny": 0,
+      "coldMs": 24624,
+      "warmMs": 323,
+      "coldResources": 462,
+      "networkAttempts": null
+    },
+    {
+      "task": "ab-checkout",
+      "installMs": 27344,
+      "treeMs": 306,
+      "checkMs": 21358,
+      "elapsedMs": 63217,
+      "diskBytes": [
+        186263367,
+        1887051,
+        186263367,
+        1887051
+      ],
+      "receiptBytes": 326693,
+      "modelRequests": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "modelMs": 0,
+      "modelCny": 0,
+      "coldMs": 36528,
+      "warmMs": 292,
+      "coldResources": 608,
+      "networkAttempts": null
+    }
+  ]
+}

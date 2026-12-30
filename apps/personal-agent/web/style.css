@@ -191,7 +191,7 @@ input[type=checkbox] { accent-color: var(--accent); width: 16px; height: 16px; }
 	.brand svg { width: 25px; height: 25px; }
 	.environment { position: absolute; top: 16px; right: 16px; padding: 0; border: 0; }
 	.environment p { display: none; }
-	nav { grid-template-columns: repeat(5,minmax(0,1fr)); margin: 12px 0 0; gap: 2px; }
+	nav { grid-template-columns: repeat(6,minmax(0,1fr)); margin: 12px 0 0; gap: 2px; }
 	nav a { position: relative; flex-direction: column; gap: 4px; font-size: 12px; padding: 8px 0; }
 	nav .inbox, nav .new { margin: 0; }
 	nav .inbox::before, .taskRow time { display: none; }
@@ -215,4 +215,7 @@ input[type=checkbox] { accent-color: var(--accent); width: 16px; height: 16px; }
 	.taskRow { gap: 7px; padding-inline: 2px; }
 	.taskRow > svg:first-child { display: none; }
 	.mode { font-size: 11px; margin: 0; }
+}
+@media (max-width: 345px) {
+	nav { grid-template-columns: repeat(3,minmax(0,1fr)); }
 }

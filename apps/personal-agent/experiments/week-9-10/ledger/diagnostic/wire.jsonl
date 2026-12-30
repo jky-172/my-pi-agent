@@ -1,0 +1,14 @@
+{"id":"200","attempt":1,"sequence":1,"kind":"reserved","time":"2026-12-15T13:17:44.260Z","bodySha256":"655b5c99ef29cef637b739d536adb7cc2102c7ed8ed5166f60ee8daad87cc4ab"}
+{"id":"200","attempt":1,"sequence":1,"kind":"settled","status":200,"usage":{"input":450,"output":100,"total":550,"cachedInput":0,"reasoning":0},"mismatch":false}
+{"id":"110","attempt":1,"sequence":2,"kind":"reserved","time":"2026-12-15T13:17:52.368Z","bodySha256":"6114422963ed822719b5929f6d8d50d53e5facc4b73c896f7d80c6a95e961cc3"}
+{"id":"110","attempt":1,"sequence":2,"kind":"settled","status":200,"usage":{"input":443,"output":89,"total":532,"cachedInput":0,"reasoning":0},"mismatch":false}
+{"id":"120","attempt":1,"sequence":3,"kind":"reserved","time":"2026-12-15T13:17:57.734Z","bodySha256":"a1bb151a5cd1d2664f9a855bca5195bc5327ef79786856aebb75605684d6988f"}
+{"id":"120","attempt":1,"sequence":3,"kind":"settled","status":200,"usage":{"input":453,"output":2048,"total":2501,"cachedInput":0,"reasoning":0},"mismatch":false}
+{"id":"150","attempt":1,"sequence":4,"kind":"reserved","time":"2026-12-15T13:19:11.847Z","bodySha256":"d0a323b99edc8ff22b1949dc53121dcc791158597ced7a3ae75a6afc80b5b88c"}
+{"id":"150","attempt":1,"sequence":4,"kind":"settled","status":200,"usage":{"input":443,"output":21,"total":464,"cachedInput":0,"reasoning":0},"mismatch":false}
+{"id":"387316667","attempt":1,"sequence":5,"kind":"reserved","time":"2026-12-15T13:19:13.119Z","bodySha256":"9344de54259f24db1471b56be0d497097aac5dcbbc86a105a57f2fce760b20d4"}
+{"id":"387316667","attempt":1,"sequence":5,"kind":"settled","status":200,"usage":{"input":475,"output":172,"total":647,"cachedInput":0,"reasoning":0},"mismatch":false}
+{"id":"urql","attempt":1,"sequence":6,"kind":"reserved","time":"2026-12-15T13:19:26.625Z","bodySha256":"683b5b9a080b6eb984924df70acff8d2eff8647170a0397347c5da2dc0cde62d"}
+{"id":"urql","attempt":1,"sequence":6,"kind":"settled","status":200,"usage":{"input":3038,"output":556,"total":3594,"cachedInput":352,"reasoning":0},"mismatch":false}
+{"id":"rest-hooks","attempt":1,"sequence":7,"kind":"reserved","time":"2026-12-15T13:20:49.286Z","bodySha256":"cbe2670c76b7af81f1b533c2a50f929c8aaae95e69e3e758592d51d67f81f731"}
+{"id":"rest-hooks","attempt":1,"sequence":7,"kind":"unknown","usage":null}

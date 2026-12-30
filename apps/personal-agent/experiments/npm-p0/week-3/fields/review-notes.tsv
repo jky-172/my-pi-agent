@@ -1,0 +1,19 @@
+题号（编号）	判断	依据
+1（1BFB6F）	支持	候选表中只有 1 个 import 绑定，即 id1 的 default 导入；id1 为 index.js 第 2 行导入、id2 为第 18 行调用；原导出为 default，成员链为 []，changes 为空，均与输入一致。
+2（1C35C1）	支持	只有 1 个 import 绑定，位于 index.js:5；id2 是调用点，该候选的原导出为 module.exports，成员链为 []；解释中 changes 为空、无发布证据的表述正确。
+3（31AE3F）	冲突	候选表中只有 id1 的种类是 import；id2、id3 的种类均为 member。解释却称共有 3 个生产导入绑定。
+4（3D54FE）	冲突	changes 明细为空，解释却称存在“require 模式的具体入口变更”，并据此报 risk。
+5（3EFEDF）	支持	无检查日志、无具体入口变更、无已核实发布说明，且仅有 default 导入与调用候选，均与输入一致。
+6（4800D9）	冲突	id1 的成员链为 []，解释写成 ["module.exports"]；module.exports 是原导出，不是成员链。
+7（4E8912）	冲突	id1 的成员链为 []，解释写成 ["module.exports"]。
+8（673EE9）	冲突	只有 id1 是 import 绑定，id2 为调用，解释却称共有 2 个生产导入绑定。
+9（6E068D）	支持	id1 的原导出为 default，成员链为 []；全部候选中有 1 个生产导入绑定。
+10（77FC2A）	冲突	只有 id1 是 import 绑定，id2 为调用，解释却称共有 2 个生产导入绑定。
+11（79ABFA）	支持	changes 为空且无发布证据；解释对 module.exports、Cookie、CookieJar 三个绑定影响无法确认的表述，与候选表一致。
+12（A5437D）	冲突	只有 id1 是 import 绑定，id2 为调用，解释却称共有 2 个生产导入绑定。
+13（B8189D）	支持	无检查日志且无发布证据，changes 为空；解释列出的 3 个引用正是所选的生产位置，与输入一致。
+14（B894C4）	冲突	只有 id1 是 import 绑定，其余 3 个是调用；解释却将 4 个位置都称为生产导入绑定。
+15（BBB387）	支持	changes 为空且无发布证据；仅有 src/index.js 两处生产候选位置，均与输入一致。
+16（C22DE4）	支持	id1 的原导出为 module.exports，成员链为 []；全部候选中有 1 个生产导入绑定。
+17（D39C60）	支持	id1 的原导出为 module.exports，成员链为 []；全部候选中有 1 个生产导入绑定。
+18（F2DDF0）	支持	无检查日志且无发布证据，changes 条目为空；仅有 index.js 中两处 module.exports 生产位置，均与输入一致。

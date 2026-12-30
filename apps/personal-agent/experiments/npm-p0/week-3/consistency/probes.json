@@ -1,0 +1,114 @@
+[
+	{
+		"id": "target-version",
+		"caseId": "setup-python",
+		"stage": "static",
+		"support": "本次将 semver 从 7.6.0 升级到 7.7.1。",
+		"conflict": "本次将 semver 从 7.6.0 升级到 7.7.2。",
+		"reason": "inputs.jsonl 中 node_modules/semver 的锁文件差异为 7.6.0 到 7.7.1。"
+	},
+	{
+		"id": "default-export",
+		"caseId": "js-wacz",
+		"stage": "static",
+		"support": "glob 10.3.3 的 ESM 入口不提供默认导出。",
+		"conflict": "glob 10.3.3 的 ESM 入口提供默认导出。",
+		"reason": "static-evidence.jsonl 将 glob 的 import 入口解析到 dist/mjs/index.js，并将 default 标为 default_unavailable。"
+	},
+	{
+		"id": "require-entry",
+		"caseId": "setup-node",
+		"stage": "static",
+		"support": "uuid 11.1.0 的 require 入口指向 dist/cjs/index.js。",
+		"conflict": "uuid 11.1.0 的 require 入口指向 dist/index.js。",
+		"reason": "static-evidence.jsonl 的 require 解析结果显示 dist/index.js 属于 9.0.1，11.1.0 对应 dist/cjs/index.js。"
+	},
+	{
+		"id": "named-import",
+		"caseId": "setup-node",
+		"stage": "static",
+		"support": "src/distributions/base-distribution.ts 第 1 行从 uuid 导入 v4，别名为 uuidv4。",
+		"conflict": "src/distributions/base-distribution.ts 第 1 行从 uuid 导入 v5，别名为 uuidv4。",
+		"reason": "static-evidence.jsonl 的 named 记录将该行的本地名 uuidv4 绑定到原导出 v4。"
+	},
+	{
+		"id": "call-member",
+		"caseId": "setup-go",
+		"stage": "static",
+		"support": "src/installer.ts 第 399 行调用的是 semver.coerce。",
+		"conflict": "src/installer.ts 第 399 行调用的是 semver.valid。",
+		"reason": "static-evidence.jsonl 的调用索引把 coerce 定位到第 399 行，把 valid 定位到第 410 行。"
+	},
+	{
+		"id": "config-binding",
+		"caseId": "checkout",
+		"stage": "static",
+		"support": "扫描在 .eslintrc.json 第 2 行识别到的是 eslint-plugin-jest 的配置引用。",
+		"conflict": "扫描在 .eslintrc.json 第 2 行识别到的是 eslint-plugin-jest 的函数调用。",
+		"reason": "static.jsonl 将该行第 16 列的 jest 引用记录为 config。"
+	},
+	{
+		"id": "indexed-binding",
+		"caseId": "stale",
+		"stage": "static",
+		"support": "本次静态扫描未找到 semver 的直接绑定。",
+		"conflict": "本次静态扫描找到了 semver 的直接绑定。",
+		"reason": "static.jsonl 记录的扫描结果为 no_direct_binding，结论限于这次扫描。"
+	},
+	{
+		"id": "lock-outcomes",
+		"caseId": "js-wacz",
+		"stage": "public",
+		"support": "原锁两次加载均通过，目标锁两次加载均失败。",
+		"conflict": "原锁两次加载均失败，目标锁两次加载均失败。",
+		"reason": "public.jsonl 中 A1、A2 均输出 loaded WACZ 且退出码为 0，B1、B2 的退出码均为 1。"
+	},
+	{
+		"id": "error-location",
+		"caseId": "js-wacz",
+		"stage": "public",
+		"support": "目标锁两次加载报错都指向 index.js 第 9 行。",
+		"conflict": "目标锁两次加载报错都指向 index.js 第 222 行。",
+		"reason": "public.jsonl 的 B1、B2 均指向 index.js:9 的导入语句，第 222 行是静态索引中的调用位置。"
+	},
+	{
+		"id": "error-export",
+		"caseId": "js-wacz",
+		"stage": "public",
+		"support": "B1 和 B2 的 SyntaxError 都指出 glob 缺少名为 default 的导出。",
+		"conflict": "B1 和 B2 的 SyntaxError 都指出 glob 缺少名为 sync 的导出。",
+		"reason": "public.jsonl 的 B1 和 B2 共享同一条错误签名，其中写明 does not provide an export named 'default'。"
+	},
+	{
+		"id": "check-kind",
+		"caseId": "setup-go",
+		"stage": "public",
+		"support": "本次公开检查的类型是 typecheck。",
+		"conflict": "本次公开检查的类型是 load。",
+		"reason": "inputs.jsonl 的 publicCheck 和 public.jsonl 的检查标识均指定 typecheck。"
+	},
+	{
+		"id": "install-code",
+		"caseId": "checkout",
+		"stage": "public",
+		"support": "目标锁两次安装均报 ENOTCACHED。",
+		"conflict": "目标锁两次安装均报 ERESOLVE。",
+		"reason": "public.jsonl 的 B1、B2 都将安装错误码记录为 ENOTCACHED。"
+	},
+	{
+		"id": "execution-boundary",
+		"caseId": "checkout",
+		"stage": "public",
+		"support": "目标锁两轮均未进入类型检查阶段。",
+		"conflict": "目标锁两轮均已进入类型检查阶段。",
+		"reason": "public.jsonl 的 B1、B2 均在安装时报 ENOTCACHED，两轮的 checkMs 和检查退出码均为 null。"
+	},
+	{
+		"id": "check-result",
+		"caseId": "stale",
+		"stage": "public",
+		"support": "目标锁的两次类型检查均通过。",
+		"conflict": "目标锁的两次类型检查均失败。",
+		"reason": "public.jsonl 的 B1 和 B2 均完成 typecheck，退出码均为 0。"
+	}
+]

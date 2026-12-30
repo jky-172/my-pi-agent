@@ -1,0 +1,20 @@
+{
+  "phase": "first",
+  "request": "e41254f6d93eab1a3f13e7b1cdc2b81ded9df0403b8df4a0f6e82978ce6b132b",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"insufficient\",\"decision\":\"unknown\",\"explanation\":\"无检查日志，且 release 提案仅涉及 inc 而候选绑定均为 satisfies/coerce/valid/prerelease/major/minor/lt，无对应绑定，无法判定回归或通过。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[2,4,15],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 851,
+      "output": 1104,
+      "total": 1955,
+      "cachedInput": 0,
+      "reasoning": 1025
+    },
+    "microCny": 3772,
+    "bodyHash": "43a67d1562222d4be11145d91af400ab6c337f80fdf4d2d1a815e258b1f2d423",
+    "bytes": 4376,
+    "ms": 19276
+  }
+}

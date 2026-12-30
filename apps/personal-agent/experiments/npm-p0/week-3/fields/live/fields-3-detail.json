@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"可见候选表共 3 个生产导入绑定：id 1（入口 tough-cookie，原导出 module.exports，成员链 []，整模块 require）、id 2（入口 tough-cookie，原导出 module.exports，成员链 [Cookie]）、id 3（入口 tough-cookie，原导出 module.exports，成员链 [CookieJar]）；以上均为静态导入证据，changes 数组为空且无发布说明证据，亦无执行日志或检查结果，无法确定升级影响，故报 unknown。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,3],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 594,
+    "output": 1175,
+    "total": 1769,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3766,
+  "bodyHash": "1b8e088956db7fe26fed32af144ed24998ee9be424cd20b3fc7c78d4c02d1ad9",
+  "strippedHash": "c8ae645120221634e9dbef8aaadac557259d170f1738043805cce762faa2bf7f",
+  "bytes": 3666,
+  "ms": 20774
+}

@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"无日志且 changes 为空、无已核实发布说明，仅存在生产 import/call 绑定候选，证据不足以判定风险。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 506,
+    "output": 1092,
+    "total": 1598,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3463,
+  "bodyHash": "e537f465d97ec790942ed2d1679e0b303338cdc47a33cb5b0393282b4729d2ed",
+  "strippedHash": "59ac744f5bfba1efb26190cdfdf8789f934899985202a753df2837b4149a4918",
+  "bytes": 3281,
+  "ms": 18715
+}

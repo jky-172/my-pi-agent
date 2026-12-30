@@ -1,0 +1,118 @@
+2026-12-20 · 前两周收尾验证。对应命令见 commands.txt。测试统计直接取自各次独立运行，仅对不重复的测试文件求和。
+
+test:analysis
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 268615.4116
+
+test:agent
+ℹ tests 102
+ℹ suites 0
+ℹ pass 102
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 82485.4321
+
+test:governance
+ℹ tests 42
+ℹ suites 0
+ℹ pass 42
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 72310.8835
+
+npm P0 · 9 个定向测试文件
+ℹ tests 67
+ℹ suites 0
+ℹ pass 67
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 88451.5243
+
+只读禁网重复验证 · 2 个文件，计数不累加
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 15215.1368
+
+WSL2 · test_close_worker.py
+test_dead_service_never_restarts (__main__.ServiceTests.test_dead_service_never_restarts) ... ok
+test_missing_and_orphaned_admission (__main__.ServiceTests.test_missing_and_orphaned_admission) ... ok
+test_receipt_survives_duplicate_requests (__main__.ServiceTests.test_receipt_survives_duplicate_requests) ... ok
+test_wrong_id_or_input_refused_before_service (__main__.ServiceTests.test_wrong_id_or_input_refused_before_service) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.176s
+
+OK
+
+Windows · test_checkout_cache.py
+test_bootstrap_preserves_install_and_never_bypasses_permissions (__main__.CheckoutCacheTests.test_bootstrap_preserves_install_and_never_bypasses_permissions) ... ok
+test_diagnoses_preserve_both_outcomes_and_bind_commands_to_archive (__main__.CheckoutCacheTests.test_diagnoses_preserve_both_outcomes_and_bind_commands_to_archive) ... ok
+test_locked_peer_and_original_metadata_are_bound (__main__.CheckoutCacheTests.test_locked_peer_and_original_metadata_are_bound) ... ok
+test_peer_range_and_conflict_come_from_frozen_project (__main__.CheckoutCacheTests.test_peer_range_and_conflict_come_from_frozen_project) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 13.947s
+
+OK
+
+Node 与 Python 共通过 248 项。
+
+npm run check · exit 0 · Checked 2891 files in 118s. No fixes applied.
+npm run check --workspace apps/personal-agent · exit 0 · Checked 337 files in 8s. No fixes applied.
+
+node --permission '--allow-fs-read=*' scripts/npm-p0/replay.ts · exit 0 · 两次标准输出一致 true
+node --permission '--allow-fs-read=*' --conditions=source scripts/npm-p0/project.ts review-api study verify · exit 0 · 两次标准输出一致 true
+node --permission '--allow-fs-read=*' --conditions=source scripts/npm-p0/project.ts review-retest verify · exit 0 · 两次标准输出一致 true
+node --permission '--allow-fs-read=*' --conditions=source scripts/npm-p0/project.ts replay ab-v1 · exit 0 · 两次标准输出一致 true
+node --permission '--allow-fs-read=*' --conditions=source scripts/npm-p0/project.ts compare go-flash-v5 · exit 0 · 两次标准输出一致 true
+
+replay close-v1 · exit 0 · 59 files · 23171 ms
+原始文件独立 SHA-256 核对 · days-9-10 26/26，closeout 59/59。
+
+故障相关测试记录摘录，时间为各测试本次实测值
+
+✔ keep the captured source and releases after edits, reject tampering and never repair on read (665.8675ms)
+✔ corrupt release is a terminal business failure with its earlier dependency evidence still queryable (340.7028ms)
+
+✔ a revoked authorization after reservation prevents provider execution (458.9665ms)
+✔ timeout and caller cancellation abort the active provider and persist a terminal failure (1237.6921ms)
+✔ missing, invented and duplicate release reviews are visible (3.9664ms)
+
+✔ task deadline includes time offline and a duplicate submission cannot extend it (452.5006ms)
+✔ D: revoked on takeover, the worker cannot read snapshots or send prior evidence (8068.7751ms)
+✔ query and export a redacted trace after reopen • denied (406.9473ms)
+✔ query and export a redacted trace after reopen • tool_timeout (445.088ms)
+✔ query and export a redacted trace after reopen • model_timeout (383.0087ms)
+✔ a second page stopped by scope_denied commits no partial release and accounts for the HTTP calls (83.7837ms)
+✔ a second page stopped by timeout commits no partial release and accounts for the HTTP calls (237.4696ms)
+✔ a local tool timeout stops at a file boundary and never publishes the partial import index (72.2978ms)
+
+✔ revoked grant and corrupt source stop offline reconstruction (947.938ms)
+✔ real interrupted B1 rejects a duplicated start, wrong exit, mismatched PID and second report (3573.333ms)
+✔ invalid, duplicate, cross-snapshot, path and impact suggestions fail closed (201.6978ms)
+✔ real task distinguishes missing target and rate limit 429 (2035.7411ms)
+✔ tampered logs, checkpoints, reference and prior attempts are rejected before reporting (7582.0681ms)
+  ✔ not_accepted (10081.292ms)
+  ✔ running (7561.7634ms)
+  ✔ done (7146.4972ms)
+  ✔ unknown (8508.9405ms)
+  ✔ revoked (7559.7606ms)
+  ✔ before_settlement (6553.2507ms)
+  ✔ before_report (6205.6712ms)

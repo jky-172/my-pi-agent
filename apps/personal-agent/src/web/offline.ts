@@ -8,6 +8,7 @@ import { save } from "../analysis/store.ts";
 import type { ToolPolicy } from "../analysis/task.ts";
 import type { GithubRelease } from "../connectors/github-releases.ts";
 import { fixtures } from "../dataset.ts";
+import { evolutionTaskKind, validateEvolutionInput } from "../evolution/task.ts";
 import type { Agent } from "../runtime/startup.ts";
 import { type Registration, Workbench } from "../runtime/workbench.ts";
 import { Subscriptions } from "../subscriptions/subscription.ts";
@@ -89,6 +90,11 @@ export function offlineHost(owners: readonly string[], responseDelayMs = 0) {
 			let page = await tx.scanTasks({}, 100);
 			for (;;) {
 				for (const task of page.items) {
+					if (task.kind === evolutionTaskKind) {
+						const { ownerId, projectId, packageName } = validateEvolutionInput(task.input).scope;
+						if (!registered(scope(ownerId, projectId, packageName))) throw foreign();
+						continue;
+					}
 					if (task.kind !== "personal.dependency-analysis") throw foreign();
 					const input = validateInput(task.input);
 					if (!registered(input) || (input.agent && input.agent.provider !== "faux")) throw foreign();

@@ -1,0 +1,117 @@
+[
+  {
+    "id": "P01",
+    "targets": [
+      {
+        "releaseId": 47781036,
+        "line": 3,
+        "column": 3,
+        "changeType": "breaking",
+        "exportName": null,
+        "importPath": null,
+        "evidenceLevel": "insufficient"
+      },
+      {
+        "releaseId": 47781036,
+        "line": 4,
+        "column": 3,
+        "changeType": "breaking",
+        "exportName": null,
+        "importPath": null,
+        "evidenceLevel": "insufficient"
+      }
+    ],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P02",
+    "targets": [
+      {
+        "releaseId": 360044827,
+        "line": 3,
+        "column": 3,
+        "changeType": "breaking",
+        "exportName": null,
+        "importPath": null,
+        "evidenceLevel": "insufficient"
+      }
+    ],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P03",
+    "targets": [
+      {
+        "releaseId": 117815264,
+        "line": 6,
+        "column": 3,
+        "changeType": "behavior",
+        "exportName": null,
+        "importPath": null,
+        "evidenceLevel": "insufficient"
+      }
+    ],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P04",
+    "targets": [
+      {
+        "releaseId": 352778595,
+        "line": 2,
+        "column": 3,
+        "changeType": "breaking",
+        "exportName": null,
+        "importPath": null,
+        "evidenceLevel": "insufficient"
+      }
+    ],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P05",
+    "targets": [
+      {
+        "releaseId": 364604059,
+        "line": 6,
+        "column": 3,
+        "changeType": "behavior",
+        "exportName": null,
+        "importPath": null,
+        "evidenceLevel": "insufficient"
+      }
+    ],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P06",
+    "targets": [],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P07",
+    "targets": [],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P08",
+    "targets": [],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"所选 ids 1、2 对应生产文件 extract.js 第 2 行的 import 绑定 bl（module.exports 形式）与第 48 行的调用，但 require 入口 bl 的变更清单为空且发布说明证据为 no_release_evidence，无法确认具体入口变更或受影响绑定，故证据不足。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 533,
+    "output": 1136,
+    "total": 1669,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3608,
+  "bodyHash": "947937cb44c87f27aac0b0ede9a367be95bd26773f49642fd775063e60e0186c",
+  "strippedHash": "6d8cf1c90bd06cefa9a8829e578ff7e619725d19bc19c7f0cc87f3a20aaed814",
+  "bytes": 3423,
+  "ms": 18865
+}

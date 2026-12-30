@@ -1,0 +1,814 @@
+[
+  {
+    "id": "go-public",
+    "mode": "faux",
+    "status": "completed",
+    "taskId": 8,
+    "traceId": "1a74aae7-4495-4768-a58f-25d291df04bb",
+    "project": {
+      "scope": "project",
+      "total": 108,
+      "included": 16,
+      "typescript": 14,
+      "skipped": {
+        "javascript": 5,
+        "config": 1,
+        "excludedOrLimitedTS": 0,
+        "other": 86
+      },
+      "gaps": [
+        "tsconfig_alias"
+      ]
+    },
+    "snapshot": "76f89cca4c25ab63e8d4533b5296a82d09fc103907042e34901244819675441a",
+    "dependency": {
+      "kind": "ok",
+      "packageName": "semver",
+      "installedVersion": "7.5.4",
+      "dependencyType": "dependencies",
+      "declaredVersion": "^7.5.4",
+      "projectSnapshotRef": "76f89cca4c25ab63e8d4533b5296a82d09fc103907042e34901244819675441a",
+      "sourceType": "real",
+      "evidence": {
+        "manifestPath": "package.json",
+        "lockfilePath": "package-lock.json",
+        "lockfileVersion": 3,
+        "packageEntry": "node_modules/semver",
+        "collectedAt": "2026-12-19T07:47:06.017Z",
+        "coverage": "direct"
+      }
+    },
+    "coverage": {
+      "status": "complete",
+      "source": "github",
+      "requests": 1,
+      "pagesFetched": 1,
+      "records": 29,
+      "gaps": [],
+      "versionHistory": "unverified",
+      "skipped": {
+        "draft": 0,
+        "prerelease": 0,
+        "otherPackage": 0,
+        "invalidTag": 0,
+        "outside": 22
+      }
+    },
+    "releases": [
+      {
+        "version": "7.6.0",
+        "releaseId": 139960696,
+        "tagName": "v7.6.0",
+        "releaseUrl": "https://github.com/npm/node-semver/releases/tag/v7.6.0",
+        "snapshotRef": "f0411c7237b29c9626b1a9d93053af5651ca6b89a7ba710ce8d9f64713c094c2",
+        "repository": "npm/node-semver",
+        "collectedAt": "2026-12-19T07:47:06.880Z",
+        "ref": "r1",
+        "published": "2024-02-05T17:06:07Z",
+        "bodySha256": "0bc776b5badc610fe48b4062dc2e702215bde1d4d685377ede85ce69e270df08",
+        "chars": 3109,
+        "shown": 1170,
+        "truncated": true
+      },
+      {
+        "version": "7.6.1",
+        "releaseId": 154614816,
+        "tagName": "v7.6.1",
+        "releaseUrl": "https://github.com/npm/node-semver/releases/tag/v7.6.1",
+        "snapshotRef": "a288c5ec4b323e5f8ea5473f0fa6d607fe9ffe915c638de9d7198b46921ad30e",
+        "repository": "npm/node-semver",
+        "collectedAt": "2026-12-19T07:47:06.880Z",
+        "ref": "r2",
+        "published": "2024-05-07T16:01:38Z",
+        "bodySha256": "5fe7359a9cb2e0dc9206dbacbfed5cd949309ed5b85fdd7fdb94042b64daec24",
+        "chars": 2286,
+        "shown": 1170,
+        "truncated": true
+      },
+      {
+        "version": "7.6.2",
+        "releaseId": 154971053,
+        "tagName": "v7.6.2",
+        "releaseUrl": "https://github.com/npm/node-semver/releases/tag/v7.6.2",
+        "snapshotRef": "b025a176d25f4445383556bfd3a402110262f52870d159bbb8bcc4772963f3de",
+        "repository": "npm/node-semver",
+        "collectedAt": "2026-12-19T07:47:06.880Z",
+        "ref": "r3",
+        "published": "2024-05-09T16:01:59Z",
+        "bodySha256": "5f10f681994d2f14fe4fc315bba69dbd18de200178dda39d1e33b9bb5f928b50",
+        "chars": 311,
+        "shown": 311,
+        "truncated": false
+      },
+      {
+        "version": "7.6.3",
+        "releaseId": 165737023,
+        "tagName": "v7.6.3",
+        "releaseUrl": "https://github.com/npm/node-semver/releases/tag/v7.6.3",
+        "snapshotRef": "189df7d083af3d8ba16a064ae58f1678a99e45718ff6dd8ed2d463b4079cfc3e",
+        "repository": "npm/node-semver",
+        "collectedAt": "2026-12-19T07:47:06.880Z",
+        "ref": "r4",
+        "published": "2024-07-16T22:26:33Z",
+        "bodySha256": "54f94b6dd0071ba369d048370bcb5883410a44f57ddeee540a49cfa93067f3bc",
+        "chars": 516,
+        "shown": 516,
+        "truncated": false
+      },
+      {
+        "version": "7.7.0",
+        "releaseId": 197413072,
+        "tagName": "v7.7.0",
+        "releaseUrl": "https://github.com/npm/node-semver/releases/tag/v7.7.0",
+        "snapshotRef": "f16844a93151393a2e52bd571bedf1cfbda86eb061c255a62e239107c98bb681",
+        "repository": "npm/node-semver",
+        "collectedAt": "2026-12-19T07:47:06.880Z",
+        "ref": "r5",
+        "published": "2025-01-29T17:13:54Z",
+        "bodySha256": "c07394ede5f106190c8203144df93b330660dd96426acd3bec55d33bb94795b3",
+        "chars": 1868,
+        "shown": 1170,
+        "truncated": true
+      },
+      {
+        "version": "7.7.1",
+        "releaseId": 198201386,
+        "tagName": "v7.7.1",
+        "releaseUrl": "https://github.com/npm/node-semver/releases/tag/v7.7.1",
+        "snapshotRef": "5c4500a8e9cb9b3bb49ec2d9e85414c6118b7b5b3fa46903c248b85c2dceb7c6",
+        "repository": "npm/node-semver",
+        "collectedAt": "2026-12-19T07:47:06.880Z",
+        "ref": "r6",
+        "published": "2025-02-03T21:45:29Z",
+        "bodySha256": "f97acbf5ca3375ba228abb4ddc7c62769859bfd8d1a1804fd760f042deb165c7",
+        "chars": 308,
+        "shown": 308,
+        "truncated": false
+      },
+      {
+        "version": "7.7.2",
+        "releaseId": 218049589,
+        "tagName": "v7.7.2",
+        "releaseUrl": "https://github.com/npm/node-semver/releases/tag/v7.7.2",
+        "snapshotRef": "000a0d47ebd478764027b1ba46b5477b72d1bcbee2f95570c07541a58d9870bc",
+        "repository": "npm/node-semver",
+        "collectedAt": "2026-12-19T07:47:06.880Z",
+        "ref": "r7",
+        "published": "2025-05-12T17:01:45Z",
+        "bodySha256": "e084763c0cd9bd7e47dcdf4e83914632109b014f4eec9d21d7c92bb96b22c9fa",
+        "chars": 976,
+        "shown": 976,
+        "truncated": false
+      }
+    ],
+    "passiveIndex": {
+      "filesScanned": 14,
+      "gaps": [
+        {
+          "reason": "tsconfig_alias"
+        },
+        {
+          "reason": "namespace_import",
+          "importPath": "semver"
+        },
+        {
+          "reason": "namespace_import",
+          "importPath": "semver"
+        }
+      ]
+    },
+    "elapsedMs": 1196,
+    "counts": {
+      "zip": 14,
+      "zipTransportErrors": 12,
+      "githubReleaseGet": 1,
+      "priceGet": 0,
+      "providerSend": 0,
+      "providerHttp200": 0,
+      "preparation": 2,
+      "attempts": 1,
+      "tools": 0,
+      "reused": 0,
+      "denied": 0
+    },
+    "cost": null,
+    "modelProposal": {
+      "reviewed": [
+        "r3",
+        "r4",
+        "r6",
+        "r7"
+      ],
+      "changes": [],
+      "locations": []
+    },
+    "replay": {
+      "id": "go-public",
+      "status": "matched",
+      "installedVersion": "7.5.4",
+      "releaseCount": 7,
+      "changes": [],
+      "locations": [],
+      "issues": [
+        "missing_release_review",
+        "release_context_truncated"
+      ],
+      "impact": {
+        "kind": "uncertain",
+        "impactLevel": "unknown",
+        "evidenceLevel": "insufficient",
+        "reason": "missing_release_review"
+      }
+    }
+  },
+  {
+    "id": "js-public",
+    "mode": "faux",
+    "status": "completed",
+    "taskId": 8,
+    "traceId": "9c061d7e-c157-4e9d-83c7-2e387996e1f8",
+    "project": {
+      "scope": "project",
+      "total": 32,
+      "included": 2,
+      "typescript": 0,
+      "skipped": {
+        "javascript": 10,
+        "config": 0,
+        "excludedOrLimitedTS": 0,
+        "other": 20
+      },
+      "gaps": []
+    },
+    "snapshot": "1622c7f70a745a68471792d9fed51ec6f2eae62e780d27d773915e49c8319064",
+    "dependency": {
+      "kind": "ok",
+      "packageName": "glob",
+      "installedVersion": "8.1.0",
+      "dependencyType": "dependencies",
+      "declaredVersion": "^8.1.0",
+      "projectSnapshotRef": "1622c7f70a745a68471792d9fed51ec6f2eae62e780d27d773915e49c8319064",
+      "sourceType": "real",
+      "evidence": {
+        "manifestPath": "package.json",
+        "lockfilePath": "package-lock.json",
+        "lockfileVersion": 3,
+        "packageEntry": "node_modules/glob",
+        "collectedAt": "2026-12-19T07:47:37.708Z",
+        "coverage": "direct"
+      }
+    },
+    "coverage": {
+      "status": "incomplete",
+      "source": "github",
+      "requests": 1,
+      "pagesFetched": 1,
+      "records": 10,
+      "gaps": [
+        "no_release_evidence",
+        "missing_target"
+      ],
+      "versionHistory": "unverified",
+      "skipped": {
+        "draft": 0,
+        "prerelease": 0,
+        "otherPackage": 0,
+        "invalidTag": 0,
+        "outside": 10
+      }
+    },
+    "releases": [],
+    "passiveIndex": {
+      "filesScanned": 0,
+      "gaps": [
+        {
+          "reason": "no_typescript_sources"
+        }
+      ]
+    },
+    "elapsedMs": 723,
+    "counts": {
+      "zip": 6,
+      "zipTransportErrors": 4,
+      "githubReleaseGet": 1,
+      "priceGet": 0,
+      "providerSend": 0,
+      "providerHttp200": 0,
+      "preparation": 2,
+      "attempts": 1,
+      "tools": 0,
+      "reused": 0,
+      "denied": 0
+    },
+    "cost": null,
+    "modelProposal": {
+      "reviewed": [],
+      "changes": [],
+      "locations": []
+    },
+    "replay": {
+      "id": "js-public",
+      "status": "matched",
+      "installedVersion": "8.1.0",
+      "releaseCount": 0,
+      "changes": [],
+      "locations": [],
+      "issues": [],
+      "impact": {
+        "kind": "uncertain",
+        "impactLevel": "unknown",
+        "evidenceLevel": "insufficient",
+        "reason": "no_release_evidence"
+      }
+    }
+  },
+  {
+    "id": "pi-offline",
+    "mode": "faux",
+    "status": "completed",
+    "taskId": 8,
+    "traceId": "c5436991-4a81-4e2b-ad40-25cd2de63d5e",
+    "project": {
+      "scope": "excerpt",
+      "typescript": 1,
+      "lock": "7674dd1924948152fab5092212f9250766ec1e0767dd056195e9e5d9af319d06",
+      "gaps": [
+        "excerpt"
+      ]
+    },
+    "snapshot": "c59a6cc4d3acbac3cf2a3bc678c2626fc60b3db41f3f0f7f9bd5dcb35c62f4be",
+    "dependency": {
+      "kind": "ok",
+      "packageName": "yaml",
+      "installedVersion": "2.9.0",
+      "dependencyType": null,
+      "declaredVersion": null,
+      "projectSnapshotRef": "c59a6cc4d3acbac3cf2a3bc678c2626fc60b3db41f3f0f7f9bd5dcb35c62f4be",
+      "sourceType": "real",
+      "evidence": {
+        "manifestPath": null,
+        "lockfilePath": "package-lock.json",
+        "lockfileVersion": 3,
+        "packageEntry": "node_modules/yaml",
+        "collectedAt": "2026-12-19T07:34:22.928Z",
+        "coverage": "lock_excerpt"
+      }
+    },
+    "coverage": {
+      "status": "incomplete",
+      "source": "offline",
+      "requests": 0,
+      "pagesFetched": 0,
+      "records": 1,
+      "gaps": [
+        "unverified_collection"
+      ],
+      "versionHistory": "unverified",
+      "skipped": {
+        "draft": 0,
+        "prerelease": 0,
+        "otherPackage": 0,
+        "invalidTag": 0,
+        "outside": 0
+      }
+    },
+    "releases": [
+      {
+        "version": "2.9.1",
+        "releaseId": 387316667,
+        "tagName": "v2.9.1",
+        "releaseUrl": "https://github.com/eemeli/yaml/releases/tag/v2.9.1",
+        "snapshotRef": "3ddc2c80822693d63b617acfd9354b41aed7820a69637f9413f2fa23aca0ec09",
+        "repository": "eemeli/yaml",
+        "collectedAt": "2026-12-13T07:08:09Z",
+        "ref": "r1",
+        "published": "2026-09-11T20:29:18Z",
+        "bodySha256": "275dcc2f986824f76fb28140955f97e8161f7c6be5dab6a20fece4fa649e7761",
+        "chars": 107,
+        "shown": 107,
+        "truncated": false
+      }
+    ],
+    "passiveIndex": {
+      "filesScanned": 1,
+      "gaps": [
+        {
+          "reason": "excerpt"
+        }
+      ]
+    },
+    "elapsedMs": 313,
+    "counts": {
+      "zip": 0,
+      "zipTransportErrors": 0,
+      "githubReleaseGet": 0,
+      "priceGet": 0,
+      "providerSend": 0,
+      "providerHttp200": 0,
+      "preparation": 2,
+      "attempts": 1,
+      "tools": 0,
+      "reused": 0,
+      "denied": 0
+    },
+    "cost": null,
+    "modelProposal": {
+      "reviewed": [
+        "r1"
+      ],
+      "changes": [],
+      "locations": []
+    },
+    "replay": {
+      "id": "pi-offline",
+      "status": "matched",
+      "installedVersion": "2.9.0",
+      "releaseCount": 1,
+      "changes": [],
+      "locations": [],
+      "issues": [],
+      "impact": {
+        "kind": "uncertain",
+        "impactLevel": "unknown",
+        "evidenceLevel": "insufficient",
+        "reason": "missing_change"
+      }
+    }
+  },
+  {
+    "id": "go-flash",
+    "mode": "live",
+    "status": "failed",
+    "taskId": 8,
+    "traceId": "81d66fd6-fa13-4d84-bda8-5fe9d47a1258",
+    "project": {
+      "scope": "project",
+      "total": 108,
+      "included": 16,
+      "typescript": 14,
+      "skipped": {
+        "javascript": 5,
+        "config": 1,
+        "excludedOrLimitedTS": 0,
+        "other": 86
+      },
+      "gaps": [
+        "tsconfig_alias"
+      ]
+    },
+    "snapshot": "76f89cca4c25ab63e8d4533b5296a82d09fc103907042e34901244819675441a",
+    "dependency": {
+      "kind": "ok",
+      "packageName": "semver",
+      "installedVersion": "7.5.4",
+      "dependencyType": "dependencies",
+      "declaredVersion": "^7.5.4",
+      "projectSnapshotRef": "76f89cca4c25ab63e8d4533b5296a82d09fc103907042e34901244819675441a",
+      "sourceType": "real",
+      "evidence": {
+        "manifestPath": "package.json",
+        "lockfilePath": "package-lock.json",
+        "lockfileVersion": 3,
+        "packageEntry": "node_modules/semver",
+        "collectedAt": "2026-12-19T07:48:23.588Z",
+        "coverage": "direct"
+      }
+    },
+    "coverage": {
+      "status": "complete",
+      "source": "github",
+      "requests": 1,
+      "pagesFetched": 1,
+      "records": 29,
+      "gaps": [],
+      "versionHistory": "unverified",
+      "skipped": {
+        "draft": 0,
+        "prerelease": 0,
+        "otherPackage": 0,
+        "invalidTag": 0,
+        "outside": 22
+      }
+    },
+    "releases": [
+      {
+        "version": "7.6.0",
+        "releaseId": 139960696,
+        "tagName": "v7.6.0",
+        "releaseUrl": "https://github.com/npm/node-semver/releases/tag/v7.6.0",
+        "snapshotRef": "0e3f29b7c3848bba7d4483a07bf8be365e40049924a3910d6f5f8db797a2e329",
+        "repository": "npm/node-semver",
+        "collectedAt": "2026-12-19T07:48:23.854Z",
+        "ref": "r1",
+        "published": "2024-02-05T17:06:07Z",
+        "bodySha256": "0bc776b5badc610fe48b4062dc2e702215bde1d4d685377ede85ce69e270df08",
+        "chars": 3109,
+        "shown": 1170,
+        "truncated": true
+      },
+      {
+        "version": "7.6.1",
+        "releaseId": 154614816,
+        "tagName": "v7.6.1",
+        "releaseUrl": "https://github.com/npm/node-semver/releases/tag/v7.6.1",
+        "snapshotRef": "d8505eec5eb77dfb322f05cbaf0c0d686ea9e5c16e5af033c5c2fe4091c940d3",
+        "repository": "npm/node-semver",
+        "collectedAt": "2026-12-19T07:48:23.854Z",
+        "ref": "r2",
+        "published": "2024-05-07T16:01:38Z",
+        "bodySha256": "5fe7359a9cb2e0dc9206dbacbfed5cd949309ed5b85fdd7fdb94042b64daec24",
+        "chars": 2286,
+        "shown": 1170,
+        "truncated": true
+      },
+      {
+        "version": "7.6.2",
+        "releaseId": 154971053,
+        "tagName": "v7.6.2",
+        "releaseUrl": "https://github.com/npm/node-semver/releases/tag/v7.6.2",
+        "snapshotRef": "56c4262d9e4c5a1b48124cc9a11b72fd88131ca735b75ee7d59f7b9d54471454",
+        "repository": "npm/node-semver",
+        "collectedAt": "2026-12-19T07:48:23.854Z",
+        "ref": "r3",
+        "published": "2024-05-09T16:01:59Z",
+        "bodySha256": "5f10f681994d2f14fe4fc315bba69dbd18de200178dda39d1e33b9bb5f928b50",
+        "chars": 311,
+        "shown": 311,
+        "truncated": false
+      },
+      {
+        "version": "7.6.3",
+        "releaseId": 165737023,
+        "tagName": "v7.6.3",
+        "releaseUrl": "https://github.com/npm/node-semver/releases/tag/v7.6.3",
+        "snapshotRef": "d6bea1ee9d74ed72717ab869333c8c75cab730122e5b6a75f8e6e37bb664ccfb",
+        "repository": "npm/node-semver",
+        "collectedAt": "2026-12-19T07:48:23.854Z",
+        "ref": "r4",
+        "published": "2024-07-16T22:26:33Z",
+        "bodySha256": "54f94b6dd0071ba369d048370bcb5883410a44f57ddeee540a49cfa93067f3bc",
+        "chars": 516,
+        "shown": 516,
+        "truncated": false
+      },
+      {
+        "version": "7.7.0",
+        "releaseId": 197413072,
+        "tagName": "v7.7.0",
+        "releaseUrl": "https://github.com/npm/node-semver/releases/tag/v7.7.0",
+        "snapshotRef": "6ca9e4f7c602e5322c5322498d3f4d593c1d55a80519bf3e17a0190981bd64a5",
+        "repository": "npm/node-semver",
+        "collectedAt": "2026-12-19T07:48:23.854Z",
+        "ref": "r5",
+        "published": "2025-01-29T17:13:54Z",
+        "bodySha256": "c07394ede5f106190c8203144df93b330660dd96426acd3bec55d33bb94795b3",
+        "chars": 1868,
+        "shown": 1170,
+        "truncated": true
+      },
+      {
+        "version": "7.7.1",
+        "releaseId": 198201386,
+        "tagName": "v7.7.1",
+        "releaseUrl": "https://github.com/npm/node-semver/releases/tag/v7.7.1",
+        "snapshotRef": "54334102f7cea5a769ab49020bd3937f0a2e88c5462433e6118789abecb03951",
+        "repository": "npm/node-semver",
+        "collectedAt": "2026-12-19T07:48:23.854Z",
+        "ref": "r6",
+        "published": "2025-02-03T21:45:29Z",
+        "bodySha256": "f97acbf5ca3375ba228abb4ddc7c62769859bfd8d1a1804fd760f042deb165c7",
+        "chars": 308,
+        "shown": 308,
+        "truncated": false
+      },
+      {
+        "version": "7.7.2",
+        "releaseId": 218049589,
+        "tagName": "v7.7.2",
+        "releaseUrl": "https://github.com/npm/node-semver/releases/tag/v7.7.2",
+        "snapshotRef": "fbe006bb5f04d9363b7b5779bae552001fed345b9a49e5983c8457ad9a3ef2ca",
+        "repository": "npm/node-semver",
+        "collectedAt": "2026-12-19T07:48:23.854Z",
+        "ref": "r7",
+        "published": "2025-05-12T17:01:45Z",
+        "bodySha256": "e084763c0cd9bd7e47dcdf4e83914632109b014f4eec9d21d7c92bb96b22c9fa",
+        "chars": 976,
+        "shown": 976,
+        "truncated": false
+      }
+    ],
+    "passiveIndex": {
+      "filesScanned": 14,
+      "gaps": [
+        {
+          "reason": "tsconfig_alias"
+        },
+        {
+          "reason": "namespace_import",
+          "importPath": "semver"
+        },
+        {
+          "reason": "namespace_import",
+          "importPath": "semver"
+        }
+      ]
+    },
+    "elapsedMs": 60760,
+    "counts": {
+      "zip": 1,
+      "zipTransportErrors": 0,
+      "githubReleaseGet": 1,
+      "priceGet": 1,
+      "providerSend": 3,
+      "providerHttp200": 3,
+      "preparation": 2,
+      "attempts": 3,
+      "tools": 3,
+      "reused": 0,
+      "denied": 0
+    },
+    "cost": {
+      "usageReceipts": 3,
+      "input": 10361,
+      "cached": 0,
+      "output": 2123,
+      "reasoning": 1904,
+      "total": 12484,
+      "estimateMicroCny": 14234,
+      "heldMicroCny": 0,
+      "billedCny": null
+    },
+    "modelProposal": {
+      "changes": [
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r1",
+          "exportName": "coerce",
+          "importPath": null,
+          "line": 5
+        },
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r5",
+          "exportName": "diff",
+          "importPath": null,
+          "line": 5
+        },
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r5",
+          "exportName": "inc",
+          "importPath": null,
+          "line": 6
+        },
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r6",
+          "exportName": "inc",
+          "importPath": null,
+          "line": 3
+        },
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r7",
+          "exportName": "prerelease",
+          "importPath": null,
+          "line": 4
+        }
+      ],
+      "reviewed": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7"
+      ]
+    },
+    "replay": {
+      "id": "go-flash",
+      "status": "rejected",
+      "stop": "invalid_release_review",
+      "installedVersion": "7.5.4",
+      "releaseCount": 7,
+      "truncated": [
+        "r1",
+        "r2",
+        "r5"
+      ],
+      "rejected": [
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r1",
+          "exportName": "coerce",
+          "importPath": null,
+          "line": 5,
+          "version": "7.6.0",
+          "truncated": true,
+          "quote": "* [`a7ab13a`](https://github.com/npm/node-semver/commit/a7ab13a46201e342d34e84a989632b380f755baf) [#671](https://github.com/npm/node-semver/pull/671) preserve pre-release and build parts of a version on coerce (#671) (@madtisa, madtisa, @wraithgar)"
+        },
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r5",
+          "exportName": "diff",
+          "importPath": null,
+          "line": 5,
+          "version": "7.7.0",
+          "truncated": true,
+          "quote": "* [`d588e37`](https://github.com/npm/node-semver/commit/d588e3782864b1cab2fe9f2452b848e8c7f609d1) [#755](https://github.com/npm/node-semver/pull/755) diff: fix prerelease to stable version diff logic (#755) (@eminberkayd, berkay.daglar)"
+        },
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r5",
+          "exportName": "inc",
+          "importPath": null,
+          "line": 6,
+          "version": "7.7.0",
+          "truncated": true,
+          "quote": "* [`8a34bde`](https://github.com/npm/node-semver/commit/8a34bdecc783407f4e1a8a1ee1f67906b84a4b78) [#754](https://github.com/npm/node-semver/pull/754) add identifier validation to `inc()` (#754) (@mbtools)"
+        },
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r6",
+          "exportName": "inc",
+          "importPath": null,
+          "line": 3,
+          "version": "7.7.1",
+          "truncated": false,
+          "quote": "* [`af761c0`](https://github.com/npm/node-semver/commit/af761c05bd53eef83b5e20f8b09360b0e70557dc) [#764](https://github.com/npm/node-semver/pull/764) inc: fully capture prerelease identifier (#764) (@wraithgar)"
+        },
+        {
+          "changeType": "behavior",
+          "evidenceRef": "r7",
+          "exportName": "prerelease",
+          "importPath": null,
+          "line": 4,
+          "version": "7.7.2",
+          "truncated": false,
+          "quote": "* [`c99f336`](https://github.com/npm/node-semver/commit/c99f336fa3bdff465652f9041eab2127d2f52eb2) [#781](https://github.com/npm/node-semver/pull/781) prerelease identifier starting with digits (#781) (@mbtools)"
+        }
+      ],
+      "queries": [
+        {
+          "kind": "ok",
+          "query": {
+            "exportName": "coerce",
+            "packageName": "semver"
+          },
+          "projectSnapshotRef": "76f89cca4c25ab63e8d4533b5296a82d09fc103907042e34901244819675441a",
+          "matches": [],
+          "collectedAt": "2026-12-19T07:48:46.951Z",
+          "coverage": {
+            "status": "incomplete",
+            "filesScanned": 14,
+            "filesSkipped": 0,
+            "gaps": [
+              "tsconfig_alias",
+              "namespace_import"
+            ]
+          }
+        },
+        {
+          "kind": "ok",
+          "query": {
+            "exportName": "diff",
+            "packageName": "semver"
+          },
+          "projectSnapshotRef": "76f89cca4c25ab63e8d4533b5296a82d09fc103907042e34901244819675441a",
+          "matches": [],
+          "collectedAt": "2026-12-19T07:48:46.951Z",
+          "coverage": {
+            "status": "incomplete",
+            "filesScanned": 14,
+            "filesSkipped": 0,
+            "gaps": [
+              "tsconfig_alias",
+              "namespace_import"
+            ]
+          }
+        },
+        {
+          "kind": "ok",
+          "query": {
+            "exportName": "inc",
+            "packageName": "semver"
+          },
+          "projectSnapshotRef": "76f89cca4c25ab63e8d4533b5296a82d09fc103907042e34901244819675441a",
+          "matches": [],
+          "collectedAt": "2026-12-19T07:48:46.951Z",
+          "coverage": {
+            "status": "incomplete",
+            "filesScanned": 14,
+            "filesSkipped": 0,
+            "gaps": [
+              "tsconfig_alias",
+              "namespace_import"
+            ]
+          }
+        }
+      ],
+      "report": null
+    }
+  }
+]

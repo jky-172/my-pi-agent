@@ -1,0 +1,50 @@
+{
+  "task": "flight-js-wacz",
+  "first": {
+    "elapsedMs": 30996,
+    "exit": 73
+  },
+  "before": {
+    "requests": [
+      "412d451932fa3f3e42a5ebd61b281abe5123380b3a94689a83fd1c12dc8087ed",
+      "cab2d3b98e069549436ac34319963c947cd65c1178bce6b487543c84283b74db"
+    ],
+    "completed": 1,
+    "settlement": null
+  },
+  "resumes": [
+    {
+      "elapsedMs": 69449,
+      "exit": 0,
+      "state": {
+        "requests": [
+          "412d451932fa3f3e42a5ebd61b281abe5123380b3a94689a83fd1c12dc8087ed",
+          "cab2d3b98e069549436ac34319963c947cd65c1178bce6b487543c84283b74db",
+          "8dce44ec18bfbfbd1d84b07d72a0e4563a4f357b9ada842a7a16534c86fd0714",
+          "22d09b63496614a9828a44c988c72c2296275a77ce6a4e1faba085dd5b3886be"
+        ],
+        "completed": 4,
+        "settlement": "flight-js-wacz"
+      },
+      "mtimeMs": 1797746189750.8271,
+      "report": "412b8ce66c04f22567ebff1aa3d158120b8a6c2ac2a8c43880705ef4d5b4584e"
+    },
+    {
+      "elapsedMs": 6778,
+      "exit": 0,
+      "state": {
+        "requests": [
+          "412d451932fa3f3e42a5ebd61b281abe5123380b3a94689a83fd1c12dc8087ed",
+          "cab2d3b98e069549436ac34319963c947cd65c1178bce6b487543c84283b74db",
+          "8dce44ec18bfbfbd1d84b07d72a0e4563a4f357b9ada842a7a16534c86fd0714",
+          "22d09b63496614a9828a44c988c72c2296275a77ce6a4e1faba085dd5b3886be"
+        ],
+        "completed": 4,
+        "settlement": "flight-js-wacz"
+      },
+      "mtimeMs": 1797746189750.8271,
+      "report": "412b8ce66c04f22567ebff1aa3d158120b8a6c2ac2a8c43880705ef4d5b4584e"
+    }
+  ],
+  "trace": "e97e77ae41d409411c196918d1342c44379af20eadc664b7090cdaedcfbb7ae8"
+}

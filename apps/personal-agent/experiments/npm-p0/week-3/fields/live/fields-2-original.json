@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"无检查日志且无发布证据，require 入口的 changes 列表为空，无法确认任何具体变更，仅能列出 index.js 中三个生产绑定的引用供人工复核。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,3],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 574,
+    "output": 1106,
+    "total": 1680,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3556,
+  "bodyHash": "a0bc67865cae7f3296a4f05f0bd82bbe19cf8d521cec9874a2723c170cb8ff4d",
+  "strippedHash": "0a58a2c5c0bcb3f1681efb3d5ae6346aeee0bb9455076bf5f317b0ab7200d3e6",
+  "bytes": 3469,
+  "ms": 20244
+}

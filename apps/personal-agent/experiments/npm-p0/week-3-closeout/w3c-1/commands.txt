@@ -1,0 +1,41 @@
+# 在完整仓库根目录用 PowerShell 执行。网页练习只需断网打开 review.html。
+$p = "apps/personal-agent/scripts/npm-p0"
+$c = "$p/week3-closeout/closeout.ts"
+$ro = @("--permission", "--allow-fs-read=*", "--conditions=source")
+
+# 公开复验。verify、status 应为 0。无保管材料的 preflight 应为 1。
+node @ro "$p/week3-closeout/roster.ts" verify
+node @ro $c status
+node @ro $c preflight
+$LASTEXITCODE
+
+# 仅开发测试。新增合成测试在临时目录生成并清理虚拟材料。
+npm run check
+npm run check --workspace apps/personal-agent
+Push-Location apps/personal-agent
+node --conditions=source --test test/week3-closeout.test.ts
+node @ro --test --test-isolation=none test/week3-score.test.ts test/week3-screen.test.ts test/week3-protocol.test.ts test/week3-jelly.test.ts test/week3-replay.test.ts
+Pop-Location
+
+# 开发回归。三项均需通过。
+node @ro "$p/week3/screen.ts" --verify
+node @ro "$p/week3-repair/replay.ts"
+node @ro "$p/week3-bindings/replay.ts"
+
+# 以下仅供独立保管者按 README.md 分步骤执行，禁止整段连跑。任一步失败立即停止。
+# $subset 和 $dir 分别指向仓库外互相独立的初审、正式私有目录。
+# $pin 和 $root 必须由可信渠道提供，不从待验目录读取。
+# 初审。先备好 settings.json，再用 review-inputs.jsonl 建证据、blobs 和 proofs.json。
+node --conditions=source $c shortlist $subset
+node --conditions=source $c deck $subset
+# 初审结束后按登记规则确定最终 24 题，重新准备 settings.json 和证据。
+node --conditions=source $c prepare $dir
+node --conditions=source $c deck $dir
+# 断网复核及导出，核实 trust.json、custody.json、budget.json 及对应材料后请求双签。
+node --conditions=source $c request $dir $pin
+# 收齐独立签名后，无写权限预检。预检通过且双方批准后方可一次性封存。
+node @ro $c preflight $dir $pin
+node --conditions=source $c seal $dir $pin
+# 另存返回的 root，在只读副本上验证封存并核对当前授权。任何一项失败禁止启动。
+node @ro $c verify $dir $pin $root
+node @ro $c preflight $dir $pin

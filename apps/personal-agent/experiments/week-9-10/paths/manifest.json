@@ -1,0 +1,68 @@
+{
+  "protocol": "dev-paths-1",
+  "batchId": "db0c282b-747c-413b-9aac-a40c8611f34f",
+  "startedAt": "2026-12-15T13:03:22.250Z",
+  "commit": "880f49ebc2f41edb82511ab0406df48f84d3be61",
+  "durableTree": "b20f3f2b9571f2aeadb931a5757940ab31f26b45",
+  "sourceDigests": {
+    "../../package-lock.json": "4129c729056b96f186594e3dd78a8e72356e7f224ac5d47ced044b5446f54aad",
+    "src/dataset.ts": "69a709db5387f9667cebfd532bb1a6afe28760a26fdf495134aef4cc7c1d9ee2",
+    "src/analysis/import-index.ts": "fcfb951f51f3e61ce384024dfe2c32129b81c9c22a9641af29ad9b8b6a3bcb4e",
+    "src/analysis/impact.ts": "7ecc32c9e68c193db337ef95b6c13e6499fea7b7bb5b781b8ccbaf28a05d9983",
+    "src/inbox/decision.ts": "633bb19d236ec0f87c1d4e8b778e195230d75335181d6b0a8795d75deb308e18",
+    "src/extraction.ts": "bfdb791f7312875b4798ea20a38f5ff29470a021c81e8a5dd6afbe247f360c3e",
+    "src/analysis/task.ts": "c4d2fed6d77d81050db1705ffea1af5924b0adde252435e118749fb5f880aeca",
+    "src/tools/project.ts": "bdf9b8bfe0616734ec58b2f341751057278f45710946a2d76eb3ad1794202826",
+    "src/tools/find-symbol-usage.ts": "0713542b0ecf89dc744cc37634ab1320f285698fcc4b30f2bfb6970b6f9c7de2",
+    "src/tools/fetch-release-range.ts": "f967f72d96183b35430d966bf57a761b5fdae6f09a1ec66da8fab8b06aa1bcc6",
+    "scripts/check-dataset.ts": "2e13ff74f2f6d34ce14c7535da6b6775fe542cfae9c9cab4e78571d58569a21f",
+    "scripts/evaluation/path-match.ts": "a3c0bc529e60fe1cf591ddae492a61e9eaa06ff6bf8087f5be6d4bd12abd0806",
+    "scripts/evaluation/path-reference.ts": "95da4868990b02e54ca2b6f36e43f5cf5fdfacccc64dc0a1a3975a76a967b2eb",
+    "scripts/evaluation/path-score.ts": "6eaab54b27d861942a3958d957021ade805b3df75f161c82fa51289230a4a6de",
+    "scripts/evaluation/paths.ts": "6919e321f1d0b3e7c576687e1e7b9acf40cb5ff513006dbe4c72128c3c90d3ae"
+  },
+  "environment": {
+    "node": "v24.23.0",
+    "os": "win32",
+    "release": "10.0.26300",
+    "architecture": "x64",
+    "sqlite": "3.54.1",
+    "cpu": "12th Gen Intel(R) Core(TM) i5-12500H",
+    "memoryBytes": 16892026880
+  },
+  "split": "dev",
+  "datasetVersion": "0.1.0",
+  "annotationSpec": "0.2",
+  "manifestHash": "7f1bcf7685af62d09dc934166e7bd298eed8a599a0abf75bd2045f27d48060ef",
+  "inputsHash": "3ddb69aec166d9f8ff3470c096d598d1ff68173e30d90c17e825140aad7d5d60",
+  "versions": {
+    "inputVersion": 2,
+    "skillVersion": "static-imports-2",
+    "extractorVersion": "rules-2"
+  },
+  "review": {
+    "ownerConfirmed": "2026-12-15",
+    "session": [
+      "D01",
+      "D02",
+      "D06",
+      "D09"
+    ],
+    "independentReview": false
+  },
+  "strategies": [
+    "V1",
+    "V2"
+  ],
+  "planned": 20,
+  "holdout": {
+    "plannedPairs": 4,
+    "real": 3,
+    "synthetic": 1,
+    "status": "not_run"
+  },
+  "model": null,
+  "modelRequests": 0,
+  "delivery": false,
+  "productionSwitch": false
+}

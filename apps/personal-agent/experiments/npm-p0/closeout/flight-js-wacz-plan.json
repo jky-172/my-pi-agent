@@ -1,0 +1,775 @@
+{
+  "task": "flight-js-wacz",
+  "grant": {
+    "kind": "project",
+    "projectId": "js-wacz",
+    "repo": "harvard-lil/js-wacz",
+    "sha": "167febc84b6183c4c971e5aec743e79406a4f847",
+    "packageName": "glob",
+    "targetVersion": "10.3.3",
+    "manifest": "e79227eb463fbdb883ef257cf4253019da3c1f4b0698805ed2035bf51fef6118",
+    "lock": "10e7dbe49d854b657351169ad0d353a624c22eefbf477b17ede522b144eff432"
+  },
+  "input": "4a25fba743dcbd7e749ea3fbe88af38fa0938865d986a3cebfb177e7f300dcff",
+  "check": "esm",
+  "version": "paired-1",
+  "order": [
+    "A1",
+    "B1",
+    "A2",
+    "B2"
+  ],
+  "from": "8.1.0",
+  "to": "10.3.3",
+  "targetSource": "857cbdec952f14b9116c093b89aa62034ae6aa23",
+  "lockB": "22fa93c44aa21c51d111009ac3722b89db94d5ea5da3acbdc30cc84858fe17df",
+  "delta": [
+    {
+      "path": "node_modules/@isaacs/cliui",
+      "before": null,
+      "after": "8.0.2"
+    },
+    {
+      "path": "node_modules/@isaacs/cliui/node_modules/ansi-regex",
+      "before": null,
+      "after": "6.0.1"
+    },
+    {
+      "path": "node_modules/@isaacs/cliui/node_modules/ansi-styles",
+      "before": null,
+      "after": "6.2.1"
+    },
+    {
+      "path": "node_modules/@isaacs/cliui/node_modules/emoji-regex",
+      "before": null,
+      "after": "9.2.2"
+    },
+    {
+      "path": "node_modules/@isaacs/cliui/node_modules/string-width",
+      "before": null,
+      "after": "5.1.2"
+    },
+    {
+      "path": "node_modules/@isaacs/cliui/node_modules/strip-ansi",
+      "before": null,
+      "after": "7.1.0"
+    },
+    {
+      "path": "node_modules/@isaacs/cliui/node_modules/wrap-ansi",
+      "before": null,
+      "after": "8.1.0"
+    },
+    {
+      "path": "node_modules/@pkgjs/parseargs",
+      "before": null,
+      "after": "0.11.0"
+    },
+    {
+      "path": "node_modules/eastasianwidth",
+      "before": null,
+      "after": "0.2.0"
+    },
+    {
+      "path": "node_modules/foreground-child",
+      "before": null,
+      "after": "3.1.1"
+    },
+    {
+      "path": "node_modules/glob",
+      "before": "8.1.0",
+      "after": "10.3.3"
+    },
+    {
+      "path": "node_modules/glob/node_modules/minimatch",
+      "before": null,
+      "after": "9.0.3"
+    },
+    {
+      "path": "node_modules/jackspeak",
+      "before": null,
+      "after": "2.2.2"
+    },
+    {
+      "path": "node_modules/minipass",
+      "before": null,
+      "after": "7.0.2"
+    },
+    {
+      "path": "node_modules/path-scurry",
+      "before": null,
+      "after": "1.10.1"
+    },
+    {
+      "path": "node_modules/path-scurry/node_modules/lru-cache",
+      "before": null,
+      "after": "10.0.0"
+    },
+    {
+      "path": "node_modules/signal-exit",
+      "before": null,
+      "after": "4.1.0"
+    },
+    {
+      "path": "node_modules/string-width-cjs",
+      "before": null,
+      "after": "4.2.3"
+    },
+    {
+      "path": "node_modules/strip-ansi-cjs",
+      "before": null,
+      "after": "6.0.1"
+    },
+    {
+      "path": "node_modules/wrap-ansi-cjs",
+      "before": null,
+      "after": "7.0.0"
+    }
+  ],
+  "origin": {
+    "id": "js-public",
+    "parentDigest": "2ddc0c5b7982143ea8348a5b18cd5ee58a4b82e5f40c39fd15aa085959089415",
+    "grant": {
+      "kind": "project",
+      "projectId": "js-wacz",
+      "repo": "harvard-lil/js-wacz",
+      "sha": "167febc84b6183c4c971e5aec743e79406a4f847",
+      "packageName": "glob",
+      "targetVersion": "10.3.3",
+      "manifest": "e79227eb463fbdb883ef257cf4253019da3c1f4b0698805ed2035bf51fef6118",
+      "lock": "10e7dbe49d854b657351169ad0d353a624c22eefbf477b17ede522b144eff432"
+    },
+    "projectSnapshotRef": "1622c7f70a745a68471792d9fed51ec6f2eae62e780d27d773915e49c8319064",
+    "locked": "8.1.0",
+    "entry": "node_modules/glob",
+    "lockDigest": "10e7dbe49d854b657351169ad0d353a624c22eefbf477b17ede522b144eff432"
+  },
+  "release": {
+    "coverage": {
+      "status": "incomplete",
+      "source": "github",
+      "requests": 1,
+      "pagesFetched": 1,
+      "records": 10,
+      "gaps": [
+        "no_release_evidence",
+        "missing_target"
+      ],
+      "versionHistory": "unverified",
+      "skipped": {
+        "draft": 0,
+        "prerelease": 0,
+        "otherPackage": 0,
+        "invalidTag": 0,
+        "outside": 10
+      }
+    },
+    "refs": []
+  },
+  "api": {
+    "before": {
+      "name": "glob",
+      "version": "8.1.0",
+      "role": "locked",
+      "registry": "https://registry.npmjs.org/glob/8.1.0",
+      "tarball": "https://registry.npmjs.org/glob/-/glob-8.1.0.tgz",
+      "integrity": "sha512-r8hpEjiQEYlF2QU0df3dS+nxxSIreXQS1qRhMJM0Q5NDdR386C7jb7Hwwod8Fgiuex+k0GFjgft18yvxm5XoCQ==",
+      "sha256": "a095be0cf8347121285097b1e96f35b29273a38b26ad7eae152ec216e3cfa8ba",
+      "metadataSha256": "49bc9feb89a989e1bb8b6dd7d34072dd3c8b276c84d38c781ecc6474a3dbd8df",
+      "collectedAt": "2026-12-19T09:15:39.937Z"
+    },
+    "after": {
+      "name": "glob",
+      "version": "10.3.3",
+      "role": "proposed",
+      "registry": "https://registry.npmjs.org/glob/10.3.3",
+      "tarball": "https://registry.npmjs.org/glob/-/glob-10.3.3.tgz",
+      "integrity": "sha512-92vPiMb/iqpmEgsOoIDvTjc50wf9CCCvMzsi6W0JLPeUKE8TWP1a73PgqSrqy7iAZxaSD1YdzU7QZR5LF51MJw==",
+      "sha256": "64bccedb996b12e42a918c4de3c266240d0f50615ec70b4dcbaafcea06e132e6",
+      "metadataSha256": "1d7b831e706efaa0ed2a8d80588c845663091b071025b32a4b9f5647af0b5f2e",
+      "collectedAt": "2026-12-19T09:15:40.645Z"
+    },
+    "entries": [
+      {
+        "packageName": "glob",
+        "entry": "glob",
+        "mode": "import",
+        "before": {
+          "target": {
+            "kind": "resolved",
+            "file": "glob.js"
+          },
+          "route": [
+            "main"
+          ],
+          "declarations": [],
+          "format": "commonjs",
+          "exports": [
+            {
+              "name": "default",
+              "sites": [
+                {
+                  "file": "glob.js",
+                  "line": 1,
+                  "column": 1
+                }
+              ],
+              "basis": "node_default"
+            }
+          ],
+          "unresolved": [],
+          "open": true,
+          "hints": [
+            {
+              "name": "module.exports",
+              "site": {
+                "file": "glob.js",
+                "line": 41,
+                "column": 1
+              }
+            },
+            {
+              "name": "glob.sync",
+              "site": {
+                "file": "glob.js",
+                "line": 75,
+                "column": 1
+              }
+            },
+            {
+              "name": "glob.glob",
+              "site": {
+                "file": "glob.js",
+                "line": 79,
+                "column": 1
+              }
+            },
+            {
+              "name": "glob.hasMagic",
+              "site": {
+                "file": "glob.js",
+                "line": 94,
+                "column": 1
+              }
+            },
+            {
+              "name": "glob.Glob",
+              "site": {
+                "file": "glob.js",
+                "line": 115,
+                "column": 1
+              }
+            },
+            {
+              "name": "Glob.prototype._finish",
+              "site": {
+                "file": "glob.js",
+                "line": 185,
+                "column": 1
+              }
+            },
+            {
+              "name": "Glob.prototype._realpath",
+              "site": {
+                "file": "glob.js",
+                "line": 197,
+                "column": 1
+              }
+            },
+            {
+              "name": "Glob.prototype._realpathSet",
+              "site": {
+                "file": "glob.js",
+                "line": 217,
+                "column": 1
+              }
+            },
+            {
+              "name": "Glob.prototype._mark",
+              "site": {
+                "file": "glob.js",
+                "line": 251,
+                "column": 1
+              }
+            },
+            {
+              "name": "Glob.prototype._makeAbs",
+              "site": {
+                "file": "glob.js",
+                "line": 255,
+                "column": 1
+              }
+            },
+            {
+              "name": "Glob.prototype.abort",
+              "site": {
+                "file": "glob.js",
+                "line": 259,
+                "column": 1
+              }
+            },
+            {
+              "name": "Glob.prototype.pause",
+              "site": {
+                "file": "glob.js",
+                "line": 264,
+                "column": 1
+              }
+            },
+            {
+              "name": "Glob.prototype.resume",
+              "site": {
+                "file": "glob.js",
+                "line": 271,
+                "column": 1
+              }
+            },
+            {
+              "name": "Glob.prototype._process",
+              "site": {
+                "file": "glob.js",
+                "line": 295,
+                "column": 1
+              }
+            },
+            {
+              "name": "Glob.prototype._processReaddir",
+              "site": {
+                "file": "glob.js",
+                "line": 368,
+                "column": 1
+              }
+            },
+            {
+              "name": "Glob.prototype._processReaddir2",
+              "site": {
+                "file": "glob.js",
+                "line": 375,
+                "column": 1
+              }
+            },
+            {
+              "name": "Glob.prototype._emitMatch",
+              "site": {
+                "file": "glob.js",
+                "line": 454,
+                "column": 1
+              }
+            },
+            {
+              "name": "Glob.prototype._readdirInGlobStar",
+              "site": {
+                "file": "glob.js",
+                "line": 492,
+                "column": 1
+              }
+            },
+            {
+              "name": "Glob.prototype._readdir",
+              "site": {
+                "file": "glob.js",
+                "line": 525,
+                "column": 1
+              }
+            },
+            {
+              "name": "Glob.prototype._readdirEntries",
+              "site": {
+                "file": "glob.js",
+                "line": 559,
+                "column": 1
+              }
+            },
+            {
+              "name": "Glob.prototype._readdirError",
+              "site": {
+                "file": "glob.js",
+                "line": 581,
+                "column": 1
+              }
+            },
+            {
+              "name": "Glob.prototype._processGlobStar",
+              "site": {
+                "file": "glob.js",
+                "line": 623,
+                "column": 1
+              }
+            },
+            {
+              "name": "Glob.prototype._processGlobStar2",
+              "site": {
+                "file": "glob.js",
+                "line": 631,
+                "column": 1
+              }
+            },
+            {
+              "name": "Glob.prototype._processSimple",
+              "site": {
+                "file": "glob.js",
+                "line": 671,
+                "column": 1
+              }
+            },
+            {
+              "name": "Glob.prototype._processSimple2",
+              "site": {
+                "file": "glob.js",
+                "line": 679,
+                "column": 1
+              }
+            },
+            {
+              "name": "Glob.prototype._stat",
+              "site": {
+                "file": "glob.js",
+                "line": 710,
+                "column": 1
+              }
+            },
+            {
+              "name": "Glob.prototype._stat2",
+              "site": {
+                "file": "glob.js",
+                "line": 769,
+                "column": 1
+              }
+            }
+          ],
+          "gaps": [
+            "commonjs_dynamic_members"
+          ]
+        },
+        "after": {
+          "target": {
+            "kind": "resolved",
+            "file": "dist/mjs/index.js"
+          },
+          "route": [
+            "exports",
+            ".",
+            "import",
+            "default"
+          ],
+          "declarations": [
+            {
+              "path": "./dist/mjs/index.d.ts",
+              "present": true
+            }
+          ],
+          "format": "esm",
+          "exports": [
+            {
+              "name": "globStreamSync",
+              "sites": [
+                {
+                  "file": "dist/mjs/index.js",
+                  "line": 4,
+                  "column": 17
+                }
+              ],
+              "basis": "explicit"
+            },
+            {
+              "name": "globStream",
+              "sites": [
+                {
+                  "file": "dist/mjs/index.js",
+                  "line": 7,
+                  "column": 17
+                }
+              ],
+              "basis": "explicit"
+            },
+            {
+              "name": "globSync",
+              "sites": [
+                {
+                  "file": "dist/mjs/index.js",
+                  "line": 10,
+                  "column": 17
+                }
+              ],
+              "basis": "explicit"
+            },
+            {
+              "name": "globIterateSync",
+              "sites": [
+                {
+                  "file": "dist/mjs/index.js",
+                  "line": 16,
+                  "column": 17
+                }
+              ],
+              "basis": "explicit"
+            },
+            {
+              "name": "globIterate",
+              "sites": [
+                {
+                  "file": "dist/mjs/index.js",
+                  "line": 19,
+                  "column": 17
+                }
+              ],
+              "basis": "explicit"
+            },
+            {
+              "name": "streamSync",
+              "sites": [
+                {
+                  "file": "dist/mjs/index.js",
+                  "line": 23,
+                  "column": 14
+                }
+              ],
+              "basis": "explicit"
+            },
+            {
+              "name": "stream",
+              "sites": [
+                {
+                  "file": "dist/mjs/index.js",
+                  "line": 24,
+                  "column": 14
+                }
+              ],
+              "basis": "explicit"
+            },
+            {
+              "name": "iterateSync",
+              "sites": [
+                {
+                  "file": "dist/mjs/index.js",
+                  "line": 25,
+                  "column": 14
+                }
+              ],
+              "basis": "explicit"
+            },
+            {
+              "name": "iterate",
+              "sites": [
+                {
+                  "file": "dist/mjs/index.js",
+                  "line": 26,
+                  "column": 14
+                }
+              ],
+              "basis": "explicit"
+            },
+            {
+              "name": "sync",
+              "sites": [
+                {
+                  "file": "dist/mjs/index.js",
+                  "line": 29,
+                  "column": 14
+                }
+              ],
+              "basis": "explicit"
+            },
+            {
+              "name": "Glob",
+              "sites": [
+                {
+                  "file": "dist/mjs/index.js",
+                  "line": 35,
+                  "column": 10
+                },
+                {
+                  "file": "dist/mjs/glob.js",
+                  "line": 16,
+                  "column": 14
+                }
+              ],
+              "basis": "explicit"
+            },
+            {
+              "name": "hasMagic",
+              "sites": [
+                {
+                  "file": "dist/mjs/index.js",
+                  "line": 36,
+                  "column": 10
+                },
+                {
+                  "file": "dist/mjs/has-magic.js",
+                  "line": 13,
+                  "column": 14
+                }
+              ],
+              "basis": "explicit"
+            },
+            {
+              "name": "glob",
+              "sites": [
+                {
+                  "file": "dist/mjs/index.js",
+                  "line": 38,
+                  "column": 14
+                }
+              ],
+              "basis": "explicit"
+            }
+          ],
+          "unresolved": [
+            "escape",
+            "unescape"
+          ],
+          "open": false,
+          "hints": [],
+          "gaps": [
+            "external_reexport:'minimatch'"
+          ]
+        },
+        "changes": [
+          {
+            "kind": "default_unavailable",
+            "exportName": "default"
+          }
+        ]
+      }
+    ]
+  },
+  "ranked": [
+    {
+      "file": "index.js",
+      "line": 9,
+      "column": 8,
+      "entry": "glob",
+      "mode": "import",
+      "exportName": "default",
+      "localName": "glob",
+      "group": "production",
+      "snapshot": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70",
+      "id": "28c6bb10d5b34ea2270dfcbb",
+      "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8",
+      "kind": "import",
+      "members": [],
+      "risk": "default_unavailable"
+    },
+    {
+      "file": "index.js",
+      "line": 222,
+      "column": 28,
+      "entry": "glob",
+      "mode": "import",
+      "exportName": "default",
+      "localName": "glob",
+      "group": "production",
+      "snapshot": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70",
+      "id": "d7dea0e2ab8e03cfbc43a573",
+      "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L222C28",
+      "kind": "call",
+      "members": [
+        "sync"
+      ],
+      "risk": "default_unavailable"
+    },
+    {
+      "file": "index.js",
+      "line": 222,
+      "column": 33,
+      "entry": "glob",
+      "mode": "import",
+      "exportName": "default",
+      "localName": "glob",
+      "group": "production",
+      "snapshot": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70",
+      "id": "b78057c55fd4353b90e2da8c",
+      "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L222C33",
+      "kind": "member",
+      "members": [
+        "sync"
+      ],
+      "risk": "default_unavailable"
+    },
+    {
+      "file": "index.test.js",
+      "line": 9,
+      "column": 8,
+      "entry": "glob",
+      "mode": "import",
+      "exportName": "default",
+      "localName": "glob",
+      "group": "test",
+      "snapshot": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70",
+      "id": "12c7429629eca47ea6b2905e",
+      "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.test.js#L9C8",
+      "kind": "import",
+      "members": [],
+      "risk": "default_unavailable"
+    },
+    {
+      "file": "index.test.js",
+      "line": 241,
+      "column": 27,
+      "entry": "glob",
+      "mode": "import",
+      "exportName": "default",
+      "localName": "glob",
+      "group": "test",
+      "snapshot": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70",
+      "id": "6e2b729fceb65fb305046115",
+      "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.test.js#L241C27",
+      "kind": "call",
+      "members": [
+        "sync"
+      ],
+      "risk": "default_unavailable"
+    },
+    {
+      "file": "index.test.js",
+      "line": 241,
+      "column": 32,
+      "entry": "glob",
+      "mode": "import",
+      "exportName": "default",
+      "localName": "glob",
+      "group": "test",
+      "snapshot": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70",
+      "id": "a9344388f6160dfa84901f61",
+      "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.test.js#L241C32",
+      "kind": "member",
+      "members": [
+        "sync"
+      ],
+      "risk": "default_unavailable"
+    }
+  ],
+  "configRef": null,
+  "scanned": 10,
+  "gaps": [],
+  "status": "located",
+  "jobs": [
+    {
+      "task": "flight-js-wacz",
+      "projectId": "js-wacz",
+      "input": "4a25fba743dcbd7e749ea3fbe88af38fa0938865d986a3cebfb177e7f300dcff",
+      "label": "A1",
+      "runId": "412d451932fa3f3e42a5ebd61b281abe5123380b3a94689a83fd1c12dc8087ed"
+    },
+    {
+      "task": "flight-js-wacz",
+      "projectId": "js-wacz",
+      "input": "4a25fba743dcbd7e749ea3fbe88af38fa0938865d986a3cebfb177e7f300dcff",
+      "label": "B1",
+      "runId": "cab2d3b98e069549436ac34319963c947cd65c1178bce6b487543c84283b74db"
+    },
+    {
+      "task": "flight-js-wacz",
+      "projectId": "js-wacz",
+      "input": "4a25fba743dcbd7e749ea3fbe88af38fa0938865d986a3cebfb177e7f300dcff",
+      "label": "A2",
+      "runId": "8dce44ec18bfbfbd1d84b07d72a0e4563a4f357b9ada842a7a16534c86fd0714"
+    },
+    {
+      "task": "flight-js-wacz",
+      "projectId": "js-wacz",
+      "input": "4a25fba743dcbd7e749ea3fbe88af38fa0938865d986a3cebfb177e7f300dcff",
+      "label": "B2",
+      "runId": "22d09b63496614a9828a44c988c72c2296275a77ce6a4e1faba085dd5b3886be"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "settlement": {
+    "task": "w3-setup-go",
+    "receipts": [
+      "113e247c451284d30a2062c3c5a013d95183e6f92eaebd404e0624cc9e354b4f",
+      "56aa30a97680e3a1fcb67275bc31fdad3a8ef9e6f265be8fb2bc5614055c0a44",
+      "d55e83c2f292c84216a7600ba6d48840993fc6ad974d41ea3b15293613a7ed2f",
+      "5c94c9747d0f4892a72eca60c323faa2b33799ea9e75a7b64d8cbead0e979d5b"
+    ]
+  },
+  "result": [
+    {
+      "label": "A1",
+      "issue": null,
+      "elapsedMs": 36931
+    },
+    {
+      "label": "B1",
+      "issue": null,
+      "elapsedMs": 37176
+    },
+    {
+      "label": "A2",
+      "issue": null,
+      "elapsedMs": 38051
+    },
+    {
+      "label": "B2",
+      "issue": null,
+      "elapsedMs": 33644
+    }
+  ]
+}

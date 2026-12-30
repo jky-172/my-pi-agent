@@ -1,0 +1,62 @@
+{
+  "kind": "synthetic-drill",
+  "independentValidation": "not_run",
+  "optimizer": "M0",
+  "calls": {
+    "http": 0,
+    "model": 0
+  },
+  "before": "97ea6e3d75e9c4085d7745acb3a3c0abf15ccc149ae3768a61599584c79dee3b",
+  "after": {
+    "revision": 4,
+    "live": "P0",
+    "offline": "P0",
+    "shadow": null,
+    "approved": null,
+    "rehearsal": "P0",
+    "versions": [
+      {
+        "version": "97ea6e3d75e9c4085d7745acb3a3c0abf15ccc149ae3768a61599584c79dee3b",
+        "mode": "drill",
+        "action": "commonJsCalls",
+        "taskId": 19,
+        "parentRevision": 0,
+        "status": "rolled_back",
+        "comparison": {
+          "baselineCalls": 1,
+          "candidateCalls": 2,
+          "top3Changed": true,
+          "modelRequests": 0,
+          "externalRuns": 0,
+          "microCny": 0
+        }
+      }
+    ],
+    "events": [
+      {
+        "revision": 1,
+        "version": "97ea6e3d75e9c4085d7745acb3a3c0abf15ccc149ae3768a61599584c79dee3b",
+        "at": 1767225600000,
+        "reason": "drill_only"
+      },
+      {
+        "revision": 2,
+        "version": "97ea6e3d75e9c4085d7745acb3a3c0abf15ccc149ae3768a61599584c79dee3b",
+        "at": 1767225600000,
+        "reason": "shadow"
+      },
+      {
+        "revision": 3,
+        "version": "97ea6e3d75e9c4085d7745acb3a3c0abf15ccc149ae3768a61599584c79dee3b",
+        "at": 1767225600000,
+        "reason": "confirmDrill"
+      },
+      {
+        "revision": 4,
+        "version": "97ea6e3d75e9c4085d7745acb3a3c0abf15ccc149ae3768a61599584c79dee3b",
+        "at": 1767225600000,
+        "reason": "manual"
+      }
+    ]
+  }
+}

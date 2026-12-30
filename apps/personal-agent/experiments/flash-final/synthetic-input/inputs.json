@@ -1,0 +1,166 @@
+[
+	{
+		"id": "S1",
+		"projectId": "park-atlas",
+		"packageName": "@mapletide/tiles",
+		"targetVersion": "4.0.0",
+		"manifest": {
+			"name": "park-atlas",
+			"sourceType": "synthetic",
+			"version": "1.0.0",
+			"dependencies": {
+				"@mapletide/tiles": "3.7.1"
+			}
+		},
+		"lock": {
+			"name": "park-atlas",
+			"version": "1.0.0",
+			"lockfileVersion": 3,
+			"packages": {
+				"": {
+					"version": "1.0.0",
+					"dependencies": {
+						"@mapletide/tiles": "3.7.1"
+					}
+				},
+				"node_modules/@mapletide/tiles": {
+					"version": "3.7.1"
+				}
+			}
+		},
+		"file": "src/render.ts",
+		"source": "const zoom = 12;\nimport { toGrid as projectTile } from '@mapletide/tiles/projection';\nexport const center = projectTile(48, 3, zoom);\n",
+		"release": {
+			"repository": "synthetic/mapletide-tiles",
+			"releaseId": 71501,
+			"tagName": "v4.0.0",
+			"releaseUrl": "https://example.invalid/synthetic/mapletide-tiles/releases/tag/v4.0.0",
+			"publishedAt": "2026-01-02T10:00:00Z",
+			"collectedAt": "2026-01-08T10:00:00Z",
+			"rawBody": "## Map projection\n\nThe `toGrid` export was removed from `@mapletide/tiles/projection`. Tile addresses now use integer coordinates."
+		}
+	},
+	{
+		"id": "S2",
+		"projectId": "stream-vault",
+		"packageName": "copperframe",
+		"targetVersion": "2.0.0",
+		"manifest": {
+			"name": "stream-vault",
+			"sourceType": "synthetic",
+			"version": "1.0.0",
+			"dependencies": {
+				"copperframe": "1.9.8"
+			}
+		},
+		"lock": {
+			"name": "stream-vault",
+			"version": "1.0.0",
+			"lockfileVersion": 3,
+			"packages": {
+				"": {
+					"version": "1.0.0",
+					"dependencies": {
+						"copperframe": "1.9.8"
+					}
+				},
+				"node_modules/copperframe": {
+					"version": "1.9.8"
+				}
+			}
+		},
+		"file": "src/reader.ts",
+		"source": "import { decodeFrame } from 'copperframe/binary';\nexport function preview(bytes: Uint8Array) {\n  return decodeFrame(bytes);\n}\n",
+		"release": {
+			"repository": "synthetic/copperframe",
+			"releaseId": 71502,
+			"tagName": "v2.0.0",
+			"releaseUrl": "https://example.invalid/synthetic/copperframe/releases/tag/v2.0.0",
+			"publishedAt": "2026-01-03T10:00:00Z",
+			"collectedAt": "2026-01-08T10:00:00Z",
+			"rawBody": "## Decoder cleanup\n\n- Removed `decodeFrame` from `copperframe/text` after the transition to UTF-8.\n- Fixed the example fixture for empty input."
+		}
+	},
+	{
+		"id": "S3",
+		"projectId": "signal-monitor",
+		"packageName": "reedwire",
+		"targetVersion": "6.0.0",
+		"manifest": {
+			"name": "signal-monitor",
+			"sourceType": "synthetic",
+			"version": "1.0.0",
+			"dependencies": {
+				"reedwire": "5.2.0"
+			}
+		},
+		"lock": {
+			"name": "signal-monitor",
+			"version": "1.0.0",
+			"lockfileVersion": 3,
+			"packages": {
+				"": {
+					"version": "1.0.0",
+					"dependencies": {
+						"reedwire": "5.2.0"
+					}
+				},
+				"node_modules/reedwire": {
+					"version": "5.2.0"
+				}
+			}
+		},
+		"file": "src/transport.ts",
+		"source": "// Connection setup for the sensor feed.\nimport {\n  openChannel as connectSensor,\n} from 'reedwire/radio';\nexport const feed = connectSensor('west');\n",
+		"release": {
+			"repository": "synthetic/reedwire",
+			"releaseId": 71503,
+			"tagName": "v6.0.0",
+			"releaseUrl": "https://example.invalid/synthetic/reedwire/releases/tag/v6.0.0",
+			"publishedAt": "2026-01-04T10:00:00Z",
+			"collectedAt": "2026-01-08T10:00:00Z",
+			"rawBody": "## Transport API\n\nWe removed the `openChannel` function. Existing channels keep their buffer size."
+		}
+	},
+	{
+		"id": "S4",
+		"projectId": "loom-reports",
+		"packageName": "hearthplot",
+		"targetVersion": "3.0.0",
+		"manifest": {
+			"name": "loom-reports",
+			"sourceType": "synthetic",
+			"version": "1.0.0",
+			"dependencies": {
+				"hearthplot": "2.4.6"
+			}
+		},
+		"lock": {
+			"name": "loom-reports",
+			"version": "1.0.0",
+			"lockfileVersion": 3,
+			"packages": {
+				"": {
+					"version": "1.0.0",
+					"dependencies": {
+						"hearthplot": "2.4.6"
+					}
+				},
+				"node_modules/hearthplot": {
+					"version": "2.4.6"
+				}
+			}
+		},
+		"file": "src/charts.ts",
+		"source": "export { drawBand as highlightSpan } from 'hearthplot/layers';\n",
+		"release": {
+			"repository": "synthetic/hearthplot",
+			"releaseId": 71504,
+			"tagName": "v3.0.0",
+			"releaseUrl": "https://example.invalid/synthetic/hearthplot/releases/tag/v3.0.0",
+			"publishedAt": "2026-01-05T10:00:00Z",
+			"collectedAt": "2026-01-08T10:00:00Z",
+			"rawBody": "## Chart layers\n\n`hearthplot/layers` no longer exports `drawBand`. The default layer order is unchanged."
+		}
+	}
+]

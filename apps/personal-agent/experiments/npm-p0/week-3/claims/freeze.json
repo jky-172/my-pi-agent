@@ -1,0 +1,71 @@
+{
+  "kind": "w3-claims-1",
+  "transfer": "cd0849f09dd54baa06a0ce699cc9ddd627365aa746db0972a1f09da76904cb66",
+  "regression": "30a5a676baa6bd0862eb011e362952ab54948131e1484041a73e86282fbcc826",
+  "versions": [
+    "previous",
+    "scoped",
+    "claims"
+  ],
+  "code": {
+    "decision.ts": "2216f2afb06cc1ded2abc0d76eec967090dbbc43fa6d502a15237e38501ed683",
+    "regression.ts": "642d092d141ba2e9d90c04d8ff0cd9b4159fe43334edead3bb4b2383490ae330",
+    "../week3-transfer/commonjs.ts": "6c3fe58614c378526210307c8ac6ace9f80ccd25e351299a64185182b993c4cf",
+    "../week3-transfer/cases.ts": "c35010bff5f684c0083bf80bb22e3269ed1c0ebb2806e4143bd90b6c9a47cdf5",
+    "../week3-transfer/replay.ts": "e036d70b90e14bfcd120dc820e512c10e3d335ac7b94bd281957d930ad2b0da3",
+    "../week3-transfer/dispatch.ts": "2372e276babb8bd5dd40e4048eb269460e3ace10e466d549c3f493f83f1225f4",
+    "../week3-transfer/batch.ts": "05edd29b8d224b5823351aa0e68110eccf43704ec648914f76ff8888dda94e46"
+  },
+  "maxRequests": 12,
+  "capMicroCny": 1800000,
+  "arms": [
+    "original",
+    "detail"
+  ],
+  "detail": "在 explanation 中用一个复句逐项核对所选位置的编号、文件行号、导入或调用、入口及成员，区分静态变化和运行结论。不确定就明说，不补造证据。",
+  "cases": [
+    [
+      "parse5",
+      "7.1.2",
+      "entities",
+      "4.5.0",
+      "6.0.1"
+    ],
+    [
+      "cli-truncate",
+      "3.1.0",
+      "slice-ansi",
+      "5.0.0",
+      "7.1.0"
+    ],
+    [
+      "strtok3",
+      "7.0.0",
+      "peek-readable",
+      "5.0.0",
+      "7.0.0"
+    ],
+    [
+      "decompress",
+      "4.2.1",
+      "make-dir",
+      "1.3.0",
+      "5.0.0"
+    ],
+    [
+      "read-pkg",
+      "5.2.0",
+      "parse-json",
+      "5.2.0",
+      "8.1.0"
+    ],
+    [
+      "restore-cursor",
+      "4.0.0",
+      "onetime",
+      "5.1.2",
+      "7.0.0"
+    ]
+  ],
+  "independent": false
+}

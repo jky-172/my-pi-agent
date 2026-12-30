@@ -1,0 +1,6 @@
+{
+  "repository": "isaacs/node-glob",
+  "source": "https://api.github.com/repos/isaacs/node-glob/releases?per_page=50",
+  "coverage": "archived stable notes only; version history unverified",
+  "items": []
+}

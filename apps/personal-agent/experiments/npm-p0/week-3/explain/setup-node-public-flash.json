@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\n  \"cause\": \"insufficient\",\n  \"check\": \"typecheck\",\n  \"decision\": \"passed\",\n  \"explanation\": \"A1/A2 与 B1/B2 的 typecheck 均以 exit 0 通过，ids 覆盖 src/distributions/base-distribution.ts 中 uuid v4 的 import 与 call 绑定，但该结论仅表示给定检查通过，未验证运行时行为。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [\n    1,\n    2\n  ],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 667,
+    "output": 965,
+    "total": 1632,
+    "cachedInput": 0,
+    "reasoning": 833
+  },
+  "microCny": 3236,
+  "bodyHash": "dcfd86e1a0de94c02280177bc937551ac9195b48ecc04005b91e4161924e34d9",
+  "strippedHash": "dc87f855bfbf38a0214fab2c0aefc918f80a4ba4a5681a8aa69da004d3efda16",
+  "bytes": 3865,
+  "ms": 16503
+}

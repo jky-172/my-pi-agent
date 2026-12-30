@@ -1,0 +1,590 @@
+[
+  {
+    "group": "C",
+    "kind": "call",
+    "rows": [
+      {
+        "caseId": "js-wacz",
+        "flash": {
+          "status": "completed",
+          "decision": "unknown",
+          "top3": true,
+          "known": [
+            {
+              "file": "index.js",
+              "line": 222,
+              "column": 28,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            }
+          ],
+          "complete": true
+        },
+        "glm": {
+          "status": "completed",
+          "decision": "risk",
+          "top3": true,
+          "known": [
+            {
+              "file": "index.js",
+              "line": 222,
+              "column": 28,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            }
+          ],
+          "complete": true
+        },
+        "delta": 0,
+        "gained": [],
+        "lost": []
+      },
+      {
+        "caseId": "setup-go",
+        "flash": {
+          "status": "completed",
+          "decision": "unknown",
+          "top3": null,
+          "known": [
+            {
+              "file": "src/installer.ts",
+              "line": 399,
+              "column": 22,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "coerce"
+              ]
+            }
+          ],
+          "complete": false
+        },
+        "glm": {
+          "status": "completed",
+          "decision": "unknown",
+          "top3": null,
+          "known": [],
+          "complete": false
+        },
+        "delta": null,
+        "gained": [],
+        "lost": [
+          {
+            "file": "src/installer.ts",
+            "line": 399,
+            "column": 22,
+            "kind": "call",
+            "entry": "semver",
+            "exportName": "*",
+            "members": [
+              "coerce"
+            ]
+          }
+        ]
+      },
+      {
+        "caseId": "checkout",
+        "flash": {
+          "status": "completed",
+          "decision": "unknown",
+          "top3": null,
+          "known": [],
+          "complete": true
+        },
+        "glm": {
+          "status": "completed",
+          "decision": "unknown",
+          "top3": null,
+          "known": [],
+          "complete": true
+        },
+        "delta": null,
+        "gained": [],
+        "lost": []
+      },
+      {
+        "caseId": "setup-python",
+        "flash": {
+          "status": "completed",
+          "decision": "unknown",
+          "top3": null,
+          "known": [],
+          "complete": false
+        },
+        "glm": {
+          "status": "completed",
+          "decision": "unknown",
+          "top3": null,
+          "known": [],
+          "complete": false
+        },
+        "delta": null,
+        "gained": [],
+        "lost": []
+      },
+      {
+        "caseId": "setup-node",
+        "flash": {
+          "status": "completed",
+          "decision": "unknown",
+          "top3": true,
+          "known": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 175,
+              "column": 40,
+              "kind": "call",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "complete": true
+        },
+        "glm": {
+          "status": "completed",
+          "decision": "unknown",
+          "top3": true,
+          "known": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 175,
+              "column": 40,
+              "kind": "call",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "complete": true
+        },
+        "delta": 0,
+        "gained": [],
+        "lost": []
+      },
+      {
+        "caseId": "stale",
+        "flash": {
+          "status": "completed",
+          "decision": "unknown",
+          "top3": null,
+          "known": [],
+          "complete": true
+        },
+        "glm": {
+          "status": "completed",
+          "decision": "unknown",
+          "top3": null,
+          "known": [],
+          "complete": true
+        },
+        "delta": null,
+        "gained": [],
+        "lost": []
+      }
+    ],
+    "planned": {
+      "cases": 6,
+      "eligible": 2,
+      "wins": 0,
+      "ties": 2,
+      "losses": 0,
+      "partialGained": 0,
+      "partialLost": 1
+    },
+    "completed": {
+      "cases": 6,
+      "eligible": 2,
+      "wins": 0,
+      "ties": 2,
+      "losses": 0,
+      "partialGained": 0,
+      "partialLost": 1
+    }
+  },
+  {
+    "group": "E",
+    "kind": "call",
+    "rows": [
+      {
+        "caseId": "js-wacz",
+        "flash": {
+          "status": "completed",
+          "decision": "regression",
+          "top3": true,
+          "known": [
+            {
+              "file": "index.js",
+              "line": 222,
+              "column": 28,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            }
+          ],
+          "complete": true
+        },
+        "glm": {
+          "status": "completed",
+          "decision": "regression",
+          "top3": true,
+          "known": [
+            {
+              "file": "index.js",
+              "line": 222,
+              "column": 28,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            }
+          ],
+          "complete": true
+        },
+        "delta": 0,
+        "gained": [],
+        "lost": []
+      },
+      {
+        "caseId": "setup-go",
+        "flash": {
+          "status": "completed",
+          "decision": "passed",
+          "top3": null,
+          "known": [
+            {
+              "file": "src/installer.ts",
+              "line": 399,
+              "column": 22,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "coerce"
+              ]
+            }
+          ],
+          "complete": false
+        },
+        "glm": {
+          "status": "completed",
+          "decision": "passed",
+          "top3": null,
+          "known": [
+            {
+              "file": "src/installer.ts",
+              "line": 399,
+              "column": 22,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "coerce"
+              ]
+            }
+          ],
+          "complete": false
+        },
+        "delta": null,
+        "gained": [],
+        "lost": []
+      },
+      {
+        "caseId": "checkout",
+        "flash": {
+          "status": "completed",
+          "decision": "unknown",
+          "top3": null,
+          "known": [],
+          "complete": true
+        },
+        "glm": {
+          "status": "completed",
+          "decision": "unknown",
+          "top3": null,
+          "known": [],
+          "complete": true
+        },
+        "delta": null,
+        "gained": [],
+        "lost": []
+      },
+      {
+        "caseId": "setup-python",
+        "flash": {
+          "status": "completed",
+          "decision": "passed",
+          "top3": null,
+          "known": [],
+          "complete": false
+        },
+        "glm": {
+          "status": "completed",
+          "decision": "passed",
+          "top3": null,
+          "known": [],
+          "complete": false
+        },
+        "delta": null,
+        "gained": [],
+        "lost": []
+      },
+      {
+        "caseId": "setup-node",
+        "flash": {
+          "status": "completed",
+          "decision": "passed",
+          "top3": true,
+          "known": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 175,
+              "column": 40,
+              "kind": "call",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "complete": true
+        },
+        "glm": {
+          "status": "completed",
+          "decision": "passed",
+          "top3": true,
+          "known": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 175,
+              "column": 40,
+              "kind": "call",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "complete": true
+        },
+        "delta": 0,
+        "gained": [],
+        "lost": []
+      },
+      {
+        "caseId": "stale",
+        "flash": {
+          "status": "completed",
+          "decision": "unknown",
+          "top3": null,
+          "known": [],
+          "complete": true
+        },
+        "glm": {
+          "status": "completed",
+          "decision": "unknown",
+          "top3": null,
+          "known": [],
+          "complete": true
+        },
+        "delta": null,
+        "gained": [],
+        "lost": []
+      }
+    ],
+    "planned": {
+      "cases": 6,
+      "eligible": 2,
+      "wins": 0,
+      "ties": 2,
+      "losses": 0,
+      "partialGained": 0,
+      "partialLost": 0
+    },
+    "completed": {
+      "cases": 6,
+      "eligible": 2,
+      "wins": 0,
+      "ties": 2,
+      "losses": 0,
+      "partialGained": 0,
+      "partialLost": 0
+    }
+  },
+  {
+    "group": "E",
+    "kind": "diagnostic",
+    "rows": [
+      {
+        "caseId": "js-wacz",
+        "flash": {
+          "status": "completed",
+          "decision": "regression",
+          "top3": true,
+          "known": [
+            {
+              "file": "index.js",
+              "line": 9,
+              "column": 8,
+              "kind": "diagnostic",
+              "entry": "",
+              "exportName": "",
+              "members": []
+            }
+          ],
+          "complete": true
+        },
+        "glm": {
+          "status": "completed",
+          "decision": "regression",
+          "top3": true,
+          "known": [
+            {
+              "file": "index.js",
+              "line": 9,
+              "column": 8,
+              "kind": "diagnostic",
+              "entry": "",
+              "exportName": "",
+              "members": []
+            }
+          ],
+          "complete": true
+        },
+        "delta": 0,
+        "gained": [],
+        "lost": []
+      },
+      {
+        "caseId": "setup-go",
+        "flash": {
+          "status": "completed",
+          "decision": "passed",
+          "top3": null,
+          "known": [],
+          "complete": false
+        },
+        "glm": {
+          "status": "completed",
+          "decision": "passed",
+          "top3": null,
+          "known": [],
+          "complete": false
+        },
+        "delta": null,
+        "gained": [],
+        "lost": []
+      },
+      {
+        "caseId": "checkout",
+        "flash": {
+          "status": "completed",
+          "decision": "unknown",
+          "top3": null,
+          "known": [],
+          "complete": false
+        },
+        "glm": {
+          "status": "completed",
+          "decision": "unknown",
+          "top3": null,
+          "known": [],
+          "complete": false
+        },
+        "delta": null,
+        "gained": [],
+        "lost": []
+      },
+      {
+        "caseId": "setup-python",
+        "flash": {
+          "status": "completed",
+          "decision": "passed",
+          "top3": null,
+          "known": [],
+          "complete": false
+        },
+        "glm": {
+          "status": "completed",
+          "decision": "passed",
+          "top3": null,
+          "known": [],
+          "complete": false
+        },
+        "delta": null,
+        "gained": [],
+        "lost": []
+      },
+      {
+        "caseId": "setup-node",
+        "flash": {
+          "status": "completed",
+          "decision": "passed",
+          "top3": null,
+          "known": [],
+          "complete": false
+        },
+        "glm": {
+          "status": "completed",
+          "decision": "passed",
+          "top3": null,
+          "known": [],
+          "complete": false
+        },
+        "delta": null,
+        "gained": [],
+        "lost": []
+      },
+      {
+        "caseId": "stale",
+        "flash": {
+          "status": "completed",
+          "decision": "unknown",
+          "top3": null,
+          "known": [],
+          "complete": false
+        },
+        "glm": {
+          "status": "completed",
+          "decision": "unknown",
+          "top3": null,
+          "known": [],
+          "complete": false
+        },
+        "delta": null,
+        "gained": [],
+        "lost": []
+      }
+    ],
+    "planned": {
+      "cases": 6,
+      "eligible": 1,
+      "wins": 0,
+      "ties": 1,
+      "losses": 0,
+      "partialGained": 0,
+      "partialLost": 0
+    },
+    "completed": {
+      "cases": 6,
+      "eligible": 1,
+      "wins": 0,
+      "ties": 1,
+      "losses": 0,
+      "partialGained": 0,
+      "partialLost": 0
+    }
+  }
+]

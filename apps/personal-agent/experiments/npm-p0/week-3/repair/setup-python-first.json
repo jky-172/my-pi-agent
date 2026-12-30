@@ -1,0 +1,20 @@
+{
+  "slot": "first",
+  "request": "35409c6f9de5a34358bccd32846515a5184298d7b3a714fc653d95e6f9ffb18f",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"无运行日志，changes 中 semver 入口无具体变更项，verifiedProposal 指向 inc 但候选绑定中不存在 inc 的使用，故证据不足，无法判定风险或通过。\",\"file\":\"\",\"find_call_usage\":[2,13,21],\"ids\":[2,13,21],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 2699,
+      "output": 1115,
+      "total": 3814,
+      "cachedInput": 0,
+      "reasoning": 1025
+    },
+    "microCny": 5282,
+    "bodyHash": "6212eab194a1b1d4e8cb217a70b8b36f9ab868b8e3ced685677cf3728823cca2",
+    "bytes": 10982,
+    "ms": 20209
+  }
+}

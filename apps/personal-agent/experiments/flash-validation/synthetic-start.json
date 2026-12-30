@@ -1,0 +1,9 @@
+{
+  "batch": "synthetic",
+  "freeze": "fa2e83df093f32bddebe7547d8675bb29d5c69356becd2c8fab32aabfffc3872",
+  "preparedAt": "2026-12-16T07:34:30.789Z",
+  "hashes": {
+    "synthetic-input/inputs.json": "d10dfe54b36730f38ddf47866830d21cf22084615ebe210f8e595cc91ff2e59a",
+    "synthetic-input/labels.json": "fbe4748e866c17c7f5c0d290993003b1b4bf5e6aaa878eb15e4c6580040619e2"
+  }
+}

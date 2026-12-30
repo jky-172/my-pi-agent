@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"仅有 index.js 中对 emoji-regex 的导入与调用候选，缺少运行日志、具体入口变更内容与已核实发布说明，证据不足。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 499,
+    "output": 863,
+    "total": 1362,
+    "cachedInput": 0,
+    "reasoning": 792
+  },
+  "microCny": 2816,
+  "bodyHash": "1fb0c9eddcd7338f8f3dbe43c7833891e57bd00dcbc76b5a76f1de69d168056f",
+  "strippedHash": "bb2d5839060061e163af9c0897c5554227ef281a54ec1bf3f2c19cebc797dad8",
+  "bytes": 3210,
+  "ms": 15597
+}

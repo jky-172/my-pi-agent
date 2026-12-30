@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\n  \"cause\": \"insufficient\",\n  \"check\": \"none\",\n  \"decision\": \"unknown\",\n  \"explanation\": \"无检查日志、无具体入口变更且无已核实发布说明，仅有 index.js 中 module.exports 的导入与调用两个生产候选，证据不足以判定 chownr 1.1.4 到 3.0.0 的升级影响。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [\n    1,\n    2\n  ],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 507,
+    "output": 599,
+    "total": 1106,
+    "cachedInput": 0,
+    "reasoning": 477
+  },
+  "microCny": 2083,
+  "bodyHash": "2006b7565c6dd025442a7d84d8281886a2c232f2809dfa74f2f99a54fa198b67",
+  "strippedHash": "78d2494092bf92fb5656acd85afe04e07dd9417f2487d5d16770a9c938be4c28",
+  "bytes": 3234,
+  "ms": 10294
+}

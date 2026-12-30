@@ -1,0 +1,52 @@
+[
+	{
+		"id": "S1",
+		"exportName": "lookupPlatform",
+		"importPath": "@cinderbox/rail/stops",
+		"impact": "affected",
+		"reason": "exact_match",
+		"location": {
+			"file": "src/departures.ts",
+			"line": 1,
+			"column": 10,
+			"exportName": "lookupPlatform",
+			"localName": "departureBay",
+			"importPath": "@cinderbox/rail/stops"
+		},
+		"basis": "从 9.5.6 升至 10.0.0 时，`@cinderbox/rail/stops` 移除了 `lookupPlatform`。`src/departures.ts` 第 1 行从该入口直接导入这个名称，`departureBay` 是本地别名。"
+	},
+	{
+		"id": "S2",
+		"exportName": "wrapText",
+		"importPath": "typeweft",
+		"impact": "not_found",
+		"reason": "no_matching_import",
+		"location": null,
+		"basis": "从 12.7.4 升至 13.0.0 时，移除范围仅为根入口 `typeweft` 的 `wrapText`。唯一源码文件 `src/notice.ts` 第 1 行从 `typeweft/terminal` 导入同名函数，扫描范围内没有其他用法。"
+	},
+	{
+		"id": "S3",
+		"exportName": "sumTrack",
+		"importPath": null,
+		"impact": "uncertain",
+		"reason": "missing_import_path",
+		"location": {
+			"file": "src/mileage.ts",
+			"line": 2,
+			"column": 3,
+			"exportName": "sumTrack",
+			"localName": "sumTrack",
+			"importPath": "trailcord/distance"
+		},
+		"basis": "从 10.2.8 升至 11.0.0 时，发布说明只确认移除了 `sumTrack`，未给出入口。`src/mileage.ts` 第 2 行的同名导入来自 `trailcord/distance`，该路径仅有下游证据，保留为候选。"
+	},
+	{
+		"id": "S4",
+		"exportName": "checkDigit",
+		"importPath": "binderyjs/isbn",
+		"impact": "uncertain",
+		"reason": "incomplete_scan",
+		"location": null,
+		"basis": "从 11.6.1 升至 12.0.0 时，`binderyjs/isbn` 移除了 `checkDigit`。`src/identifiers.ts` 第 2 行将其转导出，直接静态命名导入扫描没有覆盖此处，影响待核实。"
+	}
+]

@@ -1,0 +1,56 @@
+# 在仓库根目录运行。已交付的本机预审快照可只读复验。
+$s = "apps/personal-agent/scripts/npm-p0/week3-solo"
+$c = "apps/personal-agent/scripts/npm-p0/week3-closeout/closeout.ts"
+$ro = @("--permission","--allow-fs-read=*","--conditions=source")
+python -B -X utf8 "$s/audit.py"
+python -B -X utf8 "$s/casebook.py" verify c1e63a572903f6a41e9b5a40d15592d8106a5b2ee2801151c3c68d1f203a1563
+node @ro $c solo status
+node @ro $c solo preflight
+# 未提供正式材料时最后一项必须返回 1。
+$LASTEXITCODE
+
+# 复算旧归档，检查实现。
+npm run check
+npm run check --workspace apps/personal-agent
+python -B "$s/transfer_test.py"
+python -B "$s/page_test.py" "C:\Program Files\Google\Chrome\Application\chrome.exe"
+Push-Location apps/personal-agent
+node --conditions=source --test test/week3-closeout.test.ts
+node @ro --test --test-isolation=none test/week3-score.test.ts test/week3-screen.test.ts test/week3-protocol.test.ts test/week3-jelly.test.ts test/week3-replay.test.ts
+Pop-Location
+$p = "apps/personal-agent/scripts/npm-p0"
+node @ro "$p/week3/screen.ts" --verify
+node @ro "$p/week3-repair/replay.ts"
+node @ro "$p/week3-bindings/replay.ts"
+
+# 仅重建取证时使用。要求已有受限 WSL2 运行机和固定 Node 归档。
+# 运行前审查脚本和来源。按行检查退出码、预取缺口、环境及每份回执，任何异常暂停。
+# 预取联网，执行断网。仅收集公开项目，禁止宿主直接运行项目。
+python -B "$s/stage.py" fetch
+python -B "$s/extract.py"
+wsl.exe -d Ubuntu -u root --exec /usr/bin/python3 -B "$s/deps.py" stage
+python -B "$s/deps.py" fetch
+wsl.exe -d Ubuntu -u root --exec /usr/bin/python3 -B "$s/deps.py" stage
+wsl.exe -d Ubuntu -u root --exec /usr/bin/python3 -B "$s/trial.py" smoke
+wsl.exe -d Ubuntu -u root --exec /usr/bin/python3 -B "$s/trial.py" run
+# 以下会显示私有材料。先在无预测、无建议的环境审查原件，形成私有 blind.json。
+python -B -X utf8 "$s/audit.py" raw
+node --conditions=source "$s/locations.ts"
+python -B -X utf8 "$s/casebook.py" build
+
+# 正式阶段仅限所有者。当前批次未满足配额，不能执行封存。
+# $dir 是仓库外的私有目录，$pin 是外部核准的 trust.json 摘要，$root 是另存的封存摘要。
+# 仅完整四轮材料可以用 transfer.py，其他独立证据按说明核验后单独准备。
+python -B "$s/transfer.py" export $dir
+node --conditions=source $c solo prepare $dir
+python -B "$s/transfer.py" proofs $dir
+node --conditions=source $c solo deck $dir
+python -B "$s/casebook.py" owner $dir
+# 所有者核准原件、标签、身份和授权后才能请求签名。
+node --conditions=source $c solo request $dir $pin
+# 签名后先预检，确认预检通过再一次性封存。
+node @ro $c solo preflight $dir $pin
+node --conditions=source $c solo seal $dir $pin
+# 另存返回的根，在只读副本复验，最后再检查当前授权。
+node @ro $c solo verify $dir $pin $root
+node @ro $c solo preflight $dir $pin

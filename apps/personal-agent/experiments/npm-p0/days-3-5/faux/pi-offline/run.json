@@ -1,0 +1,370 @@
+{
+  "binding": {
+    "grant": {
+      "kind": "excerpt",
+      "projectId": "pi",
+      "repo": "earendil-works/pi",
+      "sha": "867444aa64f64a5dd69efe74a620530fa5fd37ea",
+      "packageName": "yaml",
+      "targetVersion": "2.9.1",
+      "releaseIds": [
+        "yaml-291"
+      ]
+    },
+    "input": {
+      "ownerId": "demo",
+      "analysisId": "pi-offline",
+      "projectId": "pi",
+      "packageName": "yaml",
+      "targetVersion": "2.9.1",
+      "inputVersion": 2,
+      "skillVersion": "static-imports-2",
+      "extractorVersion": "rules-2",
+      "source": "offline",
+      "maxPages": 0,
+      "projectSnapshotRef": "c59a6cc4d3acbac3cf2a3bc678c2626fc60b3db41f3f0f7f9bd5dcb35c62f4be",
+      "releaseSnapshotRefs": [
+        "3ddc2c80822693d63b617acfd9354b41aed7820a69637f9413f2fa23aca0ec09"
+      ],
+      "agent": {
+        "provider": "faux",
+        "start": "prepared",
+        "promptVersion": "upgrade-4",
+        "modelId": "faux-1",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 45000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      }
+    },
+    "mode": "faux",
+    "source": null
+  },
+  "info": {
+    "scope": "excerpt",
+    "typescript": 1,
+    "lock": "7674dd1924948152fab5092212f9250766ec1e0767dd056195e9e5d9af319d06",
+    "gaps": [
+      "excerpt"
+    ]
+  },
+  "diagnostic": {
+    "filesScanned": 1,
+    "gaps": [
+      {
+        "reason": "excerpt"
+      }
+    ]
+  },
+  "taskId": 8,
+  "status": "completed",
+  "restarts": 0,
+  "execution": {
+    "createdAt": 1797665662879,
+    "verificationVersion": "clauses-3",
+    "deadline": 1797665962879,
+    "traceId": "c5436991-4a81-4e2b-ad40-25cd2de63d5e",
+    "runs": [
+      {
+        "id": "f0d3c7f6-06c7-42d3-b56b-88419da89949",
+        "phase": "read_dependency",
+        "startedAt": "2026-12-19T07:34:22.893Z",
+        "restarts": 0
+      }
+    ],
+    "allowedTools": [
+      "read_dependency",
+      "fetch_release_range",
+      "find_symbol_usage"
+    ]
+  },
+  "journal": {
+    "revision": 9,
+    "denied": [],
+    "facts": {
+      "scope": {
+        "ownerId": "demo",
+        "projectId": "pi",
+        "projectSnapshotRef": "c59a6cc4d3acbac3cf2a3bc678c2626fc60b3db41f3f0f7f9bd5dcb35c62f4be",
+        "packageName": "yaml",
+        "targetVersion": "2.9.1",
+        "source": "offline"
+      },
+      "queries": [],
+      "dependency": {
+        "kind": "ok",
+        "packageName": "yaml",
+        "installedVersion": "2.9.0",
+        "dependencyType": null,
+        "declaredVersion": null,
+        "projectSnapshotRef": "c59a6cc4d3acbac3cf2a3bc678c2626fc60b3db41f3f0f7f9bd5dcb35c62f4be",
+        "sourceType": "real",
+        "evidence": {
+          "manifestPath": null,
+          "lockfilePath": "package-lock.json",
+          "lockfileVersion": 3,
+          "packageEntry": "node_modules/yaml",
+          "collectedAt": "2026-12-19T07:34:22.928Z",
+          "coverage": "lock_excerpt"
+        }
+      },
+      "range": {
+        "kind": "ok",
+        "packageName": "yaml",
+        "installedVersion": "2.9.0",
+        "targetVersion": "2.9.1",
+        "repository": "eemeli/yaml",
+        "coverage": {
+          "status": "incomplete",
+          "source": "offline",
+          "requests": 0,
+          "pagesFetched": 0,
+          "records": 1,
+          "gaps": [
+            "unverified_collection"
+          ],
+          "versionHistory": "unverified",
+          "skipped": {
+            "draft": 0,
+            "prerelease": 0,
+            "otherPackage": 0,
+            "invalidTag": 0,
+            "outside": 0
+          }
+        },
+        "releases": [
+          {
+            "version": "2.9.1",
+            "releaseId": 387316667,
+            "tagName": "v2.9.1",
+            "releaseUrl": "https://github.com/eemeli/yaml/releases/tag/v2.9.1",
+            "snapshotRef": "3ddc2c80822693d63b617acfd9354b41aed7820a69637f9413f2fa23aca0ec09",
+            "repository": "eemeli/yaml",
+            "collectedAt": "2026-12-13T07:08:09Z"
+          }
+        ]
+      }
+    },
+    "runs": 1,
+    "preparation": [
+      {
+        "executionId": "f0d3c7f6-06c7-42d3-b56b-88419da89949",
+        "startedAt": "2026-12-19T07:34:22.915Z",
+        "tool": "read_dependency",
+        "status": "ok",
+        "trace": {
+          "toolName": "read_dependency",
+          "startedAt": "2026-12-19T07:34:22.924Z",
+          "endedAt": "2026-12-19T07:34:22.928Z",
+          "durationMs": 4.462299999999686,
+          "kind": "ok",
+          "evidenceCount": 1,
+          "filesScanned": 0,
+          "requests": 0
+        }
+      },
+      {
+        "executionId": "f0d3c7f6-06c7-42d3-b56b-88419da89949",
+        "startedAt": "2026-12-19T07:34:22.962Z",
+        "tool": "fetch_release_range",
+        "status": "ok",
+        "trace": {
+          "toolName": "fetch_release_range",
+          "startedAt": "2026-12-19T07:34:22.970Z",
+          "endedAt": "2026-12-19T07:34:22.976Z",
+          "durationMs": 5.552300000000287,
+          "kind": "ok",
+          "evidenceCount": 1,
+          "filesScanned": 0,
+          "requests": 0,
+          "reason": "unverified_collection"
+        }
+      }
+    ],
+    "attempts": [
+      {
+        "attemptId": "235c7574-6750-47d2-899a-a37969f6f659",
+        "executionId": "f0d3c7f6-06c7-42d3-b56b-88419da89949",
+        "settlement": "settled",
+        "delivery": "sent",
+        "run": 1,
+        "number": 1,
+        "startedAt": "2026-12-19T07:34:23.035Z",
+        "inputBytes": 5712,
+        "injected": {
+          "locks": 1,
+          "releases": 1,
+          "queries": 0,
+          "truncated": false,
+          "omitted": 0,
+          "usagePreviewLimited": false
+        },
+        "status": "stop",
+        "durationMs": 2.9320999999999913,
+        "firstResponseMs": 2.5907999999999447,
+        "firstTextMs": 2.5843999999997322,
+        "httpStatus": 200,
+        "endedAt": "2026-12-19T07:34:23.046Z"
+      }
+    ],
+    "calls": [],
+    "issues": [],
+    "startedAt": "2026-12-19T07:34:22.915Z",
+    "endedAt": "2026-12-19T07:34:23.061Z",
+    "coverage": {
+      "reviewed": [
+        "r1"
+      ],
+      "missing": [],
+      "unknown": [],
+      "duplicate": [],
+      "complete": true,
+      "omitted": [],
+      "outcome": "empty"
+    }
+  },
+  "dependency": {
+    "kind": "ok",
+    "packageName": "yaml",
+    "installedVersion": "2.9.0",
+    "dependencyType": null,
+    "declaredVersion": null,
+    "projectSnapshotRef": "c59a6cc4d3acbac3cf2a3bc678c2626fc60b3db41f3f0f7f9bd5dcb35c62f4be",
+    "sourceType": "real",
+    "evidence": {
+      "manifestPath": null,
+      "lockfilePath": "package-lock.json",
+      "lockfileVersion": 3,
+      "packageEntry": "node_modules/yaml",
+      "collectedAt": "2026-12-19T07:34:22.928Z",
+      "coverage": "lock_excerpt"
+    }
+  },
+  "range": {
+    "kind": "ok",
+    "packageName": "yaml",
+    "installedVersion": "2.9.0",
+    "targetVersion": "2.9.1",
+    "repository": "eemeli/yaml",
+    "coverage": {
+      "status": "incomplete",
+      "source": "offline",
+      "requests": 0,
+      "pagesFetched": 0,
+      "records": 1,
+      "gaps": [
+        "unverified_collection"
+      ],
+      "versionHistory": "unverified",
+      "skipped": {
+        "draft": 0,
+        "prerelease": 0,
+        "otherPackage": 0,
+        "invalidTag": 0,
+        "outside": 0
+      }
+    },
+    "releases": [
+      {
+        "version": "2.9.1",
+        "releaseId": 387316667,
+        "tagName": "v2.9.1",
+        "releaseUrl": "https://github.com/eemeli/yaml/releases/tag/v2.9.1",
+        "snapshotRef": "3ddc2c80822693d63b617acfd9354b41aed7820a69637f9413f2fa23aca0ec09",
+        "repository": "eemeli/yaml",
+        "collectedAt": "2026-12-13T07:08:09Z"
+      }
+    ]
+  },
+  "report": {
+    "ownerId": "demo",
+    "analysisId": "pi-offline",
+    "taskId": 8,
+    "reportId": "report-8",
+    "impact": {
+      "kind": "uncertain",
+      "impactLevel": "unknown",
+      "evidenceLevel": "insufficient",
+      "reason": "missing_change"
+    },
+    "evidenceRefs": [
+      "8/read_dependency",
+      "8/load_releases",
+      "8/extract_changes",
+      "8/find_usage",
+      "8/assess_impact"
+    ],
+    "skillVersion": "static-imports-2",
+    "projectId": "pi",
+    "packageName": "yaml",
+    "installedVersion": "2.9.0",
+    "targetVersion": "2.9.1",
+    "projectSnapshotRef": "c59a6cc4d3acbac3cf2a3bc678c2626fc60b3db41f3f0f7f9bd5dcb35c62f4be",
+    "releaseSnapshotRefs": [
+      "3ddc2c80822693d63b617acfd9354b41aed7820a69637f9413f2fa23aca0ec09"
+    ],
+    "extractorVersion": "rules-2",
+    "analysis": {
+      "provider": "faux",
+      "modelId": "faux-1",
+      "promptVersion": "upgrade-4",
+      "range": "(2.9.0, 2.9.1]",
+      "issues": [],
+      "attempts": 1,
+      "toolCalls": 2,
+      "programToolCalls": 2,
+      "modelToolCalls": 0,
+      "releases": [
+        {
+          "version": "2.9.1",
+          "releaseId": 387316667,
+          "tagName": "v2.9.1",
+          "releaseUrl": "https://github.com/eemeli/yaml/releases/tag/v2.9.1",
+          "snapshotRef": "3ddc2c80822693d63b617acfd9354b41aed7820a69637f9413f2fa23aca0ec09",
+          "repository": "eemeli/yaml",
+          "collectedAt": "2026-12-13T07:08:09Z"
+        }
+      ],
+      "releaseCoverage": {
+        "status": "incomplete",
+        "source": "offline",
+        "requests": 0,
+        "pagesFetched": 0,
+        "records": 1,
+        "gaps": [
+          "unverified_collection"
+        ],
+        "versionHistory": "unverified",
+        "skipped": {
+          "draft": 0,
+          "prerelease": 0,
+          "otherPackage": 0,
+          "invalidTag": 0,
+          "outside": 0
+        }
+      },
+      "candidateCoverage": {
+        "reviewed": [
+          "r1"
+        ],
+        "missing": [],
+        "unknown": [],
+        "duplicate": [],
+        "complete": true,
+        "omitted": [],
+        "outcome": "empty"
+      },
+      "changes": [],
+      "changeSource": "none",
+      "locations": [],
+      "scans": [],
+      "advice": "证据不足，请核对上游变更、发布覆盖和项目导入后再决定。"
+    }
+  },
+  "proposal": {
+    "digest": "4100b0ffd839163ff2a40cf0123fbf3bbb6455befd6a69c23fbcc06ebabfaa6c",
+    "text": "{\"reviewed\":[\"r1\"],\"changes\":[],\"locations\":[]}"
+  }
+}

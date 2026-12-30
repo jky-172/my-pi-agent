@@ -1,0 +1,240 @@
+{
+  "state": {
+    "runId": "api-study-live-setup-go",
+    "seal": "227c7d1b7e2f57f875e6c413931a383ea2dbce525d692085fd98e67ed27124e5",
+    "config": {
+      "provider": "siliconflow",
+      "start": "prepared",
+      "promptVersion": "upgrade-5",
+      "modelId": "zai-org/GLM-5.3-Flash",
+      "glmPolicy": "optimized",
+      "flashSchema": "semantic-9",
+      "maxModelAttempts": 4,
+      "maxToolCalls": 8,
+      "maxOutputTokens": 2048,
+      "requestTimeoutMs": 90000,
+      "toolTimeoutMs": 30000,
+      "taskTimeoutMs": 300000
+    },
+    "revision": 11,
+    "deadline": 1797672576392,
+    "journal": {
+      "revision": 0,
+      "denied": [],
+      "facts": {
+        "scope": {
+          "ownerId": "demo",
+          "projectId": "setup-go",
+          "projectSnapshotRef": "76f89cca4c25ab63e8d4533b5296a82d09fc103907042e34901244819675441a",
+          "packageName": "semver",
+          "targetVersion": "7.7.2",
+          "source": "github"
+        },
+        "queries": []
+      },
+      "runs": 1,
+      "preparation": [],
+      "attempts": [
+        {
+          "attemptId": "40eda3d2-8e8d-404d-9527-a7685f178bbf",
+          "executionId": "2b039ddc-065d-4c6b-b3fd-bb4ee6ba4e08",
+          "run": 1,
+          "number": 1,
+          "startedAt": "2026-12-19T09:24:36.715Z",
+          "inputBytes": 2663,
+          "injected": {
+            "locks": 1,
+            "releases": 0,
+            "queries": 0,
+            "truncated": false,
+            "omitted": 0,
+            "usagePreviewLimited": false
+          },
+          "status": "stop",
+          "settlement": "settled",
+          "delivery": "sent",
+          "usage": {
+            "input": 937,
+            "output": 879,
+            "total": 1816,
+            "cachedInput": 0,
+            "reasoning": 825
+          },
+          "durationMs": 14557.022100000002,
+          "httpStatus": 200,
+          "endedAt": "2026-12-19T09:24:51.275Z"
+        },
+        {
+          "attemptId": "56e9447b-abb1-4377-aa5d-ed095d7c1687",
+          "executionId": "2b039ddc-065d-4c6b-b3fd-bb4ee6ba4e08",
+          "run": 1,
+          "number": 2,
+          "startedAt": "2026-12-19T09:24:51.278Z",
+          "inputBytes": 2809,
+          "injected": {
+            "locks": 1,
+            "releases": 0,
+            "queries": 0,
+            "truncated": false,
+            "omitted": 0,
+            "usagePreviewLimited": false
+          },
+          "status": "toolUse",
+          "settlement": "settled",
+          "delivery": "sent",
+          "usage": {
+            "input": 1319,
+            "output": 1219,
+            "total": 2538,
+            "cachedInput": 0,
+            "reasoning": 1025
+          },
+          "durationMs": 20407.560400000002,
+          "httpStatus": 200,
+          "endedAt": "2026-12-19T09:25:11.688Z"
+        }
+      ],
+      "calls": [],
+      "issues": [],
+      "startedAt": "2026-12-19T09:24:36.392Z",
+      "endedAt": "2026-12-19T09:25:11.691Z"
+    },
+    "queries": [
+      {
+        "query": {
+          "packageName": "semver",
+          "exportName": "satisfies",
+          "importPath": "semver"
+        },
+        "ids": [
+          "f6a5ea650e24839c248fb266",
+          "b69af73c3f9425613e433814"
+        ],
+        "attempt": 2,
+        "reused": false
+      },
+      {
+        "query": {
+          "packageName": "semver",
+          "exportName": "coerce",
+          "importPath": "semver"
+        },
+        "ids": [
+          "b1fe1faf6e994747f72c2212",
+          "233ed16be590f72865870e82"
+        ],
+        "attempt": 2,
+        "reused": false
+      },
+      {
+        "query": {
+          "packageName": "semver",
+          "exportName": "valid",
+          "importPath": "semver"
+        },
+        "ids": [
+          "e2a0f2fa95979f22e5582a08",
+          "be5913c5065283402fbc05e7"
+        ],
+        "attempt": 2,
+        "reused": false
+      },
+      {
+        "query": {
+          "packageName": "semver",
+          "exportName": "prerelease",
+          "importPath": "semver"
+        },
+        "ids": [
+          "eee998a810160d86e0fc14bd",
+          "5b745c9e1037933908f4202f"
+        ],
+        "attempt": 2,
+        "reused": false
+      },
+      {
+        "query": {
+          "packageName": "semver",
+          "exportName": "major",
+          "importPath": "semver"
+        },
+        "ids": [
+          "0b7a7d39b122e4004d35b440",
+          "d0f288026e5df99155b0de0d"
+        ],
+        "attempt": 2,
+        "reused": false
+      },
+      {
+        "query": {
+          "packageName": "semver",
+          "exportName": "minor",
+          "importPath": "semver"
+        },
+        "ids": [
+          "e48b8c141777109b4ac4ea50",
+          "8536450f811f03c1e6691ea2"
+        ],
+        "attempt": 2,
+        "reused": false
+      }
+    ],
+    "elapsedMs": 34975.908800000005,
+    "replies": [
+      {
+        "attempt": 1,
+        "text": "{\"ids\":[\"a461aeed0f04685cc5ef9d80\",\"f6a5ea650e24839c248fb266\",\"b1fe1faf6e994747f72c2212\"]}"
+      }
+    ],
+    "same": [
+      "a461aeed0f04685cc5ef9d80",
+      "f6a5ea650e24839c248fb266",
+      "b1fe1faf6e994747f72c2212"
+    ],
+    "stop": "invalid_tool"
+  },
+  "wire": [
+    {
+      "at": "2026-12-19T09:24:36.392Z",
+      "kind": "price_get"
+    },
+    {
+      "at": "2026-12-19T09:24:36.706Z",
+      "kind": "tariff",
+      "model": "zai-org/GLM-5.3-Flash",
+      "source": "https://www.siliconflow.cn/pricing",
+      "inputPerMillionCny": 0.8,
+      "cachedInputPerMillionCny": 0.23,
+      "outputPerMillionCny": 2.8,
+      "pricingHash": "65c824d02e2fa78ae180fdad1001a5491a8a3f9ad67734d9feaa695acb0bb037",
+      "capMicroCny": 600000,
+      "reserve": 149914
+    },
+    {
+      "at": "2026-12-19T09:24:36.719Z",
+      "kind": "provider_send",
+      "sha256": "7882e03c485942b990fef876390485d24a3a302d2515f2c3b0babcdf865230de",
+      "bytes": 3759,
+      "turn": "tools",
+      "reserveMicroCny": 149914
+    },
+    {
+      "at": "2026-12-19T09:24:38.041Z",
+      "kind": "provider_response",
+      "status": 200
+    },
+    {
+      "at": "2026-12-19T09:24:51.285Z",
+      "kind": "provider_send",
+      "sha256": "01534a80e62289a4e1bf6d1d7f6dfbb6cbdb89813f2c4f0949497fc4eb2aa608",
+      "bytes": 4564,
+      "turn": "tools",
+      "reserveMicroCny": 149914
+    },
+    {
+      "at": "2026-12-19T09:24:52.675Z",
+      "kind": "provider_response",
+      "status": 200
+    }
+  ]
+}

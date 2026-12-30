@@ -1,0 +1,350 @@
+[
+  {
+    "id": "G053",
+    "repository": "OpenAPITools/openapi-generator-cli",
+    "releaseId": 439178160,
+    "status": "completed",
+    "reason": null,
+    "negative": true,
+    "review": {
+      "targets": [],
+      "pending": [],
+      "excluded": [],
+      "complete": true
+    },
+    "raw": [
+      {
+        "releaseId": 439178160,
+        "quote": "* **config:** add openapiGeneratorIgnoreList to the config schema ([#1292](https://github.com/OpenAPITools/openapi-generator-cli/issues/1292)) ([db7d393](https://github.com/OpenAPITools/openapi-generator-cli/commit/db7d393e5052671954929013de5c327bc0908ac0)), closes [#1138](https://github.com/OpenAPITools/openapi-generator-cli/issues/1138)",
+        "ref": "r1",
+        "changeType": "behavior",
+        "exportName": null,
+        "importPath": null,
+        "evidenceLevel": "insufficient"
+      }
+    ],
+    "rawScore": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0,
+      "recall": null,
+      "f1": 0,
+      "fnr": null,
+      "fpr": null,
+      "marks": [
+        {
+          "index": 0,
+          "result": "fp",
+          "reason": "extra",
+          "target": null
+        }
+      ],
+      "missed": [],
+      "unscored": 0
+    },
+    "c12": {
+      "decisions": [
+        {
+          "kind": "rejected",
+          "reason": "no_observable_effect"
+        }
+      ],
+      "accepted": [],
+      "independentSymbols": [],
+      "score": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "fnr": null,
+        "fpr": null,
+        "marks": [],
+        "missed": [],
+        "unscored": 0
+      },
+      "vsRaw": {
+        "lost": [],
+        "gained": [],
+        "removed": [
+          0
+        ],
+        "introduced": []
+      }
+    },
+    "c13": {
+      "decisions": [
+        {
+          "kind": "rejected",
+          "reason": "no_observable_effect"
+        }
+      ],
+      "accepted": [],
+      "independentSymbols": [],
+      "score": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "fnr": null,
+        "fpr": null,
+        "marks": [],
+        "missed": [],
+        "unscored": 0
+      },
+      "vsRaw": {
+        "lost": [],
+        "gained": [],
+        "removed": [
+          0
+        ],
+        "introduced": []
+      }
+    },
+    "delta": {
+      "lost": [],
+      "gained": [],
+      "removed": [],
+      "introduced": [],
+      "wrongRetained": [],
+      "newUnscored": [],
+      "removedUnscored": []
+    }
+  },
+  {
+    "id": "G154",
+    "repository": "Aeolun/react-diff-viewer-continued",
+    "releaseId": 353541651,
+    "status": "completed",
+    "reason": null,
+    "negative": true,
+    "review": {
+      "targets": [],
+      "pending": [],
+      "excluded": [],
+      "complete": true
+    },
+    "raw": [
+      {
+        "releaseId": 353541651,
+        "quote": "- build declarations against the React 18 peer floor",
+        "ref": "r1",
+        "changeType": "behavior",
+        "exportName": null,
+        "importPath": null,
+        "evidenceLevel": "insufficient"
+      }
+    ],
+    "rawScore": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0,
+      "recall": null,
+      "f1": 0,
+      "fnr": null,
+      "fpr": null,
+      "marks": [
+        {
+          "index": 0,
+          "result": "fp",
+          "reason": "extra",
+          "target": null
+        }
+      ],
+      "missed": [],
+      "unscored": 0
+    },
+    "c12": {
+      "decisions": [
+        {
+          "kind": "rejected",
+          "reason": "maintenance_filter"
+        }
+      ],
+      "accepted": [],
+      "independentSymbols": [],
+      "score": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "fnr": null,
+        "fpr": null,
+        "marks": [],
+        "missed": [],
+        "unscored": 0
+      },
+      "vsRaw": {
+        "lost": [],
+        "gained": [],
+        "removed": [
+          0
+        ],
+        "introduced": []
+      }
+    },
+    "c13": {
+      "decisions": [
+        {
+          "kind": "rejected",
+          "reason": "maintenance_filter"
+        }
+      ],
+      "accepted": [],
+      "independentSymbols": [],
+      "score": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "fnr": null,
+        "fpr": null,
+        "marks": [],
+        "missed": [],
+        "unscored": 0
+      },
+      "vsRaw": {
+        "lost": [],
+        "gained": [],
+        "removed": [
+          0
+        ],
+        "introduced": []
+      }
+    },
+    "delta": {
+      "lost": [],
+      "gained": [],
+      "removed": [],
+      "introduced": [],
+      "wrongRetained": [],
+      "newUnscored": [],
+      "removedUnscored": []
+    }
+  },
+  {
+    "id": "G160",
+    "repository": "geotiffjs/geotiff.js",
+    "releaseId": 295754543,
+    "status": "completed",
+    "reason": null,
+    "negative": true,
+    "review": {
+      "targets": [],
+      "pending": [],
+      "excluded": [],
+      "complete": true
+    },
+    "raw": [
+      {
+        "releaseId": 295754543,
+        "quote": "- Use node16 moduleResolution for strict imports (#528 by @ahocevar)",
+        "ref": "r1",
+        "changeType": "behavior",
+        "exportName": null,
+        "importPath": null,
+        "evidenceLevel": "insufficient"
+      }
+    ],
+    "rawScore": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0,
+      "recall": null,
+      "f1": 0,
+      "fnr": null,
+      "fpr": null,
+      "marks": [
+        {
+          "index": 0,
+          "result": "fp",
+          "reason": "extra",
+          "target": null
+        }
+      ],
+      "missed": [],
+      "unscored": 0
+    },
+    "c12": {
+      "decisions": [
+        {
+          "kind": "rejected",
+          "reason": "no_observable_effect"
+        }
+      ],
+      "accepted": [],
+      "independentSymbols": [],
+      "score": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "fnr": null,
+        "fpr": null,
+        "marks": [],
+        "missed": [],
+        "unscored": 0
+      },
+      "vsRaw": {
+        "lost": [],
+        "gained": [],
+        "removed": [
+          0
+        ],
+        "introduced": []
+      }
+    },
+    "c13": {
+      "decisions": [
+        {
+          "kind": "rejected",
+          "reason": "no_observable_effect"
+        }
+      ],
+      "accepted": [],
+      "independentSymbols": [],
+      "score": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "fnr": null,
+        "fpr": null,
+        "marks": [],
+        "missed": [],
+        "unscored": 0
+      },
+      "vsRaw": {
+        "lost": [],
+        "gained": [],
+        "removed": [
+          0
+        ],
+        "introduced": []
+      }
+    },
+    "delta": {
+      "lost": [],
+      "gained": [],
+      "removed": [],
+      "introduced": [],
+      "wrongRetained": [],
+      "newUnscored": [],
+      "removedUnscored": []
+    }
+  }
+]

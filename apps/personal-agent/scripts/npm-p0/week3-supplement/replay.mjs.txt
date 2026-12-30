@@ -1,0 +1,31 @@
+// Replay only the literal load, with Node's native resolution at the original source position.
+import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
+import { createRequire } from "node:module";
+import { resolve } from "node:path";
+import { Script } from "node:vm";
+
+const site = JSON.parse(process.argv[1]);
+const filename = resolve("/case", site.path);
+assert(filename.startsWith("/case/"));
+const data = readFileSync(filename);
+assert.equal(createHash("sha256").update(data).digest("hex"), site.digest);
+const line = data.toString("utf8").split("\n")[site.line - 1];
+const offset = [...line].slice(0, site.column - 1).join("").length;
+const expr = line.slice(offset, offset + site.expression.length);
+assert.equal(expr, site.expression);
+const literal = /^require\(\s*(['"])([\w-]+)\1\s*\)$/.exec(expr);
+assert(literal && literal[2] === site.package);
+const load = createRequire(filename);
+const entry = load.resolve(site.package);
+assert(entry.startsWith("/case/node_modules/" + site.package + "/"));
+const script = new Script(expr, { filename, lineOffset: site.line - 1, columnOffset: offset });
+const trace = { filename, line: site.line, column: offset + 1, entry };
+try {
+	script.runInNewContext({ require: load });
+	console.log(JSON.stringify({ ...trace, loaded: true }));
+} catch (err) {
+	console.log(JSON.stringify({ ...trace, loaded: false, code: err.code, message: err.message, stack: err.stack }));
+	process.exitCode = 1;
+}

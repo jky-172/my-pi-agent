@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"候选1为index.js第1行的require绑定（module.exports形式，生产代码），候选2为index.js第353行对chownr的直接调用（生产代码），但入口chownr的changes为空、无已核实发布说明且无日志，无法确认3.0.0的入口或绑定变更影响。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 542,
+    "output": 1135,
+    "total": 1677,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3612,
+  "bodyHash": "edabe54860ea7f4601b16153c995ac1d0514ed5fb8c70ff5b27ab5329ef90646",
+  "strippedHash": "6778d304f8635b0aae9b8d1b6f42d81180a9a649b69d92b91da91f06dd81b356",
+  "bytes": 3435,
+  "ms": 19552
+}

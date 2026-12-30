@@ -1,0 +1,113 @@
+Personal Agent 第九、十周复现记录
+2026-12-15。Windows x64，PowerShell，Node v24.23.0，npm 11.21.3，SQLite 3.54.1。
+基线、锁文件及本轮文件摘要见 manifest.json。保留 Git 默认的 LF 文件换行。
+本机已有可用依赖和工作区构建产物。复算使用源码导出条件。
+
+一　新克隆的准备命令
+仅供新环境，前两条需要联网。本次未重装依赖。完整要求见 apps/personal-agent/README.md。
+从仓库根运行。
+
+npm ci --ignore-scripts
+node scripts/update-model-catalog-pin.mjs --hydrate-only
+npm run build:offline
+
+二　离线复算与测试
+仓库根调用，以下均退出 0。根 check 会对允许的文件运行 Biome 写回，请先确认工作区。
+本批最终检查无格式改写。评测测试 42 项通过，包含脚本替身、无网络复算、预算故障和本地进程测试。
+本机有可选的 BFCL 原始文件。没有这些文件时相应适配测试可跳过，归档评分仍可执行。
+
+npm run check
+npm run check --workspace apps/personal-agent
+npm run eval:score --workspace apps/personal-agent
+npm run test:evaluation --workspace apps/personal-agent
+
+下列命令从 apps/personal-agent 执行。score.ts 不需凭据，也不读 .artifacts 下的原始采集文件。
+无参数输出简表，--json 输出机器可读记录。不要将输出重定向到已封存的实验目录。
+
+node --conditions=source scripts/evaluation/score.ts --json
+node --conditions=source scripts/evaluation/paths.ts replay --dir experiments/week-9-10/paths
+node --conditions=source scripts/evaluation/agent.ts --dir experiments/week-9-10/agent
+node --conditions=source scripts/evaluation/agent.ts --dir experiments/week-9-10/agent-live
+node --conditions=source scripts/evaluation/extraction.ts --dir experiments/week-9-10/extraction
+node --conditions=source scripts/evaluation/bfcl.ts replay --dir experiments/week-9-10/bfcl
+node --conditions=source scripts/reliability/history.ts
+node --conditions=source scripts/reliability/metrics.ts --dir experiments/week-9-10/recovery/supplement
+
+独立目录复算已执行，退出 0。新建空子目录并仅复制应用的 package.json、scripts、src、dataset、fixtures 和 experiments。
+在子进程环境移除 SILICONFLOW_API_KEY，复用祖先目录的 node_modules。没有复制应用的 .artifacts 和 dist。
+分别在原应用和副本执行以下命令，UTF-8 无 BOM 的两份文件字节一致，覆盖 53 份数据和截图。
+本机 PowerShell Set-Content 写出的输出 SHA-256 为 77f737694779963caa3eb05c3cb86de9e150fdec164a9def487b9c86b4547409。
+跨平台先比较解析后的值，终端换行可能不同。本次没有验证全新机器从零安装。
+
+node --conditions=source scripts/evaluation/score.ts --json | Set-Content -Encoding utf8NoBOM -LiteralPath ../score.json
+
+三　工程回归
+以下在 apps/personal-agent 执行，最终均退出 0。代码规则禁止使用未指定范围的 npm test。
+命令旁数字仅为本机测试条数。
+
+npm run check:baseline
+npm run check:dataset
+npm run test:dataset       # 16
+npm run test:tools         # 94
+npm run test:analysis      # 28
+npm run test:inbox         # 12
+npm run test:quality       # 37
+npm run test:releases      # 22
+npm run test:agent         # 85
+npm run test:governance    # 42
+npm run test:scheduler     # 32
+npm run test:proactive     # 27
+npm run test:guard         # 14
+npm run verify:delivery    # 1 个浏览器交付流程，覆盖 A–F
+
+受限环境首次执行工具和实例守卫测试因目录链接权限失败。浏览器验收首次启动也失败。
+以上三项均在本机授权环境原命令复跑成功。浏览器需要本机 Chromium 或 CHROMIUM_BIN。
+F03、61 例、24 对及 9 个窗口样本的运行和复算均成功。新批次按 recovery/report.md 的脚本串行运行。
+原有 quality:score 和 demo:governance 可覆盖历史归档，不用于本轮只读复算。
+
+四　可选上游核验
+本次使用 Python 3.11.15 标准库和已采集的公开原件。下面三条均退出 0。
+复制原始字节到 .artifacts/evaluation/sources，勿将展示页 HTML 或经过换行转换的内容作为原件。
+Git 仓库与修订见 sources.json 及 protocol.md。原始文件和第三方代码不加入评测归档。
+
+swe.raw      xeol-io/swe-bump-bench  d4504129fd9b536ad5aca2e74f35f5d51e3362e4  tasks.json
+graph.raw    JoinColony/colonySDK     9f492f02a69e325fc4a511d54f09a801ca8d0c4e  src/graph/index.ts
+lock2.raw    JoinColony/colonySDK     9f492f02a69e325fc4a511d54f09a801ca8d0c4e  package-lock.json
+labeler.raw  actions/labeler          506e1a00c6c05ba98ac585056a23f16073fa5915  src/labeler.ts
+lock3.raw    actions/labeler          506e1a00c6c05ba98ac585056a23f16073fa5915  package-lock.json
+replication_package.zip  https://zenodo.org/records/13927691/files/replication_package.zip
+
+BFCL 固定 ShishirPatil/gorilla 的 f7cf7359b7ac615a0b294831c5ba2bc95ee4a000。
+以 berkeley-function-call-leaderboard/bfcl_eval 为根，依次取 data/BFCL_v4_multiple.json、
+data/BFCL_v4_irrelevance.json 和 data/possible_answer/BFCL_v4_multiple.json。
+在 sources 下分别命名 multiple.jsonl、irrelevance.jsonl、answers.jsonl。
+最后一条的 bfcl-ast-source 指向同修订 bfcl_eval，至少含 check-ast.py 中列明的 6 个文件。
+该命令重算 10 道 multiple 的 AST 结果。score.ts 平时只核对已归档的 AST 回执和输入摘要。
+
+python -I -S -B experiments/week-9-10/verify-sources.py .artifacts/evaluation/sources
+node --conditions=source scripts/evaluation/bfcl.ts verify-sources
+python -I -S -B experiments/week-9-10/bfcl/check-ast.py .artifacts/evaluation/bfcl-ast-source --inputs .artifacts/evaluation/sources
+
+五　新建独立离线批次
+以下是新运行示例。目录不能已存在。仅用脚本回复时不产生供应商 Token。
+extraction.ts 的 --out 会重建规则基线并将新模型列标为 not_run。要重算本轮真实输出请用第二节的 --dir。
+
+$dest = ".artifacts/evaluation/$([guid]::NewGuid())"
+New-Item -ItemType Directory -Path $dest
+node --conditions=source scripts/evaluation/paths.ts run --split dev --out "$dest/paths"
+node --conditions=source scripts/evaluation/agent.ts --provider faux --out "$dest/agent"
+node --conditions=source scripts/evaluation/extraction.ts --out "$dest/extraction"
+
+六　真实请求的历史执行记录
+下列为采集命令记录，会外发数据，离线复算不执行。根目录为当时的测量目录，不要复用或覆盖。
+密钥只由环境提供。采集上限 10 元，仅允许确认输入与输出皆为零单价的指定模型。
+逐次明细见 ledger。没有自动重试，不向供应商发送留出标签。原始业务归档首版保留于 agent-live/provenance。
+
+node --conditions=source scripts/evaluation/live.ts agent .artifacts/evaluation/measurement --confirm-free-only       # 退出 0，37 次
+node --conditions=source scripts/evaluation/live.ts extraction .artifacts/evaluation/measurement --confirm-free-only  # 退出 0，10 次，含两次截断
+node --conditions=source scripts/evaluation/live.ts bfcl .artifacts/evaluation/measurement --confirm-free-only        # 退出 0，20 次
+node --conditions=source scripts/evaluation/live.ts diagnostic .artifacts/evaluation/measurement --confirm-free-only  # 退出 1，第 7 次超时，后两条未发送
+
+本次真实批次合计发出 74 次。事后诊断独立归档。计费凭据缺失的样本保留 unknown。
+后来对新的采集入口增加流结束检测和跨批 closed.json 检查。原始归档保持不变。
+仅验证已保存预测的可重复评分。改变模型服务、执行时序或调度后，不保证重新生成相同预测。

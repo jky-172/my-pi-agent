@@ -1,0 +1,93 @@
+{
+  "source": "https://github.com/actions/javascript-action/pull/329",
+  "createdAt": "2023-09-12T09:31:14Z",
+  "author": "dependabot[bot]",
+  "commits": 1,
+  "head": "680b5419dfbe1a2b57e59ddcfa509658451d3c13",
+  "parents": [
+    "3377b7aab7f3fb8a4983e67521a994bcab81be19"
+  ],
+  "old": {
+    "commit": "3377b7aab7f3fb8a4983e67521a994bcab81be19",
+    "tree": "3a1899fd9df54422debbf33d65d18062e7630447",
+    "lockBlob": "517e7e9d5895658bdfe39abc450b5ee6aaaee645",
+    "lockBytes": 287623,
+    "version": "1.10.0",
+    "resolved": "https://registry.npmjs.org/@actions/core/-/core-1.10.0.tgz",
+    "integrity": "sha512-2aZDDa3zrrZbP5ZYg159sNoLRb61nQ7awl5pSvIq5Qpj81vwDzdMRKzkWJGJuwVvWpvZKx7vspJALyvaaIQyug=="
+  },
+  "target": {
+    "commit": "680b5419dfbe1a2b57e59ddcfa509658451d3c13",
+    "tree": "398eec60d6d29e4b97deeabed07e647a981b634b",
+    "lockBlob": "098df750788f07b87d54b6ca03b838d82688a3be",
+    "lockBytes": 287623,
+    "version": "1.10.1",
+    "resolved": "https://registry.npmjs.org/@actions/core/-/core-1.10.1.tgz",
+    "integrity": "sha512-3lBR9EDAY+iYIpTnTIXmWcNbX3T2kCkAEQGIQx4NVQ0575nk2k3GRZDTPQG+vVtS2izSLmINlxXf0uLtnrTP+g=="
+  },
+  "upstream": {
+    "repository": "actions/toolkit",
+    "commit": "c5c786523e095ca3fabfc4d345e16242da34e108",
+    "path": "packages/core/package.json",
+    "blob": "1558268c4f2ed8611c6309dfc2ed8f24f037296e",
+    "name": "@actions/core",
+    "version": "1.10.1",
+    "license": "MIT"
+  },
+  "manifest": {
+    "name": "javascript-action",
+    "license": "MIT",
+    "dependencies": {
+      "@actions/core": "^1.10.0"
+    },
+    "workspaces": false,
+    "main": "index.js",
+    "test": "jest"
+  },
+  "lock": {
+    "lockfileVersion": 2,
+    "entriesPerSide": 351,
+    "registryEntriesPerSide": 351,
+    "integrityPerSide": {
+      "sha512": 336,
+      "sha1": 15
+    },
+    "changedEntries": [
+      "packages[\"node_modules/@actions/core\"]",
+      "dependencies[\"@actions/core\"]"
+    ],
+    "changedFields": [
+      "version",
+      "resolved",
+      "integrity"
+    ]
+  },
+  "tree": {
+    "truncated": false,
+    "filesPerSide": 22,
+    "onlyChange": "package-lock.json",
+    "unchangedBlobs": {
+      ".eslintignore": "849ddff3b7ec917b5f4563e9a6d3ea63ea512a70",
+      ".eslintrc.json": "b0963d651699cc7d955a9250585f0586a2f11577",
+      ".gitattributes": "2e051e1f6fd08cfab71fef7fc7d7b9f4e157137e",
+      ".github/codeql/codeql-config.yml": "fd47f7ac596e92ecdd468763d9beff16ee62e014",
+      ".github/dependabot.yml": "bb85b6f9749c42a7a51b3be1835e97f3164bd30a",
+      ".github/workflows/check-dist.yml": "3693056458e3f7bc3c1bb45cc3f98d58f7c2ed50",
+      ".github/workflows/codeql-analysis.yml": "b57eba2e6bed205b42961cd4e78935e4d347af5b",
+      ".github/workflows/test.yml": "1e9252179e81c47bb3fd55bd6c66cead1346be95",
+      ".gitignore": "7e874de4a67c0c1744cc5a0e1177bbb887e26c56",
+      "CODEOWNERS": "992d27f094ebee464fcf37f435775899f14f61d8",
+      "LICENSE": "de88db890a4d7112cc71c019b09865b2c554acee",
+      "README.md": "7f0f2f3f623f5afa50242ef1b4d5d87e3dbbb89c",
+      "action.yml": "60ff07bd9307b47c95071738b9dc9bd6e92f09fd",
+      "dist/index.js": "730bd8bbb882ebaf9a8a00c427a728ba80641db3",
+      "dist/index.js.map": "f722db1b6b80479939f761c0ee2cd9f77d8423d0",
+      "dist/licenses.txt": "e36f87ae0ddc53f69783e2687d043193e6535c5a",
+      "dist/sourcemap-register.js": "466141d4069ca04101c119f6881977d0ddc86a81",
+      "index.js": "a0d0379195d09c6027289ab1ae33ed7fbde68d01",
+      "index.test.js": "57f5080b9bdb7e8d66566e5959578ae74aea70fc",
+      "package.json": "9271afe23e373ec4cb85e0befc6c4e24e8f28274",
+      "wait.js": "b504b8ceecba1964f643c25f534d4927c6a76a83"
+    }
+  }
+}

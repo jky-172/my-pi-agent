@@ -1,0 +1,517 @@
+{
+  "cap": 3600000,
+  "reserveMicroCny": 149914,
+  "total": {
+    "requests": 21,
+    "ms": 412109,
+    "input": 28955,
+    "cachedInput": 4864,
+    "output": 23374,
+    "reasoning": 21156,
+    "confirmed": 21,
+    "estimateMicroCny": 85846,
+    "heldMicroCny": 0
+  },
+  "primary": {
+    "requests": 16,
+    "ms": 312706,
+    "input": 24971,
+    "cachedInput": 4864,
+    "output": 17786,
+    "reasoning": 16031,
+    "confirmed": 16,
+    "estimateMicroCny": 67012,
+    "heldMicroCny": 0
+  },
+  "supplement": {
+    "requests": 3,
+    "ms": 58662,
+    "input": 2151,
+    "cachedInput": 0,
+    "output": 3325,
+    "reasoning": 3075,
+    "confirmed": 3,
+    "estimateMicroCny": 11031,
+    "heldMicroCny": 0
+  },
+  "constrained": {
+    "requests": 2,
+    "ms": 40741,
+    "input": 1833,
+    "cachedInput": 0,
+    "output": 2263,
+    "reasoning": 2050,
+    "confirmed": 2,
+    "estimateMicroCny": 7803,
+    "heldMicroCny": 0
+  },
+  "stages": [
+    {
+      "phase": "proposal",
+      "requests": 5,
+      "ms": 101664,
+      "input": 12003,
+      "cachedInput": 0,
+      "output": 5973,
+      "reasoning": 5093,
+      "confirmed": 5,
+      "estimateMicroCny": 26330,
+      "heldMicroCny": 0
+    },
+    {
+      "phase": "first",
+      "requests": 6,
+      "ms": 118778,
+      "input": 5340,
+      "cachedInput": 0,
+      "output": 6617,
+      "reasoning": 6150,
+      "confirmed": 6,
+      "estimateMicroCny": 22801,
+      "heldMicroCny": 0
+    },
+    {
+      "phase": "follow",
+      "requests": 1,
+      "ms": 18368,
+      "input": 2655,
+      "cachedInput": 2304,
+      "output": 1103,
+      "reasoning": 1025,
+      "confirmed": 1,
+      "estimateMicroCny": 3900,
+      "heldMicroCny": 0
+    },
+    {
+      "phase": "explain",
+      "requests": 4,
+      "ms": 73896,
+      "input": 4973,
+      "cachedInput": 2560,
+      "output": 4093,
+      "reasoning": 3763,
+      "confirmed": 4,
+      "estimateMicroCny": 13981,
+      "heldMicroCny": 0
+    }
+  ],
+  "costs": [
+    {
+      "caseId": "js-wacz",
+      "ms": 78543,
+      "microCny": 15044,
+      "tools": 3,
+      "requests": 4,
+      "unconfirmed": 0,
+      "charges": [
+        {
+          "caseId": "js-wacz",
+          "kind": "main",
+          "phase": "first",
+          "status": "stop",
+          "ms": 18650,
+          "tokens": {
+            "input": 600,
+            "output": 1120,
+            "total": 1720,
+            "cachedInput": 0,
+            "reasoning": 1025
+          },
+          "microCny": 3616,
+          "confirmed": true,
+          "file": "js-wacz-first"
+        },
+        {
+          "caseId": "js-wacz",
+          "kind": "supplement",
+          "phase": "first",
+          "status": "stop",
+          "ms": 19152,
+          "tokens": {
+            "input": 639,
+            "output": 1112,
+            "total": 1751,
+            "cachedInput": 0,
+            "reasoning": 1025
+          },
+          "microCny": 3625,
+          "confirmed": true,
+          "file": "extra-js-wacz-first"
+        },
+        {
+          "caseId": "js-wacz",
+          "kind": "constrained",
+          "phase": "follow",
+          "status": "stop",
+          "ms": 20394,
+          "tokens": {
+            "input": 679,
+            "output": 1117,
+            "total": 1796,
+            "cachedInput": 0,
+            "reasoning": 1025
+          },
+          "microCny": 3671,
+          "confirmed": true,
+          "file": "js-wacz-follow"
+        },
+        {
+          "caseId": "js-wacz",
+          "kind": "constrained",
+          "phase": "explain",
+          "status": "stop",
+          "ms": 20347,
+          "tokens": {
+            "input": 1154,
+            "output": 1146,
+            "total": 2300,
+            "cachedInput": 0,
+            "reasoning": 1025
+          },
+          "microCny": 4132,
+          "confirmed": true,
+          "file": "js-wacz-explain"
+        }
+      ]
+    },
+    {
+      "caseId": "setup-go",
+      "ms": 78884,
+      "microCny": 17498,
+      "tools": 3,
+      "requests": 4,
+      "unconfirmed": 0,
+      "charges": [
+        {
+          "caseId": "setup-go",
+          "kind": "main",
+          "phase": "proposal",
+          "status": "stop",
+          "ms": 19922,
+          "tokens": {
+            "input": 3241,
+            "output": 1247,
+            "total": 4488,
+            "cachedInput": 0,
+            "reasoning": 1025
+          },
+          "microCny": 6085,
+          "confirmed": true,
+          "file": "setup-go-proposal"
+        },
+        {
+          "caseId": "setup-go",
+          "kind": "main",
+          "phase": "first",
+          "status": "stop",
+          "ms": 19276,
+          "tokens": {
+            "input": 851,
+            "output": 1104,
+            "total": 1955,
+            "cachedInput": 0,
+            "reasoning": 1025
+          },
+          "microCny": 3772,
+          "confirmed": true,
+          "file": "setup-go-first"
+        },
+        {
+          "caseId": "setup-go",
+          "kind": "main",
+          "phase": "explain",
+          "status": "stop",
+          "ms": 19371,
+          "tokens": {
+            "input": 995,
+            "output": 1096,
+            "total": 2091,
+            "cachedInput": 0,
+            "reasoning": 1025
+          },
+          "microCny": 3865,
+          "confirmed": true,
+          "file": "setup-go-explain"
+        },
+        {
+          "caseId": "setup-go",
+          "kind": "supplement",
+          "phase": "follow",
+          "status": "stop",
+          "ms": 20315,
+          "tokens": {
+            "input": 877,
+            "output": 1098,
+            "total": 1975,
+            "cachedInput": 0,
+            "reasoning": 1025
+          },
+          "microCny": 3776,
+          "confirmed": true,
+          "file": "extra-setup-go-follow"
+        }
+      ]
+    },
+    {
+      "caseId": "checkout",
+      "ms": 60319,
+      "microCny": 12746,
+      "tools": 2,
+      "requests": 3,
+      "unconfirmed": 0,
+      "charges": [
+        {
+          "caseId": "checkout",
+          "kind": "main",
+          "phase": "proposal",
+          "status": "stop",
+          "ms": 22443,
+          "tokens": {
+            "input": 2676,
+            "output": 1333,
+            "total": 4009,
+            "cachedInput": 0,
+            "reasoning": 1025
+          },
+          "microCny": 5874,
+          "confirmed": true,
+          "file": "checkout-proposal"
+        },
+        {
+          "caseId": "checkout",
+          "kind": "main",
+          "phase": "first",
+          "status": "stop",
+          "ms": 19107,
+          "tokens": {
+            "input": 467,
+            "output": 1089,
+            "total": 1556,
+            "cachedInput": 0,
+            "reasoning": 1025
+          },
+          "microCny": 3423,
+          "confirmed": true,
+          "file": "checkout-first"
+        },
+        {
+          "caseId": "checkout",
+          "kind": "main",
+          "phase": "explain",
+          "status": "stop",
+          "ms": 18769,
+          "tokens": {
+            "input": 601,
+            "output": 1060,
+            "total": 1661,
+            "cachedInput": 0,
+            "reasoning": 977
+          },
+          "microCny": 3449,
+          "confirmed": true,
+          "file": "checkout-explain"
+        }
+      ]
+    },
+    {
+      "caseId": "setup-python",
+      "ms": 78001,
+      "microCny": 18372,
+      "tools": 5,
+      "requests": 4,
+      "unconfirmed": 0,
+      "charges": [
+        {
+          "caseId": "setup-python",
+          "kind": "main",
+          "phase": "proposal",
+          "status": "stop",
+          "ms": 19790,
+          "tokens": {
+            "input": 2803,
+            "output": 1125,
+            "total": 3928,
+            "cachedInput": 0,
+            "reasoning": 1025
+          },
+          "microCny": 5393,
+          "confirmed": true,
+          "file": "setup-python-proposal"
+        },
+        {
+          "caseId": "setup-python",
+          "kind": "main",
+          "phase": "first",
+          "status": "stop",
+          "ms": 20404,
+          "tokens": {
+            "input": 2501,
+            "output": 1115,
+            "total": 3616,
+            "cachedInput": 0,
+            "reasoning": 1025
+          },
+          "microCny": 5123,
+          "confirmed": true,
+          "file": "setup-python-first"
+        },
+        {
+          "caseId": "setup-python",
+          "kind": "main",
+          "phase": "follow",
+          "status": "stop",
+          "ms": 18368,
+          "tokens": {
+            "input": 2655,
+            "output": 1103,
+            "total": 3758,
+            "cachedInput": 2304,
+            "reasoning": 1025
+          },
+          "microCny": 3900,
+          "confirmed": true,
+          "file": "setup-python-follow"
+        },
+        {
+          "caseId": "setup-python",
+          "kind": "main",
+          "phase": "explain",
+          "status": "stop",
+          "ms": 19439,
+          "tokens": {
+            "input": 2799,
+            "output": 1134,
+            "total": 3933,
+            "cachedInput": 2560,
+            "reasoning": 1025
+          },
+          "microCny": 3956,
+          "confirmed": true,
+          "file": "setup-python-explain"
+        }
+      ]
+    },
+    {
+      "caseId": "setup-node",
+      "ms": 60810,
+      "microCny": 12079,
+      "tools": 3,
+      "requests": 3,
+      "unconfirmed": 0,
+      "charges": [
+        {
+          "caseId": "setup-node",
+          "kind": "main",
+          "phase": "proposal",
+          "status": "stop",
+          "ms": 21525,
+          "tokens": {
+            "input": 1950,
+            "output": 1212,
+            "total": 3162,
+            "cachedInput": 0,
+            "reasoning": 1025
+          },
+          "microCny": 4954,
+          "confirmed": true,
+          "file": "setup-node-proposal"
+        },
+        {
+          "caseId": "setup-node",
+          "kind": "main",
+          "phase": "first",
+          "status": "stop",
+          "ms": 20090,
+          "tokens": {
+            "input": 487,
+            "output": 1109,
+            "total": 1596,
+            "cachedInput": 0,
+            "reasoning": 1025
+          },
+          "microCny": 3495,
+          "confirmed": true,
+          "file": "setup-node-first"
+        },
+        {
+          "caseId": "setup-node",
+          "kind": "supplement",
+          "phase": "explain",
+          "status": "stop",
+          "ms": 19195,
+          "tokens": {
+            "input": 635,
+            "output": 1115,
+            "total": 1750,
+            "cachedInput": 0,
+            "reasoning": 1025
+          },
+          "microCny": 3630,
+          "confirmed": true,
+          "file": "extra-setup-node-explain"
+        }
+      ]
+    },
+    {
+      "caseId": "stale",
+      "ms": 55552,
+      "microCny": 10107,
+      "tools": 2,
+      "requests": 3,
+      "unconfirmed": 0,
+      "charges": [
+        {
+          "caseId": "stale",
+          "kind": "main",
+          "phase": "proposal",
+          "status": "stop",
+          "ms": 17984,
+          "tokens": {
+            "input": 1333,
+            "output": 1056,
+            "total": 2389,
+            "cachedInput": 0,
+            "reasoning": 993
+          },
+          "microCny": 4024,
+          "confirmed": true,
+          "file": "stale-proposal"
+        },
+        {
+          "caseId": "stale",
+          "kind": "main",
+          "phase": "first",
+          "status": "stop",
+          "ms": 21251,
+          "tokens": {
+            "input": 434,
+            "output": 1080,
+            "total": 1514,
+            "cachedInput": 0,
+            "reasoning": 1025
+          },
+          "microCny": 3372,
+          "confirmed": true,
+          "file": "stale-first"
+        },
+        {
+          "caseId": "stale",
+          "kind": "main",
+          "phase": "explain",
+          "status": "stop",
+          "ms": 16317,
+          "tokens": {
+            "input": 578,
+            "output": 803,
+            "total": 1381,
+            "cachedInput": 0,
+            "reasoning": 736
+          },
+          "microCny": 2711,
+          "confirmed": true,
+          "file": "stale-explain"
+        }
+      ]
+    }
+  ]
+}

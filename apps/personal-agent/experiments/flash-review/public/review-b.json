@@ -1,0 +1,108 @@
+[
+  {
+    "id": "P01",
+    "targets": [
+      {
+        "releaseId": 17120053,
+        "line": 1,
+        "column": 1,
+        "changeType": "breaking",
+        "exportName": null,
+        "importPath": null,
+        "evidenceLevel": "insufficient"
+      }
+    ],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P02",
+    "targets": [
+      {
+        "releaseId": 22533151,
+        "line": 3,
+        "column": 3,
+        "changeType": "removal",
+        "exportName": null,
+        "importPath": null,
+        "evidenceLevel": "insufficient"
+      }
+    ],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P03",
+    "targets": [
+      {
+        "releaseId": 42645314,
+        "line": 4,
+        "column": 3,
+        "changeType": "removal",
+        "exportName": "createContext",
+        "importPath": "zustand/context",
+        "evidenceLevel": "path_verified"
+      }
+    ],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P04",
+    "targets": [
+      {
+        "releaseId": 221746785,
+        "line": 3,
+        "column": 3,
+        "changeType": "behavior",
+        "exportName": null,
+        "importPath": null,
+        "evidenceLevel": "insufficient"
+      }
+    ],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P05",
+    "targets": [
+      {
+        "releaseId": 2532173,
+        "line": 3,
+        "column": 1,
+        "changeType": "behavior",
+        "exportName": "defaultMemoize",
+        "importPath": null,
+        "evidenceLevel": "symbol_only"
+      }
+    ],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P06",
+    "targets": [],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P07",
+    "targets": [],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P08",
+    "targets": [],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  }
+]

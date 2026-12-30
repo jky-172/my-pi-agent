@@ -1,0 +1,20 @@
+{
+  "slot": "first",
+  "request": "a5467ddc1affd3b62a690b2fa46b1328149faae413ed962ca2444c8e33c14720",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"唯一候选为 .eslintrc.json 第2行对 eslint-plugin-jest 的配置引用，入口变更列表为空且无已核实发布说明，证据不足无法判定风险。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 474,
+      "output": 634,
+      "total": 1108,
+      "cachedInput": 0,
+      "reasoning": 557
+    },
+    "microCny": 2155,
+    "bodyHash": "6437f7798162063ce148bcc35367f0bed1f8c5b0fa74ecb04e433fdf51a4b6ad",
+    "bytes": 3103,
+    "ms": 11014
+  }
+}

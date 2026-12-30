@@ -1,0 +1,898 @@
+{
+  "schema": "observed-1",
+  "history": {
+    "notes": {
+      "id": "go-flash-v5",
+      "project": {
+        "kind": "project",
+        "projectId": "setup-go",
+        "repo": "actions/setup-go",
+        "sha": "0c52d547c9bc32b1aa3301fd7a9cb496313a4491",
+        "packageName": "semver",
+        "targetVersion": "7.7.2",
+        "manifest": "5542f0118f730d563151ef6163f766977f3c9c3cd163a2e9c48f92f63582b55d",
+        "lock": "c45344bdc8e82ee4aee9e28c922df6faacbc84905aa31b90cfb1b59aead7152a"
+      },
+      "ref": "76f89cca4c25ab63e8d4533b5296a82d09fc103907042e34901244819675441a",
+      "installed": "7.5.4",
+      "source": "release-review-retest/live/go-flash-v5/run.json",
+      "proposal": "eeae3f922e5f37931a07bb2caf41275dc3cde8021c9d7a7b2e549a2ffc705510",
+      "requests": 4,
+      "input": 11379,
+      "output": 4456,
+      "estimatedCny": 0.02158,
+      "claims": [
+        {
+          "release": "d0b8c8cc6d3c72959c69f1979efc9521108b2c369609cecef19d3c74f57d098e",
+          "line": 5,
+          "after": {
+            "kind": "rejected",
+            "reason": "unbound_behavior_subject"
+          }
+        },
+        {
+          "release": "f2a22b2170235af6c2a4299112620f28f13702cce22c95ce210fa3aaa67bebc8",
+          "line": 11,
+          "after": {
+            "kind": "rejected",
+            "reason": "no_breaking_requirement"
+          }
+        },
+        {
+          "release": "db4cb7d9b358775987ec2af52bcfdd70adabcee3f9f7a38d89ec0dc98643d3b6",
+          "line": 5,
+          "after": {
+            "kind": "rejected",
+            "reason": "unbound_behavior_subject"
+          }
+        },
+        {
+          "release": "db4cb7d9b358775987ec2af52bcfdd70adabcee3f9f7a38d89ec0dc98643d3b6",
+          "line": 6,
+          "after": {
+            "kind": "accepted",
+            "evidenceLevel": "symbol_only",
+            "reason": "missing_import_path"
+          }
+        },
+        {
+          "release": "24bd41f34f8cb7a36e2948965196745e46caeb6a45cdc82c05a09a266834d684",
+          "line": 3,
+          "after": {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          }
+        },
+        {
+          "release": "71a1cc2474951dc9acbb805c33abc5479e9b56ecc25382455755f9296517869a",
+          "line": 4,
+          "after": {
+            "kind": "rejected",
+            "reason": "no_observable_effect"
+          }
+        }
+      ]
+    },
+    "locations": [
+      {
+        "id": "api-study-live-js-wacz",
+        "tokens": {
+          "known": 3,
+          "missing": 0,
+          "input": 2256,
+          "output": 2628,
+          "total": 4884
+        },
+        "estimatedMicroCny": 9165,
+        "elapsedMs": 45807.4354,
+        "source": "days-6-8/api-study-live-js-wacz.json",
+        "hash": "b7ec76842e61d3effb08f2856f635b389c57457e233d1b630f280b33a379a4d1",
+        "project": {
+          "ownerId": "demo",
+          "projectId": "js-wacz",
+          "projectSnapshotRef": "1622c7f70a745a68471792d9fed51ec6f2eae62e780d27d773915e49c8319064",
+          "packageName": "glob",
+          "targetVersion": "10.3.3",
+          "source": "github"
+        },
+        "seal": "227c7d1b7e2f57f875e6c413931a383ea2dbce525d692085fd98e67ed27124e5",
+        "final": [
+          "28c6bb10d5b34ea2270dfcbb",
+          "d7dea0e2ab8e03cfbc43a573",
+          "b78057c55fd4353b90e2da8c"
+        ],
+        "stop": null,
+        "requests": 3
+      },
+      {
+        "id": "api-study-live-setup-go",
+        "tokens": {
+          "known": 2,
+          "missing": 0,
+          "input": 2256,
+          "output": 2098,
+          "total": 4354
+        },
+        "estimatedMicroCny": 7680,
+        "elapsedMs": 34975.908800000005,
+        "source": "days-6-8/api-study-live-setup-go.json",
+        "hash": "dff0f22f81c6377b847715ea4281c4e21958608c017819634b751da36ef0a71c",
+        "project": {
+          "ownerId": "demo",
+          "projectId": "setup-go",
+          "projectSnapshotRef": "76f89cca4c25ab63e8d4533b5296a82d09fc103907042e34901244819675441a",
+          "packageName": "semver",
+          "targetVersion": "7.7.2",
+          "source": "github"
+        },
+        "seal": "227c7d1b7e2f57f875e6c413931a383ea2dbce525d692085fd98e67ed27124e5",
+        "final": null,
+        "stop": "invalid_tool",
+        "requests": 2
+      },
+      {
+        "id": "api-setup-go-review-2",
+        "tokens": {
+          "known": 3,
+          "missing": 0,
+          "input": 3824,
+          "output": 3141,
+          "total": 6965
+        },
+        "estimatedMicroCny": 11856,
+        "elapsedMs": 52508.3363,
+        "source": "tool-recovery/api-setup-go-review-2.json",
+        "hash": "66a9b05f7956c8145dc65b9480429aab9e9702dc66e08d4966dc4c7678a9dc14",
+        "project": {
+          "ownerId": "demo",
+          "projectId": "setup-go",
+          "projectSnapshotRef": "76f89cca4c25ab63e8d4533b5296a82d09fc103907042e34901244819675441a",
+          "packageName": "semver",
+          "targetVersion": "7.7.2",
+          "source": "github"
+        },
+        "seal": "227c7d1b7e2f57f875e6c413931a383ea2dbce525d692085fd98e67ed27124e5",
+        "final": [
+          "a461aeed0f04685cc5ef9d80",
+          "f6a5ea650e24839c248fb266",
+          "b1fe1faf6e994747f72c2212"
+        ],
+        "stop": null,
+        "requests": 3
+      }
+    ]
+  },
+  "results": [
+    {
+      "task": "ab-js-wacz",
+      "static": "located",
+      "sites": [
+        "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8",
+        "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L222C28",
+        "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L222C33",
+        "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.test.js#L9C8",
+        "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.test.js#L241C27",
+        "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.test.js#L241C32"
+      ],
+      "configRef": null,
+      "runs": [
+        {
+          "label": "A1",
+          "runId": "5ad6fbce913265c6e6f477fe4ba156aa4873875768c92e266a1829e02c1b0aa4",
+          "log": "ab-js-wacz-A1.json",
+          "elapsedMs": 9197,
+          "exit": [
+            [
+              "isolation",
+              0
+            ],
+            [
+              "npm",
+              0
+            ],
+            [
+              "install",
+              0
+            ],
+            [
+              "tree",
+              0
+            ],
+            [
+              "load",
+              0
+            ],
+            [
+              "call",
+              0
+            ],
+            [
+              "test",
+              0
+            ],
+            [
+              "probe",
+              0
+            ]
+          ],
+          "executed": 1,
+          "skipped": 19,
+          "version": "8.1.0",
+          "entry": "file:///case/node_modules/glob/glob.js",
+          "installed": 323,
+          "absent": [],
+          "state": "pass"
+        },
+        {
+          "label": "B1",
+          "runId": "1d009bcb76e75cd71b4b876d08484ab51e9eb01c86be94086bcec25b0865c7dd",
+          "log": "ab-js-wacz-B1.json",
+          "elapsedMs": 9587,
+          "exit": [
+            [
+              "isolation",
+              0
+            ],
+            [
+              "npm",
+              0
+            ],
+            [
+              "install",
+              0
+            ],
+            [
+              "tree",
+              0
+            ],
+            [
+              "load",
+              1
+            ],
+            [
+              "call",
+              1
+            ],
+            [
+              "test",
+              1
+            ],
+            [
+              "probe",
+              1
+            ]
+          ],
+          "executed": 0,
+          "skipped": 0,
+          "version": "10.3.3",
+          "entry": "file:///case/node_modules/glob/dist/mjs/index.js",
+          "installed": 342,
+          "absent": [],
+          "state": "failed",
+          "binding": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8",
+          "signature": "load index.js:9 SyntaxError: The requested module 'glob' does not provide an export named 'default'",
+          "probe": true,
+          "diagnostic": "file:///case/index.js:9\nimport glob from 'glob'\n       ^^^^\nSyntaxError: The requested module 'glob' does not provide an export named 'default'"
+        },
+        {
+          "label": "A2",
+          "runId": "35e0e2c688859477ba56a9d56f4371854e0e592d694a76c5d145d425da2f3b44",
+          "log": "ab-js-wacz-A2.json",
+          "elapsedMs": 9806,
+          "exit": [
+            [
+              "isolation",
+              0
+            ],
+            [
+              "npm",
+              0
+            ],
+            [
+              "install",
+              0
+            ],
+            [
+              "tree",
+              0
+            ],
+            [
+              "load",
+              0
+            ],
+            [
+              "call",
+              0
+            ],
+            [
+              "test",
+              0
+            ],
+            [
+              "probe",
+              0
+            ]
+          ],
+          "executed": 1,
+          "skipped": 19,
+          "version": "8.1.0",
+          "entry": "file:///case/node_modules/glob/glob.js",
+          "installed": 323,
+          "absent": [],
+          "state": "pass"
+        },
+        {
+          "label": "B2",
+          "runId": "914fd2bda7307b37b4fbc4239918b36a7d4487d1e83c7ff9232cdecc4563d0cd",
+          "log": "ab-js-wacz-B2.json",
+          "elapsedMs": 11911,
+          "exit": [
+            [
+              "isolation",
+              0
+            ],
+            [
+              "npm",
+              0
+            ],
+            [
+              "install",
+              0
+            ],
+            [
+              "tree",
+              0
+            ],
+            [
+              "load",
+              1
+            ],
+            [
+              "call",
+              1
+            ],
+            [
+              "test",
+              1
+            ],
+            [
+              "probe",
+              1
+            ]
+          ],
+          "executed": 0,
+          "skipped": 0,
+          "version": "10.3.3",
+          "entry": "file:///case/node_modules/glob/dist/mjs/index.js",
+          "installed": 342,
+          "absent": [],
+          "state": "failed",
+          "binding": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8",
+          "signature": "load index.js:9 SyntaxError: The requested module 'glob' does not provide an export named 'default'",
+          "probe": true,
+          "diagnostic": "file:///case/index.js:9\nimport glob from 'glob'\n       ^^^^\nSyntaxError: The requested module 'glob' does not provide an export named 'default'"
+        }
+      ],
+      "execution": {
+        "kind": "regression",
+        "signature": "load index.js:9 SyntaxError: The requested module 'glob' does not provide an export named 'default'",
+        "binding": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8",
+        "attribution": "package_entry"
+      },
+      "from": "8.1.0",
+      "to": "10.3.3",
+      "input": "4a25fba743dcbd7e749ea3fbe88af38fa0938865d986a3cebfb177e7f300dcff",
+      "locations": [
+        "api-study-live-js-wacz"
+      ],
+      "releaseReview": null
+    },
+    {
+      "task": "ab-setup-go",
+      "static": "located",
+      "sites": [
+        "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L4C13",
+        "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L352C9",
+        "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L352C16",
+        "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L399C22",
+        "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L399C29",
+        "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L410C23",
+        "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L410C30",
+        "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L478C32",
+        "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L478C39",
+        "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C21",
+        "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C28",
+        "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C46",
+        "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C53",
+        "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/main.ts#L4C13",
+        "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/main.ts#L49C11",
+        "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/main.ts#L49C18"
+      ],
+      "configRef": null,
+      "runs": [
+        {
+          "label": "A1",
+          "runId": "3ef6b62aa1446861c74cb3c31854398d9acb1b0d761f1dba679b5dad258a27e0",
+          "log": "ab-setup-go-A1.json",
+          "elapsedMs": 19529,
+          "exit": [
+            [
+              "isolation",
+              0
+            ],
+            [
+              "npm",
+              0
+            ],
+            [
+              "generate",
+              0
+            ],
+            [
+              "install",
+              0
+            ],
+            [
+              "tree",
+              0
+            ],
+            [
+              "test",
+              0
+            ]
+          ],
+          "executed": 1,
+          "skipped": 48,
+          "version": "7.5.4",
+          "entry": "/case/node_modules/semver/index.js",
+          "installed": 482,
+          "absent": [
+            "node_modules/fsevents"
+          ],
+          "calls": [
+            {
+              "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L352C9",
+              "member": "satisfies",
+              "statementHits": 0
+            },
+            {
+              "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L399C22",
+              "member": "coerce",
+              "statementHits": 2
+            },
+            {
+              "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L410C23",
+              "member": "valid",
+              "statementHits": 2
+            },
+            {
+              "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L478C32",
+              "member": "prerelease",
+              "statementHits": 0
+            },
+            {
+              "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C21",
+              "member": "major",
+              "statementHits": 0
+            },
+            {
+              "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C46",
+              "member": "minor",
+              "statementHits": 0
+            }
+          ],
+          "passed": [
+            "setup-go converts prerelease versions"
+          ],
+          "state": "pass"
+        },
+        {
+          "label": "B1",
+          "runId": "ecb3f3616dd908368a431547063537f44c8b36fe53dee2c72d9d6078f9020dd9",
+          "log": "ab-setup-go-B1.json",
+          "elapsedMs": 21031,
+          "exit": [
+            [
+              "isolation",
+              0
+            ],
+            [
+              "npm",
+              0
+            ],
+            [
+              "generate",
+              0
+            ],
+            [
+              "install",
+              0
+            ],
+            [
+              "tree",
+              0
+            ],
+            [
+              "test",
+              0
+            ]
+          ],
+          "executed": 1,
+          "skipped": 48,
+          "version": "7.7.2",
+          "entry": "/case/node_modules/semver/index.js",
+          "installed": 482,
+          "absent": [
+            "node_modules/fsevents"
+          ],
+          "calls": [
+            {
+              "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L352C9",
+              "member": "satisfies",
+              "statementHits": 0
+            },
+            {
+              "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L399C22",
+              "member": "coerce",
+              "statementHits": 2
+            },
+            {
+              "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L410C23",
+              "member": "valid",
+              "statementHits": 2
+            },
+            {
+              "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L478C32",
+              "member": "prerelease",
+              "statementHits": 0
+            },
+            {
+              "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C21",
+              "member": "major",
+              "statementHits": 0
+            },
+            {
+              "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C46",
+              "member": "minor",
+              "statementHits": 0
+            }
+          ],
+          "passed": [
+            "setup-go converts prerelease versions"
+          ],
+          "state": "pass"
+        },
+        {
+          "label": "A2",
+          "runId": "8c1a5e8d1d654d01a2e9a662001aa07daa53f5a2bbddf47ef554891f6a15f21d",
+          "log": "ab-setup-go-A2.json",
+          "elapsedMs": 19101,
+          "exit": [
+            [
+              "isolation",
+              0
+            ],
+            [
+              "npm",
+              0
+            ],
+            [
+              "generate",
+              0
+            ],
+            [
+              "install",
+              0
+            ],
+            [
+              "tree",
+              0
+            ],
+            [
+              "test",
+              0
+            ]
+          ],
+          "executed": 1,
+          "skipped": 48,
+          "version": "7.5.4",
+          "entry": "/case/node_modules/semver/index.js",
+          "installed": 482,
+          "absent": [
+            "node_modules/fsevents"
+          ],
+          "calls": [
+            {
+              "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L352C9",
+              "member": "satisfies",
+              "statementHits": 0
+            },
+            {
+              "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L399C22",
+              "member": "coerce",
+              "statementHits": 2
+            },
+            {
+              "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L410C23",
+              "member": "valid",
+              "statementHits": 2
+            },
+            {
+              "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L478C32",
+              "member": "prerelease",
+              "statementHits": 0
+            },
+            {
+              "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C21",
+              "member": "major",
+              "statementHits": 0
+            },
+            {
+              "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C46",
+              "member": "minor",
+              "statementHits": 0
+            }
+          ],
+          "passed": [
+            "setup-go converts prerelease versions"
+          ],
+          "state": "pass"
+        },
+        {
+          "label": "B2",
+          "runId": "5bfc34f9bad19a91c817cd3d6a6eee8e514b1cbf9e28fec801061c06b2ae9875",
+          "log": "ab-setup-go-B2.json",
+          "elapsedMs": 19469,
+          "exit": [
+            [
+              "isolation",
+              0
+            ],
+            [
+              "npm",
+              0
+            ],
+            [
+              "generate",
+              0
+            ],
+            [
+              "install",
+              0
+            ],
+            [
+              "tree",
+              0
+            ],
+            [
+              "test",
+              0
+            ]
+          ],
+          "executed": 1,
+          "skipped": 48,
+          "version": "7.7.2",
+          "entry": "/case/node_modules/semver/index.js",
+          "installed": 482,
+          "absent": [
+            "node_modules/fsevents"
+          ],
+          "calls": [
+            {
+              "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L352C9",
+              "member": "satisfies",
+              "statementHits": 0
+            },
+            {
+              "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L399C22",
+              "member": "coerce",
+              "statementHits": 2
+            },
+            {
+              "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L410C23",
+              "member": "valid",
+              "statementHits": 2
+            },
+            {
+              "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L478C32",
+              "member": "prerelease",
+              "statementHits": 0
+            },
+            {
+              "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C21",
+              "member": "major",
+              "statementHits": 0
+            },
+            {
+              "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C46",
+              "member": "minor",
+              "statementHits": 0
+            }
+          ],
+          "passed": [
+            "setup-go converts prerelease versions"
+          ],
+          "state": "pass"
+        }
+      ],
+      "execution": {
+        "kind": "not_reproduced"
+      },
+      "from": "7.5.4",
+      "to": "7.7.2",
+      "input": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65",
+      "locations": [
+        "api-study-live-setup-go",
+        "api-setup-go-review-2"
+      ],
+      "releaseReview": "go-flash-v5"
+    },
+    {
+      "task": "ab-checkout",
+      "static": "insufficient",
+      "sites": [],
+      "configRef": "cfd1b3d4fe1823c76d0c43fd1244732b634731158a8a7ff29ad6fa3465a2e922/.eslintrc.json#L2",
+      "runs": [
+        {
+          "label": "A1",
+          "runId": "8e854d4b82ec4f1724c2dc4fd0e1eabf2f2c3f72b48e6a6f581e8a33089b451e",
+          "log": "ab-checkout-A1.json",
+          "elapsedMs": 26220,
+          "exit": [
+            [
+              "isolation",
+              0
+            ],
+            [
+              "npm",
+              0
+            ],
+            [
+              "install",
+              0
+            ],
+            [
+              "tree",
+              0
+            ],
+            [
+              "lint",
+              1
+            ]
+          ],
+          "executed": 0,
+          "skipped": 0,
+          "version": "25.7.0",
+          "entry": "/case/node_modules/eslint-plugin-jest/lib/index.js",
+          "installed": 770,
+          "absent": [
+            "node_modules/fsevents"
+          ],
+          "state": "unverified",
+          "reason": "lint_failed_unlinked",
+          "checkedFiles": 17,
+          "errors": 104,
+          "signature": "lint src/fs-helper.ts:12:19 @typescript-eslint/no-explicit-any",
+          "diagnostic": "Unexpected any. Specify a different type."
+        },
+        {
+          "label": "B1",
+          "runId": "f8973a77daf1a218f8adcfb2a68f94f43282c4820d96c4123c6a8af842134c3d",
+          "log": "ab-checkout-B1.json",
+          "elapsedMs": 4441,
+          "exit": [
+            [
+              "isolation",
+              0
+            ],
+            [
+              "npm",
+              0
+            ],
+            [
+              "install",
+              1
+            ]
+          ],
+          "executed": 0,
+          "skipped": 0,
+          "state": "unverified",
+          "reason": "install",
+          "diagnostic": "npm error code ENOTCACHED",
+          "conflicts": [
+            {
+              "name": "@typescript-eslint/eslint-plugin",
+              "range": "^6.0.0 || ^7.0.0",
+              "actual": "5.45.0"
+            }
+          ],
+          "signature": "ENOTCACHED"
+        },
+        {
+          "label": "A2",
+          "runId": "50baf9aad81aabe0ff015f856fc5b415b62840ff53335a3e4951914a99693a2a",
+          "log": "ab-checkout-A2.json",
+          "elapsedMs": 27750,
+          "exit": [
+            [
+              "isolation",
+              0
+            ],
+            [
+              "npm",
+              0
+            ],
+            [
+              "install",
+              0
+            ],
+            [
+              "tree",
+              0
+            ],
+            [
+              "lint",
+              1
+            ]
+          ],
+          "executed": 0,
+          "skipped": 0,
+          "version": "25.7.0",
+          "entry": "/case/node_modules/eslint-plugin-jest/lib/index.js",
+          "installed": 770,
+          "absent": [
+            "node_modules/fsevents"
+          ],
+          "state": "unverified",
+          "reason": "lint_failed_unlinked",
+          "checkedFiles": 17,
+          "errors": 104,
+          "signature": "lint src/fs-helper.ts:12:19 @typescript-eslint/no-explicit-any",
+          "diagnostic": "Unexpected any. Specify a different type."
+        },
+        {
+          "label": "B2",
+          "runId": "17a97e6d850973560b9a66c79ae09a3a85e2b6a4a918a2d77ccf36ef4a7d0b37",
+          "log": "ab-checkout-B2.json",
+          "elapsedMs": 4806,
+          "exit": [
+            [
+              "isolation",
+              0
+            ],
+            [
+              "npm",
+              0
+            ],
+            [
+              "install",
+              1
+            ]
+          ],
+          "executed": 0,
+          "skipped": 0,
+          "state": "unverified",
+          "reason": "install",
+          "diagnostic": "npm error code ENOTCACHED",
+          "conflicts": [
+            {
+              "name": "@typescript-eslint/eslint-plugin",
+              "range": "^6.0.0 || ^7.0.0",
+              "actual": "5.45.0"
+            }
+          ],
+          "signature": "ENOTCACHED"
+        }
+      ],
+      "execution": {
+        "kind": "unverified",
+        "reason": "lint_failed_unlinked"
+      },
+      "from": "25.7.0",
+      "to": "28.2.0",
+      "input": "cfd1b3d4fe1823c76d0c43fd1244732b634731158a8a7ff29ad6fa3465a2e922",
+      "locations": [],
+      "releaseReview": null
+    }
+  ]
+}

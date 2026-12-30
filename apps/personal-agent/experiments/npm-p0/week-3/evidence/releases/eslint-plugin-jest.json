@@ -1,0 +1,483 @@
+{
+  "repository": "jest-community/eslint-plugin-jest",
+  "source": "https://api.github.com/repos/jest-community/eslint-plugin-jest/releases?per_page=50",
+  "coverage": "archived stable notes only; version history unverified",
+  "items": [
+    {
+      "version": "28.2.0",
+      "id": 150071708,
+      "published": "2024-04-06T23:07:09Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v28.2.0",
+      "body": "# [28.2.0](https://github.com/jest-community/eslint-plugin-jest/compare/v28.1.1...v28.2.0) (2024-04-06)\n\n\n### Features\n\n* support providing aliases for `@jest/globals` package ([#1543](https://github.com/jest-community/eslint-plugin-jest/issues/1543)) ([744d4f6](https://github.com/jest-community/eslint-plugin-jest/commit/744d4f6fa5685e0c87062cc867ecadbad9b2e06c))\n\n\n\n"
+    },
+    {
+      "version": "28.1.1",
+      "id": 150071381,
+      "published": "2024-04-06T22:54:26Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v28.1.1",
+      "body": "## [28.1.1](https://github.com/jest-community/eslint-plugin-jest/compare/v28.1.0...v28.1.1) (2024-04-06)\n\n\n### Bug Fixes\n\n* **max-expects:** properly reset counter when exiting a test case ([#1550](https://github.com/jest-community/eslint-plugin-jest/issues/1550)) ([b4b7cbc](https://github.com/jest-community/eslint-plugin-jest/commit/b4b7cbc6195b47ba032fcf9ef1443de6b851d42b))\n\n\n\n"
+    },
+    {
+      "version": "28.1.0",
+      "id": 150069567,
+      "published": "2024-04-06T21:36:05Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v28.1.0",
+      "body": "# [28.1.0](https://github.com/jest-community/eslint-plugin-jest/compare/v28.0.0...v28.1.0) (2024-04-06)\n\n\n### Features\n\n* add `prefer-importing-jest-globals` rule ([#1490](https://github.com/jest-community/eslint-plugin-jest/issues/1490)) ([37478d8](https://github.com/jest-community/eslint-plugin-jest/commit/37478d860eb15841f2ab73bb3fb6d94f51841638)), closes [#1101](https://github.com/jest-community/eslint-plugin-jest/issues/1101)\n\n\n\n"
+    },
+    {
+      "version": "28.0.0",
+      "id": 150045226,
+      "published": "2024-04-06T08:13:04Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v28.0.0",
+      "body": "# [28.0.0](https://github.com/jest-community/eslint-plugin-jest/compare/v27.9.0...v28.0.0) (2024-04-06)\n\n\n### Bug Fixes\n\n* allow ESLint 9 as peer dependency ([#1547](https://github.com/jest-community/eslint-plugin-jest/issues/1547)) ([3c5e167](https://github.com/jest-community/eslint-plugin-jest/commit/3c5e1673afd02dc2c9b90d259c0452326715ae6c))\n* drop support for Node 19 ([#1548](https://github.com/jest-community/eslint-plugin-jest/issues/1548)) ([c87e388](https://github.com/jest-community/eslint-plugin-jest/commit/c87e3887e736c40d1460af9cdbdffe30f79fdaea))\n* **no-large-snapshots:** avoid `instanceof RegExp` check for ESLint v9 compatibility ([#1542](https://github.com/jest-community/eslint-plugin-jest/issues/1542)) ([af4a9c9](https://github.com/jest-community/eslint-plugin-jest/commit/af4a9c94d624b5db4643c994f5bec96b0cb889b8))\n\n\n### Features\n\n* drop support for `@typescript-eslint/eslint-plugin` v5 ([#1530](https://github.com/jest-community/eslint-plugin-jest/issues/1530)) ([150e355](https://github.com/jest-community/eslint-plugin-jest/commit/150e3558a637b49ddd76d362f88332b30f78dc5c))\n* drop support for Node v14 ([#1527](https://github.com/jest-community/eslint-plugin-jest/issues/1527)) ([df5e580](https://github.com/jest-community/eslint-plugin-jest/commit/df5e58081d1bd15fbed8bd22f6c03d5f350d73b6))\n* remove `no-if` rule ([#1528](https://github.com/jest-community/eslint-plugin-jest/issues/1528)) ([f976fc8](https://github.com/jest-community/eslint-plugin-jest/commit/f976fc8c71fc5e9f55cd5ae09092f15ee277fd2c))\n* remove `snapshot` processor and `flat/snapshot` config ([#1532](https://github.com/jest-community/eslint-plugin-jest/issues/1532)) ([98087f9](https://github.com/jest-community/eslint-plugin-jest/commit/98087f9bb27082f9fbda59a56c65536fb9d8a0dc))\n* upgrade `@typescript-eslint/utils` to v6 ([#1508](https://github.com/jest-community/eslint-plugin-jest/issues/1508)) ([dc6e8cd](https://github.com/jest-community/eslint-plugin-jest/commit/dc6e8cd249817de585b50e473c2146e1542dd146))\n\n\n### BREAKING CHANGES\n\n* Node v19 is no longer supported\n* removed unneeded `snapshot` processor and `flat/snapshot` config\n* dropped support for `@typescript-eslint/eslint-plugin` v5\n* dropped support for Node v14\n* removed `no-if` in favor of `no-conditional-in-test`\n\n\n\n"
+    },
+    {
+      "version": "27.9.0",
+      "id": 142374517,
+      "published": "2024-02-16T17:40:40Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.9.0",
+      "body": "# [27.9.0](https://github.com/jest-community/eslint-plugin-jest/compare/v27.8.0...v27.9.0) (2024-02-16)\n\n\n### Features\n\n* add should-be-fine support for flat configs ([#1505](https://github.com/jest-community/eslint-plugin-jest/issues/1505)) ([4cc2a1b](https://github.com/jest-community/eslint-plugin-jest/commit/4cc2a1b680507ff006b5d2b02fa6d262584bb263))\n\n\n\n"
+    },
+    {
+      "version": "27.8.0",
+      "id": 141857614,
+      "published": "2024-02-13T17:54:58Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.8.0",
+      "body": "# [27.8.0](https://github.com/jest-community/eslint-plugin-jest/compare/v27.7.0...v27.8.0) (2024-02-13)\n\n\n### Features\n\n* support `failing.each` ([#1499](https://github.com/jest-community/eslint-plugin-jest/issues/1499)) ([9e9cf83](https://github.com/jest-community/eslint-plugin-jest/commit/9e9cf8302ae182402da853a11b05e1560ccc63ee))\n\n\n\n"
+    },
+    {
+      "version": "27.7.0",
+      "id": 141854944,
+      "published": "2024-02-13T17:40:57Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.7.0",
+      "body": "# [27.7.0](https://github.com/jest-community/eslint-plugin-jest/compare/v27.6.3...v27.7.0) (2024-02-13)\n\n\n### Features\n\n* allow `[@typescript-eslint](https://github.com/typescript-eslint)` v7 ([#1500](https://github.com/jest-community/eslint-plugin-jest/issues/1500)) ([6be2928](https://github.com/jest-community/eslint-plugin-jest/commit/6be2928816c69afca88a598e302910b113068ee9))\n\n\n\n"
+    },
+    {
+      "version": "27.6.3",
+      "id": 136873054,
+      "published": "2024-01-12T17:35:51Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.6.3",
+      "body": "## [27.6.3](https://github.com/jest-community/eslint-plugin-jest/compare/v27.6.2...v27.6.3) (2024-01-12)\n\n\n### Bug Fixes\n\n* replace use of deprecated methods ([#1453](https://github.com/jest-community/eslint-plugin-jest/issues/1453)) ([9204a51](https://github.com/jest-community/eslint-plugin-jest/commit/9204a51b4a43541e5e59c6c7fb3a3da1e2d49c2b))\n\n\n\n"
+    },
+    {
+      "version": "27.6.2",
+      "id": 136441539,
+      "published": "2024-01-10T07:44:13Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.6.2",
+      "body": "## [27.6.2](https://github.com/jest-community/eslint-plugin-jest/compare/v27.6.1...v27.6.2) (2024-01-10)\n\n\n### Reverts\n\n* Revert \"chore: use relative path to parent `tsconfig.json` (#1476)\" ([5e6199d](https://github.com/jest-community/eslint-plugin-jest/commit/5e6199d62154e21ccc732bc09d8bbb87bd3ef748)), closes [#1476](https://github.com/jest-community/eslint-plugin-jest/issues/1476)\n\n\n\n"
+    },
+    {
+      "version": "27.6.1",
+      "id": 135480009,
+      "published": "2024-01-01T18:48:42Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.6.1",
+      "body": "## [27.6.1](https://github.com/jest-community/eslint-plugin-jest/compare/v27.6.0...v27.6.1) (2024-01-01)\n\n\n### Bug Fixes\n\n* include plugin `meta` information with snapshot processor for ESLint v9 ([#1484](https://github.com/jest-community/eslint-plugin-jest/issues/1484)) ([067e246](https://github.com/jest-community/eslint-plugin-jest/commit/067e246864813fa88933f06628b6ca0ff31ca863))\n\n\n\n"
+    },
+    {
+      "version": "27.6.0",
+      "id": 126853444,
+      "published": "2023-10-26T20:39:30Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.6.0",
+      "body": "# [27.6.0](https://github.com/jest-community/eslint-plugin-jest/compare/v27.5.0...v27.6.0) (2023-10-26)\n\n\n### Features\n\n* include plugin `meta` information for ESLint v9 ([#1454](https://github.com/jest-community/eslint-plugin-jest/issues/1454)) ([4d57146](https://github.com/jest-community/eslint-plugin-jest/commit/4d571467631a407a038d5b4d61bc45f4622954f1))\n\n\n\n"
+    },
+    {
+      "version": "27.5.0",
+      "id": 126834009,
+      "published": "2023-10-26T18:43:20Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.5.0",
+      "body": "# [27.5.0](https://github.com/jest-community/eslint-plugin-jest/compare/v27.4.3...v27.5.0) (2023-10-26)\n\n\n### Features\n\n* **valid-title:** allow ignoring tests with non-string titles ([#1460](https://github.com/jest-community/eslint-plugin-jest/issues/1460)) ([ea89da9](https://github.com/jest-community/eslint-plugin-jest/commit/ea89da9b4e726980d80f97b69d31a4c4f81ff562))\n\n\n\n"
+    },
+    {
+      "version": "27.4.3",
+      "id": 126080322,
+      "published": "2023-10-20T22:04:38Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.4.3",
+      "body": "## [27.4.3](https://github.com/jest-community/eslint-plugin-jest/compare/v27.4.2...v27.4.3) (2023-10-20)\n\n\n### Bug Fixes\n\n* **expect-expert:** change reporting node ([#1452](https://github.com/jest-community/eslint-plugin-jest/issues/1452)) ([64d5cda](https://github.com/jest-community/eslint-plugin-jest/commit/64d5cda7e64df7c73cde03ca057dfb71e87f50c4))\n\n\n\n"
+    },
+    {
+      "version": "27.4.2",
+      "id": 123183797,
+      "published": "2023-09-29T21:31:51Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.4.2",
+      "body": "## [27.4.2](https://github.com/jest-community/eslint-plugin-jest/compare/v27.4.1...v27.4.2) (2023-09-29)\n\n\n### Bug Fixes\n\n* make rule message punctuation consistent ([#1444](https://github.com/jest-community/eslint-plugin-jest/issues/1444)) ([84121ee](https://github.com/jest-community/eslint-plugin-jest/commit/84121eee018cc8cc32e6c7a267fc27efd3a4a0a0))\n\n\n\n"
+    },
+    {
+      "version": "27.4.1",
+      "id": 123183166,
+      "published": "2023-09-29T21:22:34Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.4.1",
+      "body": "## [27.4.1](https://github.com/jest-community/eslint-plugin-jest/compare/v27.4.0...v27.4.1) (2023-09-29)\n\n\n### Bug Fixes\n\n* **no-focused-tests:** make reporting location consistent ([#1443](https://github.com/jest-community/eslint-plugin-jest/issues/1443)) ([a871775](https://github.com/jest-community/eslint-plugin-jest/commit/a87177504430d1c469af70d6fc3b674a388291d8))\n\n\n\n"
+    },
+    {
+      "version": "27.4.0",
+      "id": 121379021,
+      "published": "2023-09-15T22:51:27Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.4.0",
+      "body": "# [27.4.0](https://github.com/jest-community/eslint-plugin-jest/compare/v27.3.0...v27.4.0) (2023-09-15)\n\n\n### Features\n\n* **valid-title:** support ignoring leading and trailing whitespace ([#1433](https://github.com/jest-community/eslint-plugin-jest/issues/1433)) ([bc96473](https://github.com/jest-community/eslint-plugin-jest/commit/bc96473488e004885d8926dc716ef96f889c3d1b))\n\n\n\n"
+    },
+    {
+      "version": "27.3.0",
+      "id": 121378381,
+      "published": "2023-09-15T22:45:41Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.3.0",
+      "body": "# [27.3.0](https://github.com/jest-community/eslint-plugin-jest/compare/v27.2.3...v27.3.0) (2023-09-15)\n\n\n### Features\n\n* add `no-confusing-set-time` rule ([#1425](https://github.com/jest-community/eslint-plugin-jest/issues/1425)) ([ff8e482](https://github.com/jest-community/eslint-plugin-jest/commit/ff8e482380b36bf8423dac7f9fb6340aca8ae313))\n\n\n\n"
+    },
+    {
+      "version": "27.2.3",
+      "id": 112126037,
+      "published": "2023-07-13T14:43:32Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.2.3",
+      "body": "## [27.2.3](https://github.com/jest-community/eslint-plugin-jest/compare/v27.2.2...v27.2.3) (2023-07-13)\n\n\n### Bug Fixes\n\n* allow `@typescript-eslint/eslint-plugin` v6 as peer dep ([#1400](https://github.com/jest-community/eslint-plugin-jest/issues/1400)) ([04b2bf2](https://github.com/jest-community/eslint-plugin-jest/commit/04b2bf29bf086f8ce8173a9c3bc15ce31915dbe2)), closes [#1398](https://github.com/jest-community/eslint-plugin-jest/issues/1398)\n\n\n\n"
+    },
+    {
+      "version": "27.2.2",
+      "id": 109058455,
+      "published": "2023-06-19T08:37:50Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.2.2",
+      "body": "## [27.2.2](https://github.com/jest-community/eslint-plugin-jest/compare/v27.2.1...v27.2.2) (2023-06-19)\n\n\n### Bug Fixes\n\n* add missing (optional) peer dependency on Jest ([#1384](https://github.com/jest-community/eslint-plugin-jest/issues/1384)) ([34c3d32](https://github.com/jest-community/eslint-plugin-jest/commit/34c3d32cab726c88dc385a9e7a8998c727f4720c))\n\n\n\n"
+    },
+    {
+      "version": "27.2.1",
+      "id": 88170554,
+      "published": "2023-01-06T19:50:29Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.2.1",
+      "body": "## [27.2.1](https://github.com/jest-community/eslint-plugin-jest/compare/v27.2.0...v27.2.1) (2023-01-06)\n\n\n### Bug Fixes\n\n* **valid-expect-in-promise:** handle sparse arrays ([#1325](https://github.com/jest-community/eslint-plugin-jest/issues/1325)) ([21e72c9](https://github.com/jest-community/eslint-plugin-jest/commit/21e72c9d94ed66c1006212e5da78bac8b62fa8c7))\n\n\n\n"
+    },
+    {
+      "version": "27.2.0",
+      "id": 87639623,
+      "published": "2022-12-31T20:41:21Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.2.0",
+      "body": "# [27.2.0](https://github.com/jest-community/eslint-plugin-jest/compare/v27.1.7...v27.2.0) (2022-12-31)\r\n\r\n\r\n### Features\r\n\r\n* create `no-untyped-mock-factory` rule ([#1314](https://github.com/jest-community/eslint-plugin-jest/issues/1314)) ([ee43c3f](https://github.com/jest-community/eslint-plugin-jest/commit/ee43c3f4d5de5e6935d0242cc846f1dec43af20d))\r\n\r\n\r\n\r\n"
+    },
+    {
+      "version": "27.1.7",
+      "id": 86239520,
+      "published": "2022-12-15T23:31:05Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.1.7",
+      "body": "## [27.1.7](https://github.com/jest-community/eslint-plugin-jest/compare/v27.1.6...v27.1.7) (2022-12-15)\n\n\n### Bug Fixes\n\n* **prefer-spy-on:** improve autofix ([#1308](https://github.com/jest-community/eslint-plugin-jest/issues/1308)) ([5d1b7a7](https://github.com/jest-community/eslint-plugin-jest/commit/5d1b7a76dbc07eb52b5c9111213c32b09e3bec9b))\n\n\n\n"
+    },
+    {
+      "version": "27.1.6",
+      "id": 84130914,
+      "published": "2022-11-24T19:56:00Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.1.6",
+      "body": "## [27.1.6](https://github.com/jest-community/eslint-plugin-jest/compare/v27.1.5...v27.1.6) (2022-11-24)\n\n\n### Bug Fixes\n\n* ensure rule fixes produce valid code when function params and args have trailing commas ([#1282](https://github.com/jest-community/eslint-plugin-jest/issues/1282)) ([8eca0b7](https://github.com/jest-community/eslint-plugin-jest/commit/8eca0b78920011d62eee35b42a90663082862131))\n\n\n\n"
+    },
+    {
+      "version": "27.1.5",
+      "id": 82717132,
+      "published": "2022-11-10T18:08:45Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.1.5",
+      "body": "## [27.1.5](https://github.com/jest-community/eslint-plugin-jest/compare/v27.1.4...v27.1.5) (2022-11-10)\n\n\n### Performance Improvements\n\n* use `Set` instead of iterating, and deduplicate a function ([#1278](https://github.com/jest-community/eslint-plugin-jest/issues/1278)) ([0e048f1](https://github.com/jest-community/eslint-plugin-jest/commit/0e048f1577565119cf686eac4477be64a41b2a08))\n\n\n\n"
+    },
+    {
+      "version": "27.1.4",
+      "id": 82129231,
+      "published": "2022-11-04T20:37:37Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.1.4",
+      "body": "## [27.1.4](https://github.com/jest-community/eslint-plugin-jest/compare/v27.1.3...v27.1.4) (2022-11-04)\n\n\n### Performance Improvements\n\n* don't collect more info than needed when resolving jest functions ([#1275](https://github.com/jest-community/eslint-plugin-jest/issues/1275)) ([e4a5674](https://github.com/jest-community/eslint-plugin-jest/commit/e4a567434d84585e01efcdd22ca7e77288069ae5))\n\n\n\n"
+    },
+    {
+      "version": "27.1.3",
+      "id": 80244217,
+      "published": "2022-10-18T18:53:10Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.1.3",
+      "body": "## [27.1.3](https://github.com/jest-community/eslint-plugin-jest/compare/v27.1.2...v27.1.3) (2022-10-18)\n\n\n### Bug Fixes\n\n* **no-restricted-jest-methods:** don't crash on `jest()` ([#1269](https://github.com/jest-community/eslint-plugin-jest/issues/1269)) ([4450daa](https://github.com/jest-community/eslint-plugin-jest/commit/4450daa17ae542bbfed85d16845c5dac1c310dea))\n\n\n\n"
+    },
+    {
+      "version": "27.1.2",
+      "id": 79967463,
+      "published": "2022-10-14T22:31:53Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.1.2",
+      "body": "## [27.1.2](https://github.com/jest-community/eslint-plugin-jest/compare/v27.1.1...v27.1.2) (2022-10-14)\r\n\r\n\r\n### Bug Fixes\r\n\r\n* **valid-expect-in-promise:** adjust grammar in rule message ([#1264](https://github.com/jest-community/eslint-plugin-jest/issues/1264)) ([4494ed2](https://github.com/jest-community/eslint-plugin-jest/commit/4494ed21686edeb1bc4535cb2159989f87a7493e))\r\n\r\n\r\n\r\n"
+    },
+    {
+      "version": "27.1.1",
+      "id": 79087556,
+      "published": "2022-10-05T18:18:48Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.1.1",
+      "body": "## [27.1.1](https://github.com/jest-community/eslint-plugin-jest/compare/v27.1.0...v27.1.1) (2022-10-05)\n\n\n### Bug Fixes\n\n* **prefer-to-be:** support negative numbers ([#1260](https://github.com/jest-community/eslint-plugin-jest/issues/1260)) ([557dd39](https://github.com/jest-community/eslint-plugin-jest/commit/557dd394a4535276a4c6fa046bfb525f4c412800))\n\n\n\n"
+    },
+    {
+      "version": "27.1.0",
+      "id": 78887562,
+      "published": "2022-10-03T21:11:22Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.1.0",
+      "body": "# [27.1.0](https://github.com/jest-community/eslint-plugin-jest/compare/v27.0.4...v27.1.0) (2022-10-03)\n\n\n### Features\n\n* create `no-restricted-jest-methods` rule ([#1257](https://github.com/jest-community/eslint-plugin-jest/issues/1257)) ([b8e61b1](https://github.com/jest-community/eslint-plugin-jest/commit/b8e61b192ac79971575a3a250df2c54056eadc90))\n\n\n\n"
+    },
+    {
+      "version": "27.0.4",
+      "id": 76793003,
+      "published": "2022-09-10T11:57:39Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.0.4",
+      "body": "## [27.0.4](https://github.com/jest-community/eslint-plugin-jest/compare/v27.0.3...v27.0.4) (2022-09-10)\n\n\n### Bug Fixes\n\n* consistent rule doc notices and sections ([#1226](https://github.com/jest-community/eslint-plugin-jest/issues/1226)) ([2580563](https://github.com/jest-community/eslint-plugin-jest/commit/25805639edf59b5d8825cd4245e1fa66aff56382))\n\n\n\n"
+    },
+    {
+      "version": "27.0.3",
+      "id": 76771637,
+      "published": "2022-09-09T23:08:18Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.0.3",
+      "body": "## [27.0.3](https://github.com/jest-community/eslint-plugin-jest/compare/v27.0.2...v27.0.3) (2022-09-09)\n\n\n### Bug Fixes\n\n* ensure jest globals are enabled in `styles` config ([#1241](https://github.com/jest-community/eslint-plugin-jest/issues/1241)) ([a165e98](https://github.com/jest-community/eslint-plugin-jest/commit/a165e98b2a8728c427d6c484122dc9e64629052b))\n\n\n\n"
+    },
+    {
+      "version": "27.0.2",
+      "id": 76570257,
+      "published": "2022-09-08T09:11:03Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.0.2",
+      "body": "## [27.0.2](https://github.com/jest-community/eslint-plugin-jest/compare/v27.0.1...v27.0.2) (2022-09-08)\n\n\n### Bug Fixes\n\n* **no-restricted-matchers:** improve check to not be solely based on the start of the matcher chain ([#1236](https://github.com/jest-community/eslint-plugin-jest/issues/1236)) ([5fe4568](https://github.com/jest-community/eslint-plugin-jest/commit/5fe45680c93ff50745fc8f8f271607c21d9cae87)), closes [#1235](https://github.com/jest-community/eslint-plugin-jest/issues/1235)\n\n\n\n"
+    },
+    {
+      "version": "27.0.1",
+      "id": 75581983,
+      "published": "2022-08-28T20:56:41Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.0.1",
+      "body": "## [27.0.1](https://github.com/jest-community/eslint-plugin-jest/compare/v27.0.0...v27.0.1) (2022-08-28)\n\n\n### Bug Fixes\n\n* **prefer-expect-assertions:** report on concise arrow functions with `expect` call ([#1225](https://github.com/jest-community/eslint-plugin-jest/issues/1225)) ([64ec9c1](https://github.com/jest-community/eslint-plugin-jest/commit/64ec9c10b0b67a19893e09f4462d5b1a1e984baf))\n\n\n\n"
+    },
+    {
+      "version": "27.0.0",
+      "id": 75571315,
+      "published": "2022-08-28T12:18:18Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v27.0.0",
+      "body": "# [27.0.0](https://github.com/jest-community/eslint-plugin-jest/compare/v26.9.0...v27.0.0) (2022-08-28)\n\n\n### Bug Fixes\n\n* **unbound-method:** don't suppress errors from base rule ([#1219](https://github.com/jest-community/eslint-plugin-jest/issues/1219)) ([7c1389e](https://github.com/jest-community/eslint-plugin-jest/commit/7c1389e3d8c59e283de37ed86f3f4c12fb38c3ff))\n\n\n### Features\n\n* drop support for `eslint@6` ([#1212](https://github.com/jest-community/eslint-plugin-jest/issues/1212)) ([21fc2fe](https://github.com/jest-community/eslint-plugin-jest/commit/21fc2feea67a8fd9f6673fd6a1e91ca1f5bdda11))\n* drop support for Node versions 12 and 17 ([#1211](https://github.com/jest-community/eslint-plugin-jest/issues/1211)) ([4c987f5](https://github.com/jest-community/eslint-plugin-jest/commit/4c987f5f566398d95584668bd2bc18bfdf438e40))\n* make `no-alias-methods` recommended ([#1221](https://github.com/jest-community/eslint-plugin-jest/issues/1221)) ([914b24a](https://github.com/jest-community/eslint-plugin-jest/commit/914b24a0bc12a151e6f7ecec37a440769b555b94))\n* **no-jest-import:** remove rule ([#1220](https://github.com/jest-community/eslint-plugin-jest/issues/1220)) ([918873b](https://github.com/jest-community/eslint-plugin-jest/commit/918873beb15d4a698fe5150d826d44b696283683))\n* **no-restricted-matchers:** match based on start of chain, requiring each permutation to be set ([#1218](https://github.com/jest-community/eslint-plugin-jest/issues/1218)) ([f4dd97a](https://github.com/jest-community/eslint-plugin-jest/commit/f4dd97a7ec3b985d0f7e42a5a6331bc0c65a7d56))\n\n\n### BREAKING CHANGES\n\n* `no-alias-methods` is now recommended as the methods themselves will be removed in the next major version of Jest\n* **no-jest-import:** removed `no-jest-import` rule\n* **unbound-method:** errors thrown by the `unbound-method` base rule are no longer suppressed - really this means that if you don't specify `project` when this rule is enabled and `@typescript-eslint/eslint-plugin` is present, that error will no longer be suppressed instead of silently doing nothing; it will still not throw if this rule is enabled without the base rule being present\n* **no-restricted-matchers:** `no-restricted-matchers` now checks against the start of the expect chain, meaning you have to explicitly list each possible matcher & modifier permutations that you want to restrict\n* Support for ESLint version 6 is removed\n* Node versions 12 and 17 are no longer supported\n\n\n\n"
+    },
+    {
+      "version": "26.9.0",
+      "id": 75568545,
+      "published": "2022-08-28T09:50:22Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.9.0",
+      "body": "# [26.9.0](https://github.com/jest-community/eslint-plugin-jest/compare/v26.8.7...v26.9.0) (2022-08-28)\n\n\n### Features\n\n* create `prefer-each` rule ([#1222](https://github.com/jest-community/eslint-plugin-jest/issues/1222)) ([574eaed](https://github.com/jest-community/eslint-plugin-jest/commit/574eaed9fafcdc4ed5624451f792c8951eb49f0a))\n\n\n\n"
+    },
+    {
+      "version": "26.8.7",
+      "id": 74941959,
+      "published": "2022-08-21T21:03:51Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.8.7",
+      "body": "## [26.8.7](https://github.com/jest-community/eslint-plugin-jest/compare/v26.8.6...v26.8.7) (2022-08-21)\n\n\n### Bug Fixes\n\n* **prefer-expect-assertions:** report on concise arrow functions ([#1207](https://github.com/jest-community/eslint-plugin-jest/issues/1207)) ([f928747](https://github.com/jest-community/eslint-plugin-jest/commit/f92874783dd437108463231bf83afdb946641229))\n\n\n\n"
+    },
+    {
+      "version": "26.8.6",
+      "id": 74941003,
+      "published": "2022-08-21T20:14:24Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.8.6",
+      "body": "## [26.8.6](https://github.com/jest-community/eslint-plugin-jest/compare/v26.8.5...v26.8.6) (2022-08-21)\n\n\n### Bug Fixes\n\n* **max-expect:** reset `expect` counter when entering and exiting test function calls ([#1206](https://github.com/jest-community/eslint-plugin-jest/issues/1206)) ([3908ab8](https://github.com/jest-community/eslint-plugin-jest/commit/3908ab8c4bf7453d70a5ed04e22bf3ed90834576))\n\n\n\n"
+    },
+    {
+      "version": "26.8.5",
+      "id": 74916403,
+      "published": "2022-08-20T22:48:30Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.8.5",
+      "body": "## [26.8.5](https://github.com/jest-community/eslint-plugin-jest/compare/v26.8.4...v26.8.5) (2022-08-20)\n\n\n### Bug Fixes\n\n* **prefer-expect-assertions:** use scoped based jest fn call parser for `expect` checks ([#1201](https://github.com/jest-community/eslint-plugin-jest/issues/1201)) ([fd54ca1](https://github.com/jest-community/eslint-plugin-jest/commit/fd54ca15575692c56a0caa28cb6227e0fb4aa4e2))\n\n\n\n"
+    },
+    {
+      "version": "26.8.4",
+      "id": 74879810,
+      "published": "2022-08-19T21:58:49Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.8.4",
+      "body": "## [26.8.4](https://github.com/jest-community/eslint-plugin-jest/compare/v26.8.3...v26.8.4) (2022-08-19)\n\n\n### Bug Fixes\n\n* **prefer-mock-promise-shorthand:** ignore `mockImplementation` functions that have parameters ([#1199](https://github.com/jest-community/eslint-plugin-jest/issues/1199)) ([78ccbef](https://github.com/jest-community/eslint-plugin-jest/commit/78ccbefc01720f5c44ae439389cb27afda0315c2))\n\n\n\n"
+    },
+    {
+      "version": "26.8.3",
+      "id": 74410253,
+      "published": "2022-08-15T08:58:15Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.8.3",
+      "body": "## [26.8.3](https://github.com/jest-community/eslint-plugin-jest/compare/v26.8.2...v26.8.3) (2022-08-15)\n\n\n### Performance Improvements\n\n* cache jest fn call parsing results ([#1187](https://github.com/jest-community/eslint-plugin-jest/issues/1187)) ([525631e](https://github.com/jest-community/eslint-plugin-jest/commit/525631ebddbb0ebbfe9415c330b3751100bee6a5))\n\n\n\n"
+    },
+    {
+      "version": "26.8.2",
+      "id": 73953571,
+      "published": "2022-08-09T05:56:44Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.8.2",
+      "body": "## [26.8.2](https://github.com/jest-community/eslint-plugin-jest/compare/v26.8.1...v26.8.2) (2022-08-09)\n\n\n### Bug Fixes\n\n* **max-expects:** don't count `expect.<member>()` calls towards max ([#1194](https://github.com/jest-community/eslint-plugin-jest/issues/1194)) ([75a0ff2](https://github.com/jest-community/eslint-plugin-jest/commit/75a0ff2d74abca9cffe3c9135f16469116c73633))\n\n\n\n"
+    },
+    {
+      "version": "26.8.1",
+      "id": 73924599,
+      "published": "2022-08-08T19:56:09Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.8.1",
+      "body": "## [26.8.1](https://github.com/jest-community/eslint-plugin-jest/compare/v26.8.0...v26.8.1) (2022-08-08)\n\n\n### Bug Fixes\n\n* **no-standalone-expect:** only report on `expect.hasAssertions` & `expect.assertions` member calls ([#1191](https://github.com/jest-community/eslint-plugin-jest/issues/1191)) ([4bf9eea](https://github.com/jest-community/eslint-plugin-jest/commit/4bf9eea3985a4855e7d3b575bd65f70fa62b9e0a))\n\n\n\n"
+    },
+    {
+      "version": "26.8.0",
+      "id": 73838400,
+      "published": "2022-08-07T18:06:00Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.8.0",
+      "body": "# [26.8.0](https://github.com/jest-community/eslint-plugin-jest/compare/v26.7.0...v26.8.0) (2022-08-07)\n\n\n### Features\n\n* resolve `expect` based on scope ([#1173](https://github.com/jest-community/eslint-plugin-jest/issues/1173)) ([aa4be21](https://github.com/jest-community/eslint-plugin-jest/commit/aa4be21dc4ad9be0d2f27a95f25c10555c653a4b))\n\n\n\n"
+    },
+    {
+      "version": "26.7.0",
+      "id": 73219076,
+      "published": "2022-07-29T23:53:52Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.7.0",
+      "body": "# [26.7.0](https://github.com/jest-community/eslint-plugin-jest/compare/v26.6.0...v26.7.0) (2022-07-29)\n\n\n### Features\n\n* create `prefer-mock-promise-shorthand` rule ([#1167](https://github.com/jest-community/eslint-plugin-jest/issues/1167)) ([d965592](https://github.com/jest-community/eslint-plugin-jest/commit/d965592bef6e120358b43fbc0a741bd5b516dae9))\n\n\n\n"
+    },
+    {
+      "version": "26.6.0",
+      "id": 72031835,
+      "published": "2022-07-14T19:21:52Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.6.0",
+      "body": "# [26.6.0](https://github.com/jest-community/eslint-plugin-jest/compare/v26.5.3...v26.6.0) (2022-07-14)\n\n\n### Features\n\n* create `max-expects` rule ([#1166](https://github.com/jest-community/eslint-plugin-jest/issues/1166)) ([5b6fd20](https://github.com/jest-community/eslint-plugin-jest/commit/5b6fd20b37baee87779c9aef856f747e55e0f467))\n\n\n\n"
+    },
+    {
+      "version": "26.5.3",
+      "id": 68677302,
+      "published": "2022-06-06T00:52:55Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.5.3",
+      "body": "## [26.5.3](https://github.com/jest-community/eslint-plugin-jest/compare/v26.5.2...v26.5.3) (2022-06-06)\n\n\n### Bug Fixes\n\n* **prefer-equality-matcher:** handle `resolves` and `rejects` modifiers correctly ([#1146](https://github.com/jest-community/eslint-plugin-jest/issues/1146)) ([0fad4df](https://github.com/jest-community/eslint-plugin-jest/commit/0fad4df6a342f6eebf57f7a9fd7f13a17fbc0d1b))\n\n\n\n"
+    },
+    {
+      "version": "26.5.2",
+      "id": 68677116,
+      "published": "2022-06-06T00:42:02Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.5.2",
+      "body": "## [26.5.2](https://github.com/jest-community/eslint-plugin-jest/compare/v26.5.1...v26.5.2) (2022-06-06)\n\n\n### Bug Fixes\n\n* **prefer-comparison-matcher:** handle `resolves` and `rejects` modifiers correctly ([#1145](https://github.com/jest-community/eslint-plugin-jest/issues/1145)) ([b1795ff](https://github.com/jest-community/eslint-plugin-jest/commit/b1795ff8aca9901b1c5054584d653fb0c04caebf))\n\n\n\n"
+    },
+    {
+      "version": "26.5.1",
+      "id": 68652948,
+      "published": "2022-06-05T00:40:18Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.5.1",
+      "body": "## [26.5.1](https://github.com/jest-community/eslint-plugin-jest/compare/v26.5.0...v26.5.1) (2022-06-05)\n\n\n### Bug Fixes\n\n* **prefer-called-with:** handle `resolves` and `rejects` modifiers correctly ([#1143](https://github.com/jest-community/eslint-plugin-jest/issues/1143)) ([dff1cb4](https://github.com/jest-community/eslint-plugin-jest/commit/dff1cb4709941fe5538d2edf0a1cf4d3df508acf))\n\n\n\n"
+    },
+    {
+      "version": "26.5.0",
+      "id": 68651789,
+      "published": "2022-06-04T23:16:07Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.5.0",
+      "body": "# [26.5.0](https://github.com/jest-community/eslint-plugin-jest/compare/v26.4.7...v26.5.0) (2022-06-04)\n\n\n### Features\n\n* support aliases for jest globals (e.g. `context`) ([#1129](https://github.com/jest-community/eslint-plugin-jest/issues/1129)) ([02ec945](https://github.com/jest-community/eslint-plugin-jest/commit/02ec945f0794949ce38a11addb0ef3ceafa1aed2))\n\n\n\n"
+    },
+    {
+      "version": "26.4.7",
+      "id": 68651618,
+      "published": "2022-06-04T23:04:32Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.4.7",
+      "body": "## [26.4.7](https://github.com/jest-community/eslint-plugin-jest/compare/v26.4.6...v26.4.7) (2022-06-04)\n\n\n### Bug Fixes\n\n* **no-restricted-matchers:** allow restricting negated `resolves` and `rejects` modifiers ([#1142](https://github.com/jest-community/eslint-plugin-jest/issues/1142)) ([0950a96](https://github.com/jest-community/eslint-plugin-jest/commit/0950a968f3bc92cb6ed25cbbcbd6fc616245bf44))\n\n\n\n"
+    },
+    {
+      "version": "26.4.6",
+      "id": 68181173,
+      "published": "2022-05-30T18:39:21Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.4.6",
+      "body": "## [26.4.6](https://github.com/jest-community/eslint-plugin-jest/compare/v26.4.5...v26.4.6) (2022-05-30)\n\n\n### Bug Fixes\n\n* **no-disabled-tests:** don't report on `it.todo` & `test.todo` ([#1137](https://github.com/jest-community/eslint-plugin-jest/issues/1137)) ([b651443](https://github.com/jest-community/eslint-plugin-jest/commit/b651443b820126cf05ad6803648c789afde0172f))\n\n\n\n"
+    },
+    {
+      "version": "26.4.5",
+      "id": 68102172,
+      "published": "2022-05-29T20:30:26Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.4.5",
+      "body": "## [26.4.5](https://github.com/jest-community/eslint-plugin-jest/compare/v26.4.4...v26.4.5) (2022-05-29)\n\n\n### Bug Fixes\n\n* **expect-expect:** include numbers when matching assert function names with wildcards ([#1134](https://github.com/jest-community/eslint-plugin-jest/issues/1134)) ([2d0ef11](https://github.com/jest-community/eslint-plugin-jest/commit/2d0ef11137dc556f8b1e08a510d70c0dbea8a083))\n\n\n\n"
+    },
+    {
+      "version": "26.4.4",
+      "id": 68101620,
+      "published": "2022-05-29T19:59:13Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.4.4",
+      "body": "## [26.4.4](https://github.com/jest-community/eslint-plugin-jest/compare/v26.4.3...v26.4.4) (2022-05-29)\n\n\n### Bug Fixes\n\n* don't consider template tags in the middle of a possible jest function chain to be valid ([#1133](https://github.com/jest-community/eslint-plugin-jest/issues/1133)) ([430de17](https://github.com/jest-community/eslint-plugin-jest/commit/430de17abc453da833a697c6ca425f2cc50febcc))\n\n\n\n"
+    },
+    {
+      "version": "26.4.3",
+      "id": 68101275,
+      "published": "2022-05-29T19:39:40Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.4.3",
+      "body": "## [26.4.3](https://github.com/jest-community/eslint-plugin-jest/compare/v26.4.2...v26.4.3) (2022-05-29)\n\n\n### Bug Fixes\n\n* don't consider method calls on literals or `new` to be jest functions ([#1132](https://github.com/jest-community/eslint-plugin-jest/issues/1132)) ([379ceb3](https://github.com/jest-community/eslint-plugin-jest/commit/379ceb31467bb957f6988821c57611e475e59313))\n* produce valid code when when fixing properties accessed with square brackets ([#1131](https://github.com/jest-community/eslint-plugin-jest/issues/1131)) ([6cd600d](https://github.com/jest-community/eslint-plugin-jest/commit/6cd600dbd4846fcb7ba8c7756ac0cf4b8b0e0a4b))\n\n\n\n"
+    },
+    {
+      "version": "26.4.2",
+      "id": 68077521,
+      "published": "2022-05-28T19:24:35Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.4.2",
+      "body": "## [26.4.2](https://github.com/jest-community/eslint-plugin-jest/compare/v26.4.1...v26.4.2) (2022-05-28)\n\n\n### Bug Fixes\n\n* don't consider `concurrent.skip` and `concurrent.only` valid test functions ([#1124](https://github.com/jest-community/eslint-plugin-jest/issues/1124)) ([0aa5eb6](https://github.com/jest-community/eslint-plugin-jest/commit/0aa5eb60f6ad53316b9ec9343c9d0240e7ff5f1d))\n* **no-disabled-tests:** use jest function call parser for checking number of args ([#1126](https://github.com/jest-community/eslint-plugin-jest/issues/1126)) ([b67e389](https://github.com/jest-community/eslint-plugin-jest/commit/b67e389b401ee6adb31fbfd0a7f903312544e5e8))\n\n\n\n"
+    },
+    {
+      "version": "26.4.1",
+      "id": 68077002,
+      "published": "2022-05-28T18:51:40Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.4.1",
+      "body": "## [26.4.1](https://github.com/jest-community/eslint-plugin-jest/compare/v26.4.0...v26.4.1) (2022-05-28)\n\n\n### Bug Fixes\n\n* **no-disabled-tests:** switch to using jest function call parser ([#1125](https://github.com/jest-community/eslint-plugin-jest/issues/1125)) ([32931c3](https://github.com/jest-community/eslint-plugin-jest/commit/32931c331d5eb5584c7b6a24306d834d620c8470))\n* support `failing` property on test functions ([#1123](https://github.com/jest-community/eslint-plugin-jest/issues/1123)) ([6d75e8d](https://github.com/jest-community/eslint-plugin-jest/commit/6d75e8da7a33d1386db1f8d4a04544c42bec443e))\n\n\n\n"
+    },
+    {
+      "version": "26.4.0",
+      "id": 68076777,
+      "published": "2022-05-28T18:34:19Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.4.0",
+      "body": "# [26.4.0](https://github.com/jest-community/eslint-plugin-jest/compare/v26.3.0...v26.4.0) (2022-05-28)\n\n\n### Features\n\n* improve how jest function calls are resolved to account for import aliases ([#1122](https://github.com/jest-community/eslint-plugin-jest/issues/1122)) ([781f00e](https://github.com/jest-community/eslint-plugin-jest/commit/781f00e0120a02e992e213042e05c0c03da90330))\n\n\n\n"
+    },
+    {
+      "version": "26.3.0",
+      "id": 68063001,
+      "published": "2022-05-28T03:41:06Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.3.0",
+      "body": "# [26.3.0](https://github.com/jest-community/eslint-plugin-jest/compare/v26.2.2...v26.3.0) (2022-05-28)\n\n\n### Features\n\n* create `prefer-hooks-in-order` rule ([#1098](https://github.com/jest-community/eslint-plugin-jest/issues/1098)) ([384654c](https://github.com/jest-community/eslint-plugin-jest/commit/384654cf44b8f4bcf0e03eed11aaa726dcf6b680))\n\n\n\n"
+    },
+    {
+      "version": "26.2.2",
+      "id": 66886279,
+      "published": "2022-05-14T21:30:03Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.2.2",
+      "body": "## [26.2.2](https://github.com/jest-community/eslint-plugin-jest/compare/v26.2.1...v26.2.2) (2022-05-14)\n\n\n### Bug Fixes\n\n* use the last reference definition when checking jest fn scope ([#1109](https://github.com/jest-community/eslint-plugin-jest/issues/1109)) ([1b2b9c1](https://github.com/jest-community/eslint-plugin-jest/commit/1b2b9c1695a6dec1088daf0b44749100989226a4))\n\n\n\n"
+    },
+    {
+      "version": "26.2.1",
+      "id": 66873268,
+      "published": "2022-05-14T09:20:12Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.2.1",
+      "body": "## [26.2.1](https://github.com/jest-community/eslint-plugin-jest/compare/v26.2.0...v26.2.1) (2022-05-14)\n\n\n### Bug Fixes\n\n* use correct scope for checking references ([#1107](https://github.com/jest-community/eslint-plugin-jest/issues/1107)) ([89ab1a0](https://github.com/jest-community/eslint-plugin-jest/commit/89ab1a03c3f0eab53fd5af2f5051a4e4d010578e))\n\n\n\n"
+    },
+    {
+      "version": "26.2.0",
+      "id": 66857485,
+      "published": "2022-05-13T21:13:31Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.2.0",
+      "body": "# [26.2.0](https://github.com/jest-community/eslint-plugin-jest/compare/v26.1.5...v26.2.0) (2022-05-13)\n\n\n### Features\n\n* support `@jest/globals` ([#1094](https://github.com/jest-community/eslint-plugin-jest/issues/1094)) ([84d7a68](https://github.com/jest-community/eslint-plugin-jest/commit/84d7a68e8c64720a46fddddbcb1ba248cd61fd08))\n\n\n\n"
+    },
+    {
+      "version": "26.1.5",
+      "id": 65130628,
+      "published": "2022-04-22T23:45:13Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.1.5",
+      "body": "## [26.1.5](https://github.com/jest-community/eslint-plugin-jest/compare/v26.1.4...v26.1.5) (2022-04-22)\n\n\n### Bug Fixes\n\n* **prefer-expect-assertions:** properly handle checking across multiple tests ([#1089](https://github.com/jest-community/eslint-plugin-jest/issues/1089)) ([8b61b0c](https://github.com/jest-community/eslint-plugin-jest/commit/8b61b0c0dd79e8f3a83cbbd78eada2bc8dee52e8))\n\n\n\n"
+    },
+    {
+      "version": "26.1.4",
+      "id": 63944765,
+      "published": "2022-04-08T06:57:40Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.1.4",
+      "body": "## [26.1.4](https://github.com/jest-community/eslint-plugin-jest/compare/v26.1.3...v26.1.4) (2022-04-08)\n\n\n### Bug Fixes\n\n* **prefer-snapshot-hint:** don't report multi snapshots in different tests within the same describe ([#1078](https://github.com/jest-community/eslint-plugin-jest/issues/1078)) ([98e5166](https://github.com/jest-community/eslint-plugin-jest/commit/98e5166347990901b55c64b30f48907984890c48))\n\n\n\n"
+    },
+    {
+      "version": "26.1.3",
+      "id": 62660705,
+      "published": "2022-03-24T09:12:41Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.1.3",
+      "body": "## [26.1.3](https://github.com/jest-community/eslint-plugin-jest/compare/v26.1.2...v26.1.3) (2022-03-24)\n\n\n### Bug Fixes\n\n* change node engine version to match dependencies ([#1072](https://github.com/jest-community/eslint-plugin-jest/issues/1072)) ([ef2c093](https://github.com/jest-community/eslint-plugin-jest/commit/ef2c093477457e462d5c272e97deadc5089ae0b9))\n\n\n\n"
+    },
+    {
+      "version": "26.1.2",
+      "id": 62258546,
+      "published": "2022-03-19T23:57:47Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.1.2",
+      "body": "## [26.1.2](https://github.com/jest-community/eslint-plugin-jest/compare/v26.1.1...v26.1.2) (2022-03-19)\n\n\n### Bug Fixes\n\n* **prefer-snapshot-hint:** support passing hint to `toMatchSnapshot` as first argument ([#1070](https://github.com/jest-community/eslint-plugin-jest/issues/1070)) ([97b1f9d](https://github.com/jest-community/eslint-plugin-jest/commit/97b1f9d8063811d8ebb7ad41b92a5286c56aa2c4))\n\n\n\n"
+    },
+    {
+      "version": "26.1.1",
+      "id": 59604005,
+      "published": "2022-02-15T13:17:46Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.1.1",
+      "body": "## [26.1.1](https://github.com/jest-community/eslint-plugin-jest/compare/v26.1.0...v26.1.1) (2022-02-15)\n\n\n### Bug Fixes\n\n* **docs:** use the correct function name ([#1056](https://github.com/jest-community/eslint-plugin-jest/issues/1056)) ([7435556](https://github.com/jest-community/eslint-plugin-jest/commit/74355566e6eef64b98a7da675c0cdcc2e8dc9df6))\n\n\n\n"
+    },
+    {
+      "version": "26.1.0",
+      "id": 58837703,
+      "published": "2022-02-06T21:51:58Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.1.0",
+      "body": "# [26.1.0](https://github.com/jest-community/eslint-plugin-jest/compare/v26.0.0...v26.1.0) (2022-02-06)\n\n\n### Features\n\n* create `no-conditional-in-test` rule ([#1027](https://github.com/jest-community/eslint-plugin-jest/issues/1027)) ([d551850](https://github.com/jest-community/eslint-plugin-jest/commit/d5518503e7c5c3051e698bf1a53e9fa2b6d840dc))\n* create `prefer-snapshot-hint` rule ([#1012](https://github.com/jest-community/eslint-plugin-jest/issues/1012)) ([d854723](https://github.com/jest-community/eslint-plugin-jest/commit/d85472365eb45d6073625965c390ba3445a18935))\n* deprecate `no-if` in favor of `no-conditional-in-test` ([#1049](https://github.com/jest-community/eslint-plugin-jest/issues/1049)) ([35f32cc](https://github.com/jest-community/eslint-plugin-jest/commit/35f32cc9da8741649766c2e33b8a6bcaa46ac0e7))\n\n\n\n"
+    },
+    {
+      "version": "26.0.0",
+      "id": 57825814,
+      "published": "2022-01-24T12:39:56Z",
+      "url": "https://github.com/jest-community/eslint-plugin-jest/releases/tag/v26.0.0",
+      "body": "# [26.0.0](https://github.com/jest-community/eslint-plugin-jest/compare/v25.7.0...v26.0.0) (2022-01-24)\n\n\n### Bug Fixes\n\n* migrate to non-experimental ts-eslint utils ([#1035](https://github.com/jest-community/eslint-plugin-jest/issues/1035)) ([e894f51](https://github.com/jest-community/eslint-plugin-jest/commit/e894f51a0d12e3872a4a41d6ea01950b81c07950))\n\n\n### BREAKING CHANGES\n\n* Drop support for `@typescript-eslint/eslint-plugin@4`\n\n\n\n"
+    }
+  ]
+}

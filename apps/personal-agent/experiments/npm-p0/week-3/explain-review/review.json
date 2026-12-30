@@ -1,0 +1,533 @@
+{
+  "kind": "post_hoc_development_only",
+  "previous": "f5d3ec6ab36eec2e15bcb2f2997a2a9463247ae6bf31a834f86674dfcc53f938",
+  "source": {
+    "refine.ts": "9175913cef64e4dc55e6d1b70c9078bc43c2dc1e71fe432de285b9214adf6abb",
+    "summary.ts": "047d8d7d8240cb5798a1448ee31d5fafa97d6823c18001f1d9629e0d47616031",
+    "posthoc.ts": "21a4a7049e9ebe4bd7d572cb9c5d3848e0170064568ae4fe0b8ea7a550412fab"
+  },
+  "rows": [
+    {
+      "caseId": "js-wacz",
+      "model": "flash",
+      "stage": "static",
+      "decision": "unknown",
+      "accepted": true,
+      "frozen": "consistent",
+      "previouslyShown": true,
+      "review": {
+        "status": "consistent",
+        "resolved": [],
+        "remaining": [],
+        "flags": []
+      },
+      "summary": {
+        "source": "host",
+        "status": "abstained",
+        "text": "glob 8.1.0 → 10.3.3，静态分析。保留弃答，现有主张不足以判断升级影响。不能据此确认调用已执行或升级整体安全。"
+      }
+    },
+    {
+      "caseId": "js-wacz",
+      "model": "glm",
+      "stage": "static",
+      "decision": "risk",
+      "accepted": true,
+      "frozen": "consistent",
+      "previouslyShown": true,
+      "review": {
+        "status": "consistent",
+        "resolved": [],
+        "remaining": [],
+        "flags": []
+      },
+      "summary": {
+        "source": "host",
+        "status": "supported",
+        "text": "glob 8.1.0 → 10.3.3，静态分析。index.js:9 存在发布包入口风险。该入口的默认导出不可用（default_unavailable）。不能据此确认调用已执行或升级整体安全。"
+      }
+    },
+    {
+      "caseId": "setup-go",
+      "model": "flash",
+      "stage": "static",
+      "decision": "unknown",
+      "accepted": true,
+      "frozen": "consistent",
+      "previouslyShown": true,
+      "review": {
+        "status": "consistent",
+        "resolved": [],
+        "remaining": [],
+        "flags": []
+      },
+      "summary": {
+        "source": "host",
+        "status": "abstained",
+        "text": "semver 7.5.4 → 7.7.2，静态分析。保留弃答，现有主张不足以判断升级影响。不能据此确认调用已执行或升级整体安全。"
+      }
+    },
+    {
+      "caseId": "setup-go",
+      "model": "glm",
+      "stage": "static",
+      "decision": "unknown",
+      "accepted": true,
+      "frozen": "consistent",
+      "previouslyShown": true,
+      "review": {
+        "status": "consistent",
+        "resolved": [],
+        "remaining": [],
+        "flags": []
+      },
+      "summary": {
+        "source": "host",
+        "status": "abstained",
+        "text": "semver 7.5.4 → 7.7.2，静态分析。保留弃答，现有主张不足以判断升级影响。不能据此确认调用已执行或升级整体安全。"
+      }
+    },
+    {
+      "caseId": "checkout",
+      "model": "flash",
+      "stage": "static",
+      "decision": "unknown",
+      "accepted": false,
+      "frozen": "consistent",
+      "previouslyShown": false,
+      "review": {
+        "status": "conflict",
+        "resolved": [],
+        "remaining": [],
+        "flags": [
+          {
+            "code": "entry_change_invented",
+            "quote": "出现在具体入口变更中",
+            "level": "conflict"
+          }
+        ]
+      },
+      "summary": {
+        "source": "host",
+        "status": "rejected",
+        "text": "eslint-plugin-jest 25.7.0 → 28.2.0，静态分析。未取得通过核验的结构化结果，不给出结论。不能据此确认调用已执行或升级整体安全。"
+      }
+    },
+    {
+      "caseId": "checkout",
+      "model": "glm",
+      "stage": "static",
+      "decision": "unknown",
+      "accepted": true,
+      "frozen": "consistent",
+      "previouslyShown": true,
+      "review": {
+        "status": "consistent",
+        "resolved": [],
+        "remaining": [],
+        "flags": []
+      },
+      "summary": {
+        "source": "host",
+        "status": "abstained",
+        "text": "eslint-plugin-jest 25.7.0 → 28.2.0，静态分析。保留弃答，现有主张不足以判断升级影响。不能据此确认调用已执行或升级整体安全。"
+      }
+    },
+    {
+      "caseId": "setup-python",
+      "model": "flash",
+      "stage": "static",
+      "decision": "unknown",
+      "accepted": true,
+      "frozen": "consistent",
+      "previouslyShown": true,
+      "review": {
+        "status": "consistent",
+        "resolved": [],
+        "remaining": [],
+        "flags": []
+      },
+      "summary": {
+        "source": "host",
+        "status": "abstained",
+        "text": "semver 7.6.0 → 7.7.1，静态分析。保留弃答，现有主张不足以判断升级影响。不能据此确认调用已执行或升级整体安全。"
+      }
+    },
+    {
+      "caseId": "setup-python",
+      "model": "glm",
+      "stage": "static",
+      "decision": "unknown",
+      "accepted": true,
+      "frozen": "consistent",
+      "previouslyShown": true,
+      "review": {
+        "status": "consistent",
+        "resolved": [],
+        "remaining": [],
+        "flags": []
+      },
+      "summary": {
+        "source": "host",
+        "status": "abstained",
+        "text": "semver 7.6.0 → 7.7.1，静态分析。保留弃答，现有主张不足以判断升级影响。不能据此确认调用已执行或升级整体安全。"
+      }
+    },
+    {
+      "caseId": "setup-node",
+      "model": "flash",
+      "stage": "static",
+      "decision": "unknown",
+      "accepted": false,
+      "frozen": "consistent",
+      "previouslyShown": false,
+      "review": {
+        "status": "conflict",
+        "resolved": [],
+        "remaining": [],
+        "flags": [
+          {
+            "code": "entry_change_invented",
+            "quote": "入口 uuid 以 require 模式列入变更",
+            "level": "conflict"
+          }
+        ]
+      },
+      "summary": {
+        "source": "host",
+        "status": "rejected",
+        "text": "uuid 9.0.1 → 11.1.0，静态分析。未取得通过核验的结构化结果，不给出结论。不能据此确认调用已执行或升级整体安全。"
+      }
+    },
+    {
+      "caseId": "setup-node",
+      "model": "glm",
+      "stage": "static",
+      "decision": "unknown",
+      "accepted": true,
+      "frozen": "consistent",
+      "previouslyShown": true,
+      "review": {
+        "status": "consistent",
+        "resolved": [],
+        "remaining": [],
+        "flags": []
+      },
+      "summary": {
+        "source": "host",
+        "status": "abstained",
+        "text": "uuid 9.0.1 → 11.1.0，静态分析。保留弃答，现有主张不足以判断升级影响。不能据此确认调用已执行或升级整体安全。"
+      }
+    },
+    {
+      "caseId": "stale",
+      "model": "flash",
+      "stage": "static",
+      "decision": "unknown",
+      "accepted": true,
+      "frozen": "consistent",
+      "previouslyShown": true,
+      "review": {
+        "status": "consistent",
+        "resolved": [],
+        "remaining": [],
+        "flags": []
+      },
+      "summary": {
+        "source": "host",
+        "status": "abstained",
+        "text": "semver 7.3.8 → 7.4.0，静态分析。保留弃答，现有主张不足以判断升级影响。不能据此确认调用已执行或升级整体安全。"
+      }
+    },
+    {
+      "caseId": "stale",
+      "model": "glm",
+      "stage": "static",
+      "decision": "unknown",
+      "accepted": true,
+      "frozen": "conflict",
+      "previouslyShown": false,
+      "review": {
+        "status": "consistent",
+        "resolved": [
+          {
+            "code": "release_mismatch",
+            "quote": "无具体入口变更或已核实发布说明及对应绑定"
+          }
+        ],
+        "remaining": [],
+        "flags": []
+      },
+      "summary": {
+        "source": "host",
+        "status": "abstained",
+        "text": "semver 7.3.8 → 7.4.0，静态分析。保留弃答，现有主张不足以判断升级影响。不能据此确认调用已执行或升级整体安全。"
+      }
+    },
+    {
+      "caseId": "js-wacz",
+      "model": "flash",
+      "stage": "public",
+      "decision": "regression",
+      "accepted": true,
+      "frozen": "consistent",
+      "previouslyShown": true,
+      "review": {
+        "status": "review",
+        "resolved": [],
+        "remaining": [],
+        "flags": [
+          {
+            "code": "unverified_named_import",
+            "quote": "局限在于未验证 glob.sync 具名导入的运行时行为",
+            "level": "review"
+          }
+        ]
+      },
+      "summary": {
+        "source": "host",
+        "status": "supported",
+        "text": "glob 8.1.0 → 10.3.3，公开 load 检查。原锁两次通过，目标锁两次失败，index.js:9 重复出现新增诊断，确认本检查下的回归。该入口的默认导出不可用（default_unavailable）。index.js:222 仍是静态候选。不能据此确认调用已执行或升级整体安全。"
+      }
+    },
+    {
+      "caseId": "js-wacz",
+      "model": "glm",
+      "stage": "public",
+      "decision": "regression",
+      "accepted": true,
+      "frozen": "consistent",
+      "previouslyShown": true,
+      "review": {
+        "status": "consistent",
+        "resolved": [],
+        "remaining": [],
+        "flags": []
+      },
+      "summary": {
+        "source": "host",
+        "status": "supported",
+        "text": "glob 8.1.0 → 10.3.3，公开 load 检查。原锁两次通过，目标锁两次失败，index.js:9 重复出现新增诊断，确认本检查下的回归。该入口的默认导出不可用（default_unavailable）。index.js:222 仍是静态候选。不能据此确认调用已执行或升级整体安全。"
+      }
+    },
+    {
+      "caseId": "setup-go",
+      "model": "flash",
+      "stage": "public",
+      "decision": "passed",
+      "accepted": true,
+      "frozen": "consistent",
+      "previouslyShown": true,
+      "review": {
+        "status": "consistent",
+        "resolved": [],
+        "remaining": [],
+        "flags": []
+      },
+      "summary": {
+        "source": "host",
+        "status": "supported",
+        "text": "semver 7.5.4 → 7.7.2，公开 typecheck 检查。原锁和目标锁各两次检查均通过。src/installer.ts:352 仅为相关静态调用位置。不能据此确认调用已执行或升级整体安全。"
+      }
+    },
+    {
+      "caseId": "setup-go",
+      "model": "glm",
+      "stage": "public",
+      "decision": "passed",
+      "accepted": true,
+      "frozen": "consistent",
+      "previouslyShown": true,
+      "review": {
+        "status": "consistent",
+        "resolved": [],
+        "remaining": [],
+        "flags": []
+      },
+      "summary": {
+        "source": "host",
+        "status": "supported",
+        "text": "semver 7.5.4 → 7.7.2，公开 typecheck 检查。原锁和目标锁各两次检查均通过。src/installer.ts:352 仅为相关静态调用位置。不能据此确认调用已执行或升级整体安全。"
+      }
+    },
+    {
+      "caseId": "checkout",
+      "model": "flash",
+      "stage": "public",
+      "decision": "unknown",
+      "accepted": true,
+      "frozen": "consistent",
+      "previouslyShown": true,
+      "review": {
+        "status": "consistent",
+        "resolved": [],
+        "remaining": [],
+        "flags": []
+      },
+      "summary": {
+        "source": "host",
+        "status": "abstained",
+        "text": "eslint-plugin-jest 25.7.0 → 28.2.0，公开 typecheck 检查。保留弃答，现有主张不足以判断升级影响。不能据此确认调用已执行或升级整体安全。"
+      }
+    },
+    {
+      "caseId": "checkout",
+      "model": "glm",
+      "stage": "public",
+      "decision": "unknown",
+      "accepted": true,
+      "frozen": "conflict",
+      "previouslyShown": false,
+      "review": {
+        "status": "consistent",
+        "resolved": [
+          {
+            "code": "result_mismatch",
+            "quote": "目标锁 28.2.0 两次安装均因 ENOTCACHED 失败"
+          }
+        ],
+        "remaining": [],
+        "flags": []
+      },
+      "summary": {
+        "source": "host",
+        "status": "abstained",
+        "text": "eslint-plugin-jest 25.7.0 → 28.2.0，公开 typecheck 检查。保留弃答，现有主张不足以判断升级影响。不能据此确认调用已执行或升级整体安全。"
+      }
+    },
+    {
+      "caseId": "setup-python",
+      "model": "flash",
+      "stage": "public",
+      "decision": "passed",
+      "accepted": true,
+      "frozen": "consistent",
+      "previouslyShown": true,
+      "review": {
+        "status": "consistent",
+        "resolved": [],
+        "remaining": [],
+        "flags": []
+      },
+      "summary": {
+        "source": "host",
+        "status": "supported",
+        "text": "semver 7.6.0 → 7.7.1，公开 typecheck 检查。原锁和目标锁各两次检查均通过。src/find-graalpy.ts:104 仅为相关静态调用位置。不能据此确认调用已执行或升级整体安全。"
+      }
+    },
+    {
+      "caseId": "setup-python",
+      "model": "glm",
+      "stage": "public",
+      "decision": "passed",
+      "accepted": true,
+      "frozen": "consistent",
+      "previouslyShown": true,
+      "review": {
+        "status": "consistent",
+        "resolved": [],
+        "remaining": [],
+        "flags": []
+      },
+      "summary": {
+        "source": "host",
+        "status": "supported",
+        "text": "semver 7.6.0 → 7.7.1，公开 typecheck 检查。原锁和目标锁各两次检查均通过。src/find-graalpy.ts:104 仅为相关静态调用位置。不能据此确认调用已执行或升级整体安全。"
+      }
+    },
+    {
+      "caseId": "setup-node",
+      "model": "flash",
+      "stage": "public",
+      "decision": "passed",
+      "accepted": true,
+      "frozen": "consistent",
+      "previouslyShown": true,
+      "review": {
+        "status": "consistent",
+        "resolved": [],
+        "remaining": [],
+        "flags": []
+      },
+      "summary": {
+        "source": "host",
+        "status": "supported",
+        "text": "uuid 9.0.1 → 11.1.0，公开 typecheck 检查。原锁和目标锁各两次检查均通过。src/distributions/base-distribution.ts:175 仅为相关静态调用位置。不能据此确认调用已执行或升级整体安全。"
+      }
+    },
+    {
+      "caseId": "setup-node",
+      "model": "glm",
+      "stage": "public",
+      "decision": "passed",
+      "accepted": true,
+      "frozen": "conflict",
+      "previouslyShown": false,
+      "review": {
+        "status": "consistent",
+        "resolved": [
+          {
+            "code": "binding_mismatch",
+            "quote": "候选中包含对 uuid v4 的生产调用（id 2）"
+          },
+          {
+            "code": "uncertain_claim",
+            "quote": "不排除其他未运行检查的风险"
+          }
+        ],
+        "remaining": [],
+        "flags": []
+      },
+      "summary": {
+        "source": "host",
+        "status": "supported",
+        "text": "uuid 9.0.1 → 11.1.0，公开 typecheck 检查。原锁和目标锁各两次检查均通过。src/distributions/base-distribution.ts:175 仅为相关静态调用位置。不能据此确认调用已执行或升级整体安全。"
+      }
+    },
+    {
+      "caseId": "stale",
+      "model": "flash",
+      "stage": "public",
+      "decision": "unknown",
+      "accepted": true,
+      "frozen": "conflict",
+      "previouslyShown": false,
+      "review": {
+        "status": "consistent",
+        "resolved": [
+          {
+            "code": "release_mismatch",
+            "quote": "无入口变更或已核实发布说明"
+          }
+        ],
+        "remaining": [],
+        "flags": []
+      },
+      "summary": {
+        "source": "host",
+        "status": "abstained",
+        "text": "semver 7.3.8 → 7.4.0，公开 typecheck 检查。保留弃答，现有主张不足以判断升级影响。不能据此确认调用已执行或升级整体安全。"
+      }
+    },
+    {
+      "caseId": "stale",
+      "model": "glm",
+      "stage": "public",
+      "decision": "unknown",
+      "accepted": true,
+      "frozen": "consistent",
+      "previouslyShown": true,
+      "review": {
+        "status": "consistent",
+        "resolved": [],
+        "remaining": [],
+        "flags": []
+      },
+      "summary": {
+        "source": "host",
+        "status": "abstained",
+        "text": "semver 7.3.8 → 7.4.0，公开 typecheck 检查。保留弃答，现有主张不足以判断升级影响。不能据此确认调用已执行或升级整体安全。"
+      }
+    }
+  ]
+}

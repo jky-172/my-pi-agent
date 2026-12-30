@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\n  \"cause\": \"insufficient\",\n  \"check\": \"none\",\n  \"decision\": \"unknown\",\n  \"explanation\": \"所选位置 1 为 index.js 第 2 行第 8 列对入口 onetime 默认导出的 import，位置 2 为 index.js 第 5 行第 23 列对同一默认导出的调用，二者均为生产代码，但变更列表未给出具体入口变更且发布说明无证据，故仅能确认静态导入与调用存在，无法推断升级后的运行行为。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [1, 2],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 537,
+    "output": 932,
+    "total": 1469,
+    "cachedInput": 0,
+    "reasoning": 784
+  },
+  "microCny": 3040,
+  "bodyHash": "a9dff1f501537d857f4fbac45daafd88d8268129fba201b71f31c2274976e3c0",
+  "strippedHash": "898451162fce61d060d39982d52a387850092b513cb1e1482eededf6e74f82d7",
+  "bytes": 3390,
+  "ms": 16804
+}

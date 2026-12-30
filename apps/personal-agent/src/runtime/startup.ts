@@ -8,6 +8,11 @@ import { openNodeSqliteStorage } from "@earendil-works/pi-durable/storage/sqlite
 import { analysisRequests } from "../analysis/requests.ts";
 import { AnalysisError, demoAccess } from "../analysis/snapshots.ts";
 import { type AnalysisTrace, createDependencyAnalysisTask, type ToolPolicy } from "../analysis/task.ts";
+import { PendingEvolution } from "../evolution/registry.ts";
+import { evolution } from "../evolution/service.ts";
+import { createEvolutionTask } from "../evolution/task.ts";
+import type { ValidationAuthority } from "../evolution/validation.ts";
+import { feedback } from "../feedback/feedback.ts";
 import { inbox } from "../inbox/notifications.ts";
 import { createReminder, type Event, type Step } from "../reminder.ts";
 import { type SchedulerOptions, scheduler } from "../scheduler/scheduler.ts";
@@ -27,6 +32,7 @@ export type Lifecycle =
 	| "guard_released";
 
 type Options = {
+	validationAuthority?: ValidationAuthority;
 	tools?: ToolPolicy;
 	scheduler?: Omit<SchedulerOptions, "signal">;
 	signal?: AbortSignal;
@@ -35,6 +41,8 @@ type Options = {
 	observe?: (event: Lifecycle, elapsedMs?: number) => void;
 };
 export type Agent = Omit<ReturnType<typeof analysisRequests>, "admit"> & {
+	evolution: Omit<ReturnType<typeof evolution>, "recordSignal" | "admit">;
+	feedback: ReturnType<typeof feedback>;
 	subscriptions: ReturnType<typeof subscriptions>;
 	scheduler: ReturnType<typeof scheduler>;
 	inbox: ReturnType<typeof inbox>;
@@ -49,6 +57,8 @@ export async function requireManualSession(harness: Harness) {
 	if ((await harness.snapshot(Subscriptions, context))?.items.length)
 		throw new AnalysisError("scope_denied", "subscription_host_required");
 	if (await harness.snapshot(Workbench, context)) throw new AnalysisError("scope_denied", "workbench_host_required");
+	if (await harness.snapshot(PendingEvolution, context))
+		throw new AnalysisError("scope_denied", "learning_host_required");
 }
 
 export function runService(
@@ -105,7 +115,15 @@ export async function withAgent<T>(
 			},
 			policy,
 		);
-		reminder.registry.install(defineExtension({ name: "dependency-analysis", tasks: [analysis] }));
+		const now = options.scheduler?.now ?? Date.now;
+		const review = createEvolutionTask(
+			guard.directory,
+			policy,
+			() => opened,
+			now,
+			options.validationAuthority?.ledger,
+		);
+		reminder.registry.install(defineExtension({ name: "dependency-analysis", tasks: [analysis, review] }));
 		storage = await openNodeSqliteStorage(join(guard.directory, "session.sqlite"));
 		observe?.("storage_opened");
 		const opened = await Harness.open(
@@ -117,10 +135,22 @@ export async function withAgent<T>(
 		observe?.("harness_ready");
 		signal?.throwIfAborted();
 		const { admit, ...requests } = analysisRequests(opened, analysis, guard.directory, policy, observation);
-		const checks = scheduler(opened, guard.directory, policy, admit, {
-			...options.scheduler,
-			signal,
-		});
+		const {
+			recordSignal,
+			admit: admitLearning,
+			...learning
+		} = evolution(opened, guard.directory, policy, review, now, options.validationAuthority);
+		const checks = scheduler(
+			opened,
+			guard.directory,
+			policy,
+			admit,
+			{
+				...options.scheduler,
+				signal,
+			},
+			admitLearning,
+		);
 		try {
 			return await use({
 				authorize: (scope) => (policy.authorize ?? demoAccess)(scope),
@@ -128,7 +158,9 @@ export async function withAgent<T>(
 				harness,
 				enqueue: (input) => reminder.enqueue(opened, input),
 				...requests,
-				subscriptions: subscriptions(opened, guard.directory, policy, options.scheduler?.now ?? Date.now),
+				subscriptions: subscriptions(opened, guard.directory, policy, now),
+				evolution: learning,
+				feedback: feedback(opened, guard.directory, policy, recordSignal),
 				scheduler: checks,
 				inbox: inbox(opened, guard.directory, policy),
 			});

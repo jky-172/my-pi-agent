@@ -1,0 +1,13 @@
+{
+	"sourceType": "real",
+	"packageName": "yaml",
+	"release": {
+		"repository": "eemeli/yaml",
+		"releaseId": 387316667,
+		"tagName": "v2.9.1",
+		"publishedAt": "2026-09-11T20:29:18Z",
+		"releaseUrl": "https://github.com/eemeli/yaml/releases/tag/v2.9.1",
+		"rawBody": "- Limit recursive merge aliases (#685, #713)\r\n- Simplify line unfolding during quoted string parsing (#714)",
+		"collectedAt": "2026-12-13T07:08:09Z"
+	}
+}

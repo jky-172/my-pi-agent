@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"package_entry\",\"check\":\"none\",\"decision\":\"risk\",\"explanation\":\"入口 @multiformats/multiaddr 13.0.1 移除了命名导出 protocols，生产文件 dist/src/autonat.js 第 9 行导入并在第 280 行调用该绑定，构成具体入口变更证据；但无发布说明核实且缺少运行日志，实际加载或运行影响未验证。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,4],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 678,
+    "output": 1136,
+    "total": 1814,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3724,
+  "bodyHash": "1fd9a04e50a4d7f543002836dc9e79a8cf6fa3832f6f4a8e3eab87a69feabfc0",
+  "strippedHash": "02ee849836e419012195fab6dd487abbe2cba414c7187792002b3095c5d3ee56",
+  "bytes": 3957,
+  "ms": 23034
+}

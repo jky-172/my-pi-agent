@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\n  \"cause\": \"insufficient\",\n  \"check\": \"typecheck\",\n  \"decision\": \"unknown\",\n  \"explanation\": \"原锁与目标锁各两次 typecheck 均以 exit 0 通过，但候选列表为空且无入口变更或已核实发布说明，缺少相关绑定证据，无法给出 passed 或 risk 结论。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 583,
+    "output": 907,
+    "total": 1490,
+    "cachedInput": 0,
+    "reasoning": 800
+  },
+  "microCny": 3006,
+  "bodyHash": "c1f4001260732a22a5a388d23ae5a78bd12e70bbde98864e1dc0d13f8e80ec8d",
+  "strippedHash": "d5a01018f9c6700fc261cbc71b16b4e979ee4f76eaf4727de4a5ba839478a62d",
+  "bytes": 3542,
+  "ms": 16273
+}

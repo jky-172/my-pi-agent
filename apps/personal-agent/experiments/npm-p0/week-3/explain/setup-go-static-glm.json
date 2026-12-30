@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"无日志且无具体入口变更，发布说明仅涉及 inc 行为而代码未绑定该导出，故无法归因；ids 覆盖两处生产入口 import 及 satisfies 调用以供复核。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,14],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 949,
+    "output": 1110,
+    "total": 2059,
+    "cachedInput": 0,
+    "reasoning": 1020
+  },
+  "microCny": 38672,
+  "bodyHash": "0e18fc80db3aeb88ff6581b32b9c07bdda27e9f1a216e19464699d1bbf23bd34",
+  "strippedHash": "b9cb0143a76d94d9b70f6bde739f552341d325d140fc8aaca0f78376bfc0075f",
+  "bytes": 4856,
+  "ms": 11465
+}

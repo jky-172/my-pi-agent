@@ -1,0 +1,12 @@
+{
+  "reader-c.txt": "46c83762cfd7b307460f140828d540de4cba0451ec8de3b457e1cc6165b99a26",
+  "reader-d.txt": "d4a325a017b7fcff55ad7c77fab2bd1dade49d53a60a9904ed7c4393fdbd285d",
+  "findings.json": "fe710902c43bd89396f4f7b4c217ceb25bf94ad6ea4a11c46b3c5393a3578a0c",
+  "first-pass.json": "e1ba316ee6825d5d4b2daf44873a58652d652e04acb082bf2d2207227e198b53",
+  "summary.json": "4949eefdd8d521ffefe11193aaa97f335523a8b0375d2ca9004c76cd1dd44e1f",
+  "rows.json": "7db78432a7b7ffceec74efad3b252549cbfff7b5bec569d74d23f12ed4f3873b",
+  "audit.json": "67f2e2ccc4e55887fd95e1c03b33110c6e75e7326abd757ab47edf8887ecac76",
+  "regressions.json": "5118e180d268183127539c0afb8c4799597090572481fc089de9bfff9d536f85",
+  "candidate-delta.json": "a19d75742811e233e8d2a2bc6e3c871ab4ec9b199528d79b5c8e5c7c2db842ca",
+  "setup-go.json": "b5457bec31aa5f59861c5e611a4c676b892dab1730b9873366d7cbc04ad0669d"
+}

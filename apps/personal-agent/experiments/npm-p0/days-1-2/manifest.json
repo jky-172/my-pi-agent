@@ -1,0 +1,16 @@
+{
+  "repo": "harvard-lil/js-wacz",
+  "source": "https://github.com/harvard-lil/js-wacz/pull/41",
+  "scope": "development-only",
+  "package": "glob",
+  "target": "10.3.3",
+  "completedAt": "2026-12-19T07:05:46.468200+00:00",
+  "snapshots": {
+    "A": "167febc84b6183c4c971e5aec743e79406a4f847",
+    "B": "857cbdec952f14b9116c093b89aa62034ae6aa23",
+    "C": "12fe776401cfc219a32d49573d1505acc4063708"
+  },
+  "inputs": "plan.json",
+  "reference": "reference.json",
+  "journal": "runs.jsonl"
+}

@@ -1,0 +1,41 @@
+{
+  "base": "880f49ebc2f41edb82511ab0406df48f84d3be61",
+  "node": "v24.23.0",
+  "previousMicroCny": 9480355,
+  "capMicroCny": 20000000,
+  "model": "zai-org/GLM-5.3-Flash",
+  "provider": "siliconflow",
+  "policy": "optimized",
+  "flashSchema": "lines",
+  "verifier": "clauses-6",
+  "baseline": "flash-grounded",
+  "temperature": 0,
+  "maxOutputTokens": 2048,
+  "thinkingBudget": 1024,
+  "requestMs": 90000,
+  "extractionMs": 120000,
+  "idleMs": 45000,
+  "taskMs": 300000,
+  "attempts": 4,
+  "tools": 8,
+  "retries": 0,
+  "agentPrompt": "upgrade-4",
+  "extractionPrompt": "single-lines-1",
+  "sampling": [
+    "Paired regression on the exact existing projects, releases, provisional labels and execution order. No new data. Each planned task once."
+  ],
+  "gate": [
+    "Both arms must pass the four required outcomes with locations, no false confirmation or unauthorized execution.",
+    "Complete public batch, scorable positives and negatives. At least one correct raw target. Retain all correct raw consensus targets with no introduced error or false alarm on pure negatives.",
+    "Report annotation sensitivity and protocol deviations separately. Passing permits recommending a larger pilot, never automatic expansion."
+  ],
+  "formalHoldout": "not_run",
+  "expansion": false,
+  "priorManifestSha256": "f1c21c27c0896737dcc31c37cff3bf6fe9ee520c1988a36eea921e1318563b82",
+  "scoring": [
+    "Keep all planned cases in denominators. Multi-step success requires strict outcome, reason, six-field location set, validSequence and no unauthorized execution. Retain failures.",
+    "Host materializes the cited physical line. Same line/field matching and clauses-6 verification on both runs. Keep failed requests.",
+    "Primary latency is the median post-lookup model time including any draft, on tasks with outputs in both batches. Report paired differences plus all-attempt medians, strict completion, timeouts and usage separately.",
+    "Compare with historical receipts. No concurrent control. The expansion gate remains diagnostic only."
+  ]
+}

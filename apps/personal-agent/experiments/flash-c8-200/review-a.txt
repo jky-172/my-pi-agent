@@ -1,0 +1,200 @@
+G001 6:behavior 7:behavior 8:behavior | 修复尾反斜杠时两种占位符处理及 SET 空白识别
+G002 3:behavior | 索引路径段改为精确匹配
+G003 16:breaking | 原生 ESM 要求 inquirer 至少为 v9
+G004 1:? | raw API 变化触发大版本更新，但未指明是否不兼容
+G005 - | 新增 verbose 设置及更新依赖
+G006 - | 发布目录修正未说明具体类型错误或兼容影响
+G007 12:breaking | 明示迁移到 JSON-Schema draft-06 破坏兼容
+G008 1:behavior:Static | 全屏清除后保留 Static 最后一行，坐标为新增信息
+G009 - | 扩展 Sinon 兼容范围
+G010 - | 说明适用版本及更新依赖，未说明收紧要求
+G011 9:behavior | 保护驱动内部文件并调整 Content-Length 信任策略
+G012 5:behavior:waitFor 6:behavior | 超时打印出错时清理计时器，输入框变更事件带选区
+G013 - | 改用 Map 提速
+G014 3:behavior | 调整名称计算结果以提高准确性
+G015 5:behavior | 修复监视模式下重新编译未再次修改文件的问题
+G016 - | 构建注释位置修正，未说明兼容性影响
+G017 5:behavior 6:behavior 7:behavior | 修复空属性时的 id、注释边界与交换子节点后的父级
+G018 2:behavior 3:behavior | 修复嵌套标量子查询求值和异步来源的 WITH
+G019 - | 增加多款模型快速模式的计价支持
+G020 - | 新增导出及未说明效果的类型优化
+G021 - | 新增容器配置能力
+G022 - | 增加 Vitest 5 支持
+G023 3:behavior 5:behavior 7:behavior | 更正解构计数、重复导出报告及字面量对象误判
+G024 2:behavior | 修复两处回调错误类型推断，未明确独立导出
+G025 2:behavior | 依赖遍历仅从项目声明的包开始
+G026 3:behavior | 修正 contextQueries 遇到可能为 undefined 的值时失效
+G027 - | 缩减依赖与包体积，准备使用 yarn
+G028 2:behavior 3:behavior | 首次导入和交互式安装时默认出现提示
+G029 - | 仅提到代理相关模拟工具修复，未说明表现
+G030 2:behavior 3:behavior | 监听时处理 551 命令的问题及线程类型错误提示有明确线索
+G031 3:behavior:sortByReference | 排序时不再错误报告已过滤的引用
+G032 - | 新增数字分隔符和排序区域配置
+G033 - | 类型、凭据支持及依赖更新
+G034 1:behavior | 修复特定情况下无法解析 package.json
+G035 - | 版本误增并新增类型
+G036 2:behavior | 修复 unstorage 返回对象时的处理
+G037 1:behavior | 修复计算属性方法解析回归
+G038 - | 仅升级版本
+G039 4:behavior | 修复块属性应用，构造器替换属于内部实现
+G040 1:behavior | 补充许可证的默认分支变为 main
+G041 - | 为 nodenext 增加类型解析兼容性并更新依赖
+G042 - | 新增自定义键及重构目录
+G043 4:behavior | 修复从 CSF Factories 测试条目保存到故事
+G044 - | 仅说明更换底层随机值实现
+G045 - | 新增粒子形状配置
+G046 4:behavior | 修复自定义动作的可变参数调用
+G047 - | 维护性版本更新未明确最低运行版本变化
+G048 3:behavior:PromisifiedConnection | 修复 PromisifiedConnection 类型未导出
+G049 3:? | 明示 Node.js 版本要求有变，无法判断放宽还是收紧
+G050 - | 未具体说明改进效果
+G051 2:behavior | 修复分块编码处理
+G052 - | 格式调整与恢复包清单
+G053 6:behavior | 修复配置模式遗漏 openapiGeneratorIgnoreList 的问题
+G054 - | 新增钩子、复用选项类型及补充示例
+G055 3:behavior:LegacyESLint | 修复错误的 LegacyESLint 类型
+G056 - | 更新依赖并增加逐交互断言，未说明既有行为有变
+G057 4:behavior 5:behavior | 修正规则检查的表达式范围及多参数误报
+G058 3:behavior:createBlobTempStream 4:behavior:createOPFSTempStream 4:behavior:createSyncAccessHandleTempStream | 修复流替代实现导致的失败或挂起，以及缺少随机 UUID 时的临时文件命名
+G059 2:behavior | 元素移除或销毁后清理计时器并完成移除动画
+G060 1:breaking 2:behavior | 明示错误处理流程不兼容，修复处理器无法解析
+G061 11:breaking | 最低运行版本为 Node.js 22
+G062 - | 仅更新说明文档
+G063 - | 仅说明 DuckDB 基础版本
+G064 1:behavior | 修复指定源映射选项时生成重复注释
+G065 - | 重写并新增日志定制功能
+G066 8:behavior | 修复 dryRun 时的空指针异常
+G067 - | 依赖升级及未说明细节的上游同步
+G068 5:behavior | 请求键考虑 baseURL 并修正重试适配器解析
+G069 - | 仅笼统说明恢复旧实现行为，未交代具体表现
+G070 - | 发布流程更新锁文件
+G071 3:behavior 4:behavior 5:behavior | 修复输入框外边距、登录标签背景和底部工具栏占位
+G072 - | 新增测试属性与多实例支持，另有测试修复
+G073 1:behavior 2:breaking | 避免采用过期样式，停止兼容 IE
+G074 3:behavior | 修复取消时待处理状态的界面更新
+G075 - | 新增同步复制选项
+G076 2:breaking | 聊天功能迁到独立包，提交明示不兼容
+G077 - | 增加 TypeScript 6 支持
+G078 3:behavior | Bun 运行时抛出的错误信息变得更具体
+G079 - | 仅致谢
+G080 6:behavior | 请求失败后翻译加载可恢复
+G081 5:behavior | 恢复嵌套元素及 Shadow DOM 滚动
+G082 - | 新增自定义 multer 实例支持及依赖升级
+G083 - | 新增两类规则
+G084 2:behavior | 修复访问 window 导致的服务端渲染错误
+G085 1:behavior | 修复 ESM 导入报错
+G086 - | 包构建元数据和依赖更新
+G087 - | 跟踪实现和内部打包排除规则调整，未说明兼容影响
+G088 - | 仅新增连接认证及传输配置
+G089 1:behavior | 修复 D.get 签名，未给出独立导出
+G090 3:behavior 4:behavior | 补齐遗漏配置键并修正旧策略前缀归一化
+G091 - | 仅说更新导出和依赖，缺少具体变化
+G092 1:behavior | 修复无法用月份零设置一月
+G093 - | 增加原始密钥导入导出并去除内部依赖
+G094 1:behavior | 包入口解析声明从 main 切换到 exports
+G095 1:behavior | 修复超时处理
+G096 - | 仅更新解析器依赖，未明确使用者兼容要求
+G097 - | 扩展参数和链式调用，其余改进无具体效果
+G098 2:behavior 3:behavior 4:breaking | 修复编码网址及邮件端口解析，接口和插件要求精确版本
+G099 - | 补充具体类型，未指明现有错误或不兼容
+G100 4:behavior 5:behavior:findIndex | 修复 undefined 输入处理和 findIndex 类型声明
+G101 1:behavior | null 类型修复由自动执行改为建议
+G102 2:behavior | 修复剔除跳过测试后的计数
+G103 - | 新增复制边的开关
+G104 5:behavior | 修复缓冲不足时连续调用入队方法导致的乱序
+G105 - | 延迟构建属于内部优化，另新增工厂共享能力
+G106 3:breaking | 浏览器版本切换到 ES 模块格式
+G107 - | 新增 getWeek 方法
+G108 1:behavior | 修复 CommonJS 项目采用 node16 解析时的类型导入
+G109 1:breaking 3:behavior 4:behavior | 要求 Node.js 至少 10.12，修正关闭事件次数及归档解析和解压失败
+G110 - | 依赖及打包工具更新，新增默认导出
+G111 2:behavior | 修正误用 toBlob 的位置，未明示公开接口改名
+G112 - | 新增 JSON Schema 规范
+G113 6:breaking | 明示编译目标改为 es2018 破坏兼容
+G114 3:behavior | 修复带特殊字符的应用名无法正确写回签名元数据
+G115 - | 扩展变量依赖列表和工厂支持
+G116 3:removal 5:behavior | 移除已弃用的属性类型并修复网页端方法调用异常
+G117 - | 刷新下载趋势文档和版本
+G118 - | 仅致谢
+G119 - | 仅涉及内部对象的打包裁剪和版本更新
+G120 1:behavior | 状态码达到 400 时不再缓存
+G121 2:behavior | 修复指定 React Native 环境下的构建错误，兼容表未说明收紧
+G122 3:breaking | 新增使用方须满足的 vite 对等依赖
+G123 2:behavior | keyof 结果去除 undefined，类型名仅用组合缩写表示
+G124 - | 仅指向变更日志
+G125 - | 补发已有标签，未列变化
+G126 - | 更新依赖并新增按展开运算符分组排序
+G127 2:behavior | 修复 Node.js 7 的弃用警告
+G128 6:behavior | 修复代理中的异步错误处理
+G129 6:behavior | 修复 RN81 接口警告
+G130 - | 新增图片缩放限制选项
+G131 6:behavior | 修正 margin-trim 的语法数据
+G132 - | 新增环境变量配置并更新依赖
+G133 1:behavior 2:behavior 3:behavior | 嵌套滚动时返回实例，滚动状态复位，动画在半像素内完成
+G134 - | 列举新增能力，未说明具体故障
+G135 - | 新增提交时间格式化
+G136 - | 仅新增两个函数，路径问题指向旧版本
+G137 1:behavior | 后备策略由长轮询改为变更事件
+G138 - | 内部弃用及类型修复未说明公开影响
+G139 - | 撤回 ESM 导入变更
+G140 - | 新增禁用菜单选项
+G141 - | 增加表情数据
+G142 2:behavior 3:behavior | 忽略空目录并修复 musl 检测
+G143 - | 新增大小写工具并升级测试依赖
+G144 3:behavior 4:behavior | 修复三元和短路表达式中特定配置下的断言误报
+G145 1:behavior | 默认输出扩展名由 .scss.d.ts 变为 .d.scss.ts
+G146 - | 未给出小错误的具体表现
+G147 1:behavior | 修复过滤器的管道传输
+G148 2:breaking 3:breaking | 默认请求标识改用 UUID v4 并要求 Node.js 至少 16
+G149 - | 新增本地存储配置支持
+G150 3:behavior | 修复不同区域设置下的日期归一化
+G151 - | 未说明具体 TypeScript 声明错误
+G152 - | 增加 aplic 支持
+G153 3:behavior | 样式键拼写错误触发开发警告或严格模式异常
+G154 7:behavior | 修复声明文件与 React 18 对等依赖下限的兼容性
+G155 4:behavior | 重复表头改名影响解析输出，未指名接口改名
+G156 3:behavior | 修复链接选项卡手动输入添加链接的问题
+G157 5:behavior 6:behavior | 保留独立声明验证和嵌套模拟导入作用域
+G158 - | 扩大默认导出声明支持范围，未说明具体误判
+G159 - | 新增移动及触摸设备支持
+G160 3:behavior | 修复严格导入时的模块解析
+G161 - | 仅笼统说明汇集错误修复
+G162 - | 新增 OpenAPI 3.1 类型列表支持
+G163 - | 仅更新底层库
+G164 3:behavior | 修复选项被错误标注为必填
+G165 - | 仅迁移到 TypeScript
+G166 - | 修订文档措辞
+G167 - | 删除编译器内部设置
+G168 6:behavior:format | 格式化改为从右分组并保留一位校验码
+G169 1:behavior | 找不到平台工具时显示提示而非崩溃
+G170 - | 新增属性并扩展 Rollup 支持范围
+G171 5:behavior | 修复 CDP 按来源清除存储
+G172 - | 仅指出内部变量未赋值，未说明可观察影响
+G173 - | 未说明具体错误
+G174 1:breaking | 明示 Node.js 最低版本升至 10
+G175 - | 仅升级依赖并引用外部说明
+G176 2:behavior | 修复滚动条空隙尺寸
+G177 - | 容器构建优化及依赖升级
+G178 - | 只撤回注释和默认导出改动
+G179 2:behavior | 修正 KeyEntry 的 chain 属性类型
+G180 2:breaking | 类型访问入口发生不兼容变化，未列具体类型名
+G181 7:behavior | 修复页面滚动时菜单浮动问题
+G182 - | 新增模块构建及协议常量
+G183 6:behavior | 规则建议始终加括号以保留表达式语义
+G184 3:behavior 4:behavior | 修复更新被阻塞及 module.hot 为假值时的回退
+G185 - | 仅说同步日期和片段长度限制，未说明具体变化
+G186 3:behavior | 处理器过滤原始文件中的 SSR 禁用规则警告
+G187 1:behavior | 日期归一化到 UTC 正午
+G188 5:breaking 6:breaking 7:breaking | 停止支持 Node.js 12 和 14，下限提升为 16
+G189 - | 新增带截断的响应日志功能
+G190 2:behavior 3:behavior | 修正空数组记录处理并补齐对应类型声明
+G191 3:behavior | 修复 SVG 内嵌本地图片绕过访问策略
+G192 3:behavior | 右方向键将焦点移向输入框
+G193 - | 仅补充 README
+G194 6:behavior | 已有 toJSON 的错误对象不再重复添加该方法
+G195 2:behavior:CustomTransformer 3:behavior 4:behavior | 修正转换器类型、详情标签后的换行及表格末尾多余值
+G196 5:behavior 6:behavior 7:behavior 8:behavior | 修复路由保留、异常后渲染、参数类型和路由变更时重新挂载
+G197 4:behavior | 检出风险时报告问题，仅无风险时打印签名
+G198 3:behavior | 代理异常时清理套接字
+G199 - | 新增视频元数据保留选项
+G200 - | 增加 stylelint 18 支持

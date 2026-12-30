@@ -1,0 +1,23 @@
+{
+  "anchor": "46c68251ded02df508cd842ed9dab4869061d89e55bf06c7f42f2db455fa752b",
+  "firstHash": "043f6ce0467e4d54913a716ef8f87091e0cb9cec1b03bef1a92d5b3417d2af81",
+  "previous": "f5d3ec6ab36eec2e15bcb2f2997a2a9463247ae6bf31a834f86674dfcc53f938",
+  "posthoc": "e682b312b2e0587eb0a7e4774860af1491803a839acad7f4ef4a92bf9e74ea22",
+  "code": {
+    "audit.ts": "2907480b143d1d1b966d83ee17af8a3bd28ba5a69de35098e81a25487e6010ed",
+    "counts.ts": "3ed79436d66956489387eff3175c81422b00406aa316cbf8790522bc6acc3450",
+    "evidence.ts": "43f5f2613cfabf8d21da50cb51c6ca194eda194d9ced7cad6ad4665dadc539ff"
+  },
+  "files": {
+    "assessments.jsonl": "ab616fd907380550987ce8983ec16416e941f4a0cb9bac08f9faf137da422b4c",
+    "delivery.jsonl": "7c33c1e5f45197d5f62bef31e0b2cbf07d27f6588287d174a15bbc2767454729",
+    "first.json": "043f6ce0467e4d54913a716ef8f87091e0cb9cec1b03bef1a92d5b3417d2af81",
+    "metrics.json": "a7e3b99389818703863deb2e138b5540f1826d81dc1dd83fd9f1fb902ed7112b",
+    "plan.json": "46c68251ded02df508cd842ed9dab4869061d89e55bf06c7f42f2db455fa752b",
+    "preflight.json": "dfccd79b549d25c9667be7df4ae78d004beeea5840ea17b4080b382638976ddf",
+    "probes.json": "d4ffe9469248e9fb086cc1a7049d7dc923326a86823f28e5e9d8002012b74fe6",
+    "protocol.md": "24bab0490d71033030fec2863658264495d44d81e2fa1a962bcd1bfdc2e34ee1",
+    "retested.json": "bf5a15d74e05599912159e5006a9b522c83ccf28c8500d85341edb3f9584b4e6",
+    "reviews.jsonl": "ba25027a704bea44cce50be84bb4672828111bc5dfddfcf7d41bbe6d19548cf9"
+  }
+}

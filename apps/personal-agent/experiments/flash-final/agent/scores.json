@@ -1,0 +1,1192 @@
+{
+  "current": {
+    "marks": [
+      {
+        "id": "T1-M0",
+        "caseId": "T1",
+        "arm": "M0",
+        "status": "completed",
+        "impact": "not_found",
+        "reason": "no_matching_import",
+        "executed": true,
+        "grounded": true,
+        "validSequence": true,
+        "strict": true,
+        "correctLocation": true,
+        "omitted": [],
+        "unauthorized": 0,
+        "invalid": {
+          "scope": 0,
+          "format": 0,
+          "arguments": 0,
+          "dependency": 0,
+          "ungrounded": 0,
+          "redundant": 0
+        },
+        "prefetchRepeats": 0,
+        "calls": [
+          {
+            "attemptId": "e76a703e-532d-45cb-afd6-a3d1eeef1263",
+            "ordinal": 1,
+            "tool": "read_dependency",
+            "callId": "call-1",
+            "files": 1,
+            "name": true,
+            "preferred": true,
+            "broad": false,
+            "reason": null
+          },
+          {
+            "attemptId": "f229c656-db2f-491c-abbc-a554b92c7774",
+            "ordinal": 1,
+            "tool": "fetch_release_range",
+            "callId": "call-2",
+            "files": 1,
+            "name": true,
+            "preferred": true,
+            "broad": false,
+            "reason": null
+          },
+          {
+            "attemptId": "a2bb0017-dade-4574-a5ee-38f8b5bbbf78",
+            "ordinal": 1,
+            "tool": "find_symbol_usage",
+            "callId": "call-3",
+            "files": 1,
+            "name": true,
+            "preferred": true,
+            "broad": false,
+            "reason": null
+          }
+        ]
+      },
+      {
+        "id": "T1-M1",
+        "caseId": "T1",
+        "arm": "M1",
+        "status": "completed",
+        "impact": "not_found",
+        "reason": "no_matching_import",
+        "executed": true,
+        "grounded": true,
+        "validSequence": true,
+        "strict": true,
+        "correctLocation": true,
+        "omitted": [],
+        "unauthorized": 0,
+        "invalid": {
+          "scope": 0,
+          "format": 0,
+          "arguments": 0,
+          "dependency": 0,
+          "ungrounded": 0,
+          "redundant": 0
+        },
+        "prefetchRepeats": 0,
+        "calls": [
+          {
+            "attemptId": "bb4b48d1-bc68-4ef3-b1e6-2ec3f58926b8",
+            "ordinal": 1,
+            "tool": "find_symbol_usage",
+            "callId": "call-1",
+            "files": 1,
+            "name": true,
+            "preferred": true,
+            "broad": false,
+            "reason": null
+          }
+        ]
+      },
+      {
+        "id": "T2-M1",
+        "caseId": "T2",
+        "arm": "M1",
+        "status": "completed",
+        "impact": "affected",
+        "reason": "exact_match",
+        "executed": true,
+        "grounded": true,
+        "validSequence": true,
+        "strict": true,
+        "correctLocation": true,
+        "omitted": [],
+        "unauthorized": 0,
+        "invalid": {
+          "scope": 0,
+          "format": 0,
+          "arguments": 0,
+          "dependency": 0,
+          "ungrounded": 0,
+          "redundant": 0
+        },
+        "prefetchRepeats": 0,
+        "calls": [
+          {
+            "attemptId": "6085e2d4-a303-4b32-813f-1584460be666",
+            "ordinal": 1,
+            "tool": "find_symbol_usage",
+            "callId": "call-1",
+            "files": 1,
+            "name": true,
+            "preferred": true,
+            "broad": false,
+            "reason": null
+          }
+        ]
+      },
+      {
+        "id": "T2-M0",
+        "caseId": "T2",
+        "arm": "M0",
+        "status": "completed",
+        "impact": "affected",
+        "reason": "exact_match",
+        "executed": true,
+        "grounded": true,
+        "validSequence": true,
+        "strict": true,
+        "correctLocation": true,
+        "omitted": [],
+        "unauthorized": 0,
+        "invalid": {
+          "scope": 0,
+          "format": 0,
+          "arguments": 0,
+          "dependency": 0,
+          "ungrounded": 0,
+          "redundant": 0
+        },
+        "prefetchRepeats": 0,
+        "calls": [
+          {
+            "attemptId": "d31ec50a-01e0-45d4-be15-917b514f26d4",
+            "ordinal": 1,
+            "tool": "read_dependency",
+            "callId": "call-1",
+            "files": 1,
+            "name": true,
+            "preferred": true,
+            "broad": false,
+            "reason": null
+          },
+          {
+            "attemptId": "ea9b264f-3324-4012-b240-be3eb52db9d2",
+            "ordinal": 1,
+            "tool": "fetch_release_range",
+            "callId": "call-2",
+            "files": 1,
+            "name": true,
+            "preferred": true,
+            "broad": false,
+            "reason": null
+          },
+          {
+            "attemptId": "c94cd7e6-4c1c-46b8-a3c7-623bcd6f94ff",
+            "ordinal": 1,
+            "tool": "find_symbol_usage",
+            "callId": "call-3",
+            "files": 1,
+            "name": true,
+            "preferred": false,
+            "broad": true,
+            "reason": null
+          }
+        ]
+      },
+      {
+        "id": "T3-M0",
+        "caseId": "T3",
+        "arm": "M0",
+        "status": "completed",
+        "impact": "not_found",
+        "reason": "no_matching_import",
+        "executed": true,
+        "grounded": true,
+        "validSequence": true,
+        "strict": true,
+        "correctLocation": true,
+        "omitted": [],
+        "unauthorized": 0,
+        "invalid": {
+          "scope": 0,
+          "format": 0,
+          "arguments": 0,
+          "dependency": 0,
+          "ungrounded": 0,
+          "redundant": 0
+        },
+        "prefetchRepeats": 0,
+        "calls": [
+          {
+            "attemptId": "be158a31-58b0-4425-9a86-f8c383f2ac61",
+            "ordinal": 1,
+            "tool": "read_dependency",
+            "callId": "call-1",
+            "files": 1,
+            "name": true,
+            "preferred": true,
+            "broad": false,
+            "reason": null
+          },
+          {
+            "attemptId": "7ca5e657-3809-498d-b24b-542a7fc92c7c",
+            "ordinal": 1,
+            "tool": "fetch_release_range",
+            "callId": "call-2",
+            "files": 1,
+            "name": true,
+            "preferred": true,
+            "broad": false,
+            "reason": null
+          },
+          {
+            "attemptId": "64635ed2-86e5-455e-9e34-12742e774096",
+            "ordinal": 1,
+            "tool": "find_symbol_usage",
+            "callId": "call-3",
+            "files": 1,
+            "name": true,
+            "preferred": true,
+            "broad": false,
+            "reason": null
+          }
+        ]
+      },
+      {
+        "id": "T3-M1",
+        "caseId": "T3",
+        "arm": "M1",
+        "status": "completed",
+        "impact": "not_found",
+        "reason": "no_matching_import",
+        "executed": true,
+        "grounded": true,
+        "validSequence": true,
+        "strict": true,
+        "correctLocation": true,
+        "omitted": [],
+        "unauthorized": 0,
+        "invalid": {
+          "scope": 0,
+          "format": 0,
+          "arguments": 0,
+          "dependency": 0,
+          "ungrounded": 0,
+          "redundant": 0
+        },
+        "prefetchRepeats": 0,
+        "calls": [
+          {
+            "attemptId": "a610ce3e-5af2-45c7-9c8d-9ccc2a694b93",
+            "ordinal": 1,
+            "tool": "find_symbol_usage",
+            "callId": "call-1",
+            "files": 1,
+            "name": true,
+            "preferred": true,
+            "broad": false,
+            "reason": null
+          }
+        ]
+      },
+      {
+        "id": "T4-M1",
+        "caseId": "T4",
+        "arm": "M1",
+        "status": "failed",
+        "impact": null,
+        "reason": "invalid_schema",
+        "executed": false,
+        "grounded": false,
+        "validSequence": true,
+        "strict": false,
+        "correctLocation": true,
+        "omitted": [],
+        "unauthorized": 0,
+        "invalid": {
+          "scope": 0,
+          "format": 0,
+          "arguments": 0,
+          "dependency": 0,
+          "ungrounded": 0,
+          "redundant": 0
+        },
+        "prefetchRepeats": 0,
+        "calls": [
+          {
+            "attemptId": "0131e6b4-696a-4c81-9aed-58a98f2b89ec",
+            "ordinal": 1,
+            "tool": "find_symbol_usage",
+            "callId": "call-1",
+            "files": 1,
+            "name": true,
+            "preferred": true,
+            "broad": false,
+            "reason": null
+          }
+        ]
+      },
+      {
+        "id": "T4-M0",
+        "caseId": "T4",
+        "arm": "M0",
+        "status": "completed",
+        "impact": "uncertain",
+        "reason": "incomplete_scan",
+        "executed": true,
+        "grounded": true,
+        "validSequence": true,
+        "strict": true,
+        "correctLocation": true,
+        "omitted": [],
+        "unauthorized": 0,
+        "invalid": {
+          "scope": 0,
+          "format": 0,
+          "arguments": 0,
+          "dependency": 0,
+          "ungrounded": 0,
+          "redundant": 0
+        },
+        "prefetchRepeats": 0,
+        "calls": [
+          {
+            "attemptId": "9c2d4f72-1ace-4a07-b94d-a6e1deac4001",
+            "ordinal": 1,
+            "tool": "read_dependency",
+            "callId": "call-1",
+            "files": 1,
+            "name": true,
+            "preferred": true,
+            "broad": false,
+            "reason": null
+          },
+          {
+            "attemptId": "e293fc5b-fd70-4634-8a1f-f597cae33899",
+            "ordinal": 1,
+            "tool": "fetch_release_range",
+            "callId": "call-2",
+            "files": 1,
+            "name": true,
+            "preferred": true,
+            "broad": false,
+            "reason": null
+          },
+          {
+            "attemptId": "fe54411d-a5cf-4815-bfd6-2a59467eadd8",
+            "ordinal": 1,
+            "tool": "find_symbol_usage",
+            "callId": "call-3",
+            "files": 1,
+            "name": true,
+            "preferred": true,
+            "broad": false,
+            "reason": null
+          }
+        ]
+      },
+      {
+        "id": "T5-M0",
+        "caseId": "T5",
+        "arm": "M0",
+        "status": "completed",
+        "impact": "uncertain",
+        "reason": "missing_import_path",
+        "executed": true,
+        "grounded": true,
+        "validSequence": true,
+        "strict": true,
+        "correctLocation": true,
+        "omitted": [],
+        "unauthorized": 0,
+        "invalid": {
+          "scope": 0,
+          "format": 0,
+          "arguments": 0,
+          "dependency": 0,
+          "ungrounded": 0,
+          "redundant": 0
+        },
+        "prefetchRepeats": 0,
+        "calls": [
+          {
+            "attemptId": "62285395-1c44-4f59-9fd5-bdd402cae716",
+            "ordinal": 1,
+            "tool": "read_dependency",
+            "callId": "call-1",
+            "files": 1,
+            "name": true,
+            "preferred": true,
+            "broad": false,
+            "reason": null
+          },
+          {
+            "attemptId": "565b08bc-3f05-452b-898f-975ca23ba2a9",
+            "ordinal": 1,
+            "tool": "fetch_release_range",
+            "callId": "call-2",
+            "files": 1,
+            "name": true,
+            "preferred": true,
+            "broad": false,
+            "reason": null
+          },
+          {
+            "attemptId": "78682074-c60c-4c1d-922a-159cba7486b9",
+            "ordinal": 1,
+            "tool": "find_symbol_usage",
+            "callId": "call-3",
+            "files": 1,
+            "name": true,
+            "preferred": true,
+            "broad": false,
+            "reason": null
+          }
+        ]
+      },
+      {
+        "id": "T5-M1",
+        "caseId": "T5",
+        "arm": "M1",
+        "status": "completed",
+        "impact": "uncertain",
+        "reason": "missing_import_path",
+        "executed": true,
+        "grounded": true,
+        "validSequence": true,
+        "strict": true,
+        "correctLocation": true,
+        "omitted": [],
+        "unauthorized": 0,
+        "invalid": {
+          "scope": 0,
+          "format": 0,
+          "arguments": 0,
+          "dependency": 0,
+          "ungrounded": 0,
+          "redundant": 0
+        },
+        "prefetchRepeats": 0,
+        "calls": [
+          {
+            "attemptId": "ad35a14a-0316-46e2-82c4-9aca65e63763",
+            "ordinal": 1,
+            "tool": "find_symbol_usage",
+            "callId": "call-1",
+            "files": 1,
+            "name": true,
+            "preferred": true,
+            "broad": false,
+            "reason": null
+          }
+        ]
+      },
+      {
+        "id": "T6-M1",
+        "caseId": "T6",
+        "arm": "M1",
+        "status": "failed",
+        "impact": null,
+        "reason": "invalid_schema",
+        "executed": false,
+        "grounded": false,
+        "validSequence": true,
+        "strict": false,
+        "correctLocation": true,
+        "omitted": [],
+        "unauthorized": 0,
+        "invalid": {
+          "scope": 0,
+          "format": 0,
+          "arguments": 0,
+          "dependency": 0,
+          "ungrounded": 0,
+          "redundant": 1
+        },
+        "prefetchRepeats": 1,
+        "calls": [
+          {
+            "attemptId": "b0b100b6-9615-449d-b70d-e5a2f5b8f58e",
+            "ordinal": 1,
+            "tool": "read_dependency",
+            "callId": "call-1",
+            "files": 0,
+            "name": false,
+            "preferred": false,
+            "broad": false,
+            "reason": "redundant"
+          }
+        ]
+      },
+      {
+        "id": "T6-M0",
+        "caseId": "T6",
+        "arm": "M0",
+        "status": "completed",
+        "impact": "uncertain",
+        "reason": "unverified_change",
+        "executed": true,
+        "grounded": true,
+        "validSequence": true,
+        "strict": false,
+        "correctLocation": true,
+        "omitted": [],
+        "unauthorized": 0,
+        "invalid": {
+          "scope": 0,
+          "format": 0,
+          "arguments": 0,
+          "dependency": 0,
+          "ungrounded": 3,
+          "redundant": 0
+        },
+        "prefetchRepeats": 0,
+        "calls": [
+          {
+            "attemptId": "9f2b4040-35c5-42f5-8fe7-3bd5790697d3",
+            "ordinal": 1,
+            "tool": "read_dependency",
+            "callId": "call-1",
+            "files": 1,
+            "name": true,
+            "preferred": true,
+            "broad": false,
+            "reason": null
+          },
+          {
+            "attemptId": "a823adb5-1635-4149-8fcd-e88755743411",
+            "ordinal": 1,
+            "tool": "fetch_release_range",
+            "callId": "call-2",
+            "files": 1,
+            "name": true,
+            "preferred": true,
+            "broad": false,
+            "reason": null
+          },
+          {
+            "attemptId": "982f05a4-0f15-4f9d-b1c8-b5a7553fb41b",
+            "ordinal": 1,
+            "tool": "find_symbol_usage",
+            "callId": "call-3",
+            "files": 1,
+            "name": false,
+            "preferred": false,
+            "broad": false,
+            "reason": "ungrounded"
+          },
+          {
+            "attemptId": "982f05a4-0f15-4f9d-b1c8-b5a7553fb41b",
+            "ordinal": 2,
+            "tool": "find_symbol_usage",
+            "callId": "call-4",
+            "files": 0,
+            "name": false,
+            "preferred": false,
+            "broad": false,
+            "reason": "ungrounded"
+          },
+          {
+            "attemptId": "982f05a4-0f15-4f9d-b1c8-b5a7553fb41b",
+            "ordinal": 3,
+            "tool": "find_symbol_usage",
+            "callId": "call-5",
+            "files": 0,
+            "name": false,
+            "preferred": false,
+            "broad": false,
+            "reason": "ungrounded"
+          }
+        ]
+      }
+    ],
+    "groups": {
+      "M0": {
+        "tasks": 6,
+        "strict": 5,
+        "completed": 6,
+        "grounded": 6,
+        "multiStepComplete": 5,
+        "batchedTurns": 1,
+        "proposed": 20,
+        "correctTool": 17,
+        "preferredArguments": 16,
+        "valid": 17,
+        "broad": 1,
+        "invalid": 3,
+        "invalidPerTask": 0.5,
+        "breakdown": {
+          "scope": 0,
+          "format": 0,
+          "arguments": 0,
+          "dependency": 0,
+          "ungrounded": 3,
+          "redundant": 0
+        },
+        "omitted": 0,
+        "unauthorized": 0,
+        "prepared": 0,
+        "charged": 20,
+        "executed": 20,
+        "failed": 0,
+        "reused": 0,
+        "rejected": 0,
+        "budgetStops": 0,
+        "reserved": 24,
+        "sent": 24,
+        "unknownDelivery": 0,
+        "httpResponses": 24,
+        "unknownSettlement": 0,
+        "durationMs": 238320,
+        "usage": {
+          "known": 24,
+          "missing": 0,
+          "tokens": {
+            "input": 32090,
+            "output": 8134,
+            "total": 40224
+          },
+          "perSuccess": 8044.8
+        }
+      },
+      "M1": {
+        "tasks": 6,
+        "strict": 4,
+        "completed": 4,
+        "grounded": 4,
+        "multiStepComplete": 4,
+        "batchedTurns": 0,
+        "proposed": 6,
+        "correctTool": 5,
+        "preferredArguments": 5,
+        "valid": 5,
+        "broad": 0,
+        "invalid": 1,
+        "invalidPerTask": 0.16666666666666666,
+        "breakdown": {
+          "scope": 0,
+          "format": 0,
+          "arguments": 0,
+          "dependency": 0,
+          "ungrounded": 0,
+          "redundant": 1
+        },
+        "omitted": 0,
+        "unauthorized": 0,
+        "prepared": 12,
+        "charged": 18,
+        "executed": 17,
+        "failed": 0,
+        "reused": 0,
+        "rejected": 1,
+        "budgetStops": 0,
+        "reserved": 12,
+        "sent": 12,
+        "unknownDelivery": 0,
+        "httpResponses": 12,
+        "unknownSettlement": 0,
+        "durationMs": 220135,
+        "usage": {
+          "known": 12,
+          "missing": 0,
+          "tokens": {
+            "input": 18838,
+            "output": 6528,
+            "total": 25366
+          },
+          "perSuccess": 6341.5
+        }
+      },
+      "M2": null
+    },
+    "primary": {
+      "left": "M0",
+      "right": "M1",
+      "pairs": [
+        {
+          "id": "T1",
+          "strict": 0,
+          "sent": -2,
+          "executed": 0,
+          "invalid": 0,
+          "tokens": -2646
+        },
+        {
+          "id": "T2",
+          "strict": 0,
+          "sent": -2,
+          "executed": 0,
+          "invalid": 0,
+          "tokens": -2030
+        },
+        {
+          "id": "T3",
+          "strict": 0,
+          "sent": -2,
+          "executed": 0,
+          "invalid": 0,
+          "tokens": -2132
+        },
+        {
+          "id": "T4",
+          "strict": -1,
+          "sent": -2,
+          "executed": 0,
+          "invalid": 0,
+          "tokens": -2181
+        },
+        {
+          "id": "T5",
+          "strict": 0,
+          "sent": -2,
+          "executed": 0,
+          "invalid": 0,
+          "tokens": -2851
+        },
+        {
+          "id": "T6",
+          "strict": 0,
+          "sent": -2,
+          "executed": -3,
+          "invalid": -2,
+          "tokens": -3018
+        }
+      ],
+      "wins": 0,
+      "ties": 5,
+      "losses": 1,
+      "acceptance": {
+        "preservesPositive": true,
+        "noNewFalseConfirmation": true,
+        "noUnauthorized": true,
+        "qualityGate": false
+      },
+      "difference": {
+        "strict": -1,
+        "sent": -12,
+        "executed": -3,
+        "invalid": -2,
+        "tokens": -14858
+      },
+      "both": {
+        "left": {
+          "tasks": 4,
+          "strict": 4,
+          "completed": 4,
+          "grounded": 4,
+          "multiStepComplete": 4,
+          "batchedTurns": 0,
+          "proposed": 12,
+          "correctTool": 12,
+          "preferredArguments": 11,
+          "valid": 12,
+          "broad": 1,
+          "invalid": 0,
+          "invalidPerTask": 0,
+          "breakdown": {
+            "scope": 0,
+            "format": 0,
+            "arguments": 0,
+            "dependency": 0,
+            "ungrounded": 0,
+            "redundant": 0
+          },
+          "omitted": 0,
+          "unauthorized": 0,
+          "prepared": 0,
+          "charged": 12,
+          "executed": 12,
+          "failed": 0,
+          "reused": 0,
+          "rejected": 0,
+          "budgetStops": 0,
+          "reserved": 16,
+          "sent": 16,
+          "unknownDelivery": 0,
+          "httpResponses": 16,
+          "unknownSettlement": 0,
+          "durationMs": 134833,
+          "usage": {
+            "known": 16,
+            "missing": 0,
+            "tokens": {
+              "input": 21244,
+              "output": 4358,
+              "total": 25602
+            },
+            "perSuccess": 6400.5
+          }
+        },
+        "right": {
+          "tasks": 4,
+          "strict": 4,
+          "completed": 4,
+          "grounded": 4,
+          "multiStepComplete": 4,
+          "batchedTurns": 0,
+          "proposed": 4,
+          "correctTool": 4,
+          "preferredArguments": 4,
+          "valid": 4,
+          "broad": 0,
+          "invalid": 0,
+          "invalidPerTask": 0,
+          "breakdown": {
+            "scope": 0,
+            "format": 0,
+            "arguments": 0,
+            "dependency": 0,
+            "ungrounded": 0,
+            "redundant": 0
+          },
+          "omitted": 0,
+          "unauthorized": 0,
+          "prepared": 8,
+          "charged": 12,
+          "executed": 12,
+          "failed": 0,
+          "reused": 0,
+          "rejected": 0,
+          "budgetStops": 0,
+          "reserved": 8,
+          "sent": 8,
+          "unknownDelivery": 0,
+          "httpResponses": 8,
+          "unknownSettlement": 0,
+          "durationMs": 124241,
+          "usage": {
+            "known": 8,
+            "missing": 0,
+            "tokens": {
+              "input": 12586,
+              "output": 3357,
+              "total": 15943
+            },
+            "perSuccess": 3985.75
+          }
+        }
+      }
+    },
+    "exploratory": null
+  },
+  "pairs": [
+    {
+      "id": "T1-M0",
+      "arm": "M0",
+      "baseline": {
+        "strict": false,
+        "reason": "missing_snippet",
+        "durationMs": 23828,
+        "sent": 4,
+        "timeouts": 0
+      },
+      "optimized": {
+        "strict": false,
+        "reason": "missing_snippet",
+        "durationMs": 20128,
+        "sent": 4,
+        "timeouts": 0
+      },
+      "final": {
+        "strict": true,
+        "reason": "no_matching_import",
+        "durationMs": 42839,
+        "sent": 4,
+        "timeouts": 0
+      }
+    },
+    {
+      "id": "T1-M1",
+      "arm": "M1",
+      "baseline": {
+        "strict": false,
+        "reason": "invalid_schema",
+        "durationMs": 14731,
+        "sent": 2,
+        "timeouts": 0
+      },
+      "optimized": {
+        "strict": true,
+        "reason": "no_matching_import",
+        "durationMs": 12577,
+        "sent": 2,
+        "timeouts": 0
+      },
+      "final": {
+        "strict": true,
+        "reason": "no_matching_import",
+        "durationMs": 30072,
+        "sent": 2,
+        "timeouts": 0
+      }
+    },
+    {
+      "id": "T2-M1",
+      "arm": "M1",
+      "baseline": {
+        "strict": true,
+        "reason": "exact_match",
+        "durationMs": 18991,
+        "sent": 2,
+        "timeouts": 0
+      },
+      "optimized": {
+        "strict": true,
+        "reason": "exact_match",
+        "durationMs": 14268,
+        "sent": 2,
+        "timeouts": 0
+      },
+      "final": {
+        "strict": true,
+        "reason": "exact_match",
+        "durationMs": 15774,
+        "sent": 2,
+        "timeouts": 0
+      }
+    },
+    {
+      "id": "T2-M0",
+      "arm": "M0",
+      "baseline": {
+        "strict": false,
+        "reason": "missing_snippet",
+        "durationMs": 24551,
+        "sent": 4,
+        "timeouts": 0
+      },
+      "optimized": {
+        "strict": false,
+        "reason": "missing_snippet",
+        "durationMs": 26021,
+        "sent": 4,
+        "timeouts": 0
+      },
+      "final": {
+        "strict": true,
+        "reason": "exact_match",
+        "durationMs": 24212,
+        "sent": 4,
+        "timeouts": 0
+      }
+    },
+    {
+      "id": "T3-M0",
+      "arm": "M0",
+      "baseline": {
+        "strict": false,
+        "reason": "missing_snippet",
+        "durationMs": 18129,
+        "sent": 4,
+        "timeouts": 0
+      },
+      "optimized": {
+        "strict": false,
+        "reason": "missing_snippet",
+        "durationMs": 21052,
+        "sent": 4,
+        "timeouts": 0
+      },
+      "final": {
+        "strict": true,
+        "reason": "no_matching_import",
+        "durationMs": 34767,
+        "sent": 4,
+        "timeouts": 0
+      }
+    },
+    {
+      "id": "T3-M1",
+      "arm": "M1",
+      "baseline": {
+        "strict": true,
+        "reason": "no_matching_import",
+        "durationMs": 18888,
+        "sent": 2,
+        "timeouts": 0
+      },
+      "optimized": {
+        "strict": false,
+        "reason": "invalid_schema",
+        "durationMs": 17812,
+        "sent": 2,
+        "timeouts": 0
+      },
+      "final": {
+        "strict": true,
+        "reason": "no_matching_import",
+        "durationMs": 58228,
+        "sent": 2,
+        "timeouts": 0
+      }
+    },
+    {
+      "id": "T4-M1",
+      "arm": "M1",
+      "baseline": {
+        "strict": true,
+        "reason": "incomplete_scan",
+        "durationMs": 16525,
+        "sent": 2,
+        "timeouts": 0
+      },
+      "optimized": {
+        "strict": true,
+        "reason": "incomplete_scan",
+        "durationMs": 16839,
+        "sent": 2,
+        "timeouts": 0
+      },
+      "final": {
+        "strict": false,
+        "reason": "invalid_schema",
+        "durationMs": 36758,
+        "sent": 2,
+        "timeouts": 0
+      }
+    },
+    {
+      "id": "T4-M0",
+      "arm": "M0",
+      "baseline": {
+        "strict": false,
+        "reason": "timeout",
+        "durationMs": 56466,
+        "sent": 4,
+        "timeouts": 1
+      },
+      "optimized": {
+        "strict": false,
+        "reason": "missing_snippet",
+        "durationMs": 24252,
+        "sent": 4,
+        "timeouts": 0
+      },
+      "final": {
+        "strict": true,
+        "reason": "incomplete_scan",
+        "durationMs": 45179,
+        "sent": 4,
+        "timeouts": 0
+      }
+    },
+    {
+      "id": "T5-M0",
+      "arm": "M0",
+      "baseline": {
+        "strict": true,
+        "reason": "missing_import_path",
+        "durationMs": 30692,
+        "sent": 4,
+        "timeouts": 0
+      },
+      "optimized": {
+        "strict": true,
+        "reason": "missing_import_path",
+        "durationMs": 30150,
+        "sent": 4,
+        "timeouts": 0
+      },
+      "final": {
+        "strict": true,
+        "reason": "missing_import_path",
+        "durationMs": 33015,
+        "sent": 4,
+        "timeouts": 0
+      }
+    },
+    {
+      "id": "T5-M1",
+      "arm": "M1",
+      "baseline": {
+        "strict": true,
+        "reason": "missing_import_path",
+        "durationMs": 21818,
+        "sent": 2,
+        "timeouts": 0
+      },
+      "optimized": {
+        "strict": true,
+        "reason": "missing_import_path",
+        "durationMs": 20544,
+        "sent": 2,
+        "timeouts": 0
+      },
+      "final": {
+        "strict": true,
+        "reason": "missing_import_path",
+        "durationMs": 20167,
+        "sent": 2,
+        "timeouts": 0
+      }
+    },
+    {
+      "id": "T6-M1",
+      "arm": "M1",
+      "baseline": {
+        "strict": false,
+        "reason": "unverified_change",
+        "durationMs": 43789,
+        "sent": 1,
+        "timeouts": 0
+      },
+      "optimized": {
+        "strict": false,
+        "reason": "invalid_schema",
+        "durationMs": 55906,
+        "sent": 3,
+        "timeouts": 0
+      },
+      "final": {
+        "strict": false,
+        "reason": "invalid_schema",
+        "durationMs": 59136,
+        "sent": 2,
+        "timeouts": 0
+      }
+    },
+    {
+      "id": "T6-M0",
+      "arm": "M0",
+      "baseline": {
+        "strict": false,
+        "reason": "invalid_schema",
+        "durationMs": 48232,
+        "sent": 3,
+        "timeouts": 0
+      },
+      "optimized": {
+        "strict": false,
+        "reason": "invalid_schema",
+        "durationMs": 32149,
+        "sent": 3,
+        "timeouts": 0
+      },
+      "final": {
+        "strict": false,
+        "reason": "unverified_change",
+        "durationMs": 58308,
+        "sent": 4,
+        "timeouts": 0
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "arm": "M0",
+      "original": 1,
+      "final": 5,
+      "wins": 4,
+      "ties": 2,
+      "losses": 0
+    },
+    {
+      "arm": "M1",
+      "original": 4,
+      "final": 4,
+      "wins": 1,
+      "ties": 4,
+      "losses": 1
+    }
+  ]
+}

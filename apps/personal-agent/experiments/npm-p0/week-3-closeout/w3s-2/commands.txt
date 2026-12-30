@@ -1,0 +1,38 @@
+# 从仓库根目录执行。需要已安装依赖以及本机两批原件，不需要 API 密钥。
+$s = "apps/personal-agent/scripts/npm-p0/week3-supplement"
+$d = "apps/personal-agent/.artifacts/npm-p0/w3s-2"
+$pin = "22cbd0e8eea283eb2b814067b89166ff4995aae4cc0a997852654b422db2e753"
+python -B "$s/freeze.py" verify $pin
+# 复验通过时退出 0。独立保管的摘要优先，不能改用待查文件的即时摘要。
+python -B "$s/freeze.py" preflight $pin
+# 本批没有人工签认和预算授权，正式预检应退出 1。
+$LASTEXITCODE
+
+# 本地复核页位于 $d/review/review.local.html。先作初判再展开建议。
+# 以下命令仅供保管端核验，逐题材料禁止进入作答端。
+$ids = Get-ChildItem "$d/runs/*.json" | Sort-Object Name | Select-Object -ExpandProperty BaseName
+node --conditions=source "$s/sites.ts" @ids
+python -B -X utf8 "$s/evidence.py" @ids
+
+# 复验与测试。禁用正式预测。
+python -B "$s/freeze_test.py"
+npm run check
+npm run check --workspace apps/personal-agent
+Push-Location apps/personal-agent
+node --conditions=source --test test/week3-closeout.test.ts
+node --permission '--allow-fs-read=*' --conditions=source --test --test-isolation=none test/week3-score.test.ts test/week3-screen.test.ts test/week3-protocol.test.ts test/week3-jelly.test.ts test/week3-replay.test.ts
+Pop-Location
+
+# 重新取证仅限另一份受控工作副本，保留原始 search、audit、origins、私有初审和旧批次证据。
+# 原执行环境需要已有已核验的 Linux Node 归档、WSL2、systemd 和 Bubblewrap。
+# 原登记按每四个窗口分组。materials.py 的参数为 0,4,...,52 及 retry-0 等。
+# typescript.py 从原始登记筛 CommonJS 转译候选，inspect_inputs.py 从归档生成只读源码投影。
+# 仅在缺少回执的工作副本中执行以下步骤。$ids 从已冻结副本取得。
+# 若目标中已有回执 execute.py 会跳过，不能把跳过计作独立复跑。
+# wsl.exe -d Ubuntu -u root --exec /usr/bin/python3 -B "$s/cache_inputs.py" stage @ids
+# 若 missing 大于零，在预取机执行下一行，再重复 stage 至缺口为零。遇到未知来源必须停止。
+# python -B "$s/cache_inputs.py" fetch @ids
+# wsl.exe -d Ubuntu -u root --exec /usr/bin/python3 -B "$s/execute.py" @ids
+# python -B -X utf8 "$s/evidence.py" @ids
+# 重跑比较实际树和原始诊断。耗时会影响回执摘要，不能覆盖原批。
+# 初次冻结在所有 AI 证据核对完成且配额达标后运行 python -B "$s/freeze.py" freeze。

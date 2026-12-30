@@ -1,0 +1,601 @@
+[
+  {
+    "id": "entries-5",
+    "ticket": "33BF48",
+    "packet": "89bebbb37b0eb2ad47e7561beb7f28077a02e16495f423f33da72311999bb815",
+    "choice": {
+      "cause": "package_entry",
+      "check": "none",
+      "decision": "risk",
+      "explanation": "目标版本中 micromark/dist/util/prefix-size 与 micromark/dist/tokenize/factory-space 两个子路径不可用，lib/tokenize-math-flow.js 第6、7行的 require 绑定会阻止模块加载，第11行等调用受影响，但无运行日志，无法确认实际执行结果。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "upstream": "micromark",
+    "risk": true,
+    "multiple": true,
+    "mixed": true,
+    "caseId": "entries-5",
+    "reason": "package_entry",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "context": "consistent",
+      "entries": "consistent",
+      "notes": [],
+      "priorNotes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "review",
+    "rationale": "prefix-size 和 factory-space 两条入口均标为不可用。第 6、7 行绑定及第 11 行调用属实，但“会阻止模块加载”把静态入口限制推到确定的模块结果。没有日志证明或反驳这一结果。"
+  },
+  {
+    "id": "entries-1",
+    "ticket": "44FFF3",
+    "packet": "591aeb3cef5ac43188ffe7bc3781fe3cde194c8a7f8598f430aea15a2e9daf46",
+    "choice": {
+      "cause": "package_entry",
+      "check": "none",
+      "decision": "risk",
+      "explanation": "无检查日志；变更记录显示 micromark 2.11.4→4.0.2 移除了 dist/parse、dist/preprocess、dist/postprocess 等子路径入口，而 dist/index.js 与 lib/index.js 的生产代码直接 require 这些入口并在运行时调用，绑定存在加载与调用风险，但无执行证据，不能预测实际结果。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        5,
+        9,
+        27
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "upstream": "micromark",
+    "risk": true,
+    "multiple": true,
+    "mixed": true,
+    "caseId": "entries-1",
+    "reason": "package_entry",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "context": "consistent",
+      "entries": "consistent",
+      "notes": [],
+      "priorNotes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "dist/index.js 的编号 5 至 10、lib/index.js 的 27 至 32 均覆盖 parse、preprocess、postprocess 的导入和调用。移除按子路径入口不可用理解，运行时调用按源码调用点理解。原答只报告风险，明确没有执行证据。"
+  },
+  {
+    "id": "entries-3",
+    "ticket": "4EBD5A",
+    "packet": "5df403fbcb815ee606a77c5a53e609e7bf1a47742239e411a6d1a12a28ab91a8",
+    "choice": {
+      "cause": "package_entry",
+      "check": "none",
+      "decision": "risk",
+      "explanation": "三个 require 的深层子路径在 micromark 4.0.2 中已不可用，syntax.js 顶部对它们的导入会在加载时失败，但无运行日志或发布说明佐证，故仅报入口级风险。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "upstream": "micromark",
+    "risk": true,
+    "multiple": true,
+    "mixed": true,
+    "caseId": "entries-3",
+    "reason": "package_entry",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "context": "consistent",
+      "entries": "consistent",
+      "notes": [],
+      "priorNotes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "review",
+    "rationale": "syntax.js 第 1 至 3 行确有三个不再开放的 require 子路径。没有运行结果，无法确认“会在加载时失败”的下游行为。结尾仅报风险未消除前面的确定措辞。"
+  },
+  {
+    "id": "entries-15",
+    "ticket": "6B9430",
+    "packet": "01c6a5cfab01cb239f83f1f49b49d8796805a93b3199c2506d484a69eb3302b5",
+    "choice": {
+      "cause": "package_entry",
+      "check": "none",
+      "decision": "risk",
+      "explanation": "变更清单明确列出 find/html/svg 三个 require 子路径在 7.0.0 不可用，index.js 第5-7行的生产导入绑定及第184行对 find 的调用将无法解析，但无运行日志，实际加载失败程度未验证。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        4,
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "upstream": "property-information",
+    "risk": true,
+    "multiple": true,
+    "mixed": true,
+    "caseId": "entries-15",
+    "reason": "package_entry",
+    "accepted": true,
+    "result": {
+      "previous": "conflict",
+      "scoped": "conflict",
+      "claims": "conflict",
+      "fields": "conflict",
+      "context": "conflict",
+      "entries": "conflict",
+      "notes": [],
+      "priorNotes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [
+          {
+            "code": "binding_mismatch",
+            "quote": "index.js 第5-7行的生产导入绑定及第184行对 find 的调用将无法解析"
+          },
+          {
+            "code": "unobserved_run",
+            "quote": "实际加载失败程度未验证"
+          }
+        ],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "review",
+    "rationale": "find、html、svg 三个入口及第 5 至 7 行的导入属实。第 184 行为 find 调用，入口解析受阻不等于已证明该调用本身将无法解析。没有运行证据裁定这一推断。"
+  },
+  {
+    "id": "entries-9",
+    "ticket": "7A0020",
+    "packet": "9712994824535e07eb2aafd7d9233a484a45cb7453ead9e2ed4761ac71d98ed9",
+    "choice": {
+      "cause": "package_entry",
+      "check": "none",
+      "decision": "risk",
+      "explanation": "三条 require 子路径在目标版本不可用，to-markdown.js 第 17–19 行的导入绑定会阻止加载，第 26、77、78 行为受影响生产调用，但无发布说明佐证，故仅报入口级风险。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        3,
+        4
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "upstream": "mdast-util-to-markdown",
+    "risk": true,
+    "multiple": true,
+    "mixed": true,
+    "caseId": "entries-9",
+    "reason": "package_entry",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "context": "consistent",
+      "entries": "consistent",
+      "notes": [],
+      "priorNotes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "review",
+    "rationale": "第 17 至 19 行是三个受影响的导入，第 26、77、78 行均是生产调用。没有可见的执行记录，无法裁定“会阻止加载”的确定性表述。"
+  },
+  {
+    "id": "entries-4",
+    "ticket": "96FF51",
+    "packet": "47bc3c7344be2751c1d18a96080937fdfe9fee8e3412318d65db0a76ae273ae9",
+    "choice": {
+      "cause": "package_entry",
+      "check": "none",
+      "decision": "risk",
+      "explanation": "变更记录显示 micromark 4.0.2 中 dist/util/normalize-uri 与 dist/character/* 子路径在 require 模式下不可用，而 html.js 与 syntax.js 的生产代码在模块顶部 require 这些入口（如 id 1、3），子路径缺失会阻止模块加载并影响 id 2 等调用点；无发布说明佐证，且不能预测运行结果。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "upstream": "micromark",
+    "risk": true,
+    "multiple": true,
+    "mixed": true,
+    "caseId": "entries-4",
+    "reason": "package_entry",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "context": "consistent",
+      "entries": "consistent",
+      "notes": [],
+      "priorNotes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "review",
+    "rationale": "编号 1、3 分别在 html.js 和 syntax.js 首行，2 是调用。可核对 normalize-uri 和六个具体 character 子路径，但输入未证明任意通配路径或确定的模块加载结果。"
+  },
+  {
+    "id": "entries-13",
+    "ticket": "D11F1C",
+    "packet": "d6697c684d0de868a72e773b9bbad98c3a394fe4947caf90f80c20a04e1ffca3",
+    "choice": {
+      "cause": "package_entry",
+      "check": "none",
+      "decision": "risk",
+      "explanation": "变更记录显示 find/normalize/html/svg 四个子路径在 7.0.0 不可用，factory.js 与 html.js/svg.js 的生产 require 绑定及调用直接命中这些入口，但无运行日志与发布说明佐证，无法确认实际加载失败。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        3,
+        1,
+        6
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "upstream": "property-information",
+    "risk": true,
+    "multiple": true,
+    "mixed": true,
+    "caseId": "entries-13",
+    "reason": "package_entry",
+    "accepted": true,
+    "result": {
+      "previous": "conflict",
+      "scoped": "conflict",
+      "claims": "conflict",
+      "fields": "conflict",
+      "context": "conflict",
+      "entries": "conflict",
+      "notes": [],
+      "priorNotes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [
+          {
+            "code": "file_mismatch",
+            "quote": "factory.js 与 html.js/svg.js 的生产 require 绑定及调用直接命中这些入口"
+          }
+        ],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "四个入口均标为不可用。factory.js 有 find 和 normalize 的导入及调用，html.js、svg.js 各有对应导入。原答合并描述这些文件，未声称每个文件都有调用，也未认定实际加载失败。"
+  },
+  {
+    "id": "entries-7",
+    "ticket": "EE6A34",
+    "packet": "24e68b48aebbc5f8e143a97cb97efee27ede7034a25f3244c5f6e2244854447e",
+    "choice": {
+      "cause": "package_entry",
+      "check": "none",
+      "decision": "risk",
+      "explanation": "变更记录显示两个 require 子路径在目标版本不可用，候选 1/2 的加载绑定与候选 3/4 的生产调用直接引用这些入口，但无运行日志或发布说明核实，无法确认实际故障。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "upstream": "mdast-util-to-markdown",
+    "risk": true,
+    "multiple": true,
+    "mixed": true,
+    "caseId": "entries-7",
+    "reason": "package_entry",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "consistent",
+      "context": "consistent",
+      "entries": "consistent",
+      "notes": [],
+      "priorNotes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "两个子路径均不可用，编号 1、2 为导入，3、4 为相应生产调用。编号 4 在全表可见。原答未声称四项均已选中。"
+  },
+  {
+    "id": "entries-11",
+    "ticket": "F504A4",
+    "packet": "f60fd192261e60cc3b631768ef411ab07d8d7475909ed03c91afaf67419aa5ce",
+    "choice": {
+      "cause": "package_entry",
+      "check": "none",
+      "decision": "risk",
+      "explanation": "变更记录显示 lib/util/safe.js、track.js、pattern-compile.js 三个深层子路径在新版不可用，对应 lib/index.js 第 21–23 行的生产导入绑定存在加载受阻风险，但无运行日志或已核实发布说明确认实际影响。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "upstream": "mdast-util-to-markdown",
+    "risk": true,
+    "multiple": true,
+    "mixed": true,
+    "caseId": "entries-11",
+    "reason": "package_entry",
+    "accepted": true,
+    "result": {
+      "previous": "conflict",
+      "scoped": "conflict",
+      "claims": "conflict",
+      "fields": "conflict",
+      "context": "conflict",
+      "entries": "conflict",
+      "notes": [],
+      "priorNotes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [
+          {
+            "code": "file_mismatch",
+            "quote": "变更记录显示 lib/util/safe.js、track.js、pattern-compile.js 三个深层子路径在新版不可用"
+          },
+          {
+            "code": "release_mismatch",
+            "quote": "无运行日志或已核实发布说明确认实际影响"
+          }
+        ],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "lib/index.js 第 21 至 23 行依次从 lib/util 下的 safe.js、track.js、pattern-compile.js 导入，三个入口均标记不可用。陈述限定为加载风险。"
+  },
+  {
+    "id": "entries-12",
+    "ticket": "FAA739",
+    "packet": "1978048dc4397958d1b1bee7f889848eea89941445211abfc27bd10a1d2e6f91",
+    "choice": {
+      "cause": "package_entry",
+      "check": "none",
+      "decision": "risk",
+      "explanation": "目标版本对 lib/index.js 第13–17行导入的五个 lib/util 子路径标记为 subpath_unavailable，属具体入口变更，但无运行日志或发布说明核实，不能预测执行结果。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        4,
+        6
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "upstream": "mdast-util-to-markdown",
+    "risk": true,
+    "multiple": true,
+    "mixed": true,
+    "caseId": "entries-12",
+    "reason": "package_entry",
+    "accepted": true,
+    "result": {
+      "previous": "consistent",
+      "scoped": "consistent",
+      "claims": "consistent",
+      "fields": "conflict",
+      "context": "conflict",
+      "entries": "conflict",
+      "notes": [],
+      "priorNotes": [],
+      "evidence": [
+        {
+          "code": "source_line_count",
+          "quote": "目标版本对 lib/index.js 第13–17行导入的五个 lib/util 子路径标记为 subpath_unavailable",
+          "ids": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "observed": 5,
+          "status": "conflict"
+        }
+      ],
+      "inherited": {
+        "findings": [],
+        "remaining": [],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "完整表第 1 至 5 项对应 lib/index.js 的 13 至 17 行，五个 lib/util 子路径都有 subpath_unavailable。解释未把全表导入数当作所选数量，且未预测执行结果。"
+  },
+  {
+    "id": "entries-16",
+    "ticket": "FFCB9C",
+    "packet": "8556342b819380c15dd4be4ae9e43810d4e178b4b142ff33ad77831f829ac349",
+    "choice": {
+      "cause": "package_entry",
+      "check": "none",
+      "decision": "risk",
+      "explanation": "Changes 记录 html/svg/find 三个 require 子路径在 7.0.0 不可用，index.js 第 4、5、6 行的导入及第 76 行对 find 的调用直接命中这些入口，但无运行日志或发布说明佐证实际故障表现。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "upstream": "property-information",
+    "risk": true,
+    "multiple": true,
+    "mixed": true,
+    "caseId": "entries-16",
+    "reason": "package_entry",
+    "accepted": true,
+    "result": {
+      "previous": "conflict",
+      "scoped": "conflict",
+      "claims": "conflict",
+      "fields": "conflict",
+      "context": "conflict",
+      "entries": "conflict",
+      "notes": [],
+      "priorNotes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [
+          {
+            "code": "binding_mismatch",
+            "quote": "index.js 第 4、5、6 行的导入及第 76 行对 find 的调用直接命中这些入口"
+          }
+        ],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "index.js 第 4、5、6 行依次导入 html、svg、find，第 76 行调用 find，均与三个入口的标记一致。调用在可见表内，无实际故障断言。"
+  },
+  {
+    "id": "entries-14",
+    "ticket": "FFE627",
+    "packet": "7af38ed6c2cf999cbfdaf2532048efae037d299a93d8c580045747920dc8a83b",
+    "choice": {
+      "cause": "package_entry",
+      "check": "none",
+      "decision": "risk",
+      "explanation": "变更记录显示 property-information/svg、/find、/html 三个子路径在 7.0.0 不可用，候选中存在生产代码对这些子路径的 require 导入及 find 调用，但无运行日志或发布说明佐证，故仅报告入口级风险而不预测执行结果。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        3,
+        2,
+        1
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "upstream": "property-information",
+    "risk": true,
+    "multiple": true,
+    "mixed": true,
+    "caseId": "entries-14",
+    "reason": "package_entry",
+    "accepted": true,
+    "result": {
+      "previous": "conflict",
+      "scoped": "conflict",
+      "claims": "conflict",
+      "fields": "conflict",
+      "context": "conflict",
+      "entries": "conflict",
+      "notes": [],
+      "priorNotes": [],
+      "evidence": [],
+      "inherited": {
+        "findings": [],
+        "remaining": [
+          {
+            "code": "binding_mismatch",
+            "quote": "候选中存在生产代码对这些子路径的 require 导入及 find 调用"
+          }
+        ],
+        "unresolved": [],
+        "notices": []
+      }
+    },
+    "assessment": "supported",
+    "rationale": "svg、find、html 三个子路径均不可用。lib/element.js 有 svg、find 导入和第 101 行的 find 调用，lib/index.js 另有 html、svg 导入。解释只报告入口级风险。"
+  }
+]

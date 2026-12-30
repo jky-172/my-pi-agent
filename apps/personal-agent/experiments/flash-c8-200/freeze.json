@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-16T12:30:42.836Z",
+  "node": "v24.23.0",
+  "sampleLock": "aa97b9bc594a1dd6e9436fe46c01cbd7d7788857f5fc2457ea3bc3b3b25c4e5d",
+  "atInputs": "2026-12-16T12:26:36.279Z",
+  "scripts": {
+    "blind.ts": "9fdce71bfae2222ccaaa0e284407e528415d117aa829c7bfe9bbddd7631186a5",
+    "collect.ts": "acde634b6acc3252605890c8c61e5551f7a1c8009f03957fc5053540f0cfcda2",
+    "dispatch.ts": "835f9124e4965f2f4e0b7623923f054ba1974c6289f8cb28e47695f6f2bafcab",
+    "frame.ts": "e459af69c1777749cdb784b6dd64b64b5d0bebf6743cd163453463ee785e83b6",
+    "freeze.ts": "86c033ea19fba2057a87052fcd2f1b98e55970fc7a0a915fc9baa06ef2fefd5e",
+    "host-lock.ts": "6d30260f6d52512cad13c8d7bd239e02dc61649df09c86f1343c29cbbb7f1da6",
+    "live.ts": "1c083c0d0739ce0d12753d3e5d1c6ae03dd4db4ea68b5fe7733fe381c6c656e2",
+    "metrics.ts": "2ab75df2779d691681987d0fc4c651899dac660d461da43fe091fbed440fc92f",
+    "replay.ts": "3423a9d3837530dc13f4033a911094c7cf81a7418dde44db5c6175e37273525d",
+    "select.ts": "e95e405aca0e4c95507725c0bf86fffeba9092451002876e2bcecee38cab53ec"
+  },
+  "reviews": [
+    "99dd858d6368072784b8315df26344cc4a669bffdf939fef2b6c560a81ca9fe8",
+    "084267a4def93ad2a5707d0d2336110a9503911c98c9ef98c45ce611a5a2abba"
+  ]
+}

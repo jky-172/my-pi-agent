@@ -1,0 +1,650 @@
+{
+  "phase": "first_c13_preview_before_distinguishing_affirmative_repairs",
+  "changes": "初版对未引用的 should 一律拒绝。完整原始试算如下，未作为最终成绩。",
+  "status": "preview",
+  "newRequests": 0,
+  "overall": {
+    "inputs": 400,
+    "completed": 399,
+    "failures": [
+      {
+        "id": "H017",
+        "status": "failed",
+        "reason": "timeout"
+      }
+    ],
+    "targets": 313,
+    "negatives": 164,
+    "pendingLines": 28,
+    "raw": {
+      "proposals": 417,
+      "tp": 276,
+      "fp": 118,
+      "fn": 37,
+      "precision": 0.700507614213198,
+      "recall": 0.8817891373801917,
+      "f1": 0.7807637906647807,
+      "fnr": 0.1182108626198083,
+      "fpr": null,
+      "unscored": 23,
+      "falseAlarms": 56
+    },
+    "delta": {
+      "lost": 5,
+      "gained": 0,
+      "wrongRetained": 0,
+      "wrongRemoved": 0,
+      "wrongIntroduced": 0,
+      "newUnscored": 0,
+      "removedUnscored": 0,
+      "newFalseAlarmIds": [],
+      "clearedFalseAlarmIds": []
+    },
+    "c12": {
+      "tp": 261,
+      "fp": 0,
+      "fn": 52,
+      "precision": 1,
+      "recall": 0.8338658146964856,
+      "f1": 0.9094076655052264,
+      "fnr": 0.16613418530351437,
+      "fpr": null,
+      "unscored": 13,
+      "falseAlarms": 0,
+      "accepted": 274,
+      "insufficient": 258,
+      "symbol_only": 16,
+      "path_verified": 0,
+      "independentSymbols": 0,
+      "rawTargetsLost": 15,
+      "rawTargetsGained": 0,
+      "falseRejectionRate": 0.05434782608695652
+    },
+    "c13": {
+      "tp": 256,
+      "fp": 0,
+      "fn": 57,
+      "precision": 1,
+      "recall": 0.8178913738019169,
+      "f1": 0.8998242530755711,
+      "fnr": 0.18210862619808307,
+      "fpr": null,
+      "unscored": 13,
+      "falseAlarms": 0,
+      "accepted": 269,
+      "insufficient": 253,
+      "symbol_only": 16,
+      "path_verified": 0,
+      "independentSymbols": 0,
+      "rawTargetsLost": 20,
+      "rawTargetsGained": 0,
+      "falseRejectionRate": 0.07246376811594203
+    }
+  },
+  "candidateOnly": {
+    "version": "reader-cd-v1",
+    "basis": "replace_only_reread_releases_unapproved",
+    "changed": [
+      "G053",
+      "G154",
+      "G160"
+    ],
+    "inputs": 400,
+    "completed": 399,
+    "failures": [
+      {
+        "id": "H017",
+        "status": "failed",
+        "reason": "timeout"
+      }
+    ],
+    "targets": 310,
+    "negatives": 167,
+    "pendingLines": 28,
+    "raw": {
+      "proposals": 417,
+      "tp": 273,
+      "fp": 121,
+      "fn": 37,
+      "precision": 0.6928934010152284,
+      "recall": 0.8806451612903226,
+      "f1": 0.7755681818181818,
+      "fnr": 0.11935483870967742,
+      "fpr": null,
+      "unscored": 23,
+      "falseAlarms": 59
+    },
+    "delta": {
+      "lost": 5,
+      "gained": 0,
+      "wrongRetained": 0,
+      "wrongRemoved": 0,
+      "wrongIntroduced": 0,
+      "newUnscored": 0,
+      "removedUnscored": 0,
+      "newFalseAlarmIds": [],
+      "clearedFalseAlarmIds": []
+    },
+    "c12": {
+      "tp": 261,
+      "fp": 0,
+      "fn": 49,
+      "precision": 1,
+      "recall": 0.8419354838709677,
+      "f1": 0.9141856392294221,
+      "fnr": 0.15806451612903225,
+      "fpr": null,
+      "unscored": 13,
+      "falseAlarms": 0,
+      "accepted": 274,
+      "insufficient": 258,
+      "symbol_only": 16,
+      "path_verified": 0,
+      "independentSymbols": 0,
+      "rawTargetsLost": 12,
+      "rawTargetsGained": 0,
+      "falseRejectionRate": 0.04395604395604396
+    },
+    "c13": {
+      "tp": 256,
+      "fp": 0,
+      "fn": 54,
+      "precision": 1,
+      "recall": 0.8258064516129032,
+      "f1": 0.9045936395759717,
+      "fnr": 0.17419354838709677,
+      "fpr": null,
+      "unscored": 13,
+      "falseAlarms": 0,
+      "accepted": 269,
+      "insufficient": 253,
+      "symbol_only": 16,
+      "path_verified": 0,
+      "independentSymbols": 0,
+      "rawTargetsLost": 17,
+      "rawTargetsGained": 0,
+      "falseRejectionRate": 0.06227106227106227
+    }
+  },
+  "review": [
+    [
+      "G012",
+      "export_identity",
+      true,
+      "no_observable_effect",
+      "unbound_behavior_subject"
+    ],
+    [
+      "G014",
+      "observable_result",
+      true,
+      "no_observable_effect",
+      "no_observable_effect"
+    ],
+    [
+      "G046",
+      "observable_result",
+      true,
+      "no_observable_effect",
+      "no_observable_effect"
+    ],
+    [
+      "G053",
+      "erratum",
+      false,
+      "no_observable_effect",
+      "no_observable_effect"
+    ],
+    [
+      "G055",
+      "export_identity",
+      true,
+      "unbound_behavior_subject",
+      "unbound_behavior_subject"
+    ],
+    [
+      "G073",
+      "external_effect",
+      true,
+      "no_observable_effect",
+      "no_observable_effect"
+    ],
+    [
+      "G098",
+      "delivery",
+      true,
+      "no_observable_effect",
+      "unconfirmed_delivery"
+    ],
+    [
+      "G106",
+      "compatibility",
+      true,
+      "no_breaking_requirement",
+      "no_breaking_requirement"
+    ],
+    [
+      "G116",
+      "public_removal",
+      true,
+      "no_public_removal",
+      "no_public_removal"
+    ],
+    [
+      "G122",
+      "compatibility",
+      true,
+      "no_breaking_requirement",
+      "no_breaking_requirement"
+    ],
+    [
+      "G137",
+      "external_effect",
+      true,
+      "no_observable_effect",
+      "no_observable_effect"
+    ],
+    [
+      "G154",
+      "erratum",
+      false,
+      "maintenance_filter",
+      "maintenance_filter"
+    ],
+    [
+      "G160",
+      "erratum",
+      false,
+      "no_observable_effect",
+      "no_observable_effect"
+    ],
+    [
+      "G164",
+      "delivery",
+      true,
+      "no_observable_effect",
+      "unconfirmed_delivery"
+    ],
+    [
+      "G169",
+      "delivery",
+      true,
+      "no_observable_effect",
+      "unconfirmed_delivery"
+    ]
+  ],
+  "differences": [
+    {
+      "id": "H058",
+      "delta": {
+        "lost": [],
+        "gained": [],
+        "removed": [],
+        "introduced": [],
+        "wrongRetained": [],
+        "newUnscored": [],
+        "removedUnscored": []
+      },
+      "before": [
+        {
+          "kind": "rejected",
+          "reason": "no_observable_effect"
+        }
+      ],
+      "after": [
+        {
+          "kind": "rejected",
+          "reason": "unconfirmed_delivery"
+        }
+      ]
+    },
+    {
+      "id": "H134",
+      "delta": {
+        "lost": [
+          0
+        ],
+        "gained": [],
+        "removed": [],
+        "introduced": [],
+        "wrongRetained": [],
+        "newUnscored": [],
+        "removedUnscored": []
+      },
+      "before": [
+        {
+          "kind": "accepted",
+          "evidenceLevel": "insufficient",
+          "reason": "missing_export_name"
+        }
+      ],
+      "after": [
+        {
+          "kind": "rejected",
+          "reason": "unconfirmed_delivery"
+        }
+      ]
+    },
+    {
+      "id": "H146",
+      "delta": {
+        "lost": [],
+        "gained": [],
+        "removed": [],
+        "introduced": [],
+        "wrongRetained": [],
+        "newUnscored": [],
+        "removedUnscored": []
+      },
+      "before": [
+        {
+          "kind": "accepted",
+          "evidenceLevel": "insufficient",
+          "reason": "missing_export_name"
+        },
+        {
+          "kind": "rejected",
+          "reason": "no_breaking_requirement"
+        },
+        {
+          "kind": "accepted",
+          "evidenceLevel": "insufficient",
+          "reason": "missing_export_name"
+        }
+      ],
+      "after": [
+        {
+          "kind": "accepted",
+          "evidenceLevel": "insufficient",
+          "reason": "missing_export_name"
+        },
+        {
+          "kind": "rejected",
+          "reason": "no_mandatory_peer_requirement"
+        },
+        {
+          "kind": "accepted",
+          "evidenceLevel": "insufficient",
+          "reason": "missing_export_name"
+        }
+      ]
+    },
+    {
+      "id": "H155",
+      "delta": {
+        "lost": [
+          0
+        ],
+        "gained": [],
+        "removed": [],
+        "introduced": [],
+        "wrongRetained": [],
+        "newUnscored": [],
+        "removedUnscored": []
+      },
+      "before": [
+        {
+          "kind": "rejected",
+          "reason": "no_observable_effect"
+        },
+        {
+          "kind": "accepted",
+          "evidenceLevel": "insufficient",
+          "reason": "missing_export_name"
+        }
+      ],
+      "after": [
+        {
+          "kind": "rejected",
+          "reason": "no_observable_effect"
+        },
+        {
+          "kind": "rejected",
+          "reason": "no_mandatory_peer_requirement"
+        }
+      ]
+    },
+    {
+      "id": "G012",
+      "delta": {
+        "lost": [],
+        "gained": [],
+        "removed": [],
+        "introduced": [],
+        "wrongRetained": [],
+        "newUnscored": [],
+        "removedUnscored": []
+      },
+      "before": [
+        {
+          "kind": "rejected",
+          "reason": "no_observable_effect"
+        },
+        {
+          "kind": "accepted",
+          "evidenceLevel": "insufficient",
+          "reason": "missing_export_name",
+          "basis": "event_payload"
+        }
+      ],
+      "after": [
+        {
+          "kind": "rejected",
+          "reason": "unbound_behavior_subject"
+        },
+        {
+          "kind": "accepted",
+          "evidenceLevel": "insufficient",
+          "reason": "missing_export_name",
+          "basis": "event_payload"
+        }
+      ]
+    },
+    {
+      "id": "G098",
+      "delta": {
+        "lost": [],
+        "gained": [],
+        "removed": [],
+        "introduced": [],
+        "wrongRetained": [],
+        "newUnscored": [],
+        "removedUnscored": []
+      },
+      "before": [
+        {
+          "kind": "accepted",
+          "evidenceLevel": "insufficient",
+          "reason": "missing_export_name"
+        },
+        {
+          "kind": "rejected",
+          "reason": "no_observable_effect"
+        },
+        {
+          "kind": "accepted",
+          "evidenceLevel": "insufficient",
+          "reason": "missing_export_name",
+          "basis": "version_constraint"
+        }
+      ],
+      "after": [
+        {
+          "kind": "accepted",
+          "evidenceLevel": "insufficient",
+          "reason": "missing_export_name"
+        },
+        {
+          "kind": "rejected",
+          "reason": "unconfirmed_delivery"
+        },
+        {
+          "kind": "accepted",
+          "evidenceLevel": "insufficient",
+          "reason": "missing_export_name",
+          "basis": "version_constraint"
+        }
+      ]
+    },
+    {
+      "id": "G144",
+      "delta": {
+        "lost": [
+          0,
+          1
+        ],
+        "gained": [],
+        "removed": [],
+        "introduced": [],
+        "wrongRetained": [],
+        "newUnscored": [],
+        "removedUnscored": []
+      },
+      "before": [
+        {
+          "kind": "accepted",
+          "evidenceLevel": "insufficient",
+          "reason": "missing_export_name"
+        },
+        {
+          "kind": "accepted",
+          "evidenceLevel": "insufficient",
+          "reason": "missing_export_name"
+        }
+      ],
+      "after": [
+        {
+          "kind": "rejected",
+          "reason": "unconfirmed_delivery"
+        },
+        {
+          "kind": "rejected",
+          "reason": "unconfirmed_delivery"
+        }
+      ]
+    },
+    {
+      "id": "G164",
+      "delta": {
+        "lost": [],
+        "gained": [],
+        "removed": [],
+        "introduced": [],
+        "wrongRetained": [],
+        "newUnscored": [],
+        "removedUnscored": []
+      },
+      "before": [
+        {
+          "kind": "rejected",
+          "reason": "no_observable_effect"
+        }
+      ],
+      "after": [
+        {
+          "kind": "rejected",
+          "reason": "unconfirmed_delivery"
+        }
+      ]
+    },
+    {
+      "id": "G169",
+      "delta": {
+        "lost": [],
+        "gained": [],
+        "removed": [],
+        "introduced": [],
+        "wrongRetained": [],
+        "newUnscored": [],
+        "removedUnscored": []
+      },
+      "before": [
+        {
+          "kind": "rejected",
+          "reason": "no_observable_effect"
+        }
+      ],
+      "after": [
+        {
+          "kind": "rejected",
+          "reason": "unconfirmed_delivery"
+        }
+      ]
+    },
+    {
+      "id": "G190",
+      "delta": {
+        "lost": [
+          0
+        ],
+        "gained": [],
+        "removed": [],
+        "introduced": [],
+        "wrongRetained": [],
+        "newUnscored": [],
+        "removedUnscored": []
+      },
+      "before": [
+        {
+          "kind": "accepted",
+          "evidenceLevel": "insufficient",
+          "reason": "missing_export_name"
+        }
+      ],
+      "after": [
+        {
+          "kind": "rejected",
+          "reason": "unconfirmed_delivery"
+        }
+      ]
+    }
+  ],
+  "setup": [
+    {
+      "id": "go-flash-v5",
+      "counts": [
+        {
+          "version": "clauses-12",
+          "proposals": 6,
+          "accepted": 1,
+          "independent": 0,
+          "pathVerified": 0,
+          "locations": 0,
+          "impact": "uncertain"
+        },
+        {
+          "version": "clauses-13",
+          "proposals": 6,
+          "accepted": 1,
+          "independent": 0,
+          "pathVerified": 0,
+          "locations": 0,
+          "impact": "uncertain"
+        }
+      ]
+    },
+    {
+      "id": "close-setup-go",
+      "counts": [
+        {
+          "version": "clauses-12",
+          "proposals": 9,
+          "accepted": 0,
+          "independent": 1,
+          "pathVerified": 0,
+          "locations": 0,
+          "impact": "uncertain"
+        },
+        {
+          "version": "clauses-13",
+          "proposals": 9,
+          "accepted": 0,
+          "independent": 1,
+          "pathVerified": 0,
+          "locations": 0,
+          "impact": "uncertain"
+        }
+      ]
+    }
+  ]
+}

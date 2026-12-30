@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"无检查日志且 changes 中入口 ini(require) 未列出具体变更，verifiedProposal 为空且无发布证据，无法核实 1.3.8→5.0.0 对 module.exports 绑定的影响。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,5],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 605,
+    "output": 1111,
+    "total": 1716,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3595,
+  "bodyHash": "708a51e12b43b3bcbd9005c457aecf01750df74ef0a359603d1191d1a599a1b4",
+  "strippedHash": "fc2d4e44a29fd1e05c40be5f7af486b024fc3d2891127df5f9a63cba105cc2bc",
+  "bytes": 3607,
+  "ms": 17280
+}

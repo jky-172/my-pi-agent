@@ -1,0 +1,37 @@
+2026-12-20   PowerShell 7   Node 24.23.0   npm 11.21.3
+从仓库根目录进入应用。使用现有依赖。以下只读复算不需要密钥、网络、WSL 或安装新包。
+Set-Location apps/personal-agent
+node --permission '--allow-fs-read=*' --conditions=source scripts/npm-p0/semantic-recheck.ts replay
+
+成功时 status 为 matched。逐字段重建两次真实报告、空提案对照、双锁包旁证和历史上游回归。
+seal 命令只用于初次归档。已有文件内容不同会中止。Node 的权限模式禁用 fsync，归档写入使用普通 Node。
+node --conditions=source scripts/npm-p0/semantic-recheck.ts seal
+
+以下五条历史命令均在修改前后各复算一次。
+node --permission '--allow-fs-read=*' --conditions=source scripts/npm-p0/project.ts compare go-flash-v5
+node --permission '--allow-fs-read=*' --conditions=source scripts/npm-p0/project.ts replay close-v1
+node --permission '--allow-fs-read=*' --conditions=source scripts/npm-p0/project.ts replay go-flash-v5
+node --permission '--allow-fs-read=*' --conditions=source scripts/npm-p0/project.ts replay go-flash
+node --permission '--allow-fs-read=*' --conditions=source scripts/npm-p0/project.ts replay ab-v1
+
+在应用目录逐文件验证历史与本次机器结果的 SHA-256。
+$ErrorActionPreference = "Stop"
+foreach ($file in Get-ChildItem -Path "experiments/npm-p0/*/checksums.json") {
+    $digests = Get-Content -Raw -LiteralPath $file.FullName -Encoding UTF8 | ConvertFrom-Json -AsHashtable
+    foreach ($key in $digests.Keys) {
+        $item = Join-Path $file.DirectoryName $key
+        if ((Get-FileHash -LiteralPath $item -Algorithm SHA256).Hash -ne $digests[$key]) { throw $item }
+    }
+    Write-Output "$($file.Directory.Name) $($digests.Count) OK"
+}
+
+在应用目录运行定向测试，模拟模型使用本地响应。文件链接测试要求临时目录允许创建硬链接和符号链接。
+node --conditions=source --test test/verification-semantic.test.ts test/verification-upstream.test.ts test/verification-grounded.test.ts test/verification-natural.test.ts test/verification-facts.test.ts test/line-evidence.test.ts test/release-review.test.ts test/agent-early.test.ts test/analysis-input.test.ts test/npm-p0-live.test.ts test/npm-p0.test.ts test/closeout.test.ts test/semantic-history.test.ts test/semantic-packages.test.ts test/package-api.test.ts test/semantic-recheck.test.ts
+npm run test:agent
+npm run test:governance
+Set-Location ../..
+npm run test:tools --workspace apps/personal-agent
+npm run check --workspace apps/personal-agent
+npm run check
+
+本次测试清单、输出摘要与初次失败见 validation.json。没有执行 analyze、resume 或任何在线模型命令。

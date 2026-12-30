@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"package_entry\",\"check\":\"none\",\"decision\":\"risk\",\"explanation\":\"目标版本中 micromark/dist/util/prefix-size 与 micromark/dist/tokenize/factory-space 两个子路径不可用，lib/tokenize-math-flow.js 第6、7行的 require 绑定会阻止模块加载，第11行等调用受影响，但无运行日志，无法确认实际执行结果。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,3],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 790,
+    "output": 1133,
+    "total": 1923,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3805,
+  "bodyHash": "9f43675c6eda22389cc16f1af3b4684db799e2547c8758972c52b65ed727e414",
+  "strippedHash": "d36494e06c0bfc3523f06d41151d24099b0bd638d56b7be7a6bad9ac02d7d6cb",
+  "bytes": 4388,
+  "ms": 20020
+}

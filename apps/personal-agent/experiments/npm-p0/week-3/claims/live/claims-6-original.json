@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\n  \"cause\": \"insufficient\",\n  \"check\": \"none\",\n  \"decision\": \"unknown\",\n  \"explanation\": \"无检查日志，入口变更记录为空且无已核实发布说明，仅有 index.js 中 onetime default 导入与调用两个生产候选，证据不足以判定 5.1.2→7.0.0 的升级影响。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [\n    1,\n    2\n  ],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 495,
+    "output": 848,
+    "total": 1343,
+    "cachedInput": 0,
+    "reasoning": 728
+  },
+  "microCny": 2771,
+  "bodyHash": "5c01f01143900ef1058f664a30f3d6538f8c26d29c396efec2b76fc1a14ef3c7",
+  "strippedHash": "43624d12a3d4beefba06644c9feb907c6a96e9ab574066a9f903a258f1308f24",
+  "bytes": 3192,
+  "ms": 14971
+}

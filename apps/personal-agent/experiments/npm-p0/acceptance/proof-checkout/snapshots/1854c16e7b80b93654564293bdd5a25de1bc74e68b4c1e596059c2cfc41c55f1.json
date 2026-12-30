@@ -1,0 +1,129 @@
+{
+  "version": "package-evidence-1",
+  "key": {
+    "packageName": "eslint-plugin-jest",
+    "before": "5a4d6cf9ae2783f31ba5561592fe6d0af5c1d473be634a0e79afd45384184f04",
+    "after": "00636d4ec56af8c1824e7721e36ebfc99dd97d7cf683de318b638694b8d46855",
+    "analyzer": "node18-1",
+    "typescript": "5.9.3",
+    "conditions": [
+      {
+        "entry": "eslint-plugin-jest",
+        "mode": "require",
+        "before": [
+          "main"
+        ],
+        "after": [
+          "main"
+        ]
+      }
+    ],
+    "checker": "ts-declarations-1",
+    "config": "57680e8e0d10b91dd9548e5a580bc17e835d89634002b0463234780b66a3c6c1",
+    "library": null,
+    "companion": null,
+    "client": "cfd1b3d4fe1823c76d0c43fd1244732b634731158a8a7ff29ad6fa3465a2e922"
+  },
+  "before": {
+    "name": "eslint-plugin-jest",
+    "version": "25.7.0",
+    "role": "locked",
+    "registry": "https://registry.npmjs.org/eslint-plugin-jest/25.7.0",
+    "tarball": "https://registry.npmjs.org/eslint-plugin-jest/-/eslint-plugin-jest-25.7.0.tgz",
+    "integrity": "sha512-PWLUEXeeF7C9QGKqvdSbzLOiLTx+bno7/HC9eefePfEb257QFHg7ye3dh80AZVkaa/RQsBB1Q/ORQvg2X7F0NQ==",
+    "sha256": "5a4d6cf9ae2783f31ba5561592fe6d0af5c1d473be634a0e79afd45384184f04",
+    "metadataSha256": "dc3f5db6fa059353c29866764088ff0caac2f3a26ffd3b922cf7b6b6f8bb74ad",
+    "collectedAt": "2026-12-20T08:07:15.700Z"
+  },
+  "after": {
+    "name": "eslint-plugin-jest",
+    "version": "28.2.0",
+    "role": "locked",
+    "registry": "https://registry.npmjs.org/eslint-plugin-jest/28.2.0",
+    "tarball": "https://registry.npmjs.org/eslint-plugin-jest/-/eslint-plugin-jest-28.2.0.tgz",
+    "integrity": "sha512-yRDti/a+f+SMSmNTiT9/M/MzXGkitl8CfzUxnpoQcTyfq8gUrXMriVcWU36W1X6BZSUoyUCJrDAWWUA2N4hE5g==",
+    "sha256": "00636d4ec56af8c1824e7721e36ebfc99dd97d7cf683de318b638694b8d46855",
+    "metadataSha256": "57ef9d2ac1397498be2c7d0b1a5d5cbad9fda047471e9dd994ccf5979f3263a3",
+    "collectedAt": "2026-12-20T08:07:17.585Z"
+  },
+  "entries": [
+    {
+      "packageName": "eslint-plugin-jest",
+      "entry": "eslint-plugin-jest",
+      "mode": "require",
+      "before": {
+        "target": {
+          "kind": "unknown"
+        },
+        "route": [
+          "main"
+        ],
+        "declarations": [],
+        "format": null,
+        "exports": [],
+        "unresolved": [],
+        "open": true,
+        "hints": [],
+        "gaps": [
+          "unknown"
+        ]
+      },
+      "after": {
+        "target": {
+          "kind": "resolved",
+          "file": "lib/index.js"
+        },
+        "route": [
+          "main"
+        ],
+        "declarations": [],
+        "format": "commonjs",
+        "exports": [],
+        "unresolved": [],
+        "open": true,
+        "hints": [
+          {
+            "name": "plugin.configs",
+            "site": {
+              "file": "lib/index.js",
+              "line": 78,
+              "column": 1
+            }
+          },
+          {
+            "name": "module.exports",
+            "site": {
+              "file": "lib/index.js",
+              "line": 86,
+              "column": 1
+            }
+          }
+        ],
+        "gaps": [
+          "commonjs_dynamic_members"
+        ]
+      },
+      "changes": []
+    }
+  ],
+  "companion": null,
+  "types": {
+    "version": "ts-declarations-1",
+    "typescript": "5.9.3",
+    "packageName": "eslint-plugin-jest",
+    "snapshot": "cfd1b3d4fe1823c76d0c43fd1244732b634731158a8a7ff29ad6fa3465a2e922",
+    "sourceGaps": [],
+    "configSha256": "57680e8e0d10b91dd9548e5a580bc17e835d89634002b0463234780b66a3c6c1",
+    "standardLibrarySha256": null,
+    "roots": [],
+    "before": null,
+    "after": null,
+    "candidates": [],
+    "addedDiagnostics": [],
+    "status": "unknown",
+    "gaps": [
+      "after:missing_declarations",
+      "before:missing_declarations"
+    ]
+  }
+}

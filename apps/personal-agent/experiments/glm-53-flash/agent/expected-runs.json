@@ -1,0 +1,736 @@
+{
+  "model": "zai-org/GLM-5.3-Flash",
+  "promptHash": "01d2b00248caa19111bb0719ad454b6ffd843dd5e18d36a72b40bf2439e6d7e5",
+  "retries": 0,
+  "temperature": 0,
+  "gold": [
+    {
+      "caseId": "T1",
+      "impact": "not_found",
+      "reason": "no_matching_import",
+      "query": "path",
+      "location": false
+    },
+    {
+      "caseId": "T2",
+      "impact": "affected",
+      "reason": "exact_match",
+      "query": "path",
+      "location": true
+    },
+    {
+      "caseId": "T3",
+      "impact": "not_found",
+      "reason": "no_matching_import",
+      "query": "path",
+      "location": false
+    },
+    {
+      "caseId": "T4",
+      "impact": "uncertain",
+      "reason": "incomplete_scan",
+      "query": "path",
+      "location": false
+    },
+    {
+      "caseId": "T5",
+      "impact": "uncertain",
+      "reason": "missing_import_path",
+      "query": "package",
+      "location": true
+    },
+    {
+      "caseId": "T6",
+      "impact": "uncertain",
+      "reason": "missing_change",
+      "query": "none",
+      "location": false
+    }
+  ],
+  "rows": [
+    {
+      "id": "T1-M0",
+      "task": {
+        "id": "T1",
+        "projectId": "project-a",
+        "packageName": "example-sdk",
+        "targetVersion": "2.0.0",
+        "release": "legacy-2"
+      },
+      "arm": "M0",
+      "config": {
+        "provider": "siliconflow",
+        "start": "discover",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 45000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "variant": "baseline",
+      "projectHash": "de5b8f1fd1a90048aec9bcdf66b148d7aaa2cca7dc426a2fdc0a776cbceb1006",
+      "releaseHashes": [
+        "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+      ]
+    },
+    {
+      "id": "T1-M0",
+      "task": {
+        "id": "T1",
+        "projectId": "project-a",
+        "packageName": "example-sdk",
+        "targetVersion": "2.0.0",
+        "release": "legacy-2"
+      },
+      "arm": "M0",
+      "config": {
+        "provider": "siliconflow",
+        "start": "discover",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "glmPolicy": "optimized",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 90000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "variant": "optimized",
+      "projectHash": "de5b8f1fd1a90048aec9bcdf66b148d7aaa2cca7dc426a2fdc0a776cbceb1006",
+      "releaseHashes": [
+        "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+      ]
+    },
+    {
+      "id": "T1-M1",
+      "task": {
+        "id": "T1",
+        "projectId": "project-a",
+        "packageName": "example-sdk",
+        "targetVersion": "2.0.0",
+        "release": "legacy-2"
+      },
+      "arm": "M1",
+      "config": {
+        "provider": "siliconflow",
+        "start": "prepared",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "glmPolicy": "optimized",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 90000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "variant": "optimized",
+      "projectHash": "de5b8f1fd1a90048aec9bcdf66b148d7aaa2cca7dc426a2fdc0a776cbceb1006",
+      "releaseHashes": [
+        "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+      ]
+    },
+    {
+      "id": "T1-M1",
+      "task": {
+        "id": "T1",
+        "projectId": "project-a",
+        "packageName": "example-sdk",
+        "targetVersion": "2.0.0",
+        "release": "legacy-2"
+      },
+      "arm": "M1",
+      "config": {
+        "provider": "siliconflow",
+        "start": "prepared",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 45000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "variant": "baseline",
+      "projectHash": "de5b8f1fd1a90048aec9bcdf66b148d7aaa2cca7dc426a2fdc0a776cbceb1006",
+      "releaseHashes": [
+        "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+      ]
+    },
+    {
+      "id": "T2-M1",
+      "task": {
+        "id": "T2",
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "targetVersion": "2.0.0",
+        "release": "legacy-2"
+      },
+      "arm": "M1",
+      "config": {
+        "provider": "siliconflow",
+        "start": "prepared",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 45000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "variant": "baseline",
+      "projectHash": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+      "releaseHashes": [
+        "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+      ]
+    },
+    {
+      "id": "T2-M1",
+      "task": {
+        "id": "T2",
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "targetVersion": "2.0.0",
+        "release": "legacy-2"
+      },
+      "arm": "M1",
+      "config": {
+        "provider": "siliconflow",
+        "start": "prepared",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "glmPolicy": "optimized",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 90000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "variant": "optimized",
+      "projectHash": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+      "releaseHashes": [
+        "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+      ]
+    },
+    {
+      "id": "T2-M0",
+      "task": {
+        "id": "T2",
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "targetVersion": "2.0.0",
+        "release": "legacy-2"
+      },
+      "arm": "M0",
+      "config": {
+        "provider": "siliconflow",
+        "start": "discover",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "glmPolicy": "optimized",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 90000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "variant": "optimized",
+      "projectHash": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+      "releaseHashes": [
+        "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+      ]
+    },
+    {
+      "id": "T2-M0",
+      "task": {
+        "id": "T2",
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "targetVersion": "2.0.0",
+        "release": "legacy-2"
+      },
+      "arm": "M0",
+      "config": {
+        "provider": "siliconflow",
+        "start": "discover",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 45000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "variant": "baseline",
+      "projectHash": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+      "releaseHashes": [
+        "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+      ]
+    },
+    {
+      "id": "T3-M0",
+      "task": {
+        "id": "T3",
+        "projectId": "other",
+        "packageName": "example-sdk",
+        "targetVersion": "2.0.0",
+        "release": "legacy-2"
+      },
+      "arm": "M0",
+      "config": {
+        "provider": "siliconflow",
+        "start": "discover",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 45000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "variant": "baseline",
+      "projectHash": "39fa8a79cbb2f999b0cd0c30976e3ad7a705b03c587f74b2482afd5f2af1d2e2",
+      "releaseHashes": [
+        "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+      ]
+    },
+    {
+      "id": "T3-M0",
+      "task": {
+        "id": "T3",
+        "projectId": "other",
+        "packageName": "example-sdk",
+        "targetVersion": "2.0.0",
+        "release": "legacy-2"
+      },
+      "arm": "M0",
+      "config": {
+        "provider": "siliconflow",
+        "start": "discover",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "glmPolicy": "optimized",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 90000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "variant": "optimized",
+      "projectHash": "39fa8a79cbb2f999b0cd0c30976e3ad7a705b03c587f74b2482afd5f2af1d2e2",
+      "releaseHashes": [
+        "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+      ]
+    },
+    {
+      "id": "T3-M1",
+      "task": {
+        "id": "T3",
+        "projectId": "other",
+        "packageName": "example-sdk",
+        "targetVersion": "2.0.0",
+        "release": "legacy-2"
+      },
+      "arm": "M1",
+      "config": {
+        "provider": "siliconflow",
+        "start": "prepared",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "glmPolicy": "optimized",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 90000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "variant": "optimized",
+      "projectHash": "39fa8a79cbb2f999b0cd0c30976e3ad7a705b03c587f74b2482afd5f2af1d2e2",
+      "releaseHashes": [
+        "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+      ]
+    },
+    {
+      "id": "T3-M1",
+      "task": {
+        "id": "T3",
+        "projectId": "other",
+        "packageName": "example-sdk",
+        "targetVersion": "2.0.0",
+        "release": "legacy-2"
+      },
+      "arm": "M1",
+      "config": {
+        "provider": "siliconflow",
+        "start": "prepared",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 45000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "variant": "baseline",
+      "projectHash": "39fa8a79cbb2f999b0cd0c30976e3ad7a705b03c587f74b2482afd5f2af1d2e2",
+      "releaseHashes": [
+        "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+      ]
+    },
+    {
+      "id": "T4-M1",
+      "task": {
+        "id": "T4",
+        "projectId": "barrel",
+        "packageName": "example-sdk",
+        "targetVersion": "2.0.0",
+        "release": "legacy-2"
+      },
+      "arm": "M1",
+      "config": {
+        "provider": "siliconflow",
+        "start": "prepared",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 45000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "variant": "baseline",
+      "projectHash": "6a4e96454e8417bf818f22bc4587c735ae6c475aed7b5ef3b9fdc0c36c555c51",
+      "releaseHashes": [
+        "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+      ]
+    },
+    {
+      "id": "T4-M1",
+      "task": {
+        "id": "T4",
+        "projectId": "barrel",
+        "packageName": "example-sdk",
+        "targetVersion": "2.0.0",
+        "release": "legacy-2"
+      },
+      "arm": "M1",
+      "config": {
+        "provider": "siliconflow",
+        "start": "prepared",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "glmPolicy": "optimized",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 90000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "variant": "optimized",
+      "projectHash": "6a4e96454e8417bf818f22bc4587c735ae6c475aed7b5ef3b9fdc0c36c555c51",
+      "releaseHashes": [
+        "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+      ]
+    },
+    {
+      "id": "T4-M0",
+      "task": {
+        "id": "T4",
+        "projectId": "barrel",
+        "packageName": "example-sdk",
+        "targetVersion": "2.0.0",
+        "release": "legacy-2"
+      },
+      "arm": "M0",
+      "config": {
+        "provider": "siliconflow",
+        "start": "discover",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "glmPolicy": "optimized",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 90000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "variant": "optimized",
+      "projectHash": "6a4e96454e8417bf818f22bc4587c735ae6c475aed7b5ef3b9fdc0c36c555c51",
+      "releaseHashes": [
+        "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+      ]
+    },
+    {
+      "id": "T4-M0",
+      "task": {
+        "id": "T4",
+        "projectId": "barrel",
+        "packageName": "example-sdk",
+        "targetVersion": "2.0.0",
+        "release": "legacy-2"
+      },
+      "arm": "M0",
+      "config": {
+        "provider": "siliconflow",
+        "start": "discover",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 45000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "variant": "baseline",
+      "projectHash": "6a4e96454e8417bf818f22bc4587c735ae6c475aed7b5ef3b9fdc0c36c555c51",
+      "releaseHashes": [
+        "c6b689b4361514d35b136026e7cf0c1eb28810ffc3193917fa6bc6c2c6d24bfc"
+      ]
+    },
+    {
+      "id": "T5-M0",
+      "task": {
+        "id": "T5",
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "targetVersion": "1.1.1",
+        "release": "symbol-passive"
+      },
+      "arm": "M0",
+      "config": {
+        "provider": "siliconflow",
+        "start": "discover",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 45000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "variant": "baseline",
+      "projectHash": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+      "releaseHashes": [
+        "f08a7611cdb30cd9ff0f65615664f6178be21b4a49d5e07cf21d293b85647cb2"
+      ]
+    },
+    {
+      "id": "T5-M0",
+      "task": {
+        "id": "T5",
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "targetVersion": "1.1.1",
+        "release": "symbol-passive"
+      },
+      "arm": "M0",
+      "config": {
+        "provider": "siliconflow",
+        "start": "discover",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "glmPolicy": "optimized",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 90000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "variant": "optimized",
+      "projectHash": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+      "releaseHashes": [
+        "f08a7611cdb30cd9ff0f65615664f6178be21b4a49d5e07cf21d293b85647cb2"
+      ]
+    },
+    {
+      "id": "T5-M1",
+      "task": {
+        "id": "T5",
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "targetVersion": "1.1.1",
+        "release": "symbol-passive"
+      },
+      "arm": "M1",
+      "config": {
+        "provider": "siliconflow",
+        "start": "prepared",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "glmPolicy": "optimized",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 90000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "variant": "optimized",
+      "projectHash": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+      "releaseHashes": [
+        "f08a7611cdb30cd9ff0f65615664f6178be21b4a49d5e07cf21d293b85647cb2"
+      ]
+    },
+    {
+      "id": "T5-M1",
+      "task": {
+        "id": "T5",
+        "projectId": "project-b",
+        "packageName": "example-sdk",
+        "targetVersion": "1.1.1",
+        "release": "symbol-passive"
+      },
+      "arm": "M1",
+      "config": {
+        "provider": "siliconflow",
+        "start": "prepared",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 45000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "variant": "baseline",
+      "projectHash": "56da86c59f848938a3cd6d3c37c36c28d4be5328a41edcc3604b40d97d5351e6",
+      "releaseHashes": [
+        "f08a7611cdb30cd9ff0f65615664f6178be21b4a49d5e07cf21d293b85647cb2"
+      ]
+    },
+    {
+      "id": "T6-M1",
+      "task": {
+        "id": "T6",
+        "projectId": "pi",
+        "packageName": "yaml",
+        "targetVersion": "2.9.1",
+        "release": "yaml-291"
+      },
+      "arm": "M1",
+      "config": {
+        "provider": "siliconflow",
+        "start": "prepared",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 45000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "variant": "baseline",
+      "projectHash": "c59a6cc4d3acbac3cf2a3bc678c2626fc60b3db41f3f0f7f9bd5dcb35c62f4be",
+      "releaseHashes": [
+        "3ddc2c80822693d63b617acfd9354b41aed7820a69637f9413f2fa23aca0ec09"
+      ]
+    },
+    {
+      "id": "T6-M1",
+      "task": {
+        "id": "T6",
+        "projectId": "pi",
+        "packageName": "yaml",
+        "targetVersion": "2.9.1",
+        "release": "yaml-291"
+      },
+      "arm": "M1",
+      "config": {
+        "provider": "siliconflow",
+        "start": "prepared",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "glmPolicy": "optimized",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 90000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "variant": "optimized",
+      "projectHash": "c59a6cc4d3acbac3cf2a3bc678c2626fc60b3db41f3f0f7f9bd5dcb35c62f4be",
+      "releaseHashes": [
+        "3ddc2c80822693d63b617acfd9354b41aed7820a69637f9413f2fa23aca0ec09"
+      ]
+    },
+    {
+      "id": "T6-M0",
+      "task": {
+        "id": "T6",
+        "projectId": "pi",
+        "packageName": "yaml",
+        "targetVersion": "2.9.1",
+        "release": "yaml-291"
+      },
+      "arm": "M0",
+      "config": {
+        "provider": "siliconflow",
+        "start": "discover",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "glmPolicy": "optimized",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 90000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "variant": "optimized",
+      "projectHash": "c59a6cc4d3acbac3cf2a3bc678c2626fc60b3db41f3f0f7f9bd5dcb35c62f4be",
+      "releaseHashes": [
+        "3ddc2c80822693d63b617acfd9354b41aed7820a69637f9413f2fa23aca0ec09"
+      ]
+    },
+    {
+      "id": "T6-M0",
+      "task": {
+        "id": "T6",
+        "projectId": "pi",
+        "packageName": "yaml",
+        "targetVersion": "2.9.1",
+        "release": "yaml-291"
+      },
+      "arm": "M0",
+      "config": {
+        "provider": "siliconflow",
+        "start": "discover",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 45000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "variant": "baseline",
+      "projectHash": "c59a6cc4d3acbac3cf2a3bc678c2626fc60b3db41f3f0f7f9bd5dcb35c62f4be",
+      "releaseHashes": [
+        "3ddc2c80822693d63b617acfd9354b41aed7820a69637f9413f2fa23aca0ec09"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "scope": "Post-run index of frozen per-batch schedules. The diagnostic was added after the primary measurements.",
+  "schedules": [
+    "paths/expected-runs.json",
+    "agent/expected-runs.json",
+    "agent-live/expected-runs.json",
+    "extraction/expected-runs.json",
+    "bfcl/expected-runs.json",
+    "recovery/f03/manifest.json",
+    "recovery/r0/manifest.json",
+    "recovery/supplement/manifest.json",
+    "diagnostic/expected-runs.json"
+  ],
+  "conditional": [
+    {
+      "experiment": "M2",
+      "status": "not_run",
+      "reason": "no_prefetch_repeats"
+    }
+  ],
+  "heldOut": {
+    "status": "not_run",
+    "reason": "no_independent_custodian",
+    "doubleReviewed": false,
+    "paths": [
+      {
+        "id": "H01",
+        "strategies": [
+          "V1",
+          "V2"
+        ],
+        "status": "not_run"
+      },
+      {
+        "id": "H02",
+        "strategies": [
+          "V1",
+          "V2"
+        ],
+        "status": "not_run"
+      },
+      {
+        "id": "H03",
+        "strategies": [
+          "V1",
+          "V2"
+        ],
+        "status": "not_run"
+      },
+      {
+        "id": "H04",
+        "strategies": [
+          "V1",
+          "V2"
+        ],
+        "status": "not_run"
+      }
+    ],
+    "texts": [
+      {
+        "id": "HT01",
+        "status": "not_run"
+      },
+      {
+        "id": "HT02",
+        "status": "not_run"
+      },
+      {
+        "id": "HT03",
+        "status": "not_run"
+      },
+      {
+        "id": "HT04",
+        "status": "not_run"
+      }
+    ]
+  },
+  "transport": [
+    {
+      "id": "200",
+      "transport": "settled"
+    },
+    {
+      "id": "110",
+      "transport": "settled"
+    },
+    {
+      "id": "120",
+      "transport": "settled"
+    },
+    {
+      "id": "150",
+      "transport": "settled"
+    },
+    {
+      "id": "387316667",
+      "transport": "settled"
+    },
+    {
+      "id": "urql",
+      "transport": "settled"
+    },
+    {
+      "id": "rest-hooks",
+      "transport": "interrupted"
+    },
+    {
+      "id": "clipboardy",
+      "transport": "not_run"
+    },
+    {
+      "id": "octokit",
+      "transport": "not_run"
+    }
+  ]
+}

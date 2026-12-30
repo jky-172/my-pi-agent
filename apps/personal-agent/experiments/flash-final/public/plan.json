@@ -1,0 +1,111 @@
+{
+  "pinned": {
+    "sources.md": "47569bc83ee0cc21d454779cbd4896ea6893035cc686cf9a0d858c73e58ef681",
+    "inputs.json": "cac46d84a52e674f63678144390338ee51e4485ae5ace23e4e7ebab4849ec270",
+    "labels.json": "fae3f1fa1f98adcf7de5a742be89fb32c264ebc8a8709878b7e92d843d2ad7eb",
+    "review-b.json": "94d78df29047d72f97b932c45887c6c46506e1831f6e6fa93664d5866208d95f",
+    "review-scoped.json": "60c5c31925a0fa6a645b77a6663948fa4dcafcbf71aafd3bcf28c4a53a47bc91"
+  },
+  "model": "zai-org/GLM-5.3-Flash",
+  "verifier": "clauses-3",
+  "quote": "host",
+  "policy": "optimized",
+  "rows": [
+    {
+      "id": "P01",
+      "cohort": "public",
+      "repository": "sindresorhus/p-limit",
+      "input": "d2688d7fa76a2bdcb5fd9a2436785b30951ee3d37cf27d7144fa5f164cf1d9d4",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P02",
+      "cohort": "public",
+      "repository": "chalk/ansi-styles",
+      "input": "31abbfffba306d71484cfd3c32b2e089c728b7c95ee84780d350355b017e9308",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P03",
+      "cohort": "public",
+      "repository": "node-fetch/node-fetch",
+      "input": "4623b32e8dc1412533947c0f7d0c73854c288274582973038c0bcba0391d1433",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P04",
+      "cohort": "public",
+      "repository": "ai/nanoid",
+      "input": "62b88a567e95928918e4e4b5d054fbf7611d7ec67e1f18d2c337fb0c9b866a06",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P05",
+      "cohort": "public",
+      "repository": "markedjs/marked",
+      "input": "e0996f4532a2c8448b27ae1ea8cd0ce1ea67e42739a4c74ed0d256266689ab79",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P06",
+      "cohort": "public",
+      "repository": "lukeed/clsx",
+      "input": "47d56228cc4a119a3856ec3359b4b3403e7c0b3c28e4fe8a055fead514ff5475",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P07",
+      "cohort": "public",
+      "repository": "tj/commander.js",
+      "input": "c20bb967a337d3204094b52275116338ba723ec5086d5025e2f8a35e6c6eec84",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P08",
+      "cohort": "public",
+      "repository": "vercel/ms",
+      "input": "d559b045b024df646cb602acea9e205b7c84b1caa72e0d8768ff24a61d94124d",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    }
+  ],
+  "pending": [
+    "P03"
+  ],
+  "sensitivity": [
+    "removal",
+    "behavior",
+    "without-P01-P02"
+  ]
+}

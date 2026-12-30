@@ -1,0 +1,54 @@
+[
+  {
+    "id": "env",
+    "phase": "isolation",
+    "command": [
+      "node",
+      "--input-type=module",
+      "-e",
+      "\nimport fs from 'node:fs';\nimport net from 'node:net';\nimport assert from 'node:assert/strict';\nconst read = path => fs.readFileSync(path, 'utf8');\nconst blocked = ['/home','/root','/mnt','/run','/var/run/docker.sock','/etc','/sys'];\nfor (const path of blocked) assert(!fs.existsSync(path), path);\nassert.equal(process.getuid(),65534);\nassert.match(read('/proc/self/status'), /CapEff:\\s+0+\\n/);\nassert.throws(()=>fs.writeFileSync('/runtime/x','x'), {code:'EROFS'});\nconst network = await new Promise(resolve => {\n  const s = net.connect(443,'192.0.2.1');\n  s.once('error',e=>resolve(e.code));\n  s.once('connect',()=>{s.destroy();resolve('connected')});\n});\nassert.equal(network,'ENETUNREACH');\nconst limits = read('/proc/self/limits').split('\\n').filter(x=>x.includes('Max file size'));\nassert.match(limits[0], /67108864/);\nconsole.log(JSON.stringify({node:process.version,arch:process.arch,uid:process.getuid(),\n  blocked, network, interfaces:read('/proc/net/dev'),limits,env:Object.keys(process.env)}));\n"
+    ],
+    "elapsedMs": 97,
+    "exit": 0,
+    "log": "logs/env-isolation.txt",
+    "sha256": "649a0d14123f5bfa5794195d58e1d9a34c73f6e73dbe1cd0c30764a5e9e9f191",
+    "text": "{\"node\":\"v18.20.8\",\"arch\":\"x64\",\"uid\":65534,\"blocked\":[\"/home\",\"/root\",\"/mnt\",\"/run\",\"/var/run/docker.sock\",\"/etc\",\"/sys\"],\"network\":\"ENETUNREACH\",\"interfaces\":\"Inter-|   Receive                                                |  Transmit\\n face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed\\n    lo:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0\\n\",\"limits\":[\"Max file size             67108864             67108864             bytes     \"],\"env\":[\"HOME\",\"PATH\",\"PWD\"]}\n"
+  },
+  {
+    "id": "env",
+    "phase": "npm",
+    "command": [
+      "node",
+      "/runtime/lib/node_modules/npm/bin/npm-cli.js",
+      "--version"
+    ],
+    "elapsedMs": 247,
+    "exit": 0,
+    "log": "logs/env-npm.txt",
+    "sha256": "457af6bcb860725c02c36308c43603dd9dd50fdae02abe4d09b1f85541b6431f",
+    "text": "10.8.2\n"
+  },
+  {
+    "id": "B-diagnostic",
+    "phase": "install",
+    "command": [
+      "node",
+      "-e",
+      "\nconst cp=require('node:child_process');\nconst cacache=require('/runtime/lib/node_modules/npm/node_modules/cacache');\nconst key=require('/runtime/lib/node_modules/npm/node_modules/make-fetch-happen/lib/cache/key.js');\nconst root='/tmp/cache/_cacache';\nconst {url,sri,size}=JSON.parse(process.argv[1]);\nconst accept='application/json';\nconst metadata={url,reqHeaders:{accept},resHeaders:{'content-type':accept},\n                options:{compress:true},time:Date.now()};\n(async()=>{\n  await cacache.index.insert(root,key({url}),sri,{size,metadata});\n  const entry=await cacache.get(root,key({url}));\n  if(entry.data.length!==size)throw new Error('packument size mismatch');\n  const r=cp.spawnSync(process.argv[2],process.argv.slice(3),{stdio:'inherit'});\n  if(r.error)throw r.error;\n  process.exitCode=r.status??1;\n})();\n",
+      "{\"url\":\"https://registry.npmjs.org/@typescript-eslint%2feslint-plugin\",\"sri\":\"sha512-IHok6gWKJaLy+kCEEFiFl7bFwXrWDV0C5Rle9BLvILXFM3sS1zm0dxM+DarLy4GVhnkWWh9s8nln2h5/+WO+5A==\",\"size\":19709293}",
+      "node",
+      "/runtime/lib/node_modules/npm/bin/npm-cli.js",
+      "ci",
+      "--offline",
+      "--ignore-scripts",
+      "--no-audit",
+      "--no-fund",
+      "--cache=/tmp/cache"
+    ],
+    "elapsedMs": 2075,
+    "exit": 1,
+    "log": "logs/B-diagnostic-install.txt",
+    "sha256": "a0358afad6e17f4b5b61ed915beca3eb5ace41da313119241d905edfc7a41c12",
+    "text": "npm error code ERESOLVE\nnpm error ERESOLVE could not resolve\nnpm error\nnpm error While resolving: eslint-plugin-jest@28.2.0\nnpm error Found: @typescript-eslint/eslint-plugin@5.45.0\nnpm error node_modules/@typescript-eslint/eslint-plugin\nnpm error   dev @typescript-eslint/eslint-plugin@\"^5.45.0\" from the root project\nnpm error\nnpm error Could not resolve dependency:\nnpm error peerOptional @typescript-eslint/eslint-plugin@\"^6.0.0 || ^7.0.0\" from eslint-plugin-jest@28.2.0\nnpm error node_modules/eslint-plugin-jest\nnpm error   dev eslint-plugin-jest@\"^28.2.0\" from the root project\nnpm error\nnpm error Conflicting peer dependency: @typescript-eslint/eslint-plugin@7.18.0\nnpm error node_modules/@typescript-eslint/eslint-plugin\nnpm error   peerOptional @typescript-eslint/eslint-plugin@\"^6.0.0 || ^7.0.0\" from eslint-plugin-jest@28.2.0\nnpm error   node_modules/eslint-plugin-jest\nnpm error     dev eslint-plugin-jest@\"^28.2.0\" from the root project\nnpm error\nnpm error Fix the upstream dependency conflict, or retry\nnpm error this command with --force or --legacy-peer-deps\nnpm error to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /tmp/cache/_logs/2026-12-20T05_52_00_553Z-eresolve-report.txt\nnpm error A complete log of this run can be found in: /tmp/cache/_logs/2026-12-20T05_52_00_553Z-debug-0.log\n"
+  }
+]

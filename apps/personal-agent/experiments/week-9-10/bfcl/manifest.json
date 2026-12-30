@@ -1,0 +1,16 @@
+{
+  "node": "v24.23.0",
+  "startedAt": "2026-12-15T13:14:36.338Z",
+  "finishedAt": "2026-12-15T13:15:15.488Z",
+  "sourceSha256": {
+    "bfcl": "23b50a9fcb39c125a943ef6f093909cfb4fc4d59861d8fb724e980dff3aa9a9d",
+    "bfcl-source": "3faa1a0a9be08fcd5e26da7b9f5037d114c1af2a97604acb175a34acfc5993ac",
+    "bfcl-score": "6d3d3307c4ae04a2f9632f6da8aa8b0e2f238952d95522057fb554848f525435"
+  },
+  "files": {
+    "expected-runs.json": "751edb3de6210001e8ed88f96f819cddb1a46d65dd9b094fff1f8268c42c437d",
+    "observations.jsonl": "f8d6f62de3738f7c3a980c78599de25b24a7ff4e5e3018485cfba813ab21a592",
+    "scores.json": "641e083da635fb476f10fe8ccfdac25b5a1bfaa40bf0094d92acba0d878c2165",
+    "report.md": "67f2d197925f56e9e14c53018b808fe986537277f06dbf22262ee46dca33bec6"
+  }
+}

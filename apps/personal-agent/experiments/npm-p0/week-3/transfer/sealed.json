@@ -1,0 +1,83 @@
+{
+  "anchor": "7d1253fcb6feb84e1df6a5fe4f418bf0d09760f20ef11748de583ee95f2fdb36",
+  "live": "803f083bd6d4ae6f39dabece55fea0fddb9c9e7e058a67847c4f82f08a7602e2",
+  "ledger": {
+    "price": {
+      "model": "zai-org/GLM-5.3-Flash",
+      "source": "https://www.siliconflow.cn/pricing",
+      "inputPerMillionCny": 0.8,
+      "cachedInputPerMillionCny": 0.23,
+      "outputPerMillionCny": 2.8,
+      "pricingHash": "15a941d5699b0b3b3d1a82625edee3f916765a38980771604b4a2c48f962cb69"
+    },
+    "attempts": 12,
+    "capMicroCny": 1800000,
+    "estimatedMicroCny": 35827,
+    "heldMicroCny": 0,
+    "billedCny": null
+  },
+  "failures": [],
+  "cards": [
+    {
+      "ticket": "00335C",
+      "packet": "425cb3f05dacb8c4d80ef133a23540c0c4e9f4b38979c132c3561f939a13d082"
+    },
+    {
+      "ticket": "0DA4A5",
+      "packet": "6939a78569639c7d824660459604a1d2eee6574bb9cb81e64939aa83dff225a5"
+    },
+    {
+      "ticket": "284BD6",
+      "packet": "537f4d5b2704348e451894e92ca3422ad380aa8af4c175eee5318ebab78f670d"
+    },
+    {
+      "ticket": "35D58F",
+      "packet": "92a44c1f08115ffb12d39514bc2f90dafb6ac95c3d5f9263a284f3d5f76741fe"
+    },
+    {
+      "ticket": "76E893",
+      "packet": "c77ed78197a59fc0f71aa2cb75d280f23b01266a0a7a38ab12e7efe463aea235"
+    },
+    {
+      "ticket": "8ABFC9",
+      "packet": "c823517468bcfa83ea2bde3831586b415fef9ef6920dbc0ae9a0cf2fe358b874"
+    },
+    {
+      "ticket": "9939CB",
+      "packet": "3333f2ce1014039fd5445d98e3973c37d26bf9ab65471cb8b5447187fa549ac1"
+    },
+    {
+      "ticket": "A34C78",
+      "packet": "16f3371b399685899d7719161935fdd5571e422f629be10966fa5806a37b297f"
+    },
+    {
+      "ticket": "B4981C",
+      "packet": "ff1a42e6054ec53c2ba57060ac0fc66e472e010e9a80fab7b7de845d89451778"
+    },
+    {
+      "ticket": "BEA5A7",
+      "packet": "99c46c16872076fdf6a81440066e7a8f95dd2057cd1b8c72bd08f7ff56f675c1"
+    },
+    {
+      "ticket": "D18049",
+      "packet": "4cc70817c22e3db56c579a6cbf64f5cfb2a81fb1bbcc5013470b39d95fb49002"
+    },
+    {
+      "ticket": "E3D866",
+      "packet": "62816248bae413a3b36759380d8723d53f8d189ea11a75528b7af0e2cbb38992"
+    }
+  ],
+  "sheet": "7f1e4bc121fcda857c9e69b1573355711b02fe8e5f3c4814ee789cb14b4461a7",
+  "html": "d9c3d0e1367000f313719bcc717d9f993e08b9c66701b5c2bfa4ad3244d871c4",
+  "code": {
+    "batch.ts": "05edd29b8d224b5823351aa0e68110eccf43704ec648914f76ff8888dda94e46",
+    "compare.ts": "9443e7e10e8b6e15e743741fe09850b943eb22d397be144c790f1881ce8e7013",
+    "audit.ts": "30d366c1acf43d4c078d859909941c92fc4a7b9f06aef3656b0e42d8ffb190a7"
+  },
+  "predictions": "93cce47a095b086571732f68ba6f6ff66d7cae5f31f484b642e15262abae0a56",
+  "controls": "582d3f28dac08bb79e6169b4d40a0f5fdd6f1d3265bb4a10462f4f93d428e0af",
+  "pending": 12,
+  "independent": 0,
+  "status": "awaiting_owner",
+  "eligibleMissRate": null
+}

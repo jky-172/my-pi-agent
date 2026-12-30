@@ -1,0 +1,20 @@
+{
+  "slot": "explain",
+  "request": "eecb85df6d31df334b45eec370355bc8e61a557e3da31281e1409ce29408cc2e",
+  "receipt": {
+    "status": "stop",
+    "text": "{\n  \"cause\": \"insufficient\",\n  \"check\": \"typecheck\",\n  \"decision\": \"passed\",\n  \"explanation\": \"原锁 9.0.1 与目标锁 11.1.0 各两次 typecheck 均以 exit 0 通过，ids 覆盖 uuid/v4 的生产导入与调用绑定，但该结论仅表示给定检查通过，不证明升级后运行时行为无变化。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [\n    1,\n    2\n  ],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 667,
+      "output": 963,
+      "total": 1630,
+      "cachedInput": 0,
+      "reasoning": 829
+    },
+    "microCny": 3230,
+    "bodyHash": "dcfd86e1a0de94c02280177bc937551ac9195b48ecc04005b91e4161924e34d9",
+    "bytes": 3865,
+    "ms": 20117
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"package_entry\",\"check\":\"load\",\"decision\":\"regression\",\"explanation\":\"两次原锁加载均通过，两次目标锁在 index.js:9 出现相同的新增 SyntaxError（glob 不再提供 default 导出），与候选 1 的 default_unavailable 发布包风险证据一致；局限在于未验证 glob.sync 具名导入的运行时行为。\",\"file\":\"index.js\",\"find_call_usage\":[],\"ids\":[1,2,4],\"line\":9,\"signature\":\"SyntaxError: The requested module 'glob' does not provide an export named 'default'\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 1114,
+    "output": 1147,
+    "total": 2261,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 4103,
+  "bodyHash": "f7c47ea03d8da7a8146d2608ffdc449df491f670662deacf3d86abd28d433a70",
+  "strippedHash": "a420a642a8e8fff989780655bbe918f8e1fa5329a51b6cba27237457af7b228c",
+  "bytes": 5477,
+  "ms": 19222
+}

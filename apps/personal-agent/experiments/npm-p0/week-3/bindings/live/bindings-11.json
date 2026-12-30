@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\n  \"cause\": \"package_entry\",\n  \"check\": \"none\",\n  \"decision\": \"risk\",\n  \"explanation\": \"入口变更记录显示 @ai-sdk/provider-utils/test 在 import 模式下移除了 JsonTestServer、StreamingTestServer、describeWithTestServer、withTestServer 四个具名导出，属具体入口变更，但候选绑定均未引用这些被移除导出且无运行日志，无法确认实际受影响调用点。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [116, 118, 121],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 4678,
+    "output": 1164,
+    "total": 5842,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 7002,
+  "bodyHash": "62413d5ddec2875ea1414dfe7d7678b67497e787f4eb7d1bebaf48acdfbb2be2",
+  "strippedHash": "5319ee1aa39848e701039d64f0e7f39ab3a5c00404f53bc47814deac62296ab3",
+  "bytes": 19067,
+  "ms": 26536
+}

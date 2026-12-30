@@ -1,0 +1,1004 @@
+[
+  {
+    "caseId": "js-wacz",
+    "proposal": null,
+    "static": [
+      "import index.js:9:8",
+      "call index.js:222:28",
+      "import index.test.js:9:8"
+    ],
+    "first": {
+      "decision": "unknown",
+      "status": "completed",
+      "reason": "abstain",
+      "sites": [
+        "import index.js:9",
+        "call index.js:222",
+        "call index.test.js:241"
+      ]
+    },
+    "control": {
+      "decision": "risk",
+      "status": "completed",
+      "reason": "package_entry",
+      "sites": [
+        "import index.js:9",
+        "call index.js:222",
+        "call index.test.js:241"
+      ]
+    },
+    "queries": [
+      {
+        "query": {
+          "packageName": "glob",
+          "importPath": "glob",
+          "exportName": "sync"
+        },
+        "ids": [
+          "3d63812ab47e8493d836f397",
+          "6a402739c9c25bb1d7b8f19d",
+          "86e7bc73f835bac547ac6941",
+          "073d6bf62ee21ad70609bf5e"
+        ],
+        "attempt": 1,
+        "reused": false
+      }
+    ],
+    "final": {
+      "decision": "risk",
+      "status": "completed",
+      "reason": "package_entry",
+      "sites": [
+        "import index.js:9",
+        "call index.js:222",
+        "call index.test.js:241"
+      ]
+    },
+    "direct": {
+      "decision": "regression",
+      "status": "completed",
+      "reason": "repeated_new_diagnostic",
+      "sites": [
+        "diagnostic index.js:9"
+      ]
+    },
+    "explain": {
+      "decision": "regression",
+      "status": "completed",
+      "reason": "verified_public_diagnostic",
+      "sites": [
+        "diagnostic index.js:9",
+        "import index.js:9",
+        "call index.js:222",
+        "import index.test.js:9"
+      ]
+    },
+    "raw": {
+      "first": {
+        "cause": "insufficient",
+        "check": "none",
+        "decision": "unknown",
+        "explanation": "变更记录显示 glob 10.3.3 的默认导出不可用，影响 index.js:9 的导入绑定及 index.js:222 的 glob.sync 调用，但无运行日志或已核实的发布说明，无法归因。",
+        "file": "",
+        "find_call_usage": [
+          2
+        ],
+        "ids": [
+          1,
+          2,
+          5
+        ],
+        "line": 0,
+        "signature": ""
+      },
+      "control": {
+        "cause": "package_entry",
+        "check": "none",
+        "decision": "risk",
+        "explanation": "入口变更显示 glob 10.3.3 的 import 入口不再提供 default 导出，候选 1/2/5 为生产与测试中对 glob 默认导出及 glob.sync 的直接绑定与调用，但无运行日志或发布说明佐证实际故障，故仅报告入口级风险而不判定回归。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [
+          1,
+          2,
+          5
+        ],
+        "line": 0,
+        "signature": ""
+      },
+      "final": {
+        "cause": "package_entry",
+        "check": "none",
+        "decision": "risk",
+        "explanation": "入口变更记录显示 glob 10.3.3 移除了默认导出，而 index.js 第 9 行的默认导入会阻止加载、第 222 行的 glob.sync 生产调用受影响，但无运行日志无法确认实际故障。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [
+          1,
+          2,
+          5
+        ],
+        "line": 0,
+        "signature": ""
+      },
+      "explain": {
+        "cause": "package_entry",
+        "check": "load",
+        "decision": "regression",
+        "explanation": "两次原锁加载均通过，两次目标锁均在 index.js 第 9 行因 glob 10.3.3 缺少 default 导出而以相同 SyntaxError 阻止加载，与 default_unavailable 入口变更一致；但该行无发布包风险证据，归因依据不足。",
+        "file": "index.js",
+        "find_call_usage": [],
+        "ids": [
+          1,
+          2,
+          4
+        ],
+        "line": 9,
+        "signature": "SyntaxError: The requested module 'glob' does not provide an export named 'default'"
+      }
+    },
+    "issues": [],
+    "charges": [
+      {
+        "slot": "first",
+        "status": "stop",
+        "ms": 17713,
+        "microCny": 3660,
+        "confirmed": true
+      },
+      {
+        "slot": "lookup",
+        "status": "stop",
+        "ms": 18147,
+        "microCny": 3642,
+        "confirmed": true
+      },
+      {
+        "slot": "control",
+        "status": "stop",
+        "ms": 18224,
+        "microCny": 3756,
+        "confirmed": true
+      },
+      {
+        "slot": "explain",
+        "status": "stop",
+        "ms": 19414,
+        "microCny": 4117,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "caseId": "setup-go",
+    "proposal": "356d4eb89066788e1e991ff67efc14e5bb743f46fbc64970232fa369a7717c53",
+    "static": [
+      "import src/installer.ts:4:13",
+      "call src/installer.ts:352:9",
+      "call src/installer.ts:399:22"
+    ],
+    "first": {
+      "decision": "unknown",
+      "status": "completed",
+      "reason": "abstain",
+      "sites": [
+        "call src/installer.ts:352",
+        "call src/installer.ts:399",
+        "call src/main.ts:49"
+      ]
+    },
+    "control": {
+      "decision": "unknown",
+      "status": "completed",
+      "reason": "abstain",
+      "sites": [
+        "call src/installer.ts:352",
+        "call src/installer.ts:399",
+        "call src/main.ts:49"
+      ]
+    },
+    "queries": [
+      {
+        "query": {
+          "packageName": "semver",
+          "importPath": "semver",
+          "exportName": "satisfies"
+        },
+        "ids": [
+          "74f1233fe27b0149cd7ff452",
+          "1012431fd99a4405e0c3f695"
+        ],
+        "attempt": 2,
+        "reused": false
+      },
+      {
+        "query": {
+          "packageName": "semver",
+          "importPath": "semver",
+          "exportName": "coerce"
+        },
+        "ids": [
+          "7697710d1784c6e94485ec04",
+          "99b9048da512640a99f69e18"
+        ],
+        "attempt": 2,
+        "reused": false
+      },
+      {
+        "query": {
+          "packageName": "semver",
+          "importPath": "semver",
+          "exportName": "lt"
+        },
+        "ids": [
+          "0045fb425074d2d4d795ce70",
+          "c31ff9d24f9224138b3e8336"
+        ],
+        "attempt": 2,
+        "reused": false
+      }
+    ],
+    "final": {
+      "decision": "unknown",
+      "status": "completed",
+      "reason": "abstain",
+      "sites": [
+        "call src/installer.ts:352",
+        "call src/installer.ts:399",
+        "call src/main.ts:49"
+      ]
+    },
+    "direct": {
+      "decision": "unknown",
+      "status": "completed",
+      "reason": "no_new_diagnostic",
+      "sites": []
+    },
+    "explain": {
+      "decision": "passed",
+      "status": "completed",
+      "reason": "public_check_only",
+      "sites": [
+        "call src/installer.ts:352",
+        "call src/installer.ts:399",
+        "call src/main.ts:49"
+      ]
+    },
+    "raw": {
+      "first": {
+        "cause": "insufficient",
+        "check": "none",
+        "decision": "unknown",
+        "explanation": "无检查日志且变更列表为空，已核实发布说明仅涉及 inc 而候选绑定均未引用该导出，故无法归因风险。",
+        "file": "",
+        "find_call_usage": [
+          2,
+          4,
+          15
+        ],
+        "ids": [
+          2,
+          4,
+          15
+        ],
+        "line": 0,
+        "signature": ""
+      },
+      "control": {
+        "cause": "insufficient",
+        "check": "none",
+        "decision": "unknown",
+        "explanation": "无检查日志且入口变更列表为空，已核实发布说明仅涉及 inc 而候选生产调用均未使用该绑定，故证据不足。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [
+          2,
+          4,
+          15
+        ],
+        "line": 0,
+        "signature": ""
+      },
+      "final": {
+        "cause": "insufficient",
+        "check": "none",
+        "decision": "unknown",
+        "explanation": "入口 semver 的 require 变更列表为空，已核实发布说明仅涉及 exportName inc 而代码中无对应绑定，且无检查日志，故证据不足。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [
+          2,
+          4,
+          15
+        ],
+        "line": 0,
+        "signature": ""
+      },
+      "explain": {
+        "cause": "insufficient",
+        "check": "typecheck",
+        "decision": "passed",
+        "explanation": "typecheck 在 7.5.4 与 7.7.2 的各两次运行（A1/A2/B1/B2）均以退出码 0 通过，且 ids 包含生产调用绑定（satisfies/coerce/lt），但该结果仅表示给定检查通过；已核实的 inc 行为变更无对应生产绑定，未验证运行时行为。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [
+          2,
+          4,
+          15
+        ],
+        "line": 0,
+        "signature": ""
+      }
+    },
+    "issues": [
+      {
+        "index": 0,
+        "reason": "unsupported"
+      }
+    ],
+    "charges": [
+      {
+        "slot": "first",
+        "status": "stop",
+        "ms": 17074,
+        "microCny": 3833,
+        "confirmed": true
+      },
+      {
+        "slot": "control",
+        "status": "stop",
+        "ms": 17056,
+        "microCny": 3781,
+        "confirmed": true
+      },
+      {
+        "slot": "lookup",
+        "status": "stop",
+        "ms": 18279,
+        "microCny": 3851,
+        "confirmed": true
+      },
+      {
+        "slot": "explain",
+        "status": "stop",
+        "ms": 19396,
+        "microCny": 4086,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "caseId": "checkout",
+    "proposal": "f1043c3c6f2de38508d4abdc2500773d1bce2dd5f73818f62f50a53a025a634a",
+    "static": [
+      "config .eslintrc.json:2:16"
+    ],
+    "first": {
+      "decision": "unknown",
+      "status": "completed",
+      "reason": "abstain",
+      "sites": [
+        "config .eslintrc.json:2"
+      ]
+    },
+    "control": {
+      "decision": "unknown",
+      "status": "completed",
+      "reason": "abstain",
+      "sites": [
+        "config .eslintrc.json:2"
+      ]
+    },
+    "queries": [],
+    "final": {
+      "decision": "unknown",
+      "status": "completed",
+      "reason": "abstain",
+      "sites": [
+        "config .eslintrc.json:2"
+      ]
+    },
+    "direct": {
+      "decision": "unknown",
+      "status": "completed",
+      "reason": "ENOTCACHED",
+      "sites": []
+    },
+    "explain": {
+      "decision": "unknown",
+      "status": "completed",
+      "reason": "abstain",
+      "sites": [
+        "config .eslintrc.json:2"
+      ]
+    },
+    "raw": {
+      "first": {
+        "cause": "insufficient",
+        "check": "none",
+        "decision": "unknown",
+        "explanation": "唯一候选为 .eslintrc.json 第2行对 eslint-plugin-jest 的配置引用，入口变更列表为空且无已核实发布说明，证据不足无法判定风险。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [
+          1
+        ],
+        "line": 0,
+        "signature": ""
+      },
+      "control": {
+        "cause": "insufficient",
+        "check": "none",
+        "decision": "unknown",
+        "explanation": "入口 eslint-plugin-jest 的变更列表为空且无已核实的发布说明或对应绑定，仅有 .eslintrc.json 第 2 行的配置引用，证据不足以判定 25.7.0→28.2.0 升级的影响。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [
+          1
+        ],
+        "line": 0,
+        "signature": ""
+      },
+      "final": {
+        "cause": "insufficient",
+        "check": "none",
+        "decision": "unknown",
+        "explanation": "入口 eslint-plugin-jest 的变更列表为空且无已核实的发布说明或对应绑定，仅有 .eslintrc.json 第 2 行的配置引用，证据不足以判定 25.7.0→28.2.0 升级的影响。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [
+          1
+        ],
+        "line": 0,
+        "signature": ""
+      },
+      "explain": {
+        "cause": "install",
+        "check": "typecheck",
+        "decision": "unknown",
+        "explanation": "原锁 25.7.0 两次 typecheck 均通过，但目标锁两次均以 ENOTCACHED 安装失败终止，目标版本未能安装，无法完成升级验证。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [
+          1
+        ],
+        "line": 0,
+        "signature": ""
+      }
+    },
+    "issues": [
+      {
+        "index": null,
+        "reason": "missing_reference"
+      }
+    ],
+    "charges": [
+      {
+        "slot": "first",
+        "status": "stop",
+        "ms": 11014,
+        "microCny": 2155,
+        "confirmed": true
+      },
+      {
+        "slot": "control",
+        "status": "stop",
+        "ms": 14281,
+        "microCny": 2642,
+        "confirmed": true
+      },
+      {
+        "slot": "explain",
+        "status": "stop",
+        "ms": 15519,
+        "microCny": 3046,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "caseId": "setup-python",
+    "proposal": "995ee180f34af74595b1c89fabb5bc49f778bca3afe9d8cc7cc0a13b9e481cec",
+    "static": [
+      "import src/find-graalpy.ts:10:13",
+      "call src/find-graalpy.ts:104:39",
+      "import src/find-pypy.ts:14:13"
+    ],
+    "first": {
+      "decision": "unknown",
+      "status": "completed",
+      "reason": "abstain",
+      "sites": [
+        "call src/find-graalpy.ts:104",
+        "call src/install-graalpy.ts:140",
+        "call src/install-graalpy.ts:212"
+      ]
+    },
+    "control": {
+      "decision": "unknown",
+      "status": "completed",
+      "reason": "abstain",
+      "sites": [
+        "call src/find-graalpy.ts:104",
+        "call src/find-pypy.ts:122",
+        "call src/find-python.ts:141"
+      ]
+    },
+    "queries": [
+      {
+        "query": {
+          "packageName": "semver",
+          "importPath": "semver",
+          "exportName": "satisfies"
+        },
+        "ids": [
+          "b7e33cde3924e5477233286a",
+          "afc060b93e2ec4e7b15d2343",
+          "7199cbb1e543def0d4c007d8",
+          "28af4c2bdd313db0b942cb5e",
+          "2dc0b110d646a06a88eeee36",
+          "081999bdd2ca767566a15033",
+          "bfed7dad5e84f7ab16a68f14",
+          "a900b9286d1ee90b1fa6ca5c",
+          "87c9979db43099b820f10b5e",
+          "0f23b188eef858eeda2ffef2",
+          "bf3159274e1d26e92520bbe1",
+          "46ea05ecd9b85fdaea6a85e9",
+          "8d7da95516c7cbc31dc9ab59",
+          "6c4e2b540561ac143960a78f",
+          "af01626110cefc7638f9f75f",
+          "c66ea943d102a4770c75d619",
+          "89ce1fd69c3eaaadb2189de5",
+          "81fa46ed44dc152b85df8dd3",
+          "2830e4180e4ddde3a2bd9857",
+          "8876bef9fbc631bd3ca5a9ee",
+          "dbf46d79b16a40429d466749",
+          "bcad3c25edf0340c4a5278d3"
+        ],
+        "attempt": 2,
+        "reused": false
+      },
+      {
+        "query": {
+          "packageName": "semver",
+          "importPath": "semver",
+          "exportName": "coerce"
+        },
+        "ids": [
+          "f3a17474a62702a635f66030",
+          "61ffb928ae57efda70e619b5",
+          "6fcfdcc6d4aea55b891c2aac",
+          "84e1428978267d07f2e72614",
+          "bbf29cf633a78479dbbb3246",
+          "da97f5109959b68c4448ffb2",
+          "e8f0a9fb3e56a59dc5df8dbc",
+          "b2ba1f5526f34967782f9d09",
+          "a1b38178cbf4f325eab2a35b",
+          "5e79b014e355db429d74f7ba",
+          "e1a2995253005f30b710d5c6",
+          "adcba76e5407be6ab2c33252",
+          "ecf6e6b3c4ccf58695911e50",
+          "c00244deb50058ef08f08735",
+          "81ac09abea8b8e04f555e882",
+          "a030916ac4073ee2c33ca3c9",
+          "425ba948bfa569bd1d9db286",
+          "0dcd93a33be893a0c83379ac"
+        ],
+        "attempt": 2,
+        "reused": false
+      },
+      {
+        "query": {
+          "packageName": "semver",
+          "importPath": "semver",
+          "exportName": "compare"
+        },
+        "ids": [
+          "ceeed3e8d27f69b76306d72c",
+          "0ad217458797fe6a5ebd8a50",
+          "70954b7907635da5e3b017dc",
+          "56097d58457d63e19ab8e35a",
+          "c47e31fa927761457b78f3e5",
+          "9cd357efa29e6749ccbb6c02"
+        ],
+        "attempt": 2,
+        "reused": false
+      }
+    ],
+    "final": {
+      "decision": "unknown",
+      "status": "completed",
+      "reason": "abstain",
+      "sites": [
+        "call src/find-graalpy.ts:104",
+        "call src/install-graalpy.ts:140",
+        "call src/utils.ts:68"
+      ]
+    },
+    "direct": {
+      "decision": "unknown",
+      "status": "completed",
+      "reason": "no_new_diagnostic",
+      "sites": []
+    },
+    "explain": {
+      "decision": "passed",
+      "status": "completed",
+      "reason": "public_check_only",
+      "sites": [
+        "call src/find-graalpy.ts:104",
+        "call src/find-pypy.ts:122",
+        "call src/install-graalpy.ts:140"
+      ]
+    },
+    "raw": {
+      "first": {
+        "cause": "insufficient",
+        "check": "none",
+        "decision": "unknown",
+        "explanation": "无运行日志，changes 中 semver 入口无具体变更项，verifiedProposal 指向 inc 但候选绑定中不存在 inc 的使用，故证据不足，无法判定风险或通过。",
+        "file": "",
+        "find_call_usage": [
+          2,
+          13,
+          21
+        ],
+        "ids": [
+          2,
+          13,
+          21
+        ],
+        "line": 0,
+        "signature": ""
+      },
+      "control": {
+        "cause": "insufficient",
+        "check": "none",
+        "decision": "unknown",
+        "explanation": "无检查日志，changes 中 entry semver 无具体变更，已核实的 release 提案涉及 inc 但候选中无对应绑定，故证据不足。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [
+          2,
+          5,
+          8
+        ],
+        "line": 0,
+        "signature": ""
+      },
+      "final": {
+        "cause": "insufficient",
+        "check": "none",
+        "decision": "unknown",
+        "explanation": "无日志且变更列表为空，verifiedProposal 指向 inc 行为变更但候选中无任何 inc 绑定，无法核实对应绑定影响，仅能标注生产调用点供人工复核。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [
+          2,
+          13,
+          53
+        ],
+        "line": 0,
+        "signature": ""
+      },
+      "explain": {
+        "cause": "insufficient",
+        "check": "typecheck",
+        "decision": "passed",
+        "explanation": "typecheck 在 7.6.0 与 7.7.1 各两次运行均通过，但已核实的 inc 行为变更在本仓库无对应绑定，结论仅代表给定检查通过。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [
+          2,
+          5,
+          13
+        ],
+        "line": 0,
+        "signature": ""
+      }
+    },
+    "issues": [
+      {
+        "index": 0,
+        "reason": "unsupported"
+      }
+    ],
+    "charges": [
+      {
+        "slot": "first",
+        "status": "stop",
+        "ms": 20209,
+        "microCny": 5282,
+        "confirmed": true
+      },
+      {
+        "slot": "control",
+        "status": "stop",
+        "ms": 18337,
+        "microCny": 5152,
+        "confirmed": true
+      },
+      {
+        "slot": "lookup",
+        "status": "stop",
+        "ms": 18778,
+        "microCny": 3854,
+        "confirmed": true
+      },
+      {
+        "slot": "explain",
+        "status": "stop",
+        "ms": 18955,
+        "microCny": 3964,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "caseId": "setup-node",
+    "proposal": "67b770880cdb55bf78ee6f00c94b719b81b41fbb73e2c3d77f9470249600eb35",
+    "static": [
+      "import src/distributions/base-distribution.ts:1:9",
+      "call src/distributions/base-distribution.ts:175:40"
+    ],
+    "first": {
+      "decision": "unknown",
+      "status": "completed",
+      "reason": "abstain",
+      "sites": [
+        "import src/distributions/base-distribution.ts:1",
+        "call src/distributions/base-distribution.ts:175"
+      ]
+    },
+    "control": {
+      "decision": "unknown",
+      "status": "completed",
+      "reason": "unsupported_static",
+      "sites": [
+        "import src/distributions/base-distribution.ts:1",
+        "call src/distributions/base-distribution.ts:175"
+      ]
+    },
+    "queries": [
+      {
+        "query": {
+          "packageName": "uuid",
+          "importPath": "uuid",
+          "exportName": "v4"
+        },
+        "ids": [
+          "07e8ba61c326c2fb642a06ba",
+          "7b3b86212c4b1dcc306ebd1f"
+        ],
+        "attempt": 2,
+        "reused": false
+      }
+    ],
+    "final": {
+      "decision": "unknown",
+      "status": "completed",
+      "reason": "abstain",
+      "sites": [
+        "import src/distributions/base-distribution.ts:1",
+        "call src/distributions/base-distribution.ts:175"
+      ]
+    },
+    "direct": {
+      "decision": "unknown",
+      "status": "completed",
+      "reason": "no_new_diagnostic",
+      "sites": []
+    },
+    "explain": {
+      "decision": "passed",
+      "status": "completed",
+      "reason": "public_check_only",
+      "sites": [
+        "import src/distributions/base-distribution.ts:1",
+        "call src/distributions/base-distribution.ts:175"
+      ]
+    },
+    "raw": {
+      "first": {
+        "cause": "insufficient",
+        "check": "none",
+        "decision": "unknown",
+        "explanation": "入口 uuid 的变更列表为空且无发布说明或运行日志，无法核实 v4 绑定在 11.1.0 下的行为，故不做结论。",
+        "file": "",
+        "find_call_usage": [
+          2
+        ],
+        "ids": [
+          1,
+          2
+        ],
+        "line": 0,
+        "signature": ""
+      },
+      "control": {
+        "cause": "package_entry",
+        "check": "none",
+        "decision": "risk",
+        "explanation": "入口 uuid 以 require 模式发生具体变更，生产代码 src/distributions/base-distribution.ts 第 1 行导入并第 175 行调用 v4 绑定受影响；无运行日志，无法核实执行结果。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [
+          1,
+          2
+        ],
+        "line": 0,
+        "signature": ""
+      },
+      "final": {
+        "cause": "insufficient",
+        "check": "none",
+        "decision": "unknown",
+        "explanation": "入口 uuid 的变更列表为空且无已核实发布说明及对应绑定，仅有两处生产 v4 引用，证据不足以判定升级风险。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [
+          1,
+          2
+        ],
+        "line": 0,
+        "signature": ""
+      },
+      "explain": {
+        "cause": "insufficient",
+        "check": "typecheck",
+        "decision": "passed",
+        "explanation": "原锁 9.0.1 与目标锁 11.1.0 各两次 typecheck 均以 exit 0 通过，ids 覆盖 uuid/v4 的生产导入与调用绑定，但该结论仅表示给定检查通过，不证明升级后运行时行为无变化。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [
+          1,
+          2
+        ],
+        "line": 0,
+        "signature": ""
+      }
+    },
+    "issues": [],
+    "charges": [
+      {
+        "slot": "first",
+        "status": "stop",
+        "ms": 17998,
+        "microCny": 3523,
+        "confirmed": true
+      },
+      {
+        "slot": "lookup",
+        "status": "stop",
+        "ms": 15848,
+        "microCny": 3179,
+        "confirmed": true
+      },
+      {
+        "slot": "control",
+        "status": "stop",
+        "ms": 18708,
+        "microCny": 3514,
+        "confirmed": true
+      },
+      {
+        "slot": "explain",
+        "status": "stop",
+        "ms": 20117,
+        "microCny": 3230,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "caseId": "stale",
+    "proposal": "7528b7bef53aaccf40813a8513efb9b083e777794bc7ce3f65c29de8642ec3c0",
+    "static": [],
+    "first": {
+      "decision": "unknown",
+      "status": "completed",
+      "reason": "abstain",
+      "sites": []
+    },
+    "control": {
+      "decision": "unknown",
+      "status": "completed",
+      "reason": "abstain",
+      "sites": []
+    },
+    "queries": [],
+    "final": {
+      "decision": "unknown",
+      "status": "completed",
+      "reason": "abstain",
+      "sites": []
+    },
+    "direct": {
+      "decision": "unknown",
+      "status": "completed",
+      "reason": "no_new_diagnostic",
+      "sites": []
+    },
+    "explain": {
+      "decision": "unknown",
+      "status": "completed",
+      "reason": "abstain",
+      "sites": []
+    },
+    "raw": {
+      "first": {
+        "cause": "insufficient",
+        "check": "none",
+        "decision": "unknown",
+        "explanation": "无日志且 changes 中入口 semver 无具体绑定变更、verifiedProposal 为空，缺乏可归因证据，仅能报告 unknown。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [],
+        "line": 0,
+        "signature": ""
+      },
+      "control": {
+        "cause": "insufficient",
+        "check": "none",
+        "decision": "unknown",
+        "explanation": "入口 semver 的变更列表为空，且无候选绑定、已核实发布说明或日志证据，不足以判定升级风险。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [],
+        "line": 0,
+        "signature": ""
+      },
+      "final": {
+        "cause": "insufficient",
+        "check": "none",
+        "decision": "unknown",
+        "explanation": "入口 semver 的变更列表为空，且无候选绑定、已核实发布说明或日志证据，不足以判定升级风险。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [],
+        "line": 0,
+        "signature": ""
+      },
+      "explain": {
+        "cause": "insufficient",
+        "check": "typecheck",
+        "decision": "unknown",
+        "explanation": "typecheck 在原锁 7.3.8 与目标锁 7.4.0 各两次运行均通过，但候选列表为空且无相关绑定，无法确认升级影响。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [],
+        "line": 0,
+        "signature": ""
+      }
+    },
+    "issues": [
+      {
+        "index": null,
+        "reason": "missing_reference"
+      }
+    ],
+    "charges": [
+      {
+        "slot": "first",
+        "status": "stop",
+        "ms": 19387,
+        "microCny": 3401,
+        "confirmed": true
+      },
+      {
+        "slot": "control",
+        "status": "stop",
+        "ms": 15813,
+        "microCny": 3076,
+        "confirmed": true
+      },
+      {
+        "slot": "explain",
+        "status": "stop",
+        "ms": 11958,
+        "microCny": 2326,
+        "confirmed": true
+      }
+    ]
+  }
+]

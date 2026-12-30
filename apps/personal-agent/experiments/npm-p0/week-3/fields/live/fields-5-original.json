@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\n  \"cause\": \"package_entry\",\n  \"check\": \"none\",\n  \"decision\": \"risk\",\n  \"explanation\": \"记录显示入口 pify 存在 require 模式的具体入口变更，但缺少发布说明与运行日志，无法核实具体绑定影响。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [1, 2],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 506,
+    "output": 881,
+    "total": 1387,
+    "cachedInput": 0,
+    "reasoning": 785
+  },
+  "microCny": 2872,
+  "bodyHash": "85048bdc50aa414d18bad58185e0242ebfdea2e22ed866770721dbd85044a556",
+  "strippedHash": "9c4b08ff23e089830428b56acc97774b5cef3f5b6a55e7a4b370df766a0b20f1",
+  "bytes": 3249,
+  "ms": 16607
+}

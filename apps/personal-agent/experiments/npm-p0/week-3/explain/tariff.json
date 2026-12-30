@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-20T10:55:02.998Z",
+  "pageHash": "bb49968bc2d87a5d1d2ee677476a04837904cf9b189bca59b4cd91e64d1f4d31",
+  "quoted": {
+    "flash": {
+      "model": "zai-org/GLM-5.3-Flash",
+      "source": "https://www.siliconflow.cn/pricing",
+      "inputPerMillionCny": 0.8,
+      "cachedInputPerMillionCny": 0.23,
+      "outputPerMillionCny": 2.8,
+      "pricingHash": "213a7912e285e1596967bcc49347ac1492cab8e4e616cd46568271931ca9a719"
+    },
+    "glm": {
+      "model": "zai-org/GLM-5.3",
+      "source": "https://www.siliconflow.cn/pricing",
+      "pricingHash": "213a7912e285e1596967bcc49347ac1492cab8e4e616cd46568271931ca9a719",
+      "inputPerMillionCny": 8,
+      "cachedInputPerMillionCny": 2,
+      "outputPerMillionCny": 28
+    }
+  },
+  "excerpts": [
+    "{\"playgroundName\":\"zai-org/GLM-5.3\",\"componentCode\":\"cached-input-tokens\",\"componentZhCnName\":\"缓存命中 tokens\",\"coordinateDesc\":\"\",\"realTimePriceCnyUnit\":\"0.002000\",\"unitZhCnName\":\"K tokens\"}",
+    "{\"playgroundName\":\"zai-org/GLM-5.3\",\"componentCode\":\"input-tokens\",\"componentZhCnName\":\"输入 tokens\",\"coordinateDesc\":\"\",\"realTimePriceCnyUnit\":\"0.008000\",\"unitZhCnName\":\"K tokens\"}",
+    "{\"playgroundName\":\"zai-org/GLM-5.3\",\"componentCode\":\"output-tokens\",\"componentZhCnName\":\"输出 tokens\",\"coordinateDesc\":\"\",\"realTimePriceCnyUnit\":\"0.028000\",\"unitZhCnName\":\"K tokens\"}",
+    "{\"playgroundName\":\"zai-org/GLM-5.3-Flash\",\"componentCode\":\"output-tokens\",\"componentZhCnName\":\"输出 tokens\",\"coordinateDesc\":\"\",\"realTimePriceCnyUnit\":\"0.002800\",\"unitZhCnName\":\"K tokens\"}",
+    "{\"playgroundName\":\"zai-org/GLM-5.3-Flash\",\"componentCode\":\"cached-input-tokens\",\"componentZhCnName\":\"缓存命中 tokens\",\"coordinateDesc\":\"\",\"realTimePriceCnyUnit\":\"0.000230\",\"unitZhCnName\":\"K tokens\"}",
+    "{\"playgroundName\":\"zai-org/GLM-5.3-Flash\",\"componentCode\":\"input-tokens\",\"componentZhCnName\":\"输入 tokens\",\"coordinateDesc\":\"\",\"realTimePriceCnyUnit\":\"0.000800\",\"unitZhCnName\":\"K tokens\"}"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"输入无检查日志，入口 semver 的变更列表为空且无已核实发布说明或候选绑定，证据不足无法归因。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 439,
+    "output": 912,
+    "total": 1351,
+    "cachedInput": 0,
+    "reasoning": 846
+  },
+  "microCny": 2905,
+  "bodyHash": "92e35b317b8515b984d6b54cf23aaedebc594b5ac65c3e3135b8f90ba287c506",
+  "strippedHash": "297370ddc22174e5e0f1853cad2d8f8401df596d045f8ced1ac6d9b4e3a2208e",
+  "bytes": 2987,
+  "ms": 15967
+}

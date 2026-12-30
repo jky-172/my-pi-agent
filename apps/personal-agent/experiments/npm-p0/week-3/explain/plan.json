@@ -1,0 +1,112 @@
+{
+  "id": "w3-explain-1",
+  "node": "v24.23.0",
+  "repairDigest": "0fe89cc8837e02480cc554ae205a57044177a54b88820df0cbecf3d45636046e",
+  "protocol": "0dc16ff20a6f8409c530f9e82c3b91126db6202cada4cdef162785e2ec02cdbd",
+  "source": {
+    "inputs.ts": "5ce519e6270782115e58fb5d0603df635ff5f33c716f09f099fe491dd2c401db",
+    "dispatch.ts": "80072ec1779656221c5aab13e84b9a07e1294f59bda601c3f2758f0c991ff28f",
+    "ledger.ts": "213cc9b34fe22d357f1b8fa940e20fcbe99a07d1904c48d507c2a9de03a7fc0c",
+    "transport.ts": "813e3f805d60dd2adce2e87dec44525c4f8e34f0e3382821a345b8609d5122c8",
+    "delivery.ts": "c1e8255b3ac26c1643f7fdd4d8651432ad36709aaafcc252d4f484677ccc443f",
+    "consistency.ts": "35fed1b97ad5f09f84cfc4b99045bf584f0059ed553a8bf3990419ee3b43f784",
+    "effects.ts": "5860fb9a4df1bd81cd84fbdbb1024d12ae8bdc115997f695c0f1ba9f471cee41",
+    "tariff.ts": "7f159edf45669e9e99f936d6bf547a43f9fcb03ee07022b0ea97b224d79a9f8a",
+    "../week3-repair/replay.ts": "2d736cba5774d193db0207d9796ecaa4a95834242edfacbb2f49bffec699c7ad",
+    "../week3/score.ts": "9f9e5c69328420c6599a2e8d55f392d49d718b07bb01afb0a1dc5fcc5d255163",
+    "../../evaluation/budget.ts": "92ec090947d92080af6a68f69f978f60ed77430fbe98e512c8d65457c389c6b5",
+    "../../evaluation/flash-budget.ts": "ed28bf95a2210980d990ffb17798ce9a60e79f29f6b8ee0768d06bc1a4455c66",
+    "../../../src/agent/model.ts": "faaddcb56b65be9a11d1443f66b4efc78ccc0432c0286867740e678be7e0c7ba",
+    "../../../src/agent/analysis-agent.ts": "e1fdfa04e069f2fb18592e7eb6f232dedc9182af5e6f9e496c802fe472867c03"
+  },
+  "flash": {
+    "provider": "siliconflow",
+    "start": "prepared",
+    "promptVersion": "upgrade-4",
+    "modelId": "zai-org/GLM-5.3-Flash",
+    "glmPolicy": "optimized",
+    "maxModelAttempts": 1,
+    "maxToolCalls": 8,
+    "maxOutputTokens": 2048,
+    "requestTimeoutMs": 90000,
+    "toolTimeoutMs": 30000,
+    "taskTimeoutMs": 300000
+  },
+  "glm": {
+    "provider": "siliconflow",
+    "start": "prepared",
+    "promptVersion": "upgrade-4",
+    "modelId": "zai-org/GLM-5.3",
+    "glmPolicy": "optimized",
+    "maxModelAttempts": 1,
+    "maxToolCalls": 8,
+    "maxOutputTokens": 2048,
+    "requestTimeoutMs": 90000,
+    "toolTimeoutMs": 30000,
+    "taskTimeoutMs": 300000
+  },
+  "scope": [
+    {
+      "caseId": "js-wacz",
+      "selectors": [
+        2
+      ],
+      "staticRequest": "4124153d8b60034357b2d101f7c9db8fdf38acdbfb6f10ed0a666419f3ffac89",
+      "proposal": null
+    },
+    {
+      "caseId": "setup-go",
+      "selectors": [
+        2,
+        4,
+        15
+      ],
+      "staticRequest": "a3afcb902f5b0c179514a551ecc441139c6217b41c40b1f2f49e08d7446b300a",
+      "proposal": "356d4eb89066788e1e991ff67efc14e5bb743f46fbc64970232fa369a7717c53"
+    },
+    {
+      "caseId": "checkout",
+      "selectors": [],
+      "staticRequest": "a5467ddc1affd3b62a690b2fa46b1328149faae413ed962ca2444c8e33c14720",
+      "proposal": "f1043c3c6f2de38508d4abdc2500773d1bce2dd5f73818f62f50a53a025a634a"
+    },
+    {
+      "caseId": "setup-python",
+      "selectors": [
+        2,
+        13,
+        21
+      ],
+      "staticRequest": "0839ef033574b03eb8970a49921f97fd9986604a49617e68ddaa9ffc1b8bbcb5",
+      "proposal": "995ee180f34af74595b1c89fabb5bc49f778bca3afe9d8cc7cc0a13b9e481cec"
+    },
+    {
+      "caseId": "setup-node",
+      "selectors": [
+        2
+      ],
+      "staticRequest": "1ec74c2090f1af143bc6a056ffee2c4b2812884c2e4dd0217722c9783d661d6e",
+      "proposal": "67b770880cdb55bf78ee6f00c94b719b81b41fbb73e2c3d77f9470249600eb35"
+    },
+    {
+      "caseId": "stale",
+      "selectors": [],
+      "staticRequest": "063203c74c3865e88eae9e3711641ec110cd4d96a99ff4a08118b671d577e516",
+      "proposal": "7528b7bef53aaccf40813a8513efb9b083e777794bc7ce3f65c29de8642ec3c0"
+    }
+  ],
+  "stages": [
+    "static",
+    "public"
+  ],
+  "limits": {
+    "requests": 4,
+    "tools": 8,
+    "outputTokens": 2048,
+    "modelMs": 300000,
+    "roundMs": 600000,
+    "authorizedMicroCny": 3300000,
+    "requestsTotal": 24,
+    "pairReserve": 1649050
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "state": {
+    "runId": "api-study-faux-setup-go",
+    "seal": "227c7d1b7e2f57f875e6c413931a383ea2dbce525d692085fd98e67ed27124e5",
+    "config": {
+      "provider": "faux",
+      "start": "prepared",
+      "promptVersion": "upgrade-4",
+      "modelId": "faux-1",
+      "maxModelAttempts": 4,
+      "maxToolCalls": 8,
+      "maxOutputTokens": 2048,
+      "requestTimeoutMs": 45000,
+      "toolTimeoutMs": 30000,
+      "taskTimeoutMs": 300000
+    },
+    "revision": 8,
+    "deadline": 1797672398933,
+    "journal": {
+      "revision": 0,
+      "denied": [],
+      "facts": {
+        "scope": {
+          "ownerId": "demo",
+          "projectId": "setup-go",
+          "projectSnapshotRef": "76f89cca4c25ab63e8d4533b5296a82d09fc103907042e34901244819675441a",
+          "packageName": "semver",
+          "targetVersion": "7.7.2",
+          "source": "github"
+        },
+        "queries": []
+      },
+      "runs": 1,
+      "preparation": [],
+      "attempts": [
+        {
+          "attemptId": "35b9872d-32a1-4c1b-8364-191be51fd521",
+          "executionId": "cf849c92-804e-4b27-b59d-5e2ece3df36e",
+          "run": 1,
+          "number": 1,
+          "startedAt": "2026-12-19T09:21:38.935Z",
+          "inputBytes": 2663,
+          "injected": {
+            "locks": 1,
+            "releases": 0,
+            "queries": 0,
+            "truncated": false,
+            "omitted": 0,
+            "usagePreviewLimited": false
+          },
+          "status": "stop",
+          "settlement": "settled",
+          "delivery": "sent",
+          "durationMs": 4.635599999999613,
+          "httpStatus": 200,
+          "endedAt": "2026-12-19T09:21:38.951Z"
+        },
+        {
+          "attemptId": "9d3d3d0d-9f57-4ec8-bc30-88b420b664c3",
+          "executionId": "cf849c92-804e-4b27-b59d-5e2ece3df36e",
+          "run": 1,
+          "number": 2,
+          "startedAt": "2026-12-19T09:21:38.953Z",
+          "inputBytes": 2809,
+          "injected": {
+            "locks": 1,
+            "releases": 0,
+            "queries": 0,
+            "truncated": false,
+            "omitted": 0,
+            "usagePreviewLimited": false
+          },
+          "status": "toolUse",
+          "settlement": "settled",
+          "delivery": "sent",
+          "durationMs": 5.380799999999908,
+          "httpStatus": 200,
+          "endedAt": "2026-12-19T09:21:38.960Z"
+        },
+        {
+          "attemptId": "177c181d-20f0-41d8-a69c-d66a74cf4564",
+          "executionId": "cf849c92-804e-4b27-b59d-5e2ece3df36e",
+          "run": 1,
+          "number": 3,
+          "startedAt": "2026-12-19T09:21:38.961Z",
+          "inputBytes": 2979,
+          "injected": {
+            "locks": 1,
+            "releases": 0,
+            "queries": 1,
+            "truncated": false,
+            "omitted": 0,
+            "usagePreviewLimited": false
+          },
+          "status": "stop",
+          "settlement": "settled",
+          "delivery": "sent",
+          "durationMs": 0.5999999999994543,
+          "httpStatus": 200,
+          "endedAt": "2026-12-19T09:21:38.963Z"
+        }
+      ],
+      "calls": [],
+      "issues": [],
+      "startedAt": "2026-12-19T09:21:38.934Z",
+      "endedAt": "2026-12-19T09:21:38.965Z"
+    },
+    "queries": [
+      {
+        "query": {
+          "packageName": "semver",
+          "exportName": "satisfies",
+          "importPath": "semver"
+        },
+        "ids": [
+          "f6a5ea650e24839c248fb266",
+          "b69af73c3f9425613e433814"
+        ],
+        "attempt": 2,
+        "reused": false
+      }
+    ],
+    "elapsedMs": 30.41690000000017,
+    "same": [
+      "b69af73c3f9425613e433814",
+      "f6a5ea650e24839c248fb266",
+      "a461aeed0f04685cc5ef9d80"
+    ],
+    "final": [
+      "a461aeed0f04685cc5ef9d80",
+      "f6a5ea650e24839c248fb266",
+      "b69af73c3f9425613e433814"
+    ]
+  },
+  "wire": []
+}

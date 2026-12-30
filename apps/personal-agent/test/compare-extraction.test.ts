@@ -12,7 +12,7 @@ import {
 	fauxToolCall,
 } from "@earendil-works/pi-ai";
 import { compareExtraction } from "../scripts/compare-extraction.ts";
-import { scriptedModel, settings, siliconFlow } from "../src/agent/model.ts";
+import { flashModel, scriptedModel, settings, siliconFlow } from "../src/agent/model.ts";
 import { readSnapshot } from "../src/releases.ts";
 import { readRelease } from "../src/tools/fetch-release-range.ts";
 
@@ -174,6 +174,119 @@ test("a failed request consumes the only reservation without persisting the prov
 	assert.deepEqual(await compareExtraction(directory, model, { resolveModel }), { ...run, reused: true });
 	assert.equal(calls, 1);
 	assert.doesNotMatch(JSON.stringify(run), /provider-private|fake-secret/);
+});
+
+test("Flash refreshes the idle deadline only on output progress and pins policy across restarts", async (t) => {
+	const directory = temp(t);
+	const env = { PA_MODEL_ID: flashModel, PA_TIMEOUT_MS: "90000" };
+	const optimized = settings("siliconflow", "prepared", {
+		...env,
+		PA_GLM_POLICY: "optimized",
+		PA_FLASH_SCHEMA: "grounded",
+	});
+	const baseline = settings("siliconflow", "prepared", { ...env, PA_GLM_POLICY: "baseline" });
+	const timers = t.mock.method(globalThis, "setTimeout");
+	const clears = t.mock.method(globalThis, "clearTimeout");
+	let refreshes = 0;
+	const run = await compareExtraction(directory, optimized, {
+		resolveModel: (config) =>
+			siliconFlow(config, "synthetic-secret", async (_url, init) => {
+				const wire = JSON.parse(String(init?.body));
+				assert.equal(
+					wire.response_format.json_schema.schema.properties.changes.items.properties.evidenceSnippet.pattern,
+					undefined,
+				);
+				const idle = timers.mock.calls.find((c) => c.arguments[1] === 45000)?.result;
+				assert(idle);
+				const refresh = idle.refresh.bind(idle);
+				t.mock.method(idle, "refresh", () => {
+					refreshes++;
+					return refresh();
+				});
+				const chunks = [
+					{
+						choices: [
+							{ index: 0, delta: { role: "assistant", content: JSON.stringify(empty) }, finish_reason: "stop" },
+						],
+					},
+					...[0, 10, 10, 15].map((output) => ({
+						choices: [],
+						usage: { prompt_tokens: 42, completion_tokens: output, total_tokens: 42 + output },
+					})),
+				];
+				const data = chunks.map((chunk) => `data: ${JSON.stringify(chunk)}\n\n`).join("");
+				return new Response(`${data}data: [DONE]\n\n`, { headers: { "Content-Type": "text/event-stream" } });
+			}),
+	});
+	assert.equal(run.status, "completed");
+	assert.equal(run.glmPolicy, "optimized");
+	assert.equal(run.verificationVersion, "clauses-6");
+	assert.equal(run.usage?.output, 15);
+	assert.equal(refreshes, 2);
+	for (const ms of [45000, 90000]) {
+		const timer = timers.mock.calls.find((c) => c.arguments[1] === ms)?.result;
+		assert(timer && clears.mock.calls.some((c) => c.arguments[0] === timer));
+	}
+	const offline = { resolveModel: () => assert.fail("must not resolve provider on restart") };
+	assert.deepEqual(await compareExtraction(directory, optimized, offline), { ...run, reused: true });
+	await assert.rejects(compareExtraction(directory, baseline, offline), /comparison_settings_changed/);
+	await assert.rejects(
+		compareExtraction(directory, settings("siliconflow", "prepared", env), offline),
+		/comparison_settings_changed/,
+	);
+	const facts = settings("siliconflow", "prepared", { ...env, PA_FLASH_SCHEMA: "facts" });
+	await assert.rejects(compareExtraction(directory, facts, offline), /comparison_settings_changed/);
+	const early = settings("siliconflow", "prepared", { ...env, PA_FLASH_SCHEMA: "early" });
+	await assert.rejects(compareExtraction(directory, early, offline), /comparison_settings_changed/);
+	const frozen = settings("siliconflow", "prepared", { ...env, PA_FLASH_SCHEMA: "host" });
+	await assert.rejects(compareExtraction(directory, frozen, offline), /comparison_settings_changed/);
+	const primary = settings("siliconflow", "prepared", { ...env, PA_FLASH_SCHEMA: "original" });
+	await assert.rejects(compareExtraction(directory, primary, offline), /comparison_settings_changed/);
+});
+
+test("line-mode extraction reconstructs exact release text and pins the host verifier", async (t) => {
+	const directory = temp(t);
+	const model = settings("siliconflow", "prepared", { PA_MODEL_ID: flashModel });
+	const sample = await readSnapshot();
+	let body = "";
+	const run = await compareExtraction(directory, model, {
+		resolveModel: (config) =>
+			siliconFlow(config, "fake-secret", async (_url, init) => {
+				body = String(init?.body);
+				const changes = [
+					{ evidenceRef: "r2", line: 5, changeType: "behavior", exportName: null, importPath: null },
+				];
+				const chunk = {
+					choices: [
+						{
+							index: 0,
+							delta: { role: "assistant", content: JSON.stringify({ reviewed, changes }) },
+							finish_reason: "stop",
+						},
+					],
+				};
+				return new Response(`data: ${JSON.stringify(chunk)}\n\ndata: [DONE]\n\n`, {
+					headers: { "Content-Type": "text/event-stream" },
+				});
+			}),
+	});
+	const request = JSON.parse(body);
+	assert.equal(request.response_format.json_schema.name, "release_lines");
+	const content = request.messages.at(-1).content;
+	const prompt = JSON.parse(Array.isArray(content) ? content[0].text : content);
+	const row = sample.releases[1].rawBody?.split(/\r\n?|\n/)[4];
+	assert.deepEqual(prompt.releases[1].lines[4], [5, row]);
+	assert.equal(run.status, "completed", run.reason);
+	assert.equal(run.verificationVersion, "clauses-8");
+	assert.equal(run.B?.changes[0].releaseId, sample.releases[1].releaseId);
+	assert.equal(run.B?.changes[0].evidenceSnippet, sample.releases[1].rawBody?.split(/\r\n?|\n/)[4]);
+	for (const schema of ["upstream", "lines", "grounded"]) {
+		const archived = settings("siliconflow", "prepared", { PA_MODEL_ID: flashModel, PA_FLASH_SCHEMA: schema });
+		await assert.rejects(
+			compareExtraction(directory, archived, { resolveModel: () => assert.fail() }),
+			/comparison_settings_changed/,
+		);
+	}
 });
 
 test("a crash inside the provider leaves an unknown, non-repeatable reservation", async (t) => {

@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\n  \"cause\": \"install\",\n  \"check\": \"typecheck\",\n  \"decision\": \"unknown\",\n  \"explanation\": \"原锁 25.7.0 两次 typecheck 均通过，但目标锁 28.2.0 两次安装均因 ENOTCACHED 失败，无法在目标版本上执行检查，故归因为安装失败。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [\n    1\n  ],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 608,
+    "output": 730,
+    "total": 1338,
+    "cachedInput": 0,
+    "reasoning": 612
+  },
+  "microCny": 25304,
+  "bodyHash": "173af74ac173a5b41558dacc5e37393a85d76d0c55e1c5f22cb0b8592f4a0d4f",
+  "strippedHash": "a8cb2edd2d4438883a4fe0b63c5ba732931e5e534178c26f29c92746f7d7c9b9",
+  "bytes": 3634,
+  "ms": 8579
+}

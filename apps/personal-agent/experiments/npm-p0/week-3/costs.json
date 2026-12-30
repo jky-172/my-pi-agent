@@ -1,0 +1,391 @@
+{
+  "budget": {
+    "requests": 4,
+    "tools": 8,
+    "outputTokens": 2048,
+    "modelMs": 300000,
+    "roundMs": 600000,
+    "authorizedMicroCny": 0
+  },
+  "totals": [
+    {
+      "caseId": "js-wacz",
+      "requests": 0,
+      "tools": 0,
+      "ms": 0,
+      "fee": 0
+    },
+    {
+      "caseId": "setup-go",
+      "requests": 0,
+      "tools": 0,
+      "ms": 0,
+      "fee": 0
+    },
+    {
+      "caseId": "checkout",
+      "requests": 0,
+      "tools": 0,
+      "ms": 0,
+      "fee": 0
+    },
+    {
+      "caseId": "setup-python",
+      "requests": 0,
+      "tools": 0,
+      "ms": 0,
+      "fee": 0
+    },
+    {
+      "caseId": "setup-node",
+      "requests": 0,
+      "tools": 0,
+      "ms": 0,
+      "fee": 0
+    },
+    {
+      "caseId": "stale",
+      "requests": 0,
+      "tools": 0,
+      "ms": 0,
+      "fee": 0
+    }
+  ],
+  "pending": [
+    {
+      "caseId": "js-wacz",
+      "group": "C",
+      "reason": "no_shared_proposal_or_paid_grant",
+      "inputDigest": "f08b988741277f2de80c6859d077c30b6276c85f12622cbefb92ad09411d0c20"
+    },
+    {
+      "caseId": "js-wacz",
+      "group": "E",
+      "reason": "missing_C_and_paid_grant",
+      "inputDigest": "c57bc9f413dfae41f9c5a84b93f8bbeab64eef406939edaf4e94ce2a54f23cbc"
+    },
+    {
+      "caseId": "setup-go",
+      "group": "C",
+      "reason": "no_shared_proposal_or_paid_grant",
+      "inputDigest": "bd2791f03539e060c1c507db3cacce09b42050f6f1bff55bf0e99978f3fa3466"
+    },
+    {
+      "caseId": "setup-go",
+      "group": "E",
+      "reason": "missing_C_and_paid_grant",
+      "inputDigest": "171f296c47d87225dde14d0b2c4a67e133e3c4a5794fe1fec153cea3688b8d22"
+    },
+    {
+      "caseId": "checkout",
+      "group": "C",
+      "reason": "no_shared_proposal_or_paid_grant",
+      "inputDigest": "c9b8f0100f815c8a1f9397411e736e6f22cc4297cfe5a998439b76537be7e998"
+    },
+    {
+      "caseId": "checkout",
+      "group": "E",
+      "reason": "missing_C_and_paid_grant",
+      "inputDigest": "260a6f2855ab55ed4c44cbb66ef13ba570e8261db4b2d3b66713f3b06e3f33f5"
+    },
+    {
+      "caseId": "setup-python",
+      "group": "C",
+      "reason": "no_shared_proposal_or_paid_grant",
+      "inputDigest": "4fff6261da95c53a242c5de38bf3d9c969087348bd811ef71de3a41153808721"
+    },
+    {
+      "caseId": "setup-python",
+      "group": "E",
+      "reason": "missing_C_and_paid_grant",
+      "inputDigest": "7d86154393151332b3c3f6c55bd4a184027f571b2f32ec8b26c929f03ea12066"
+    },
+    {
+      "caseId": "setup-node",
+      "group": "A",
+      "reason": "no_shared_proposal",
+      "inputDigest": "fee7e36c6ccba1cccac1960658c6ffac93f97beda94c4c52fc3548a19f77a978"
+    },
+    {
+      "caseId": "setup-node",
+      "group": "C",
+      "reason": "no_shared_proposal_or_paid_grant",
+      "inputDigest": "57a670a65131c98fb57eff296b108e97b8fdcd0c5143d910d39e1b65a55401e8"
+    },
+    {
+      "caseId": "setup-node",
+      "group": "E",
+      "reason": "missing_C_and_paid_grant",
+      "inputDigest": "2ac0188d8d55da9a93ca0d47f50b5064fd5308ceb0551f221ce426629ecc99c1"
+    },
+    {
+      "caseId": "stale",
+      "group": "C",
+      "reason": "no_shared_proposal_or_paid_grant",
+      "inputDigest": "6717f29d924ef460b258e1b2da056d8bbb529876596fd9c6a9eb4dacf25a523b"
+    },
+    {
+      "caseId": "stale",
+      "group": "E",
+      "reason": "missing_C_and_paid_grant",
+      "inputDigest": "debc761fb667e069b6c15db5ae33ef0b0daf76af1a406c1807f22a8b78a9e919"
+    }
+  ],
+  "prior": [
+    {
+      "runId": "api-study-live-js-wacz",
+      "total": {
+        "requests": 3,
+        "input": 2256,
+        "output": 2628,
+        "requestMs": 45770.5613,
+        "estimatedMicroCny": 9165
+      },
+      "afterFirst": {
+        "requests": 2,
+        "input": 1801,
+        "output": 2130,
+        "requestMs": 35552.2932,
+        "estimatedMicroCny": 7406
+      },
+      "lookups": 1,
+      "elapsedMs": 45807.4354
+    },
+    {
+      "runId": "api-study-live-setup-go",
+      "total": {
+        "requests": 2,
+        "input": 2256,
+        "output": 2098,
+        "requestMs": 34964.582500000004,
+        "estimatedMicroCny": 7680
+      },
+      "afterFirst": {
+        "requests": 1,
+        "input": 1319,
+        "output": 1219,
+        "requestMs": 20407.560400000002,
+        "estimatedMicroCny": 4469
+      },
+      "lookups": 6,
+      "elapsedMs": 34975.908800000005
+    },
+    {
+      "runId": "api-setup-go-review-2",
+      "total": {
+        "requests": 3,
+        "input": 3824,
+        "output": 3141,
+        "requestMs": 52480.475399999996,
+        "estimatedMicroCny": 11856
+      },
+      "afterFirst": {
+        "requests": 2,
+        "input": 2887,
+        "output": 2184,
+        "requestMs": 37885.194899999995,
+        "estimatedMicroCny": 8426
+      },
+      "lookups": 4,
+      "elapsedMs": 52508.3363
+    }
+  ],
+  "newLiveRequests": 0,
+  "replayMicroCny": 0,
+  "sharedProposals": 0,
+  "reuseMicroCny": 0,
+  "referenceOnlyMicroCny": {
+    "perRequest": 149914,
+    "perTask": 599656,
+    "sixTasks": 3597936,
+    "formal24": 14391744
+  },
+  "timing": [
+    {
+      "caseId": "js-wacz",
+      "B": 253.6801999999998,
+      "rules": 0.02320000000008804,
+      "rounds": [
+        {
+          "label": "A1",
+          "elapsedMs": 9197,
+          "checkMs": 205,
+          "diskBytes": 42259797
+        },
+        {
+          "label": "B1",
+          "elapsedMs": 9587,
+          "checkMs": 137,
+          "diskBytes": 45218607
+        },
+        {
+          "label": "A2",
+          "elapsedMs": 9806,
+          "checkMs": 258,
+          "diskBytes": 42259797
+        },
+        {
+          "label": "B2",
+          "elapsedMs": 11911,
+          "checkMs": 131,
+          "diskBytes": 45218607
+        }
+      ]
+    },
+    {
+      "caseId": "setup-go",
+      "B": 88.84970000000021,
+      "rules": 0.5124000000000706,
+      "rounds": [
+        {
+          "label": "A1",
+          "elapsedMs": 36931,
+          "checkMs": 12373,
+          "diskBytes": 128164129
+        },
+        {
+          "label": "B1",
+          "elapsedMs": 37176,
+          "checkMs": 13582,
+          "diskBytes": 128168019
+        },
+        {
+          "label": "A2",
+          "elapsedMs": 38051,
+          "checkMs": 13021,
+          "diskBytes": 128164129
+        },
+        {
+          "label": "B2",
+          "elapsedMs": 33644,
+          "checkMs": 11867,
+          "diskBytes": 128168019
+        }
+      ]
+    },
+    {
+      "caseId": "checkout",
+      "B": 152.7428,
+      "rules": 0.4420999999997548,
+      "rounds": [
+        {
+          "label": "A1",
+          "elapsedMs": 32411,
+          "checkMs": 4791,
+          "diskBytes": 186263367
+        },
+        {
+          "label": "B1",
+          "elapsedMs": 5311,
+          "checkMs": null,
+          "diskBytes": 1887051
+        },
+        {
+          "label": "A2",
+          "elapsedMs": 34610,
+          "checkMs": 4490,
+          "diskBytes": 186263367
+        },
+        {
+          "label": "B2",
+          "elapsedMs": 5272,
+          "checkMs": null,
+          "diskBytes": 1887051
+        }
+      ]
+    },
+    {
+      "caseId": "setup-python",
+      "B": 112.3445999999999,
+      "rules": 0.29739999999992506,
+      "rounds": [
+        {
+          "label": "A1",
+          "elapsedMs": 38002,
+          "checkMs": 14361,
+          "diskBytes": 231827076
+        },
+        {
+          "label": "B1",
+          "elapsedMs": 35021,
+          "checkMs": 14904,
+          "diskBytes": 231797693
+        },
+        {
+          "label": "A2",
+          "elapsedMs": 37298,
+          "checkMs": 14885,
+          "diskBytes": 231827076
+        },
+        {
+          "label": "B2",
+          "elapsedMs": 34033,
+          "checkMs": 13134,
+          "diskBytes": 231797693
+        }
+      ]
+    },
+    {
+      "caseId": "setup-node",
+      "B": 133.76249999999982,
+      "rules": 0.15340000000014697,
+      "rounds": [
+        {
+          "label": "A1",
+          "elapsedMs": 30569,
+          "checkMs": 16183,
+          "diskBytes": 241413561
+        },
+        {
+          "label": "B1",
+          "elapsedMs": 31612,
+          "checkMs": 16285,
+          "diskBytes": 241423233
+        },
+        {
+          "label": "A2",
+          "elapsedMs": 33436,
+          "checkMs": 17777,
+          "diskBytes": 241413561
+        },
+        {
+          "label": "B2",
+          "elapsedMs": 32883,
+          "checkMs": 17146,
+          "diskBytes": 241423233
+        }
+      ]
+    },
+    {
+      "caseId": "stale",
+      "B": 269.9104000000002,
+      "rules": 0.11619999999993524,
+      "rounds": [
+        {
+          "label": "A1",
+          "elapsedMs": 36547,
+          "checkMs": 19995,
+          "diskBytes": 162460658
+        },
+        {
+          "label": "B1",
+          "elapsedMs": 37011,
+          "checkMs": 21393,
+          "diskBytes": 162462532
+        },
+        {
+          "label": "A2",
+          "elapsedMs": 37533,
+          "checkMs": 22329,
+          "diskBytes": 162460658
+        },
+        {
+          "label": "B2",
+          "elapsedMs": 35686,
+          "checkMs": 18754,
+          "diskBytes": 162462532
+        }
+      ]
+    }
+  ]
+}

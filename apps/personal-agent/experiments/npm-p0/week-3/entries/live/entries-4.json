@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"package_entry\",\"check\":\"none\",\"decision\":\"risk\",\"explanation\":\"变更记录显示 micromark 4.0.2 中 dist/util/normalize-uri 与 dist/character/* 子路径在 require 模式下不可用，而 html.js 与 syntax.js 的生产代码在模块顶部 require 这些入口（如 id 1、3），子路径缺失会阻止模块加载并影响 id 2 等调用点；无发布说明佐证，且不能预测运行结果。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,3],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 1366,
+    "output": 1152,
+    "total": 2518,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 4319,
+  "bodyHash": "7848c994603c48dc1d52dc9c6800b059af4272a6162c8cd1123a6088b3fef1cc",
+  "strippedHash": "3d5ab0c8c31664574d45c7b97fa83af39058067c9cd661d79e70f46cc3a8acc7",
+  "bytes": 6811,
+  "ms": 21027
+}

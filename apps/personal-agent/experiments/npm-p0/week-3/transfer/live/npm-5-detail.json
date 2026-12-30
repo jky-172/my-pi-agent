@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"所选编号 1 对应 index.js 第 2 行第 7 列对入口 shebang-regex 的 require 导入（原导出 module.exports 的直接 CommonJS 绑定，生产代码），但变更列表为空且 releaseCoverage 显示无发布说明证据，无法确认该绑定在 4.0.0 中的具体变更，故证据不足。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 518,
+    "output": 1141,
+    "total": 1659,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3610,
+  "bodyHash": "419ae8a20dbacca41ce10fbec20b7123a2b38c033c9f09a4ec71de90a555c835",
+  "strippedHash": "341c14e76003e4c74ccf161205aaf11b8935c5ea8974877cef23c31a54357215",
+  "bytes": 3367,
+  "ms": 17941
+}

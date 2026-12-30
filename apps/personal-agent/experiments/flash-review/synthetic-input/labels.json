@@ -1,0 +1,52 @@
+[
+	{
+		"id": "S1",
+		"exportName": "rgbToInk",
+		"importPath": "@ferrule/press/color",
+		"impact": "affected",
+		"reason": "exact_match",
+		"location": {
+			"file": "src/swatches.ts",
+			"line": 2,
+			"column": 5,
+			"exportName": "rgbToInk",
+			"localName": "proofColor",
+			"importPath": "@ferrule/press/color"
+		},
+		"basis": "7.0.0 移除了 `@ferrule/press/color` 的 `rgbToInk`。swatches.ts 第 2 行从该入口导入此符号，调用处使用本地别名 `proofColor`。"
+	},
+	{
+		"id": "S2",
+		"exportName": "isHoliday",
+		"importPath": "tripturn/weekends",
+		"impact": "not_found",
+		"reason": "no_matching_import",
+		"location": null,
+		"basis": "5.0.0 移除的是 `tripturn/weekends` 的 `isHoliday`。项目唯一的导入从包根入口 `tripturn` 取得同名函数，静态扫描范围内没有匹配项。"
+	},
+	{
+		"id": "S3",
+		"exportName": "readTimecode",
+		"importPath": null,
+		"impact": "uncertain",
+		"reason": "missing_import_path",
+		"location": {
+			"file": "src/chapters.ts",
+			"line": 1,
+			"column": 10,
+			"exportName": "readTimecode",
+			"localName": "readTimecode",
+			"importPath": "choruscribe/cues"
+		},
+		"basis": "8.0.0 确认移除了 `readTimecode`，没有说明导出入口。chapters.ts 第 1 行从 `choruscribe/cues` 导入该名称，只能记作待核实的候选位置。"
+	},
+	{
+		"id": "S4",
+		"exportName": "writeRssItem",
+		"importPath": "wildbranch/feeds",
+		"impact": "uncertain",
+		"reason": "incomplete_scan",
+		"location": null,
+		"basis": "9.0.0 移除了 `wildbranch/feeds` 的 `writeRssItem`。syndication.ts 第 3 至 5 行通过转导出暴露该符号，直接命名导入扫描无法覆盖这一用法。"
+	}
+]

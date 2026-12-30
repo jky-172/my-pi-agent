@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\n  \"cause\": \"insufficient\",\n  \"check\": \"none\",\n  \"decision\": \"unknown\",\n  \"explanation\": \"所选编号1、2均位于生产文件 lib/lockfile.js，对应第6行经 module.exports 的 import 绑定与第331行的调用点，但入口变更记录仅为 require 模式且 changes 为空，且无已核实的发布说明（releaseCoverage 显示 no_release_evidence），故无法判定 signal-exit 3.0.7→4.1.0 对这些绑定的影响。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [1, 2],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 548,
+    "output": 940,
+    "total": 1488,
+    "cachedInput": 0,
+    "reasoning": 786
+  },
+  "microCny": 3071,
+  "bodyHash": "f3cf330a30e57411a5cb4b5ba4c45bfc8ae758cc4f90f81b5ad3fa18d8fe87ab",
+  "strippedHash": "13f690bffc09e66341bf331086dd04096762f4a25ff791c2333b9955d9f45a4f",
+  "bytes": 3469,
+  "ms": 15632
+}

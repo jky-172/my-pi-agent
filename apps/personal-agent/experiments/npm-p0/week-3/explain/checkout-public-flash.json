@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"install\",\"check\":\"typecheck\",\"decision\":\"unknown\",\"explanation\":\"目标锁 B1/B2 均因 ENOTCACHED 安装失败，无法对 eslint-plugin-jest 28.2.0 执行 typecheck，仅原锁 25.7.0 两次通过，且唯一候选为 .eslintrc.json 配置绑定而非生产调用。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 608,
+    "output": 991,
+    "total": 1599,
+    "cachedInput": 0,
+    "reasoning": 888
+  },
+  "microCny": 3262,
+  "bodyHash": "738daef735e7ced3d0f79aa23485bfbc88a6fadbf1d3fde49f6778363177dfc4",
+  "strippedHash": "a8cb2edd2d4438883a4fe0b63c5ba732931e5e534178c26f29c92746f7d7c9b9",
+  "bytes": 3640,
+  "ms": 16917
+}

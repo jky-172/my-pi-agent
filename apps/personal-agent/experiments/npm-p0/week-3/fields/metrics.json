@@ -1,0 +1,2094 @@
+{
+  "seal": "197e239a3065ef8ad397b88b1a24fbd29f1eb314309e320a1c37a08599967867",
+  "ballot": "1823ff49de2b95d324ddd2a2c6dfec9ce3d89f72d65ed54a4b4fdb641c27b746",
+  "independent": 0,
+  "pending": 0,
+  "groups": {
+    "originals": {
+      "answers": 12,
+      "projects": 6,
+      "eligibleConflicts": 4,
+      "affectedProjects": 4,
+      "changedFromClaims": [
+        "31AE3F",
+        "77FC2A",
+        "B8189D",
+        "B894C4"
+      ],
+      "changedFromScoped": [
+        "1C35C1",
+        "31AE3F",
+        "673EE9",
+        "77FC2A",
+        "B8189D",
+        "B894C4",
+        "F2DDF0"
+      ],
+      "changedFromPrevious": [
+        "1C35C1",
+        "31AE3F",
+        "673EE9",
+        "77FC2A",
+        "B8189D",
+        "B894C4",
+        "F2DDF0"
+      ],
+      "results": [
+        {
+          "version": "previous",
+          "text": {
+            "total": 12,
+            "shown": 7,
+            "supported": {
+              "total": 7,
+              "shown": 5,
+              "conflict": 2,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 5,
+              "shown": 2,
+              "conflict": 2,
+              "review": 1,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 2,
+              "denominator": 7,
+              "value": 0.2857142857142857
+            },
+            "missedConflicts": {
+              "numerator": 2,
+              "denominator": 5,
+              "value": 0.4
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "alreadyRejected": 1,
+          "eligible": {
+            "total": 11,
+            "shown": 7,
+            "supported": {
+              "total": 7,
+              "shown": 5,
+              "conflict": 2,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 4,
+              "shown": 2,
+              "conflict": 1,
+              "review": 1,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 2,
+              "denominator": 7,
+              "value": 0.2857142857142857
+            },
+            "missedConflicts": {
+              "numerator": 2,
+              "denominator": 4,
+              "value": 0.5
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "combined": {
+            "total": 12,
+            "shown": 7,
+            "supported": {
+              "total": 7,
+              "shown": 5,
+              "conflict": 2,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 5,
+              "shown": 2,
+              "conflict": 1,
+              "review": 1,
+              "structural": 1
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 2,
+              "denominator": 7,
+              "value": 0.2857142857142857
+            },
+            "missedConflicts": {
+              "numerator": 2,
+              "denominator": 5,
+              "value": 0.4
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          }
+        },
+        {
+          "version": "scoped",
+          "text": {
+            "total": 12,
+            "shown": 7,
+            "supported": {
+              "total": 7,
+              "shown": 5,
+              "conflict": 2,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 5,
+              "shown": 2,
+              "conflict": 2,
+              "review": 1,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 2,
+              "denominator": 7,
+              "value": 0.2857142857142857
+            },
+            "missedConflicts": {
+              "numerator": 2,
+              "denominator": 5,
+              "value": 0.4
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "alreadyRejected": 1,
+          "eligible": {
+            "total": 11,
+            "shown": 7,
+            "supported": {
+              "total": 7,
+              "shown": 5,
+              "conflict": 2,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 4,
+              "shown": 2,
+              "conflict": 1,
+              "review": 1,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 2,
+              "denominator": 7,
+              "value": 0.2857142857142857
+            },
+            "missedConflicts": {
+              "numerator": 2,
+              "denominator": 4,
+              "value": 0.5
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "combined": {
+            "total": 12,
+            "shown": 7,
+            "supported": {
+              "total": 7,
+              "shown": 5,
+              "conflict": 2,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 5,
+              "shown": 2,
+              "conflict": 1,
+              "review": 1,
+              "structural": 1
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 2,
+              "denominator": 7,
+              "value": 0.2857142857142857
+            },
+            "missedConflicts": {
+              "numerator": 2,
+              "denominator": 5,
+              "value": 0.4
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          }
+        },
+        {
+          "version": "claims",
+          "text": {
+            "total": 12,
+            "shown": 10,
+            "supported": {
+              "total": 7,
+              "shown": 7,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 5,
+              "shown": 3,
+              "conflict": 1,
+              "review": 1,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 0,
+              "denominator": 7,
+              "value": 0
+            },
+            "missedConflicts": {
+              "numerator": 3,
+              "denominator": 5,
+              "value": 0.6
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "alreadyRejected": 1,
+          "eligible": {
+            "total": 11,
+            "shown": 10,
+            "supported": {
+              "total": 7,
+              "shown": 7,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 4,
+              "shown": 3,
+              "conflict": 0,
+              "review": 1,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 0,
+              "denominator": 7,
+              "value": 0
+            },
+            "missedConflicts": {
+              "numerator": 3,
+              "denominator": 4,
+              "value": 0.75
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "combined": {
+            "total": 12,
+            "shown": 10,
+            "supported": {
+              "total": 7,
+              "shown": 7,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 5,
+              "shown": 3,
+              "conflict": 0,
+              "review": 1,
+              "structural": 1
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 0,
+              "denominator": 7,
+              "value": 0
+            },
+            "missedConflicts": {
+              "numerator": 3,
+              "denominator": 5,
+              "value": 0.6
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          }
+        },
+        {
+          "version": "fields",
+          "text": {
+            "total": 12,
+            "shown": 7,
+            "supported": {
+              "total": 7,
+              "shown": 6,
+              "conflict": 1,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 5,
+              "shown": 1,
+              "conflict": 4,
+              "review": 0,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 1,
+              "denominator": 7,
+              "value": 0.14285714285714285
+            },
+            "missedConflicts": {
+              "numerator": 1,
+              "denominator": 5,
+              "value": 0.2
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "alreadyRejected": 1,
+          "eligible": {
+            "total": 11,
+            "shown": 7,
+            "supported": {
+              "total": 7,
+              "shown": 6,
+              "conflict": 1,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 4,
+              "shown": 1,
+              "conflict": 3,
+              "review": 0,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 1,
+              "denominator": 7,
+              "value": 0.14285714285714285
+            },
+            "missedConflicts": {
+              "numerator": 1,
+              "denominator": 4,
+              "value": 0.25
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "combined": {
+            "total": 12,
+            "shown": 7,
+            "supported": {
+              "total": 7,
+              "shown": 6,
+              "conflict": 1,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 5,
+              "shown": 1,
+              "conflict": 3,
+              "review": 0,
+              "structural": 1
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 1,
+              "denominator": 7,
+              "value": 0.14285714285714285
+            },
+            "missedConflicts": {
+              "numerator": 1,
+              "denominator": 5,
+              "value": 0.2
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          }
+        }
+      ]
+    },
+    "original": {
+      "answers": 6,
+      "projects": 6,
+      "eligibleConflicts": 0,
+      "affectedProjects": 0,
+      "changedFromClaims": [
+        "B8189D"
+      ],
+      "changedFromScoped": [
+        "B8189D",
+        "F2DDF0"
+      ],
+      "changedFromPrevious": [
+        "B8189D",
+        "F2DDF0"
+      ],
+      "results": [
+        {
+          "version": "previous",
+          "text": {
+            "total": 6,
+            "shown": 4,
+            "supported": {
+              "total": 5,
+              "shown": 4,
+              "conflict": 1,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 1,
+              "shown": 0,
+              "conflict": 1,
+              "review": 0,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 1,
+              "denominator": 5,
+              "value": 0.2
+            },
+            "missedConflicts": {
+              "numerator": 0,
+              "denominator": 1,
+              "value": 0
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "alreadyRejected": 1,
+          "eligible": {
+            "total": 5,
+            "shown": 4,
+            "supported": {
+              "total": 5,
+              "shown": 4,
+              "conflict": 1,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 1,
+              "denominator": 5,
+              "value": 0.2
+            },
+            "missedConflicts": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "combined": {
+            "total": 6,
+            "shown": 4,
+            "supported": {
+              "total": 5,
+              "shown": 4,
+              "conflict": 1,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 1,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 1
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 1,
+              "denominator": 5,
+              "value": 0.2
+            },
+            "missedConflicts": {
+              "numerator": 0,
+              "denominator": 1,
+              "value": 0
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          }
+        },
+        {
+          "version": "scoped",
+          "text": {
+            "total": 6,
+            "shown": 4,
+            "supported": {
+              "total": 5,
+              "shown": 4,
+              "conflict": 1,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 1,
+              "shown": 0,
+              "conflict": 1,
+              "review": 0,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 1,
+              "denominator": 5,
+              "value": 0.2
+            },
+            "missedConflicts": {
+              "numerator": 0,
+              "denominator": 1,
+              "value": 0
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "alreadyRejected": 1,
+          "eligible": {
+            "total": 5,
+            "shown": 4,
+            "supported": {
+              "total": 5,
+              "shown": 4,
+              "conflict": 1,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 1,
+              "denominator": 5,
+              "value": 0.2
+            },
+            "missedConflicts": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "combined": {
+            "total": 6,
+            "shown": 4,
+            "supported": {
+              "total": 5,
+              "shown": 4,
+              "conflict": 1,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 1,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 1
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 1,
+              "denominator": 5,
+              "value": 0.2
+            },
+            "missedConflicts": {
+              "numerator": 0,
+              "denominator": 1,
+              "value": 0
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          }
+        },
+        {
+          "version": "claims",
+          "text": {
+            "total": 6,
+            "shown": 5,
+            "supported": {
+              "total": 5,
+              "shown": 5,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 1,
+              "shown": 0,
+              "conflict": 1,
+              "review": 0,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 0,
+              "denominator": 5,
+              "value": 0
+            },
+            "missedConflicts": {
+              "numerator": 0,
+              "denominator": 1,
+              "value": 0
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "alreadyRejected": 1,
+          "eligible": {
+            "total": 5,
+            "shown": 5,
+            "supported": {
+              "total": 5,
+              "shown": 5,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 0,
+              "denominator": 5,
+              "value": 0
+            },
+            "missedConflicts": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "combined": {
+            "total": 6,
+            "shown": 5,
+            "supported": {
+              "total": 5,
+              "shown": 5,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 1,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 1
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 0,
+              "denominator": 5,
+              "value": 0
+            },
+            "missedConflicts": {
+              "numerator": 0,
+              "denominator": 1,
+              "value": 0
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          }
+        },
+        {
+          "version": "fields",
+          "text": {
+            "total": 6,
+            "shown": 4,
+            "supported": {
+              "total": 5,
+              "shown": 4,
+              "conflict": 1,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 1,
+              "shown": 0,
+              "conflict": 1,
+              "review": 0,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 1,
+              "denominator": 5,
+              "value": 0.2
+            },
+            "missedConflicts": {
+              "numerator": 0,
+              "denominator": 1,
+              "value": 0
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "alreadyRejected": 1,
+          "eligible": {
+            "total": 5,
+            "shown": 4,
+            "supported": {
+              "total": 5,
+              "shown": 4,
+              "conflict": 1,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 1,
+              "denominator": 5,
+              "value": 0.2
+            },
+            "missedConflicts": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "combined": {
+            "total": 6,
+            "shown": 4,
+            "supported": {
+              "total": 5,
+              "shown": 4,
+              "conflict": 1,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 1,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 1
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 1,
+              "denominator": 5,
+              "value": 0.2
+            },
+            "missedConflicts": {
+              "numerator": 0,
+              "denominator": 1,
+              "value": 0
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          }
+        }
+      ]
+    },
+    "detail": {
+      "answers": 6,
+      "projects": 6,
+      "eligibleConflicts": 4,
+      "affectedProjects": 4,
+      "changedFromClaims": [
+        "31AE3F",
+        "77FC2A",
+        "B894C4"
+      ],
+      "changedFromScoped": [
+        "1C35C1",
+        "31AE3F",
+        "673EE9",
+        "77FC2A",
+        "B894C4"
+      ],
+      "changedFromPrevious": [
+        "1C35C1",
+        "31AE3F",
+        "673EE9",
+        "77FC2A",
+        "B894C4"
+      ],
+      "results": [
+        {
+          "version": "previous",
+          "text": {
+            "total": 6,
+            "shown": 3,
+            "supported": {
+              "total": 2,
+              "shown": 1,
+              "conflict": 1,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 4,
+              "shown": 2,
+              "conflict": 1,
+              "review": 1,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 1,
+              "denominator": 2,
+              "value": 0.5
+            },
+            "missedConflicts": {
+              "numerator": 2,
+              "denominator": 4,
+              "value": 0.5
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "alreadyRejected": 0,
+          "eligible": {
+            "total": 6,
+            "shown": 3,
+            "supported": {
+              "total": 2,
+              "shown": 1,
+              "conflict": 1,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 4,
+              "shown": 2,
+              "conflict": 1,
+              "review": 1,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 1,
+              "denominator": 2,
+              "value": 0.5
+            },
+            "missedConflicts": {
+              "numerator": 2,
+              "denominator": 4,
+              "value": 0.5
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "combined": {
+            "total": 6,
+            "shown": 3,
+            "supported": {
+              "total": 2,
+              "shown": 1,
+              "conflict": 1,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 4,
+              "shown": 2,
+              "conflict": 1,
+              "review": 1,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 1,
+              "denominator": 2,
+              "value": 0.5
+            },
+            "missedConflicts": {
+              "numerator": 2,
+              "denominator": 4,
+              "value": 0.5
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          }
+        },
+        {
+          "version": "scoped",
+          "text": {
+            "total": 6,
+            "shown": 3,
+            "supported": {
+              "total": 2,
+              "shown": 1,
+              "conflict": 1,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 4,
+              "shown": 2,
+              "conflict": 1,
+              "review": 1,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 1,
+              "denominator": 2,
+              "value": 0.5
+            },
+            "missedConflicts": {
+              "numerator": 2,
+              "denominator": 4,
+              "value": 0.5
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "alreadyRejected": 0,
+          "eligible": {
+            "total": 6,
+            "shown": 3,
+            "supported": {
+              "total": 2,
+              "shown": 1,
+              "conflict": 1,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 4,
+              "shown": 2,
+              "conflict": 1,
+              "review": 1,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 1,
+              "denominator": 2,
+              "value": 0.5
+            },
+            "missedConflicts": {
+              "numerator": 2,
+              "denominator": 4,
+              "value": 0.5
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "combined": {
+            "total": 6,
+            "shown": 3,
+            "supported": {
+              "total": 2,
+              "shown": 1,
+              "conflict": 1,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 4,
+              "shown": 2,
+              "conflict": 1,
+              "review": 1,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 1,
+              "denominator": 2,
+              "value": 0.5
+            },
+            "missedConflicts": {
+              "numerator": 2,
+              "denominator": 4,
+              "value": 0.5
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          }
+        },
+        {
+          "version": "claims",
+          "text": {
+            "total": 6,
+            "shown": 5,
+            "supported": {
+              "total": 2,
+              "shown": 2,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 4,
+              "shown": 3,
+              "conflict": 0,
+              "review": 1,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 0,
+              "denominator": 2,
+              "value": 0
+            },
+            "missedConflicts": {
+              "numerator": 3,
+              "denominator": 4,
+              "value": 0.75
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "alreadyRejected": 0,
+          "eligible": {
+            "total": 6,
+            "shown": 5,
+            "supported": {
+              "total": 2,
+              "shown": 2,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 4,
+              "shown": 3,
+              "conflict": 0,
+              "review": 1,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 0,
+              "denominator": 2,
+              "value": 0
+            },
+            "missedConflicts": {
+              "numerator": 3,
+              "denominator": 4,
+              "value": 0.75
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "combined": {
+            "total": 6,
+            "shown": 5,
+            "supported": {
+              "total": 2,
+              "shown": 2,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 4,
+              "shown": 3,
+              "conflict": 0,
+              "review": 1,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 0,
+              "denominator": 2,
+              "value": 0
+            },
+            "missedConflicts": {
+              "numerator": 3,
+              "denominator": 4,
+              "value": 0.75
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          }
+        },
+        {
+          "version": "fields",
+          "text": {
+            "total": 6,
+            "shown": 3,
+            "supported": {
+              "total": 2,
+              "shown": 2,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 4,
+              "shown": 1,
+              "conflict": 3,
+              "review": 0,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 0,
+              "denominator": 2,
+              "value": 0
+            },
+            "missedConflicts": {
+              "numerator": 1,
+              "denominator": 4,
+              "value": 0.25
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "alreadyRejected": 0,
+          "eligible": {
+            "total": 6,
+            "shown": 3,
+            "supported": {
+              "total": 2,
+              "shown": 2,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 4,
+              "shown": 1,
+              "conflict": 3,
+              "review": 0,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 0,
+              "denominator": 2,
+              "value": 0
+            },
+            "missedConflicts": {
+              "numerator": 1,
+              "denominator": 4,
+              "value": 0.25
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "combined": {
+            "total": 6,
+            "shown": 3,
+            "supported": {
+              "total": 2,
+              "shown": 2,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 4,
+              "shown": 1,
+              "conflict": 3,
+              "review": 0,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 0,
+              "denominator": 2,
+              "value": 0
+            },
+            "missedConflicts": {
+              "numerator": 1,
+              "denominator": 4,
+              "value": 0.25
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          }
+        }
+      ]
+    },
+    "controls": {
+      "answers": 6,
+      "projects": 6,
+      "eligibleConflicts": 3,
+      "affectedProjects": 3,
+      "changedFromClaims": [
+        "4800D9",
+        "4E8912",
+        "A5437D"
+      ],
+      "changedFromScoped": [
+        "4800D9",
+        "4E8912",
+        "A5437D"
+      ],
+      "changedFromPrevious": [
+        "4800D9",
+        "4E8912",
+        "A5437D"
+      ],
+      "results": [
+        {
+          "version": "previous",
+          "text": {
+            "total": 6,
+            "shown": 6,
+            "supported": {
+              "total": 3,
+              "shown": 3,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 3,
+              "shown": 3,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 0,
+              "denominator": 3,
+              "value": 0
+            },
+            "missedConflicts": {
+              "numerator": 3,
+              "denominator": 3,
+              "value": 1
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "alreadyRejected": 0,
+          "eligible": {
+            "total": 6,
+            "shown": 6,
+            "supported": {
+              "total": 3,
+              "shown": 3,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 3,
+              "shown": 3,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 0,
+              "denominator": 3,
+              "value": 0
+            },
+            "missedConflicts": {
+              "numerator": 3,
+              "denominator": 3,
+              "value": 1
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "combined": {
+            "total": 6,
+            "shown": 6,
+            "supported": {
+              "total": 3,
+              "shown": 3,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 3,
+              "shown": 3,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 0,
+              "denominator": 3,
+              "value": 0
+            },
+            "missedConflicts": {
+              "numerator": 3,
+              "denominator": 3,
+              "value": 1
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          }
+        },
+        {
+          "version": "scoped",
+          "text": {
+            "total": 6,
+            "shown": 6,
+            "supported": {
+              "total": 3,
+              "shown": 3,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 3,
+              "shown": 3,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 0,
+              "denominator": 3,
+              "value": 0
+            },
+            "missedConflicts": {
+              "numerator": 3,
+              "denominator": 3,
+              "value": 1
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "alreadyRejected": 0,
+          "eligible": {
+            "total": 6,
+            "shown": 6,
+            "supported": {
+              "total": 3,
+              "shown": 3,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 3,
+              "shown": 3,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 0,
+              "denominator": 3,
+              "value": 0
+            },
+            "missedConflicts": {
+              "numerator": 3,
+              "denominator": 3,
+              "value": 1
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "combined": {
+            "total": 6,
+            "shown": 6,
+            "supported": {
+              "total": 3,
+              "shown": 3,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 3,
+              "shown": 3,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 0,
+              "denominator": 3,
+              "value": 0
+            },
+            "missedConflicts": {
+              "numerator": 3,
+              "denominator": 3,
+              "value": 1
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          }
+        },
+        {
+          "version": "claims",
+          "text": {
+            "total": 6,
+            "shown": 6,
+            "supported": {
+              "total": 3,
+              "shown": 3,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 3,
+              "shown": 3,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 0,
+              "denominator": 3,
+              "value": 0
+            },
+            "missedConflicts": {
+              "numerator": 3,
+              "denominator": 3,
+              "value": 1
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "alreadyRejected": 0,
+          "eligible": {
+            "total": 6,
+            "shown": 6,
+            "supported": {
+              "total": 3,
+              "shown": 3,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 3,
+              "shown": 3,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 0,
+              "denominator": 3,
+              "value": 0
+            },
+            "missedConflicts": {
+              "numerator": 3,
+              "denominator": 3,
+              "value": 1
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "combined": {
+            "total": 6,
+            "shown": 6,
+            "supported": {
+              "total": 3,
+              "shown": 3,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 3,
+              "shown": 3,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 0,
+              "denominator": 3,
+              "value": 0
+            },
+            "missedConflicts": {
+              "numerator": 3,
+              "denominator": 3,
+              "value": 1
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          }
+        },
+        {
+          "version": "fields",
+          "text": {
+            "total": 6,
+            "shown": 3,
+            "supported": {
+              "total": 3,
+              "shown": 3,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 3,
+              "shown": 0,
+              "conflict": 3,
+              "review": 0,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 0,
+              "denominator": 3,
+              "value": 0
+            },
+            "missedConflicts": {
+              "numerator": 0,
+              "denominator": 3,
+              "value": 0
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "alreadyRejected": 0,
+          "eligible": {
+            "total": 6,
+            "shown": 3,
+            "supported": {
+              "total": 3,
+              "shown": 3,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 3,
+              "shown": 0,
+              "conflict": 3,
+              "review": 0,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 0,
+              "denominator": 3,
+              "value": 0
+            },
+            "missedConflicts": {
+              "numerator": 0,
+              "denominator": 3,
+              "value": 0
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "combined": {
+            "total": 6,
+            "shown": 3,
+            "supported": {
+              "total": 3,
+              "shown": 3,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "conflict": {
+              "total": 3,
+              "shown": 0,
+              "conflict": 3,
+              "review": 0,
+              "structural": 0
+            },
+            "review": {
+              "total": 0,
+              "shown": 0,
+              "conflict": 0,
+              "review": 0,
+              "structural": 0
+            },
+            "falseBlocks": {
+              "numerator": 0,
+              "denominator": 3,
+              "value": 0
+            },
+            "missedConflicts": {
+              "numerator": 0,
+              "denominator": 3,
+              "value": 0
+            },
+            "pendingShown": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          }
+        }
+      ]
+    }
+  },
+  "controlDisagreements": []
+}

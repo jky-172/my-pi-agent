@@ -1,0 +1,466 @@
+{
+  "cap": 3300000,
+  "limit": 22,
+  "reserveMicroCny": 149914,
+  "all": {
+    "requests": 22,
+    "confirmed": 22,
+    "input": 23048,
+    "cached": 5120,
+    "output": 22693,
+    "reasoning": 20647,
+    "ms": 382225,
+    "estimatedMicroCny": 79070,
+    "heldMicroCny": 0
+  },
+  "stages": [
+    {
+      "slot": "first",
+      "requests": 6,
+      "confirmed": 6,
+      "input": 5736,
+      "cached": 0,
+      "output": 6165,
+      "reasoning": 5682,
+      "ms": 103395,
+      "estimatedMicroCny": 21854,
+      "heldMicroCny": 0
+    },
+    {
+      "slot": "control",
+      "requests": 6,
+      "confirmed": 6,
+      "input": 5490,
+      "cached": 0,
+      "output": 6259,
+      "reasoning": 5698,
+      "ms": 102419,
+      "estimatedMicroCny": 21921,
+      "heldMicroCny": 0
+    },
+    {
+      "slot": "lookup",
+      "requests": 4,
+      "confirmed": 4,
+      "input": 4860,
+      "cached": 2560,
+      "output": 4320,
+      "reasoning": 3990,
+      "ms": 71052,
+      "estimatedMicroCny": 14526,
+      "heldMicroCny": 0
+    },
+    {
+      "slot": "explain",
+      "requests": 6,
+      "confirmed": 6,
+      "input": 6962,
+      "cached": 2560,
+      "output": 5949,
+      "reasoning": 5277,
+      "ms": 105359,
+      "estimatedMicroCny": 20769,
+      "heldMicroCny": 0
+    }
+  ],
+  "main": {
+    "requests": 18,
+    "confirmed": 18,
+    "input": 18471,
+    "cached": 5120,
+    "output": 18215,
+    "reasoning": 16547,
+    "ms": 309900,
+    "estimatedMicroCny": 62867,
+    "heldMicroCny": 0
+  },
+  "extraControl": {
+    "requests": 4,
+    "confirmed": 4,
+    "input": 4577,
+    "cached": 0,
+    "output": 4478,
+    "reasoning": 4100,
+    "ms": 72325,
+    "estimatedMicroCny": 16203,
+    "heldMicroCny": 0
+  },
+  "rows": [
+    {
+      "caseId": "js-wacz",
+      "tools": 3,
+      "requests": 4,
+      "confirmed": 4,
+      "input": 3024,
+      "cached": 0,
+      "output": 4555,
+      "reasoning": 4100,
+      "ms": 73498,
+      "estimatedMicroCny": 15175,
+      "heldMicroCny": 0,
+      "main": {
+        "requests": 3,
+        "confirmed": 3,
+        "input": 2411,
+        "cached": 0,
+        "output": 3389,
+        "reasoning": 3075,
+        "ms": 55274,
+        "estimatedMicroCny": 11419,
+        "heldMicroCny": 0
+      },
+      "extraControl": {
+        "requests": 1,
+        "confirmed": 1,
+        "input": 613,
+        "cached": 0,
+        "output": 1166,
+        "reasoning": 1025,
+        "ms": 18224,
+        "estimatedMicroCny": 3756,
+        "heldMicroCny": 0
+      },
+      "charges": [
+        {
+          "slot": "first",
+          "status": "stop",
+          "ms": 17713,
+          "microCny": 3660,
+          "confirmed": true
+        },
+        {
+          "slot": "lookup",
+          "status": "stop",
+          "ms": 18147,
+          "microCny": 3642,
+          "confirmed": true
+        },
+        {
+          "slot": "control",
+          "status": "stop",
+          "ms": 18224,
+          "microCny": 3756,
+          "confirmed": true
+        },
+        {
+          "slot": "explain",
+          "status": "stop",
+          "ms": 19414,
+          "microCny": 4117,
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "caseId": "setup-go",
+      "tools": 5,
+      "requests": 4,
+      "confirmed": 4,
+      "input": 3841,
+      "cached": 0,
+      "output": 4456,
+      "reasoning": 4100,
+      "ms": 71805,
+      "estimatedMicroCny": 15551,
+      "heldMicroCny": 0,
+      "main": {
+        "requests": 3,
+        "confirmed": 3,
+        "input": 2969,
+        "cached": 0,
+        "output": 3355,
+        "reasoning": 3075,
+        "ms": 54749,
+        "estimatedMicroCny": 11770,
+        "heldMicroCny": 0
+      },
+      "extraControl": {
+        "requests": 1,
+        "confirmed": 1,
+        "input": 872,
+        "cached": 0,
+        "output": 1101,
+        "reasoning": 1025,
+        "ms": 17056,
+        "estimatedMicroCny": 3781,
+        "heldMicroCny": 0
+      },
+      "charges": [
+        {
+          "slot": "first",
+          "status": "stop",
+          "ms": 17074,
+          "microCny": 3833,
+          "confirmed": true
+        },
+        {
+          "slot": "control",
+          "status": "stop",
+          "ms": 17056,
+          "microCny": 3781,
+          "confirmed": true
+        },
+        {
+          "slot": "lookup",
+          "status": "stop",
+          "ms": 18279,
+          "microCny": 3851,
+          "confirmed": true
+        },
+        {
+          "slot": "explain",
+          "status": "stop",
+          "ms": 19396,
+          "microCny": 4086,
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "caseId": "checkout",
+      "tools": 2,
+      "requests": 3,
+      "confirmed": 3,
+      "input": 1556,
+      "cached": 0,
+      "output": 2356,
+      "reasoning": 2056,
+      "ms": 40814,
+      "estimatedMicroCny": 7843,
+      "heldMicroCny": 0,
+      "main": {
+        "requests": 3,
+        "confirmed": 3,
+        "input": 1556,
+        "cached": 0,
+        "output": 2356,
+        "reasoning": 2056,
+        "ms": 40814,
+        "estimatedMicroCny": 7843,
+        "heldMicroCny": 0
+      },
+      "extraControl": {
+        "requests": 0,
+        "confirmed": 0,
+        "input": 0,
+        "cached": 0,
+        "output": 0,
+        "reasoning": 0,
+        "ms": 0,
+        "estimatedMicroCny": 0,
+        "heldMicroCny": 0
+      },
+      "charges": [
+        {
+          "slot": "first",
+          "status": "stop",
+          "ms": 11014,
+          "microCny": 2155,
+          "confirmed": true
+        },
+        {
+          "slot": "control",
+          "status": "stop",
+          "ms": 14281,
+          "microCny": 2642,
+          "confirmed": true
+        },
+        {
+          "slot": "explain",
+          "status": "stop",
+          "ms": 15519,
+          "microCny": 3046,
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "caseId": "setup-python",
+      "tools": 5,
+      "requests": 4,
+      "confirmed": 4,
+      "input": 10945,
+      "cached": 5120,
+      "output": 4433,
+      "reasoning": 4100,
+      "ms": 76279,
+      "estimatedMicroCny": 18252,
+      "heldMicroCny": 0,
+      "main": {
+        "requests": 3,
+        "confirmed": 3,
+        "input": 8349,
+        "cached": 5120,
+        "output": 3335,
+        "reasoning": 3075,
+        "ms": 57942,
+        "estimatedMicroCny": 13100,
+        "heldMicroCny": 0
+      },
+      "extraControl": {
+        "requests": 1,
+        "confirmed": 1,
+        "input": 2596,
+        "cached": 0,
+        "output": 1098,
+        "reasoning": 1025,
+        "ms": 18337,
+        "estimatedMicroCny": 5152,
+        "heldMicroCny": 0
+      },
+      "charges": [
+        {
+          "slot": "first",
+          "status": "stop",
+          "ms": 20209,
+          "microCny": 5282,
+          "confirmed": true
+        },
+        {
+          "slot": "control",
+          "status": "stop",
+          "ms": 18337,
+          "microCny": 5152,
+          "confirmed": true
+        },
+        {
+          "slot": "lookup",
+          "status": "stop",
+          "ms": 18778,
+          "microCny": 3854,
+          "confirmed": true
+        },
+        {
+          "slot": "explain",
+          "status": "stop",
+          "ms": 18955,
+          "microCny": 3964,
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "caseId": "setup-node",
+      "tools": 3,
+      "requests": 4,
+      "confirmed": 4,
+      "input": 2221,
+      "cached": 0,
+      "output": 4167,
+      "reasoning": 3794,
+      "ms": 72671,
+      "estimatedMicroCny": 13446,
+      "heldMicroCny": 0,
+      "main": {
+        "requests": 3,
+        "confirmed": 3,
+        "input": 1725,
+        "cached": 0,
+        "output": 3054,
+        "reasoning": 2769,
+        "ms": 53963,
+        "estimatedMicroCny": 9932,
+        "heldMicroCny": 0
+      },
+      "extraControl": {
+        "requests": 1,
+        "confirmed": 1,
+        "input": 496,
+        "cached": 0,
+        "output": 1113,
+        "reasoning": 1025,
+        "ms": 18708,
+        "estimatedMicroCny": 3514,
+        "heldMicroCny": 0
+      },
+      "charges": [
+        {
+          "slot": "first",
+          "status": "stop",
+          "ms": 17998,
+          "microCny": 3523,
+          "confirmed": true
+        },
+        {
+          "slot": "lookup",
+          "status": "stop",
+          "ms": 15848,
+          "microCny": 3179,
+          "confirmed": true
+        },
+        {
+          "slot": "control",
+          "status": "stop",
+          "ms": 18708,
+          "microCny": 3514,
+          "confirmed": true
+        },
+        {
+          "slot": "explain",
+          "status": "stop",
+          "ms": 20117,
+          "microCny": 3230,
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "caseId": "stale",
+      "tools": 2,
+      "requests": 3,
+      "confirmed": 3,
+      "input": 1461,
+      "cached": 0,
+      "output": 2726,
+      "reasoning": 2497,
+      "ms": 47158,
+      "estimatedMicroCny": 8803,
+      "heldMicroCny": 0,
+      "main": {
+        "requests": 3,
+        "confirmed": 3,
+        "input": 1461,
+        "cached": 0,
+        "output": 2726,
+        "reasoning": 2497,
+        "ms": 47158,
+        "estimatedMicroCny": 8803,
+        "heldMicroCny": 0
+      },
+      "extraControl": {
+        "requests": 0,
+        "confirmed": 0,
+        "input": 0,
+        "cached": 0,
+        "output": 0,
+        "reasoning": 0,
+        "ms": 0,
+        "estimatedMicroCny": 0,
+        "heldMicroCny": 0
+      },
+      "charges": [
+        {
+          "slot": "first",
+          "status": "stop",
+          "ms": 19387,
+          "microCny": 3401,
+          "confirmed": true
+        },
+        {
+          "slot": "control",
+          "status": "stop",
+          "ms": 15813,
+          "microCny": 3076,
+          "confirmed": true
+        },
+        {
+          "slot": "explain",
+          "status": "stop",
+          "ms": 11958,
+          "microCny": 2326,
+          "confirmed": true
+        }
+      ]
+    }
+  ]
+}

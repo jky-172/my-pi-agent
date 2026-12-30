@@ -1,0 +1,260 @@
+{
+  "overall": {
+    "inputs": 400,
+    "completed": 399,
+    "failures": [
+      {
+        "id": "H017",
+        "status": "failed",
+        "reason": "timeout"
+      }
+    ],
+    "targets": 313,
+    "negatives": 164,
+    "pendingLines": 28,
+    "raw": {
+      "proposals": 417,
+      "tp": 276,
+      "fp": 118,
+      "fn": 37,
+      "precision": 0.700507614213198,
+      "recall": 0.8817891373801917,
+      "f1": 0.7807637906647807,
+      "fnr": 0.1182108626198083,
+      "fpr": null,
+      "unscored": 23,
+      "falseAlarms": 56
+    },
+    "c10": {
+      "tp": 218,
+      "fp": 16,
+      "fn": 95,
+      "precision": 0.9316239316239316,
+      "recall": 0.6964856230031949,
+      "f1": 0.7970749542961609,
+      "fnr": 0.3035143769968051,
+      "fpr": null,
+      "unscored": 13,
+      "falseAlarms": 9,
+      "accepted": 247,
+      "insufficient": 231,
+      "symbol_only": 16,
+      "path_verified": 0,
+      "independentSymbols": 0,
+      "rawTargetsLost": 58,
+      "rawTargetsGained": 0,
+      "falseRejectionRate": 0.21014492753623187
+    },
+    "c11": {
+      "tp": 253,
+      "fp": 11,
+      "fn": 60,
+      "precision": 0.9583333333333334,
+      "recall": 0.8083067092651757,
+      "f1": 0.8769497400346621,
+      "fnr": 0.19169329073482427,
+      "fpr": null,
+      "unscored": 13,
+      "falseAlarms": 6,
+      "accepted": 277,
+      "insufficient": 261,
+      "symbol_only": 16,
+      "path_verified": 0,
+      "independentSymbols": 0,
+      "rawTargetsLost": 23,
+      "rawTargetsGained": 0,
+      "falseRejectionRate": 0.08333333333333333
+    },
+    "delta": {
+      "lost": 0,
+      "gained": 35,
+      "wrongRetained": 10,
+      "wrongRemoved": 6,
+      "wrongIntroduced": 1,
+      "newUnscored": 0,
+      "removedUnscored": 0,
+      "newFalseAlarmIds": [
+        "H190"
+      ],
+      "clearedFalseAlarmIds": [
+        "G006",
+        "G069",
+        "G151",
+        "G172"
+      ]
+    }
+  },
+  "readers": [
+    {
+      "lost": 0,
+      "gained": 35,
+      "wrongRetained": 17,
+      "wrongRemoved": 6,
+      "wrongIntroduced": 1,
+      "newUnscored": 0,
+      "removedUnscored": 0,
+      "newFalseAlarmIds": [
+        "H190"
+      ],
+      "clearedFalseAlarmIds": [
+        "G006",
+        "G069",
+        "G151",
+        "G172"
+      ]
+    },
+    {
+      "lost": 0,
+      "gained": 35,
+      "wrongRetained": 16,
+      "wrongRemoved": 6,
+      "wrongIntroduced": 1,
+      "newUnscored": 0,
+      "removedUnscored": 0,
+      "newFalseAlarmIds": [
+        "H190"
+      ],
+      "clearedFalseAlarmIds": [
+        "G006",
+        "G069",
+        "G151",
+        "G172"
+      ]
+    }
+  ],
+  "remaining": [
+    [
+      "G012",
+      5,
+      "no_observable_effect"
+    ],
+    [
+      "G014",
+      3,
+      "no_observable_effect"
+    ],
+    [
+      "G039",
+      4,
+      "no_observable_effect"
+    ],
+    [
+      "G046",
+      4,
+      "no_observable_effect"
+    ],
+    [
+      "G053",
+      6,
+      "no_observable_effect"
+    ],
+    [
+      "G055",
+      3,
+      "unbound_behavior_subject"
+    ],
+    [
+      "G073",
+      1,
+      "no_observable_effect"
+    ],
+    [
+      "G094",
+      1,
+      "no_observable_effect"
+    ],
+    [
+      "G098",
+      3,
+      "no_observable_effect"
+    ],
+    [
+      "G102",
+      2,
+      "excluded_or_negated"
+    ],
+    [
+      "G106",
+      3,
+      "no_breaking_requirement"
+    ],
+    [
+      "G109",
+      3,
+      "no_observable_effect"
+    ],
+    [
+      "G113",
+      6,
+      "citation_out_of_scope"
+    ],
+    [
+      "G116",
+      3,
+      "no_public_removal"
+    ],
+    [
+      "G122",
+      3,
+      "no_breaking_requirement"
+    ],
+    [
+      "G137",
+      1,
+      "no_observable_effect"
+    ],
+    [
+      "G148",
+      2,
+      "no_breaking_requirement"
+    ],
+    [
+      "G153",
+      3,
+      "unverified_change"
+    ],
+    [
+      "G154",
+      7,
+      "maintenance_filter"
+    ],
+    [
+      "G160",
+      3,
+      "no_observable_effect"
+    ],
+    [
+      "G164",
+      3,
+      "no_observable_effect"
+    ],
+    [
+      "G169",
+      1,
+      "no_observable_effect"
+    ],
+    [
+      "G174",
+      1,
+      "excluded_or_negated"
+    ]
+  ],
+  "newErrors": [
+    {
+      "id": "H190",
+      "proposal": {
+        "releaseId": 226276487,
+        "quote": "Remove willReadFrequently hint createCanvasContext2D when creating hitDetectionContext_ by @natalvc in https://github.com/openlayers/openlayers/pull/16919",
+        "source": {
+          "line": 3,
+          "column": 3
+        },
+        "changeType": "behavior",
+        "evidenceLevel": "insufficient",
+        "exportName": null,
+        "importPath": null
+      }
+    }
+  ],
+  "newUnscored": []
+}

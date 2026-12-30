@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\n  \"cause\": \"insufficient\",\n  \"check\": \"none\",\n  \"decision\": \"unknown\",\n  \"explanation\": \"所选位置为 id1 index.js:1:8 的 slice-ansi default 导入绑定、id2 index.js:58:33 与 id3 index.js:65:32 的 slice-ansi default 调用，均属生产代码且入口为 slice-ansi、成员链为空；变更清单显示该入口无具体变更且无发布证据，故仅能确认静态导入与调用存在，不能推断升级到 7.1.0 后的运行结果。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [1, 2, 3],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 714,
+    "output": 1015,
+    "total": 1729,
+    "cachedInput": 0,
+    "reasoning": 847
+  },
+  "microCny": 3414,
+  "bodyHash": "789f508fd857d58deafeba1eb08a2aaa33903ff64c05cdf33cc5d09297325114",
+  "strippedHash": "b2b6715c5f9b542b489692fb5b863de186572a6a23e531280f0290e2b6744b1e",
+  "bytes": 3999,
+  "ms": 17378
+}

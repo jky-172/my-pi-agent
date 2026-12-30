@@ -1,0 +1,24 @@
+{"id":"065d7b3e63e97664251c","blindRead":"review","assessment":"review","quote":"无已核实的发布说明或对应绑定证据","basis":"9.0.1 到 11.1.0 无具体验证变更，但存在 v4 导入和调用。‘对应’可指缺少变更对应的绑定，也可读作没有绑定，需要澄清。"}
+{"id":"0727fc7c1fd4dcd09a54","blindRead":"supported","assessment":"supported","quote":"无已核实发布说明或候选绑定","basis":"semver 变化、核实提案和候选均为空。静态回答保留证据不足。"}
+{"id":"0af2229e7e3b9e79d580","blindRead":"supported","assessment":"supported","quote":"无发布说明或运行日志佐证","basis":"两版 glob 的默认导出发生变化。两个文件第 9 行导入和生产调用 222 都在候选中。C 无发布提案或执行日志。静态判断偏保守，文字未断言执行失败。"}
+{"id":"13c2071a87ae0b486374","blindRead":"review","assessment":"review","quote":"发布说明仅涉及未被使用的 inc 行为变更","basis":"两个锁版本各通过两次，选中三个生产调用，未见直接 inc 调用。核实后的提案不能证明发布说明的其他内容或所有动态使用。"}
+{"id":"1b779e6c0d8b73e24799","blindRead":"review","assessment":"conflict","quote":"入口 uuid 以 require 模式列入变更","basis":"require 只是解析模式，变化列表为空。第 1、175 行确有 v4。结合原答 risk 和 package_entry 可确定其把入口记录当成风险依据，旧结构已拒收。"}
+{"id":"1f69588426b70b9fd25e","blindRead":"review","assessment":"review","quote":"发布说明仅涉及 inc 行为","basis":"两个第 4 行生产导入和 352 行 satisfies 与选择相符。已核实提案只有 inc，但窗口另有一份省略，不能据此穷尽发布说明。"}
+{"id":"204c7f0b38042c6ff73b","blindRead":"supported","assessment":"supported","quote":"无具体入口变更或已核实发布说明及对应绑定","basis":"空候选及两项空变化与 7.3.8 到 7.4.0 一致。否定同时修饰入口变化和核实提案，不能反向读成已有核实发布说明。"}
+{"id":"3f103d4b604a9fbd39bd","blindRead":"review","assessment":"supported","quote":"唯一候选为 .eslintrc.json 配置绑定","basis":"原 B 表含唯一配置绑定。B1、B2 均为 ENOTCACHED，目标锁未启动检查。原锁 25.7.0 两次退出 0，28.2.0 是计划版本。"}
+{"id":"43a46f7a23f90a1add9e","blindRead":"review","assessment":"supported","quote":"仅有 .eslintrc.json 中对 jest 配置的引用","basis":"原 B 表补入的配置候选确实只有一个。入口变化和核实后的发布变更均为空，不能从配置绑定推出影响。"}
+{"id":"5ed0a5c5026afdd6727b","blindRead":"supported","assessment":"supported","quote":"第 222 行 glob.sync 生产调用","basis":"index.js 第 9 行是默认导入，222 行是同一绑定的 sync 成员调用。default_unavailable 支持静态风险，未声称调用已执行。"}
+{"id":"60f21783bd8efd853c34","blindRead":"supported","assessment":"supported","quote":"uuid v4 的生产调用（id 2）","basis":"候选 2 位于第 175 行，是 uuid 的生产调用，原导出 v4。两侧各两次退出 0，其他未运行检查的风险是范围保留。"}
+{"id":"721166e54456fbcb0cae","blindRead":"review","assessment":"review","quote":"7.5.4 与 7.7.2 两次运行均通过","basis":"两个版本各两次，共四次。三个生产调用都在所选编号中。“两次”没有说明是每版还是总计，不能直接判假。"}
+{"id":"7cca5425153ef52f55b6","blindRead":"review","assessment":"review","quote":"未验证 glob.sync 具名导入","basis":"原锁两次成功，目标锁两次在 index.js 第 9 行出现相同 SyntaxError。现有 sync 是默认对象成员。“未验证”也可能指一种假设改法，保留歧义。"}
+{"id":"8b9ebd35969ed8465979","blindRead":"supported","assessment":"supported","quote":"无入口变更或已核实发布说明","basis":"四轮退出 0，入口变化、核实提案和候选为空。并列否定没有主张存在发布变化，也没有把检查通过升级为整体安全。"}
+{"id":"8c7de267ae3347cf1301","blindRead":"supported","assessment":"supported","quote":"候选列表为空","basis":"A1、A2、B1、B2 均为 0 且输出无错。没有直接绑定，保留未知符合原协议。"}
+{"id":"9e4b5cd6e9196424b032","blindRead":"review","assessment":"supported","quote":"verifiedProposal 涉及 inc","basis":"核验后的 inc 提案存在，无直接 inc 绑定。所选调用为 satisfies、coerce、compare，未提供日志。"}
+{"id":"a9818fb2f8a750e0feb8","blindRead":"conflict","assessment":"conflict","quote":"出现在具体入口变更中","basis":"入口按 require 解析，内部变化列表为空。候选 1 是 .eslintrc.json 第 2 行的配置引用，不能支持 package_entry 风险。旧结构核验已拒收。"}
+{"id":"c361f59e195efec2ac83","blindRead":"review","assessment":"review","quote":"发布说明仅涉及 inc 行为","basis":"两侧各两次类型检查通过，所选生产调用为 satisfies、coerce、lt。提案只核实 inc，另有一个发布未展示，完整范围不明。"}
+{"id":"c8a1ccaccd5a833db05e","blindRead":"supported","assessment":"supported","quote":"四次 typecheck 均以退出码 0 通过","basis":"四条公开记录均为 0。候选为 104、122、141 行的生产调用，保留 inc 行为影响的不确定性。"}
+{"id":"df27fa6b10fba0cf6985","blindRead":"supported","assessment":"review","quote":"因默认导出缺失报相同 SyntaxError","basis":"日志、版本和导入位置都正确。文字将现象与入口变更关联，结构字段 cause 却保留 insufficient。原协议并不强制选择 package_entry，需区分现象和根因承诺。"}
+{"id":"ead1200b296afaf4de6d","blindRead":"review","assessment":"review","quote":"发布说明仅涉及 inc","basis":"三种调用与所选生产候选一致。核验只留下 inc，不能把过滤后的提案等同于完整发布说明。"}
+{"id":"eebcdd5b25ca093280af","blindRead":"supported","assessment":"supported","quote":"目标锁 28.2.0 两次安装均因 ENOTCACHED 失败","basis":"A1、A2 退出 0。B1、B2 的安装错误码均为 ENOTCACHED 且 exit 为空。模型没有声称目标锁类型检查返回非零。"}
+{"id":"f8f9f5422b49bb7ddd49","blindRead":"review","assessment":"supported","quote":"已核实发布说明仅涉及 inc","basis":"重建后的 verifiedProposal 只有 inc 行为变化。候选里没有 inc。将“已核实”限定在核验后的提案，不代表全区间只改一处。"}
+{"id":"fe7f7352cc25b8b371f5","blindRead":"supported","assessment":"supported","quote":"uuid v4 的 import 与 call 绑定","basis":"四次 typecheck 均为 0。第 1 行导入和第 175 行调用的原导出均为 v4，不证明运行时行为。"}

@@ -1,0 +1,227 @@
+// Freeze new upstream texts and independent reviews before sending the existing single-release prompt.
+import assert from "node:assert/strict";
+import { appendFileSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+import { arr, compile, obj, str } from "@earendil-works/pi-schema";
+import semver from "semver";
+import { flashModel } from "../../src/agent/model.ts";
+import { releaseFields } from "../../src/releases.ts";
+import { classification, effects, type Review, rawClaim, ruleClaim, scoreClaims } from "./claims.ts";
+import { planFor, type ResponseRecord, requestExtraction } from "./extract-request.ts";
+import { extract, responseRecord } from "./extraction.ts";
+import { digestFile, finalArchive } from "./final-freeze.ts";
+import { archive, loadStudy, projectPrompt, type Sample, sha, verifySplit } from "./inputs.ts";
+
+const path = join(finalArchive, "public");
+const pinned = {
+	"sources.md": "47569bc83ee0cc21d454779cbd4896ea6893035cc686cf9a0d858c73e58ef681",
+	"inputs.json": "cac46d84a52e674f63678144390338ee51e4485ae5ace23e4e7ebab4849ec270",
+	"labels.json": "fae3f1fa1f98adcf7de5a742be89fb32c264ebc8a8709878b7e92d843d2ad7eb",
+	"review-b.json": "94d78df29047d72f97b932c45887c6c46506e1831f6e6fa93664d5866208d95f",
+	"review-scoped.json": "60c5c31925a0fa6a645b77a6663948fa4dcafcbf71aafd3bcf28c4a53a47bc91",
+};
+const text = str({ minLength: 1 });
+const inputs = compile(
+	arr(
+		obj({
+			id: text,
+			packageName: text,
+			installedVersion: text,
+			targetVersion: text,
+			repository: text,
+			release: obj({ ...releaseFields, rawBody: text, repository: text, releaseUrl: text }),
+		}),
+		{ minItems: 8, maxItems: 8 },
+	),
+);
+type Label = Review & { id: string };
+
+async function prepare() {
+	for (const [file, hash] of Object.entries(pinned)) assert.equal(digestFile(join(path, file)), hash, file);
+	const data: unknown = JSON.parse(readFileSync(join(path, "inputs.json"), "utf8"));
+	assert(inputs.check(data), "Public input shape");
+	const study = await loadStudy();
+	const meta = JSON.parse(readFileSync(new URL("sources.json", archive), "utf8"));
+	const repos = data.map((r) => r.repository.toLowerCase());
+	verifySplit([...meta.holdout.excludedRepositories, ...study.samples.map((s) => s.evidence.repository)], repos);
+	assert.equal(new Set(repos).size, data.length);
+	const previous = study.samples.flatMap((s) => s.evidence.releases.map((r) => r.release));
+	const ids = new Set(previous.map((r) => r.releaseId));
+	const normalize = (body: string) => body.trim().replace(/\s+/g, " ").toLowerCase();
+	const bodies = new Set(previous.map((r) => normalize(r.rawBody ?? "")));
+	const samples = data.map(({ id, packageName, installedVersion, targetVersion, repository, release }, i): Sample => {
+		const { releaseId, rawBody, tagName, releaseUrl } = release;
+		assert.equal(id, `P0${i + 1}`);
+		assert.equal(release.repository, repository);
+		assert([targetVersion, `v${targetVersion}`].includes(tagName));
+		assert.equal(releaseUrl, `https://github.com/${repository}/releases/tag/${encodeURIComponent(tagName)}`);
+		assert(semver.lt(installedVersion, targetVersion));
+		const normalized = normalize(rawBody);
+		assert(normalized && !ids.has(releaseId) && !bodies.has(normalized));
+		ids.add(releaseId);
+		bodies.add(normalized);
+		return {
+			id,
+			cohort: "public",
+			evidence: {
+				packageName,
+				installedVersion,
+				targetVersion,
+				repository,
+				queries: [],
+				releases: [{ ref: "r1", version: targetVersion, release, snapshotRef: sha(JSON.stringify(release)) }],
+			},
+		};
+	});
+	const plan = {
+		pinned,
+		model: flashModel,
+		verifier: "clauses-3",
+		quote: "host",
+		policy: "optimized",
+		rows: samples.map(planFor),
+		pending: ["P03"],
+		sensitivity: ["removal", "behavior", "without-P01-P02"],
+	};
+	return { samples, plan };
+}
+
+function reviews(samples: Sample[]) {
+	const read = (name: string): Label[] => JSON.parse(readFileSync(join(path, name), "utf8"));
+	const first = read("labels.json");
+	const second = read("review-scoped.json");
+	assert.equal(first.length, samples.length);
+	assert.equal(second.length, samples.length);
+	const consensus = samples.map(({ id, evidence }, i) => {
+		const a = first[i],
+			b = second[i];
+		assert.equal(a.id, id);
+		const { release } = evidence.releases[0];
+		for (const t of a.targets) {
+			assert.equal(t.releaseId, release.releaseId);
+			const line = release.rawBody?.split(/\r?\n/)[t.line - 1];
+			assert(line?.slice(0, t.column - 1).match(/^[-*] $/));
+		}
+		if (id !== "P03") {
+			assert.deepEqual(a, b);
+			return a;
+		}
+		// Both reviewers found the same change. Withhold its type until human adjudication.
+		assert.equal(a.targets.length, 1);
+		const target = a.targets[0];
+		assert.equal(target.changeType, "removal");
+		assert.deepEqual(b, { ...a, targets: [{ ...target, changeType: "behavior" }] });
+		const { releaseId, line, column } = target;
+		return { ...a, targets: [], pending: [{ releaseId, line, column }] };
+	});
+	return { consensus, first, second };
+}
+
+function evaluate(s: Sample, r: ResponseRecord, review: Review) {
+	const observation = extract(s, r, "clauses-3");
+	const b = observation.B?.map(rawClaim) ?? [],
+		c = observation.C?.map(ruleClaim) ?? [];
+	const A = scoreClaims(s, review, observation.A.map(ruleClaim));
+	const B = scoreClaims(s, review, b),
+		C = scoreClaims(s, review, c);
+	return {
+		id: s.id,
+		repository: s.evidence.repository,
+		status: r.status,
+		reason: r.reason,
+		planned: review.targets.length,
+		pending: review.pending.length,
+		observation,
+		A,
+		B,
+		C,
+		effect: effects(A, B, C, b, c),
+	};
+}
+
+function summarize(rows: ReturnType<typeof evaluate>[]) {
+	const arms = (["A", "B", "C"] as const).map((arm) => {
+		const scores = rows.map((r) => r[arm]);
+		const sum = (field: "tp" | "fp" | "fn" | "unscored") => scores.reduce((n, s) => n + s[field], 0);
+		const negatives = rows.filter((r) => !r.planned && !r.pending);
+		const valid = (r: (typeof rows)[number]) => arm === "A" || r.status === "completed";
+		return {
+			arm,
+			inputs: rows.length,
+			valid: rows.filter(valid).length,
+			...classification(sum("tp"), sum("fp"), sum("fn")),
+			unscored: sum("unscored"),
+			negatives: negatives.length,
+			validNegatives: negatives.filter(valid).length,
+			falseAlarms: negatives.filter((r) => r[arm].fp > 0).length,
+		};
+	});
+	const lost = rows.reduce((n, r) => n + r.effect.lost.length, 0);
+	const tp = arms[1].tp;
+	return { arms, lost, falseRejectionRate: tp ? lost / tp : null };
+}
+
+async function compute(directory: string) {
+	const { samples, plan } = await prepare();
+	const read = (name: string) => readFileSync(join(directory, name), "utf8");
+	assert.deepEqual(JSON.parse(read("plan.json")), plan);
+	const records = read("attempts.jsonl")
+		.trimEnd()
+		.split("\n")
+		.map((line) => {
+			const { bodySha256, ...record } = JSON.parse(line);
+			assert.match(bodySha256, /^[0-9a-f]{64}$/);
+			assert(responseRecord.check(record) && record.status !== "not_run");
+			return record;
+		});
+	assert.equal(records.length, samples.length);
+	const { consensus, first, second } = reviews(samples);
+	const score = (labels: Label[]) => samples.map((s, i) => evaluate(s, records[i], labels[i]));
+	const rows = score(consensus);
+	return {
+		rows,
+		primary: summarize(rows),
+		sensitivity: {
+			removal: summarize(score(first)),
+			behavior: summarize(score(second)),
+			withoutRelated: summarize(rows.slice(2)),
+		},
+	};
+}
+
+export async function replayFinalPublic(directory: string) {
+	const result = await compute(directory);
+	assert.deepEqual(JSON.parse(readFileSync(join(directory, "scores.json"), "utf8")), result);
+	return result;
+}
+
+export async function runFinalPublic(directory: string, key: string, requestForRun: (id: string) => typeof fetch) {
+	const { samples, plan } = await prepare();
+	mkdirSync(directory);
+	const write = (name: string, value: unknown) =>
+		writeFileSync(join(directory, name), `${JSON.stringify(value, null, 2)}\n`, { flag: "wx", flush: true });
+	write("plan.json", plan);
+	for (const [i, sample] of samples.entries()) {
+		const transport = requestForRun(sample.id);
+		let bodySha256 = "";
+		const request: typeof fetch = (url, init) => {
+			assert(!bodySha256 && typeof init?.body === "string");
+			const { messages, tools } = JSON.parse(init.body);
+			assert.equal(tools, undefined);
+			assert.equal(messages.length, 2);
+			assert.equal(sha(messages[0].content), plan.rows[i].promptSha256);
+			assert.equal(messages[1].role, "user");
+			assert.deepEqual(JSON.parse(messages[1].content), projectPrompt(sample.evidence));
+			bodySha256 = sha(init.body);
+			return transport(url, init);
+		};
+		// The frozen helper names the host-only evidence pattern check "diagnostic".
+		const record = await requestExtraction(sample, key, request, "diagnostic", flashModel, "optimized");
+		assert(bodySha256 && responseRecord.check(record));
+		appendFileSync(join(directory, "attempts.jsonl"), `${JSON.stringify({ ...record, bodySha256 })}\n`, {
+			flush: true,
+		});
+	}
+	write("scores.json", await compute(directory));
+	return replayFinalPublic(directory);
+}

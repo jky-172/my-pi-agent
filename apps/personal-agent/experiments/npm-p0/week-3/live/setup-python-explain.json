@@ -1,0 +1,20 @@
+{
+  "phase": "explain",
+  "request": "56c3a2b1650db5982af2901c727e54edad48020cdb7980271ab753a8f5bf278f",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"insufficient\",\"decision\":\"passed\",\"explanation\":\"typecheck 在 7.6.0 与 7.7.1 两次基线/目标检查均通过（A1/A2/B1/B2 退出码 0），无新增故障，故按已给检查通过处理；release 提案涉及 inc 但代码库未见对应绑定，且无错误签名可归因。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[2,13,53],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 2799,
+      "output": 1134,
+      "total": 3933,
+      "cachedInput": 2560,
+      "reasoning": 1025
+    },
+    "microCny": 3956,
+    "bodyHash": "af6239daf54cbbf3ab1e20ba53052866164a3c2c5e3e5d41c3d63d8818808fb0",
+    "bytes": 11261,
+    "ms": 19439
+  }
+}

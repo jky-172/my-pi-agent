@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"可见候选表的生产导入绑定总数为 2（同一行不同绑定分开计）：原编号 1 为 src/index.js 第 9 行对入口 lowercase-keys 的 require 导入绑定，原导出名为 module.exports，有序成员链为空（整对象默认导入）；原编号 2 为 src/index.js 第 54 行对同一入口 module.exports 的调用点，成员链为空。两者均为静态生产位置证据，changes 数组为空且发布说明未核实（no_release_evidence），无执行日志，无法确定 2.0.0→3.0.0 的实际绑定变更或运行结果。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 561,
+    "output": 1196,
+    "total": 1757,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3798,
+  "bodyHash": "2b58be95cee72b2dfe384db7a4b1a8d8dd2c25b913c93e9d3734759d7a4e0b9d",
+  "strippedHash": "bfe28df639a01cfae45aa08a74bb73470a9bd69c422328c2acba4b66b93df088",
+  "bytes": 3544,
+  "ms": 21479
+}

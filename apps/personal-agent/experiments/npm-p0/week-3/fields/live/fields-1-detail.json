@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"可见候选表的生产导入绑定共 1 个（id 1 的 default 导入），所选 id 1 与 id 2 均指向入口 is-unicode-supported 的原导出 default 且有序成员链为空（分别为 index.js 第 2 行导入与第 18 行调用），此为静态证据；因变更列表为空、无发布说明证据且无执行日志，无法确定 2.1.0 的实际运行行为，故报 unknown。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 552,
+    "output": 1076,
+    "total": 1628,
+    "cachedInput": 0,
+    "reasoning": 936
+  },
+  "microCny": 3455,
+  "bodyHash": "a570d8193ff75663812144bb96c8b11e593bede9710a28ae8036bf73e4dca900",
+  "strippedHash": "cfdde8e28c7dbb2c3755b982e8e123a6e336a92619224afb84a6a07bafad85e4",
+  "bytes": 3491,
+  "ms": 18513
+}

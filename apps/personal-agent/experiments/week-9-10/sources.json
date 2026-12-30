@@ -1,0 +1,300 @@
+{
+  "protocol": "dev-1",
+  "collected": "2026-12-15",
+  "scope": "dev",
+  "swe": {
+    "url": "https://github.com/xeol-io/swe-bump-bench/blob/d4504129fd9b536ad5aca2e74f35f5d51e3362e4/tasks.json",
+    "hash": {
+      "name": "swe",
+      "sha256": "3c4c9b5ff41a41520353285a1ceb3718dea4ed98d7eb95d67478aaa06b14ad4a",
+      "git": "83dee27ae79278e3c9baf41654b32cd7343867b0"
+    },
+    "counts": {
+      "tasks": 63,
+      "npm": 29,
+      "yarn": 28,
+      "pnpm": 6,
+      "npmIds": 28,
+      "npmRepositories": 18
+    },
+    "duplicate": {
+      "id": "MikeBirdTech__gpt3-vscode-extension-openai__^4.38.2",
+      "identical": true
+    },
+    "screen": [
+      {
+        "id": "EnixCoda__github-code-review-notifier-firebase__^10.11.0",
+        "name": "github-code-review-notifier",
+        "owner": "EnixCoda",
+        "pkgManager": "npm",
+        "package": "firebase",
+        "versionTo": "^10.11.0",
+        "nodeVersion": "v20.12.2",
+        "commit": "29683c5c048aeac6ec1fef39fe6f778160847831",
+        "status": "metadata_only"
+      },
+      {
+        "id": "JoinColony__colonySDK-@urql-slash-core__^5.0.1",
+        "name": "colonySDK",
+        "owner": "JoinColony",
+        "pkgManager": "npm",
+        "package": "@urql/core",
+        "versionTo": "^5.0.1",
+        "nodeVersion": "16.18.1",
+        "commit": "9f492f02a69e325fc4a511d54f09a801ca8d0c4e",
+        "status": "named"
+      },
+      {
+        "id": "MikeBirdTech__gpt3-vscode-extension-glob__^10.3.12",
+        "name": "gpt3-vscode-extension",
+        "owner": "MikeBirdTech",
+        "pkgManager": "npm",
+        "package": "glob",
+        "versionTo": "^10.3.12",
+        "nodeVersion": "v20.12.2",
+        "commit": "f9a2daeb4f85fada0b2b82711f2aca24a01d4dc0",
+        "status": "metadata_only"
+      },
+      {
+        "id": "actions__labeler-@octokit-slash-plugin-retry__^7.1.0",
+        "name": "labeler",
+        "owner": "actions",
+        "pkgManager": "npm",
+        "package": "@octokit/plugin-retry",
+        "versionTo": "^7.1.0",
+        "nodeVersion": "v20.12.2",
+        "commit": "506e1a00c6c05ba98ac585056a23f16073fa5915",
+        "status": "namespace"
+      },
+      {
+        "id": "ayocodingit__boilerplate-express-service-express-jwt__^8.4.1",
+        "name": "boilerplate-express-service",
+        "owner": "ayocodingit",
+        "pkgManager": "npm",
+        "package": "express-jwt",
+        "versionTo": "^8.4.1",
+        "nodeVersion": "v20.12.2",
+        "commit": "3d80009b32c9fe6bfe93f67ffcf396013949afaa",
+        "status": "lock_and_package_404"
+      },
+      {
+        "id": "balena-io__open-balena-vpn-telnet-client__^2.2.0",
+        "name": "open-balena-vpn",
+        "owner": "balena-io",
+        "pkgManager": "npm",
+        "package": "telnet-client",
+        "versionTo": "^2.2.0",
+        "nodeVersion": "v20.12.2",
+        "commit": "a9e7155948fa5a57a2d80501b009a2c231c1d1bb",
+        "status": "metadata_only"
+      },
+      {
+        "id": "chriscareycode__nagiostv-react-clipboard-polyfill__^4.0.2",
+        "name": "nagiostv-react",
+        "owner": "chriscareycode",
+        "pkgManager": "npm",
+        "package": "clipboard-polyfill",
+        "versionTo": "^4.0.2",
+        "nodeVersion": "v20.12.2",
+        "commit": "f6685c1060065b00ab1ea2af896802ba9d6f2981",
+        "status": "metadata_only"
+      },
+      {
+        "id": "creditkarma__feature-flags-ajv__^8.12.0",
+        "name": "feature-flags",
+        "owner": "creditkarma",
+        "pkgManager": "npm",
+        "package": "ajv",
+        "versionTo": "^8.12.0",
+        "nodeVersion": "v20.12.2",
+        "commit": "5998c0d70e379e44ac1fd3260e4ff114979c594d",
+        "status": "metadata_only"
+      },
+      {
+        "id": "deepstreamIO__deepstream.io-ajv__^8.12.0",
+        "name": "deepstream.io",
+        "owner": "deepstreamIO",
+        "pkgManager": "npm",
+        "package": "ajv",
+        "versionTo": "^8.12.0",
+        "nodeVersion": "v20.12.2",
+        "commit": "64828ddef9222ee06b8521d37eabe18bd7a15a07",
+        "status": "metadata_only"
+      },
+      {
+        "id": "dequelabs__axe-puppeteer-axe-core__^4.9.0",
+        "name": "axe-puppeteer",
+        "owner": "dequelabs",
+        "pkgManager": "npm",
+        "package": "axe-core",
+        "versionTo": "^4.9.0",
+        "nodeVersion": "v20.12.2",
+        "commit": "f80627763c57b898f15c44124733b1506a08fed2",
+        "status": "metadata_only"
+      }
+    ],
+    "excerpts": [
+      {
+        "taskId": "JoinColony__colonySDK-@urql-slash-core__^5.0.1",
+        "file": "src/graph/index.ts",
+        "firstLine": 1,
+        "source": "import {\n  createClient,\n  defaultExchanges,\n  subscriptionExchange,\n} from '@urql/core';",
+        "hash": {
+          "name": "graph",
+          "sha256": "c117a197193d60a9bf520cbe86710f6c3c663d4e72cad381ac0b0ce051d841d2",
+          "git": "7ffedf5148ef7743aded3a215a2d045357e893ed"
+        },
+        "lockLine": 1888,
+        "lock": {
+          "lockfileVersion": 2,
+          "packages": {
+            "node_modules/@urql/core": {
+              "version": "2.5.0"
+            }
+          }
+        },
+        "lockHash": {
+          "name": "lock2",
+          "sha256": "267acb0c49e56b30e38ad619d2c2f374f46fcb3e90f47aa2878cfb8293dd3a74",
+          "git": "5149048e8629374668e3b071d918ca369bd840b8"
+        },
+        "coverage": "excerpt",
+        "releaseId": 97649557
+      },
+      {
+        "taskId": "actions__labeler-@octokit-slash-plugin-retry__^7.1.0",
+        "file": "src/labeler.ts",
+        "firstLine": 3,
+        "source": "import * as pluginRetry from '@octokit/plugin-retry';",
+        "hash": {
+          "name": "labeler",
+          "sha256": "427a505ff6508fe197df26aa927c45b462bfdec7c533373994836a0990dfd41e",
+          "git": "a1f0ab982720a6570dbdf00afc9f3db1fcbdca92"
+        },
+        "lockLine": 1432,
+        "lock": {
+          "lockfileVersion": 3,
+          "packages": {
+            "node_modules/@octokit/plugin-retry": {
+              "version": "6.0.1"
+            }
+          }
+        },
+        "lockHash": {
+          "name": "lock3",
+          "sha256": "8caa72848525eeff969649e03389557903e6b83519080a8d4619adeae630622c",
+          "git": "fe900addf1f04ddb7cceaafd415c75604b225af2"
+        },
+        "coverage": "excerpt",
+        "releaseId": 149640097
+      }
+    ]
+  },
+  "tosem": {
+    "url": "https://zenodo.org/records/13927691/files/replication_package.zip",
+    "md5": "11cf20c2fe7d6f3c5410808b506f3dae",
+    "sha256": "6915bf1bd9849c066d7da61dd01d08410f7833e68326e2f225f8c438dac1bcca",
+    "path": "rq2-3-4/analyzed_breaking_changes.csv",
+    "rows": 1519,
+    "projects": 131,
+    "distinctCommits": 1472,
+    "distinctProjectCommits": 1487,
+    "filter": "category /^(remove|rename|move) (class|module|constant|package)$/ and simplified_content /export|import/i",
+    "candidates": 10,
+    "screen": [
+      {
+        "project": "algolia/instantsearch",
+        "commit_id": "c729c698ed5c35dcb6b42f1a3622230f2e8d2970",
+        "category": "remove constant",
+        "status": "latest_100_no_target"
+      },
+      {
+        "project": "angular/angular",
+        "commit_id": "43f42d9c6e119bcb7357e741e95f7da6809d4dc2",
+        "category": "remove class",
+        "status": "beta_tag_404"
+      },
+      {
+        "project": "angular/angular",
+        "commit_id": "b7837389d7469716fc6653f65d577468d8561b4b",
+        "category": "remove constant",
+        "status": "beta_tag_404"
+      },
+      {
+        "project": "coinbase/rest-hooks",
+        "commit_id": "0707920bd9de70112b5287d101dcd4f6962f21d1",
+        "category": "remove class",
+        "status": "release_49169692_L15_L50"
+      },
+      {
+        "project": "mattlewis92/angular-confirmation-popover",
+        "commit_id": "c486999717fed6e5810e5b332065db5ccfef0f98",
+        "category": "remove class",
+        "status": "empty_release_list"
+      }
+    ]
+  },
+  "releases": [
+    {
+      "id": "urql",
+      "sha256": "200d98a792c5d6c085532d89ef8912d5187487e959b2163b3e7efcaff8accc53",
+      "lineage": "SWE-derived",
+      "sourceId": "JoinColony__colonySDK-@urql-slash-core__^5.0.1"
+    },
+    {
+      "id": "rest-hooks",
+      "sha256": "a3bd277e7cb6810b91cb07a560f42f319daf273299f61f57782ea4ecef479966",
+      "lineage": "TOSEM-derived",
+      "sourceId": "0707920bd9de70112b5287d101dcd4f6962f21d1"
+    },
+    {
+      "id": "clipboardy",
+      "sha256": "50534f853615c262c60d262d00357d0e5745cd1df5327e6474aac2e3fe03ef27",
+      "lineage": "SWE-upstream-only",
+      "sourceId": "edgardmessias__vscode.clipboard-manager-clipboardy__^4.0.0"
+    },
+    {
+      "id": "octokit",
+      "sha256": "77a44d84d247e0796f5c2376f3979998f956568ffd0085c6d8e26b9ed0e67ff1",
+      "lineage": "SWE-derived",
+      "sourceId": "actions__labeler-@octokit-slash-plugin-retry__^7.1.0"
+    }
+  ],
+  "holdout": {
+    "pathPairs": 4,
+    "releaseTexts": 4,
+    "status": "not_run",
+    "reason": "no_independent_custodian",
+    "excludedRepositories": [
+      "synthetic/example-sdk",
+      "eemeli/yaml",
+      "sindresorhus/execa",
+      "JoinColony/colonySDK",
+      "EnixCoda/github-code-review-notifier",
+      "MikeBirdTech/gpt3-vscode-extension",
+      "actions/labeler",
+      "ayocodingit/boilerplate-express-service",
+      "balena-io/open-balena-vpn",
+      "chriscareycode/nagiostv-react",
+      "creditkarma/feature-flags",
+      "deepstreamIO/deepstream.io",
+      "dequelabs/axe-puppeteer",
+      "urql-graphql/urql",
+      "octokit/plugin-retry.js",
+      "auth0/express-jwt",
+      "coinbase/rest-hooks",
+      "mattlewis92/angular-confirmation-popover",
+      "algolia/instantsearch",
+      "angular/angular",
+      "sindresorhus/got",
+      "isaacs/node-glob",
+      "sindresorhus/clipboardy",
+      "reactive/data-client",
+      "sindresorhus/ky",
+      "sindresorhus/p-map",
+      "vercel/next.js",
+      "reduxjs/react-redux",
+      "vuejs/core"
+    ]
+  }
+}

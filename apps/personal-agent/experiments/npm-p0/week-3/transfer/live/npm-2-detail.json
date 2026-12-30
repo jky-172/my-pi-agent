@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"Selected ids 1 and 2 are production bindings in lib/utils.js (line 3 import of ini via module.exports and line 16 call to module.exports.parse) plus id 5, a test call to module.exports.stringify at test/ini.js line 9, but the require entry 'ini' shows an empty changes list, verifiedProposal is null, and releaseCoverage reports no_release_evidence, so with no\"  ,\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,5],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 640,
+    "output": 1152,
+    "total": 1792,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3738,
+  "bodyHash": "77d8c0e136746ac9e0d7b4d2c8ac5f72f0bae126ea08950a8ff0ef2fbf719618",
+  "strippedHash": "122417968f193afa9ed9598b14883c091c1c7415405f7ecc933577c1ea15d0e5",
+  "bytes": 3808,
+  "ms": 17909
+}

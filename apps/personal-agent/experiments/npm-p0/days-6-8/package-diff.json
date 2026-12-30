@@ -1,0 +1,1288 @@
+{
+  "version": "node18-1",
+  "projects": [
+    {
+      "projectId": "js-wacz",
+      "api": {
+        "before": {
+          "name": "glob",
+          "version": "8.1.0",
+          "role": "locked",
+          "registry": "https://registry.npmjs.org/glob/8.1.0",
+          "tarball": "https://registry.npmjs.org/glob/-/glob-8.1.0.tgz",
+          "integrity": "sha512-r8hpEjiQEYlF2QU0df3dS+nxxSIreXQS1qRhMJM0Q5NDdR386C7jb7Hwwod8Fgiuex+k0GFjgft18yvxm5XoCQ==",
+          "sha256": "a095be0cf8347121285097b1e96f35b29273a38b26ad7eae152ec216e3cfa8ba",
+          "metadataSha256": "49bc9feb89a989e1bb8b6dd7d34072dd3c8b276c84d38c781ecc6474a3dbd8df",
+          "collectedAt": "2026-12-19T09:15:39.937Z"
+        },
+        "after": {
+          "name": "glob",
+          "version": "10.3.3",
+          "role": "proposed",
+          "registry": "https://registry.npmjs.org/glob/10.3.3",
+          "tarball": "https://registry.npmjs.org/glob/-/glob-10.3.3.tgz",
+          "integrity": "sha512-92vPiMb/iqpmEgsOoIDvTjc50wf9CCCvMzsi6W0JLPeUKE8TWP1a73PgqSrqy7iAZxaSD1YdzU7QZR5LF51MJw==",
+          "sha256": "64bccedb996b12e42a918c4de3c266240d0f50615ec70b4dcbaafcea06e132e6",
+          "metadataSha256": "1d7b831e706efaa0ed2a8d80588c845663091b071025b32a4b9f5647af0b5f2e",
+          "collectedAt": "2026-12-19T09:15:40.645Z"
+        },
+        "entries": [
+          {
+            "packageName": "glob",
+            "entry": "glob",
+            "mode": "import",
+            "before": {
+              "target": {
+                "kind": "resolved",
+                "file": "glob.js"
+              },
+              "route": [
+                "main"
+              ],
+              "declarations": [],
+              "format": "commonjs",
+              "exports": [
+                {
+                  "name": "default",
+                  "sites": [
+                    {
+                      "file": "glob.js",
+                      "line": 1,
+                      "column": 1
+                    }
+                  ],
+                  "basis": "node_default"
+                }
+              ],
+              "unresolved": [],
+              "open": true,
+              "hints": [
+                {
+                  "name": "module.exports",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 41,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "glob.sync",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 75,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "glob.glob",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 79,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "glob.hasMagic",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 94,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "glob.Glob",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 115,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "Glob.prototype._finish",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 185,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "Glob.prototype._realpath",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 197,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "Glob.prototype._realpathSet",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 217,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "Glob.prototype._mark",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 251,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "Glob.prototype._makeAbs",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 255,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "Glob.prototype.abort",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 259,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "Glob.prototype.pause",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 264,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "Glob.prototype.resume",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 271,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "Glob.prototype._process",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 295,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "Glob.prototype._processReaddir",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 368,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "Glob.prototype._processReaddir2",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 375,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "Glob.prototype._emitMatch",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 454,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "Glob.prototype._readdirInGlobStar",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 492,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "Glob.prototype._readdir",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 525,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "Glob.prototype._readdirEntries",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 559,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "Glob.prototype._readdirError",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 581,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "Glob.prototype._processGlobStar",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 623,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "Glob.prototype._processGlobStar2",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 631,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "Glob.prototype._processSimple",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 671,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "Glob.prototype._processSimple2",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 679,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "Glob.prototype._stat",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 710,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "Glob.prototype._stat2",
+                  "site": {
+                    "file": "glob.js",
+                    "line": 769,
+                    "column": 1
+                  }
+                }
+              ],
+              "gaps": [
+                "commonjs_dynamic_members"
+              ]
+            },
+            "after": {
+              "target": {
+                "kind": "resolved",
+                "file": "dist/mjs/index.js"
+              },
+              "route": [
+                "exports",
+                ".",
+                "import",
+                "default"
+              ],
+              "declarations": [
+                {
+                  "path": "./dist/mjs/index.d.ts",
+                  "present": true
+                }
+              ],
+              "format": "esm",
+              "exports": [
+                {
+                  "name": "globStreamSync",
+                  "sites": [
+                    {
+                      "file": "dist/mjs/index.js",
+                      "line": 4,
+                      "column": 17
+                    }
+                  ],
+                  "basis": "explicit"
+                },
+                {
+                  "name": "globStream",
+                  "sites": [
+                    {
+                      "file": "dist/mjs/index.js",
+                      "line": 7,
+                      "column": 17
+                    }
+                  ],
+                  "basis": "explicit"
+                },
+                {
+                  "name": "globSync",
+                  "sites": [
+                    {
+                      "file": "dist/mjs/index.js",
+                      "line": 10,
+                      "column": 17
+                    }
+                  ],
+                  "basis": "explicit"
+                },
+                {
+                  "name": "globIterateSync",
+                  "sites": [
+                    {
+                      "file": "dist/mjs/index.js",
+                      "line": 16,
+                      "column": 17
+                    }
+                  ],
+                  "basis": "explicit"
+                },
+                {
+                  "name": "globIterate",
+                  "sites": [
+                    {
+                      "file": "dist/mjs/index.js",
+                      "line": 19,
+                      "column": 17
+                    }
+                  ],
+                  "basis": "explicit"
+                },
+                {
+                  "name": "streamSync",
+                  "sites": [
+                    {
+                      "file": "dist/mjs/index.js",
+                      "line": 23,
+                      "column": 14
+                    }
+                  ],
+                  "basis": "explicit"
+                },
+                {
+                  "name": "stream",
+                  "sites": [
+                    {
+                      "file": "dist/mjs/index.js",
+                      "line": 24,
+                      "column": 14
+                    }
+                  ],
+                  "basis": "explicit"
+                },
+                {
+                  "name": "iterateSync",
+                  "sites": [
+                    {
+                      "file": "dist/mjs/index.js",
+                      "line": 25,
+                      "column": 14
+                    }
+                  ],
+                  "basis": "explicit"
+                },
+                {
+                  "name": "iterate",
+                  "sites": [
+                    {
+                      "file": "dist/mjs/index.js",
+                      "line": 26,
+                      "column": 14
+                    }
+                  ],
+                  "basis": "explicit"
+                },
+                {
+                  "name": "sync",
+                  "sites": [
+                    {
+                      "file": "dist/mjs/index.js",
+                      "line": 29,
+                      "column": 14
+                    }
+                  ],
+                  "basis": "explicit"
+                },
+                {
+                  "name": "Glob",
+                  "sites": [
+                    {
+                      "file": "dist/mjs/index.js",
+                      "line": 35,
+                      "column": 10
+                    },
+                    {
+                      "file": "dist/mjs/glob.js",
+                      "line": 16,
+                      "column": 14
+                    }
+                  ],
+                  "basis": "explicit"
+                },
+                {
+                  "name": "hasMagic",
+                  "sites": [
+                    {
+                      "file": "dist/mjs/index.js",
+                      "line": 36,
+                      "column": 10
+                    },
+                    {
+                      "file": "dist/mjs/has-magic.js",
+                      "line": 13,
+                      "column": 14
+                    }
+                  ],
+                  "basis": "explicit"
+                },
+                {
+                  "name": "glob",
+                  "sites": [
+                    {
+                      "file": "dist/mjs/index.js",
+                      "line": 38,
+                      "column": 14
+                    }
+                  ],
+                  "basis": "explicit"
+                }
+              ],
+              "unresolved": [
+                "escape",
+                "unescape"
+              ],
+              "open": false,
+              "hints": [],
+              "gaps": [
+                "external_reexport:'minimatch'"
+              ]
+            },
+            "changes": [
+              {
+                "kind": "default_unavailable",
+                "exportName": "default"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "projectId": "setup-go",
+      "api": {
+        "before": {
+          "name": "semver",
+          "version": "7.5.4",
+          "role": "locked",
+          "registry": "https://registry.npmjs.org/semver/7.5.4",
+          "tarball": "https://registry.npmjs.org/semver/-/semver-7.5.4.tgz",
+          "integrity": "sha512-1bCSESV6Pv+i21Hvpxp3Dx+pSD8lIPt8uVjRrxAUt/nbswYc+tK6Y2btiULjd4+fnq15PX+nqQDC7Oft7WkwcA==",
+          "sha256": "12678d9c1198f4a2b5892baa8362c6d88b0a95390efaf69ad70490f4199ac1c0",
+          "metadataSha256": "8adff60ddaa16fc7c57d97bce6f6aec23e6ce5318ed4741ace53602413cf0c86",
+          "collectedAt": "2026-12-19T09:15:49.950Z"
+        },
+        "after": {
+          "name": "semver",
+          "version": "7.7.2",
+          "role": "proposed",
+          "registry": "https://registry.npmjs.org/semver/7.7.2",
+          "tarball": "https://registry.npmjs.org/semver/-/semver-7.7.2.tgz",
+          "integrity": "sha512-RF0Fw+rO5AMf9MAyaRXI4AV0Ulj5lMHqVxxdSgiVbixSCXoEmmX/jk0CuJw4+3SqroYO9VoUh+HcuJivvtJemA==",
+          "sha256": "290a29b26644b16ad172c21797c5523788b537a7784ffd175607c4812653504e",
+          "metadataSha256": "08d204b25dd93e13076a71bd158c00adb0b388aa327679120773237e2ddbb9b7",
+          "collectedAt": "2026-12-19T09:15:50.558Z"
+        },
+        "entries": [
+          {
+            "packageName": "semver",
+            "entry": "semver",
+            "mode": "require",
+            "before": {
+              "target": {
+                "kind": "resolved",
+                "file": "index.js"
+              },
+              "route": [
+                "main"
+              ],
+              "declarations": [],
+              "format": "commonjs",
+              "exports": [],
+              "unresolved": [],
+              "open": true,
+              "hints": [
+                {
+                  "name": "module.exports",
+                  "site": {
+                    "file": "index.js",
+                    "line": 43,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "parse",
+                  "site": {
+                    "file": "index.js",
+                    "line": 44,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "valid",
+                  "site": {
+                    "file": "index.js",
+                    "line": 45,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "clean",
+                  "site": {
+                    "file": "index.js",
+                    "line": 46,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "inc",
+                  "site": {
+                    "file": "index.js",
+                    "line": 47,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "diff",
+                  "site": {
+                    "file": "index.js",
+                    "line": 48,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "major",
+                  "site": {
+                    "file": "index.js",
+                    "line": 49,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "minor",
+                  "site": {
+                    "file": "index.js",
+                    "line": 50,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "patch",
+                  "site": {
+                    "file": "index.js",
+                    "line": 51,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "prerelease",
+                  "site": {
+                    "file": "index.js",
+                    "line": 52,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "compare",
+                  "site": {
+                    "file": "index.js",
+                    "line": 53,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "rcompare",
+                  "site": {
+                    "file": "index.js",
+                    "line": 54,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "compareLoose",
+                  "site": {
+                    "file": "index.js",
+                    "line": 55,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "compareBuild",
+                  "site": {
+                    "file": "index.js",
+                    "line": 56,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "sort",
+                  "site": {
+                    "file": "index.js",
+                    "line": 57,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "rsort",
+                  "site": {
+                    "file": "index.js",
+                    "line": 58,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "gt",
+                  "site": {
+                    "file": "index.js",
+                    "line": 59,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "lt",
+                  "site": {
+                    "file": "index.js",
+                    "line": 60,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "eq",
+                  "site": {
+                    "file": "index.js",
+                    "line": 61,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "neq",
+                  "site": {
+                    "file": "index.js",
+                    "line": 62,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "gte",
+                  "site": {
+                    "file": "index.js",
+                    "line": 63,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "lte",
+                  "site": {
+                    "file": "index.js",
+                    "line": 64,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "cmp",
+                  "site": {
+                    "file": "index.js",
+                    "line": 65,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "coerce",
+                  "site": {
+                    "file": "index.js",
+                    "line": 66,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "Comparator",
+                  "site": {
+                    "file": "index.js",
+                    "line": 67,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "Range",
+                  "site": {
+                    "file": "index.js",
+                    "line": 68,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "satisfies",
+                  "site": {
+                    "file": "index.js",
+                    "line": 69,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "toComparators",
+                  "site": {
+                    "file": "index.js",
+                    "line": 70,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "maxSatisfying",
+                  "site": {
+                    "file": "index.js",
+                    "line": 71,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "minSatisfying",
+                  "site": {
+                    "file": "index.js",
+                    "line": 72,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "minVersion",
+                  "site": {
+                    "file": "index.js",
+                    "line": 73,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "validRange",
+                  "site": {
+                    "file": "index.js",
+                    "line": 74,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "outside",
+                  "site": {
+                    "file": "index.js",
+                    "line": 75,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "gtr",
+                  "site": {
+                    "file": "index.js",
+                    "line": 76,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "ltr",
+                  "site": {
+                    "file": "index.js",
+                    "line": 77,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "intersects",
+                  "site": {
+                    "file": "index.js",
+                    "line": 78,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "simplifyRange",
+                  "site": {
+                    "file": "index.js",
+                    "line": 79,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "subset",
+                  "site": {
+                    "file": "index.js",
+                    "line": 80,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "SemVer",
+                  "site": {
+                    "file": "index.js",
+                    "line": 81,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "re",
+                  "site": {
+                    "file": "index.js",
+                    "line": 82,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "src",
+                  "site": {
+                    "file": "index.js",
+                    "line": 83,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "tokens",
+                  "site": {
+                    "file": "index.js",
+                    "line": 84,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "SEMVER_SPEC_VERSION",
+                  "site": {
+                    "file": "index.js",
+                    "line": 85,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "RELEASE_TYPES",
+                  "site": {
+                    "file": "index.js",
+                    "line": 86,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "compareIdentifiers",
+                  "site": {
+                    "file": "index.js",
+                    "line": 87,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "rcompareIdentifiers",
+                  "site": {
+                    "file": "index.js",
+                    "line": 88,
+                    "column": 3
+                  }
+                }
+              ],
+              "gaps": [
+                "commonjs_dynamic_members"
+              ]
+            },
+            "after": {
+              "target": {
+                "kind": "resolved",
+                "file": "index.js"
+              },
+              "route": [
+                "main"
+              ],
+              "declarations": [],
+              "format": "commonjs",
+              "exports": [],
+              "unresolved": [],
+              "open": true,
+              "hints": [
+                {
+                  "name": "module.exports",
+                  "site": {
+                    "file": "index.js",
+                    "line": 45,
+                    "column": 1
+                  }
+                },
+                {
+                  "name": "parse",
+                  "site": {
+                    "file": "index.js",
+                    "line": 46,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "valid",
+                  "site": {
+                    "file": "index.js",
+                    "line": 47,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "clean",
+                  "site": {
+                    "file": "index.js",
+                    "line": 48,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "inc",
+                  "site": {
+                    "file": "index.js",
+                    "line": 49,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "diff",
+                  "site": {
+                    "file": "index.js",
+                    "line": 50,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "major",
+                  "site": {
+                    "file": "index.js",
+                    "line": 51,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "minor",
+                  "site": {
+                    "file": "index.js",
+                    "line": 52,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "patch",
+                  "site": {
+                    "file": "index.js",
+                    "line": 53,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "prerelease",
+                  "site": {
+                    "file": "index.js",
+                    "line": 54,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "compare",
+                  "site": {
+                    "file": "index.js",
+                    "line": 55,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "rcompare",
+                  "site": {
+                    "file": "index.js",
+                    "line": 56,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "compareLoose",
+                  "site": {
+                    "file": "index.js",
+                    "line": 57,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "compareBuild",
+                  "site": {
+                    "file": "index.js",
+                    "line": 58,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "sort",
+                  "site": {
+                    "file": "index.js",
+                    "line": 59,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "rsort",
+                  "site": {
+                    "file": "index.js",
+                    "line": 60,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "gt",
+                  "site": {
+                    "file": "index.js",
+                    "line": 61,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "lt",
+                  "site": {
+                    "file": "index.js",
+                    "line": 62,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "eq",
+                  "site": {
+                    "file": "index.js",
+                    "line": 63,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "neq",
+                  "site": {
+                    "file": "index.js",
+                    "line": 64,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "gte",
+                  "site": {
+                    "file": "index.js",
+                    "line": 65,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "lte",
+                  "site": {
+                    "file": "index.js",
+                    "line": 66,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "cmp",
+                  "site": {
+                    "file": "index.js",
+                    "line": 67,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "coerce",
+                  "site": {
+                    "file": "index.js",
+                    "line": 68,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "Comparator",
+                  "site": {
+                    "file": "index.js",
+                    "line": 69,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "Range",
+                  "site": {
+                    "file": "index.js",
+                    "line": 70,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "satisfies",
+                  "site": {
+                    "file": "index.js",
+                    "line": 71,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "toComparators",
+                  "site": {
+                    "file": "index.js",
+                    "line": 72,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "maxSatisfying",
+                  "site": {
+                    "file": "index.js",
+                    "line": 73,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "minSatisfying",
+                  "site": {
+                    "file": "index.js",
+                    "line": 74,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "minVersion",
+                  "site": {
+                    "file": "index.js",
+                    "line": 75,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "validRange",
+                  "site": {
+                    "file": "index.js",
+                    "line": 76,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "outside",
+                  "site": {
+                    "file": "index.js",
+                    "line": 77,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "gtr",
+                  "site": {
+                    "file": "index.js",
+                    "line": 78,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "ltr",
+                  "site": {
+                    "file": "index.js",
+                    "line": 79,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "intersects",
+                  "site": {
+                    "file": "index.js",
+                    "line": 80,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "simplifyRange",
+                  "site": {
+                    "file": "index.js",
+                    "line": 81,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "subset",
+                  "site": {
+                    "file": "index.js",
+                    "line": 82,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "SemVer",
+                  "site": {
+                    "file": "index.js",
+                    "line": 83,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "re",
+                  "site": {
+                    "file": "index.js",
+                    "line": 84,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "src",
+                  "site": {
+                    "file": "index.js",
+                    "line": 85,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "tokens",
+                  "site": {
+                    "file": "index.js",
+                    "line": 86,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "SEMVER_SPEC_VERSION",
+                  "site": {
+                    "file": "index.js",
+                    "line": 87,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "RELEASE_TYPES",
+                  "site": {
+                    "file": "index.js",
+                    "line": 88,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "compareIdentifiers",
+                  "site": {
+                    "file": "index.js",
+                    "line": 89,
+                    "column": 3
+                  }
+                },
+                {
+                  "name": "rcompareIdentifiers",
+                  "site": {
+                    "file": "index.js",
+                    "line": 90,
+                    "column": 3
+                  }
+                }
+              ],
+              "gaps": [
+                "commonjs_dynamic_members"
+              ]
+            },
+            "changes": []
+          }
+        ]
+      }
+    },
+    {
+      "projectId": "pi",
+      "api": null
+    }
+  ]
+}

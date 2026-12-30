@@ -1,0 +1,15 @@
+{
+  "batch": "w3s-1",
+  "hold": [
+    "r1-37",
+    "r1-79"
+  ],
+  "reason": "The three package.json repository URLs identify lowlighter/metrics. Retain the earliest registration only, before inspecting any check results.",
+  "first": "pr-006",
+  "otherAliases": {
+    "r1-2": "rajbos/github-action-load-available-actions",
+    "r1-82": "r-spacex/SpaceX-API",
+    "r2-40": "11ty/eleventy-base-blog",
+    "r2-52": "stephan1827/ioBroker.srm"
+  }
+}

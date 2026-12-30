@@ -1,0 +1,66 @@
+{
+  "kind": "w3-transfer-1",
+  "parent": "e1d65807159812d803224804f458cb16f0fac33a9f05ffec04620eac0d5e8d8f",
+  "baseline": "previous",
+  "candidate": "scoped",
+  "code": {
+    "week3-scope/decision.ts": "e1a44964ad2cb40cf3a7357ba0a36bd91b3052553c926ae12a1f2e19a0ae0c48",
+    "week3-consistency/guard.ts": "08dd9b6434cba4fdcdaa1edf0def715424e14590c73b35badd1b4319f4dee02a",
+    "week3-consistency/evidence.ts": "43f5f2613cfabf8d21da50cb51c6ca194eda194d9ced7cad6ad4665dadc539ff",
+    "week3-explain/refine.ts": "9175913cef64e4dc55e6d1b70c9078bc43c2dc1e71fe432de285b9214adf6abb",
+    "week3-explain/consistency.ts": "35fed1b97ad5f09f84cfc4b99045bf584f0059ed553a8bf3990419ee3b43f784",
+    "week3-consistency/counts.ts": "3ed79436d66956489387eff3175c81422b00406aa316cbf8790522bc6acc3450",
+    "week3-repair/ranking.ts": "fd3a5fc4f437662ec9afd49a4fd73b75f69e5b8bb7c1df510896586018565a84",
+    "week3-live/ranking.ts": "860864a92d2e626658bf7731022087dff321aa64382383ec0e5fc822b3716236",
+    "week3/score.ts": "9f9e5c69328420c6599a2e8d55f392d49d718b07bb01afb0a1dc5fcc5d255163",
+    "week3-owner/ballot.ts": "1b07352cc0dc15a4b176bdb2a2339fbb54a473df43d4eda348bf1e7234eda5ca",
+    "week3-owner/sheet.ts": "cf3c828579b491c0fb4ff129a9562facfb16033ec23e1f198080927daaa550f5",
+    "week3/protocol.ts": "eb364167158911a3cf78f726753889383cc175db3aba95f1883a015aaf8d1791",
+    "week3-explain/transport.ts": "813e3f805d60dd2adce2e87dec44525c4f8e34f0e3382821a345b8609d5122c8",
+    "week3/model.ts": "5d16b15f1bb5876072033fe621224beff4349fa3af9c0cdd4b6b234b7cb8beec",
+    "week3-scope/replay.ts": "752228947ee4b8fb437ed712c3cbca7db57e098c1936b95586e182b5c7484654",
+    "../../src/analysis/call-index.ts": "ba4729850e0c5b9da4878176adbcbb1cc0f6bd18ce48ef179884212686b9b8c6",
+    "../../src/analysis/package-api.ts": "31d0d0ddf4846b84e6378f7eca984dd64f97b26d1631496f502ded0bca85a473"
+  },
+  "cases": [
+    [
+      "proper-lockfile",
+      "signal-exit",
+      "4.1.0"
+    ],
+    [
+      "rc",
+      "ini",
+      "5.0.0"
+    ],
+    [
+      "tar-fs",
+      "chownr",
+      "3.0.0"
+    ],
+    [
+      "tar-stream",
+      "bl",
+      "6.0.0"
+    ],
+    [
+      "shebang-command",
+      "shebang-regex",
+      "4.0.0"
+    ],
+    [
+      "decompress-response",
+      "mimic-response",
+      "4.0.0"
+    ]
+  ],
+  "lock": "4129c729056b96f186594e3dd78a8e72356e7f224ac5d47ced044b5446f54aad",
+  "capMicroCny": 1800000,
+  "maxRequests": 12,
+  "arms": [
+    "original",
+    "detail"
+  ],
+  "detail": "在同一句 explanation 中尽量说明所选编号对应的文件、行、绑定形式、调用符号以及入口变更证据的范围。仅引用可见材料，不能确定的部分明确说明。",
+  "independent": false
+}

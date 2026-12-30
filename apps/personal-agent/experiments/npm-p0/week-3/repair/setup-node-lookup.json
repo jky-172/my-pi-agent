@@ -1,0 +1,20 @@
+{
+  "slot": "lookup",
+  "request": "1ec74c2090f1af143bc6a056ffee2c4b2812884c2e4dd0217722c9783d661d6e",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"入口 uuid 的变更列表为空且无已核实发布说明及对应绑定，仅有两处生产 v4 引用，证据不足以判定升级风险。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 519,
+      "output": 987,
+      "total": 1506,
+      "cachedInput": 0,
+      "reasoning": 915
+    },
+    "microCny": 3179,
+    "bodyHash": "92343b5bf102f00abd824eb8856122c08852b968f676a3e0773b10faed352d92",
+    "bytes": 3288,
+    "ms": 15848
+  }
+}

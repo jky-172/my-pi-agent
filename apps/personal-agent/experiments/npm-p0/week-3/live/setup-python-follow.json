@@ -1,0 +1,20 @@
+{
+  "phase": "follow",
+  "request": "1de90ec0788a5b48bf24a22db0c562666c159e31a9535f20d0b3eedd2e5c2741",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"release\",\"decision\":\"risk\",\"explanation\":\"发布侧提出 inc 行为变更且无日志验证，但现有绑定仅覆盖 satisfies/coerce/validRange，无 inc 调用对应绑定，故仅作风险提示而不预测执行结果。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[2,13,53],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 2655,
+      "output": 1103,
+      "total": 3758,
+      "cachedInput": 2304,
+      "reasoning": 1025
+    },
+    "microCny": 3900,
+    "bodyHash": "8e2fe06c43f6ff47f0a7500d8a3b2b9e19df7bc47bc31940dfd1fa644d9dbbea",
+    "bytes": 10706,
+    "ms": 18368
+  }
+}

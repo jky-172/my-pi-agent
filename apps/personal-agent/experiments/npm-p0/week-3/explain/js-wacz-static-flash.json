@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"候选显示 glob 8.1.0→10.3.3 的 default 导出不可用，影响 index.js 与 index.test.js 的导入及 glob.sync 调用，但无发布说明或运行日志佐证，故仅按复核价值列出候选。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,4],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 639,
+    "output": 1122,
+    "total": 1761,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3653,
+  "bodyHash": "6e8ad9ee8186fb6457a9ea8f4774b466c1bc8f1d1cf156bdaff705d7602522a8",
+  "strippedHash": "dab5611e5cdf00cc54dac4a09887a0766c51178d6b3f46a3e49de0aebc869fef",
+  "bytes": 3787,
+  "ms": 21170
+}

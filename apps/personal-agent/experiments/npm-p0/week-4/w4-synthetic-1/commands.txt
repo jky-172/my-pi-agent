@@ -1,0 +1,38 @@
+# PowerShell · 仓库根目录，Node 24.23.0，Python 3.11，已安装依赖
+$w = "apps/personal-agent/scripts/npm-p0/week4"
+$s = "apps/personal-agent/scripts/npm-p0/week3-supplement"
+$out = "apps/personal-agent/experiments/npm-p0/week-4/w4-synthetic-1"
+$pin = "22cbd0e8eea283eb2b814067b89166ff4995aae4cc0a997852654b422db2e753"
+# 以下部分仅供保管端。优先使用外部独立保管的原摘要
+python -B "$s/freeze.py" verify $pin
+if ($LASTEXITCODE -ne 0) { throw "原预审不一致" }
+python -B "$s/freeze.py" preflight $pin
+$LASTEXITCODE
+# 原预检应为 1。无本批外部证据的预检也必须拒绝
+node --conditions=source "$w/custody.ts" status
+node --conditions=source "$w/custody.ts" preflight
+$LASTEXITCODE
+
+# 公开开发回放与离线合成验证，无需 API 密钥
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week4/demo.ts load
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week4/demo.ts pairs
+node --permission '--allow-fs-read=*' --conditions=source "$w/public.ts" "$out"
+node --permission '--allow-fs-read=*' --conditions=source "$w/synthetic.ts" read "$out" 37b1579e6f6cabe37e5c21e050b502d464c8b98d51ddece2fd5ef059f90185d6
+# 以下三项会创建本地临时文件，不访问真实服务
+node --conditions=source "$w/probe.ts"
+node --conditions=source "$w/recovery.ts"
+node --conditions=source --test apps/personal-agent/test/week4.test.ts
+
+# 重新生成仅指向新的空目录，不能覆盖已封存材料
+# node --conditions=source "$w/synthetic.ts" write $newDir
+# node --conditions=source "$w/demo.ts" archive $newDir
+python -B "$s/freeze_test.py"
+# 本机 esbuild 写系统临时目录返回 Access is denied。仅为当前 PowerShell 进程设置独立输出目录，原检查不变。
+$env:TEMP=(New-Item -Type Directory -Path (Join-Path (Resolve-Path "apps/personal-agent/.artifacts") ("w4-check-"+[guid]::NewGuid()))).FullName
+$env:TMP=$env:TEMP
+npm run check
+npm run check --workspace apps/personal-agent
+Push-Location apps/personal-agent
+node --conditions=source --test test/week3-closeout.test.ts
+node --permission '--allow-fs-read=*' --conditions=source --test --test-isolation=none test/week3-score.test.ts test/week3-screen.test.ts test/week3-protocol.test.ts test/week3-jelly.test.ts test/week3-replay.test.ts
+Pop-Location

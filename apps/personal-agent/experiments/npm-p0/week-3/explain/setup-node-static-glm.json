@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"uuid 从 9.0.1 升级到 11.1.0 的记录中入口 uuid 无具体变更，也无已核实的发布说明或对应绑定证据，无法判断风险。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 519,
+    "output": 637,
+    "total": 1156,
+    "cachedInput": 0,
+    "reasoning": 557
+  },
+  "microCny": 21988,
+  "bodyHash": "7ea1d0110bd1bb6ce1d5e0839f86b48be2b06abc2fbe73af9d11e5233e594364",
+  "strippedHash": "03fb0631e26821e4934879535dd1668ecb9bf507f097d99ecc8473be58e31712",
+  "bytes": 3282,
+  "ms": 7337
+}

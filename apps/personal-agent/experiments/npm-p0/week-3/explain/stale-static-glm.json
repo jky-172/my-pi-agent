@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\n  \"cause\": \"insufficient\",\n  \"check\": \"none\",\n  \"decision\": \"unknown\",\n  \"explanation\": \"候选列表为空且无具体入口变更或已核实发布说明及对应绑定，semver 7.3.8 升级到 7.4.0 的影响无法确定。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 439,
+    "output": 1120,
+    "total": 1559,
+    "cachedInput": 0,
+    "reasoning": 1020
+  },
+  "microCny": 34872,
+  "bodyHash": "7dbb2f7abda0524712e2b2484a154c7d96e85b067455f6d78b5f67513821e295",
+  "strippedHash": "297370ddc22174e5e0f1853cad2d8f8401df596d045f8ced1ac6d9b4e3a2208e",
+  "bytes": 2981,
+  "ms": 12298
+}

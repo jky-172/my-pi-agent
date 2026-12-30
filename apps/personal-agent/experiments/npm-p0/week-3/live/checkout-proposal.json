@@ -1,0 +1,20 @@
+{
+  "phase": "proposal",
+  "request": "ab7adeec79b2c2569ede19b5139bd681376dff8bf27b299b185fdceb9881c7bd",
+  "receipt": {
+    "status": "stop",
+    "text": "{\n  \"changes\": [\n    {\n      \"changeType\": \"breaking\",\n      \"evidenceRef\": \"r4\",\n      \"exportName\": \"no\",\n      \"importPath\": null,\n      \"line\": 15\n    },\n    {\n      \"changeType\": \"removal\",\n      \"evidenceRef\": \"r4\",\n      \"exportName\": \"snapshot\",\n      \"importPath\": null,\n      \"line\": 16\n    },\n    {\n      \"changeType\": \"breaking\",\n      \"evidenceRef\": \"r4\",\n      \"exportName\": null,\n      \"importPath\": null,\n      \"line\": 22\n    },\n    {\n      \"changeType\": \"breaking\",\n      \"evidenceRef\": \"r4\",\n      \"exportName\": null,\n      \"importPath\": null,\n      \"line\": 24\n    },\n    {\n      \"changeType\": \"breaking\",\n      \"evidenceRef\": \"r4\",\n      \"exportName\": null,\n      \"importPath\": null,\n      \"line\": 26\n    },\n    {\n      \"changeType\": \"behavior\",\n      \"evidenceRef\": \"r2\",\n      \"exportName\": \"max\",\n      \"importPath\": null,\n      \"line\": 6\n    }\n  ],\n  \"reviewed\": [\"r1\", \"r2\", \"r3\", \"r4\", \"r5\", \"r6\", \"r7\", \"r8\"]\n}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 2676,
+      "output": 1333,
+      "total": 4009,
+      "cachedInput": 0,
+      "reasoning": 1025
+    },
+    "microCny": 5874,
+    "bodyHash": "40e33aedd519887c51468c0aa5d9f1cbd686d574552c397cf13957752c1c7b81",
+    "bytes": 9172,
+    "ms": 22443
+  }
+}

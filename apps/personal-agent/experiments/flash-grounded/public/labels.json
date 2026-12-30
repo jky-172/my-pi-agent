@@ -1,0 +1,117 @@
+[
+  {
+    "id": "P01",
+    "targets": [
+      {
+        "releaseId": 12821339,
+        "line": 2,
+        "column": 3,
+        "changeType": "breaking",
+        "exportName": null,
+        "importPath": null,
+        "evidenceLevel": "insufficient"
+      }
+    ],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P02",
+    "targets": [
+      {
+        "releaseId": 49922523,
+        "line": 4,
+        "column": 3,
+        "changeType": "deprecation",
+        "exportName": "VisitorKeyMap",
+        "importPath": null,
+        "evidenceLevel": "symbol_only"
+      }
+    ],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P03",
+    "targets": [
+      {
+        "releaseId": 103630885,
+        "line": 11,
+        "column": 3,
+        "changeType": "removal",
+        "exportName": "escape",
+        "importPath": null,
+        "evidenceLevel": "symbol_only"
+      }
+    ],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P04",
+    "targets": [
+      {
+        "releaseId": 35266584,
+        "line": 1,
+        "column": 3,
+        "changeType": "behavior",
+        "exportName": null,
+        "importPath": null,
+        "evidenceLevel": "insufficient"
+      },
+      {
+        "releaseId": 35266584,
+        "line": 2,
+        "column": 3,
+        "changeType": "behavior",
+        "exportName": null,
+        "importPath": null,
+        "evidenceLevel": "insufficient"
+      }
+    ],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P05",
+    "targets": [
+      {
+        "releaseId": 139802090,
+        "line": 6,
+        "column": 3,
+        "changeType": "behavior",
+        "exportName": "useDebouncedCallback",
+        "importPath": null,
+        "evidenceLevel": "symbol_only"
+      }
+    ],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P06",
+    "targets": [],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P07",
+    "targets": [],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  },
+  {
+    "id": "P08",
+    "targets": [],
+    "excluded": [],
+    "pending": [],
+    "complete": true
+  }
+]

@@ -4,6 +4,8 @@ import { cpSync, mkdtempSync, readFileSync, rmSync, unlinkSync, writeFileSync } 
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { type TestContext, test } from "node:test";
+import { flashModel, settings } from "../src/agent/model.ts";
+import { createExecution } from "../src/analysis/execution.ts";
 import { assessImpact, findUsage, toolError } from "../src/analysis/impact.ts";
 import {
 	type AnalysisInput,
@@ -78,6 +80,50 @@ test("reject invalid request fields, paths, extra answers and unsupported input 
 	assert.throws(() => snapshotPath(directory, "../secret"), { code: "invalid_input" });
 	assert(sameInput(input, validateInput(JSON.parse(JSON.stringify(input)))));
 	assert(!sameInput(input, { ...input, releaseSnapshotRefs: [input.projectSnapshotRef] }));
+});
+
+test("freeze the GLM verifier and distinguish policies even at the same explicit deadline", (t) => {
+	const directory = temporary(t);
+	const input = freezeInput(directory, demoRequest("policy"));
+	const common = { PA_MODEL_ID: flashModel, PA_TIMEOUT_MS: "60000" };
+	const legacy = settings("siliconflow", "prepared", { ...common, PA_GLM_POLICY: "baseline" });
+	const optimized = settings("siliconflow", "prepared", common);
+	const oldTask = validateInput({ ...input, agent: legacy });
+	const task = validateInput({ ...input, agent: optimized });
+	assert(!sameInput(oldTask, task));
+	assert(sameInput(task, validateInput(structuredClone(task))));
+	const ctx = { directory, input, authorize: () => true };
+	assert.equal(createExecution(ctx, oldTask.agent).verificationVersion, "clauses-1");
+	assert.equal(createExecution(ctx, task.agent).verificationVersion, "clauses-8");
+	const semantic = settings("siliconflow", "prepared", { ...common, PA_FLASH_SCHEMA: "semantic" });
+	assert(sameInput(task, { ...input, agent: semantic }));
+	const upstream = settings("siliconflow", "prepared", { ...common, PA_FLASH_SCHEMA: "upstream" });
+	const archivedUpstream = validateInput(structuredClone({ ...input, agent: upstream }));
+	assert(!sameInput(task, archivedUpstream));
+	assert.equal(createExecution(ctx, archivedUpstream.agent).verificationVersion, "clauses-7");
+	const lines = settings("siliconflow", "prepared", { ...common, PA_FLASH_SCHEMA: "lines" });
+	const archivedLines = validateInput(structuredClone({ ...input, agent: lines }));
+	assert(!sameInput(task, archivedLines));
+	assert.equal(createExecution(ctx, archivedLines.agent).verificationVersion, "clauses-6");
+	const grounded = settings("siliconflow", "prepared", { ...common, PA_FLASH_SCHEMA: "grounded" });
+	assert.equal(createExecution(ctx, grounded).verificationVersion, "clauses-6");
+	assert(!sameInput(task, { ...input, agent: grounded }));
+	const facts = settings("siliconflow", "prepared", { ...common, PA_FLASH_SCHEMA: "facts" });
+	assert.equal(createExecution(ctx, facts).verificationVersion, "clauses-5");
+	assert(!sameInput(task, { ...input, agent: facts }));
+	const early = settings("siliconflow", "prepared", { ...common, PA_FLASH_SCHEMA: "early" });
+	assert.equal(createExecution(ctx, early).verificationVersion, "clauses-4");
+	assert(!sameInput(task, { ...input, agent: early }));
+	const archived = settings("siliconflow", "prepared", { ...common, PA_FLASH_SCHEMA: "host" });
+	assert.equal(createExecution(ctx, archived).verificationVersion, "clauses-3");
+	assert(!sameInput(task, { ...input, agent: archived }));
+	const primary = settings("siliconflow", "prepared", { ...common, PA_FLASH_SCHEMA: "original" });
+	assert.equal(createExecution(ctx, primary).verificationVersion, "clauses-2");
+	assert(!sameInput(task, { ...input, agent: primary }));
+	const qwen = settings("siliconflow", "prepared", {});
+	assert.throws(() => validateInput({ ...input, agent: { ...qwen, glmPolicy: "optimized" } }), {
+		code: "invalid_input",
+	});
 });
 
 test("match full import path and upstream export, preserving the local alias and location", async (t) => {

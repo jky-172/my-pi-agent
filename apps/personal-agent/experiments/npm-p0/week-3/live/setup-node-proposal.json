@@ -1,0 +1,20 @@
+{
+  "phase": "proposal",
+  "request": "04b1461865d01e3d4fef20892d50df360bea28113ad0022551f68b5fcd140890",
+  "receipt": {
+    "status": "stop",
+    "text": "{\n  \"changes\": [\n    {\n      \"changeType\": \"behavior\",\n      \"evidenceRef\": \"r3\",\n      \"exportName\": \"v1\",\n      \"importPath\": null,\n      \"line\": 8\n    },\n    {\n      \"changeType\": \"behavior\",\n      \"evidenceRef\": \"r3\",\n      \"exportName\": \"v4\",\n      \"importPath\": null,\n      \"line\": 8\n    },\n    {\n      \"changeType\": \"behavior\",\n      \"evidenceRef\": \"r3\",\n      \"exportName\": \"v7\",\n      \"importPath\": null,\n      \"line\": 8\n    }\n  ],\n  \"reviewed\": [\n    \"r1\",\n    \"r2\",\n    \"r3\",\n    \"r4\",\n    \"r5\",\n    \"r6\",\n    \"r7\"\n  ]\n}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 1950,
+      "output": 1212,
+      "total": 3162,
+      "cachedInput": 0,
+      "reasoning": 1025
+    },
+    "microCny": 4954,
+    "bodyHash": "6ef94c3d5bfa2576944d11a3ad454a901e80e027e008277bb55361d0e36bea22",
+    "bytes": 6660,
+    "ms": 21525
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "settlement": {
+    "task": "w3-setup-python",
+    "receipts": [
+      "e1985da3345d7509390eaf09744e93ea50df0de0ee9c84121dbb711ec7cc5ec6",
+      "5917d9767d94156a65904dfb47af7eee067bb5715a350caa82238a6fac3c1a32",
+      "ebe47daa4ae91abb8dfb0435c79fb83b33e4c4c72c8b4959823eeab196881f6c",
+      "ce174dd2ff2e8bd5ec81b21a78ecebfebe3c804cecf9056d4f1da879dcc009ce"
+    ]
+  },
+  "result": [
+    {
+      "label": "A1",
+      "issue": null,
+      "elapsedMs": 38002
+    },
+    {
+      "label": "B1",
+      "issue": null,
+      "elapsedMs": 35021
+    },
+    {
+      "label": "A2",
+      "issue": null,
+      "elapsedMs": 37298
+    },
+    {
+      "label": "B2",
+      "issue": null,
+      "elapsedMs": 34033
+    }
+  ]
+}

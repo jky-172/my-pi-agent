@@ -1,0 +1,331 @@
+{
+  "state": {
+    "runId": "proof-setup-go",
+    "seal": "b907ed882fc2f794b1cb083fcda70fabd14386b23702227acd1fb636de3e78d9",
+    "config": {
+      "provider": "siliconflow",
+      "start": "prepared",
+      "promptVersion": "upgrade-5",
+      "modelId": "zai-org/GLM-5.3-Flash",
+      "glmPolicy": "optimized",
+      "flashSchema": "semantic-9",
+      "maxModelAttempts": 4,
+      "maxToolCalls": 8,
+      "maxOutputTokens": 2048,
+      "requestTimeoutMs": 90000,
+      "toolTimeoutMs": 30000,
+      "taskTimeoutMs": 300000
+    },
+    "revision": 13,
+    "deadline": 1797754305961,
+    "journal": {
+      "revision": 0,
+      "denied": [],
+      "facts": {
+        "scope": {
+          "ownerId": "demo",
+          "projectId": "setup-go",
+          "projectSnapshotRef": "76f89cca4c25ab63e8d4533b5296a82d09fc103907042e34901244819675441a",
+          "packageName": "semver",
+          "targetVersion": "7.7.2",
+          "source": "github"
+        },
+        "queries": []
+      },
+      "runs": 1,
+      "preparation": [],
+      "attempts": [
+        {
+          "attemptId": "d7d42d5b-e405-483e-a4f4-85581b5ed770",
+          "executionId": "aa0692ee-74f4-4c12-94de-30024463e44a",
+          "run": 1,
+          "number": 1,
+          "startedAt": "2026-12-20T08:06:46.325Z",
+          "inputBytes": 1897,
+          "injected": {
+            "locks": 1,
+            "releases": 4,
+            "queries": 0,
+            "truncated": false,
+            "omitted": 0,
+            "usagePreviewLimited": true
+          },
+          "status": "stop",
+          "settlement": "settled",
+          "delivery": "sent",
+          "usage": {
+            "input": 861,
+            "output": 850,
+            "total": 1711,
+            "cachedInput": 0,
+            "reasoning": 753
+          },
+          "durationMs": 14487.4108,
+          "httpStatus": 200,
+          "endedAt": "2026-12-20T08:07:00.827Z"
+        },
+        {
+          "attemptId": "14294655-2859-40b2-af06-27b4fd7fc61c",
+          "executionId": "aa0692ee-74f4-4c12-94de-30024463e44a",
+          "run": 1,
+          "number": 2,
+          "startedAt": "2026-12-20T08:07:00.830Z",
+          "inputBytes": 2164,
+          "injected": {
+            "locks": 1,
+            "releases": 4,
+            "queries": 0,
+            "truncated": false,
+            "omitted": 0,
+            "usagePreviewLimited": true
+          },
+          "status": "toolUse",
+          "settlement": "settled",
+          "delivery": "sent",
+          "usage": {
+            "input": 1266,
+            "output": 1046,
+            "total": 2312,
+            "cachedInput": 0,
+            "reasoning": 1024
+          },
+          "durationMs": 16310.791699999998,
+          "httpStatus": 200,
+          "endedAt": "2026-12-20T08:07:17.145Z"
+        },
+        {
+          "attemptId": "46831075-e5d1-400c-ada0-8f340a43d71e",
+          "executionId": "aa0692ee-74f4-4c12-94de-30024463e44a",
+          "run": 1,
+          "number": 3,
+          "startedAt": "2026-12-20T08:07:17.147Z",
+          "inputBytes": 2459,
+          "injected": {
+            "locks": 1,
+            "releases": 4,
+            "queries": 1,
+            "truncated": false,
+            "omitted": 0,
+            "usagePreviewLimited": true
+          },
+          "status": "toolUse",
+          "settlement": "settled",
+          "delivery": "sent",
+          "usage": {
+            "input": 1363,
+            "output": 1934,
+            "total": 3297,
+            "cachedInput": 0,
+            "reasoning": 1025
+          },
+          "durationMs": 28849.03259999999,
+          "httpStatus": 200,
+          "endedAt": "2026-12-20T08:07:46.001Z"
+        },
+        {
+          "attemptId": "b4a1d99d-1317-4549-b552-3ddb605ec6cb",
+          "executionId": "aa0692ee-74f4-4c12-94de-30024463e44a",
+          "run": 1,
+          "number": 4,
+          "startedAt": "2026-12-20T08:07:46.004Z",
+          "inputBytes": 2979,
+          "injected": {
+            "locks": 1,
+            "releases": 4,
+            "queries": 4,
+            "truncated": false,
+            "omitted": 0,
+            "usagePreviewLimited": true
+          },
+          "status": "stop",
+          "settlement": "settled",
+          "delivery": "sent",
+          "usage": {
+            "input": 1218,
+            "output": 1135,
+            "total": 2353,
+            "cachedInput": 0,
+            "reasoning": 1025
+          },
+          "durationMs": 19048.855599999995,
+          "httpStatus": 200,
+          "endedAt": "2026-12-20T08:08:05.056Z"
+        }
+      ],
+      "calls": [],
+      "issues": [],
+      "startedAt": "2026-12-20T08:06:45.961Z",
+      "endedAt": "2026-12-20T08:08:05.060Z"
+    },
+    "queries": [
+      {
+        "query": {
+          "packageName": "semver",
+          "exportName": "prerelease"
+        },
+        "ids": [
+          "5cb36e8fbc7f5a2817f7cf82",
+          "a9aa57b9197c03234eba83b6"
+        ],
+        "attempt": 2,
+        "reused": false
+      },
+      {
+        "query": {
+          "packageName": "semver",
+          "exportName": "valid"
+        },
+        "ids": [
+          "b5fd9135ccd3b86b8f6916ca",
+          "48270beecc64cc02a0bbe45f"
+        ],
+        "attempt": 3,
+        "reused": false
+      },
+      {
+        "query": {
+          "packageName": "semver",
+          "exportName": "major"
+        },
+        "ids": [
+          "ea22052a9667df9a7a128be3",
+          "48939a4fa30d0d90d9930f4c"
+        ],
+        "attempt": 3,
+        "reused": false
+      },
+      {
+        "query": {
+          "packageName": "semver",
+          "exportName": "lt"
+        },
+        "ids": [
+          "488aa006085048be688ec43c",
+          "505f435bd32ddc5d214b6393"
+        ],
+        "attempt": 3,
+        "reused": false
+      }
+    ],
+    "turns": [
+      {
+        "attempt": 1,
+        "canQuery": false,
+        "promptDigest": "2d512497902a5a37c21603d24f688f757452a78fba0c96e5eb262650656b10b5",
+        "proposed": 0,
+        "replyDigest": "b56fb4ed14016ad14b5b8eedbd1d5a0e8fb7c4ec8ece2d1939f9cabf904f4376"
+      },
+      {
+        "attempt": 2,
+        "canQuery": true,
+        "promptDigest": "70da441daf4235db0fef102a0c5477a8705ff027b5e5ab41773c3c4ef2fd3288",
+        "proposed": 1
+      },
+      {
+        "attempt": 3,
+        "canQuery": true,
+        "promptDigest": "e1296ce922624a867129f27e77fd9601ae1a24e0ad654531aaf37c273129d547",
+        "proposed": 3
+      },
+      {
+        "attempt": 4,
+        "canQuery": false,
+        "promptDigest": "4f5f0183469f86a56f9fba3162006a3f657d30ef719532749f054b4f9cf0544f",
+        "proposed": 0,
+        "replyDigest": "2bc524b9436e91de8f807973d6a29188d81adbb00bcbeee1b3d55a307edc0682"
+      }
+    ],
+    "denied": [],
+    "elapsedMs": 78734.5258,
+    "replies": [
+      {
+        "attempt": 1,
+        "text": "{\"choices\":[{\"id\":\"09ed4fbf1e278fd5731e0a89\",\"reason\":\"release_mention\",\"release\":{\"line\":5,\"ref\":\"r1\"}},{\"id\":\"0dc8aa6b4193d5b841f42bfa\",\"reason\":\"binding\",\"release\":null},{\"id\":\"2e1617eec8056330af55d3cc\",\"reason\":\"binding\",\"release\":null}]}"
+      },
+      {
+        "attempt": 4,
+        "text": "{\"choices\":[{\"id\":\"5cb36e8fbc7f5a2817f7cf82\",\"reason\":\"release_mention\",\"release\":{\"line\":5,\"ref\":\"r2\"}},{\"id\":\"09ed4fbf1e278fd5731e0a89\",\"reason\":\"release_mention\",\"release\":{\"line\":5,\"ref\":\"r1\"}},{\"id\":\"0dc8aa6b4193d5b841f42bfa\",\"reason\":\"binding\",\"release\":null}]}"
+      }
+    ],
+    "same": [
+      "09ed4fbf1e278fd5731e0a89",
+      "0dc8aa6b4193d5b841f42bfa",
+      "2e1617eec8056330af55d3cc"
+    ],
+    "final": [
+      "5cb36e8fbc7f5a2817f7cf82",
+      "09ed4fbf1e278fd5731e0a89",
+      "0dc8aa6b4193d5b841f42bfa"
+    ]
+  },
+  "wire": [
+    {
+      "at": "2026-12-20T08:06:45.962Z",
+      "kind": "price_get"
+    },
+    {
+      "at": "2026-12-20T08:06:46.306Z",
+      "kind": "tariff",
+      "model": "zai-org/GLM-5.3-Flash",
+      "source": "https://www.siliconflow.cn/pricing",
+      "inputPerMillionCny": 0.8,
+      "cachedInputPerMillionCny": 0.23,
+      "outputPerMillionCny": 2.8,
+      "pricingHash": "bb49968bc2d87a5d1d2ee677476a04837904cf9b189bca59b4cd91e64d1f4d31",
+      "capMicroCny": 600000,
+      "reserve": 149914
+    },
+    {
+      "at": "2026-12-20T08:06:46.356Z",
+      "kind": "provider_send",
+      "sha256": "ccda7ab0c04fd3d9d764adeb11d70d2e7b435463f4542ea5de346b777dae6436",
+      "bytes": 3850,
+      "turn": "submit",
+      "reserveMicroCny": 149914
+    },
+    {
+      "at": "2026-12-20T08:06:47.200Z",
+      "kind": "provider_response",
+      "status": 200
+    },
+    {
+      "at": "2026-12-20T08:07:00.837Z",
+      "kind": "provider_send",
+      "sha256": "c799ed0c8b3439ae3cc380850146e95101d252206b4433f84fc88a7d3fa6eade",
+      "bytes": 4082,
+      "turn": "tools",
+      "reserveMicroCny": 149914
+    },
+    {
+      "at": "2026-12-20T08:07:01.678Z",
+      "kind": "provider_response",
+      "status": 200
+    },
+    {
+      "at": "2026-12-20T08:07:17.154Z",
+      "kind": "provider_send",
+      "sha256": "0d9a97d19a7051274f01dc261df55e53b676548fd6913d9f42dd6b3bcb778aa7",
+      "bytes": 4437,
+      "turn": "tools",
+      "reserveMicroCny": 149914
+    },
+    {
+      "at": "2026-12-20T08:07:18.551Z",
+      "kind": "provider_response",
+      "status": 200
+    },
+    {
+      "at": "2026-12-20T08:07:46.013Z",
+      "kind": "provider_send",
+      "sha256": "13b882d3709ff1e7d8de227f13e124b2bff1790461ab87bd9c957cbb68f39c78",
+      "bytes": 5240,
+      "turn": "submit",
+      "reserveMicroCny": 149914
+    },
+    {
+      "at": "2026-12-20T08:07:47.384Z",
+      "kind": "provider_response",
+      "status": 200
+    }
+  ]
+}

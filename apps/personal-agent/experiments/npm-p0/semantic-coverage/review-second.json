@@ -1,0 +1,198 @@
+[
+  {
+    "id": "G102",
+    "index": 0,
+    "line": 2,
+    "category": "verifier",
+    "reason": "明确修复开启跳过测试过滤选项后的计数错误，test 是处理对象。双评和提案均只认定统计行为。"
+  },
+  {
+    "id": "G106",
+    "index": 0,
+    "line": 3,
+    "category": "insufficient",
+    "reason": "浏览器版本切换到 ES 模块有据。双评与提案判为 breaking，原文未说明旧加载方式是否停用或兼容要求是否收紧。"
+  },
+  {
+    "id": "G109",
+    "index": 1,
+    "line": 3,
+    "category": "verifier",
+    "reason": "原文明确 close 事件恰好触发一次，出错后也如此。双评和提案的行为判断有次数与条件支持。"
+  },
+  {
+    "id": "G113",
+    "index": 0,
+    "line": 6,
+    "category": "verifier",
+    "reason": "正文明确称编译目标改为 es2018 属 breaking。下一行限定受影响环境，双评未把既有 Node 要求另算一次，提案第 7 行须分开审查。"
+  },
+  {
+    "id": "G116",
+    "index": 0,
+    "line": 3,
+    "category": "insufficient",
+    "reason": "已移除弃用的 prop types，但可能指内部属性校验声明。双评和提案判为 removal，原文未确认公开属性或用户功能被移除。"
+  },
+  {
+    "id": "G120",
+    "index": 0,
+    "line": 1,
+    "category": "verifier",
+    "reason": "明确不再缓存状态码大于或等于 400 的响应。双评和提案正确保留操作、阈值与行为变化。"
+  },
+  {
+    "id": "G121",
+    "index": 0,
+    "line": 2,
+    "category": "verifier",
+    "reason": "明确修复 React Native 移动端的构建错误，给出调用签名变化和触发版本。双评与提案有可观察失败依据，未推断导出。"
+  },
+  {
+    "id": "G122",
+    "index": 0,
+    "line": 3,
+    "category": "insufficient",
+    "reason": "两评和提案将拼写异常的 peerDepedency 理解为强制对等依赖。正文未明示是否必需或不兼容，不能据此确认 breaking。"
+  },
+  {
+    "id": "G131",
+    "index": 0,
+    "line": 6,
+    "category": "verifier",
+    "reason": "Bug Fixes 中明确更新数据包提供的 margin-trim 语法。双评和提案指向具体数据变化，不能推断新旧语法细节。"
+  },
+  {
+    "id": "G133",
+    "index": 0,
+    "line": 2,
+    "category": "verifier",
+    "reason": "原文明确滚动状态和对应类总会复位至 false。双评和提案一致，未将状态字段当作命名导出。"
+  },
+  {
+    "id": "G133",
+    "index": 1,
+    "line": 3,
+    "category": "verifier",
+    "reason": "原文明确动画到达目标半像素范围内就完成。双评与提案认定的终止条件有据，不涉及纯性能比较。"
+  },
+  {
+    "id": "G137",
+    "index": 0,
+    "line": 1,
+    "category": "annotation",
+    "reason": "双评与提案把回退机制从长轮询改为事件当成外部行为变化。原文只描述实现替换，按原口径缺少可观察结果，应复核排除。"
+  },
+  {
+    "id": "G145",
+    "index": 0,
+    "line": 1,
+    "category": "verifier",
+    "reason": "同一行明确列出旧格式与新默认输出格式。will 描述设置取值的结果，双评和提案均有默认值变化依据。"
+  },
+  {
+    "id": "G148",
+    "index": 0,
+    "line": 2,
+    "category": "verifier",
+    "reason": "原文明确标记 breaking，默认请求 ID 从 UUID v1 改为 v4。双评与提案均有具体新旧值支持。"
+  },
+  {
+    "id": "G153",
+    "index": 0,
+    "line": 3,
+    "category": "verifier",
+    "reason": "样式键拼错时开发环境告警、严格模式抛错，双评和提案均有具体条件与后果依据。异常类名不代表变更的导出。"
+  },
+  {
+    "id": "G154",
+    "index": 0,
+    "line": 7,
+    "category": "annotation",
+    "reason": "双评和提案从声明文件的构建基线推断使用方兼容性修复。正文仅说明按既有 React 18 下限构建，未说明具体外部影响，按原口径应复核排除。"
+  },
+  {
+    "id": "G155",
+    "index": 0,
+    "line": 4,
+    "category": "verifier",
+    "reason": "明确重命名解析所得的重复表头。双评和提案均认定数据处理行为，未误解为公开接口改名。"
+  },
+  {
+    "id": "G160",
+    "index": 0,
+    "line": 3,
+    "category": "annotation",
+    "reason": "双评与提案将模块解析配置调整认作外部行为修复。原文仅给出 node16 设置及严格导入用途，没有说明使用方失败或输出变化，按构建排除口径待复核。"
+  },
+  {
+    "id": "G164",
+    "index": 0,
+    "line": 3,
+    "category": "insufficient",
+    "reason": "Patch Changes 指出选项的标注有误，并用 should 描述期望可选。两评和提案理解为已修复，正文未明确交付状态或原先必填。"
+  },
+  {
+    "id": "G169",
+    "index": 0,
+    "line": 1,
+    "category": "insufficient",
+    "reason": "两评和提案将工具缺失时提示并避免崩溃视为已交付。原文仅用 should 表达期望，缺少已生效或已修复的明确陈述。"
+  },
+  {
+    "id": "G174",
+    "index": 0,
+    "line": 1,
+    "category": "verifier",
+    "reason": "now needs 与 Node.js 最低版本及旧环境留在旧版的说明相互印证。双评和提案认定运行时门槛有据。"
+  },
+  {
+    "id": "G176",
+    "index": 0,
+    "line": 2,
+    "category": "verifier",
+    "reason": "Fixes 列表点明滚动条间隙尺寸问题，双评和提案可据此认定具体布局修复，未声称新的间隙尺寸。"
+  },
+  {
+    "id": "G184",
+    "index": 0,
+    "line": 3,
+    "category": "verifier",
+    "reason": "Bug Fixes 明列更新可能被 PureComponent 阻断的故障。might 限定故障发生概率，双评和提案认定行为修复有章节与具体症状支持。"
+  },
+  {
+    "id": "G184",
+    "index": 1,
+    "line": 4,
+    "category": "verifier",
+    "reason": "Bug Fixes 明确在 module.hot 为假值时提供回退。双评和提案均有条件和实际处理动作支持。"
+  },
+  {
+    "id": "G194",
+    "index": 0,
+    "line": 6,
+    "category": "verifier",
+    "reason": "已含 toJSON 的错误对象跳过添加该方法，具体条件与动作明确。双评与提案只认定行为，未推断方法是包导出。"
+  },
+  {
+    "id": "G196",
+    "index": 2,
+    "line": 7,
+    "category": "verifier",
+    "reason": "明确路径参数以字符串传给回调。双评和提案所指的可观察数据类型有依据，回调未被当作命名导出。"
+  },
+  {
+    "id": "G197",
+    "index": 0,
+    "line": 4,
+    "category": "verifier",
+    "reason": "明确无风险才打印签名，否则把风险列为问题。双评与提案有可核实的条件分支和两种输出支持。"
+  },
+  {
+    "id": "G198",
+    "index": 0,
+    "line": 3,
+    "category": "verifier",
+    "reason": "代理异常时清理套接字的条件和资源释放动作都明确。双评与提案的行为判断成立，未据此推断公开接口。"
+  }
+]

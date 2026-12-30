@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"package_entry\",\"check\":\"none\",\"decision\":\"risk\",\"explanation\":\"变更记录显示 property-information/svg、/find、/html 三个子路径在 7.0.0 不可用，候选中存在生产代码对这些子路径的 require 导入及 find 调用，但无运行日志或发布说明佐证，故仅报告入口级风险而不预测执行结果。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[3,2,1],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 676,
+    "output": 1132,
+    "total": 1808,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3711,
+  "bodyHash": "d033635c74ad71698e8323a2087d5c5206cd5a006bb96387a33691465c91d9f0",
+  "strippedHash": "501a8aae7ae55739a156ac97185766b4ee1906d0e920703379001cbed33a412e",
+  "bytes": 4090,
+  "ms": 19763
+}

@@ -1,0 +1,147 @@
+{
+  "version": "project-evidence-1",
+  "id": "proof-checkout",
+  "grant": {
+    "kind": "project",
+    "projectId": "checkout",
+    "repo": "actions/checkout",
+    "sha": "9839dc14a02ddc6b6995e69eb3ecb98132fc8b6b",
+    "packageName": "eslint-plugin-jest",
+    "targetVersion": "28.2.0",
+    "manifest": "a466e15c566e8d15e8c56b519bdea9dc16b384a80604b32fa1a0bda7eb4c210f",
+    "lock": "4f2f84940c7cf0c0759c288c9e4a280615fe06fbfec65057ed208608296baa99"
+  },
+  "from": "25.7.0",
+  "to": "28.2.0",
+  "parent": {
+    "task": "close-checkout",
+    "digest": "59d3549976d931ec0c6d9bcc58463c41a95f5ce20880b11ce359baa986513cbc",
+    "input": "cfd1b3d4fe1823c76d0c43fd1244732b634731158a8a7ff29ad6fa3465a2e922"
+  },
+  "origin": null,
+  "release": null,
+  "online": null,
+  "diff": {
+    "ref": "1854c16e7b80b93654564293bdd5a25de1bc74e68b4c1e596059c2cfc41c55f1",
+    "key": {
+      "packageName": "eslint-plugin-jest",
+      "before": "5a4d6cf9ae2783f31ba5561592fe6d0af5c1d473be634a0e79afd45384184f04",
+      "after": "00636d4ec56af8c1824e7721e36ebfc99dd97d7cf683de318b638694b8d46855",
+      "analyzer": "node18-1",
+      "typescript": "5.9.3",
+      "conditions": [
+        {
+          "entry": "eslint-plugin-jest",
+          "mode": "require",
+          "before": [
+            "main"
+          ],
+          "after": [
+            "main"
+          ]
+        }
+      ],
+      "checker": "ts-declarations-1",
+      "config": "57680e8e0d10b91dd9548e5a580bc17e835d89634002b0463234780b66a3c6c1",
+      "library": null,
+      "companion": null,
+      "client": "cfd1b3d4fe1823c76d0c43fd1244732b634731158a8a7ff29ad6fa3465a2e922"
+    },
+    "types": "unknown",
+    "gaps": [
+      "after:missing_declarations",
+      "before:missing_declarations"
+    ],
+    "addedDiagnostics": null,
+    "candidates": null,
+    "changes": []
+  },
+  "sites": {
+    "version": "lexical-1",
+    "root": ".",
+    "excluded": [
+      "dist/index.js"
+    ],
+    "scanned": 25,
+    "gaps": [],
+    "groups": {
+      "production": 0,
+      "test": 0,
+      "config": 0
+    },
+    "status": "insufficient",
+    "configRef": "cfd1b3d4fe1823c76d0c43fd1244732b634731158a8a7ff29ad6fa3465a2e922/.eslintrc.json#L2",
+    "all": [],
+    "distinctLines": 0
+  },
+  "review": null,
+  "execution": {
+    "task": "close-checkout",
+    "check": "lint",
+    "execution": {
+      "kind": "unverified",
+      "reason": "lint_failed_unlinked"
+    },
+    "runs": [
+      {
+        "label": "A1",
+        "runId": "82add7ec735e7673b020c75ae71b2c403323cfbe117f865ab7471eb7f699f7b3",
+        "kind": "lint",
+        "exit": 1,
+        "checkedFiles": 17,
+        "errors": 104,
+        "diagnostic": "src/fs-helper.ts:12:19 @typescript-eslint/no-explicit-any"
+      },
+      {
+        "label": "B1",
+        "runId": "0d3e1c678227d13832fbd54ff29906b6087d3f940d805eb9e7e34cafc08eb60c",
+        "kind": "install",
+        "exit": 1,
+        "code": "ERESOLVE",
+        "diagnostic": "npm error ERESOLVE could not resolve",
+        "issue": null
+      },
+      {
+        "label": "A2",
+        "runId": "be071e490662dc42401169db4e3a6bc6df6a5ef6d7f04f049c3207d78390558a",
+        "kind": "lint",
+        "exit": 1,
+        "checkedFiles": 17,
+        "errors": 104,
+        "diagnostic": "src/fs-helper.ts:12:19 @typescript-eslint/no-explicit-any"
+      },
+      {
+        "label": "B2",
+        "runId": "2a178f42eb376b271410e60d29c1815174cd42492cb11e814f52076c5f527b30",
+        "kind": "install",
+        "exit": 1,
+        "code": "ERESOLVE",
+        "diagnostic": "npm error ERESOLVE could not resolve",
+        "issue": null
+      }
+    ],
+    "unboundHints": [],
+    "from": "25.7.0",
+    "to": "28.2.0",
+    "recovery": null
+  },
+  "executionCost": {
+    "task": "close-checkout",
+    "installMs": 39584,
+    "treeMs": 391,
+    "checkMs": 26473,
+    "elapsedMs": 95969,
+    "diskBytes": [
+      186263367,
+      1887051,
+      186263367,
+      1887051
+    ],
+    "receiptBytes": 330915,
+    "modelRequests": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "modelMs": 0,
+    "modelCny": 0
+  }
+}

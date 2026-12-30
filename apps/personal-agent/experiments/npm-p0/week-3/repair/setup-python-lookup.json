@@ -1,0 +1,20 @@
+{
+  "slot": "lookup",
+  "request": "0839ef033574b03eb8970a49921f97fd9986604a49617e68ddaa9ffc1b8bbcb5",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"无日志且变更列表为空，verifiedProposal 指向 inc 行为变更但候选中无任何 inc 绑定，无法核实对应绑定影响，仅能标注生产调用点供人工复核。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[2,13,53],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 2753,
+      "output": 1111,
+      "total": 3864,
+      "cachedInput": 2560,
+      "reasoning": 1025
+    },
+    "microCny": 3854,
+    "bodyHash": "fe7f4d3400b913b2c7c827830391cf9c49138c21465390fabe6cb3e18400bafa",
+    "bytes": 11094,
+    "ms": 18778
+  }
+}

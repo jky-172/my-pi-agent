@@ -1,0 +1,20 @@
+{
+  "slot": "explain",
+  "request": "d36f67cac1d4f1913db88546a8405dfc7f62783451ca126631ab15e3fa220385",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"insufficient\",\"check\":\"typecheck\",\"decision\":\"passed\",\"explanation\":\"typecheck 在 7.6.0 与 7.7.1 各两次运行均通过，但已核实的 inc 行为变更在本仓库无对应绑定，结论仅代表给定检查通过。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[2,5,13],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 2897,
+      "output": 1109,
+      "total": 4006,
+      "cachedInput": 2560,
+      "reasoning": 1025
+    },
+    "microCny": 3964,
+    "bodyHash": "764fd5af9c058e11b0026e39f061ea49806a786b1992fff63200f0b45ff16a54",
+    "bytes": 11649,
+    "ms": 18955
+  }
+}

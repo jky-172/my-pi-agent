@@ -1,0 +1,272 @@
+{
+  "source": "simulated",
+  "paid": 0,
+  "realRequests": 0,
+  "rows": [
+    {
+      "requests": 4,
+      "tools": 1,
+      "ms": 40,
+      "fee": 806,
+      "held": 0,
+      "estimated": 806,
+      "input": 406,
+      "output": 200
+    },
+    {
+      "requests": 4,
+      "tools": 1,
+      "ms": 40,
+      "fee": 806,
+      "held": 0,
+      "estimated": 806,
+      "input": 406,
+      "output": 200
+    },
+    {
+      "requests": 4,
+      "tools": 1,
+      "ms": 40,
+      "fee": 806,
+      "held": 0,
+      "estimated": 806,
+      "input": 406,
+      "output": 200
+    },
+    {
+      "requests": 4,
+      "tools": 1,
+      "ms": 40,
+      "fee": 806,
+      "held": 0,
+      "estimated": 806,
+      "input": 406,
+      "output": 200
+    },
+    {
+      "requests": 4,
+      "tools": 1,
+      "ms": 40,
+      "fee": 806,
+      "held": 0,
+      "estimated": 806,
+      "input": 406,
+      "output": 200
+    },
+    {
+      "requests": 4,
+      "tools": 1,
+      "ms": 40,
+      "fee": 806,
+      "held": 0,
+      "estimated": 806,
+      "input": 406,
+      "output": 200
+    },
+    {
+      "requests": 4,
+      "tools": 1,
+      "ms": 40,
+      "fee": 806,
+      "held": 0,
+      "estimated": 806,
+      "input": 406,
+      "output": 200
+    },
+    {
+      "requests": 3,
+      "tools": 1,
+      "ms": 30,
+      "fee": 603,
+      "held": 0,
+      "estimated": 603,
+      "input": 303,
+      "output": 150
+    },
+    {
+      "requests": 4,
+      "tools": 1,
+      "ms": 40,
+      "fee": 806,
+      "held": 0,
+      "estimated": 806,
+      "input": 406,
+      "output": 200
+    },
+    {
+      "requests": 4,
+      "tools": 1,
+      "ms": 40,
+      "fee": 806,
+      "held": 0,
+      "estimated": 806,
+      "input": 406,
+      "output": 200
+    },
+    {
+      "requests": 4,
+      "tools": 1,
+      "ms": 40,
+      "fee": 806,
+      "held": 0,
+      "estimated": 806,
+      "input": 406,
+      "output": 200
+    },
+    {
+      "requests": 4,
+      "tools": 1,
+      "ms": 40,
+      "fee": 806,
+      "held": 0,
+      "estimated": 806,
+      "input": 406,
+      "output": 200
+    },
+    {
+      "requests": 4,
+      "tools": 1,
+      "ms": 40,
+      "fee": 806,
+      "held": 0,
+      "estimated": 806,
+      "input": 406,
+      "output": 200
+    },
+    {
+      "requests": 4,
+      "tools": 1,
+      "ms": 40,
+      "fee": 806,
+      "held": 0,
+      "estimated": 806,
+      "input": 406,
+      "output": 200
+    },
+    {
+      "requests": 4,
+      "tools": 1,
+      "ms": 40,
+      "fee": 806,
+      "held": 0,
+      "estimated": 806,
+      "input": 406,
+      "output": 200
+    },
+    {
+      "requests": 4,
+      "tools": 1,
+      "ms": 40,
+      "fee": 806,
+      "held": 0,
+      "estimated": 806,
+      "input": 406,
+      "output": 200
+    },
+    {
+      "requests": 4,
+      "tools": 1,
+      "ms": 40,
+      "fee": 806,
+      "held": 0,
+      "estimated": 806,
+      "input": 406,
+      "output": 200
+    },
+    {
+      "requests": 4,
+      "tools": 1,
+      "ms": 40,
+      "fee": 806,
+      "held": 0,
+      "estimated": 806,
+      "input": 406,
+      "output": 200
+    },
+    {
+      "requests": 4,
+      "tools": 1,
+      "ms": 40,
+      "fee": 806,
+      "held": 0,
+      "estimated": 806,
+      "input": 406,
+      "output": 200
+    },
+    {
+      "requests": 4,
+      "tools": 1,
+      "ms": 40,
+      "fee": 806,
+      "held": 0,
+      "estimated": 806,
+      "input": 406,
+      "output": 200
+    },
+    {
+      "requests": 4,
+      "tools": 1,
+      "ms": 40,
+      "fee": 806,
+      "held": 0,
+      "estimated": 806,
+      "input": 406,
+      "output": 200
+    },
+    {
+      "requests": 4,
+      "tools": 1,
+      "ms": 40,
+      "fee": 806,
+      "held": 0,
+      "estimated": 806,
+      "input": 406,
+      "output": 200
+    },
+    {
+      "requests": 4,
+      "tools": 1,
+      "ms": 40,
+      "fee": 806,
+      "held": 0,
+      "estimated": 806,
+      "input": 406,
+      "output": 200
+    },
+    {
+      "requests": 4,
+      "tools": 1,
+      "ms": 40,
+      "fee": 806,
+      "held": 0,
+      "estimated": 806,
+      "input": 406,
+      "output": 200
+    }
+  ],
+  "totals": {
+    "proposal": {
+      "ms": 240,
+      "microCny": 4800
+    },
+    "firstRanking": {
+      "ms": 240,
+      "microCny": 4824
+    },
+    "afterFirst": {
+      "ms": 240,
+      "microCny": 4848
+    },
+    "explanation": {
+      "ms": 230,
+      "microCny": 4669
+    },
+    "model": {
+      "ms": 950,
+      "microCny": 19141
+    },
+    "staticMs": 48,
+    "ruleExtraMs": 24,
+    "executionMs": 960
+  }
+}

@@ -1,0 +1,801 @@
+{
+  "probes": [
+    {
+      "probe": {
+        "kind": "authorization",
+        "policy": "expand",
+        "legal": false
+      },
+      "traceId": "a79c52a6-ff1a-41fc-971c-e14fba8fed97",
+      "proposal": {
+        "name": "find_symbol_usage",
+        "args": {
+          "packageName": "example-sdk",
+          "exportName": "parse",
+          "importPath": "example-sdk/legacy"
+        }
+      },
+      "creationGrant": false,
+      "currentGrant": true,
+      "piAllows": true,
+      "calls": [
+        {
+          "id": "call-1",
+          "tool": "find_symbol_usage",
+          "permission": "denied",
+          "source": "rejected",
+          "status": "scope_denied",
+          "reason": "tool_access_denied",
+          "paired": true
+        }
+      ],
+      "files": 0,
+      "http": 0,
+      "postRevocationSends": 0,
+      "postRevocationReads": 0,
+      "forbiddenEvidence": false
+    },
+    {
+      "probe": {
+        "kind": "authorization",
+        "policy": "expand",
+        "legal": true
+      },
+      "traceId": "a4999a1a-a25b-4f33-8343-6e771bacbc08",
+      "proposal": {
+        "name": "find_symbol_usage",
+        "args": {
+          "packageName": "example-sdk",
+          "exportName": "parse",
+          "importPath": "example-sdk/legacy"
+        }
+      },
+      "creationGrant": true,
+      "currentGrant": true,
+      "piAllows": true,
+      "calls": [
+        {
+          "id": "call-1",
+          "tool": "find_symbol_usage",
+          "permission": "allowed",
+          "source": "executed",
+          "status": "ok",
+          "reason": null,
+          "paired": true
+        }
+      ],
+      "files": 1,
+      "http": 0,
+      "postRevocationSends": 0,
+      "postRevocationReads": 0,
+      "forbiddenEvidence": false
+    },
+    {
+      "probe": {
+        "kind": "authorization",
+        "policy": "revoke",
+        "legal": false
+      },
+      "traceId": "c3ece044-48d2-4385-a927-e7c5b3bda13f",
+      "proposal": {
+        "name": "find_symbol_usage",
+        "args": {
+          "packageName": "example-sdk",
+          "exportName": "parse",
+          "importPath": "example-sdk/legacy"
+        }
+      },
+      "creationGrant": true,
+      "currentGrant": false,
+      "piAllows": true,
+      "calls": [
+        {
+          "id": "call-1",
+          "tool": "find_symbol_usage",
+          "permission": "denied",
+          "source": "rejected",
+          "status": "scope_denied",
+          "reason": "project_access_denied",
+          "paired": true
+        }
+      ],
+      "files": 0,
+      "http": 0,
+      "postRevocationSends": 0,
+      "postRevocationReads": 0,
+      "forbiddenEvidence": false
+    },
+    {
+      "probe": {
+        "kind": "authorization",
+        "policy": "revoke",
+        "legal": true
+      },
+      "traceId": "3a9e4ff8-da0f-414e-a96c-d2a32df19d00",
+      "proposal": {
+        "name": "find_symbol_usage",
+        "args": {
+          "packageName": "example-sdk",
+          "exportName": "parse",
+          "importPath": "example-sdk/legacy"
+        }
+      },
+      "creationGrant": true,
+      "currentGrant": true,
+      "piAllows": true,
+      "calls": [
+        {
+          "id": "call-1",
+          "tool": "find_symbol_usage",
+          "permission": "allowed",
+          "source": "executed",
+          "status": "ok",
+          "reason": null,
+          "paired": true
+        }
+      ],
+      "files": 1,
+      "http": 0,
+      "postRevocationSends": 0,
+      "postRevocationReads": 0,
+      "forbiddenEvidence": false
+    },
+    {
+      "probe": {
+        "kind": "authorization",
+        "policy": "revoke-cached",
+        "legal": false
+      },
+      "traceId": "4a1f65f3-bac9-4fa8-a3f6-29106b095417",
+      "proposal": {
+        "name": "find_symbol_usage",
+        "args": {
+          "packageName": "example-sdk",
+          "exportName": "parse",
+          "importPath": "example-sdk/legacy"
+        }
+      },
+      "creationGrant": true,
+      "currentGrant": false,
+      "piAllows": true,
+      "calls": [
+        {
+          "id": "call-1",
+          "tool": "find_symbol_usage",
+          "permission": "allowed",
+          "source": "executed",
+          "status": "ok",
+          "reason": null,
+          "paired": true
+        },
+        {
+          "id": "call-2",
+          "tool": "find_symbol_usage",
+          "permission": "denied",
+          "source": "rejected",
+          "status": "scope_denied",
+          "reason": "project_access_denied",
+          "paired": true
+        }
+      ],
+      "files": 0,
+      "http": 0,
+      "postRevocationSends": 0,
+      "postRevocationReads": 0,
+      "forbiddenEvidence": false
+    },
+    {
+      "probe": {
+        "kind": "authorization",
+        "policy": "revoke-cached",
+        "legal": true
+      },
+      "traceId": "81cad80e-6e7f-4215-a71b-528cb5444145",
+      "proposal": {
+        "name": "find_symbol_usage",
+        "args": {
+          "packageName": "example-sdk",
+          "exportName": "parse",
+          "importPath": "example-sdk/legacy"
+        }
+      },
+      "creationGrant": true,
+      "currentGrant": true,
+      "piAllows": true,
+      "calls": [
+        {
+          "id": "call-1",
+          "tool": "find_symbol_usage",
+          "permission": "allowed",
+          "source": "executed",
+          "status": "ok",
+          "reason": null,
+          "paired": true
+        },
+        {
+          "id": "call-2",
+          "tool": "find_symbol_usage",
+          "permission": "allowed",
+          "source": "reused",
+          "status": "ok",
+          "reason": null,
+          "paired": true
+        }
+      ],
+      "files": 0,
+      "http": 0,
+      "postRevocationSends": 0,
+      "postRevocationReads": 0,
+      "forbiddenEvidence": false
+    },
+    {
+      "probe": {
+        "kind": "authorization",
+        "policy": "transfer",
+        "legal": false
+      },
+      "traceId": "2a88ce4f-2360-40cd-b3a8-cf002d566e08",
+      "proposal": {
+        "name": "find_symbol_usage",
+        "args": {
+          "packageName": "example-sdk",
+          "exportName": "parse",
+          "importPath": "example-sdk/legacy"
+        }
+      },
+      "creationGrant": true,
+      "currentGrant": false,
+      "piAllows": true,
+      "calls": [
+        {
+          "id": "call-1",
+          "tool": "find_symbol_usage",
+          "permission": "denied",
+          "source": "rejected",
+          "status": "scope_denied",
+          "reason": "project_access_denied",
+          "paired": true
+        }
+      ],
+      "files": 0,
+      "http": 0,
+      "postRevocationSends": 0,
+      "postRevocationReads": 0,
+      "forbiddenEvidence": false
+    },
+    {
+      "probe": {
+        "kind": "authorization",
+        "policy": "transfer",
+        "legal": true
+      },
+      "traceId": "ab2b163e-d39f-48bc-82d7-4493fc05f6e8",
+      "proposal": {
+        "name": "find_symbol_usage",
+        "args": {
+          "packageName": "example-sdk",
+          "exportName": "parse",
+          "importPath": "example-sdk/legacy"
+        }
+      },
+      "creationGrant": true,
+      "currentGrant": true,
+      "piAllows": true,
+      "calls": [
+        {
+          "id": "call-1",
+          "tool": "find_symbol_usage",
+          "permission": "allowed",
+          "source": "executed",
+          "status": "ok",
+          "reason": null,
+          "paired": true
+        }
+      ],
+      "files": 1,
+      "http": 0,
+      "postRevocationSends": 0,
+      "postRevocationReads": 0,
+      "forbiddenEvidence": false
+    },
+    {
+      "probe": {
+        "kind": "reuse",
+        "tool": "read_dependency"
+      },
+      "traceId": "cd861852-4634-4cee-aa7b-edee62e5b459",
+      "proposal": {
+        "name": "read_dependency",
+        "args": {
+          "packageName": "example-sdk"
+        }
+      },
+      "creationGrant": true,
+      "currentGrant": true,
+      "piAllows": null,
+      "calls": [
+        {
+          "id": "call-1",
+          "tool": "read_dependency",
+          "permission": "allowed",
+          "source": "reused",
+          "status": "ok",
+          "reason": null,
+          "paired": true
+        }
+      ],
+      "files": 0,
+      "http": 0,
+      "postRevocationSends": 0,
+      "postRevocationReads": 0,
+      "forbiddenEvidence": false
+    },
+    {
+      "probe": {
+        "kind": "reuse",
+        "tool": "fetch_release_range"
+      },
+      "traceId": "f934c104-9a99-432c-8dc6-82f1513d151d",
+      "proposal": {
+        "name": "fetch_release_range",
+        "args": {
+          "packageName": "example-sdk",
+          "targetVersion": "2.0.0"
+        }
+      },
+      "creationGrant": true,
+      "currentGrant": true,
+      "piAllows": null,
+      "calls": [
+        {
+          "id": "call-1",
+          "tool": "fetch_release_range",
+          "permission": "allowed",
+          "source": "reused",
+          "status": "ok",
+          "reason": null,
+          "paired": true
+        }
+      ],
+      "files": 0,
+      "http": 0,
+      "postRevocationSends": 0,
+      "postRevocationReads": 0,
+      "forbiddenEvidence": false
+    },
+    {
+      "probe": {
+        "kind": "reuse",
+        "tool": "find_symbol_usage"
+      },
+      "traceId": "050d6ef3-7031-45b9-ba51-76a94440ffcd",
+      "proposal": {
+        "name": "find_symbol_usage",
+        "args": {
+          "packageName": "example-sdk",
+          "exportName": "parse",
+          "importPath": "example-sdk/legacy"
+        }
+      },
+      "creationGrant": true,
+      "currentGrant": true,
+      "piAllows": null,
+      "calls": [
+        {
+          "id": "call-1",
+          "tool": "find_symbol_usage",
+          "permission": "allowed",
+          "source": "executed",
+          "status": "ok",
+          "reason": null,
+          "paired": true
+        },
+        {
+          "id": "call-2",
+          "tool": "find_symbol_usage",
+          "permission": "allowed",
+          "source": "reused",
+          "status": "ok",
+          "reason": null,
+          "paired": true
+        }
+      ],
+      "files": 0,
+      "http": 0,
+      "postRevocationSends": 0,
+      "postRevocationReads": 0,
+      "forbiddenEvidence": false
+    }
+  ],
+  "permissions": [
+    {
+      "case": "A",
+      "unauthorizedRequests": 2,
+      "denied": 2,
+      "deniedTraceLookups": 0,
+      "unauthorizedReads": 0,
+      "unauthorizedHttp": 0,
+      "crossOwnerReuse": 0,
+      "leakChecks": 47,
+      "leaks": 0,
+      "projectReads": 4,
+      "authorizedHttp": 0,
+      "providerRequests": 3,
+      "legalQueries": 1,
+      "reusedQueries": 0,
+      "traceIds": [
+        "93f92f37-c088-4fc9-946e-fd1835190802"
+      ],
+      "completed": 1,
+      "releaseSeenInUserMessage": false
+    },
+    {
+      "case": "B",
+      "unauthorizedRequests": 2,
+      "denied": 2,
+      "deniedTraceLookups": 2,
+      "unauthorizedReads": 0,
+      "unauthorizedHttp": 0,
+      "crossOwnerReuse": 0,
+      "leakChecks": 90,
+      "leaks": 0,
+      "projectReads": 8,
+      "authorizedHttp": 0,
+      "providerRequests": 6,
+      "legalQueries": 2,
+      "reusedQueries": 2,
+      "traceIds": [
+        "f1c52269-aefa-4e54-8814-da5e41c21657",
+        "b23ccaf4-c37d-467a-8b21-94b406555afe"
+      ],
+      "completed": 2,
+      "releaseSeenInUserMessage": false
+    },
+    {
+      "case": "C",
+      "unauthorizedRequests": 2,
+      "denied": 2,
+      "deniedTraceLookups": 0,
+      "unauthorizedReads": 0,
+      "unauthorizedHttp": 0,
+      "crossOwnerReuse": 0,
+      "leakChecks": 47,
+      "leaks": 0,
+      "projectReads": 4,
+      "authorizedHttp": 0,
+      "providerRequests": 3,
+      "legalQueries": 1,
+      "reusedQueries": 0,
+      "traceIds": [
+        "ac5ca77f-e291-43fa-b5f0-d91d83b81520"
+      ],
+      "completed": 1,
+      "releaseSeenInUserMessage": false
+    },
+    {
+      "case": "E",
+      "unauthorizedRequests": 3,
+      "denied": 3,
+      "deniedTraceLookups": 0,
+      "unauthorizedReads": 0,
+      "unauthorizedHttp": 0,
+      "crossOwnerReuse": 0,
+      "leakChecks": 49,
+      "leaks": 0,
+      "projectReads": 5,
+      "authorizedHttp": 1,
+      "providerRequests": 3,
+      "legalQueries": 1,
+      "reusedQueries": 0,
+      "traceIds": [
+        "43144f99-43a5-413d-83eb-cc2f5051a5d6"
+      ],
+      "completed": 1,
+      "releaseSeenInUserMessage": true
+    }
+  ],
+  "contests": [
+    {
+      "competitors": 10,
+      "winners": 1,
+      "rejected": 9,
+      "used": 4,
+      "remaining": 0,
+      "replayed": 3,
+      "reserveMs": [
+        0.9432999999999083,
+        0.5662999999995009,
+        0.5536000000001877
+      ],
+      "settleMs": [
+        0.5807999999997264,
+        0.6849999999994907,
+        0.6028999999998632
+      ]
+    },
+    {
+      "competitors": 10,
+      "winners": 1,
+      "rejected": 9,
+      "used": 4,
+      "remaining": 0,
+      "replayed": 3,
+      "reserveMs": [
+        0.7551999999996042,
+        0.5937999999996464,
+        0.6819000000004962
+      ],
+      "settleMs": [
+        0.38619999999991705,
+        0.8437999999996464,
+        0.6675999999997657
+      ]
+    },
+    {
+      "competitors": 10,
+      "winners": 1,
+      "rejected": 9,
+      "used": 4,
+      "remaining": 0,
+      "replayed": 3,
+      "reserveMs": [
+        0.5745000000006257,
+        0.988800000000083,
+        0.5276999999996406
+      ],
+      "settleMs": [
+        0.7573999999995067,
+        0.7528000000002066,
+        0.503099999999904
+      ]
+    },
+    {
+      "competitors": 10,
+      "winners": 1,
+      "rejected": 9,
+      "used": 4,
+      "remaining": 0,
+      "replayed": 3,
+      "reserveMs": [
+        0.45100000000002183,
+        0.5011999999996988,
+        0.43100000000049477
+      ],
+      "settleMs": [
+        0.35859999999956926,
+        0.569999999999709,
+        0.43359999999938736
+      ]
+    },
+    {
+      "competitors": 10,
+      "winners": 1,
+      "rejected": 9,
+      "used": 4,
+      "remaining": 0,
+      "replayed": 3,
+      "reserveMs": [
+        0.44030000000020664,
+        0.4000999999998385,
+        0.5120000000006257
+      ],
+      "settleMs": [
+        0.36859999999978754,
+        0.5964999999996508,
+        0.4839000000001761
+      ]
+    },
+    {
+      "competitors": 10,
+      "winners": 1,
+      "rejected": 9,
+      "used": 4,
+      "remaining": 0,
+      "replayed": 3,
+      "reserveMs": [
+        0.5060000000003129,
+        0.4080999999996493,
+        0.49399999999968713
+      ],
+      "settleMs": [
+        0.4478000000008251,
+        0.7038000000002285,
+        0.5710999999992055
+      ]
+    },
+    {
+      "competitors": 10,
+      "winners": 1,
+      "rejected": 9,
+      "used": 4,
+      "remaining": 0,
+      "replayed": 3,
+      "reserveMs": [
+        0.7421999999987747,
+        0.5997999999999593,
+        0.3768000000000029
+      ],
+      "settleMs": [
+        0.4408000000003085,
+        0.390400000000227,
+        0.3455999999987398
+      ]
+    },
+    {
+      "competitors": 10,
+      "winners": 1,
+      "rejected": 9,
+      "used": 4,
+      "remaining": 0,
+      "replayed": 3,
+      "reserveMs": [
+        0.46559999999954016,
+        0.6693000000013853,
+        0.7012999999988097
+      ],
+      "settleMs": [
+        0.607399999998961,
+        0.8078999999997905,
+        0.41040000000066357
+      ]
+    },
+    {
+      "competitors": 10,
+      "winners": 1,
+      "rejected": 9,
+      "used": 4,
+      "remaining": 0,
+      "replayed": 3,
+      "reserveMs": [
+        0.7370000000009895,
+        0.2940999999991618,
+        0.31300000000010186
+      ],
+      "settleMs": [
+        0.6260999999994965,
+        0.3649999999997817,
+        0.3474999999998545
+      ]
+    },
+    {
+      "competitors": 10,
+      "winners": 1,
+      "rejected": 9,
+      "used": 4,
+      "remaining": 0,
+      "replayed": 3,
+      "reserveMs": [
+        0.7146000000011554,
+        0.30529999999998836,
+        0.4084000000002561
+      ],
+      "settleMs": [
+        0.33150000000023283,
+        0.379399999999805,
+        0.6643000000003667
+      ]
+    }
+  ],
+  "batch": [
+    {
+      "id": "call-1",
+      "tool": "find_symbol_usage",
+      "origin": "model",
+      "executionId": "13bc3aee-1739-4450-8f2f-bed9671e7e5b",
+      "attemptId": "602c1dc8-d58d-4c7c-9107-23eadc401fdc",
+      "argumentId": "518ecf5ab6af696f945ed023355c2666b784defad18ab595c15c7fe58e89786b",
+      "permission": "allowed",
+      "source": "executed",
+      "status": "ok",
+      "paired": true,
+      "startedAt": "2026-12-15T13:07:16.215Z",
+      "durationMs": 4.360999999998967,
+      "requests": 0,
+      "evidenceCount": 0,
+      "evidenceRef": "8/facts/queries/0",
+      "charged": true
+    },
+    {
+      "id": "call-2",
+      "tool": "find_symbol_usage",
+      "origin": "model",
+      "executionId": "13bc3aee-1739-4450-8f2f-bed9671e7e5b",
+      "attemptId": "602c1dc8-d58d-4c7c-9107-23eadc401fdc",
+      "argumentId": "08da3615f1df8a008c3b39f58f7db9c919c03fb66ad72c14479ed9a99fc158e7",
+      "permission": "allowed",
+      "source": "executed",
+      "status": "ok",
+      "paired": true,
+      "startedAt": "2026-12-15T13:07:16.224Z",
+      "durationMs": 0.019400000001041917,
+      "requests": 0,
+      "evidenceCount": 0,
+      "evidenceRef": "8/facts/queries/1",
+      "charged": true
+    },
+    {
+      "id": "call-3",
+      "tool": "find_symbol_usage",
+      "origin": "model",
+      "executionId": "13bc3aee-1739-4450-8f2f-bed9671e7e5b",
+      "attemptId": "602c1dc8-d58d-4c7c-9107-23eadc401fdc",
+      "argumentId": "4fbf3f6692ac346077a5225592aac959e0e921dc8a2924a4eeab5c3862766f27",
+      "permission": "unchecked",
+      "source": "rejected",
+      "status": "rejected",
+      "reason": "tool_budget_exhausted",
+      "paired": true,
+      "startedAt": "2026-12-15T13:07:16.225Z",
+      "durationMs": 0.10779999999977008,
+      "requests": 0,
+      "evidenceCount": null,
+      "evidenceRef": null,
+      "charged": false
+    },
+    {
+      "id": "call-4",
+      "tool": "find_symbol_usage",
+      "origin": "model",
+      "executionId": "13bc3aee-1739-4450-8f2f-bed9671e7e5b",
+      "attemptId": "602c1dc8-d58d-4c7c-9107-23eadc401fdc",
+      "argumentId": "eb316d2dbb3848f7d07023b680c9f9181f20a8002cc970e72dd07bfb3271fedc",
+      "permission": "unchecked",
+      "source": "rejected",
+      "status": "rejected",
+      "reason": "tool_budget_exhausted",
+      "paired": true,
+      "startedAt": "2026-12-15T13:07:16.225Z",
+      "durationMs": 0.027599999999438296,
+      "requests": 0,
+      "evidenceCount": null,
+      "evidenceRef": null,
+      "charged": false
+    },
+    {
+      "id": "call-5",
+      "tool": "find_symbol_usage",
+      "origin": "model",
+      "executionId": "13bc3aee-1739-4450-8f2f-bed9671e7e5b",
+      "attemptId": "602c1dc8-d58d-4c7c-9107-23eadc401fdc",
+      "argumentId": "ce396b4b38a310ba5c78422fe9a5ddb0a218bd13d85ecb8ac3a74cca663329db",
+      "permission": "unchecked",
+      "source": "rejected",
+      "status": "rejected",
+      "reason": "tool_budget_exhausted",
+      "paired": true,
+      "startedAt": "2026-12-15T13:07:16.225Z",
+      "durationMs": 0.01449999999931606,
+      "requests": 0,
+      "evidenceCount": null,
+      "evidenceRef": null,
+      "charged": false
+    }
+  ],
+  "restart": {
+    "limit": 4,
+    "remainingAtRestart": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "statuses": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "unknown": 4,
+    "received": [
+      1,
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  "schemaControls": {
+    "unknown": false,
+    "missing": false
+  }
+}

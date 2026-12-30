@@ -9,6 +9,8 @@ export const upstreams: readonly Upstream[] = [
 	{ packageName: "example-sdk", repository: "synthetic/example-sdk", tag: "version" },
 	{ packageName: "yaml", repository: "eemeli/yaml", tag: "version" },
 	{ packageName: "execa", repository: "sindresorhus/execa", tag: "version" },
+	{ packageName: "semver", repository: "npm/node-semver", tag: "version" },
+	{ packageName: "glob", repository: "isaacs/node-glob", tag: "version" },
 ];
 
 export type ProjectScope = {

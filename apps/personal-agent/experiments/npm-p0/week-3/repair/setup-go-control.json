@@ -1,0 +1,20 @@
+{
+  "slot": "control",
+  "request": "0c9ff010bc083f0673d80fa93dfbcc27a1d9c496eafc70da82bf7f73d1be82db",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"无检查日志且入口变更列表为空，已核实发布说明仅涉及 inc 而候选生产调用均未使用该绑定，故证据不足。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[2,4,15],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 872,
+      "output": 1101,
+      "total": 1973,
+      "cachedInput": 0,
+      "reasoning": 1025
+    },
+    "microCny": 3781,
+    "bodyHash": "ea30ffbf915018f30eab2290042760a0b73b07a5dfa3e47629b9cb4e23f09f6d",
+    "bytes": 4541,
+    "ms": 17056
+  }
+}

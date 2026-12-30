@@ -1,0 +1,11 @@
+{
+  "anchor": "7d1253fcb6feb84e1df6a5fe4f418bf0d09760f20ef11748de583ee95f2fdb36",
+  "expected": {
+    "id": "npm-4-detail",
+    "request": "aedae7037affaae9ab1425cde3f50f1ee3a50001206c1bb4928614cbd339f991",
+    "body": "947937cb44c87f27aac0b0ede9a367be95bd26773f49642fd775063e60e0186c",
+    "bytes": 3423
+  },
+  "hold": 149914,
+  "spent": 20789
+}

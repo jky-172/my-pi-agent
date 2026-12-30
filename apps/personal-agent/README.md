@@ -1,6 +1,104 @@
 # Personal Agent 运行与开发
 
-从**完整 Git 克隆的仓库根目录**执行以下命令。要看判断依据，走[产品演示](docs/demo-guide.md)。要看报告写到一半时会怎样，走 [F03](docs/demo-guide.md#路径-b进程强杀与恢复)。要核查数字，读[本周验收](experiments/delivery/report.md)和[历史指标](experiments/delivery/metrics.md)。
+从**完整 Git 克隆的仓库根目录**执行以下命令。要看判断依据，走[产品演示](docs/demo-guide.md)。要看报告写到一半时会怎样，走 [F03](docs/demo-guide.md#路径-b进程强杀与恢复)。要核查数字，读[第九、十周评测报告](experiments/week-9-10/report.md)、[第八周验收](experiments/delivery/report.md)和[历史指标](experiments/delivery/metrics.md)。
+
+## 离线复算第九、十周实验
+
+完成下方安装和构建后运行。第一条仅使用归档，核对模型请求、工具动作、证据提取与代码定位、BFCL 子集和故障实验。第二条测试评测器本身。两条均无需模型密钥。
+
+```powershell
+npm run eval:score --workspace apps/personal-agent
+npm run test:evaluation --workspace apps/personal-agent
+```
+
+详见[评测协议](experiments/week-9-10/protocol.md)、[复现命令](experiments/week-9-10/commands.txt)和[面试演示](experiments/week-9-10/demo.md)。重新生成模型输出和离线重算分开执行。
+
+### 离线比较 Qwen3-8B 与 GLM-5.3
+
+在仓库根目录运行 `npm run eval:glm --workspace apps/personal-agent`，或在 `apps/personal-agent` 目录运行 `npm run eval:glm`。命令读取两份归档，无需密钥，不发起推理。详见[配对复测报告](experiments/glm-53/report.md)。
+
+硅基流动同一组 6 个开发案例中，换用 GLM-5.3 后，自主取证（M0）的严格完成数从 0/6 升至 5/6，宿主预取（M1）从 1/6 升至 4/6。GLM 的 3 次失败均为单次请求达到 45 秒超时。两种策略都严格完成的 4 例中，预取使模型请求从 16 次降至 8 次，Token 从 26,067 降至 17,677。预取在全部 6 例中少完成 1 例，未通过质量门槛。这些数字只描述开发集，不能推断留出集表现或官方榜单成绩。
+
+### 离线回放 GLM-5.3-Flash 优化前后对照
+
+在仓库根目录运行 `npm run eval:flash --workspace apps/personal-agent`，或在应用目录运行 `npm run eval:flash`。命令只读归档，无需密钥，不发起推理。见[Flash 配对复测报告](experiments/glm-53-flash/report.md)。
+
+**主实验**固定同一 Flash 模型和外发 JSON Schema。优化后超时减少，6 个开发案例中两种启动方式的严格完成数均未提高。
+
+| 主实验实测 | 基线 | 优化 |
+| --- | --- | --- |
+| [多步 Agent](experiments/glm-53-flash/agent/pairs.json) 请求超时 | 1/34 | 0/36 |
+| 自主取证严格完成 | 1/6 | 1/6 |
+| 宿主预取严格完成 | 4/6 | 4/6 |
+| [单次抽取](experiments/glm-53-flash/extraction/pairs.json) 请求超时 | 2/10 | 0/10 |
+| 模型原始提案 B 命中上游目标 | 0/30 | 0/30 |
+
+**后验诊断**只重跑优化组的 9 个单发布输入，排除多发布的 `execa`。仅从外发 Schema 省略 `evidenceSnippet.pattern`，本地仍校验完整 Schema。单字符引用从 55/55 条提案降至 0/42 条，同一组 20 个目标中 B 命中从 0 个变为 16 个。[诊断产生的 42 条提案](experiments/glm-53-flash/diagnostic/pairs.json)中，16 条命中、4 条误报、22 条未评分。
+
+**宿主回放**对同一批诊断输出应用[三版校验器](scripts/evaluation/flash-host.ts)，误拒依次为 14/16、13/16、0/16。`clauses-2` 找回 `clipboardy` 的 Node.js 要求。查看剩余误拒后，`clauses-3` 增加明确入口和多导出移除列表的核验，保留 16/20 个目标，已审范围内误报 0 个。其中 11 个命中来自 `rest-hooks` 的同一句发布说明。这轮事后开发回放仅用于诊断。最终组合的多步任务和新样本另行验证。
+
+本轮 Flash 共 99 次请求，96 次完整用量估价 0.254424 元，3 次超时保留 0.449742 元。计入上轮后累计占用 8.610702 元，共用原 10 元上限，实际扣款以服务商账单为准。
+
+新建 GLM-5.3 系列任务默认使用 `optimized`。设置 `PA_FLASH_SCHEMA=original` 可复现 Flash 主实验优化组的完整外发 Schema 与 `clauses-2`，设置 `PA_GLM_POLICY=baseline` 可选 GLM 基线和 `clauses-1`。见[时限与版本冻结规则 D-030 至 D-032](../../docs/DECISION_LOG.md#d-030-按输出进度和绝对时限约束-glm-推理)。
+
+### 离线复算 GLM-5.3-Flash 冻结版
+
+在仓库根目录运行 `npm run eval:final --workspace apps/personal-agent`，或在应用目录运行 `npm run eval:final`。命令使用归档复算，无需密钥，不发起推理。见[冻结版验证报告](experiments/flash-final/report.md)、[冻结清单](experiments/flash-final/freeze.json)和[决策 D-033](../../docs/DECISION_LOG.md#d-033-冻结-flash-最终版本分开验证多步任务和上游提取)。
+
+原有 6 个开发场景与 4 个新合成场景分组统计。每例自主取证（M0）和宿主预取（M1）各一次。只有通过严格评分且每个必需工具步骤都有效，才计为多步完成，失败仍计入分母。另取 8 个新上游仓库的短发布说明评估单次提取。两份 AI 预标注对 P03 变更类型的分歧单列待核实。正式留出集仍缺独立保管和人工签认，本轮不扩至 200 条。
+
+### 离线复算 Flash 提前结构化输出与宿主核验
+
+在仓库根目录运行 `npm run eval:review --workspace apps/personal-agent`，或在应用目录运行 `npm run eval:review`。命令只复算归档，无需密钥，不发起推理。见[复测报告](experiments/flash-review/report.md)、[冻结清单](experiments/flash-review/freeze.json)和[决策 D-034](../../docs/DECISION_LOG.md#d-034-按发布原句核验证据提前请求结构化输出)。
+
+这份归档采用 `early` 与 `clauses-4`，可在取证后提前请求无工具的结构化输出，由宿主结合发布全文核验自然语言表述。`PA_FLASH_SCHEMA=host` 可选上一冻结版的最后一轮约束与 `clauses-3`。
+
+本轮用 4 个新合成项目做 M0、M1 配对，用 8 条新公开发布评估上游提取。两份 AI 预标注的分歧行待核实。两版宿主离线核验同一份模型提案，单独比较证据校验的影响。新旧合成任务分组报告，正式留出仍未运行。累计预算上限为 20 元，含此前占用和未结算预留。
+
+### 离线比较 Flash 两版宿主对同一提案的判断
+
+在仓库根目录运行 `npm run eval:facts --workspace apps/personal-agent`，或在应用目录运行 `npm run eval:facts`。见[离线回归报告](experiments/flash-facts/report.md)和[决策 D-035](../../docs/DECISION_LOG.md#d-035-分别核验变更动作时态对象入口和否定范围)。
+
+这份归档采用 `PA_FLASH_SCHEMA=facts` 和 `clauses-5`，沿用提前结构化策略。宿主分别核验动作、时态、作用对象、导入路径和否定范围，缺少原文依据时不确认。设置 `PA_FLASH_SCHEMA=early` 可选 `clauses-4`。旧任务按创建时配置恢复。
+
+[回放脚本](scripts/evaluation/compare-facts.ts)固定历史提案和工具调用记录，先复现 `clauses-4` 的判断，再用 `clauses-5` 重算。合成项目按原查询参数重建导入证据，公开发布只比较上游提取。全程无需密钥，不扩样、不换模型、不发起推理。结果仅用于已查看样本的回归，不能计作新的多步任务或留出集成绩。
+
+### 离线复算 Flash 的 clauses-5 独立验证
+
+在仓库根目录运行 `npm run eval:validation --workspace apps/personal-agent`。命令只读归档，无需密钥，不发起推理。见[独立验证报告](experiments/flash-validation/report.md)、[冻结协议](experiments/flash-validation/protocol.json)和[决策 D-036](../../docs/DECISION_LOG.md#d-036-用同规模新样本做最后一次独立验证)。新合成项目验证多步取证，新公开发布用于比较两版宿主对同一模型提案的核验。正式留出集未启用。
+
+### 离线复算 Flash 的引文核验与回归
+
+这份归档采用 `PA_FLASH_SCHEMA=grounded` 和 `clauses-6`。模型提出变更，宿主核对发布来源、完整引文、导出名和同句入口，再用冻结源码的导入索引核对位置。缺少上游路径时只保留符号候选。设置 `PA_FLASH_SCHEMA=facts` 可选 `clauses-5`。见[决策 D-037](../../docs/DECISION_LOG.md#d-037-由模型提出变更宿主核实引文和导入证据)和[评测报告](experiments/flash-grounded/report.md)。
+
+在仓库根目录运行以下命令。第一条固定历史模型提案和工具记录，比较两版宿主的判断。第二条复算新样本归档，分别报告多步任务和公开发布提取。两条命令均不请求模型，无需密钥。开发回归和新样本均不计为正式留出成绩。
+
+```powershell
+npm run eval:grounded:regression --workspace apps/personal-agent
+npm run eval:grounded --workspace apps/personal-agent
+```
+
+### 离线比较 Flash 行号取证与终答耗时
+
+这份归档采用 `PA_FLASH_SCHEMA=lines`。模型用发布引用和从 1 开始的行号指明证据。例如 `r1` 的第 3 行指第一份发布原文的第 3 行，空行也计数。宿主从冻结快照取回整行，沿用 `clauses-6` 核验变更，再从授权工具的查询结果确定项目代码位置。设置 `PA_FLASH_SCHEMA=grounded` 可选上一版。已入队任务按原配置恢复。
+
+在仓库根目录运行以下命令，只读归档，无需密钥。见[复测报告](experiments/flash-lines/report.md)和[决策 D-038](../../docs/DECISION_LOG.md#d-038-用发布行号引用证据缩短结构化终答)。
+
+```powershell
+npm run eval:lines --workspace apps/personal-agent
+```
+
+复用上轮 4 个合成项目及 8 份公开发布说明，按相同输入和标签逐项对照历史记录。多步任务分别比较全量耗时与两版都返回结果时的取证后耗时，超时仍计入完成率分母。公开发布只评估上游提取。本轮是固定样本回归，未扩大规模或启用正式留出集。
+
+### 离线比较 Flash 上游变更核验与下游影响判断
+
+新建 GLM-5.3-Flash 任务使用 `optimized` 和 `upgrade-4` 时，默认采用 `PA_FLASH_SCHEMA=upstream` 和 `clauses-7`。设置 `PA_FLASH_SCHEMA=lines` 可复现 `clauses-6`。两版共用提示词、工具和行号格式。新版可保留原文明确的运行时要求、符号弃用和行为变化。缺少导出名或完整导入路径时，即使项目中查到同名符号，下游影响也只能标为待核实。见[决策 D-039](../../docs/DECISION_LOG.md#d-039-分开核验上游变更与下游影响)。
+
+在仓库根目录运行以下命令。[回放脚本](scripts/upstream/compare.ts)固定原样本、标签、模型输出和工具记录，分别比较公开发布的误拒与误报、合成项目的完成情况与错误确认。无需密钥，不新增推理。结果仅用于历史回归，见[复评报告](experiments/flash-upstream/report.md)。
+
+```powershell
+npm run eval:upstream --workspace apps/personal-agent
+```
 
 ## 在 Windows PowerShell 运行
 

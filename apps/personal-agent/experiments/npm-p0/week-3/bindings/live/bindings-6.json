@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\n  \"cause\": \"insufficient\",\n  \"check\": \"none\",\n  \"decision\": \"unknown\",\n  \"explanation\": \"两个入口的变更列表为空且无已核实的发布说明，仅有 dist/index.mjs 中 createJsonErrorResponseHandler、convertUint8ArrayToBase64、parseProviderOptions 等生产调用点候选，无法确认 2.2.8→3.0.0 的实际绑定影响。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [25, 27, 28],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 2605,
+    "output": 1156,
+    "total": 3761,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 5321,
+  "bodyHash": "a937135a4bfee266065e2f700beca2c9d8e4f427b43ec78f8a29d45dfe98d1e4",
+  "strippedHash": "67876db0c69fd6b167bcd2eca7d1bff7ae5d801d067dfb3c5d5fde4ba53ca278",
+  "bytes": 11609,
+  "ms": 23265
+}

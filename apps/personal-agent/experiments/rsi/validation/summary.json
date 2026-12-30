@@ -1,0 +1,100 @@
+{
+  "kind": "synthetic",
+  "formal": "not_run",
+  "optimizer": "M0",
+  "live": "P0",
+  "published": false,
+  "pin": "8270d142487693f22a4e6723da780656beebbabb8e0fac100f3e464eb3b3cd77",
+  "root": "93a0d3c6a0ce6075d30f9d7e256ef8f8040c245af80cdda8d5e3b69a6bf10ab1",
+  "positives": 2,
+  "controls": 2,
+  "usage": {
+    "wallMs": 50411.2377,
+    "wallExact": true,
+    "cpuUs": 1036631,
+    "peakKiB": 97948,
+    "workerInvocations": 2,
+    "policies": 2,
+    "retries": 0,
+    "modelRequests": 0,
+    "externalRuns": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "microCny": 0
+  },
+  "evidence": {
+    "probes": [
+      {
+        "node": "v18.20.8",
+        "uid": 65534,
+        "network": "ENETUNREACH",
+        "write": "EROFS",
+        "child": "EPERM",
+        "credentials": "empty",
+        "hostFiles": "absent"
+      },
+      {
+        "node": "v18.20.8",
+        "uid": 65534,
+        "network": "ENETUNREACH",
+        "write": "EROFS",
+        "child": "EPERM",
+        "credentials": "empty",
+        "hostFiles": "absent"
+      }
+    ],
+    "worker": "5c0fbaaed8a92dfa04d6259a7642b5ddd412d2a0889db1f878fb969fcf2c855c"
+  },
+  "baseline": {
+    "top3": {
+      "numerator": 1,
+      "denominator": 2,
+      "value": 0.5
+    },
+    "strict": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "precision": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1
+      },
+      "recall": {
+        "numerator": 1,
+        "denominator": 2,
+        "value": 0.5
+      }
+    }
+  },
+  "candidate": {
+    "top3": {
+      "numerator": 2,
+      "denominator": 2,
+      "value": 1
+    },
+    "strict": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "numerator": 2,
+        "denominator": 2,
+        "value": 1
+      },
+      "recall": {
+        "numerator": 2,
+        "denominator": 2,
+        "value": 1
+      }
+    }
+  },
+  "improved": 1,
+  "lostTop3": 0,
+  "newErrors": 0,
+  "lostHits": 0,
+  "newFalseWarnings": 0,
+  "lostWarnings": 0,
+  "decision": "accepted",
+  "reasons": []
+}

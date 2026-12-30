@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"package_entry\",\"check\":\"none\",\"decision\":\"risk\",\"explanation\":\"入口 eslint-plugin-jest 以 require 方式被 .eslintrc.json 配置引用且出现在具体入口变更中，但无成员级变更与运行日志，无法核实具体绑定影响。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 474,
+    "output": 1103,
+    "total": 1577,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3468,
+  "bodyHash": "6437f7798162063ce148bcc35367f0bed1f8c5b0fa74ecb04e433fdf51a4b6ad",
+  "strippedHash": "8c5bb1e77b60036ca5857b24567ef7ff053631caf0cc5110daf6513a24617e24",
+  "bytes": 3103,
+  "ms": 20865
+}

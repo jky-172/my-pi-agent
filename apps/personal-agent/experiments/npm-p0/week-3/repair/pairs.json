@@ -1,0 +1,3377 @@
+{
+  "coverage": {
+    "primary": {
+      "planned": 30,
+      "previousCompleted": 21,
+      "currentCompleted": 25,
+      "recovered": 4,
+      "lost": 0
+    },
+    "groups": [
+      {
+        "group": "A",
+        "planned": 6,
+        "previousCompleted": 1,
+        "currentCompleted": 1,
+        "recovered": 0,
+        "lost": 0,
+        "retained": 1,
+        "unavailable": 5,
+        "recoveredHits": 0,
+        "lostHits": 0
+      },
+      {
+        "group": "B",
+        "planned": 6,
+        "previousCompleted": 6,
+        "currentCompleted": 6,
+        "recovered": 0,
+        "lost": 0,
+        "retained": 6,
+        "unavailable": 0,
+        "recoveredHits": 0,
+        "lostHits": 0
+      },
+      {
+        "group": "C",
+        "planned": 6,
+        "previousCompleted": 4,
+        "currentCompleted": 6,
+        "recovered": 2,
+        "lost": 0,
+        "retained": 4,
+        "unavailable": 0,
+        "recoveredHits": 2,
+        "lostHits": 0
+      },
+      {
+        "group": "D",
+        "planned": 6,
+        "previousCompleted": 6,
+        "currentCompleted": 6,
+        "recovered": 0,
+        "lost": 0,
+        "retained": 6,
+        "unavailable": 0,
+        "recoveredHits": 0,
+        "lostHits": 0
+      },
+      {
+        "group": "E",
+        "planned": 6,
+        "previousCompleted": 4,
+        "currentCompleted": 6,
+        "recovered": 2,
+        "lost": 0,
+        "retained": 4,
+        "unavailable": 0,
+        "recoveredHits": 1,
+        "lostHits": 0
+      },
+      {
+        "group": "R",
+        "planned": 6,
+        "previousCompleted": 6,
+        "currentCompleted": 6,
+        "recovered": 0,
+        "lost": 0,
+        "retained": 6,
+        "unavailable": 0,
+        "recoveredHits": 0,
+        "lostHits": 0
+      }
+    ],
+    "rows": [
+      {
+        "caseId": "js-wacz",
+        "group": "A",
+        "transition": "unavailable",
+        "kind": "import",
+        "complete": true,
+        "previous": {
+          "status": "unsupported",
+          "reason": "no_ts_named_import",
+          "decision": "unknown",
+          "top3": false
+        },
+        "current": {
+          "status": "unsupported",
+          "reason": "no_ts_named_import",
+          "decision": "unknown",
+          "top3": false
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "js-wacz",
+        "group": "B",
+        "transition": "retained",
+        "kind": "call",
+        "complete": true,
+        "previous": {
+          "status": "completed",
+          "reason": "bound_package_change",
+          "decision": "risk",
+          "top3": true
+        },
+        "current": {
+          "status": "completed",
+          "reason": "bound_package_change",
+          "decision": "risk",
+          "top3": true
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "js-wacz",
+        "group": "C",
+        "transition": "recovered",
+        "kind": "call",
+        "complete": true,
+        "previous": {
+          "status": "failed",
+          "reason": "invalid_choice",
+          "decision": "unknown",
+          "top3": false
+        },
+        "current": {
+          "status": "completed",
+          "reason": "package_entry",
+          "decision": "risk",
+          "top3": true
+        },
+        "gainedLines": [
+          {
+            "file": "index.js",
+            "line": 222,
+            "column": 28,
+            "kind": "call",
+            "entry": "glob",
+            "exportName": "default",
+            "members": [
+              "sync"
+            ]
+          },
+          {
+            "file": "index.test.js",
+            "line": 241,
+            "column": 27,
+            "kind": "call",
+            "entry": "glob",
+            "exportName": "default",
+            "members": [
+              "sync"
+            ]
+          }
+        ],
+        "lostLines": []
+      },
+      {
+        "caseId": "js-wacz",
+        "group": "D",
+        "transition": "retained",
+        "kind": "diagnostic",
+        "complete": true,
+        "previous": {
+          "status": "completed",
+          "reason": "repeated_new_diagnostic",
+          "decision": "regression",
+          "top3": true
+        },
+        "current": {
+          "status": "completed",
+          "reason": "repeated_new_diagnostic",
+          "decision": "regression",
+          "top3": true
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "js-wacz",
+        "group": "E",
+        "transition": "recovered",
+        "kind": "diagnostic",
+        "complete": true,
+        "previous": {
+          "status": "not_run",
+          "reason": "missing_C",
+          "decision": "unknown",
+          "top3": false
+        },
+        "current": {
+          "status": "completed",
+          "reason": "verified_public_diagnostic",
+          "decision": "regression",
+          "top3": true
+        },
+        "gainedLines": [
+          {
+            "file": "index.js",
+            "line": 9,
+            "column": 8,
+            "kind": "diagnostic",
+            "entry": "",
+            "exportName": "",
+            "members": []
+          }
+        ],
+        "lostLines": []
+      },
+      {
+        "caseId": "js-wacz",
+        "group": "R",
+        "transition": "retained",
+        "kind": "call",
+        "complete": true,
+        "previous": {
+          "status": "completed",
+          "reason": "bound_package_change",
+          "decision": "risk",
+          "top3": true
+        },
+        "current": {
+          "status": "completed",
+          "reason": "bound_package_change",
+          "decision": "risk",
+          "top3": true
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "setup-go",
+        "group": "A",
+        "transition": "unavailable",
+        "kind": "import",
+        "complete": false,
+        "previous": {
+          "status": "unsupported",
+          "reason": "no_ts_named_import",
+          "decision": "unknown",
+          "top3": null
+        },
+        "current": {
+          "status": "unsupported",
+          "reason": "no_ts_named_import",
+          "decision": "unknown",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "setup-go",
+        "group": "B",
+        "transition": "retained",
+        "kind": "call",
+        "complete": false,
+        "previous": {
+          "status": "completed",
+          "reason": "usage_without_proven_removal",
+          "decision": "unknown",
+          "top3": null
+        },
+        "current": {
+          "status": "completed",
+          "reason": "usage_without_proven_removal",
+          "decision": "unknown",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "setup-go",
+        "group": "C",
+        "transition": "retained",
+        "kind": "call",
+        "complete": false,
+        "previous": {
+          "status": "completed",
+          "reason": "abstain",
+          "decision": "unknown",
+          "top3": null
+        },
+        "current": {
+          "status": "completed",
+          "reason": "abstain",
+          "decision": "unknown",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "setup-go",
+        "group": "D",
+        "transition": "retained",
+        "kind": "diagnostic",
+        "complete": false,
+        "previous": {
+          "status": "completed",
+          "reason": "no_new_diagnostic",
+          "decision": "unknown",
+          "top3": null
+        },
+        "current": {
+          "status": "completed",
+          "reason": "no_new_diagnostic",
+          "decision": "unknown",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "setup-go",
+        "group": "E",
+        "transition": "retained",
+        "kind": "diagnostic",
+        "complete": false,
+        "previous": {
+          "status": "completed",
+          "reason": "public_check_only",
+          "decision": "passed",
+          "top3": null
+        },
+        "current": {
+          "status": "completed",
+          "reason": "public_check_only",
+          "decision": "passed",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "setup-go",
+        "group": "R",
+        "transition": "retained",
+        "kind": "call",
+        "complete": false,
+        "previous": {
+          "status": "completed",
+          "reason": "usage_without_proven_removal",
+          "decision": "unknown",
+          "top3": null
+        },
+        "current": {
+          "status": "completed",
+          "reason": "usage_without_proven_removal",
+          "decision": "unknown",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "checkout",
+        "group": "A",
+        "transition": "unavailable",
+        "kind": "import",
+        "complete": true,
+        "previous": {
+          "status": "unsupported",
+          "reason": "no_ts_named_import",
+          "decision": "unknown",
+          "top3": null
+        },
+        "current": {
+          "status": "unsupported",
+          "reason": "no_ts_named_import",
+          "decision": "unknown",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "checkout",
+        "group": "B",
+        "transition": "retained",
+        "kind": "call",
+        "complete": true,
+        "previous": {
+          "status": "completed",
+          "reason": "configuration_only",
+          "decision": "unknown",
+          "top3": null
+        },
+        "current": {
+          "status": "completed",
+          "reason": "configuration_only",
+          "decision": "unknown",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "checkout",
+        "group": "C",
+        "transition": "retained",
+        "kind": "call",
+        "complete": true,
+        "previous": {
+          "status": "completed",
+          "reason": "abstain",
+          "decision": "unknown",
+          "top3": null
+        },
+        "current": {
+          "status": "completed",
+          "reason": "abstain",
+          "decision": "unknown",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "checkout",
+        "group": "D",
+        "transition": "retained",
+        "kind": "diagnostic",
+        "complete": false,
+        "previous": {
+          "status": "completed",
+          "reason": "ENOTCACHED",
+          "decision": "unknown",
+          "top3": null
+        },
+        "current": {
+          "status": "completed",
+          "reason": "ENOTCACHED",
+          "decision": "unknown",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "checkout",
+        "group": "E",
+        "transition": "retained",
+        "kind": "diagnostic",
+        "complete": false,
+        "previous": {
+          "status": "completed",
+          "reason": "abstain",
+          "decision": "unknown",
+          "top3": null
+        },
+        "current": {
+          "status": "completed",
+          "reason": "abstain",
+          "decision": "unknown",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "checkout",
+        "group": "R",
+        "transition": "retained",
+        "kind": "call",
+        "complete": true,
+        "previous": {
+          "status": "completed",
+          "reason": "configuration_only",
+          "decision": "unknown",
+          "top3": null
+        },
+        "current": {
+          "status": "completed",
+          "reason": "configuration_only",
+          "decision": "unknown",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "setup-python",
+        "group": "A",
+        "transition": "unavailable",
+        "kind": "import",
+        "complete": false,
+        "previous": {
+          "status": "unsupported",
+          "reason": "no_ts_named_import",
+          "decision": "unknown",
+          "top3": null
+        },
+        "current": {
+          "status": "unsupported",
+          "reason": "no_ts_named_import",
+          "decision": "unknown",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "setup-python",
+        "group": "B",
+        "transition": "retained",
+        "kind": "call",
+        "complete": false,
+        "previous": {
+          "status": "completed",
+          "reason": "usage_without_proven_removal",
+          "decision": "unknown",
+          "top3": null
+        },
+        "current": {
+          "status": "completed",
+          "reason": "usage_without_proven_removal",
+          "decision": "unknown",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "setup-python",
+        "group": "C",
+        "transition": "retained",
+        "kind": "call",
+        "complete": false,
+        "previous": {
+          "status": "completed",
+          "reason": "unsupported_static",
+          "decision": "unknown",
+          "top3": null
+        },
+        "current": {
+          "status": "completed",
+          "reason": "abstain",
+          "decision": "unknown",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "setup-python",
+        "group": "D",
+        "transition": "retained",
+        "kind": "diagnostic",
+        "complete": false,
+        "previous": {
+          "status": "completed",
+          "reason": "no_new_diagnostic",
+          "decision": "unknown",
+          "top3": null
+        },
+        "current": {
+          "status": "completed",
+          "reason": "no_new_diagnostic",
+          "decision": "unknown",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "setup-python",
+        "group": "E",
+        "transition": "retained",
+        "kind": "diagnostic",
+        "complete": false,
+        "previous": {
+          "status": "completed",
+          "reason": "unsupported_execution",
+          "decision": "unknown",
+          "top3": null
+        },
+        "current": {
+          "status": "completed",
+          "reason": "public_check_only",
+          "decision": "passed",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "setup-python",
+        "group": "R",
+        "transition": "retained",
+        "kind": "call",
+        "complete": false,
+        "previous": {
+          "status": "completed",
+          "reason": "usage_without_proven_removal",
+          "decision": "unknown",
+          "top3": null
+        },
+        "current": {
+          "status": "completed",
+          "reason": "usage_without_proven_removal",
+          "decision": "unknown",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "setup-node",
+        "group": "A",
+        "transition": "retained",
+        "kind": "import",
+        "complete": true,
+        "previous": {
+          "status": "completed",
+          "reason": "no_verified_named_import",
+          "decision": "unknown",
+          "top3": false
+        },
+        "current": {
+          "status": "completed",
+          "reason": "no_verified_named_import",
+          "decision": "unknown",
+          "top3": false
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "setup-node",
+        "group": "B",
+        "transition": "retained",
+        "kind": "call",
+        "complete": true,
+        "previous": {
+          "status": "completed",
+          "reason": "usage_without_proven_removal",
+          "decision": "unknown",
+          "top3": true
+        },
+        "current": {
+          "status": "completed",
+          "reason": "usage_without_proven_removal",
+          "decision": "unknown",
+          "top3": true
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "setup-node",
+        "group": "C",
+        "transition": "recovered",
+        "kind": "call",
+        "complete": true,
+        "previous": {
+          "status": "failed",
+          "reason": "lookup_refused",
+          "decision": "unknown",
+          "top3": false
+        },
+        "current": {
+          "status": "completed",
+          "reason": "abstain",
+          "decision": "unknown",
+          "top3": true
+        },
+        "gainedLines": [
+          {
+            "file": "src/distributions/base-distribution.ts",
+            "line": 175,
+            "column": 40,
+            "kind": "call",
+            "entry": "uuid",
+            "exportName": "v4",
+            "members": []
+          }
+        ],
+        "lostLines": []
+      },
+      {
+        "caseId": "setup-node",
+        "group": "D",
+        "transition": "retained",
+        "kind": "diagnostic",
+        "complete": false,
+        "previous": {
+          "status": "completed",
+          "reason": "no_new_diagnostic",
+          "decision": "unknown",
+          "top3": null
+        },
+        "current": {
+          "status": "completed",
+          "reason": "no_new_diagnostic",
+          "decision": "unknown",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "setup-node",
+        "group": "E",
+        "transition": "recovered",
+        "kind": "diagnostic",
+        "complete": false,
+        "previous": {
+          "status": "not_run",
+          "reason": "missing_C",
+          "decision": "unknown",
+          "top3": null
+        },
+        "current": {
+          "status": "completed",
+          "reason": "public_check_only",
+          "decision": "passed",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "setup-node",
+        "group": "R",
+        "transition": "retained",
+        "kind": "call",
+        "complete": true,
+        "previous": {
+          "status": "completed",
+          "reason": "usage_without_proven_removal",
+          "decision": "unknown",
+          "top3": true
+        },
+        "current": {
+          "status": "completed",
+          "reason": "usage_without_proven_removal",
+          "decision": "unknown",
+          "top3": true
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "stale",
+        "group": "A",
+        "transition": "unavailable",
+        "kind": "import",
+        "complete": true,
+        "previous": {
+          "status": "unsupported",
+          "reason": "no_ts_named_import",
+          "decision": "unknown",
+          "top3": null
+        },
+        "current": {
+          "status": "unsupported",
+          "reason": "no_ts_named_import",
+          "decision": "unknown",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "stale",
+        "group": "B",
+        "transition": "retained",
+        "kind": "call",
+        "complete": true,
+        "previous": {
+          "status": "completed",
+          "reason": "no_direct_binding",
+          "decision": "unknown",
+          "top3": null
+        },
+        "current": {
+          "status": "completed",
+          "reason": "no_direct_binding",
+          "decision": "unknown",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "stale",
+        "group": "C",
+        "transition": "retained",
+        "kind": "call",
+        "complete": true,
+        "previous": {
+          "status": "completed",
+          "reason": "abstain",
+          "decision": "unknown",
+          "top3": null
+        },
+        "current": {
+          "status": "completed",
+          "reason": "abstain",
+          "decision": "unknown",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "stale",
+        "group": "D",
+        "transition": "retained",
+        "kind": "diagnostic",
+        "complete": false,
+        "previous": {
+          "status": "completed",
+          "reason": "no_new_diagnostic",
+          "decision": "unknown",
+          "top3": null
+        },
+        "current": {
+          "status": "completed",
+          "reason": "no_new_diagnostic",
+          "decision": "unknown",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "stale",
+        "group": "E",
+        "transition": "retained",
+        "kind": "diagnostic",
+        "complete": false,
+        "previous": {
+          "status": "completed",
+          "reason": "abstain",
+          "decision": "unknown",
+          "top3": null
+        },
+        "current": {
+          "status": "completed",
+          "reason": "abstain",
+          "decision": "unknown",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      },
+      {
+        "caseId": "stale",
+        "group": "R",
+        "transition": "retained",
+        "kind": "call",
+        "complete": true,
+        "previous": {
+          "status": "completed",
+          "reason": "no_direct_binding",
+          "decision": "unknown",
+          "top3": null
+        },
+        "current": {
+          "status": "completed",
+          "reason": "no_direct_binding",
+          "decision": "unknown",
+          "top3": null
+        },
+        "gainedLines": [],
+        "lostLines": []
+      }
+    ]
+  },
+  "pairs": [
+    {
+      "pair": "C/B",
+      "kind": "call",
+      "rows": [
+        {
+          "caseId": "js-wacz",
+          "upstream": "isaacs/node-glob",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "risk",
+          "nextDecision": "risk",
+          "complete": true,
+          "baseTop3": true,
+          "nextTop3": true,
+          "result": "tie",
+          "gainedLines": [
+            {
+              "file": "index.test.js",
+              "line": 241,
+              "column": 27,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            }
+          ],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 0,
+          "nextIssues": 0
+        },
+        {
+          "caseId": "setup-go",
+          "upstream": "npm/node-semver",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": false,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [
+            {
+              "file": "src/installer.ts",
+              "line": 478,
+              "column": 32,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "prerelease"
+              ]
+            }
+          ],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "checkout",
+          "upstream": "jest-community/eslint-plugin-jest",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": true,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "setup-python",
+          "upstream": "npm/node-semver",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": false,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [
+            {
+              "file": "src/utils.ts",
+              "line": 68,
+              "column": 47,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "validRange"
+              ]
+            }
+          ],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "setup-node",
+          "upstream": "uuidjs/uuid",
+          "common": true,
+          "tsNamed": true,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": true,
+          "baseTop3": true,
+          "nextTop3": true,
+          "result": "tie",
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "stale",
+          "upstream": "npm/node-semver",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": true,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        }
+      ],
+      "planned": {
+        "cases": 6,
+        "gainedLines": 2,
+        "lostLines": 0,
+        "gainedSites": 0,
+        "lostSites": 1,
+        "baseCompleted": 6,
+        "nextCompleted": 6,
+        "bothCompleted": 6,
+        "complete": {
+          "cases": 4,
+          "gainedLines": 1,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "partial": {
+          "cases": 2,
+          "gainedLines": 1,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 1
+        },
+        "eligible": 2,
+        "baseHits": 2,
+        "nextHits": 2,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "coverageWins": 0,
+        "coverageLosses": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0
+      },
+      "common": {
+        "cases": 6,
+        "gainedLines": 2,
+        "lostLines": 0,
+        "gainedSites": 0,
+        "lostSites": 1,
+        "baseCompleted": 6,
+        "nextCompleted": 6,
+        "bothCompleted": 6,
+        "complete": {
+          "cases": 4,
+          "gainedLines": 1,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "partial": {
+          "cases": 2,
+          "gainedLines": 1,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 1
+        },
+        "eligible": 2,
+        "baseHits": 2,
+        "nextHits": 2,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "coverageWins": 0,
+        "coverageLosses": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0
+      },
+      "paired": {
+        "cases": 6,
+        "gainedLines": 2,
+        "lostLines": 0,
+        "gainedSites": 0,
+        "lostSites": 1,
+        "baseCompleted": 6,
+        "nextCompleted": 6,
+        "bothCompleted": 6,
+        "complete": {
+          "cases": 4,
+          "gainedLines": 1,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "partial": {
+          "cases": 2,
+          "gainedLines": 1,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 1
+        },
+        "eligible": 2,
+        "baseHits": 2,
+        "nextHits": 2,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "coverageWins": 0,
+        "coverageLosses": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0
+      },
+      "tsNamed": null
+    },
+    {
+      "pair": "C-first/B",
+      "kind": "call",
+      "rows": [
+        {
+          "caseId": "js-wacz",
+          "upstream": "isaacs/node-glob",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "risk",
+          "nextDecision": "unknown",
+          "complete": true,
+          "baseTop3": true,
+          "nextTop3": true,
+          "result": "tie",
+          "gainedLines": [
+            {
+              "file": "index.test.js",
+              "line": 241,
+              "column": 27,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            }
+          ],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 0,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "setup-go",
+          "upstream": "npm/node-semver",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": false,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [
+            {
+              "file": "src/installer.ts",
+              "line": 478,
+              "column": 32,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "prerelease"
+              ]
+            }
+          ],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "checkout",
+          "upstream": "jest-community/eslint-plugin-jest",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": true,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "setup-python",
+          "upstream": "npm/node-semver",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": false,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [
+            {
+              "file": "src/utils.ts",
+              "line": 68,
+              "column": 47,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "validRange"
+              ]
+            }
+          ],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "setup-node",
+          "upstream": "uuidjs/uuid",
+          "common": true,
+          "tsNamed": true,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": true,
+          "baseTop3": true,
+          "nextTop3": true,
+          "result": "tie",
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "stale",
+          "upstream": "npm/node-semver",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": true,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        }
+      ],
+      "planned": {
+        "cases": 6,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "gainedSites": 0,
+        "lostSites": 2,
+        "baseCompleted": 6,
+        "nextCompleted": 6,
+        "bothCompleted": 6,
+        "complete": {
+          "cases": 4,
+          "gainedLines": 1,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "partial": {
+          "cases": 2,
+          "gainedLines": 0,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 2
+        },
+        "eligible": 2,
+        "baseHits": 2,
+        "nextHits": 2,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "coverageWins": 0,
+        "coverageLosses": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0
+      },
+      "common": {
+        "cases": 6,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "gainedSites": 0,
+        "lostSites": 2,
+        "baseCompleted": 6,
+        "nextCompleted": 6,
+        "bothCompleted": 6,
+        "complete": {
+          "cases": 4,
+          "gainedLines": 1,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "partial": {
+          "cases": 2,
+          "gainedLines": 0,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 2
+        },
+        "eligible": 2,
+        "baseHits": 2,
+        "nextHits": 2,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "coverageWins": 0,
+        "coverageLosses": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0
+      },
+      "paired": {
+        "cases": 6,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "gainedSites": 0,
+        "lostSites": 2,
+        "baseCompleted": 6,
+        "nextCompleted": 6,
+        "bothCompleted": 6,
+        "complete": {
+          "cases": 4,
+          "gainedLines": 1,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "partial": {
+          "cases": 2,
+          "gainedLines": 0,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 2
+        },
+        "eligible": 2,
+        "baseHits": 2,
+        "nextHits": 2,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "coverageWins": 0,
+        "coverageLosses": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0
+      },
+      "tsNamed": null
+    },
+    {
+      "pair": "control/C-first",
+      "kind": "call",
+      "rows": [
+        {
+          "caseId": "js-wacz",
+          "upstream": "isaacs/node-glob",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "risk",
+          "complete": true,
+          "baseTop3": true,
+          "nextTop3": true,
+          "result": "tie",
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 0
+        },
+        {
+          "caseId": "setup-go",
+          "upstream": "npm/node-semver",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": false,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "checkout",
+          "upstream": "jest-community/eslint-plugin-jest",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": true,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "setup-python",
+          "upstream": "npm/node-semver",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": false,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "setup-node",
+          "upstream": "uuidjs/uuid",
+          "common": true,
+          "tsNamed": true,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": true,
+          "baseTop3": true,
+          "nextTop3": true,
+          "result": "tie",
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "stale",
+          "upstream": "npm/node-semver",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": true,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        }
+      ],
+      "planned": {
+        "cases": 6,
+        "gainedLines": 0,
+        "lostLines": 0,
+        "gainedSites": 0,
+        "lostSites": 0,
+        "baseCompleted": 6,
+        "nextCompleted": 6,
+        "bothCompleted": 6,
+        "complete": {
+          "cases": 4,
+          "gainedLines": 0,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "partial": {
+          "cases": 2,
+          "gainedLines": 0,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "eligible": 2,
+        "baseHits": 2,
+        "nextHits": 2,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "coverageWins": 0,
+        "coverageLosses": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0
+      },
+      "common": {
+        "cases": 6,
+        "gainedLines": 0,
+        "lostLines": 0,
+        "gainedSites": 0,
+        "lostSites": 0,
+        "baseCompleted": 6,
+        "nextCompleted": 6,
+        "bothCompleted": 6,
+        "complete": {
+          "cases": 4,
+          "gainedLines": 0,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "partial": {
+          "cases": 2,
+          "gainedLines": 0,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "eligible": 2,
+        "baseHits": 2,
+        "nextHits": 2,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "coverageWins": 0,
+        "coverageLosses": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0
+      },
+      "paired": {
+        "cases": 6,
+        "gainedLines": 0,
+        "lostLines": 0,
+        "gainedSites": 0,
+        "lostSites": 0,
+        "baseCompleted": 6,
+        "nextCompleted": 6,
+        "bothCompleted": 6,
+        "complete": {
+          "cases": 4,
+          "gainedLines": 0,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "partial": {
+          "cases": 2,
+          "gainedLines": 0,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "eligible": 2,
+        "baseHits": 2,
+        "nextHits": 2,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "coverageWins": 0,
+        "coverageLosses": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0
+      },
+      "tsNamed": null
+    },
+    {
+      "pair": "C/control",
+      "kind": "call",
+      "rows": [
+        {
+          "caseId": "js-wacz",
+          "upstream": "isaacs/node-glob",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "risk",
+          "nextDecision": "risk",
+          "complete": true,
+          "baseTop3": true,
+          "nextTop3": true,
+          "result": "tie",
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 0,
+          "nextIssues": 0
+        },
+        {
+          "caseId": "setup-go",
+          "upstream": "npm/node-semver",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": false,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "setup-python",
+          "upstream": "npm/node-semver",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": false,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [
+            {
+              "file": "src/utils.ts",
+              "line": 68,
+              "column": 47,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "validRange"
+              ]
+            }
+          ],
+          "lostLines": [],
+          "gainedSites": [
+            {
+              "file": "src/utils.ts",
+              "line": 68,
+              "column": 47,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "validRange"
+              ]
+            }
+          ],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "setup-node",
+          "upstream": "uuidjs/uuid",
+          "common": true,
+          "tsNamed": true,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": true,
+          "baseTop3": true,
+          "nextTop3": true,
+          "result": "tie",
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        }
+      ],
+      "planned": {
+        "cases": 4,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "gainedSites": 1,
+        "lostSites": 0,
+        "baseCompleted": 4,
+        "nextCompleted": 4,
+        "bothCompleted": 4,
+        "complete": {
+          "cases": 2,
+          "gainedLines": 0,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "partial": {
+          "cases": 2,
+          "gainedLines": 1,
+          "lostLines": 0,
+          "gainedSites": 1,
+          "lostSites": 0
+        },
+        "eligible": 2,
+        "baseHits": 2,
+        "nextHits": 2,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "coverageWins": 0,
+        "coverageLosses": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0
+      },
+      "common": {
+        "cases": 4,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "gainedSites": 1,
+        "lostSites": 0,
+        "baseCompleted": 4,
+        "nextCompleted": 4,
+        "bothCompleted": 4,
+        "complete": {
+          "cases": 2,
+          "gainedLines": 0,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "partial": {
+          "cases": 2,
+          "gainedLines": 1,
+          "lostLines": 0,
+          "gainedSites": 1,
+          "lostSites": 0
+        },
+        "eligible": 2,
+        "baseHits": 2,
+        "nextHits": 2,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "coverageWins": 0,
+        "coverageLosses": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0
+      },
+      "paired": {
+        "cases": 4,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "gainedSites": 1,
+        "lostSites": 0,
+        "baseCompleted": 4,
+        "nextCompleted": 4,
+        "bothCompleted": 4,
+        "complete": {
+          "cases": 2,
+          "gainedLines": 0,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "partial": {
+          "cases": 2,
+          "gainedLines": 1,
+          "lostLines": 0,
+          "gainedSites": 1,
+          "lostSites": 0
+        },
+        "eligible": 2,
+        "baseHits": 2,
+        "nextHits": 2,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "coverageWins": 0,
+        "coverageLosses": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0
+      },
+      "tsNamed": null
+    },
+    {
+      "pair": "E/C",
+      "kind": "call",
+      "rows": [
+        {
+          "caseId": "js-wacz",
+          "upstream": "isaacs/node-glob",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "risk",
+          "nextDecision": "regression",
+          "complete": true,
+          "baseTop3": true,
+          "nextTop3": true,
+          "result": "tie",
+          "gainedLines": [],
+          "lostLines": [
+            {
+              "file": "index.test.js",
+              "line": 241,
+              "column": 27,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            }
+          ],
+          "gainedSites": [],
+          "lostSites": [
+            {
+              "file": "index.test.js",
+              "line": 241,
+              "column": 27,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            }
+          ],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 0,
+          "nextIssues": 0
+        },
+        {
+          "caseId": "setup-go",
+          "upstream": "npm/node-semver",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "passed",
+          "complete": false,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "checkout",
+          "upstream": "jest-community/eslint-plugin-jest",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": true,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "setup-python",
+          "upstream": "npm/node-semver",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "passed",
+          "complete": false,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [
+            {
+              "file": "src/utils.ts",
+              "line": 68,
+              "column": 47,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "validRange"
+              ]
+            }
+          ],
+          "gainedSites": [],
+          "lostSites": [
+            {
+              "file": "src/utils.ts",
+              "line": 68,
+              "column": 47,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "validRange"
+              ]
+            }
+          ],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "setup-node",
+          "upstream": "uuidjs/uuid",
+          "common": true,
+          "tsNamed": true,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "passed",
+          "complete": true,
+          "baseTop3": true,
+          "nextTop3": true,
+          "result": "tie",
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 0
+        },
+        {
+          "caseId": "stale",
+          "upstream": "npm/node-semver",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": true,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        }
+      ],
+      "planned": {
+        "cases": 6,
+        "gainedLines": 0,
+        "lostLines": 2,
+        "gainedSites": 0,
+        "lostSites": 2,
+        "baseCompleted": 6,
+        "nextCompleted": 6,
+        "bothCompleted": 6,
+        "complete": {
+          "cases": 4,
+          "gainedLines": 0,
+          "lostLines": 1,
+          "gainedSites": 0,
+          "lostSites": 1
+        },
+        "partial": {
+          "cases": 2,
+          "gainedLines": 0,
+          "lostLines": 1,
+          "gainedSites": 0,
+          "lostSites": 1
+        },
+        "eligible": 2,
+        "baseHits": 2,
+        "nextHits": 2,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "coverageWins": 0,
+        "coverageLosses": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0
+      },
+      "common": {
+        "cases": 6,
+        "gainedLines": 0,
+        "lostLines": 2,
+        "gainedSites": 0,
+        "lostSites": 2,
+        "baseCompleted": 6,
+        "nextCompleted": 6,
+        "bothCompleted": 6,
+        "complete": {
+          "cases": 4,
+          "gainedLines": 0,
+          "lostLines": 1,
+          "gainedSites": 0,
+          "lostSites": 1
+        },
+        "partial": {
+          "cases": 2,
+          "gainedLines": 0,
+          "lostLines": 1,
+          "gainedSites": 0,
+          "lostSites": 1
+        },
+        "eligible": 2,
+        "baseHits": 2,
+        "nextHits": 2,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "coverageWins": 0,
+        "coverageLosses": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0
+      },
+      "paired": {
+        "cases": 6,
+        "gainedLines": 0,
+        "lostLines": 2,
+        "gainedSites": 0,
+        "lostSites": 2,
+        "baseCompleted": 6,
+        "nextCompleted": 6,
+        "bothCompleted": 6,
+        "complete": {
+          "cases": 4,
+          "gainedLines": 0,
+          "lostLines": 1,
+          "gainedSites": 0,
+          "lostSites": 1
+        },
+        "partial": {
+          "cases": 2,
+          "gainedLines": 0,
+          "lostLines": 1,
+          "gainedSites": 0,
+          "lostSites": 1
+        },
+        "eligible": 2,
+        "baseHits": 2,
+        "nextHits": 2,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "coverageWins": 0,
+        "coverageLosses": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0
+      },
+      "tsNamed": null
+    },
+    {
+      "pair": "E/D",
+      "kind": "diagnostic",
+      "rows": [
+        {
+          "caseId": "js-wacz",
+          "upstream": "isaacs/node-glob",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "regression",
+          "nextDecision": "regression",
+          "complete": true,
+          "baseTop3": true,
+          "nextTop3": true,
+          "result": "tie",
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 0,
+          "nextIssues": 0
+        },
+        {
+          "caseId": "setup-go",
+          "upstream": "npm/node-semver",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "passed",
+          "complete": false,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "checkout",
+          "upstream": "jest-community/eslint-plugin-jest",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": false,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "setup-python",
+          "upstream": "npm/node-semver",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "passed",
+          "complete": false,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "setup-node",
+          "upstream": "uuidjs/uuid",
+          "common": true,
+          "tsNamed": true,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "passed",
+          "complete": false,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 0
+        },
+        {
+          "caseId": "stale",
+          "upstream": "npm/node-semver",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": false,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        }
+      ],
+      "planned": {
+        "cases": 6,
+        "gainedLines": 0,
+        "lostLines": 0,
+        "gainedSites": 0,
+        "lostSites": 0,
+        "baseCompleted": 6,
+        "nextCompleted": 6,
+        "bothCompleted": 6,
+        "complete": {
+          "cases": 1,
+          "gainedLines": 0,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "partial": {
+          "cases": 5,
+          "gainedLines": 0,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "eligible": 1,
+        "baseHits": 1,
+        "nextHits": 1,
+        "macroNetRate": {
+          "upstreams": 1,
+          "value": 0
+        },
+        "wins": 0,
+        "ties": 1,
+        "losses": 0,
+        "net": 0,
+        "coverageWins": 0,
+        "coverageLosses": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0
+      },
+      "common": {
+        "cases": 6,
+        "gainedLines": 0,
+        "lostLines": 0,
+        "gainedSites": 0,
+        "lostSites": 0,
+        "baseCompleted": 6,
+        "nextCompleted": 6,
+        "bothCompleted": 6,
+        "complete": {
+          "cases": 1,
+          "gainedLines": 0,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "partial": {
+          "cases": 5,
+          "gainedLines": 0,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "eligible": 1,
+        "baseHits": 1,
+        "nextHits": 1,
+        "macroNetRate": {
+          "upstreams": 1,
+          "value": 0
+        },
+        "wins": 0,
+        "ties": 1,
+        "losses": 0,
+        "net": 0,
+        "coverageWins": 0,
+        "coverageLosses": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0
+      },
+      "paired": {
+        "cases": 6,
+        "gainedLines": 0,
+        "lostLines": 0,
+        "gainedSites": 0,
+        "lostSites": 0,
+        "baseCompleted": 6,
+        "nextCompleted": 6,
+        "bothCompleted": 6,
+        "complete": {
+          "cases": 1,
+          "gainedLines": 0,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "partial": {
+          "cases": 5,
+          "gainedLines": 0,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "eligible": 1,
+        "baseHits": 1,
+        "nextHits": 1,
+        "macroNetRate": {
+          "upstreams": 1,
+          "value": 0
+        },
+        "wins": 0,
+        "ties": 1,
+        "losses": 0,
+        "net": 0,
+        "coverageWins": 0,
+        "coverageLosses": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0
+      },
+      "tsNamed": null
+    },
+    {
+      "pair": "B/A",
+      "kind": "import",
+      "rows": [
+        {
+          "caseId": "js-wacz",
+          "upstream": "isaacs/node-glob",
+          "common": false,
+          "tsNamed": false,
+          "transition": "recovered",
+          "baseStatus": "unsupported",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "risk",
+          "complete": true,
+          "baseTop3": false,
+          "nextTop3": true,
+          "result": "win",
+          "gainedLines": [
+            {
+              "file": "index.js",
+              "line": 9,
+              "column": 8,
+              "kind": "import",
+              "entry": "glob",
+              "exportName": "default",
+              "members": []
+            },
+            {
+              "file": "index.test.js",
+              "line": 9,
+              "column": 8,
+              "kind": "import",
+              "entry": "glob",
+              "exportName": "default",
+              "members": []
+            }
+          ],
+          "lostLines": [],
+          "gainedSites": [
+            {
+              "file": "index.js",
+              "line": 9,
+              "column": 8,
+              "kind": "import",
+              "entry": "glob",
+              "exportName": "default",
+              "members": []
+            },
+            {
+              "file": "index.test.js",
+              "line": 9,
+              "column": 8,
+              "kind": "import",
+              "entry": "glob",
+              "exportName": "default",
+              "members": []
+            }
+          ],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": null,
+          "nextIssues": 0
+        },
+        {
+          "caseId": "setup-go",
+          "upstream": "npm/node-semver",
+          "common": false,
+          "tsNamed": false,
+          "transition": "recovered",
+          "baseStatus": "unsupported",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": false,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [
+            {
+              "file": "src/installer.ts",
+              "line": 4,
+              "column": 13,
+              "kind": "import",
+              "entry": "semver",
+              "exportName": "*",
+              "members": []
+            }
+          ],
+          "lostLines": [],
+          "gainedSites": [
+            {
+              "file": "src/installer.ts",
+              "line": 4,
+              "column": 13,
+              "kind": "import",
+              "entry": "semver",
+              "exportName": "*",
+              "members": []
+            }
+          ],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": null,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "checkout",
+          "upstream": "jest-community/eslint-plugin-jest",
+          "common": false,
+          "tsNamed": false,
+          "transition": "recovered",
+          "baseStatus": "unsupported",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": true,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": null,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "setup-python",
+          "upstream": "npm/node-semver",
+          "common": false,
+          "tsNamed": false,
+          "transition": "recovered",
+          "baseStatus": "unsupported",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": false,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [
+            {
+              "file": "src/utils.ts",
+              "line": 6,
+              "column": 13,
+              "kind": "import",
+              "entry": "semver",
+              "exportName": "*",
+              "members": []
+            }
+          ],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": null,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "setup-node",
+          "upstream": "uuidjs/uuid",
+          "common": true,
+          "tsNamed": true,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": true,
+          "baseTop3": false,
+          "nextTop3": true,
+          "result": "win",
+          "gainedLines": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 1,
+              "column": 9,
+              "kind": "import",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "lostLines": [],
+          "gainedSites": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 1,
+              "column": 9,
+              "kind": "import",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "stale",
+          "upstream": "npm/node-semver",
+          "common": false,
+          "tsNamed": false,
+          "transition": "recovered",
+          "baseStatus": "unsupported",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": true,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": null,
+          "nextIssues": 1
+        }
+      ],
+      "planned": {
+        "cases": 6,
+        "gainedLines": 4,
+        "lostLines": 0,
+        "gainedSites": 5,
+        "lostSites": 0,
+        "baseCompleted": 1,
+        "nextCompleted": 6,
+        "bothCompleted": 1,
+        "complete": {
+          "cases": 4,
+          "gainedLines": 3,
+          "lostLines": 0,
+          "gainedSites": 3,
+          "lostSites": 0
+        },
+        "partial": {
+          "cases": 2,
+          "gainedLines": 1,
+          "lostLines": 0,
+          "gainedSites": 2,
+          "lostSites": 0
+        },
+        "eligible": 2,
+        "baseHits": 0,
+        "nextHits": 2,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 1
+        },
+        "wins": 2,
+        "ties": 0,
+        "losses": 0,
+        "net": 2,
+        "coverageWins": 1,
+        "coverageLosses": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0
+      },
+      "common": {
+        "cases": 1,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "gainedSites": 1,
+        "lostSites": 0,
+        "baseCompleted": 1,
+        "nextCompleted": 1,
+        "bothCompleted": 1,
+        "complete": {
+          "cases": 1,
+          "gainedLines": 1,
+          "lostLines": 0,
+          "gainedSites": 1,
+          "lostSites": 0
+        },
+        "partial": {
+          "cases": 0,
+          "gainedLines": 0,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "eligible": 1,
+        "baseHits": 0,
+        "nextHits": 1,
+        "macroNetRate": {
+          "upstreams": 1,
+          "value": 1
+        },
+        "wins": 1,
+        "ties": 0,
+        "losses": 0,
+        "net": 1,
+        "coverageWins": 0,
+        "coverageLosses": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0
+      },
+      "paired": {
+        "cases": 1,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "gainedSites": 1,
+        "lostSites": 0,
+        "baseCompleted": 1,
+        "nextCompleted": 1,
+        "bothCompleted": 1,
+        "complete": {
+          "cases": 1,
+          "gainedLines": 1,
+          "lostLines": 0,
+          "gainedSites": 1,
+          "lostSites": 0
+        },
+        "partial": {
+          "cases": 0,
+          "gainedLines": 0,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "eligible": 1,
+        "baseHits": 0,
+        "nextHits": 1,
+        "macroNetRate": {
+          "upstreams": 1,
+          "value": 1
+        },
+        "wins": 1,
+        "ties": 0,
+        "losses": 0,
+        "net": 1,
+        "coverageWins": 0,
+        "coverageLosses": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0
+      },
+      "tsNamed": {
+        "cases": 1,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "gainedSites": 1,
+        "lostSites": 0,
+        "baseCompleted": 1,
+        "nextCompleted": 1,
+        "bothCompleted": 1,
+        "complete": {
+          "cases": 1,
+          "gainedLines": 1,
+          "lostLines": 0,
+          "gainedSites": 1,
+          "lostSites": 0
+        },
+        "partial": {
+          "cases": 0,
+          "gainedLines": 0,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "eligible": 1,
+        "baseHits": 0,
+        "nextHits": 1,
+        "macroNetRate": {
+          "upstreams": 1,
+          "value": 1
+        },
+        "wins": 1,
+        "ties": 0,
+        "losses": 0,
+        "net": 1,
+        "coverageWins": 0,
+        "coverageLosses": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0
+      }
+    },
+    {
+      "pair": "R/B",
+      "kind": "call",
+      "rows": [
+        {
+          "caseId": "js-wacz",
+          "upstream": "isaacs/node-glob",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "risk",
+          "nextDecision": "risk",
+          "complete": true,
+          "baseTop3": true,
+          "nextTop3": true,
+          "result": "tie",
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 0,
+          "nextIssues": 0
+        },
+        {
+          "caseId": "setup-go",
+          "upstream": "npm/node-semver",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": false,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [
+            {
+              "file": "src/installer.ts",
+              "line": 478,
+              "column": 32,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "prerelease"
+              ]
+            }
+          ],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "checkout",
+          "upstream": "jest-community/eslint-plugin-jest",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": true,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "setup-python",
+          "upstream": "npm/node-semver",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": false,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "setup-node",
+          "upstream": "uuidjs/uuid",
+          "common": true,
+          "tsNamed": true,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": true,
+          "baseTop3": true,
+          "nextTop3": true,
+          "result": "tie",
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        },
+        {
+          "caseId": "stale",
+          "upstream": "npm/node-semver",
+          "common": true,
+          "tsNamed": false,
+          "transition": "retained",
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "complete": true,
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1
+        }
+      ],
+      "planned": {
+        "cases": 6,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "gainedSites": 0,
+        "lostSites": 0,
+        "baseCompleted": 6,
+        "nextCompleted": 6,
+        "bothCompleted": 6,
+        "complete": {
+          "cases": 4,
+          "gainedLines": 0,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "partial": {
+          "cases": 2,
+          "gainedLines": 1,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "eligible": 2,
+        "baseHits": 2,
+        "nextHits": 2,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "coverageWins": 0,
+        "coverageLosses": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0
+      },
+      "common": {
+        "cases": 6,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "gainedSites": 0,
+        "lostSites": 0,
+        "baseCompleted": 6,
+        "nextCompleted": 6,
+        "bothCompleted": 6,
+        "complete": {
+          "cases": 4,
+          "gainedLines": 0,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "partial": {
+          "cases": 2,
+          "gainedLines": 1,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "eligible": 2,
+        "baseHits": 2,
+        "nextHits": 2,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "coverageWins": 0,
+        "coverageLosses": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0
+      },
+      "paired": {
+        "cases": 6,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "gainedSites": 0,
+        "lostSites": 0,
+        "baseCompleted": 6,
+        "nextCompleted": 6,
+        "bothCompleted": 6,
+        "complete": {
+          "cases": 4,
+          "gainedLines": 0,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "partial": {
+          "cases": 2,
+          "gainedLines": 1,
+          "lostLines": 0,
+          "gainedSites": 0,
+          "lostSites": 0
+        },
+        "eligible": 2,
+        "baseHits": 2,
+        "nextHits": 2,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "coverageWins": 0,
+        "coverageLosses": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0
+      },
+      "tsNamed": null
+    }
+  ],
+  "tools": {
+    "planned": 6,
+    "lookups": 8,
+    "queried": 4,
+    "reused": 2,
+    "invalidSelector": 0,
+    "lookupRefused": 0,
+    "paired": 4,
+    "incomplete": 0,
+    "changed": 1,
+    "unchanged": 3,
+    "outsidePool": 0,
+    "rows": [
+      {
+        "caseId": "js-wacz",
+        "lookups": 1,
+        "state": "queried",
+        "controlStatus": "completed",
+        "finalStatus": "completed",
+        "reason": "package_entry",
+        "paired": true,
+        "changed": false,
+        "poolLines": 4,
+        "first": [
+          1,
+          2,
+          4
+        ],
+        "control": [
+          1,
+          2,
+          4
+        ],
+        "final": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "caseId": "setup-go",
+        "lookups": 3,
+        "state": "queried",
+        "controlStatus": "completed",
+        "finalStatus": "completed",
+        "reason": "abstain",
+        "paired": true,
+        "changed": false,
+        "poolLines": 8,
+        "first": [
+          2,
+          3,
+          8
+        ],
+        "control": [
+          2,
+          3,
+          8
+        ],
+        "final": [
+          2,
+          3,
+          8
+        ]
+      },
+      {
+        "caseId": "checkout",
+        "lookups": 0,
+        "state": "reused",
+        "controlStatus": "completed",
+        "finalStatus": "completed",
+        "reason": "abstain",
+        "paired": false,
+        "changed": null,
+        "poolLines": 1,
+        "first": [
+          1
+        ],
+        "control": [
+          1
+        ],
+        "final": [
+          1
+        ]
+      },
+      {
+        "caseId": "setup-python",
+        "lookups": 3,
+        "state": "queried",
+        "controlStatus": "completed",
+        "finalStatus": "completed",
+        "reason": "abstain",
+        "paired": true,
+        "changed": true,
+        "poolLines": 45,
+        "first": [
+          2,
+          9,
+          13
+        ],
+        "control": [
+          2,
+          4,
+          6
+        ],
+        "final": [
+          2,
+          9,
+          30
+        ]
+      },
+      {
+        "caseId": "setup-node",
+        "lookups": 1,
+        "state": "queried",
+        "controlStatus": "completed",
+        "finalStatus": "completed",
+        "reason": "abstain",
+        "paired": true,
+        "changed": false,
+        "poolLines": 2,
+        "first": [
+          1,
+          2
+        ],
+        "control": [
+          1,
+          2
+        ],
+        "final": [
+          1,
+          2
+        ]
+      },
+      {
+        "caseId": "stale",
+        "lookups": 0,
+        "state": "reused",
+        "controlStatus": "completed",
+        "finalStatus": "completed",
+        "reason": "abstain",
+        "paired": false,
+        "changed": null,
+        "poolLines": 0,
+        "first": [],
+        "control": [],
+        "final": []
+      }
+    ]
+  },
+  "notes": [
+    "旧新批次只比较实际输出及失败原因。恢复表示上次缺少完整输出、本次完成。模型重采样和工程修改同时发生，不能分配独立因果贡献。",
+    "planned 包含计划失败，common 要求两侧均尝试，含失败及超时。paired 仅比较两侧都完成的排序。胜负只计完整标注正例，部分标注单列已知行。",
+    "control/C-first 比较无查询重排与初排。C/control 仅纳入实查题，未查时复用 control 不算平局。查询返回原索引位置，排序变化与发现新绑定分开。",
+    "未查时如选择器无效或查询被拒，C 保留失败，独立 control 不代填。first、control、final 是原静态池中的不同源码行排名。",
+    "单次实查的差异也可能来自重采样。费用及时间按独立请求回执核算，本表不对两个分支的累计值相减。"
+  ]
+}

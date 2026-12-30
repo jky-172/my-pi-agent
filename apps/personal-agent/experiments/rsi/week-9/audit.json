@@ -1,0 +1,68 @@
+{
+  "operation": "b958453a7a86a5b1e6073b7c6e18b43f6bf32311594681df174fb1bad88f303d",
+  "pin": "8781da5d7947e0d9f14c66ec8c1092cf09ffc0897217c7cc4e3193706dc85179",
+  "root": "d0a8d699d877eda359e4c78a53fb23c79a58b157e68212c4549dcc9a54d2b4c9",
+  "receipt": "f88f8f821fa25f13366f8e4155d296f09ac3eaffe1cd73c9ab5ef909bf15db3b",
+  "settlement": "49faec0605cdb2da1b5cba58f0ce74c4855ac7360aebddabcf6a41ef074bf2af",
+  "summary": {
+    "kind": "synthetic-window-v1",
+    "public": "8781da5d7947e0d9f14c66ec8c1092cf09ffc0897217c7cc4e3193706dc85179",
+    "predictions": "d0a8d699d877eda359e4c78a53fb23c79a58b157e68212c4549dcc9a54d2b4c9",
+    "private": "b7197d7a4a044324aebc650c0cc6e576f0d0b0a9f8b57e9fe22f70794bb9ba2f",
+    "result": "16d2597d46aff6a37a89d5c217596816bf9b3ac4e3234290d7336d14ff94a31e",
+    "optimizer": "M0",
+    "parent": "P0",
+    "primary": "callTop3",
+    "positives": 2,
+    "controls": 2,
+    "without": 1,
+    "withHistory": 2,
+    "newErrors": 0,
+    "lostHits": 0,
+    "decision": "accepted",
+    "usage": {
+      "wallMs": 1437.9651999999996,
+      "wallExact": true,
+      "cpuUs": 1201000,
+      "peakKiB": 102884,
+      "workerInvocations": 2,
+      "policies": 2,
+      "retries": 0,
+      "modelRequests": 0,
+      "externalRuns": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "microCny": 0
+    }
+  },
+  "ledgerId": "b8413b05-6475-4084-be61-0125a8e05c5f",
+  "interruptions": [
+    "sealed",
+    "receipt",
+    "settled"
+  ],
+  "recovery": {
+    "unchanged": true,
+    "reopens": 2,
+    "predictions": "d0a8d699d877eda359e4c78a53fb23c79a58b157e68212c4549dcc9a54d2b4c9",
+    "receipt": "f88f8f821fa25f13366f8e4155d296f09ac3eaffe1cd73c9ab5ef909bf15db3b"
+  },
+  "independentValidation": {
+    "kind": "not_run",
+    "checks": {
+      "independent_roles": "missing",
+      "signed_registration": "missing",
+      "fresh_roster": "missing",
+      "development_exclusions": "missing",
+      "denominators": "missing",
+      "private_labels": "missing",
+      "isolation": "missing",
+      "implementation": "missing",
+      "environment": "missing",
+      "protocol": "missing",
+      "custodian_ledger": "missing"
+    }
+  },
+  "live": "P0",
+  "approved": null
+}

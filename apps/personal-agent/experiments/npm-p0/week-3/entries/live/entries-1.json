@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"package_entry\",\"check\":\"none\",\"decision\":\"risk\",\"explanation\":\"无检查日志；变更记录显示 micromark 2.11.4→4.0.2 移除了 dist/parse、dist/preprocess、dist/postprocess 等子路径入口，而 dist/index.js 与 lib/index.js 的生产代码直接 require 这些入口并在运行时调用，绑定存在加载与调用风险，但无执行证据，不能预测实际结果。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[5,9,27],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 3358,
+    "output": 1146,
+    "total": 4504,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 5896,
+  "bodyHash": "2ec0bf4a6b892664f8baef147d68b8955fbeca56a0bf4ee38557e971f35735c3",
+  "strippedHash": "38af92b3a4053a251218a586564d673375be5feb2348b28a4ae1b4b3bfbaa1c9",
+  "bytes": 14919,
+  "ms": 20395
+}

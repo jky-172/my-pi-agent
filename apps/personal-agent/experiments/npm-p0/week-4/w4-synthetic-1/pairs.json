@@ -1,0 +1,2344 @@
+[
+  {
+    "pair": "C/B",
+    "planned": {
+      "cases": 24,
+      "bothCompleted": 23,
+      "eligible": 10,
+      "wins": 2,
+      "ties": 5,
+      "losses": 3,
+      "net": -1,
+      "extraFalseConfirmations": 0,
+      "addedErrors": 0,
+      "errorsScored": 10,
+      "baseMs": 48,
+      "nextMs": 720,
+      "deltaMs": null,
+      "deltaMicroCny": 14472,
+      "microCnyPerNetHit": null,
+      "macroNetRate": {
+        "upstreams": 8,
+        "value": -0.125
+      },
+      "baseCoverage": {
+        "completed": 24,
+        "total": 24,
+        "value": 1
+      },
+      "nextCoverage": {
+        "completed": 23,
+        "total": 24,
+        "value": 0.9583333333333334
+      },
+      "baseHits": 5,
+      "nextHits": 4,
+      "gainedLines": 4,
+      "lostLines": 5,
+      "baseMicroCny": 0,
+      "nextMicroCny": 14472,
+      "deltaModelMs": 720
+    },
+    "common": {
+      "cases": 24,
+      "bothCompleted": 23,
+      "eligible": 10,
+      "wins": 2,
+      "ties": 5,
+      "losses": 3,
+      "net": -1,
+      "extraFalseConfirmations": 0,
+      "addedErrors": 0,
+      "errorsScored": 10,
+      "baseMs": 48,
+      "nextMs": 720,
+      "deltaMs": null,
+      "deltaMicroCny": 14472,
+      "microCnyPerNetHit": null,
+      "macroNetRate": {
+        "upstreams": 8,
+        "value": -0.125
+      },
+      "baseCoverage": {
+        "completed": 24,
+        "total": 24,
+        "value": 1
+      },
+      "nextCoverage": {
+        "completed": 23,
+        "total": 24,
+        "value": 0.9583333333333334
+      },
+      "baseHits": 5,
+      "nextHits": 4,
+      "gainedLines": 4,
+      "lostLines": 5,
+      "baseMicroCny": 0,
+      "nextMicroCny": 14472,
+      "deltaModelMs": 720
+    },
+    "changes": [
+      {
+        "caseId": "edbb2881431ad1ba",
+        "common": true,
+        "result": "win",
+        "added": 1,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "df0f23f27cdf03ed",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "a64218b0dd270c8d",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "0d852cec13dbb6b5",
+        "common": true,
+        "result": "loss",
+        "added": 0,
+        "lost": 1,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "2853de5c6a38b7e7",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "3c9265cb365a961a",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "bfff39c0242b5be2",
+        "common": true,
+        "result": "win",
+        "added": 1,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "17c8ad61402735da",
+        "common": true,
+        "result": "loss",
+        "added": 0,
+        "lost": 1,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "da6a81089692342d",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "e2e47207bb445498",
+        "common": true,
+        "result": "loss",
+        "added": 0,
+        "lost": 1,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "6f0683be7f2898ab",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "941e40991a04242a",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "6080debb051d23fe",
+        "common": true,
+        "result": null,
+        "added": 1,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "da3c035f5296ebac",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "2a516f3dead67625",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "6a645a61a23a8f17",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 1,
+        "falseDelta": 0,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "7f9268929bdefb65",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "c8f2c1536d89fd2c",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "a47608638a555c9e",
+        "common": true,
+        "result": null,
+        "added": 1,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "8e6bd539a93e5c4f",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "74a85318b7f11325",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "6a69ca73ec87df34",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 1,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "a0550b8f8f452c9b",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "9930519a14cc4f62",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      }
+    ]
+  },
+  {
+    "pair": "C-first/B",
+    "planned": {
+      "cases": 24,
+      "bothCompleted": 24,
+      "eligible": 10,
+      "wins": 0,
+      "ties": 10,
+      "losses": 0,
+      "net": 0,
+      "extraFalseConfirmations": 0,
+      "addedErrors": 0,
+      "errorsScored": 10,
+      "baseMs": 48,
+      "nextMs": 480,
+      "deltaMs": null,
+      "deltaMicroCny": 9624,
+      "microCnyPerNetHit": null,
+      "macroNetRate": {
+        "upstreams": 8,
+        "value": 0
+      },
+      "baseCoverage": {
+        "completed": 24,
+        "total": 24,
+        "value": 1
+      },
+      "nextCoverage": {
+        "completed": 24,
+        "total": 24,
+        "value": 1
+      },
+      "baseHits": 5,
+      "nextHits": 5,
+      "gainedLines": 0,
+      "lostLines": 0,
+      "baseMicroCny": 0,
+      "nextMicroCny": 9624,
+      "deltaModelMs": 480
+    },
+    "common": {
+      "cases": 24,
+      "bothCompleted": 24,
+      "eligible": 10,
+      "wins": 0,
+      "ties": 10,
+      "losses": 0,
+      "net": 0,
+      "extraFalseConfirmations": 0,
+      "addedErrors": 0,
+      "errorsScored": 10,
+      "baseMs": 48,
+      "nextMs": 480,
+      "deltaMs": null,
+      "deltaMicroCny": 9624,
+      "microCnyPerNetHit": null,
+      "macroNetRate": {
+        "upstreams": 8,
+        "value": 0
+      },
+      "baseCoverage": {
+        "completed": 24,
+        "total": 24,
+        "value": 1
+      },
+      "nextCoverage": {
+        "completed": 24,
+        "total": 24,
+        "value": 1
+      },
+      "baseHits": 5,
+      "nextHits": 5,
+      "gainedLines": 0,
+      "lostLines": 0,
+      "baseMicroCny": 0,
+      "nextMicroCny": 9624,
+      "deltaModelMs": 480
+    },
+    "changes": [
+      {
+        "caseId": "edbb2881431ad1ba",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 401
+      },
+      {
+        "caseId": "df0f23f27cdf03ed",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 401
+      },
+      {
+        "caseId": "a64218b0dd270c8d",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 401
+      },
+      {
+        "caseId": "0d852cec13dbb6b5",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 401
+      },
+      {
+        "caseId": "2853de5c6a38b7e7",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 401
+      },
+      {
+        "caseId": "3c9265cb365a961a",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 401
+      },
+      {
+        "caseId": "bfff39c0242b5be2",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 401
+      },
+      {
+        "caseId": "17c8ad61402735da",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 401
+      },
+      {
+        "caseId": "da6a81089692342d",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 401
+      },
+      {
+        "caseId": "e2e47207bb445498",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 401
+      },
+      {
+        "caseId": "6f0683be7f2898ab",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 401
+      },
+      {
+        "caseId": "941e40991a04242a",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 401
+      },
+      {
+        "caseId": "6080debb051d23fe",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 401
+      },
+      {
+        "caseId": "da3c035f5296ebac",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 401
+      },
+      {
+        "caseId": "2a516f3dead67625",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 401
+      },
+      {
+        "caseId": "6a645a61a23a8f17",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 401
+      },
+      {
+        "caseId": "7f9268929bdefb65",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 401
+      },
+      {
+        "caseId": "c8f2c1536d89fd2c",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 401
+      },
+      {
+        "caseId": "a47608638a555c9e",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 401
+      },
+      {
+        "caseId": "8e6bd539a93e5c4f",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 401
+      },
+      {
+        "caseId": "74a85318b7f11325",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 401
+      },
+      {
+        "caseId": "6a69ca73ec87df34",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 401
+      },
+      {
+        "caseId": "a0550b8f8f452c9b",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 401
+      },
+      {
+        "caseId": "9930519a14cc4f62",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 401
+      }
+    ]
+  },
+  {
+    "pair": "C/C-first",
+    "planned": {
+      "cases": 24,
+      "bothCompleted": 23,
+      "eligible": 10,
+      "wins": 2,
+      "ties": 5,
+      "losses": 3,
+      "net": -1,
+      "extraFalseConfirmations": 0,
+      "addedErrors": 2,
+      "errorsScored": 10,
+      "baseMs": 480,
+      "nextMs": 720,
+      "deltaMs": 240,
+      "deltaMicroCny": 4848,
+      "microCnyPerNetHit": null,
+      "macroNetRate": {
+        "upstreams": 8,
+        "value": -0.125
+      },
+      "baseCoverage": {
+        "completed": 24,
+        "total": 24,
+        "value": 1
+      },
+      "nextCoverage": {
+        "completed": 23,
+        "total": 24,
+        "value": 0.9583333333333334
+      },
+      "baseHits": 5,
+      "nextHits": 4,
+      "gainedLines": 4,
+      "lostLines": 5,
+      "baseMicroCny": 9624,
+      "nextMicroCny": 14472,
+      "deltaModelMs": 240
+    },
+    "common": {
+      "cases": 24,
+      "bothCompleted": 23,
+      "eligible": 10,
+      "wins": 2,
+      "ties": 5,
+      "losses": 3,
+      "net": -1,
+      "extraFalseConfirmations": 0,
+      "addedErrors": 2,
+      "errorsScored": 10,
+      "baseMs": 480,
+      "nextMs": 720,
+      "deltaMs": 240,
+      "deltaMicroCny": 4848,
+      "microCnyPerNetHit": null,
+      "macroNetRate": {
+        "upstreams": 8,
+        "value": -0.125
+      },
+      "baseCoverage": {
+        "completed": 24,
+        "total": 24,
+        "value": 1
+      },
+      "nextCoverage": {
+        "completed": 23,
+        "total": 24,
+        "value": 0.9583333333333334
+      },
+      "baseHits": 5,
+      "nextHits": 4,
+      "gainedLines": 4,
+      "lostLines": 5,
+      "baseMicroCny": 9624,
+      "nextMicroCny": 14472,
+      "deltaModelMs": 240
+    },
+    "changes": [
+      {
+        "caseId": "edbb2881431ad1ba",
+        "common": true,
+        "result": "win",
+        "added": 1,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 202
+      },
+      {
+        "caseId": "df0f23f27cdf03ed",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 202
+      },
+      {
+        "caseId": "a64218b0dd270c8d",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 202
+      },
+      {
+        "caseId": "0d852cec13dbb6b5",
+        "common": true,
+        "result": "loss",
+        "added": 0,
+        "lost": 1,
+        "falseDelta": null,
+        "deltaMicroCny": 202
+      },
+      {
+        "caseId": "2853de5c6a38b7e7",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 202
+      },
+      {
+        "caseId": "3c9265cb365a961a",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 202
+      },
+      {
+        "caseId": "bfff39c0242b5be2",
+        "common": true,
+        "result": "win",
+        "added": 1,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 202
+      },
+      {
+        "caseId": "17c8ad61402735da",
+        "common": true,
+        "result": "loss",
+        "added": 0,
+        "lost": 1,
+        "falseDelta": null,
+        "deltaMicroCny": 202
+      },
+      {
+        "caseId": "da6a81089692342d",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 202
+      },
+      {
+        "caseId": "e2e47207bb445498",
+        "common": true,
+        "result": "loss",
+        "added": 0,
+        "lost": 1,
+        "falseDelta": null,
+        "deltaMicroCny": 202
+      },
+      {
+        "caseId": "6f0683be7f2898ab",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 202
+      },
+      {
+        "caseId": "941e40991a04242a",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 202
+      },
+      {
+        "caseId": "6080debb051d23fe",
+        "common": true,
+        "result": null,
+        "added": 1,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 202
+      },
+      {
+        "caseId": "da3c035f5296ebac",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 202
+      },
+      {
+        "caseId": "2a516f3dead67625",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 202
+      },
+      {
+        "caseId": "6a645a61a23a8f17",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 1,
+        "falseDelta": 0,
+        "deltaMicroCny": 202
+      },
+      {
+        "caseId": "7f9268929bdefb65",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 202
+      },
+      {
+        "caseId": "c8f2c1536d89fd2c",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 202
+      },
+      {
+        "caseId": "a47608638a555c9e",
+        "common": true,
+        "result": null,
+        "added": 1,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 202
+      },
+      {
+        "caseId": "8e6bd539a93e5c4f",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 202
+      },
+      {
+        "caseId": "74a85318b7f11325",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 202
+      },
+      {
+        "caseId": "6a69ca73ec87df34",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 1,
+        "falseDelta": null,
+        "deltaMicroCny": 202
+      },
+      {
+        "caseId": "a0550b8f8f452c9b",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 202
+      },
+      {
+        "caseId": "9930519a14cc4f62",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 202
+      }
+    ]
+  },
+  {
+    "pair": "E/C",
+    "planned": {
+      "cases": 24,
+      "bothCompleted": 23,
+      "eligible": 10,
+      "wins": 0,
+      "ties": 10,
+      "losses": 0,
+      "net": 0,
+      "extraFalseConfirmations": 0,
+      "addedErrors": 0,
+      "errorsScored": 10,
+      "baseMs": 720,
+      "nextMs": 950,
+      "deltaMs": 230,
+      "deltaMicroCny": 4669,
+      "microCnyPerNetHit": null,
+      "macroNetRate": {
+        "upstreams": 8,
+        "value": 0
+      },
+      "baseCoverage": {
+        "completed": 23,
+        "total": 24,
+        "value": 0.9583333333333334
+      },
+      "nextCoverage": {
+        "completed": 23,
+        "total": 24,
+        "value": 0.9583333333333334
+      },
+      "baseHits": 4,
+      "nextHits": 4,
+      "gainedLines": 0,
+      "lostLines": 0,
+      "baseMicroCny": 14472,
+      "nextMicroCny": 19141,
+      "deltaModelMs": 230
+    },
+    "common": {
+      "cases": 23,
+      "bothCompleted": 23,
+      "eligible": 9,
+      "wins": 0,
+      "ties": 9,
+      "losses": 0,
+      "net": 0,
+      "extraFalseConfirmations": 0,
+      "addedErrors": 0,
+      "errorsScored": 9,
+      "baseMs": 690,
+      "nextMs": 920,
+      "deltaMs": 230,
+      "deltaMicroCny": 4669,
+      "microCnyPerNetHit": null,
+      "macroNetRate": {
+        "upstreams": 7,
+        "value": 0
+      },
+      "baseCoverage": {
+        "completed": 23,
+        "total": 23,
+        "value": 1
+      },
+      "nextCoverage": {
+        "completed": 23,
+        "total": 23,
+        "value": 1
+      },
+      "baseHits": 4,
+      "nextHits": 4,
+      "gainedLines": 0,
+      "lostLines": 0,
+      "baseMicroCny": 13869,
+      "nextMicroCny": 18538,
+      "deltaModelMs": 230
+    },
+    "changes": [
+      {
+        "caseId": "edbb2881431ad1ba",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 203
+      },
+      {
+        "caseId": "df0f23f27cdf03ed",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 203
+      },
+      {
+        "caseId": "a64218b0dd270c8d",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 203
+      },
+      {
+        "caseId": "0d852cec13dbb6b5",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 203
+      },
+      {
+        "caseId": "2853de5c6a38b7e7",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 203
+      },
+      {
+        "caseId": "3c9265cb365a961a",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 203
+      },
+      {
+        "caseId": "bfff39c0242b5be2",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 203
+      },
+      {
+        "caseId": "17c8ad61402735da",
+        "common": false,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "da6a81089692342d",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 203
+      },
+      {
+        "caseId": "e2e47207bb445498",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 203
+      },
+      {
+        "caseId": "6f0683be7f2898ab",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 203
+      },
+      {
+        "caseId": "941e40991a04242a",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 203
+      },
+      {
+        "caseId": "6080debb051d23fe",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 203
+      },
+      {
+        "caseId": "da3c035f5296ebac",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 203
+      },
+      {
+        "caseId": "2a516f3dead67625",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 203
+      },
+      {
+        "caseId": "6a645a61a23a8f17",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 203
+      },
+      {
+        "caseId": "7f9268929bdefb65",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 203
+      },
+      {
+        "caseId": "c8f2c1536d89fd2c",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 203
+      },
+      {
+        "caseId": "a47608638a555c9e",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 203
+      },
+      {
+        "caseId": "8e6bd539a93e5c4f",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 203
+      },
+      {
+        "caseId": "74a85318b7f11325",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 203
+      },
+      {
+        "caseId": "6a69ca73ec87df34",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 203
+      },
+      {
+        "caseId": "a0550b8f8f452c9b",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 203
+      },
+      {
+        "caseId": "9930519a14cc4f62",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 203
+      }
+    ]
+  },
+  {
+    "pair": "E/D",
+    "planned": {
+      "cases": 24,
+      "bothCompleted": 23,
+      "eligible": 10,
+      "wins": 0,
+      "ties": 8,
+      "losses": 2,
+      "net": -2,
+      "extraFalseConfirmations": 0,
+      "addedErrors": 0,
+      "errorsScored": 24,
+      "baseMs": 960,
+      "nextMs": 950,
+      "deltaMs": null,
+      "deltaMicroCny": 19141,
+      "microCnyPerNetHit": null,
+      "macroNetRate": {
+        "upstreams": 8,
+        "value": -0.1875
+      },
+      "baseCoverage": {
+        "completed": 24,
+        "total": 24,
+        "value": 1
+      },
+      "nextCoverage": {
+        "completed": 23,
+        "total": 24,
+        "value": 0.9583333333333334
+      },
+      "baseHits": 10,
+      "nextHits": 8,
+      "gainedLines": 0,
+      "lostLines": 2,
+      "baseMicroCny": 0,
+      "nextMicroCny": 19141,
+      "deltaModelMs": 950
+    },
+    "common": {
+      "cases": 23,
+      "bothCompleted": 23,
+      "eligible": 9,
+      "wins": 0,
+      "ties": 8,
+      "losses": 1,
+      "net": -1,
+      "extraFalseConfirmations": 0,
+      "addedErrors": 0,
+      "errorsScored": 23,
+      "baseMs": 920,
+      "nextMs": 920,
+      "deltaMs": null,
+      "deltaMicroCny": 18538,
+      "microCnyPerNetHit": null,
+      "macroNetRate": {
+        "upstreams": 7,
+        "value": -0.07142857142857142
+      },
+      "baseCoverage": {
+        "completed": 23,
+        "total": 23,
+        "value": 1
+      },
+      "nextCoverage": {
+        "completed": 23,
+        "total": 23,
+        "value": 1
+      },
+      "baseHits": 9,
+      "nextHits": 8,
+      "gainedLines": 0,
+      "lostLines": 1,
+      "baseMicroCny": 0,
+      "nextMicroCny": 18538,
+      "deltaModelMs": 920
+    },
+    "changes": [
+      {
+        "caseId": "edbb2881431ad1ba",
+        "common": true,
+        "result": "loss",
+        "added": 0,
+        "lost": 1,
+        "falseDelta": null,
+        "deltaMicroCny": 806
+      },
+      {
+        "caseId": "df0f23f27cdf03ed",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 806
+      },
+      {
+        "caseId": "a64218b0dd270c8d",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 806
+      },
+      {
+        "caseId": "0d852cec13dbb6b5",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 806
+      },
+      {
+        "caseId": "2853de5c6a38b7e7",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 806
+      },
+      {
+        "caseId": "3c9265cb365a961a",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 806
+      },
+      {
+        "caseId": "bfff39c0242b5be2",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 806
+      },
+      {
+        "caseId": "17c8ad61402735da",
+        "common": false,
+        "result": "loss",
+        "added": 0,
+        "lost": 1,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "da6a81089692342d",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 806
+      },
+      {
+        "caseId": "e2e47207bb445498",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 806
+      },
+      {
+        "caseId": "6f0683be7f2898ab",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 806
+      },
+      {
+        "caseId": "941e40991a04242a",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 806
+      },
+      {
+        "caseId": "6080debb051d23fe",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 806
+      },
+      {
+        "caseId": "da3c035f5296ebac",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 806
+      },
+      {
+        "caseId": "2a516f3dead67625",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 806
+      },
+      {
+        "caseId": "6a645a61a23a8f17",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 806
+      },
+      {
+        "caseId": "7f9268929bdefb65",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 806
+      },
+      {
+        "caseId": "c8f2c1536d89fd2c",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 806
+      },
+      {
+        "caseId": "a47608638a555c9e",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 806
+      },
+      {
+        "caseId": "8e6bd539a93e5c4f",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 806
+      },
+      {
+        "caseId": "74a85318b7f11325",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 806
+      },
+      {
+        "caseId": "6a69ca73ec87df34",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 806
+      },
+      {
+        "caseId": "a0550b8f8f452c9b",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 806
+      },
+      {
+        "caseId": "9930519a14cc4f62",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 806
+      }
+    ]
+  },
+  {
+    "pair": "B/A",
+    "planned": {
+      "cases": 24,
+      "bothCompleted": 12,
+      "eligible": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "net": 0,
+      "extraFalseConfirmations": 0,
+      "addedErrors": 0,
+      "errorsScored": 0,
+      "baseMs": 240,
+      "nextMs": 48,
+      "deltaMs": null,
+      "deltaMicroCny": -4800,
+      "microCnyPerNetHit": null,
+      "macroNetRate": {
+        "upstreams": 0,
+        "value": null
+      },
+      "baseCoverage": {
+        "completed": 12,
+        "total": 24,
+        "value": 0.5
+      },
+      "nextCoverage": {
+        "completed": 24,
+        "total": 24,
+        "value": 1
+      },
+      "baseHits": 0,
+      "nextHits": 0,
+      "gainedLines": 0,
+      "lostLines": 0,
+      "baseMicroCny": 4800,
+      "nextMicroCny": 0,
+      "deltaModelMs": -240
+    },
+    "common": {
+      "cases": 12,
+      "bothCompleted": 12,
+      "eligible": 0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "net": 0,
+      "extraFalseConfirmations": 0,
+      "addedErrors": 0,
+      "errorsScored": 0,
+      "baseMs": 120,
+      "nextMs": 24,
+      "deltaMs": null,
+      "deltaMicroCny": -2400,
+      "microCnyPerNetHit": null,
+      "macroNetRate": {
+        "upstreams": 0,
+        "value": null
+      },
+      "baseCoverage": {
+        "completed": 12,
+        "total": 12,
+        "value": 1
+      },
+      "nextCoverage": {
+        "completed": 12,
+        "total": 12,
+        "value": 1
+      },
+      "baseHits": 0,
+      "nextHits": 0,
+      "gainedLines": 0,
+      "lostLines": 0,
+      "baseMicroCny": 2400,
+      "nextMicroCny": 0,
+      "deltaModelMs": -120
+    },
+    "changes": [
+      {
+        "caseId": "edbb2881431ad1ba",
+        "common": false,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": -200
+      },
+      {
+        "caseId": "df0f23f27cdf03ed",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": -200
+      },
+      {
+        "caseId": "a64218b0dd270c8d",
+        "common": false,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": -200
+      },
+      {
+        "caseId": "0d852cec13dbb6b5",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": -200
+      },
+      {
+        "caseId": "2853de5c6a38b7e7",
+        "common": false,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": -200
+      },
+      {
+        "caseId": "3c9265cb365a961a",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": -200
+      },
+      {
+        "caseId": "bfff39c0242b5be2",
+        "common": false,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": -200
+      },
+      {
+        "caseId": "17c8ad61402735da",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": -200
+      },
+      {
+        "caseId": "da6a81089692342d",
+        "common": false,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": -200
+      },
+      {
+        "caseId": "e2e47207bb445498",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": -200
+      },
+      {
+        "caseId": "6f0683be7f2898ab",
+        "common": false,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": -200
+      },
+      {
+        "caseId": "941e40991a04242a",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": -200
+      },
+      {
+        "caseId": "6080debb051d23fe",
+        "common": false,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": -200
+      },
+      {
+        "caseId": "da3c035f5296ebac",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": -200
+      },
+      {
+        "caseId": "2a516f3dead67625",
+        "common": false,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": -200
+      },
+      {
+        "caseId": "6a645a61a23a8f17",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": -200
+      },
+      {
+        "caseId": "7f9268929bdefb65",
+        "common": false,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": -200
+      },
+      {
+        "caseId": "c8f2c1536d89fd2c",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": -200
+      },
+      {
+        "caseId": "a47608638a555c9e",
+        "common": false,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": -200
+      },
+      {
+        "caseId": "8e6bd539a93e5c4f",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": -200
+      },
+      {
+        "caseId": "74a85318b7f11325",
+        "common": false,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": -200
+      },
+      {
+        "caseId": "6a69ca73ec87df34",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": -200
+      },
+      {
+        "caseId": "a0550b8f8f452c9b",
+        "common": false,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": -200
+      },
+      {
+        "caseId": "9930519a14cc4f62",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": -200
+      }
+    ]
+  },
+  {
+    "pair": "R/B",
+    "planned": {
+      "cases": 24,
+      "bothCompleted": 24,
+      "eligible": 10,
+      "wins": 5,
+      "ties": 5,
+      "losses": 0,
+      "net": 5,
+      "extraFalseConfirmations": 0,
+      "addedErrors": 0,
+      "errorsScored": 10,
+      "baseMs": 48,
+      "nextMs": 72,
+      "deltaMs": 24,
+      "deltaMicroCny": 0,
+      "microCnyPerNetHit": 0,
+      "macroNetRate": {
+        "upstreams": 8,
+        "value": 0.5
+      },
+      "baseCoverage": {
+        "completed": 24,
+        "total": 24,
+        "value": 1
+      },
+      "nextCoverage": {
+        "completed": 24,
+        "total": 24,
+        "value": 1
+      },
+      "baseHits": 5,
+      "nextHits": 10,
+      "gainedLines": 12,
+      "lostLines": 0,
+      "baseMicroCny": 0,
+      "nextMicroCny": 0,
+      "deltaModelMs": 0
+    },
+    "common": {
+      "cases": 24,
+      "bothCompleted": 24,
+      "eligible": 10,
+      "wins": 5,
+      "ties": 5,
+      "losses": 0,
+      "net": 5,
+      "extraFalseConfirmations": 0,
+      "addedErrors": 0,
+      "errorsScored": 10,
+      "baseMs": 48,
+      "nextMs": 72,
+      "deltaMs": 24,
+      "deltaMicroCny": 0,
+      "microCnyPerNetHit": 0,
+      "macroNetRate": {
+        "upstreams": 8,
+        "value": 0.5
+      },
+      "baseCoverage": {
+        "completed": 24,
+        "total": 24,
+        "value": 1
+      },
+      "nextCoverage": {
+        "completed": 24,
+        "total": 24,
+        "value": 1
+      },
+      "baseHits": 5,
+      "nextHits": 10,
+      "gainedLines": 12,
+      "lostLines": 0,
+      "baseMicroCny": 0,
+      "nextMicroCny": 0,
+      "deltaModelMs": 0
+    },
+    "changes": [
+      {
+        "caseId": "edbb2881431ad1ba",
+        "common": true,
+        "result": "win",
+        "added": 1,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "df0f23f27cdf03ed",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "a64218b0dd270c8d",
+        "common": true,
+        "result": "win",
+        "added": 1,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "0d852cec13dbb6b5",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "2853de5c6a38b7e7",
+        "common": true,
+        "result": "win",
+        "added": 1,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "3c9265cb365a961a",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "bfff39c0242b5be2",
+        "common": true,
+        "result": "win",
+        "added": 1,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "17c8ad61402735da",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "da6a81089692342d",
+        "common": true,
+        "result": "win",
+        "added": 1,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "e2e47207bb445498",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "6f0683be7f2898ab",
+        "common": true,
+        "result": null,
+        "added": 1,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "941e40991a04242a",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "6080debb051d23fe",
+        "common": true,
+        "result": null,
+        "added": 1,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "da3c035f5296ebac",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "2a516f3dead67625",
+        "common": true,
+        "result": null,
+        "added": 1,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "6a645a61a23a8f17",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "7f9268929bdefb65",
+        "common": true,
+        "result": null,
+        "added": 1,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "c8f2c1536d89fd2c",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "a47608638a555c9e",
+        "common": true,
+        "result": null,
+        "added": 1,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "8e6bd539a93e5c4f",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "74a85318b7f11325",
+        "common": true,
+        "result": null,
+        "added": 1,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "6a69ca73ec87df34",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "a0550b8f8f452c9b",
+        "common": true,
+        "result": null,
+        "added": 1,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 0
+      },
+      {
+        "caseId": "9930519a14cc4f62",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 0
+      }
+    ]
+  },
+  {
+    "pair": "C/R",
+    "planned": {
+      "cases": 24,
+      "bothCompleted": 23,
+      "eligible": 10,
+      "wins": 0,
+      "ties": 4,
+      "losses": 6,
+      "net": -6,
+      "extraFalseConfirmations": 0,
+      "addedErrors": 0,
+      "errorsScored": 10,
+      "baseMs": 72,
+      "nextMs": 720,
+      "deltaMs": 648,
+      "deltaMicroCny": 14472,
+      "microCnyPerNetHit": null,
+      "macroNetRate": {
+        "upstreams": 8,
+        "value": -0.625
+      }
+    },
+    "common": {
+      "cases": 24,
+      "bothCompleted": 23,
+      "eligible": 10,
+      "wins": 0,
+      "ties": 4,
+      "losses": 6,
+      "net": -6,
+      "extraFalseConfirmations": 0,
+      "addedErrors": 0,
+      "errorsScored": 10,
+      "baseMs": 72,
+      "nextMs": 720,
+      "deltaMs": 648,
+      "deltaMicroCny": 14472,
+      "microCnyPerNetHit": null,
+      "macroNetRate": {
+        "upstreams": 8,
+        "value": -0.625
+      }
+    },
+    "changes": [
+      {
+        "caseId": "edbb2881431ad1ba",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "df0f23f27cdf03ed",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "a64218b0dd270c8d",
+        "common": true,
+        "result": "loss",
+        "added": 0,
+        "lost": 1,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "0d852cec13dbb6b5",
+        "common": true,
+        "result": "loss",
+        "added": 0,
+        "lost": 1,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "2853de5c6a38b7e7",
+        "common": true,
+        "result": "loss",
+        "added": 0,
+        "lost": 1,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "3c9265cb365a961a",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "bfff39c0242b5be2",
+        "common": true,
+        "result": "tie",
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "17c8ad61402735da",
+        "common": true,
+        "result": "loss",
+        "added": 0,
+        "lost": 1,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "da6a81089692342d",
+        "common": true,
+        "result": "loss",
+        "added": 0,
+        "lost": 1,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "e2e47207bb445498",
+        "common": true,
+        "result": "loss",
+        "added": 0,
+        "lost": 1,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "6f0683be7f2898ab",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 1,
+        "falseDelta": 0,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "941e40991a04242a",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "6080debb051d23fe",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "da3c035f5296ebac",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "2a516f3dead67625",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 1,
+        "falseDelta": 0,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "6a645a61a23a8f17",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 1,
+        "falseDelta": 0,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "7f9268929bdefb65",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 1,
+        "falseDelta": 0,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "c8f2c1536d89fd2c",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "a47608638a555c9e",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": 0,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "8e6bd539a93e5c4f",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "74a85318b7f11325",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 1,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "6a69ca73ec87df34",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 1,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "a0550b8f8f452c9b",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 1,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      },
+      {
+        "caseId": "9930519a14cc4f62",
+        "common": true,
+        "result": null,
+        "added": 0,
+        "lost": 0,
+        "falseDelta": null,
+        "deltaMicroCny": 603
+      }
+    ]
+  }
+]

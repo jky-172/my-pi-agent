@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"可见候选表含1个生产导入绑定（index.js:5 对入口 strip-bom 经原导出 module.exports 的直接 require 绑定，成员链为空），所选原编号1即该导入绑定，原编号2为 index.js:9 对 module.exports 的调用（成员链为空，属调用而非导入绑定）；变更列表为空且无发布证据，仅有静态证据而无执行日志或运行结果，无法确定升级影响。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 559,
+    "output": 1092,
+    "total": 1651,
+    "cachedInput": 0,
+    "reasoning": 957
+  },
+  "microCny": 3505,
+  "bodyHash": "c73f2c97fd051ed6a006ee53de16823ae5e8af9eeabd600914066a3102214ae3",
+  "strippedHash": "0c9d11618c08a09072c3fbbc0c90cf38a0c214dad967ce9325fe8189ecdce745",
+  "bytes": 3514,
+  "ms": 18609
+}

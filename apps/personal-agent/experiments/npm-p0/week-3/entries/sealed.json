@@ -1,0 +1,82 @@
+{
+  "originals": 12,
+  "anchor": "3720f3f07874f51c6ead91fa864de42742225fb83bef2930f3d6397c29429b74",
+  "live": "23b103575a00b5d60ae067ba5e999179713f2365ed3291906b9a044d077632e2",
+  "ledger": {
+    "price": {
+      "model": "zai-org/GLM-5.3-Flash",
+      "source": "https://www.siliconflow.cn/pricing",
+      "inputPerMillionCny": 0.8,
+      "cachedInputPerMillionCny": 0.23,
+      "outputPerMillionCny": 2.8,
+      "pricingHash": "15a941d5699b0b3b3d1a82625edee3f916765a38980771604b4a2c48f962cb69"
+    },
+    "attempts": 12,
+    "capMicroCny": 1800000,
+    "estimatedMicroCny": 47708,
+    "heldMicroCny": 0,
+    "billedCny": null
+  },
+  "failures": [],
+  "cards": [
+    {
+      "ticket": "33BF48",
+      "packet": "89bebbb37b0eb2ad47e7561beb7f28077a02e16495f423f33da72311999bb815"
+    },
+    {
+      "ticket": "44FFF3",
+      "packet": "591aeb3cef5ac43188ffe7bc3781fe3cde194c8a7f8598f430aea15a2e9daf46"
+    },
+    {
+      "ticket": "4EBD5A",
+      "packet": "5df403fbcb815ee606a77c5a53e609e7bf1a47742239e411a6d1a12a28ab91a8"
+    },
+    {
+      "ticket": "6B9430",
+      "packet": "01c6a5cfab01cb239f83f1f49b49d8796805a93b3199c2506d484a69eb3302b5"
+    },
+    {
+      "ticket": "7A0020",
+      "packet": "9712994824535e07eb2aafd7d9233a484a45cb7453ead9e2ed4761ac71d98ed9"
+    },
+    {
+      "ticket": "96FF51",
+      "packet": "47bc3c7344be2751c1d18a96080937fdfe9fee8e3412318d65db0a76ae273ae9"
+    },
+    {
+      "ticket": "D11F1C",
+      "packet": "d6697c684d0de868a72e773b9bbad98c3a394fe4947caf90f80c20a04e1ffca3"
+    },
+    {
+      "ticket": "EE6A34",
+      "packet": "24e68b48aebbc5f8e143a97cb97efee27ede7034a25f3244c5f6e2244854447e"
+    },
+    {
+      "ticket": "F504A4",
+      "packet": "f60fd192261e60cc3b631768ef411ab07d8d7475909ed03c91afaf67419aa5ce"
+    },
+    {
+      "ticket": "FAA739",
+      "packet": "1978048dc4397958d1b1bee7f889848eea89941445211abfc27bd10a1d2e6f91"
+    },
+    {
+      "ticket": "FFCB9C",
+      "packet": "8556342b819380c15dd4be4ae9e43810d4e178b4b142ff33ad77831f829ac349"
+    },
+    {
+      "ticket": "FFE627",
+      "packet": "7af38ed6c2cf999cbfdaf2532048efae037d299a93d8c580045747920dc8a83b"
+    }
+  ],
+  "sheet": "77bf55aeca2dde3d78a907700eb66ba8e99688ddc619e865b20760e09d15961e",
+  "worksheet": "1ed52c4d1709338098f6b7d5ac65c7f3035aaa1b8e04c1e03650c0a8fc3713d9",
+  "code": {
+    "batch.ts": "03ae5cc6025471668502fe26ada8a4a6764efc93c652bc2fc1e7ee1d28cd807b",
+    "audit.ts": "55032ab8d2ae4d56cc5fb723b7f7610ee807cb1f14726fd56632021f11b0ad68"
+  },
+  "predictions": "e1d6c67562c48dbf1130f9488e30cbbfac0ee78efc057ae1aed5663c435d214c",
+  "pending": 12,
+  "independent": 0,
+  "status": "awaiting_assistant",
+  "eligibleMissRate": null
+}

@@ -2,7 +2,7 @@
 import type { StreamFn } from "@earendil-works/pi-agent-core";
 import { createFauxCore, type FauxResponseStep, type Model } from "@earendil-works/pi-ai";
 import { streamSimple } from "@earendil-works/pi-ai/api/openai-completions";
-import { compile, int, lit, obj, oneOf, type Static, union } from "@earendil-works/pi-schema";
+import { compile, int, lit, obj, oneOf, opt, type Static, union } from "@earendil-works/pi-schema";
 import type { AnalysisInput } from "../analysis/snapshots.ts";
 import { AnalysisError } from "../tools/protocol.ts";
 
@@ -17,10 +17,38 @@ const limits = {
 	taskTimeoutMs: int({ minimum: 1, maximum: 1800000 }),
 	start: oneOf(["discover", "prepared"]),
 };
-const models = ["Qwen/Qwen3-8B", "Qwen/Qwen3.5-4B"] as const;
+export const flashModel = "zai-org/GLM-5.3-Flash";
+const qwenModels = ["Qwen/Qwen3-8B", "Qwen/Qwen3.5-4B"] as const;
+const glmModel = "zai-org/GLM-5.3";
 export const modelSettings = union([
 	obj({ provider: lit("faux"), modelId: lit("faux-1"), ...limits }),
-	obj({ provider: lit("siliconflow"), modelId: oneOf(models), ...limits }),
+	obj({ provider: lit("siliconflow"), modelId: oneOf(qwenModels), ...limits }),
+	obj({ provider: lit("siliconflow"), modelId: lit(glmModel), glmPolicy: opt(lit("optimized")), ...limits }),
+	obj({
+		provider: lit("siliconflow"),
+		modelId: lit(flashModel),
+		glmPolicy: opt(lit("optimized")),
+		flashSchema: opt(oneOf(["host", "early", "facts", "grounded"])),
+		...limits,
+	}),
+	obj({
+		provider: lit("siliconflow"),
+		modelId: lit(flashModel),
+		glmPolicy: lit("optimized"),
+		flashSchema: oneOf(["lines", "upstream", "semantic"]),
+		...limits,
+		promptVersion: lit("upgrade-4"),
+	}),
+	// Whole-release batches require both facts before the first model turn.
+	obj({
+		...limits,
+		provider: lit("siliconflow"),
+		modelId: lit(flashModel),
+		glmPolicy: lit("optimized"),
+		flashSchema: oneOf(["semantic", "semantic-9", "semantic-10", "semantic-11", "semantic-12", "semantic-13"]),
+		start: lit("prepared"),
+		promptVersion: lit("upgrade-5"),
+	}),
 ]);
 const validator = compile(modelSettings);
 export type ModelSettings = Static<typeof modelSettings>;
@@ -35,20 +63,65 @@ export type ModelRuntime = {
 export type ResolveModel = (settings: ModelSettings, input: AnalysisInput) => ModelRuntime;
 
 export function settings(provider: string, start = "prepared", env: NodeJS.ProcessEnv = process.env): ModelSettings {
+	const modelId = provider === "faux" ? "faux-1" : (env.PA_MODEL_ID ?? qwenModels[0]);
+	const glm = modelId === glmModel || modelId === flashModel;
+	const optimized = glm && env.PA_GLM_POLICY !== "baseline";
+	const prompt = env.PA_PROMPT_VERSION ?? promptVersion;
 	const value = {
 		provider,
 		start,
-		promptVersion: env.PA_PROMPT_VERSION ?? promptVersion,
-		modelId: provider === "faux" ? "faux-1" : (env.PA_MODEL_ID ?? models[0]),
+		promptVersion: prompt,
+		modelId,
+		...(optimized && { glmPolicy: env.PA_GLM_POLICY ?? "optimized" }),
+		...(optimized &&
+			modelId === flashModel &&
+			env.PA_FLASH_SCHEMA !== "original" && {
+				flashSchema:
+					env.PA_FLASH_SCHEMA ??
+					(prompt === "upgrade-5" ? "semantic-9" : prompt === "upgrade-4" ? "semantic" : "grounded"),
+			}),
 		maxModelAttempts: Number(env.PA_MAX_ATTEMPTS ?? 4),
 		maxToolCalls: Number(env.PA_MAX_TOOLS ?? 8),
 		maxOutputTokens: Number(env.PA_MAX_OUTPUT ?? 2048),
-		requestTimeoutMs: Number(env.PA_TIMEOUT_MS ?? 45000),
+		requestTimeoutMs: Number(env.PA_TIMEOUT_MS ?? (optimized ? 90000 : 45000)),
 		toolTimeoutMs: Number(env.PA_TOOL_TIMEOUT_MS ?? 30000),
 		taskTimeoutMs: Number(env.PA_TASK_TIMEOUT_MS ?? 300000),
 	};
 	if (!validator.check(value)) throw new AnalysisError("invalid_input", "invalid_model_settings");
 	return value;
+}
+
+// Previously frozen GLM tasks have no policy field and retain their original behavior.
+export function glmPolicyFor(config?: ModelSettings) {
+	if (config?.modelId === glmModel || config?.modelId === flashModel) return config.glmPolicy ?? "baseline";
+}
+
+// Input validation fixes the hard wall clock limit. A stalled GLM stream cannot use the extra time.
+export function requestDeadline(config: ModelSettings, expire: () => void) {
+	const hard = setTimeout(end, config.requestTimeoutMs);
+	const idle =
+		glmPolicyFor(config) === "optimized" && config.requestTimeoutMs > 45000 ? setTimeout(end, 45000) : undefined;
+	let closed = false;
+	function end() {
+		if (closed) return;
+		close();
+		expire();
+	}
+	function close() {
+		closed = true;
+		clearTimeout(hard);
+		clearTimeout(idle);
+	}
+	let output = 0;
+	return {
+		close,
+		progress(tokens: number) {
+			if (!closed && idle && tokens > output) {
+				output = tokens;
+				idle.refresh();
+			}
+		},
+	};
 }
 
 export function scriptedModel(steps: FauxResponseStep[]): ModelRuntime {
@@ -111,7 +184,15 @@ export function siliconFlow(
 			let sent = false;
 			return streamSimple(model, transcript, {
 				signal: options?.signal,
-				onPayload: options?.onPayload,
+				onPayload:
+					glmPolicyFor(config) !== "optimized"
+						? options?.onPayload
+						: async (payload, current) => {
+								const body = (await options?.onPayload?.(payload, current)) ?? payload;
+								// Pi's payload callback is an unknown-valued boundary, including the JSON schema projection.
+								if (!body || typeof body !== "object") throw new Error("invalid_chat_payload");
+								return { ...body, thinking_budget: 1024 };
+							},
 				onProviderStreamEvent: options?.onProviderStreamEvent,
 				onResponse: options?.onResponse,
 				apiKey: key,

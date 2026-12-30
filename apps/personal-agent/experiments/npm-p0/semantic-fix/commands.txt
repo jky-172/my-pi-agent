@@ -1,0 +1,24 @@
+从仓库根目录执行，Node v24.23.0，使用现有依赖。无需 API 密钥。以下三条命令已在只读、禁网权限下执行。
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/project.ts compare go-flash-v5
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/project.ts replay go-flash-v5
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/project.ts replay go-flash
+
+compare 输出对应 comparison.json。两条 replay 依次得到 matched 和 rejected。没有调用 analyze 或 resume。
+以下为本次运行的定向测试与检查。应用子目录命令用工作区等价写法列出。
+npm run check
+npm run check --workspace apps/personal-agent
+npm run test:agent --workspace apps/personal-agent
+npm run test:governance --workspace apps/personal-agent
+npm run test:tools --workspace apps/personal-agent
+Set-Location apps/personal-agent
+node --conditions=source --test test/verification-semantic.test.ts test/verification-upstream.test.ts test/verification-grounded.test.ts test/verification-natural.test.ts test/verification-facts.test.ts test/release-review.test.ts test/line-evidence.test.ts test/agent-early.test.ts test/analysis-input.test.ts test/npm-p0-live.test.ts test/npm-p0.test.ts
+
+在应用目录校验三个归档
+foreach ($name in 'days-3-5','release-review-retest','semantic-fix') {
+    $dir = Join-Path 'experiments/npm-p0' $name
+    $sums = Get-Content -Raw (Join-Path $dir checksums.json) | ConvertFrom-Json -AsHashtable
+    foreach ($file in $sums.Keys) {
+        if ((Get-FileHash -LiteralPath (Join-Path $dir $file)).Hash -ne $sums[$file]) { throw $file }
+    }
+    Write-Output "$name $($sums.Count) OK"
+}

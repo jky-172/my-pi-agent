@@ -1,0 +1,20 @@
+{
+  "phase": "first",
+  "request": "3e47b00882c55d91a3faafa9d297632d14482eb9762ede0ef3884233577a6c45",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"insufficient\",\"decision\":\"unknown\",\"explanation\":\"semver 7.6.0→7.7.1 无具体变更，仅 release 提示 inc 行为变化而生产代码未用 inc，且无安装或测试日志佐证，无法判定回归或通过。\",\"file\":\"\",\"find_call_usage\":[2,13,53],\"ids\":[2,13,53],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 2501,
+      "output": 1115,
+      "total": 3616,
+      "cachedInput": 0,
+      "reasoning": 1025
+    },
+    "microCny": 5123,
+    "bodyHash": "18d8b1ec9397abd920d99b89add872aab77c7ecb5b931b8def733e0b5cbbee82",
+    "bytes": 10263,
+    "ms": 20404
+  }
+}

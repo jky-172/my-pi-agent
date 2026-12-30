@@ -1,0 +1,3339 @@
+{
+  "origin": "w3-repair-1 / development",
+  "root": "0fe89cc8837e02480cc554ae205a57044177a54b88820df0cbecf3d45636046e",
+  "coverage": {
+    "planned": 30,
+    "previousCompleted": 21,
+    "currentCompleted": 25,
+    "recovered": 4,
+    "lost": 0
+  },
+  "pairs": [
+    {
+      "pair": "C/B",
+      "planned": {
+        "cases": 6,
+        "bothCompleted": 6,
+        "eligible": 2,
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 4,
+        "baseMs": 1011.2901999999999,
+        "nextMs": 204541,
+        "deltaMs": null,
+        "deltaMicroCny": 42098,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "baseCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "nextCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "baseHits": 2,
+        "nextHits": 2,
+        "gainedLines": 2,
+        "lostLines": 0,
+        "baseMicroCny": 0,
+        "nextMicroCny": 42098,
+        "deltaModelMs": 204541
+      },
+      "common": {
+        "cases": 6,
+        "bothCompleted": 6,
+        "eligible": 2,
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 4,
+        "baseMs": 1011.2901999999999,
+        "nextMs": 204541,
+        "deltaMs": null,
+        "deltaMicroCny": 42098,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "baseCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "nextCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "baseHits": 2,
+        "nextHits": 2,
+        "gainedLines": 2,
+        "lostLines": 0,
+        "baseMicroCny": 0,
+        "nextMicroCny": 42098,
+        "deltaModelMs": 204541
+      },
+      "changes": [
+        {
+          "caseId": "js-wacz",
+          "common": true,
+          "result": "tie",
+          "added": 1,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 7302
+        },
+        {
+          "caseId": "setup-go",
+          "common": true,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 7684
+        },
+        {
+          "caseId": "checkout",
+          "common": true,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 4797
+        },
+        {
+          "caseId": "setup-python",
+          "common": true,
+          "result": null,
+          "added": 1,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 9136
+        },
+        {
+          "caseId": "setup-node",
+          "common": true,
+          "result": "tie",
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 6702
+        },
+        {
+          "caseId": "stale",
+          "common": true,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 6477
+        }
+      ]
+    },
+    {
+      "pair": "C-first/B",
+      "planned": {
+        "cases": 6,
+        "bothCompleted": 6,
+        "eligible": 2,
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 4,
+        "baseMs": 1011.2901999999999,
+        "nextMs": 103395,
+        "deltaMs": null,
+        "deltaMicroCny": 21854,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "baseCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "nextCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "baseHits": 2,
+        "nextHits": 2,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "baseMicroCny": 0,
+        "nextMicroCny": 21854,
+        "deltaModelMs": 103395
+      },
+      "common": {
+        "cases": 6,
+        "bothCompleted": 6,
+        "eligible": 2,
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 4,
+        "baseMs": 1011.2901999999999,
+        "nextMs": 103395,
+        "deltaMs": null,
+        "deltaMicroCny": 21854,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "baseCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "nextCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "baseHits": 2,
+        "nextHits": 2,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "baseMicroCny": 0,
+        "nextMicroCny": 21854,
+        "deltaModelMs": 103395
+      },
+      "changes": [
+        {
+          "caseId": "js-wacz",
+          "common": true,
+          "result": "tie",
+          "added": 1,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 3660
+        },
+        {
+          "caseId": "setup-go",
+          "common": true,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 3833
+        },
+        {
+          "caseId": "checkout",
+          "common": true,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 2155
+        },
+        {
+          "caseId": "setup-python",
+          "common": true,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 5282
+        },
+        {
+          "caseId": "setup-node",
+          "common": true,
+          "result": "tie",
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 3523
+        },
+        {
+          "caseId": "stale",
+          "common": true,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 3401
+        }
+      ]
+    },
+    {
+      "pair": "C/C-first",
+      "planned": {
+        "cases": 6,
+        "bothCompleted": 6,
+        "eligible": 2,
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 4,
+        "baseMs": 103395,
+        "nextMs": 204541,
+        "deltaMs": 101146,
+        "deltaMicroCny": 20244,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "baseCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "nextCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "baseHits": 2,
+        "nextHits": 2,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "baseMicroCny": 21854,
+        "nextMicroCny": 42098,
+        "deltaModelMs": 101146
+      },
+      "common": {
+        "cases": 6,
+        "bothCompleted": 6,
+        "eligible": 2,
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 4,
+        "baseMs": 103395,
+        "nextMs": 204541,
+        "deltaMs": 101146,
+        "deltaMicroCny": 20244,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "baseCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "nextCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "baseHits": 2,
+        "nextHits": 2,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "baseMicroCny": 21854,
+        "nextMicroCny": 42098,
+        "deltaModelMs": 101146
+      },
+      "changes": [
+        {
+          "caseId": "js-wacz",
+          "common": true,
+          "result": "tie",
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 3642
+        },
+        {
+          "caseId": "setup-go",
+          "common": true,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 3851
+        },
+        {
+          "caseId": "checkout",
+          "common": true,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 2642
+        },
+        {
+          "caseId": "setup-python",
+          "common": true,
+          "result": null,
+          "added": 1,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 3854
+        },
+        {
+          "caseId": "setup-node",
+          "common": true,
+          "result": "tie",
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 3179
+        },
+        {
+          "caseId": "stale",
+          "common": true,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 3076
+        }
+      ]
+    },
+    {
+      "pair": "E/C",
+      "planned": {
+        "cases": 6,
+        "bothCompleted": 6,
+        "eligible": 2,
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 4,
+        "baseMs": 204541,
+        "nextMs": 309900,
+        "deltaMs": 105359,
+        "deltaMicroCny": 20769,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "baseCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "nextCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "baseHits": 2,
+        "nextHits": 2,
+        "gainedLines": 0,
+        "lostLines": 2,
+        "baseMicroCny": 42098,
+        "nextMicroCny": 62867,
+        "deltaModelMs": 105359
+      },
+      "common": {
+        "cases": 6,
+        "bothCompleted": 6,
+        "eligible": 2,
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 4,
+        "baseMs": 204541,
+        "nextMs": 309900,
+        "deltaMs": 105359,
+        "deltaMicroCny": 20769,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "baseCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "nextCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "baseHits": 2,
+        "nextHits": 2,
+        "gainedLines": 0,
+        "lostLines": 2,
+        "baseMicroCny": 42098,
+        "nextMicroCny": 62867,
+        "deltaModelMs": 105359
+      },
+      "changes": [
+        {
+          "caseId": "js-wacz",
+          "common": true,
+          "result": "tie",
+          "added": 0,
+          "lost": 1,
+          "falseDelta": null,
+          "deltaMicroCny": 4117
+        },
+        {
+          "caseId": "setup-go",
+          "common": true,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 4086
+        },
+        {
+          "caseId": "checkout",
+          "common": true,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 3046
+        },
+        {
+          "caseId": "setup-python",
+          "common": true,
+          "result": null,
+          "added": 0,
+          "lost": 1,
+          "falseDelta": null,
+          "deltaMicroCny": 3964
+        },
+        {
+          "caseId": "setup-node",
+          "common": true,
+          "result": "tie",
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 3230
+        },
+        {
+          "caseId": "stale",
+          "common": true,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 2326
+        }
+      ]
+    },
+    {
+      "pair": "E/D",
+      "planned": {
+        "cases": 6,
+        "bothCompleted": 6,
+        "eligible": 1,
+        "wins": 0,
+        "ties": 1,
+        "losses": 0,
+        "net": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 1,
+        "baseMs": 683538,
+        "nextMs": 309900,
+        "deltaMs": null,
+        "deltaMicroCny": 62867,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 1,
+          "value": 0
+        },
+        "baseCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "nextCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "baseHits": 1,
+        "nextHits": 1,
+        "gainedLines": 0,
+        "lostLines": 0,
+        "baseMicroCny": 0,
+        "nextMicroCny": 62867,
+        "deltaModelMs": 309900
+      },
+      "common": {
+        "cases": 6,
+        "bothCompleted": 6,
+        "eligible": 1,
+        "wins": 0,
+        "ties": 1,
+        "losses": 0,
+        "net": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 1,
+        "baseMs": 683538,
+        "nextMs": 309900,
+        "deltaMs": null,
+        "deltaMicroCny": 62867,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 1,
+          "value": 0
+        },
+        "baseCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "nextCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "baseHits": 1,
+        "nextHits": 1,
+        "gainedLines": 0,
+        "lostLines": 0,
+        "baseMicroCny": 0,
+        "nextMicroCny": 62867,
+        "deltaModelMs": 309900
+      },
+      "changes": [
+        {
+          "caseId": "js-wacz",
+          "common": true,
+          "result": "tie",
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 11419
+        },
+        {
+          "caseId": "setup-go",
+          "common": true,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 11770
+        },
+        {
+          "caseId": "checkout",
+          "common": true,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 7843
+        },
+        {
+          "caseId": "setup-python",
+          "common": true,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 13100
+        },
+        {
+          "caseId": "setup-node",
+          "common": true,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 9932
+        },
+        {
+          "caseId": "stale",
+          "common": true,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 8803
+        }
+      ]
+    },
+    {
+      "pair": "B/A",
+      "planned": {
+        "cases": 6,
+        "bothCompleted": 1,
+        "eligible": 2,
+        "wins": 2,
+        "ties": 0,
+        "losses": 0,
+        "net": 2,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 4,
+        "baseMs": 0,
+        "nextMs": 1011.2901999999999,
+        "deltaMs": null,
+        "deltaMicroCny": 0,
+        "microCnyPerNetHit": 0,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 1
+        },
+        "baseCoverage": {
+          "completed": 1,
+          "total": 6,
+          "value": 0.16666666666666666
+        },
+        "nextCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "baseHits": 0,
+        "nextHits": 2,
+        "gainedLines": 4,
+        "lostLines": 0,
+        "baseMicroCny": 0,
+        "nextMicroCny": 0,
+        "deltaModelMs": 0
+      },
+      "common": {
+        "cases": 1,
+        "bothCompleted": 1,
+        "eligible": 1,
+        "wins": 1,
+        "ties": 0,
+        "losses": 0,
+        "net": 1,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 1,
+        "baseMs": 0,
+        "nextMs": 133.76249999999982,
+        "deltaMs": null,
+        "deltaMicroCny": 0,
+        "microCnyPerNetHit": 0,
+        "macroNetRate": {
+          "upstreams": 1,
+          "value": 1
+        },
+        "baseCoverage": {
+          "completed": 1,
+          "total": 1,
+          "value": 1
+        },
+        "nextCoverage": {
+          "completed": 1,
+          "total": 1,
+          "value": 1
+        },
+        "baseHits": 0,
+        "nextHits": 1,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "baseMicroCny": 0,
+        "nextMicroCny": 0,
+        "deltaModelMs": 0
+      },
+      "changes": [
+        {
+          "caseId": "js-wacz",
+          "common": false,
+          "result": "win",
+          "added": 2,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 0
+        },
+        {
+          "caseId": "setup-go",
+          "common": false,
+          "result": null,
+          "added": 1,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 0
+        },
+        {
+          "caseId": "checkout",
+          "common": false,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 0
+        },
+        {
+          "caseId": "setup-python",
+          "common": false,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 0
+        },
+        {
+          "caseId": "setup-node",
+          "common": true,
+          "result": "win",
+          "added": 1,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 0
+        },
+        {
+          "caseId": "stale",
+          "common": false,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 0
+        }
+      ]
+    },
+    {
+      "pair": "R/B",
+      "planned": {
+        "cases": 6,
+        "bothCompleted": 6,
+        "eligible": 2,
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 4,
+        "baseMs": 1011.2901999999999,
+        "nextMs": 1012.8348999999998,
+        "deltaMs": 1.5446999999999207,
+        "deltaMicroCny": 0,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "baseCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "nextCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "baseHits": 2,
+        "nextHits": 2,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "baseMicroCny": 0,
+        "nextMicroCny": 0,
+        "deltaModelMs": 0
+      },
+      "common": {
+        "cases": 6,
+        "bothCompleted": 6,
+        "eligible": 2,
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 4,
+        "baseMs": 1011.2901999999999,
+        "nextMs": 1012.8348999999998,
+        "deltaMs": 1.5446999999999207,
+        "deltaMicroCny": 0,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "baseCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "nextCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "baseHits": 2,
+        "nextHits": 2,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "baseMicroCny": 0,
+        "nextMicroCny": 0,
+        "deltaModelMs": 0
+      },
+      "changes": [
+        {
+          "caseId": "js-wacz",
+          "common": true,
+          "result": "tie",
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 0
+        },
+        {
+          "caseId": "setup-go",
+          "common": true,
+          "result": null,
+          "added": 1,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 0
+        },
+        {
+          "caseId": "checkout",
+          "common": true,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 0
+        },
+        {
+          "caseId": "setup-python",
+          "common": true,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 0
+        },
+        {
+          "caseId": "setup-node",
+          "common": true,
+          "result": "tie",
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 0
+        },
+        {
+          "caseId": "stale",
+          "common": true,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 0
+        }
+      ]
+    },
+    {
+      "pair": "C/R",
+      "planned": {
+        "cases": 6,
+        "bothCompleted": 6,
+        "eligible": 2,
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 4,
+        "baseMs": 1012.8348999999998,
+        "nextMs": 204541,
+        "deltaMs": 203528.16510000004,
+        "deltaMicroCny": 42098,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        }
+      },
+      "common": {
+        "cases": 6,
+        "bothCompleted": 6,
+        "eligible": 2,
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 4,
+        "baseMs": 1012.8348999999998,
+        "nextMs": 204541,
+        "deltaMs": 203528.16510000004,
+        "deltaMicroCny": 42098,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        }
+      },
+      "changes": [
+        {
+          "caseId": "js-wacz",
+          "common": true,
+          "result": "tie",
+          "added": 1,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 7302
+        },
+        {
+          "caseId": "setup-go",
+          "common": true,
+          "result": null,
+          "added": 0,
+          "lost": 1,
+          "falseDelta": null,
+          "deltaMicroCny": 7684
+        },
+        {
+          "caseId": "checkout",
+          "common": true,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 4797
+        },
+        {
+          "caseId": "setup-python",
+          "common": true,
+          "result": null,
+          "added": 1,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 9136
+        },
+        {
+          "caseId": "setup-node",
+          "common": true,
+          "result": "tie",
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 6702
+        },
+        {
+          "caseId": "stale",
+          "common": true,
+          "result": null,
+          "added": 0,
+          "lost": 0,
+          "falseDelta": null,
+          "deltaMicroCny": 6477
+        }
+      ]
+    }
+  ],
+  "matched": {
+    "pair": "C/control",
+    "kind": "call",
+    "rows": [
+      {
+        "caseId": "js-wacz",
+        "upstream": "isaacs/node-glob",
+        "common": true,
+        "tsNamed": false,
+        "transition": "retained",
+        "baseStatus": "completed",
+        "nextStatus": "completed",
+        "baseDecision": "risk",
+        "nextDecision": "risk",
+        "complete": true,
+        "baseTop3": true,
+        "nextTop3": true,
+        "result": "tie",
+        "gainedLines": [],
+        "lostLines": [],
+        "gainedSites": [],
+        "lostSites": [],
+        "addedErrors": [],
+        "extraFalseConfirmation": false,
+        "baseIssues": 0,
+        "nextIssues": 0
+      },
+      {
+        "caseId": "setup-go",
+        "upstream": "npm/node-semver",
+        "common": true,
+        "tsNamed": false,
+        "transition": "retained",
+        "baseStatus": "completed",
+        "nextStatus": "completed",
+        "baseDecision": "unknown",
+        "nextDecision": "unknown",
+        "complete": false,
+        "baseTop3": null,
+        "nextTop3": null,
+        "result": null,
+        "gainedLines": [],
+        "lostLines": [],
+        "gainedSites": [],
+        "lostSites": [],
+        "addedErrors": null,
+        "extraFalseConfirmation": false,
+        "baseIssues": 1,
+        "nextIssues": 1
+      },
+      {
+        "caseId": "setup-python",
+        "upstream": "npm/node-semver",
+        "common": true,
+        "tsNamed": false,
+        "transition": "retained",
+        "baseStatus": "completed",
+        "nextStatus": "completed",
+        "baseDecision": "unknown",
+        "nextDecision": "unknown",
+        "complete": false,
+        "baseTop3": null,
+        "nextTop3": null,
+        "result": null,
+        "gainedLines": [
+          {
+            "file": "src/utils.ts",
+            "line": 68,
+            "column": 47,
+            "kind": "call",
+            "entry": "semver",
+            "exportName": "*",
+            "members": [
+              "validRange"
+            ]
+          }
+        ],
+        "lostLines": [],
+        "gainedSites": [
+          {
+            "file": "src/utils.ts",
+            "line": 68,
+            "column": 47,
+            "kind": "call",
+            "entry": "semver",
+            "exportName": "*",
+            "members": [
+              "validRange"
+            ]
+          }
+        ],
+        "lostSites": [],
+        "addedErrors": null,
+        "extraFalseConfirmation": false,
+        "baseIssues": 1,
+        "nextIssues": 1
+      },
+      {
+        "caseId": "setup-node",
+        "upstream": "uuidjs/uuid",
+        "common": true,
+        "tsNamed": true,
+        "transition": "retained",
+        "baseStatus": "completed",
+        "nextStatus": "completed",
+        "baseDecision": "unknown",
+        "nextDecision": "unknown",
+        "complete": true,
+        "baseTop3": true,
+        "nextTop3": true,
+        "result": "tie",
+        "gainedLines": [],
+        "lostLines": [],
+        "gainedSites": [],
+        "lostSites": [],
+        "addedErrors": [],
+        "extraFalseConfirmation": false,
+        "baseIssues": 1,
+        "nextIssues": 1
+      }
+    ],
+    "planned": {
+      "cases": 4,
+      "gainedLines": 1,
+      "lostLines": 0,
+      "gainedSites": 1,
+      "lostSites": 0,
+      "baseCompleted": 4,
+      "nextCompleted": 4,
+      "bothCompleted": 4,
+      "complete": {
+        "cases": 2,
+        "gainedLines": 0,
+        "lostLines": 0,
+        "gainedSites": 0,
+        "lostSites": 0
+      },
+      "partial": {
+        "cases": 2,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "gainedSites": 1,
+        "lostSites": 0
+      },
+      "eligible": 2,
+      "baseHits": 2,
+      "nextHits": 2,
+      "macroNetRate": {
+        "upstreams": 2,
+        "value": 0
+      },
+      "wins": 0,
+      "ties": 2,
+      "losses": 0,
+      "net": 0,
+      "coverageWins": 0,
+      "coverageLosses": 0,
+      "extraFalseConfirmations": 0,
+      "addedErrors": 0
+    },
+    "common": {
+      "cases": 4,
+      "gainedLines": 1,
+      "lostLines": 0,
+      "gainedSites": 1,
+      "lostSites": 0,
+      "baseCompleted": 4,
+      "nextCompleted": 4,
+      "bothCompleted": 4,
+      "complete": {
+        "cases": 2,
+        "gainedLines": 0,
+        "lostLines": 0,
+        "gainedSites": 0,
+        "lostSites": 0
+      },
+      "partial": {
+        "cases": 2,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "gainedSites": 1,
+        "lostSites": 0
+      },
+      "eligible": 2,
+      "baseHits": 2,
+      "nextHits": 2,
+      "macroNetRate": {
+        "upstreams": 2,
+        "value": 0
+      },
+      "wins": 0,
+      "ties": 2,
+      "losses": 0,
+      "net": 0,
+      "coverageWins": 0,
+      "coverageLosses": 0,
+      "extraFalseConfirmations": 0,
+      "addedErrors": 0
+    },
+    "paired": {
+      "cases": 4,
+      "gainedLines": 1,
+      "lostLines": 0,
+      "gainedSites": 1,
+      "lostSites": 0,
+      "baseCompleted": 4,
+      "nextCompleted": 4,
+      "bothCompleted": 4,
+      "complete": {
+        "cases": 2,
+        "gainedLines": 0,
+        "lostLines": 0,
+        "gainedSites": 0,
+        "lostSites": 0
+      },
+      "partial": {
+        "cases": 2,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "gainedSites": 1,
+        "lostSites": 0
+      },
+      "eligible": 2,
+      "baseHits": 2,
+      "nextHits": 2,
+      "macroNetRate": {
+        "upstreams": 2,
+        "value": 0
+      },
+      "wins": 0,
+      "ties": 2,
+      "losses": 0,
+      "net": 0,
+      "coverageWins": 0,
+      "coverageLosses": 0,
+      "extraFalseConfirmations": 0,
+      "addedErrors": 0
+    },
+    "tsNamed": null
+  },
+  "tools": {
+    "planned": 6,
+    "lookups": 8,
+    "queried": 4,
+    "reused": 2,
+    "invalidSelector": 0,
+    "lookupRefused": 0,
+    "paired": 4,
+    "incomplete": 0,
+    "changed": 1,
+    "unchanged": 3,
+    "outsidePool": 0,
+    "rows": [
+      {
+        "caseId": "js-wacz",
+        "lookups": 1,
+        "state": "queried",
+        "controlStatus": "completed",
+        "finalStatus": "completed",
+        "reason": "package_entry",
+        "paired": true,
+        "changed": false,
+        "poolLines": 4,
+        "first": [
+          1,
+          2,
+          4
+        ],
+        "control": [
+          1,
+          2,
+          4
+        ],
+        "final": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "caseId": "setup-go",
+        "lookups": 3,
+        "state": "queried",
+        "controlStatus": "completed",
+        "finalStatus": "completed",
+        "reason": "abstain",
+        "paired": true,
+        "changed": false,
+        "poolLines": 8,
+        "first": [
+          2,
+          3,
+          8
+        ],
+        "control": [
+          2,
+          3,
+          8
+        ],
+        "final": [
+          2,
+          3,
+          8
+        ]
+      },
+      {
+        "caseId": "checkout",
+        "lookups": 0,
+        "state": "reused",
+        "controlStatus": "completed",
+        "finalStatus": "completed",
+        "reason": "abstain",
+        "paired": false,
+        "changed": null,
+        "poolLines": 1,
+        "first": [
+          1
+        ],
+        "control": [
+          1
+        ],
+        "final": [
+          1
+        ]
+      },
+      {
+        "caseId": "setup-python",
+        "lookups": 3,
+        "state": "queried",
+        "controlStatus": "completed",
+        "finalStatus": "completed",
+        "reason": "abstain",
+        "paired": true,
+        "changed": true,
+        "poolLines": 45,
+        "first": [
+          2,
+          9,
+          13
+        ],
+        "control": [
+          2,
+          4,
+          6
+        ],
+        "final": [
+          2,
+          9,
+          30
+        ]
+      },
+      {
+        "caseId": "setup-node",
+        "lookups": 1,
+        "state": "queried",
+        "controlStatus": "completed",
+        "finalStatus": "completed",
+        "reason": "abstain",
+        "paired": true,
+        "changed": false,
+        "poolLines": 2,
+        "first": [
+          1,
+          2
+        ],
+        "control": [
+          1,
+          2
+        ],
+        "final": [
+          1,
+          2
+        ]
+      },
+      {
+        "caseId": "stale",
+        "lookups": 0,
+        "state": "reused",
+        "controlStatus": "completed",
+        "finalStatus": "completed",
+        "reason": "abstain",
+        "paired": false,
+        "changed": null,
+        "poolLines": 0,
+        "first": [],
+        "control": [],
+        "final": []
+      }
+    ]
+  },
+  "groups": [
+    {
+      "group": "A",
+      "planned": 6,
+      "completed": 1,
+      "failed": 0,
+      "timeout": 0,
+      "unsupported": 5,
+      "notRun": 0,
+      "missing": 0,
+      "top3": [
+        {
+          "kind": "import",
+          "rate": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          },
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 0,
+            "known": 0
+          }
+        }
+      ],
+      "strict": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "precision": null,
+        "recall": 0,
+        "f1": 0,
+        "fnr": 1,
+        "fpr": null
+      },
+      "impact": {
+        "regression": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "passed": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "insufficient": {
+          "total": 2,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 2
+        },
+        "sharedOnly": 4,
+        "coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "missed": 0,
+        "falseConfirmations": 0,
+        "forced": 0
+      },
+      "explanations": {
+        "checked": 1,
+        "withoutIssues": 0,
+        "missing": 1,
+        "wrong": 0,
+        "unsupported": 0,
+        "overclaim": 0
+      },
+      "cost": {
+        "ms": 0,
+        "microCny": 0
+      },
+      "macro": {
+        "upstreams": 4,
+        "kind": "import",
+        "top3": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "strictF1": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "coverage": {
+          "upstreams": 0,
+          "value": null
+        },
+        "recall": {
+          "upstreams": 0,
+          "value": null
+        }
+      }
+    },
+    {
+      "group": "B",
+      "planned": 6,
+      "completed": 6,
+      "failed": 0,
+      "timeout": 0,
+      "unsupported": 0,
+      "notRun": 0,
+      "missing": 0,
+      "top3": [
+        {
+          "kind": "import",
+          "rate": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "strict": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "fnr": 0,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 1,
+            "known": 2
+          }
+        },
+        {
+          "kind": "member",
+          "rate": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "strict": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "fnr": 0,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 0,
+            "known": 3
+          }
+        },
+        {
+          "kind": "call",
+          "rate": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "strict": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "fnr": 0,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 1,
+            "known": 3
+          }
+        },
+        {
+          "kind": "config",
+          "rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "strict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "fnr": 0.5,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 5,
+            "knownTop": 0,
+            "known": 0
+          }
+        }
+      ],
+      "strict": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1,
+        "recall": 0.9,
+        "f1": 0.9473684210526315,
+        "fnr": 0.1,
+        "fpr": null
+      },
+      "impact": {
+        "regression": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "passed": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "insufficient": {
+          "total": 2,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 2
+        },
+        "sharedOnly": 4,
+        "coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "missed": 0,
+        "falseConfirmations": 0,
+        "forced": 0
+      },
+      "explanations": {
+        "checked": 6,
+        "withoutIssues": 1,
+        "missing": 5,
+        "wrong": 0,
+        "unsupported": 0,
+        "overclaim": 0
+      },
+      "cost": {
+        "ms": 1011.2901999999999,
+        "microCny": 0
+      },
+      "macro": {
+        "upstreams": 4,
+        "kind": "call",
+        "top3": {
+          "upstreams": 2,
+          "value": 1
+        },
+        "strictF1": {
+          "upstreams": 3,
+          "value": 0.8888888888888888
+        },
+        "coverage": {
+          "upstreams": 0,
+          "value": null
+        },
+        "recall": {
+          "upstreams": 0,
+          "value": null
+        }
+      }
+    },
+    {
+      "group": "C",
+      "planned": 6,
+      "completed": 6,
+      "failed": 0,
+      "timeout": 0,
+      "unsupported": 0,
+      "notRun": 0,
+      "missing": 0,
+      "top3": [
+        {
+          "kind": "import",
+          "rate": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "strict": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1,
+            "recall": 0.6666666666666666,
+            "f1": 0.8,
+            "fnr": 0.3333333333333333,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "member",
+          "rate": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "call",
+          "rate": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "strict": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "fnr": 0,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 2,
+            "known": 2
+          }
+        },
+        {
+          "kind": "config",
+          "rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "strict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "fnr": 0.5,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 5,
+            "knownTop": 0,
+            "known": 0
+          }
+        }
+      ],
+      "strict": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 4,
+        "precision": 1,
+        "recall": 0.6,
+        "f1": 0.75,
+        "fnr": 0.4,
+        "fpr": null
+      },
+      "impact": {
+        "regression": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "passed": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "insufficient": {
+          "total": 2,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 2
+        },
+        "sharedOnly": 4,
+        "coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "missed": 0,
+        "falseConfirmations": 0,
+        "forced": 0
+      },
+      "explanations": {
+        "checked": 6,
+        "withoutIssues": 1,
+        "missing": 5,
+        "wrong": 0,
+        "unsupported": 0,
+        "overclaim": 0
+      },
+      "cost": {
+        "ms": 204541,
+        "microCny": 42098
+      },
+      "macro": {
+        "upstreams": 4,
+        "kind": "call",
+        "top3": {
+          "upstreams": 2,
+          "value": 1
+        },
+        "strictF1": {
+          "upstreams": 3,
+          "value": 0.7777777777777777
+        },
+        "coverage": {
+          "upstreams": 0,
+          "value": null
+        },
+        "recall": {
+          "upstreams": 0,
+          "value": null
+        }
+      }
+    },
+    {
+      "group": "D",
+      "planned": 6,
+      "completed": 6,
+      "failed": 0,
+      "timeout": 0,
+      "unsupported": 0,
+      "notRun": 0,
+      "missing": 0,
+      "top3": [
+        {
+          "kind": "diagnostic",
+          "rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "strict": null,
+          "partial": {
+            "cases": 5,
+            "knownTop": 0,
+            "known": 0
+          }
+        }
+      ],
+      "strict": null,
+      "impact": {
+        "regression": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "passed": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "insufficient": {
+          "total": 2,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 2
+        },
+        "sharedOnly": 4,
+        "coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "missed": 0,
+        "falseConfirmations": 0,
+        "forced": 0
+      },
+      "explanations": {
+        "checked": 6,
+        "withoutIssues": 1,
+        "missing": 5,
+        "wrong": 0,
+        "unsupported": 0,
+        "overclaim": 0
+      },
+      "cost": {
+        "ms": 683538,
+        "microCny": 0
+      },
+      "macro": {
+        "upstreams": 4,
+        "kind": "diagnostic",
+        "top3": {
+          "upstreams": 1,
+          "value": 1
+        },
+        "strictF1": {
+          "upstreams": 0,
+          "value": null
+        },
+        "coverage": {
+          "upstreams": 0,
+          "value": null
+        },
+        "recall": {
+          "upstreams": 0,
+          "value": null
+        }
+      }
+    },
+    {
+      "group": "E",
+      "planned": 6,
+      "completed": 6,
+      "failed": 0,
+      "timeout": 0,
+      "unsupported": 0,
+      "notRun": 0,
+      "missing": 0,
+      "top3": [
+        {
+          "kind": "import",
+          "rate": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "strict": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "fnr": 0,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "member",
+          "rate": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "strict": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "call",
+          "rate": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "strict": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1,
+            "recall": 0.6666666666666666,
+            "f1": 0.8,
+            "fnr": 0.3333333333333333,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 1,
+            "known": 1
+          }
+        },
+        {
+          "kind": "config",
+          "rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "strict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "fnr": 0.5,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 5,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "diagnostic",
+          "rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "strict": null,
+          "partial": {
+            "cases": 5,
+            "knownTop": 0,
+            "known": 0
+          }
+        }
+      ],
+      "strict": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 4,
+        "precision": 1,
+        "recall": 0.6,
+        "f1": 0.75,
+        "fnr": 0.4,
+        "fpr": null
+      },
+      "impact": {
+        "regression": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "passed": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "insufficient": {
+          "total": 2,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 2
+        },
+        "sharedOnly": 4,
+        "coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "missed": 0,
+        "falseConfirmations": 0,
+        "forced": 0
+      },
+      "explanations": {
+        "checked": 6,
+        "withoutIssues": 2,
+        "missing": 2,
+        "wrong": 0,
+        "unsupported": 2,
+        "overclaim": 0
+      },
+      "cost": {
+        "ms": 309900,
+        "microCny": 62867
+      },
+      "macro": {
+        "upstreams": 4,
+        "kind": "call",
+        "top3": {
+          "upstreams": 2,
+          "value": 1
+        },
+        "strictF1": {
+          "upstreams": 3,
+          "value": 0.7777777777777777
+        },
+        "coverage": {
+          "upstreams": 0,
+          "value": null
+        },
+        "recall": {
+          "upstreams": 0,
+          "value": null
+        }
+      }
+    },
+    {
+      "group": "R",
+      "planned": 6,
+      "completed": 6,
+      "failed": 0,
+      "timeout": 0,
+      "unsupported": 0,
+      "notRun": 0,
+      "missing": 0,
+      "top3": [
+        {
+          "kind": "import",
+          "rate": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "strict": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "fnr": 0,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 1,
+            "known": 2
+          }
+        },
+        {
+          "kind": "member",
+          "rate": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "strict": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "fnr": 0,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 0,
+            "known": 3
+          }
+        },
+        {
+          "kind": "call",
+          "rate": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "strict": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "fnr": 0,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 2,
+            "knownTop": 2,
+            "known": 3
+          }
+        },
+        {
+          "kind": "config",
+          "rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "strict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "fnr": 0.5,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 5,
+            "knownTop": 0,
+            "known": 0
+          }
+        }
+      ],
+      "strict": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1,
+        "recall": 0.9,
+        "f1": 0.9473684210526315,
+        "fnr": 0.1,
+        "fpr": null
+      },
+      "impact": {
+        "regression": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "passed": {
+          "total": 0,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 0
+        },
+        "insufficient": {
+          "total": 2,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 2
+        },
+        "sharedOnly": 4,
+        "coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "missed": 0,
+        "falseConfirmations": 0,
+        "forced": 0
+      },
+      "explanations": {
+        "checked": 6,
+        "withoutIssues": 1,
+        "missing": 5,
+        "wrong": 0,
+        "unsupported": 0,
+        "overclaim": 0
+      },
+      "cost": {
+        "ms": 1012.8348999999998,
+        "microCny": 0
+      },
+      "macro": {
+        "upstreams": 4,
+        "kind": "call",
+        "top3": {
+          "upstreams": 2,
+          "value": 1
+        },
+        "strictF1": {
+          "upstreams": 3,
+          "value": 0.8888888888888888
+        },
+        "coverage": {
+          "upstreams": 0,
+          "value": null
+        },
+        "recall": {
+          "upstreams": 0,
+          "value": null
+        }
+      }
+    }
+  ],
+  "language": [
+    {
+      "name": "JS",
+      "tasks": 1,
+      "groups": [
+        {
+          "group": "A",
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "B",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "C",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "D",
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "E",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "R",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        }
+      ]
+    },
+    {
+      "name": "TS",
+      "tasks": 5,
+      "groups": [
+        {
+          "group": "A",
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "B",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "C",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "D",
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "E",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "R",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    {
+      "name": "isaacs/node-glob",
+      "tasks": 1,
+      "groups": [
+        {
+          "group": "A",
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "B",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "C",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "D",
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "E",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "R",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        }
+      ]
+    },
+    {
+      "name": "npm/node-semver",
+      "tasks": 3,
+      "groups": [
+        {
+          "group": "A",
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "B",
+          "call": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "C",
+          "call": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "D",
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "E",
+          "call": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "R",
+          "call": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        }
+      ]
+    },
+    {
+      "name": "jest-community/eslint-plugin-jest",
+      "tasks": 1,
+      "groups": [
+        {
+          "group": "A",
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "B",
+          "call": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "C",
+          "call": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "D",
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "E",
+          "call": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "R",
+          "call": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        }
+      ]
+    },
+    {
+      "name": "uuidjs/uuid",
+      "tasks": 1,
+      "groups": [
+        {
+          "group": "A",
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "B",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "C",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "D",
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "E",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "R",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "falseConfirmations": 0
+        }
+      ]
+    }
+  ],
+  "cost": {
+    "cap": 3300000,
+    "limit": 22,
+    "reserveMicroCny": 149914,
+    "all": {
+      "requests": 22,
+      "confirmed": 22,
+      "input": 23048,
+      "cached": 5120,
+      "output": 22693,
+      "reasoning": 20647,
+      "ms": 382225,
+      "estimatedMicroCny": 79070,
+      "heldMicroCny": 0
+    },
+    "stages": [
+      {
+        "slot": "first",
+        "requests": 6,
+        "confirmed": 6,
+        "input": 5736,
+        "cached": 0,
+        "output": 6165,
+        "reasoning": 5682,
+        "ms": 103395,
+        "estimatedMicroCny": 21854,
+        "heldMicroCny": 0
+      },
+      {
+        "slot": "control",
+        "requests": 6,
+        "confirmed": 6,
+        "input": 5490,
+        "cached": 0,
+        "output": 6259,
+        "reasoning": 5698,
+        "ms": 102419,
+        "estimatedMicroCny": 21921,
+        "heldMicroCny": 0
+      },
+      {
+        "slot": "lookup",
+        "requests": 4,
+        "confirmed": 4,
+        "input": 4860,
+        "cached": 2560,
+        "output": 4320,
+        "reasoning": 3990,
+        "ms": 71052,
+        "estimatedMicroCny": 14526,
+        "heldMicroCny": 0
+      },
+      {
+        "slot": "explain",
+        "requests": 6,
+        "confirmed": 6,
+        "input": 6962,
+        "cached": 2560,
+        "output": 5949,
+        "reasoning": 5277,
+        "ms": 105359,
+        "estimatedMicroCny": 20769,
+        "heldMicroCny": 0
+      }
+    ],
+    "main": {
+      "requests": 18,
+      "confirmed": 18,
+      "input": 18471,
+      "cached": 5120,
+      "output": 18215,
+      "reasoning": 16547,
+      "ms": 309900,
+      "estimatedMicroCny": 62867,
+      "heldMicroCny": 0
+    },
+    "extraControl": {
+      "requests": 4,
+      "confirmed": 4,
+      "input": 4577,
+      "cached": 0,
+      "output": 4478,
+      "reasoning": 4100,
+      "ms": 72325,
+      "estimatedMicroCny": 16203,
+      "heldMicroCny": 0
+    },
+    "rows": [
+      {
+        "caseId": "js-wacz",
+        "tools": 3,
+        "requests": 4,
+        "confirmed": 4,
+        "input": 3024,
+        "cached": 0,
+        "output": 4555,
+        "reasoning": 4100,
+        "ms": 73498,
+        "estimatedMicroCny": 15175,
+        "heldMicroCny": 0,
+        "main": {
+          "requests": 3,
+          "confirmed": 3,
+          "input": 2411,
+          "cached": 0,
+          "output": 3389,
+          "reasoning": 3075,
+          "ms": 55274,
+          "estimatedMicroCny": 11419,
+          "heldMicroCny": 0
+        },
+        "extraControl": {
+          "requests": 1,
+          "confirmed": 1,
+          "input": 613,
+          "cached": 0,
+          "output": 1166,
+          "reasoning": 1025,
+          "ms": 18224,
+          "estimatedMicroCny": 3756,
+          "heldMicroCny": 0
+        },
+        "charges": [
+          {
+            "slot": "first",
+            "status": "stop",
+            "ms": 17713,
+            "microCny": 3660,
+            "confirmed": true
+          },
+          {
+            "slot": "lookup",
+            "status": "stop",
+            "ms": 18147,
+            "microCny": 3642,
+            "confirmed": true
+          },
+          {
+            "slot": "control",
+            "status": "stop",
+            "ms": 18224,
+            "microCny": 3756,
+            "confirmed": true
+          },
+          {
+            "slot": "explain",
+            "status": "stop",
+            "ms": 19414,
+            "microCny": 4117,
+            "confirmed": true
+          }
+        ]
+      },
+      {
+        "caseId": "setup-go",
+        "tools": 5,
+        "requests": 4,
+        "confirmed": 4,
+        "input": 3841,
+        "cached": 0,
+        "output": 4456,
+        "reasoning": 4100,
+        "ms": 71805,
+        "estimatedMicroCny": 15551,
+        "heldMicroCny": 0,
+        "main": {
+          "requests": 3,
+          "confirmed": 3,
+          "input": 2969,
+          "cached": 0,
+          "output": 3355,
+          "reasoning": 3075,
+          "ms": 54749,
+          "estimatedMicroCny": 11770,
+          "heldMicroCny": 0
+        },
+        "extraControl": {
+          "requests": 1,
+          "confirmed": 1,
+          "input": 872,
+          "cached": 0,
+          "output": 1101,
+          "reasoning": 1025,
+          "ms": 17056,
+          "estimatedMicroCny": 3781,
+          "heldMicroCny": 0
+        },
+        "charges": [
+          {
+            "slot": "first",
+            "status": "stop",
+            "ms": 17074,
+            "microCny": 3833,
+            "confirmed": true
+          },
+          {
+            "slot": "control",
+            "status": "stop",
+            "ms": 17056,
+            "microCny": 3781,
+            "confirmed": true
+          },
+          {
+            "slot": "lookup",
+            "status": "stop",
+            "ms": 18279,
+            "microCny": 3851,
+            "confirmed": true
+          },
+          {
+            "slot": "explain",
+            "status": "stop",
+            "ms": 19396,
+            "microCny": 4086,
+            "confirmed": true
+          }
+        ]
+      },
+      {
+        "caseId": "checkout",
+        "tools": 2,
+        "requests": 3,
+        "confirmed": 3,
+        "input": 1556,
+        "cached": 0,
+        "output": 2356,
+        "reasoning": 2056,
+        "ms": 40814,
+        "estimatedMicroCny": 7843,
+        "heldMicroCny": 0,
+        "main": {
+          "requests": 3,
+          "confirmed": 3,
+          "input": 1556,
+          "cached": 0,
+          "output": 2356,
+          "reasoning": 2056,
+          "ms": 40814,
+          "estimatedMicroCny": 7843,
+          "heldMicroCny": 0
+        },
+        "extraControl": {
+          "requests": 0,
+          "confirmed": 0,
+          "input": 0,
+          "cached": 0,
+          "output": 0,
+          "reasoning": 0,
+          "ms": 0,
+          "estimatedMicroCny": 0,
+          "heldMicroCny": 0
+        },
+        "charges": [
+          {
+            "slot": "first",
+            "status": "stop",
+            "ms": 11014,
+            "microCny": 2155,
+            "confirmed": true
+          },
+          {
+            "slot": "control",
+            "status": "stop",
+            "ms": 14281,
+            "microCny": 2642,
+            "confirmed": true
+          },
+          {
+            "slot": "explain",
+            "status": "stop",
+            "ms": 15519,
+            "microCny": 3046,
+            "confirmed": true
+          }
+        ]
+      },
+      {
+        "caseId": "setup-python",
+        "tools": 5,
+        "requests": 4,
+        "confirmed": 4,
+        "input": 10945,
+        "cached": 5120,
+        "output": 4433,
+        "reasoning": 4100,
+        "ms": 76279,
+        "estimatedMicroCny": 18252,
+        "heldMicroCny": 0,
+        "main": {
+          "requests": 3,
+          "confirmed": 3,
+          "input": 8349,
+          "cached": 5120,
+          "output": 3335,
+          "reasoning": 3075,
+          "ms": 57942,
+          "estimatedMicroCny": 13100,
+          "heldMicroCny": 0
+        },
+        "extraControl": {
+          "requests": 1,
+          "confirmed": 1,
+          "input": 2596,
+          "cached": 0,
+          "output": 1098,
+          "reasoning": 1025,
+          "ms": 18337,
+          "estimatedMicroCny": 5152,
+          "heldMicroCny": 0
+        },
+        "charges": [
+          {
+            "slot": "first",
+            "status": "stop",
+            "ms": 20209,
+            "microCny": 5282,
+            "confirmed": true
+          },
+          {
+            "slot": "control",
+            "status": "stop",
+            "ms": 18337,
+            "microCny": 5152,
+            "confirmed": true
+          },
+          {
+            "slot": "lookup",
+            "status": "stop",
+            "ms": 18778,
+            "microCny": 3854,
+            "confirmed": true
+          },
+          {
+            "slot": "explain",
+            "status": "stop",
+            "ms": 18955,
+            "microCny": 3964,
+            "confirmed": true
+          }
+        ]
+      },
+      {
+        "caseId": "setup-node",
+        "tools": 3,
+        "requests": 4,
+        "confirmed": 4,
+        "input": 2221,
+        "cached": 0,
+        "output": 4167,
+        "reasoning": 3794,
+        "ms": 72671,
+        "estimatedMicroCny": 13446,
+        "heldMicroCny": 0,
+        "main": {
+          "requests": 3,
+          "confirmed": 3,
+          "input": 1725,
+          "cached": 0,
+          "output": 3054,
+          "reasoning": 2769,
+          "ms": 53963,
+          "estimatedMicroCny": 9932,
+          "heldMicroCny": 0
+        },
+        "extraControl": {
+          "requests": 1,
+          "confirmed": 1,
+          "input": 496,
+          "cached": 0,
+          "output": 1113,
+          "reasoning": 1025,
+          "ms": 18708,
+          "estimatedMicroCny": 3514,
+          "heldMicroCny": 0
+        },
+        "charges": [
+          {
+            "slot": "first",
+            "status": "stop",
+            "ms": 17998,
+            "microCny": 3523,
+            "confirmed": true
+          },
+          {
+            "slot": "lookup",
+            "status": "stop",
+            "ms": 15848,
+            "microCny": 3179,
+            "confirmed": true
+          },
+          {
+            "slot": "control",
+            "status": "stop",
+            "ms": 18708,
+            "microCny": 3514,
+            "confirmed": true
+          },
+          {
+            "slot": "explain",
+            "status": "stop",
+            "ms": 20117,
+            "microCny": 3230,
+            "confirmed": true
+          }
+        ]
+      },
+      {
+        "caseId": "stale",
+        "tools": 2,
+        "requests": 3,
+        "confirmed": 3,
+        "input": 1461,
+        "cached": 0,
+        "output": 2726,
+        "reasoning": 2497,
+        "ms": 47158,
+        "estimatedMicroCny": 8803,
+        "heldMicroCny": 0,
+        "main": {
+          "requests": 3,
+          "confirmed": 3,
+          "input": 1461,
+          "cached": 0,
+          "output": 2726,
+          "reasoning": 2497,
+          "ms": 47158,
+          "estimatedMicroCny": 8803,
+          "heldMicroCny": 0
+        },
+        "extraControl": {
+          "requests": 0,
+          "confirmed": 0,
+          "input": 0,
+          "cached": 0,
+          "output": 0,
+          "reasoning": 0,
+          "ms": 0,
+          "estimatedMicroCny": 0,
+          "heldMicroCny": 0
+        },
+        "charges": [
+          {
+            "slot": "first",
+            "status": "stop",
+            "ms": 19387,
+            "microCny": 3401,
+            "confirmed": true
+          },
+          {
+            "slot": "control",
+            "status": "stop",
+            "ms": 15813,
+            "microCny": 3076,
+            "confirmed": true
+          },
+          {
+            "slot": "explain",
+            "status": "stop",
+            "ms": 11958,
+            "microCny": 2326,
+            "confirmed": true
+          }
+        ]
+      }
+    ]
+  }
+}

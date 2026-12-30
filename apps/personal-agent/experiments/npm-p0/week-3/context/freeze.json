@@ -1,0 +1,137 @@
+{
+  "kind": "w3-context-1",
+  "fields": "97bcc9b03c581268eec18809af0aeb7aebabcb1a1745bc18604b6ff71bab2154",
+  "regression": "f5d52966efca2376d6a07e3912e51cc77f87cf327a8d11e8c3678bf74255224b",
+  "versions": [
+    "previous",
+    "scoped",
+    "claims",
+    "fields",
+    "context"
+  ],
+  "code": {
+    "decision.ts": "7532aeceecbea9c1355a8ef24442e65b2443c551c158524b2b9a9ab8e9208e7a",
+    "regression.ts": "59d4036ce214b42d4baafd58b85ee0f5374326842b08a4bfdab0379a2074cf43",
+    "../week3-fields/source.ts": "ca3b956be38c8ec0953f34155257aa15fd421186197ab575a1b189f5bfc7fbe0",
+    "../week3-fields/regression.ts": "d2c3e0bf895e13f342875933ff8e28a32c4848dacec6260d09b9073da255f133",
+    "../week3-fields/audit.ts": "9502fea8015ada8d4f94c43cafdbe3a1f5226587f691d245594cbadb1197870c",
+    "../week3-fields/batch.ts": "eee48f41742f2892dd48f71dbc551f602a0de2e7f8f24fc9130a7b005d3d7160",
+    "../week3-fields/dispatch.ts": "7a39f0fef29d2e95535c5e7bbae681a338086f8f23652beb28eeea19caa46c10",
+    "../week3-fields/cases.ts": "ff831ce79b9be43131dad30279ca542bcec3c0bb77256bfd9de3e86c125b2a06",
+    "../week3-fields/replay.ts": "8945cc68e2d7741e504c1864391897dde31b5830b25be29e82271bd919008598",
+    "../../../test/week3-context.test.ts": "7cb741f17ee8cf42e7d56d2bd120ae23196dd50648e7bacccc48c086948d9e4f"
+  },
+  "maxRequests": 12,
+  "capMicroCny": 1800000,
+  "arms": [
+    "original"
+  ],
+  "cases": [
+    [
+      "npm-run-path",
+      "4.0.1",
+      "path-key",
+      "3.1.1",
+      "4.0.0"
+    ],
+    [
+      "is-wsl",
+      "2.2.0",
+      "is-docker",
+      "2.2.1",
+      "3.0.0"
+    ],
+    [
+      "http-errors",
+      "1.8.1",
+      "statuses",
+      "1.5.0",
+      "2.0.1"
+    ],
+    [
+      "proxy-addr",
+      "2.0.7",
+      "ipaddr.js",
+      "1.9.1",
+      "2.2.0"
+    ],
+    [
+      "string-width",
+      "5.1.2",
+      "emoji-regex",
+      "9.2.2",
+      "10.3.0"
+    ],
+    [
+      "color",
+      "4.2.3",
+      "color-convert",
+      "2.0.1",
+      "3.0.1"
+    ],
+    [
+      "camelcase-keys",
+      "7.0.2",
+      "map-obj",
+      "4.3.0",
+      "5.1.0"
+    ],
+    [
+      "parent-module",
+      "1.0.1",
+      "callsites",
+      "3.1.0",
+      "4.0.0"
+    ],
+    [
+      "is-binary-path",
+      "2.1.0",
+      "binary-extensions",
+      "2.3.0",
+      "3.0.0"
+    ],
+    [
+      "normalize-package-data",
+      "3.0.3",
+      "hosted-git-info",
+      "4.1.0",
+      "7.0.2"
+    ],
+    [
+      "css-select",
+      "5.1.0",
+      "css-what",
+      "6.1.0",
+      "7.0.0"
+    ],
+    [
+      "aggregate-error",
+      "4.0.1",
+      "clean-stack",
+      "4.2.0",
+      "5.2.0"
+    ],
+    [
+      "redent",
+      "3.0.0",
+      "strip-indent",
+      "3.0.0",
+      "4.0.0"
+    ],
+    [
+      "to-regex-range",
+      "4.0.3",
+      "is-number",
+      "6.0.0",
+      "7.0.0"
+    ],
+    [
+      "validate-npm-package-name",
+      "3.0.0",
+      "builtins",
+      "1.0.3",
+      "5.1.0"
+    ]
+  ],
+  "independent": false
+}

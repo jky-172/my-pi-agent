@@ -1,0 +1,155 @@
+{
+  "id": "w3-repair-1",
+  "liveDigest": "8c34a8ed18390751646eb4b311e9f87a268478291a61c3b4d2c5c98e77724ab8",
+  "provider": {
+    "provider": "siliconflow",
+    "start": "prepared",
+    "promptVersion": "upgrade-5",
+    "modelId": "zai-org/GLM-5.3-Flash",
+    "glmPolicy": "optimized",
+    "flashSchema": "semantic-9",
+    "maxModelAttempts": 4,
+    "maxToolCalls": 8,
+    "maxOutputTokens": 2048,
+    "requestTimeoutMs": 90000,
+    "toolTimeoutMs": 30000,
+    "taskTimeoutMs": 300000
+  },
+  "node": "v24.23.0",
+  "quotedTariff": "7c35a8740793b40e69c8bc07cef96c6e8a771b2134fe6a2c986f43c340a8b0d5",
+  "protocol": "b678a2f5f69cee61e752039b359000785982076160f90fd8d09d42523440459e",
+  "source": {
+    "ledger.ts": "6b5f6deae99de406c6f40283e97c1c9497181238f9b498477377d38ed79f43c6",
+    "trial.ts": "abd503f8f592bafe0635ef2632862a7f3c3ad1023d86a6a454f15eab5d27aef3",
+    "dispatch.ts": "7818fda2bb8d746107aaf4f7f17a44704fe86cd31754992695324208999b09e8",
+    "ranking.ts": "fd3a5fc4f437662ec9afd49a4fd73b75f69e5b8bb7c1df510896586018565a84",
+    "lookup.ts": "36491c3fbe10fdd3690647741b7b4a92bda666d74521abd9c816bc5b8d4c685b",
+    "tariff.ts": "3cd5b77ccc265699cc79e63af273cb017e8fa4574378b876a3d50f5aa965aff2",
+    "effects.ts": "691ced3e2dc8482823dadf5e13c43e3f4aaa7e90ffa11a11f617413cec071a87",
+    "../week3-live/replay.ts": "1e3fcd1b05134eb2de677c4118908f501775c6041cd57fc1df71fcefcb30e1fd",
+    "../../../src/tools/call-usage.ts": "249ef98ce50a09942bee74f049a266ac25286bcd91edded0239b71c9cecb47f3",
+    "../../../src/analysis/execution.ts": "849c73723cf5d10b68b5abb5585d865b8324c04340d7da717b54dff6e1ea39e5",
+    "../../../src/tools/protocol.ts": "ef58f98494cf11e74a27b137b8f2e730b3135395131111335539db581c21c978",
+    "../week3/score.ts": "9f9e5c69328420c6599a2e8d55f392d49d718b07bb01afb0a1dc5fcc5d255163",
+    "../../evaluation/claims.ts": "148a304964bdc625d05811e49de2d2ab3b681de8ba22d266ba2e7f8eb07ff8e4",
+    "../week3-live/audit.ts": "5a0eb0d1153ece931f10923766b7e80e72574147767e14be4ca643600768487d"
+  },
+  "scope": [
+    {
+      "caseId": "js-wacz",
+      "sha": "167febc84b6183c4c971e5aec743e79406a4f847",
+      "from": "8.1.0",
+      "to": "10.3.3",
+      "source": "34429b3739c74a7425ee6115b10c6beb5dbcc680d904104802346becd3c54fab",
+      "packages": "fa4b481b7505526a8988726c66a8b4da5f9fdb905e3f178c101d2ec3c8bf6c2b",
+      "releases": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "named": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "proposal": null,
+      "pool": "e0c4a2df8216803e487ca76f16037cecf711f4bba9c7d4ba390e01c90a7a3f3e",
+      "slots": [
+        "first",
+        "control",
+        "lookup",
+        "explain"
+      ]
+    },
+    {
+      "caseId": "setup-go",
+      "sha": "0c52d547c9bc32b1aa3301fd7a9cb496313a4491",
+      "from": "7.5.4",
+      "to": "7.7.2",
+      "source": "8765a31649c9e946af6e6e7be576e8f24a96570d8feefb71abd1eb8250d25f58",
+      "packages": "7be2124601756f621492edc5d54137f93cfbed903cce7e6138224853bcf2fc5c",
+      "releases": "a2bf04eac42a2f95c537c73d1d773e6e5ef05a4a021b5e7200c2b3775da50a07",
+      "named": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "proposal": "356d4eb89066788e1e991ff67efc14e5bb743f46fbc64970232fa369a7717c53",
+      "pool": "fe652a252b12d186b21bf8c861aba1fa3ae39a57eeea601d80acac31ea1c6167",
+      "slots": [
+        "first",
+        "control",
+        "lookup",
+        "explain"
+      ]
+    },
+    {
+      "caseId": "checkout",
+      "sha": "9839dc14a02ddc6b6995e69eb3ecb98132fc8b6b",
+      "from": "25.7.0",
+      "to": "28.2.0",
+      "source": "a7c3b6f2d3dc9676010371b98b80fbb7276ed2bc2e2aedb90a03dc20aab3244c",
+      "packages": "ce5dae5e22aec126405d768b61e0d76ee422358ea55bcea074151929f4c65650",
+      "releases": "8a1608b5c1c9a565d8da772a0ffa8f2dd5cedea76ea682d401adb77848136381",
+      "named": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "proposal": "f1043c3c6f2de38508d4abdc2500773d1bce2dd5f73818f62f50a53a025a634a",
+      "pool": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "slots": [
+        "first",
+        "control",
+        "explain"
+      ]
+    },
+    {
+      "caseId": "setup-python",
+      "sha": "6ca8e8598faa206f7140a65ba31b899bebe16f58",
+      "from": "7.6.0",
+      "to": "7.7.1",
+      "source": "a718b19b7ef1dd69cee05d30eef2c21ee8312b9f99f060d043e3db71881c6c12",
+      "packages": "6983075333b6b5d15136b4f426e6c8f89d9c7a6eda1b531e71056e8025a25c67",
+      "releases": "8a49c609752128d9ff4cd9e64ba0a04f7c31eb5bc1fa20920b8fa44cfa3587a6",
+      "named": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "proposal": "995ee180f34af74595b1c89fabb5bc49f778bca3afe9d8cc7cc0a13b9e481cec",
+      "pool": "737c515e6916843e0d4dc4030b8051655cfa6345fba9913d60d420d46637a1ce",
+      "slots": [
+        "first",
+        "control",
+        "lookup",
+        "explain"
+      ]
+    },
+    {
+      "caseId": "setup-node",
+      "sha": "40337cb8f758cccdfe3475af609daa63f81c7e23",
+      "from": "9.0.1",
+      "to": "11.1.0",
+      "source": "ca68ac10fe36a82b80380fc9c43499eb2f2323957dca922035d66f3c4671c230",
+      "packages": "a3504b9c6b7d2d0cd8eb3effd650b9c6c55b759398b1f1bc1d088934ee360f39",
+      "releases": "fd6291db0f994ace4a9fbebc94b3fafe4725d2df581002f46f3e7db9d8ca85a0",
+      "named": "eee981f4acb2c4e949957d5167a252c10d4dc33091aff939abb194f2f74809ac",
+      "proposal": "67b770880cdb55bf78ee6f00c94b719b81b41fbb73e2c3d77f9470249600eb35",
+      "pool": "5eb8462e909936c0214a87f6082bde0e6a71d3385b719a5be4354ecac6ba3b4b",
+      "slots": [
+        "first",
+        "control",
+        "lookup",
+        "explain"
+      ]
+    },
+    {
+      "caseId": "stale",
+      "sha": "03af7c36d33f4905e618fac0a1bb7e6d05f0d41b",
+      "from": "7.3.8",
+      "to": "7.4.0",
+      "source": "5bcb0bae4305262c75b6f0a0b39dc21fa927753f186ace34f8409452d0c3bcfb",
+      "packages": "67761137d837e556248ff31a2ee7024172fd5172019739111b4e8d7c3b1e201f",
+      "releases": "f701c8a14c62755bd7639d4e150f479b21ef831a8e5e553729acf8c064b45d8b",
+      "named": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "proposal": "7528b7bef53aaccf40813a8513efb9b083e777794bc7ce3f65c29de8642ec3c0",
+      "pool": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "slots": [
+        "first",
+        "control",
+        "explain"
+      ]
+    }
+  ],
+  "budget": {
+    "requests": 4,
+    "tools": 8,
+    "outputTokens": 2048,
+    "modelMs": 300000,
+    "roundMs": 600000,
+    "authorizedMicroCny": 3300000,
+    "requestsTotal": 22,
+    "reserveMicroCny": 149914
+  }
+}

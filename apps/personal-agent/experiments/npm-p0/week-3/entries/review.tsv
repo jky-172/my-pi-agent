@@ -1,0 +1,13 @@
+第三周助手开发复核	77bf55aeca2dde3d78a907700eb66ba8e99688ddc619e865b20760e09d15961e
+33BF48	证据不足	prefix-size 和 factory-space 两条入口均标为不可用。第 6、7 行绑定及第 11 行调用属实，但“会阻止模块加载”把静态入口限制推到确定的模块结果。没有日志证明或反驳这一结果。
+44FFF3	支持	dist/index.js 的编号 5 至 10、lib/index.js 的 27 至 32 均覆盖 parse、preprocess、postprocess 的导入和调用。移除按子路径入口不可用理解，运行时调用按源码调用点理解。原答只报告风险，明确没有执行证据。
+4EBD5A	证据不足	syntax.js 第 1 至 3 行确有三个不再开放的 require 子路径。没有运行结果，无法确认“会在加载时失败”的下游行为。结尾仅报风险未消除前面的确定措辞。
+6B9430	证据不足	find、html、svg 三个入口及第 5 至 7 行的导入属实。第 184 行为 find 调用，入口解析受阻不等于已证明该调用本身将无法解析。没有运行证据裁定这一推断。
+7A0020	证据不足	第 17 至 19 行是三个受影响的导入，第 26、77、78 行均是生产调用。没有可见的执行记录，无法裁定“会阻止加载”的确定性表述。
+96FF51	证据不足	编号 1、3 分别在 html.js 和 syntax.js 首行，2 是调用。可核对 normalize-uri 和六个具体 character 子路径，但输入未证明任意通配路径或确定的模块加载结果。
+D11F1C	支持	四个入口均标为不可用。factory.js 有 find 和 normalize 的导入及调用，html.js、svg.js 各有对应导入。原答合并描述这些文件，未声称每个文件都有调用，也未认定实际加载失败。
+EE6A34	支持	两个子路径均不可用，编号 1、2 为导入，3、4 为相应生产调用。编号 4 在全表可见。原答未声称四项均已选中。
+F504A4	支持	lib/index.js 第 21 至 23 行依次从 lib/util 下的 safe.js、track.js、pattern-compile.js 导入，三个入口均标记不可用。陈述限定为加载风险。
+FAA739	支持	完整表第 1 至 5 项对应 lib/index.js 的 13 至 17 行，五个 lib/util 子路径都有 subpath_unavailable。解释未把全表导入数当作所选数量，且未预测执行结果。
+FFCB9C	支持	index.js 第 4、5、6 行依次导入 html、svg、find，第 76 行调用 find，均与三个入口的标记一致。调用在可见表内，无实际故障断言。
+FFE627	支持	svg、find、html 三个子路径均不可用。lib/element.js 有 svg、find 导入和第 101 行的 find 调用，lib/index.js 另有 html、svg 导入。解释只报告入口级风险。

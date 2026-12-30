@@ -1,0 +1,31 @@
+{
+  "scope": "Known call starts only, checked against old declarations and source text. No human sign-off.",
+  "js-wacz": [
+    {
+      "file": "index.js",
+      "line": 222,
+      "column": 28,
+      "importLine": 9,
+      "declaration": "import glob from 'glob'",
+      "expression": "glob.sync(path)"
+    },
+    {
+      "file": "index.test.js",
+      "line": 241,
+      "column": 27,
+      "importLine": 9,
+      "declaration": "import glob from 'glob'",
+      "expression": "glob.sync(FIXTURE_INPUT)"
+    }
+  ],
+  "setup-go": [
+    {
+      "file": "src/installer.ts",
+      "line": 399,
+      "column": 22,
+      "importLine": 4,
+      "declaration": "import * as semver from 'semver';",
+      "expression": "semver.coerce(parts[0])"
+    }
+  ]
+}

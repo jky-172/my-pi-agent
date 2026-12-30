@@ -1,0 +1,173 @@
+{
+  "settlement": {
+    "task": "close-checkout",
+    "receipts": [
+      "c3ade45f4f7c46df1f9aeaeea3cc2e4e4208df63bcfcbeb2c422e79cb17bb5c8",
+      "b214c3ab4860b78abc98a5b429e9af216e9d73b3c9d6d11dfd1c1991b0ea3c8e",
+      "96626629ce6453d4a14014df04c0dab8b2e70751a6c9a1564ff5d0f9b4a1eb80",
+      "77e8654d0b1cf835f6a1640b053f31421576be9fea5542bd6cc05c113b17b22b"
+    ]
+  },
+  "result": {
+    "task": "close-checkout",
+    "static": "insufficient",
+    "sites": [],
+    "configRef": "cfd1b3d4fe1823c76d0c43fd1244732b634731158a8a7ff29ad6fa3465a2e922/.eslintrc.json#L2",
+    "runs": [
+      {
+        "label": "A1",
+        "runId": "82add7ec735e7673b020c75ae71b2c403323cfbe117f865ab7471eb7f699f7b3",
+        "log": "close-checkout-A1.json",
+        "elapsedMs": 37850,
+        "exit": [
+          [
+            "isolation",
+            0
+          ],
+          [
+            "npm",
+            0
+          ],
+          [
+            "install",
+            0
+          ],
+          [
+            "tree",
+            0
+          ],
+          [
+            "lint",
+            1
+          ]
+        ],
+        "executed": 0,
+        "skipped": 0,
+        "version": "25.7.0",
+        "entry": "/case/node_modules/eslint-plugin-jest/lib/index.js",
+        "installed": 770,
+        "absent": [
+          "node_modules/fsevents"
+        ],
+        "state": "unverified",
+        "reason": "lint_failed_unlinked",
+        "checkedFiles": 17,
+        "errors": 104,
+        "signature": "lint src/fs-helper.ts:12:19 @typescript-eslint/no-explicit-any",
+        "diagnostic": "Unexpected any. Specify a different type."
+      },
+      {
+        "label": "B1",
+        "runId": "0d3e1c678227d13832fbd54ff29906b6087d3f940d805eb9e7e34cafc08eb60c",
+        "log": "close-checkout-B1.json",
+        "elapsedMs": 11944,
+        "exit": [
+          [
+            "isolation",
+            0
+          ],
+          [
+            "npm",
+            0
+          ],
+          [
+            "install",
+            1
+          ]
+        ],
+        "executed": 0,
+        "skipped": 0,
+        "state": "unverified",
+        "reason": "install",
+        "diagnostic": "npm error code ERESOLVE",
+        "conflicts": [
+          {
+            "name": "@typescript-eslint/eslint-plugin",
+            "range": "^6.0.0 || ^7.0.0",
+            "actual": "5.45.0"
+          }
+        ],
+        "signature": "ERESOLVE"
+      },
+      {
+        "label": "A2",
+        "runId": "be071e490662dc42401169db4e3a6bc6df6a5ef6d7f04f049c3207d78390558a",
+        "log": "close-checkout-A2.json",
+        "elapsedMs": 36502,
+        "exit": [
+          [
+            "isolation",
+            0
+          ],
+          [
+            "npm",
+            0
+          ],
+          [
+            "install",
+            0
+          ],
+          [
+            "tree",
+            0
+          ],
+          [
+            "lint",
+            1
+          ]
+        ],
+        "executed": 0,
+        "skipped": 0,
+        "version": "25.7.0",
+        "entry": "/case/node_modules/eslint-plugin-jest/lib/index.js",
+        "installed": 770,
+        "absent": [
+          "node_modules/fsevents"
+        ],
+        "state": "unverified",
+        "reason": "lint_failed_unlinked",
+        "checkedFiles": 17,
+        "errors": 104,
+        "signature": "lint src/fs-helper.ts:12:19 @typescript-eslint/no-explicit-any",
+        "diagnostic": "Unexpected any. Specify a different type."
+      },
+      {
+        "label": "B2",
+        "runId": "2a178f42eb376b271410e60d29c1815174cd42492cb11e814f52076c5f527b30",
+        "log": "close-checkout-B2.json",
+        "elapsedMs": 9673,
+        "exit": [
+          [
+            "isolation",
+            0
+          ],
+          [
+            "npm",
+            0
+          ],
+          [
+            "install",
+            1
+          ]
+        ],
+        "executed": 0,
+        "skipped": 0,
+        "state": "unverified",
+        "reason": "install",
+        "diagnostic": "npm error code ERESOLVE",
+        "conflicts": [
+          {
+            "name": "@typescript-eslint/eslint-plugin",
+            "range": "^6.0.0 || ^7.0.0",
+            "actual": "5.45.0"
+          }
+        ],
+        "signature": "ERESOLVE"
+      }
+    ],
+    "execution": {
+      "kind": "unverified",
+      "reason": "lint_failed_unlinked"
+    }
+  }
+}

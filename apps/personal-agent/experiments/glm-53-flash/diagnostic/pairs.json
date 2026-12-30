@@ -1,0 +1,4075 @@
+{
+  "original": {
+    "planned": 9,
+    "parsed": 9,
+    "claims": 55,
+    "singleCharacter": 55,
+    "legacy": {
+      "version": "clauses-1",
+      "groups": [
+        {
+          "name": "development",
+          "arms": [
+            {
+              "arm": "A",
+              "inputs": 5,
+              "valid": 5,
+              "planned": 5,
+              "status": "complete",
+              "tp": 3,
+              "fp": 0,
+              "fn": 2,
+              "precision": 1,
+              "recall": 0.6,
+              "f1": 0.75,
+              "fnr": 0.4,
+              "fpr": null,
+              "fullRecall": 0.6,
+              "unscored": 0,
+              "fullyReviewed": true
+            },
+            {
+              "arm": "B",
+              "inputs": 5,
+              "valid": 5,
+              "planned": 5,
+              "status": "complete",
+              "tp": 0,
+              "fp": 4,
+              "fn": 5,
+              "precision": 0,
+              "recall": 0,
+              "f1": 0,
+              "fnr": 1,
+              "fpr": null,
+              "fullRecall": 0,
+              "unscored": 0,
+              "fullyReviewed": true
+            },
+            {
+              "arm": "C",
+              "inputs": 5,
+              "valid": 5,
+              "planned": 5,
+              "status": "complete",
+              "tp": 0,
+              "fp": 0,
+              "fn": 5,
+              "precision": null,
+              "recall": 0,
+              "f1": 0,
+              "fnr": 1,
+              "fpr": null,
+              "fullRecall": 0,
+              "unscored": 0,
+              "fullyReviewed": true
+            }
+          ]
+        },
+        {
+          "name": "public",
+          "arms": [
+            {
+              "arm": "A",
+              "inputs": 4,
+              "valid": 4,
+              "planned": 15,
+              "status": "complete",
+              "tp": 0,
+              "fp": 4,
+              "fn": 15,
+              "precision": 0,
+              "recall": 0,
+              "f1": 0,
+              "fnr": 1,
+              "fpr": null,
+              "fullRecall": 0,
+              "unscored": 0,
+              "fullyReviewed": false
+            },
+            {
+              "arm": "B",
+              "inputs": 4,
+              "valid": 4,
+              "planned": 15,
+              "status": "complete",
+              "tp": 0,
+              "fp": 51,
+              "fn": 15,
+              "precision": 0,
+              "recall": 0,
+              "f1": 0,
+              "fnr": 1,
+              "fpr": null,
+              "fullRecall": 0,
+              "unscored": 0,
+              "fullyReviewed": false
+            },
+            {
+              "arm": "C",
+              "inputs": 4,
+              "valid": 4,
+              "planned": 15,
+              "status": "complete",
+              "tp": 0,
+              "fp": 0,
+              "fn": 15,
+              "precision": null,
+              "recall": 0,
+              "f1": 0,
+              "fnr": 1,
+              "fpr": null,
+              "fullRecall": 0,
+              "unscored": 0,
+              "fullyReviewed": false
+            }
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "id": "200",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 4284.635699999999,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 1,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": 1
+          },
+          "issues": [
+            "missing_snippet",
+            "omitted_change"
+          ],
+          "accepted": []
+        },
+        {
+          "id": "110",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 9927.423200000001,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 1,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": 1
+          },
+          "issues": [
+            "unverified_change",
+            "omitted_change"
+          ],
+          "accepted": []
+        },
+        {
+          "id": "120",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 7080.169200000004,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 0,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": null
+          },
+          "issues": [
+            "omitted_change"
+          ],
+          "accepted": []
+        },
+        {
+          "id": "150",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 4632.418300000005,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 0,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": null
+          },
+          "issues": [],
+          "accepted": []
+        },
+        {
+          "id": "387316667",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 20154.0098,
+          "raw": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 2
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 2,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": 1
+          },
+          "issues": [
+            "unverified_change",
+            "unverified_change"
+          ],
+          "accepted": []
+        },
+        {
+          "id": "urql",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 30605.858699999982,
+          "raw": {
+            "tp": 0,
+            "fp": 28,
+            "fn": 3
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 28,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": 1
+          },
+          "issues": [
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "omitted_change"
+          ],
+          "accepted": []
+        },
+        {
+          "id": "rest-hooks",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 29330.284900000028,
+          "raw": {
+            "tp": 0,
+            "fp": 22,
+            "fn": 11
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 22,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": 1
+          },
+          "issues": [
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change"
+          ],
+          "accepted": []
+        },
+        {
+          "id": "clipboardy",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 10872.559600000037,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 1,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": 1
+          },
+          "issues": [
+            "unverified_change",
+            "omitted_change"
+          ],
+          "accepted": []
+        },
+        {
+          "id": "octokit",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 7199.629600000102,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 0,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": null
+          },
+          "issues": [],
+          "accepted": []
+        }
+      ],
+      "hits": 0,
+      "lost": 0,
+      "falseRejectionRate": null,
+      "downstream": [
+        {
+          "arm": "A",
+          "overall": {
+            "status": "complete",
+            "plan": {
+              "cases": 10,
+              "upgrades": 9
+            },
+            "failed": {
+              "numerator": 0,
+              "denominator": 10,
+              "value": 0
+            },
+            "missing": 0,
+            "notRun": 0,
+            "confusion": {
+              "affected": {
+                "affected": 2,
+                "not_found": 0,
+                "uncertain": 0,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "not_found": {
+                "affected": 0,
+                "not_found": 2,
+                "uncertain": 0,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "uncertain": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 4,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "excluded": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 1,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              }
+            },
+            "impact": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "recall": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "f1": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              },
+              "fpr": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "fnr": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "explicitMiss": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "correctlyExcluded": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "coverage": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              },
+              "review": {
+                "numerator": 4,
+                "denominator": 8,
+                "value": 0.5
+              },
+              "weakConfirmed": {
+                "numerator": 0,
+                "denominator": 4,
+                "value": 0
+              }
+            },
+            "locations": {
+              "unit": "line",
+              "exact": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "first": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "recall": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "f1": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              }
+            },
+            "notifications": {
+              "expectedSend": 2,
+              "sent": 2,
+              "falseSend": 0,
+              "missed": 0,
+              "reviewToSend": 0,
+              "correct": 9
+            }
+          }
+        },
+        {
+          "arm": "B",
+          "overall": {
+            "status": "complete",
+            "plan": {
+              "cases": 10,
+              "upgrades": 9
+            },
+            "failed": {
+              "numerator": 0,
+              "denominator": 10,
+              "value": 0
+            },
+            "missing": 0,
+            "notRun": 0,
+            "confusion": {
+              "affected": {
+                "affected": 2,
+                "not_found": 0,
+                "uncertain": 0,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "not_found": {
+                "affected": 0,
+                "not_found": 2,
+                "uncertain": 0,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "uncertain": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 4,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "excluded": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 1,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              }
+            },
+            "impact": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "recall": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "f1": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              },
+              "fpr": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "fnr": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "explicitMiss": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "correctlyExcluded": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "coverage": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              },
+              "review": {
+                "numerator": 4,
+                "denominator": 8,
+                "value": 0.5
+              },
+              "weakConfirmed": {
+                "numerator": 0,
+                "denominator": 4,
+                "value": 0
+              }
+            },
+            "locations": {
+              "unit": "line",
+              "exact": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "first": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "recall": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "f1": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              }
+            },
+            "notifications": {
+              "expectedSend": 2,
+              "sent": 2,
+              "falseSend": 0,
+              "missed": 0,
+              "reviewToSend": 0,
+              "correct": 9
+            }
+          }
+        },
+        {
+          "arm": "C",
+          "overall": {
+            "status": "complete",
+            "plan": {
+              "cases": 10,
+              "upgrades": 9
+            },
+            "failed": {
+              "numerator": 0,
+              "denominator": 10,
+              "value": 0
+            },
+            "missing": 0,
+            "notRun": 0,
+            "confusion": {
+              "affected": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 2,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "not_found": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 2,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "uncertain": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 4,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "excluded": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 1,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              }
+            },
+            "impact": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 2,
+              "precision": {
+                "numerator": 0,
+                "denominator": 0,
+                "value": null
+              },
+              "recall": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "f1": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "fpr": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "fnr": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "explicitMiss": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "correctlyExcluded": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "coverage": {
+                "numerator": 0,
+                "denominator": 4,
+                "value": 0
+              },
+              "review": {
+                "numerator": 8,
+                "denominator": 8,
+                "value": 1
+              },
+              "weakConfirmed": {
+                "numerator": 0,
+                "denominator": 4,
+                "value": 0
+              }
+            },
+            "locations": {
+              "unit": "line",
+              "exact": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "first": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "tp": 0,
+              "fp": 0,
+              "fn": 2,
+              "precision": {
+                "numerator": 0,
+                "denominator": 0,
+                "value": null
+              },
+              "recall": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "f1": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              }
+            },
+            "notifications": {
+              "expectedSend": 2,
+              "sent": 0,
+              "falseSend": 0,
+              "missed": 2,
+              "reviewToSend": 0,
+              "correct": 4
+            }
+          }
+        }
+      ],
+      "excerpts": [
+        {
+          "id": "urql",
+          "hits": [
+            {
+              "arm": "A",
+              "locations": []
+            },
+            {
+              "arm": "B",
+              "locations": [
+                {
+                  "kind": "named",
+                  "file": "src/graph/index.ts",
+                  "line": 3,
+                  "column": 3,
+                  "packageName": "@urql/core",
+                  "importPath": "@urql/core",
+                  "exportName": "defaultExchanges",
+                  "localName": "defaultExchanges",
+                  "evidenceRef": "c117a197193d60a9bf520cbe86710f6c3c663d4e72cad381ac0b0ce051d841d2/src/graph/index.ts#L3C3"
+                },
+                {
+                  "kind": "named",
+                  "file": "src/graph/index.ts",
+                  "line": 4,
+                  "column": 3,
+                  "packageName": "@urql/core",
+                  "importPath": "@urql/core",
+                  "exportName": "subscriptionExchange",
+                  "localName": "subscriptionExchange",
+                  "evidenceRef": "c117a197193d60a9bf520cbe86710f6c3c663d4e72cad381ac0b0ce051d841d2/src/graph/index.ts#L4C3"
+                }
+              ]
+            },
+            {
+              "arm": "C",
+              "locations": []
+            }
+          ],
+          "impact": "uncertain"
+        },
+        {
+          "id": "octokit",
+          "hits": [
+            {
+              "arm": "A",
+              "locations": []
+            },
+            {
+              "arm": "B",
+              "locations": []
+            },
+            {
+              "arm": "C",
+              "locations": []
+            }
+          ],
+          "impact": "uncertain"
+        }
+      ],
+      "sealed": {
+        "planned": 4,
+        "status": "not_run"
+      }
+    },
+    "revised": {
+      "version": "clauses-2",
+      "groups": [
+        {
+          "name": "development",
+          "arms": [
+            {
+              "arm": "A",
+              "inputs": 5,
+              "valid": 5,
+              "planned": 5,
+              "status": "complete",
+              "tp": 3,
+              "fp": 0,
+              "fn": 2,
+              "precision": 1,
+              "recall": 0.6,
+              "f1": 0.75,
+              "fnr": 0.4,
+              "fpr": null,
+              "fullRecall": 0.6,
+              "unscored": 0,
+              "fullyReviewed": true
+            },
+            {
+              "arm": "B",
+              "inputs": 5,
+              "valid": 5,
+              "planned": 5,
+              "status": "complete",
+              "tp": 0,
+              "fp": 4,
+              "fn": 5,
+              "precision": 0,
+              "recall": 0,
+              "f1": 0,
+              "fnr": 1,
+              "fpr": null,
+              "fullRecall": 0,
+              "unscored": 0,
+              "fullyReviewed": true
+            },
+            {
+              "arm": "C",
+              "inputs": 5,
+              "valid": 5,
+              "planned": 5,
+              "status": "complete",
+              "tp": 0,
+              "fp": 0,
+              "fn": 5,
+              "precision": null,
+              "recall": 0,
+              "f1": 0,
+              "fnr": 1,
+              "fpr": null,
+              "fullRecall": 0,
+              "unscored": 0,
+              "fullyReviewed": true
+            }
+          ]
+        },
+        {
+          "name": "public",
+          "arms": [
+            {
+              "arm": "A",
+              "inputs": 4,
+              "valid": 4,
+              "planned": 15,
+              "status": "complete",
+              "tp": 0,
+              "fp": 4,
+              "fn": 15,
+              "precision": 0,
+              "recall": 0,
+              "f1": 0,
+              "fnr": 1,
+              "fpr": null,
+              "fullRecall": 0,
+              "unscored": 0,
+              "fullyReviewed": false
+            },
+            {
+              "arm": "B",
+              "inputs": 4,
+              "valid": 4,
+              "planned": 15,
+              "status": "complete",
+              "tp": 0,
+              "fp": 51,
+              "fn": 15,
+              "precision": 0,
+              "recall": 0,
+              "f1": 0,
+              "fnr": 1,
+              "fpr": null,
+              "fullRecall": 0,
+              "unscored": 0,
+              "fullyReviewed": false
+            },
+            {
+              "arm": "C",
+              "inputs": 4,
+              "valid": 4,
+              "planned": 15,
+              "status": "complete",
+              "tp": 0,
+              "fp": 0,
+              "fn": 15,
+              "precision": null,
+              "recall": 0,
+              "f1": 0,
+              "fnr": 1,
+              "fpr": null,
+              "fullRecall": 0,
+              "unscored": 0,
+              "fullyReviewed": false
+            }
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "id": "200",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 4284.635699999999,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 1,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": 1
+          },
+          "issues": [
+            "missing_snippet",
+            "omitted_change"
+          ],
+          "accepted": []
+        },
+        {
+          "id": "110",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 9927.423200000001,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 1,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": 1
+          },
+          "issues": [
+            "unverified_change",
+            "omitted_change"
+          ],
+          "accepted": []
+        },
+        {
+          "id": "120",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 7080.169200000004,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 0,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": null
+          },
+          "issues": [
+            "omitted_change"
+          ],
+          "accepted": []
+        },
+        {
+          "id": "150",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 4632.418300000005,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 0,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": null
+          },
+          "issues": [],
+          "accepted": []
+        },
+        {
+          "id": "387316667",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 20154.0098,
+          "raw": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 2
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 2,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": 1
+          },
+          "issues": [
+            "unverified_change",
+            "unverified_change"
+          ],
+          "accepted": []
+        },
+        {
+          "id": "urql",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 30605.858699999982,
+          "raw": {
+            "tp": 0,
+            "fp": 28,
+            "fn": 3
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 28,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": 1
+          },
+          "issues": [
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "omitted_change"
+          ],
+          "accepted": []
+        },
+        {
+          "id": "rest-hooks",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 29330.284900000028,
+          "raw": {
+            "tp": 0,
+            "fp": 22,
+            "fn": 11
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 22,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": 1
+          },
+          "issues": [
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change"
+          ],
+          "accepted": []
+        },
+        {
+          "id": "clipboardy",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 10872.559600000037,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 1,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": 1
+          },
+          "issues": [
+            "unverified_change",
+            "omitted_change"
+          ],
+          "accepted": []
+        },
+        {
+          "id": "octokit",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 7199.629600000102,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 0,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": null
+          },
+          "issues": [],
+          "accepted": []
+        }
+      ],
+      "hits": 0,
+      "lost": 0,
+      "falseRejectionRate": null,
+      "downstream": [
+        {
+          "arm": "A",
+          "overall": {
+            "status": "complete",
+            "plan": {
+              "cases": 10,
+              "upgrades": 9
+            },
+            "failed": {
+              "numerator": 0,
+              "denominator": 10,
+              "value": 0
+            },
+            "missing": 0,
+            "notRun": 0,
+            "confusion": {
+              "affected": {
+                "affected": 2,
+                "not_found": 0,
+                "uncertain": 0,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "not_found": {
+                "affected": 0,
+                "not_found": 2,
+                "uncertain": 0,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "uncertain": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 4,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "excluded": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 1,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              }
+            },
+            "impact": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "recall": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "f1": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              },
+              "fpr": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "fnr": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "explicitMiss": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "correctlyExcluded": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "coverage": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              },
+              "review": {
+                "numerator": 4,
+                "denominator": 8,
+                "value": 0.5
+              },
+              "weakConfirmed": {
+                "numerator": 0,
+                "denominator": 4,
+                "value": 0
+              }
+            },
+            "locations": {
+              "unit": "line",
+              "exact": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "first": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "recall": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "f1": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              }
+            },
+            "notifications": {
+              "expectedSend": 2,
+              "sent": 2,
+              "falseSend": 0,
+              "missed": 0,
+              "reviewToSend": 0,
+              "correct": 9
+            }
+          }
+        },
+        {
+          "arm": "B",
+          "overall": {
+            "status": "complete",
+            "plan": {
+              "cases": 10,
+              "upgrades": 9
+            },
+            "failed": {
+              "numerator": 0,
+              "denominator": 10,
+              "value": 0
+            },
+            "missing": 0,
+            "notRun": 0,
+            "confusion": {
+              "affected": {
+                "affected": 2,
+                "not_found": 0,
+                "uncertain": 0,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "not_found": {
+                "affected": 0,
+                "not_found": 2,
+                "uncertain": 0,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "uncertain": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 4,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "excluded": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 1,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              }
+            },
+            "impact": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "recall": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "f1": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              },
+              "fpr": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "fnr": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "explicitMiss": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "correctlyExcluded": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "coverage": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              },
+              "review": {
+                "numerator": 4,
+                "denominator": 8,
+                "value": 0.5
+              },
+              "weakConfirmed": {
+                "numerator": 0,
+                "denominator": 4,
+                "value": 0
+              }
+            },
+            "locations": {
+              "unit": "line",
+              "exact": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "first": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "recall": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "f1": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              }
+            },
+            "notifications": {
+              "expectedSend": 2,
+              "sent": 2,
+              "falseSend": 0,
+              "missed": 0,
+              "reviewToSend": 0,
+              "correct": 9
+            }
+          }
+        },
+        {
+          "arm": "C",
+          "overall": {
+            "status": "complete",
+            "plan": {
+              "cases": 10,
+              "upgrades": 9
+            },
+            "failed": {
+              "numerator": 0,
+              "denominator": 10,
+              "value": 0
+            },
+            "missing": 0,
+            "notRun": 0,
+            "confusion": {
+              "affected": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 2,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "not_found": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 2,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "uncertain": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 4,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "excluded": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 1,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              }
+            },
+            "impact": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 2,
+              "precision": {
+                "numerator": 0,
+                "denominator": 0,
+                "value": null
+              },
+              "recall": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "f1": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "fpr": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "fnr": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "explicitMiss": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "correctlyExcluded": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "coverage": {
+                "numerator": 0,
+                "denominator": 4,
+                "value": 0
+              },
+              "review": {
+                "numerator": 8,
+                "denominator": 8,
+                "value": 1
+              },
+              "weakConfirmed": {
+                "numerator": 0,
+                "denominator": 4,
+                "value": 0
+              }
+            },
+            "locations": {
+              "unit": "line",
+              "exact": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "first": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "tp": 0,
+              "fp": 0,
+              "fn": 2,
+              "precision": {
+                "numerator": 0,
+                "denominator": 0,
+                "value": null
+              },
+              "recall": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "f1": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              }
+            },
+            "notifications": {
+              "expectedSend": 2,
+              "sent": 0,
+              "falseSend": 0,
+              "missed": 2,
+              "reviewToSend": 0,
+              "correct": 4
+            }
+          }
+        }
+      ],
+      "excerpts": [
+        {
+          "id": "urql",
+          "hits": [
+            {
+              "arm": "A",
+              "locations": []
+            },
+            {
+              "arm": "B",
+              "locations": [
+                {
+                  "kind": "named",
+                  "file": "src/graph/index.ts",
+                  "line": 3,
+                  "column": 3,
+                  "packageName": "@urql/core",
+                  "importPath": "@urql/core",
+                  "exportName": "defaultExchanges",
+                  "localName": "defaultExchanges",
+                  "evidenceRef": "c117a197193d60a9bf520cbe86710f6c3c663d4e72cad381ac0b0ce051d841d2/src/graph/index.ts#L3C3"
+                },
+                {
+                  "kind": "named",
+                  "file": "src/graph/index.ts",
+                  "line": 4,
+                  "column": 3,
+                  "packageName": "@urql/core",
+                  "importPath": "@urql/core",
+                  "exportName": "subscriptionExchange",
+                  "localName": "subscriptionExchange",
+                  "evidenceRef": "c117a197193d60a9bf520cbe86710f6c3c663d4e72cad381ac0b0ce051d841d2/src/graph/index.ts#L4C3"
+                }
+              ]
+            },
+            {
+              "arm": "C",
+              "locations": []
+            }
+          ],
+          "impact": "uncertain"
+        },
+        {
+          "id": "octokit",
+          "hits": [
+            {
+              "arm": "A",
+              "locations": []
+            },
+            {
+              "arm": "B",
+              "locations": []
+            },
+            {
+              "arm": "C",
+              "locations": []
+            }
+          ],
+          "impact": "uncertain"
+        }
+      ],
+      "sealed": {
+        "planned": 4,
+        "status": "not_run"
+      }
+    }
+  },
+  "diagnostic": {
+    "planned": 9,
+    "parsed": 9,
+    "claims": 42,
+    "singleCharacter": 0,
+    "legacy": {
+      "version": "clauses-1",
+      "groups": [
+        {
+          "name": "development",
+          "arms": [
+            {
+              "arm": "A",
+              "inputs": 5,
+              "valid": 5,
+              "planned": 5,
+              "status": "complete",
+              "tp": 3,
+              "fp": 0,
+              "fn": 2,
+              "precision": 1,
+              "recall": 0.6,
+              "f1": 0.75,
+              "fnr": 0.4,
+              "fpr": null,
+              "fullRecall": 0.6,
+              "unscored": 0,
+              "fullyReviewed": true
+            },
+            {
+              "arm": "B",
+              "inputs": 5,
+              "valid": 5,
+              "planned": 5,
+              "status": "complete",
+              "tp": 2,
+              "fp": 2,
+              "fn": 3,
+              "precision": 0.5,
+              "recall": 0.4,
+              "f1": 0.4444444444444444,
+              "fnr": 0.6,
+              "fpr": null,
+              "fullRecall": 0.4,
+              "unscored": 0,
+              "fullyReviewed": true
+            },
+            {
+              "arm": "C",
+              "inputs": 5,
+              "valid": 5,
+              "planned": 5,
+              "status": "complete",
+              "tp": 2,
+              "fp": 0,
+              "fn": 3,
+              "precision": 1,
+              "recall": 0.4,
+              "f1": 0.5714285714285714,
+              "fnr": 0.6,
+              "fpr": null,
+              "fullRecall": 0.4,
+              "unscored": 0,
+              "fullyReviewed": true
+            }
+          ]
+        },
+        {
+          "name": "public",
+          "arms": [
+            {
+              "arm": "A",
+              "inputs": 4,
+              "valid": 4,
+              "planned": 15,
+              "status": "complete",
+              "tp": 0,
+              "fp": 4,
+              "fn": 15,
+              "precision": 0,
+              "recall": 0,
+              "f1": 0,
+              "fnr": 1,
+              "fpr": null,
+              "fullRecall": 0,
+              "unscored": 0,
+              "fullyReviewed": false
+            },
+            {
+              "arm": "B",
+              "inputs": 4,
+              "valid": 4,
+              "planned": 15,
+              "status": "complete",
+              "tp": 14,
+              "fp": 2,
+              "fn": 1,
+              "precision": 0.875,
+              "recall": 0.9333333333333333,
+              "f1": 0.9032258064516129,
+              "fnr": 0.06666666666666667,
+              "fpr": null,
+              "fullRecall": 0.9333333333333333,
+              "unscored": 22,
+              "fullyReviewed": false
+            },
+            {
+              "arm": "C",
+              "inputs": 4,
+              "valid": 4,
+              "planned": 15,
+              "status": "complete",
+              "tp": 0,
+              "fp": 0,
+              "fn": 15,
+              "precision": null,
+              "recall": 0,
+              "f1": 0,
+              "fnr": 1,
+              "fpr": null,
+              "fullRecall": 0,
+              "unscored": 0,
+              "fullyReviewed": false
+            }
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "id": "200",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 4349.4679,
+          "raw": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0
+          },
+          "checked": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 0,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": 0,
+            "eliminationRate": null
+          },
+          "issues": [],
+          "accepted": [
+            {
+              "releaseId": 200,
+              "sourceLocation": {
+                "line": 1,
+                "column": 1
+              },
+              "evidenceSnippet": "Removed `parse` from `example-sdk/legacy`.",
+              "changeType": "removal",
+              "exportName": "parse",
+              "importPath": "example-sdk/legacy",
+              "evidenceLevel": "path_verified",
+              "reason": "explicit_import_path"
+            }
+          ]
+        },
+        {
+          "id": "110",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 16767.437299999998,
+          "raw": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0
+          },
+          "checked": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 0,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": 0,
+            "eliminationRate": null
+          },
+          "issues": [],
+          "accepted": [
+            {
+              "releaseId": 110,
+              "sourceLocation": {
+                "line": 1,
+                "column": 1
+              },
+              "evidenceSnippet": "Removed `parse`.",
+              "changeType": "removal",
+              "exportName": "parse",
+              "evidenceLevel": "symbol_only",
+              "reason": "missing_import_path"
+            }
+          ]
+        },
+        {
+          "id": "120",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 5700.051199999998,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 0,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": null
+          },
+          "issues": [
+            "omitted_change"
+          ],
+          "accepted": []
+        },
+        {
+          "id": "150",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 5209.174000000003,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 0,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": null
+          },
+          "issues": [],
+          "accepted": []
+        },
+        {
+          "id": "387316667",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 19702.663500000002,
+          "raw": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 2
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 2,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": 1
+          },
+          "issues": [
+            "unverified_change",
+            "unverified_change"
+          ],
+          "accepted": []
+        },
+        {
+          "id": "urql",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 44616.31649999999,
+          "raw": {
+            "tp": 2,
+            "fp": 2,
+            "fn": 1
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3
+          },
+          "effects": {
+            "addedByModel": [
+              0,
+              1
+            ],
+            "retained": [],
+            "lost": [
+              0,
+              1
+            ],
+            "wrongRemoved": 2,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": 1,
+            "eliminationRate": 1
+          },
+          "issues": [
+            "unverified_symbol",
+            "change_type_mismatch",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_symbol",
+            "unverified_symbol",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "omitted_change"
+          ],
+          "accepted": []
+        },
+        {
+          "id": "rest-hooks",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 36982.946400000015,
+          "raw": {
+            "tp": 11,
+            "fp": 0,
+            "fn": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11
+          },
+          "effects": {
+            "addedByModel": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "retained": [],
+            "lost": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "wrongRemoved": 0,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": 1,
+            "eliminationRate": null
+          },
+          "issues": [
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change"
+          ],
+          "accepted": []
+        },
+        {
+          "id": "clipboardy",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 6232.731499999994,
+          "raw": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          },
+          "effects": {
+            "addedByModel": [
+              0
+            ],
+            "retained": [],
+            "lost": [
+              0
+            ],
+            "wrongRemoved": 0,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": 1,
+            "eliminationRate": null
+          },
+          "issues": [
+            "unverified_change",
+            "omitted_change"
+          ],
+          "accepted": []
+        },
+        {
+          "id": "octokit",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 6353.9331999999995,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 0,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": null
+          },
+          "issues": [],
+          "accepted": []
+        }
+      ],
+      "hits": 16,
+      "lost": 14,
+      "falseRejectionRate": 0.875,
+      "downstream": [
+        {
+          "arm": "A",
+          "overall": {
+            "status": "complete",
+            "plan": {
+              "cases": 10,
+              "upgrades": 9
+            },
+            "failed": {
+              "numerator": 0,
+              "denominator": 10,
+              "value": 0
+            },
+            "missing": 0,
+            "notRun": 0,
+            "confusion": {
+              "affected": {
+                "affected": 2,
+                "not_found": 0,
+                "uncertain": 0,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "not_found": {
+                "affected": 0,
+                "not_found": 2,
+                "uncertain": 0,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "uncertain": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 4,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "excluded": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 1,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              }
+            },
+            "impact": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "recall": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "f1": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              },
+              "fpr": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "fnr": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "explicitMiss": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "correctlyExcluded": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "coverage": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              },
+              "review": {
+                "numerator": 4,
+                "denominator": 8,
+                "value": 0.5
+              },
+              "weakConfirmed": {
+                "numerator": 0,
+                "denominator": 4,
+                "value": 0
+              }
+            },
+            "locations": {
+              "unit": "line",
+              "exact": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "first": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "recall": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "f1": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              }
+            },
+            "notifications": {
+              "expectedSend": 2,
+              "sent": 2,
+              "falseSend": 0,
+              "missed": 0,
+              "reviewToSend": 0,
+              "correct": 9
+            }
+          }
+        },
+        {
+          "arm": "B",
+          "overall": {
+            "status": "complete",
+            "plan": {
+              "cases": 10,
+              "upgrades": 9
+            },
+            "failed": {
+              "numerator": 0,
+              "denominator": 10,
+              "value": 0
+            },
+            "missing": 0,
+            "notRun": 0,
+            "confusion": {
+              "affected": {
+                "affected": 2,
+                "not_found": 0,
+                "uncertain": 0,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "not_found": {
+                "affected": 0,
+                "not_found": 2,
+                "uncertain": 0,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "uncertain": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 4,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "excluded": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 1,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              }
+            },
+            "impact": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "recall": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "f1": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              },
+              "fpr": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "fnr": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "explicitMiss": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "correctlyExcluded": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "coverage": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              },
+              "review": {
+                "numerator": 4,
+                "denominator": 8,
+                "value": 0.5
+              },
+              "weakConfirmed": {
+                "numerator": 0,
+                "denominator": 4,
+                "value": 0
+              }
+            },
+            "locations": {
+              "unit": "line",
+              "exact": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "first": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "recall": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "f1": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              }
+            },
+            "notifications": {
+              "expectedSend": 2,
+              "sent": 2,
+              "falseSend": 0,
+              "missed": 0,
+              "reviewToSend": 0,
+              "correct": 9
+            }
+          }
+        },
+        {
+          "arm": "C",
+          "overall": {
+            "status": "complete",
+            "plan": {
+              "cases": 10,
+              "upgrades": 9
+            },
+            "failed": {
+              "numerator": 0,
+              "denominator": 10,
+              "value": 0
+            },
+            "missing": 0,
+            "notRun": 0,
+            "confusion": {
+              "affected": {
+                "affected": 2,
+                "not_found": 0,
+                "uncertain": 0,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "not_found": {
+                "affected": 0,
+                "not_found": 2,
+                "uncertain": 0,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "uncertain": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 4,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "excluded": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 1,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              }
+            },
+            "impact": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "recall": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "f1": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              },
+              "fpr": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "fnr": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "explicitMiss": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "correctlyExcluded": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "coverage": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              },
+              "review": {
+                "numerator": 4,
+                "denominator": 8,
+                "value": 0.5
+              },
+              "weakConfirmed": {
+                "numerator": 0,
+                "denominator": 4,
+                "value": 0
+              }
+            },
+            "locations": {
+              "unit": "line",
+              "exact": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "first": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "recall": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "f1": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              }
+            },
+            "notifications": {
+              "expectedSend": 2,
+              "sent": 2,
+              "falseSend": 0,
+              "missed": 0,
+              "reviewToSend": 0,
+              "correct": 9
+            }
+          }
+        }
+      ],
+      "excerpts": [
+        {
+          "id": "urql",
+          "hits": [
+            {
+              "arm": "A",
+              "locations": []
+            },
+            {
+              "arm": "B",
+              "locations": [
+                {
+                  "kind": "named",
+                  "file": "src/graph/index.ts",
+                  "line": 3,
+                  "column": 3,
+                  "packageName": "@urql/core",
+                  "importPath": "@urql/core",
+                  "exportName": "defaultExchanges",
+                  "localName": "defaultExchanges",
+                  "evidenceRef": "c117a197193d60a9bf520cbe86710f6c3c663d4e72cad381ac0b0ce051d841d2/src/graph/index.ts#L3C3"
+                },
+                {
+                  "kind": "named",
+                  "file": "src/graph/index.ts",
+                  "line": 4,
+                  "column": 3,
+                  "packageName": "@urql/core",
+                  "importPath": "@urql/core",
+                  "exportName": "subscriptionExchange",
+                  "localName": "subscriptionExchange",
+                  "evidenceRef": "c117a197193d60a9bf520cbe86710f6c3c663d4e72cad381ac0b0ce051d841d2/src/graph/index.ts#L4C3"
+                }
+              ]
+            },
+            {
+              "arm": "C",
+              "locations": []
+            }
+          ],
+          "impact": "uncertain"
+        },
+        {
+          "id": "octokit",
+          "hits": [
+            {
+              "arm": "A",
+              "locations": []
+            },
+            {
+              "arm": "B",
+              "locations": []
+            },
+            {
+              "arm": "C",
+              "locations": []
+            }
+          ],
+          "impact": "uncertain"
+        }
+      ],
+      "sealed": {
+        "planned": 4,
+        "status": "not_run"
+      }
+    },
+    "revised": {
+      "version": "clauses-2",
+      "groups": [
+        {
+          "name": "development",
+          "arms": [
+            {
+              "arm": "A",
+              "inputs": 5,
+              "valid": 5,
+              "planned": 5,
+              "status": "complete",
+              "tp": 3,
+              "fp": 0,
+              "fn": 2,
+              "precision": 1,
+              "recall": 0.6,
+              "f1": 0.75,
+              "fnr": 0.4,
+              "fpr": null,
+              "fullRecall": 0.6,
+              "unscored": 0,
+              "fullyReviewed": true
+            },
+            {
+              "arm": "B",
+              "inputs": 5,
+              "valid": 5,
+              "planned": 5,
+              "status": "complete",
+              "tp": 2,
+              "fp": 2,
+              "fn": 3,
+              "precision": 0.5,
+              "recall": 0.4,
+              "f1": 0.4444444444444444,
+              "fnr": 0.6,
+              "fpr": null,
+              "fullRecall": 0.4,
+              "unscored": 0,
+              "fullyReviewed": true
+            },
+            {
+              "arm": "C",
+              "inputs": 5,
+              "valid": 5,
+              "planned": 5,
+              "status": "complete",
+              "tp": 2,
+              "fp": 0,
+              "fn": 3,
+              "precision": 1,
+              "recall": 0.4,
+              "f1": 0.5714285714285714,
+              "fnr": 0.6,
+              "fpr": null,
+              "fullRecall": 0.4,
+              "unscored": 0,
+              "fullyReviewed": true
+            }
+          ]
+        },
+        {
+          "name": "public",
+          "arms": [
+            {
+              "arm": "A",
+              "inputs": 4,
+              "valid": 4,
+              "planned": 15,
+              "status": "complete",
+              "tp": 0,
+              "fp": 4,
+              "fn": 15,
+              "precision": 0,
+              "recall": 0,
+              "f1": 0,
+              "fnr": 1,
+              "fpr": null,
+              "fullRecall": 0,
+              "unscored": 0,
+              "fullyReviewed": false
+            },
+            {
+              "arm": "B",
+              "inputs": 4,
+              "valid": 4,
+              "planned": 15,
+              "status": "complete",
+              "tp": 14,
+              "fp": 2,
+              "fn": 1,
+              "precision": 0.875,
+              "recall": 0.9333333333333333,
+              "f1": 0.9032258064516129,
+              "fnr": 0.06666666666666667,
+              "fpr": null,
+              "fullRecall": 0.9333333333333333,
+              "unscored": 22,
+              "fullyReviewed": false
+            },
+            {
+              "arm": "C",
+              "inputs": 4,
+              "valid": 4,
+              "planned": 15,
+              "status": "complete",
+              "tp": 1,
+              "fp": 0,
+              "fn": 14,
+              "precision": 1,
+              "recall": 0.06666666666666667,
+              "f1": 0.125,
+              "fnr": 0.9333333333333333,
+              "fpr": null,
+              "fullRecall": 0.06666666666666667,
+              "unscored": 0,
+              "fullyReviewed": false
+            }
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "id": "200",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 4349.4679,
+          "raw": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0
+          },
+          "checked": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 0,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": 0,
+            "eliminationRate": null
+          },
+          "issues": [],
+          "accepted": [
+            {
+              "releaseId": 200,
+              "sourceLocation": {
+                "line": 1,
+                "column": 1
+              },
+              "evidenceSnippet": "Removed `parse` from `example-sdk/legacy`.",
+              "changeType": "removal",
+              "exportName": "parse",
+              "importPath": "example-sdk/legacy",
+              "evidenceLevel": "path_verified",
+              "reason": "explicit_import_path"
+            }
+          ]
+        },
+        {
+          "id": "110",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 16767.437299999998,
+          "raw": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0
+          },
+          "checked": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 0,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": 0,
+            "eliminationRate": null
+          },
+          "issues": [],
+          "accepted": [
+            {
+              "releaseId": 110,
+              "sourceLocation": {
+                "line": 1,
+                "column": 1
+              },
+              "evidenceSnippet": "Removed `parse`.",
+              "changeType": "removal",
+              "exportName": "parse",
+              "evidenceLevel": "symbol_only",
+              "reason": "missing_import_path"
+            }
+          ]
+        },
+        {
+          "id": "120",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 5700.051199999998,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 0,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": null
+          },
+          "issues": [
+            "omitted_change"
+          ],
+          "accepted": []
+        },
+        {
+          "id": "150",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 5209.174000000003,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 0,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": null
+          },
+          "issues": [],
+          "accepted": []
+        },
+        {
+          "id": "387316667",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 19702.663500000002,
+          "raw": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 2
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 2,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": 1
+          },
+          "issues": [
+            "unverified_change",
+            "unverified_change"
+          ],
+          "accepted": []
+        },
+        {
+          "id": "urql",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 44616.31649999999,
+          "raw": {
+            "tp": 2,
+            "fp": 2,
+            "fn": 1
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3
+          },
+          "effects": {
+            "addedByModel": [
+              0,
+              1
+            ],
+            "retained": [],
+            "lost": [
+              0,
+              1
+            ],
+            "wrongRemoved": 2,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": 1,
+            "eliminationRate": 1
+          },
+          "issues": [
+            "unverified_symbol",
+            "change_type_mismatch",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_symbol",
+            "unverified_symbol",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "omitted_change"
+          ],
+          "accepted": []
+        },
+        {
+          "id": "rest-hooks",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 36982.946400000015,
+          "raw": {
+            "tp": 11,
+            "fp": 0,
+            "fn": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11
+          },
+          "effects": {
+            "addedByModel": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "retained": [],
+            "lost": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "wrongRemoved": 0,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": 1,
+            "eliminationRate": null
+          },
+          "issues": [
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change",
+            "unverified_change"
+          ],
+          "accepted": []
+        },
+        {
+          "id": "clipboardy",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 6232.731499999994,
+          "raw": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0
+          },
+          "checked": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0
+          },
+          "effects": {
+            "addedByModel": [
+              0
+            ],
+            "retained": [
+              0
+            ],
+            "lost": [],
+            "wrongRemoved": 0,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": 0,
+            "eliminationRate": null
+          },
+          "issues": [],
+          "accepted": [
+            {
+              "releaseId": 126198348,
+              "evidenceSnippet": "Require Node.js 18  d417dc0",
+              "sourceLocation": {
+                "sectionLine": 1,
+                "line": 3,
+                "column": 3
+              },
+              "changeType": "breaking",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name"
+            }
+          ]
+        },
+        {
+          "id": "octokit",
+          "status": "completed",
+          "reason": null,
+          "durationMs": 6353.9331999999995,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "effects": {
+            "addedByModel": [],
+            "retained": [],
+            "lost": [],
+            "wrongRemoved": 0,
+            "wrongIntroduced": 0,
+            "falseRejectionRate": null,
+            "eliminationRate": null
+          },
+          "issues": [],
+          "accepted": []
+        }
+      ],
+      "hits": 16,
+      "lost": 13,
+      "falseRejectionRate": 0.8125,
+      "downstream": [
+        {
+          "arm": "A",
+          "overall": {
+            "status": "complete",
+            "plan": {
+              "cases": 10,
+              "upgrades": 9
+            },
+            "failed": {
+              "numerator": 0,
+              "denominator": 10,
+              "value": 0
+            },
+            "missing": 0,
+            "notRun": 0,
+            "confusion": {
+              "affected": {
+                "affected": 2,
+                "not_found": 0,
+                "uncertain": 0,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "not_found": {
+                "affected": 0,
+                "not_found": 2,
+                "uncertain": 0,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "uncertain": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 4,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "excluded": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 1,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              }
+            },
+            "impact": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "recall": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "f1": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              },
+              "fpr": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "fnr": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "explicitMiss": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "correctlyExcluded": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "coverage": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              },
+              "review": {
+                "numerator": 4,
+                "denominator": 8,
+                "value": 0.5
+              },
+              "weakConfirmed": {
+                "numerator": 0,
+                "denominator": 4,
+                "value": 0
+              }
+            },
+            "locations": {
+              "unit": "line",
+              "exact": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "first": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "recall": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "f1": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              }
+            },
+            "notifications": {
+              "expectedSend": 2,
+              "sent": 2,
+              "falseSend": 0,
+              "missed": 0,
+              "reviewToSend": 0,
+              "correct": 9
+            }
+          }
+        },
+        {
+          "arm": "B",
+          "overall": {
+            "status": "complete",
+            "plan": {
+              "cases": 10,
+              "upgrades": 9
+            },
+            "failed": {
+              "numerator": 0,
+              "denominator": 10,
+              "value": 0
+            },
+            "missing": 0,
+            "notRun": 0,
+            "confusion": {
+              "affected": {
+                "affected": 2,
+                "not_found": 0,
+                "uncertain": 0,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "not_found": {
+                "affected": 0,
+                "not_found": 2,
+                "uncertain": 0,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "uncertain": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 4,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "excluded": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 1,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              }
+            },
+            "impact": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "recall": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "f1": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              },
+              "fpr": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "fnr": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "explicitMiss": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "correctlyExcluded": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "coverage": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              },
+              "review": {
+                "numerator": 4,
+                "denominator": 8,
+                "value": 0.5
+              },
+              "weakConfirmed": {
+                "numerator": 0,
+                "denominator": 4,
+                "value": 0
+              }
+            },
+            "locations": {
+              "unit": "line",
+              "exact": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "first": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "recall": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "f1": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              }
+            },
+            "notifications": {
+              "expectedSend": 2,
+              "sent": 2,
+              "falseSend": 0,
+              "missed": 0,
+              "reviewToSend": 0,
+              "correct": 9
+            }
+          }
+        },
+        {
+          "arm": "C",
+          "overall": {
+            "status": "complete",
+            "plan": {
+              "cases": 10,
+              "upgrades": 9
+            },
+            "failed": {
+              "numerator": 0,
+              "denominator": 10,
+              "value": 0
+            },
+            "missing": 0,
+            "notRun": 0,
+            "confusion": {
+              "affected": {
+                "affected": 2,
+                "not_found": 0,
+                "uncertain": 0,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "not_found": {
+                "affected": 0,
+                "not_found": 2,
+                "uncertain": 0,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "uncertain": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 4,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              },
+              "excluded": {
+                "affected": 0,
+                "not_found": 0,
+                "uncertain": 1,
+                "failed": 0,
+                "missing": 0,
+                "not_run": 0
+              }
+            },
+            "impact": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "recall": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "f1": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              },
+              "fpr": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "fnr": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "explicitMiss": {
+                "numerator": 0,
+                "denominator": 2,
+                "value": 0
+              },
+              "correctlyExcluded": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "coverage": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              },
+              "review": {
+                "numerator": 4,
+                "denominator": 8,
+                "value": 0.5
+              },
+              "weakConfirmed": {
+                "numerator": 0,
+                "denominator": 4,
+                "value": 0
+              }
+            },
+            "locations": {
+              "unit": "line",
+              "exact": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "first": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "recall": {
+                "numerator": 2,
+                "denominator": 2,
+                "value": 1
+              },
+              "f1": {
+                "numerator": 4,
+                "denominator": 4,
+                "value": 1
+              }
+            },
+            "notifications": {
+              "expectedSend": 2,
+              "sent": 2,
+              "falseSend": 0,
+              "missed": 0,
+              "reviewToSend": 0,
+              "correct": 9
+            }
+          }
+        }
+      ],
+      "excerpts": [
+        {
+          "id": "urql",
+          "hits": [
+            {
+              "arm": "A",
+              "locations": []
+            },
+            {
+              "arm": "B",
+              "locations": [
+                {
+                  "kind": "named",
+                  "file": "src/graph/index.ts",
+                  "line": 3,
+                  "column": 3,
+                  "packageName": "@urql/core",
+                  "importPath": "@urql/core",
+                  "exportName": "defaultExchanges",
+                  "localName": "defaultExchanges",
+                  "evidenceRef": "c117a197193d60a9bf520cbe86710f6c3c663d4e72cad381ac0b0ce051d841d2/src/graph/index.ts#L3C3"
+                },
+                {
+                  "kind": "named",
+                  "file": "src/graph/index.ts",
+                  "line": 4,
+                  "column": 3,
+                  "packageName": "@urql/core",
+                  "importPath": "@urql/core",
+                  "exportName": "subscriptionExchange",
+                  "localName": "subscriptionExchange",
+                  "evidenceRef": "c117a197193d60a9bf520cbe86710f6c3c663d4e72cad381ac0b0ce051d841d2/src/graph/index.ts#L4C3"
+                }
+              ]
+            },
+            {
+              "arm": "C",
+              "locations": []
+            }
+          ],
+          "impact": "uncertain"
+        },
+        {
+          "id": "octokit",
+          "hits": [
+            {
+              "arm": "A",
+              "locations": []
+            },
+            {
+              "arm": "B",
+              "locations": []
+            },
+            {
+              "arm": "C",
+              "locations": []
+            }
+          ],
+          "impact": "uncertain"
+        }
+      ],
+      "sealed": {
+        "planned": 4,
+        "status": "not_run"
+      }
+    }
+  },
+  "pairs": [
+    {
+      "id": "200",
+      "bodySha256": "580e3575becd6d9b45bae592efe39c13bc0bb064496a07836f39cf37df375cc1",
+      "original": {
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "parsed": 1,
+        "claims": 1,
+        "singleCharacter": 1
+      },
+      "diagnostic": {
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "parsed": 1,
+        "claims": 1,
+        "singleCharacter": 0
+      }
+    },
+    {
+      "id": "110",
+      "bodySha256": "084b126148c27d77bc8c678dd6edada03240be93c4418d353e9da6750dcd8e05",
+      "original": {
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "parsed": 1,
+        "claims": 1,
+        "singleCharacter": 1
+      },
+      "diagnostic": {
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "parsed": 1,
+        "claims": 1,
+        "singleCharacter": 0
+      }
+    },
+    {
+      "id": "120",
+      "bodySha256": "b1787f31a85f7c28e29967dd57919ea8f5ae76a5951baa2856f5aae18733c749",
+      "original": {
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "parsed": 1,
+        "claims": 0,
+        "singleCharacter": 0
+      },
+      "diagnostic": {
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "parsed": 1,
+        "claims": 0,
+        "singleCharacter": 0
+      }
+    },
+    {
+      "id": "150",
+      "bodySha256": "c8045ce1e5e89bad8cdbf135d4f5133e1c4b808dbf1cabb6978f843304c86fc7",
+      "original": {
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "parsed": 1,
+        "claims": 0,
+        "singleCharacter": 0
+      },
+      "diagnostic": {
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "parsed": 1,
+        "claims": 0,
+        "singleCharacter": 0
+      }
+    },
+    {
+      "id": "387316667",
+      "bodySha256": "f4f83801568156ddfe9c52bbfe2f9d4c981d97d74d064b2e24f52e12fa76b7e8",
+      "original": {
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "parsed": 1,
+        "claims": 2,
+        "singleCharacter": 2
+      },
+      "diagnostic": {
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "parsed": 1,
+        "claims": 2,
+        "singleCharacter": 0
+      }
+    },
+    {
+      "id": "urql",
+      "bodySha256": "a34f80162c0d309549a4158e9adb8b23f82597fb4126f21275a1d43f4762e5c3",
+      "original": {
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "parsed": 1,
+        "claims": 28,
+        "singleCharacter": 28
+      },
+      "diagnostic": {
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "parsed": 1,
+        "claims": 15,
+        "singleCharacter": 0
+      }
+    },
+    {
+      "id": "rest-hooks",
+      "bodySha256": "3443d28a6f7b60438b56998a1dd3f3454a633a5a5d3324de9001927a277c42ea",
+      "original": {
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "parsed": 1,
+        "claims": 22,
+        "singleCharacter": 22
+      },
+      "diagnostic": {
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "parsed": 1,
+        "claims": 22,
+        "singleCharacter": 0
+      }
+    },
+    {
+      "id": "clipboardy",
+      "bodySha256": "5a93a46b538d2fc04ca1ab0f2e384913b2a6d6d6c3c4e5874b1beeaa011f829d",
+      "original": {
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "parsed": 1,
+        "claims": 1,
+        "singleCharacter": 1
+      },
+      "diagnostic": {
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "parsed": 1,
+        "claims": 1,
+        "singleCharacter": 0
+      }
+    },
+    {
+      "id": "octokit",
+      "bodySha256": "c661a15311c0a28dcb7f3d3c5a166b8819b5acb48b9571481f8c5ceb3bdb9bb1",
+      "original": {
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "parsed": 1,
+        "claims": 0,
+        "singleCharacter": 0
+      },
+      "diagnostic": {
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "parsed": 1,
+        "claims": 0,
+        "singleCharacter": 0
+      }
+    }
+  ],
+  "matched": {
+    "ids": [
+      "200",
+      "110",
+      "120",
+      "150",
+      "387316667",
+      "urql",
+      "rest-hooks",
+      "clipboardy",
+      "octokit"
+    ],
+    "original": {
+      "planned": 9,
+      "parsed": 9,
+      "claims": 55,
+      "singleCharacter": 55
+    },
+    "diagnostic": {
+      "planned": 9,
+      "parsed": 9,
+      "claims": 42,
+      "singleCharacter": 0
+    }
+  }
+}

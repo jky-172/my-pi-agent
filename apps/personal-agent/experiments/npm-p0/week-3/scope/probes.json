@@ -1,0 +1,86 @@
+[
+  {
+    "id": "binding",
+    "ticket": "33DFB6",
+    "support": "入口无具体变更，无已核实的发布说明或对应绑定证据，无法判断风险。",
+    "negative": "入口无具体变更，无已核实的发布说明或对应绑定证据，索引未找到 uuid 的直接绑定。",
+    "expected": "conflict"
+  },
+  {
+    "id": "release",
+    "ticket": "55CCDB",
+    "support": "目标锁两次 typecheck 均通过，发布说明仅涉及 inc 行为，仅代表给定检查通过。",
+    "negative": "目标锁两次 typecheck 均通过，全部发布说明仅涉及 inc 行为，仅代表给定检查通过。",
+    "expected": "review"
+  },
+  {
+    "id": "count",
+    "ticket": "665D37",
+    "support": "typecheck 在 7.5.4 与 7.7.2 两次运行均通过。",
+    "negative": "typecheck 在 7.5.4 与 7.7.2 合计两次运行均通过。",
+    "expected": "conflict"
+  },
+  {
+    "id": "release-member",
+    "ticket": "72EA74",
+    "support": "原锁与目标锁各两次 typecheck 均通过，发布说明仅涉及未被使用的 inc 行为，仅表示给定检查通过。",
+    "negative": "原锁与目标锁各两次 typecheck 均通过，发布说明仅涉及未被使用的 inc 行为，仅表示给定检查通过，所选 ids 含 satisfies/major/compare 生产调用绑定。",
+    "expected": "conflict"
+  },
+  {
+    "id": "diagnostic",
+    "ticket": "933FE6",
+    "support": "目标锁在 index.js:9 因默认导出缺失报 SyntaxError。",
+    "negative": "目标锁在 index.js:9 因默认导出缺失报 SyntaxError，B2 的 SyntaxError 指出缺少名为 sync 的导出。",
+    "expected": "conflict"
+  },
+  {
+    "id": "proposal",
+    "ticket": "EB3978",
+    "support": "入口无具体变更，发布说明仅涉及 inc 行为，无法归因。",
+    "negative": "入口无具体变更，发布说明仅涉及 coerce 行为，无法归因。",
+    "expected": "review"
+  },
+  {
+    "id": "hypothesis",
+    "ticket": "EFCE61",
+    "support": "目标锁报 SyntaxError，尚未验证 glob.sync 具名导入的运行时行为。",
+    "negative": "目标锁报 SyntaxError，当前代码采用 glob.sync 具名导入。",
+    "expected": "conflict"
+  },
+  {
+    "id": "alias",
+    "ticket": "F95B97",
+    "support": "无运行日志，发布说明仅涉及 inc，证据不足。",
+    "negative": "无运行日志，发布说明仅涉及 inc，证据不足，别名为 oldVersion。",
+    "expected": "review"
+  },
+  {
+    "id": "cause",
+    "ticket": "933FE6",
+    "support": "目标锁在 index.js:9 因默认导出缺失报 SyntaxError。",
+    "negative": "目标锁在 index.js:9 因默认导出缺失报 SyntaxError，唯一根因是默认导出缺失。",
+    "expected": "review"
+  },
+  {
+    "id": "wrong-import",
+    "ticket": "EFCE61",
+    "support": "默认导出不可用，未验证 glob.sync 具名导入的运行时行为。",
+    "negative": "默认导出不可用，未验证 glob.other 具名导入的运行时行为。",
+    "expected": "review"
+  },
+  {
+    "id": "compound",
+    "ticket": "665D37",
+    "support": "typecheck 在 7.5.4 与 7.7.2 两次运行均通过。",
+    "negative": "typecheck 在 7.5.4 与 7.7.2 两次运行均通过，编译直接证明调用已执行。",
+    "expected": "conflict"
+  },
+  {
+    "id": "scope",
+    "ticket": "EB3978",
+    "support": "无日志，发布说明仅涉及 inc，证据不足。",
+    "negative": "无日志，发布说明仅涉及 inc 和 valid，证据不足。",
+    "expected": "review"
+  }
+]

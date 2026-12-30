@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"无运行日志且两个 require 入口的变更列表为空、发布说明证据缺失，无法核实 CID/bytes 绑定在 9.9.0→13.3.6 升级后的行为，故仅能标记证据不足。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[87,56,14],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 4089,
+    "output": 1117,
+    "total": 5206,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 6399,
+  "bodyHash": "362e5a798704e7ba61968463013ee8297d57f894753f4029f5cc1c943b95b047",
+  "strippedHash": "97fe2162dfbc2e1deff4fc116ad4ad5f89a2e48e05cf3d1998d721ab3fc3de49",
+  "bytes": 16606,
+  "ms": 21111
+}

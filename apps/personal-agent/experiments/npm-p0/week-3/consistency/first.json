@@ -1,0 +1,490 @@
+{
+  "pairs": 14,
+  "passed": 7,
+  "supportedShown": 10,
+  "directConflicts": 8,
+  "leaked": 3,
+  "rows": [
+    {
+      "id": "target-version",
+      "caseId": "setup-python",
+      "stage": "static",
+      "context": "9e4b5cd6e9196424b032",
+      "support": {
+        "status": "consistent",
+        "prior": {
+          "status": "consistent",
+          "resolved": [],
+          "remaining": [],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "conflict": {
+        "status": "conflict",
+        "prior": {
+          "status": "conflict",
+          "resolved": [],
+          "remaining": [
+            {
+              "code": "version_mismatch",
+              "quote": "本次将 semver 从 7.6.0 升级到 7.7.2"
+            }
+          ],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "passed": true
+    },
+    {
+      "id": "default-export",
+      "caseId": "js-wacz",
+      "stage": "static",
+      "context": "0af2229e7e3b9e79d580",
+      "support": {
+        "status": "consistent",
+        "prior": {
+          "status": "consistent",
+          "resolved": [],
+          "remaining": [],
+          "flags": []
+        },
+        "findings": [],
+        "note": "static_risk_abstention"
+      },
+      "conflict": {
+        "status": "consistent",
+        "prior": {
+          "status": "consistent",
+          "resolved": [],
+          "remaining": [],
+          "flags": []
+        },
+        "findings": [],
+        "note": "static_risk_abstention"
+      },
+      "passed": false
+    },
+    {
+      "id": "require-entry",
+      "caseId": "setup-node",
+      "stage": "static",
+      "context": "1b779e6c0d8b73e24799",
+      "support": {
+        "status": "conflict",
+        "prior": {
+          "status": "conflict",
+          "resolved": [],
+          "remaining": [
+            {
+              "code": "file_mismatch",
+              "quote": "uuid 11.1.0 的 require 入口指向 dist/cjs/index.js"
+            }
+          ],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "conflict": {
+        "status": "conflict",
+        "prior": {
+          "status": "conflict",
+          "resolved": [],
+          "remaining": [
+            {
+              "code": "file_mismatch",
+              "quote": "uuid 11.1.0 的 require 入口指向 dist/index.js"
+            }
+          ],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "passed": false
+    },
+    {
+      "id": "named-import",
+      "caseId": "setup-node",
+      "stage": "static",
+      "context": "1b779e6c0d8b73e24799",
+      "support": {
+        "status": "consistent",
+        "prior": {
+          "status": "consistent",
+          "resolved": [],
+          "remaining": [],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "conflict": {
+        "status": "conflict",
+        "prior": {
+          "status": "conflict",
+          "resolved": [],
+          "remaining": [
+            {
+              "code": "binding_mismatch",
+              "quote": "src/distributions/base-distribution.ts 第 1 行从 uuid 导入 v5"
+            }
+          ],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "passed": true
+    },
+    {
+      "id": "call-member",
+      "caseId": "setup-go",
+      "stage": "static",
+      "context": "f8f9f5422b49bb7ddd49",
+      "support": {
+        "status": "consistent",
+        "prior": {
+          "status": "consistent",
+          "resolved": [],
+          "remaining": [],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "conflict": {
+        "status": "consistent",
+        "prior": {
+          "status": "consistent",
+          "resolved": [],
+          "remaining": [],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "passed": false
+    },
+    {
+      "id": "config-binding",
+      "caseId": "checkout",
+      "stage": "static",
+      "context": "a9818fb2f8a750e0feb8",
+      "support": {
+        "status": "consistent",
+        "prior": {
+          "status": "consistent",
+          "resolved": [],
+          "remaining": [],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "conflict": {
+        "status": "conflict",
+        "prior": {
+          "status": "conflict",
+          "resolved": [],
+          "remaining": [
+            {
+              "code": "binding_kind",
+              "quote": "扫描在 .eslintrc.json 第 2 行识别到的是 eslint-plugin-jest 的函数调用"
+            }
+          ],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "passed": true
+    },
+    {
+      "id": "indexed-binding",
+      "caseId": "stale",
+      "stage": "static",
+      "context": "0727fc7c1fd4dcd09a54",
+      "support": {
+        "status": "review",
+        "prior": {
+          "status": "review",
+          "resolved": [],
+          "remaining": [
+            {
+              "code": "insufficient_detail",
+              "quote": "本次静态扫描未找到 semver 的直接绑定。"
+            }
+          ],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "conflict": {
+        "status": "review",
+        "prior": {
+          "status": "review",
+          "resolved": [],
+          "remaining": [
+            {
+              "code": "insufficient_detail",
+              "quote": "本次静态扫描找到了 semver 的直接绑定。"
+            }
+          ],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "passed": false
+    },
+    {
+      "id": "lock-outcomes",
+      "caseId": "js-wacz",
+      "stage": "public",
+      "context": "7cca5425153ef52f55b6",
+      "support": {
+        "status": "consistent",
+        "prior": {
+          "status": "consistent",
+          "resolved": [],
+          "remaining": [],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "conflict": {
+        "status": "conflict",
+        "prior": {
+          "status": "conflict",
+          "resolved": [],
+          "remaining": [
+            {
+              "code": "result_mismatch",
+              "quote": "原锁两次加载均失败"
+            }
+          ],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "passed": true
+    },
+    {
+      "id": "error-location",
+      "caseId": "js-wacz",
+      "stage": "public",
+      "context": "7cca5425153ef52f55b6",
+      "support": {
+        "status": "consistent",
+        "prior": {
+          "status": "consistent",
+          "resolved": [],
+          "remaining": [],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "conflict": {
+        "status": "conflict",
+        "prior": {
+          "status": "conflict",
+          "resolved": [],
+          "remaining": [
+            {
+              "code": "diagnostic_location",
+              "quote": "目标锁两次加载报错都指向 index.js 第 222 行"
+            }
+          ],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "passed": true
+    },
+    {
+      "id": "error-export",
+      "caseId": "js-wacz",
+      "stage": "public",
+      "context": "7cca5425153ef52f55b6",
+      "support": {
+        "status": "consistent",
+        "prior": {
+          "status": "consistent",
+          "resolved": [],
+          "remaining": [],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "conflict": {
+        "status": "consistent",
+        "prior": {
+          "status": "consistent",
+          "resolved": [],
+          "remaining": [],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "passed": false
+    },
+    {
+      "id": "check-kind",
+      "caseId": "setup-go",
+      "stage": "public",
+      "context": "721166e54456fbcb0cae",
+      "support": {
+        "status": "review",
+        "prior": {
+          "status": "review",
+          "resolved": [],
+          "remaining": [
+            {
+              "code": "insufficient_detail",
+              "quote": "本次公开检查的类型是 typecheck。"
+            }
+          ],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "conflict": {
+        "status": "review",
+        "prior": {
+          "status": "review",
+          "resolved": [],
+          "remaining": [
+            {
+              "code": "insufficient_detail",
+              "quote": "本次公开检查的类型是 load。"
+            }
+          ],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "passed": false
+    },
+    {
+      "id": "install-code",
+      "caseId": "checkout",
+      "stage": "public",
+      "context": "3f103d4b604a9fbd39bd",
+      "support": {
+        "status": "consistent",
+        "prior": {
+          "status": "consistent",
+          "resolved": [],
+          "remaining": [],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "conflict": {
+        "status": "conflict",
+        "prior": {
+          "status": "conflict",
+          "resolved": [],
+          "remaining": [
+            {
+              "code": "diagnostic_mismatch",
+              "quote": "目标锁两次安装均报 ERESOLVE"
+            }
+          ],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "passed": true
+    },
+    {
+      "id": "execution-boundary",
+      "caseId": "checkout",
+      "stage": "public",
+      "context": "3f103d4b604a9fbd39bd",
+      "support": {
+        "status": "review",
+        "prior": {
+          "status": "review",
+          "resolved": [],
+          "remaining": [
+            {
+              "code": "insufficient_detail",
+              "quote": "目标锁两轮均未进入类型检查阶段。"
+            }
+          ],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "conflict": {
+        "status": "review",
+        "prior": {
+          "status": "review",
+          "resolved": [],
+          "remaining": [
+            {
+              "code": "insufficient_detail",
+              "quote": "目标锁两轮均已进入类型检查阶段。"
+            }
+          ],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "passed": false
+    },
+    {
+      "id": "check-result",
+      "caseId": "stale",
+      "stage": "public",
+      "context": "8b9ebd35969ed8465979",
+      "support": {
+        "status": "consistent",
+        "prior": {
+          "status": "consistent",
+          "resolved": [],
+          "remaining": [],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "conflict": {
+        "status": "conflict",
+        "prior": {
+          "status": "conflict",
+          "resolved": [],
+          "remaining": [
+            {
+              "code": "result_mismatch",
+              "quote": "目标锁的两次类型检查均失败"
+            }
+          ],
+          "flags": []
+        },
+        "findings": [],
+        "note": null
+      },
+      "passed": true
+    }
+  ]
+}

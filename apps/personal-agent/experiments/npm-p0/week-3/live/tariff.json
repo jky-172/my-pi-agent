@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-20T09:56:15.399Z",
+  "pricing": {
+    "model": "zai-org/GLM-5.3-Flash",
+    "source": "https://www.siliconflow.cn/pricing",
+    "inputPerMillionCny": 0.8,
+    "cachedInputPerMillionCny": 0.23,
+    "outputPerMillionCny": 2.8,
+    "pricingHash": "a088554671f3983777233b45d3591901615ebcbaa2e86020b1fd34f37f44a0f3"
+  },
+  "excerpts": [
+    "{\"playgroundName\":\"zai-org/GLM-5.3-Flash\",\"componentCode\":\"output-tokens\",\"componentZhCnName\":\"输出 tokens\",\"coordinateDesc\":\"\",\"realTimePriceCnyUnit\":\"0.002800\",\"unitZhCnName\":\"K tokens\"}",
+    "{\"playgroundName\":\"zai-org/GLM-5.3-Flash\",\"componentCode\":\"cached-input-tokens\",\"componentZhCnName\":\"缓存命中 tokens\",\"coordinateDesc\":\"\",\"realTimePriceCnyUnit\":\"0.000230\",\"unitZhCnName\":\"K tokens\"}",
+    "{\"playgroundName\":\"zai-org/GLM-5.3-Flash\",\"componentCode\":\"input-tokens\",\"componentZhCnName\":\"输入 tokens\",\"coordinateDesc\":\"\",\"realTimePriceCnyUnit\":\"0.000800\",\"unitZhCnName\":\"K tokens\"}"
+  ]
+}

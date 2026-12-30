@@ -1,0 +1,342 @@
+[
+  {
+    "runId": "ac1e0207a5c723555713df0e2b0660231a14a21e7af9949358b9e588eb592365",
+    "events": [
+      {
+        "event": "accepted",
+        "at": 1797745954169
+      },
+      {
+        "event": "start",
+        "at": 1797745955283,
+        "worker": 1198
+      },
+      {
+        "event": "phase",
+        "at": 1797745960748,
+        "phase": "install"
+      },
+      {
+        "event": "exit",
+        "at": 1797745967033,
+        "phase": "install",
+        "code": 0
+      },
+      {
+        "event": "phase",
+        "at": 1797745967042,
+        "phase": "tree"
+      },
+      {
+        "event": "exit",
+        "at": 1797745967200,
+        "phase": "tree",
+        "code": 0
+      },
+      {
+        "event": "phase",
+        "at": 1797745967208,
+        "phase": "load"
+      },
+      {
+        "event": "exit",
+        "at": 1797745967576,
+        "phase": "load",
+        "code": 0
+      },
+      {
+        "event": "phase",
+        "at": 1797745967585,
+        "phase": "call"
+      },
+      {
+        "event": "exit",
+        "at": 1797745967945,
+        "phase": "call",
+        "code": 0
+      },
+      {
+        "event": "phase",
+        "at": 1797745967952,
+        "phase": "test"
+      },
+      {
+        "event": "exit",
+        "at": 1797745968496,
+        "phase": "test",
+        "code": 0
+      },
+      {
+        "event": "phase",
+        "at": 1797745968504,
+        "phase": "probe"
+      },
+      {
+        "event": "exit",
+        "at": 1797745968669,
+        "phase": "probe",
+        "code": 0
+      },
+      {
+        "event": "finish",
+        "at": 1797745969017,
+        "rows": 8
+      }
+    ]
+  },
+  {
+    "runId": "1c9d762713182493ee1a67c4c9f9b0889f023d091c35053fe3be7ddf437f89e1",
+    "events": [
+      {
+        "event": "accepted",
+        "at": 1797745970700
+      },
+      {
+        "event": "start",
+        "at": 1797745971420,
+        "worker": 1526
+      },
+      {
+        "event": "phase",
+        "at": 1797745976031,
+        "phase": "install"
+      },
+      {
+        "event": "exit",
+        "at": 1797745981422,
+        "phase": "install",
+        "code": 0
+      },
+      {
+        "event": "phase",
+        "at": 1797745981429,
+        "phase": "tree"
+      },
+      {
+        "event": "exit",
+        "at": 1797745981573,
+        "phase": "tree",
+        "code": 0
+      },
+      {
+        "event": "phase",
+        "at": 1797745981581,
+        "phase": "load"
+      },
+      {
+        "event": "exit",
+        "at": 1797745981797,
+        "phase": "load",
+        "code": 1
+      },
+      {
+        "event": "phase",
+        "at": 1797745981805,
+        "phase": "call"
+      },
+      {
+        "event": "exit",
+        "at": 1797745982026,
+        "phase": "call",
+        "code": 1
+      },
+      {
+        "event": "phase",
+        "at": 1797745982036,
+        "phase": "test"
+      },
+      {
+        "event": "exit",
+        "at": 1797745982339,
+        "phase": "test",
+        "code": 1
+      },
+      {
+        "event": "phase",
+        "at": 1797745982348,
+        "phase": "probe"
+      },
+      {
+        "event": "exit",
+        "at": 1797745982523,
+        "phase": "probe",
+        "code": 1
+      },
+      {
+        "event": "finish",
+        "at": 1797745982884,
+        "rows": 8
+      }
+    ]
+  },
+  {
+    "runId": "65e62e6c9791f6430836c3b225a8bdcdb6e97af2f9ba29c9e60a60b11c39f4f3",
+    "events": [
+      {
+        "event": "accepted",
+        "at": 1797745991902
+      },
+      {
+        "event": "start",
+        "at": 1797745993230,
+        "worker": 1787
+      },
+      {
+        "event": "phase",
+        "at": 1797745999048,
+        "phase": "install"
+      },
+      {
+        "event": "exit",
+        "at": 1797746006047,
+        "phase": "install",
+        "code": 0
+      },
+      {
+        "event": "phase",
+        "at": 1797746006055,
+        "phase": "tree"
+      },
+      {
+        "event": "exit",
+        "at": 1797746006214,
+        "phase": "tree",
+        "code": 0
+      },
+      {
+        "event": "phase",
+        "at": 1797746006223,
+        "phase": "load"
+      },
+      {
+        "event": "exit",
+        "at": 1797746006592,
+        "phase": "load",
+        "code": 0
+      },
+      {
+        "event": "phase",
+        "at": 1797746006601,
+        "phase": "call"
+      },
+      {
+        "event": "exit",
+        "at": 1797746007048,
+        "phase": "call",
+        "code": 0
+      },
+      {
+        "event": "phase",
+        "at": 1797746007056,
+        "phase": "test"
+      },
+      {
+        "event": "exit",
+        "at": 1797746007624,
+        "phase": "test",
+        "code": 0
+      },
+      {
+        "event": "phase",
+        "at": 1797746007632,
+        "phase": "probe"
+      },
+      {
+        "event": "exit",
+        "at": 1797746007794,
+        "phase": "probe",
+        "code": 0
+      },
+      {
+        "event": "finish",
+        "at": 1797746008139,
+        "rows": 8
+      }
+    ]
+  },
+  {
+    "runId": "1811046b4159bf9656138d9de6cc30b7887583a8e6c410459917e44870f906c9",
+    "events": [
+      {
+        "event": "accepted",
+        "at": 1797746009906
+      },
+      {
+        "event": "start",
+        "at": 1797746010604,
+        "worker": 2118
+      },
+      {
+        "event": "phase",
+        "at": 1797746015189,
+        "phase": "install"
+      },
+      {
+        "event": "exit",
+        "at": 1797746023018,
+        "phase": "install",
+        "code": 0
+      },
+      {
+        "event": "phase",
+        "at": 1797746023029,
+        "phase": "tree"
+      },
+      {
+        "event": "exit",
+        "at": 1797746023284,
+        "phase": "tree",
+        "code": 0
+      },
+      {
+        "event": "phase",
+        "at": 1797746023296,
+        "phase": "load"
+      },
+      {
+        "event": "exit",
+        "at": 1797746023556,
+        "phase": "load",
+        "code": 1
+      },
+      {
+        "event": "phase",
+        "at": 1797746023565,
+        "phase": "call"
+      },
+      {
+        "event": "exit",
+        "at": 1797746023894,
+        "phase": "call",
+        "code": 1
+      },
+      {
+        "event": "phase",
+        "at": 1797746023905,
+        "phase": "test"
+      },
+      {
+        "event": "exit",
+        "at": 1797746024285,
+        "phase": "test",
+        "code": 1
+      },
+      {
+        "event": "phase",
+        "at": 1797746024298,
+        "phase": "probe"
+      },
+      {
+        "event": "exit",
+        "at": 1797746024514,
+        "phase": "probe",
+        "code": 1
+      },
+      {
+        "event": "finish",
+        "at": 1797746024944,
+        "rows": 8
+      }
+    ]
+  }
+]

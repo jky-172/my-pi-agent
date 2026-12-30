@@ -1,0 +1,105 @@
+{
+  "scope": "development-only",
+  "inputs": [
+    "7d1253fcb6feb84e1df6a5fe4f418bf0d09760f20ef11748de583ee95f2fdb36",
+    "09fa8ae6a3a14bf09ba794865bf92cd4e939950c76f677de28cbe1ce42f2974c",
+    "99ef98b8516b3d8dfa5f2ea04fb9345b5252f562634dc20296deb7ab02b325a3",
+    "f9c86f628d4396f72a2a28b03df7919f3095dbdfad9227a5897e06b02bcd09bc",
+    "b31b920dfefaffdf64f29dbdcf3aac8218427fd6ec0f2ba8d417450177d2c475",
+    "63570e25e80f12bd6d29b2d558b491579ec25ff84e434a6c37c8b3e0e1dc604b"
+  ],
+  "packages": [
+    "bl",
+    "chownr",
+    "decompress-response",
+    "ini",
+    "mimic-response",
+    "proper-lockfile",
+    "rc",
+    "shebang-command",
+    "shebang-regex",
+    "signal-exit",
+    "tar-fs",
+    "tar-stream"
+  ],
+  "repositories": [
+    "dominictarr/rc",
+    "isaacs/chownr",
+    "isaacs/ini",
+    "kevva/shebang-command",
+    "mafintosh/tar-fs",
+    "mafintosh/tar-stream",
+    "moxystudio/node-proper-lockfile",
+    "npm/ini",
+    "rvagg/bl",
+    "sindresorhus/decompress-response",
+    "sindresorhus/mimic-response",
+    "sindresorhus/shebang-regex",
+    "tapjs/signal-exit"
+  ],
+  "historicalRepositories": [
+    "npm/ini"
+  ],
+  "pairs": [
+    {
+      "client": "proper-lockfile",
+      "version": "4.1.2",
+      "packageName": "signal-exit",
+      "from": "3.0.7",
+      "to": "4.1.0",
+      "downstream": "moxystudio/node-proper-lockfile",
+      "before": "tapjs/signal-exit",
+      "after": "tapjs/signal-exit"
+    },
+    {
+      "client": "rc",
+      "version": "1.2.8",
+      "packageName": "ini",
+      "from": "1.3.8",
+      "to": "5.0.0",
+      "downstream": "dominictarr/rc",
+      "before": "isaacs/ini",
+      "after": "npm/ini"
+    },
+    {
+      "client": "tar-fs",
+      "version": "2.1.4",
+      "packageName": "chownr",
+      "from": "1.1.4",
+      "to": "3.0.0",
+      "downstream": "mafintosh/tar-fs",
+      "before": "isaacs/chownr",
+      "after": "isaacs/chownr"
+    },
+    {
+      "client": "tar-stream",
+      "version": "2.2.0",
+      "packageName": "bl",
+      "from": "4.1.0",
+      "to": "6.0.0",
+      "downstream": "mafintosh/tar-stream",
+      "before": "rvagg/bl",
+      "after": "rvagg/bl"
+    },
+    {
+      "client": "shebang-command",
+      "version": "2.0.0",
+      "packageName": "shebang-regex",
+      "from": "3.0.0",
+      "to": "4.0.0",
+      "downstream": "kevva/shebang-command",
+      "before": "sindresorhus/shebang-regex",
+      "after": "sindresorhus/shebang-regex"
+    },
+    {
+      "client": "decompress-response",
+      "version": "6.0.0",
+      "packageName": "mimic-response",
+      "from": "3.1.0",
+      "to": "4.0.0",
+      "downstream": "sindresorhus/decompress-response",
+      "before": "sindresorhus/mimic-response",
+      "after": "sindresorhus/mimic-response"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\n  \"cause\": \"insufficient\",\n  \"check\": \"none\",\n  \"decision\": \"unknown\",\n  \"explanation\": \"无检查日志，且无具体入口变更或已核实发布说明，仅确认 index.js 第4行导入与第54行调用两处生产绑定，证据不足以判定 3.1.0→4.0.0 升级影响。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [1, 2],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 510,
+    "output": 860,
+    "total": 1370,
+    "cachedInput": 0,
+    "reasoning": 742
+  },
+  "microCny": 2816,
+  "bodyHash": "08284e5ba5891b062cf210bc200258f07ec0729992bdb45e524cd0e88f40bf4f",
+  "strippedHash": "8630df0f91e697fa7a7b995880adba3451779081839ea2a58948218915d276aa",
+  "bytes": 3265,
+  "ms": 14081
+}

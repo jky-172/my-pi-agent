@@ -1,0 +1,23 @@
+# 仓库根目录，PowerShell，Node v24.23.0，npm 11.21.3。使用已安装的工作区依赖。
+# 最短演示。Node 只授予读取权限。无需 API Key，依赖同仓库的历史快照与当前目录的三个结果文件。
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/project.ts review-retest verify
+
+# 分拆检查。先核对旧任务，再用六个真实查询和五类单独注入的故障重放 Pi 循环。
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/project.ts review-api study verify
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/project.ts review-retest simulate
+
+# 从应用目录跑禁网子集及五个定向文件。13 项包含在 28 项内。
+Push-Location apps/personal-agent
+node --permission '--allow-fs-read=*' --conditions=source --test --test-isolation=none test/location-review.test.ts test/tool-recovery.test.ts
+node --conditions=source --test test/location-review.test.ts test/tool-recovery.test.ts test/api-replay.test.ts test/call-index.test.ts test/package-api.test.ts
+Pop-Location
+
+npm run test:agent --workspace apps/personal-agent
+npm run test:governance --workspace apps/personal-agent
+npm run check --workspace apps/personal-agent
+npm run check
+
+# 以下是首次归档的操作记录，付费入口已关闭，复算不执行这些行。
+# node --conditions=source apps/personal-agent/scripts/npm-p0/project.ts review-retest simulate
+# node --conditions=source apps/personal-agent/scripts/npm-p0/project.ts review-retest live
+# 首次核价在沙箱内失败，零次模型发送。联网后同一运行 ID 核价成功，发出 3 次模型请求。

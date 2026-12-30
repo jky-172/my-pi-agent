@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"可见候选表共2个生产导入绑定（index.js:3 的 import 绑定与 index.js:10 的调用位置，均指向 module.exports 的 pify，成员链为空）；原编号1为 require 入口 pify 的静态 import 绑定，原编号2为对同一入口 pify 的调用点，二者均为静态证据；changes 中入口 pify 的变更列表为空且无发布说明证据（no_release_evidence），无 logs，无法确定升级影响，仅能报 unknown。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 555,
+    "output": 1172,
+    "total": 1727,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3726,
+  "bodyHash": "8e256592da8f59bacf6c86215f20a2862942d911809ce771b1519773f9a45e75",
+  "strippedHash": "c6715f4cd8f1c02796fd27b818e5df1feab3d8904d7ac343380b09ea7b72421e",
+  "bytes": 3495,
+  "ms": 21244
+}

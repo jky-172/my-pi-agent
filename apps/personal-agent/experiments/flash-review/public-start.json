@@ -1,0 +1,11 @@
+{
+  "batch": "public",
+  "freeze": "87a58097c5789afbb48fe9fe7f8e03c23058ea96f084a78cd74d2ca217f669c1",
+  "preparedAt": "2026-12-16T07:06:25.246Z",
+  "hashes": {
+    "public/inputs.json": "5257abdc1d01d89ae0348c2d6eb61c326f343a65c077b0c800af06a3f7a5b507",
+    "public/labels.json": "cbcf716a51a0f4dd0831a4ddb4c4ae53eb233e53707509e018e6c0887f4d9ab0",
+    "public/review-b.json": "9037a1a7582d33b246cc74c63c3bc274465a565a9e95b423199e8d158072b343",
+    "public/sources.md": "715ce20cfb1b93d1a0b1cb2787c1695a0927d0ccf48b188096d75d46f26f7c89"
+  }
+}

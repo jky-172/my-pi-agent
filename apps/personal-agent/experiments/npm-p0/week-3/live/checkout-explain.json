@@ -1,0 +1,20 @@
+{
+  "phase": "explain",
+  "request": "bfd61e29d3997f3efd76109e361f5d234c7b33dabe2cde6c9b0ba60c8b29f51c",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"install\",\"decision\":\"unknown\",\"explanation\":\"原锁 A1/A2 均通过，但目标锁 B1/B2 均因 ENOTCACHED 安装失败，无法获得 28.2.0 的实际加载证据，故无法判定回归或通过。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 601,
+      "output": 1060,
+      "total": 1661,
+      "cachedInput": 0,
+      "reasoning": 977
+    },
+    "microCny": 3449,
+    "bodyHash": "96c02f8a9d935cee7fcc5e90ddc54e9382531afc614c35794fd1409d92566534",
+    "bytes": 3509,
+    "ms": 18769
+  }
+}

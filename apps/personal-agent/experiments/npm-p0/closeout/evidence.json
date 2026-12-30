@@ -1,0 +1,691 @@
+{
+  "online": {
+    "id": "close-setup-go",
+    "taskId": 8,
+    "source": "6bd2285fc55fc0ed9f9cc187a7d3a9d98563f05e1f8e6023b97519c2b6629205",
+    "pages": [
+      "a34e4d5d64669420f8d70abc7a7eafa4082c7334c3017282845267687071ccd9"
+    ],
+    "releases": 7,
+    "confirmed": true,
+    "review": "matched",
+    "findings": [
+      {
+        "changeType": "behavior",
+        "evidenceRef": "r1",
+        "exportName": "coerce",
+        "importPath": null,
+        "releaseId": 139960696,
+        "evidenceSnippet": "* [`a7ab13a`](https://github.com/npm/node-semver/commit/a7ab13a46201e342d34e84a989632b380f755baf) [#671](https://github.com/npm/node-semver/pull/671) preserve pre-release and build parts of a version on coerce (#671) (@madtisa, madtisa, @wraithgar)",
+        "line": 5,
+        "version": "7.6.0",
+        "snapshotRef": "ba6957b6b54ae79a2427bf1d87cada7ddd59d496d12d2cc6ca3259c17186e082",
+        "decision": {
+          "kind": "rejected",
+          "reason": "unbound_behavior_subject"
+        }
+      },
+      {
+        "changeType": "removal",
+        "evidenceRef": "r2",
+        "exportName": null,
+        "importPath": null,
+        "releaseId": 154614816,
+        "evidenceSnippet": "* [`988a8de`](https://github.com/npm/node-semver/commit/988a8deb3ea76b9a314a740e66b5fc2f726822f8) [#709](https://github.com/npm/node-semver/pull/709) uninstall `lru-cache` (#709)",
+        "line": 11,
+        "version": "7.6.1",
+        "snapshotRef": "f094a0ab79874394642ad6337ec9d485c3ba69f59588e0c5624c2070dbc61660",
+        "decision": {
+          "kind": "rejected",
+          "reason": "unverified_change"
+        }
+      },
+      {
+        "changeType": "behavior",
+        "evidenceRef": "r2",
+        "exportName": null,
+        "importPath": null,
+        "releaseId": 154614816,
+        "evidenceSnippet": "* [`ad8ff11`](https://github.com/npm/node-semver/commit/ad8ff11dd200dac3a05097d9a82d1977ccfa1535) [#704](https://github.com/npm/node-semver/pull/704) use internal cache implementation (@mbtools)",
+        "line": 6,
+        "version": "7.6.1",
+        "snapshotRef": "f094a0ab79874394642ad6337ec9d485c3ba69f59588e0c5624c2070dbc61660",
+        "decision": {
+          "kind": "rejected",
+          "reason": "no_observable_effect"
+        }
+      },
+      {
+        "changeType": "behavior",
+        "evidenceRef": "r3",
+        "exportName": null,
+        "importPath": null,
+        "releaseId": 154971053,
+        "evidenceSnippet": "* [`6466ba9`](https://github.com/npm/node-semver/commit/6466ba9b540252db405fdd2a289dd4651495beea) [#713](https://github.com/npm/node-semver/pull/713) lru: use map.delete() directly (#713) (@negezor, @lukekarrys)",
+        "line": 5,
+        "version": "7.6.2",
+        "snapshotRef": "fe645cdb0fa06c8fad6d613a2c9df9894a8e2e73265aabe266fdc500e34a85c3",
+        "decision": {
+          "kind": "rejected",
+          "reason": "no_observable_effect"
+        }
+      },
+      {
+        "changeType": "behavior",
+        "evidenceRef": "r4",
+        "exportName": null,
+        "importPath": null,
+        "releaseId": 165737023,
+        "evidenceSnippet": "* [`73a3d79`](https://github.com/npm/node-semver/commit/73a3d79c4ec32d5dd62c9d5f64e5af7fbdad9ec0) [#726](https://github.com/npm/node-semver/pull/726) optimize Range parsing and formatting (#726) (@jviide)",
+        "line": 5,
+        "version": "7.6.3",
+        "snapshotRef": "8e5e3b359df7fc40c05f9111d889c35db3fe61ebc891d172282d7dd42b769882",
+        "decision": {
+          "kind": "rejected",
+          "reason": "no_observable_effect"
+        }
+      },
+      {
+        "changeType": "behavior",
+        "evidenceRef": "r5",
+        "exportName": "diff",
+        "importPath": null,
+        "releaseId": 197413072,
+        "evidenceSnippet": "* [`d588e37`](https://github.com/npm/node-semver/commit/d588e3782864b1cab2fe9f2452b848e8c7f609d1) [#755](https://github.com/npm/node-semver/pull/755) diff: fix prerelease to stable version diff logic (#755) (@eminberkayd, berkay.daglar)",
+        "line": 5,
+        "version": "7.7.0",
+        "snapshotRef": "f2bc85a97aae0e2e54b2be44cfeaed20f6e00b949db5ff46fc8b063481960e5e",
+        "decision": {
+          "kind": "rejected",
+          "reason": "unbound_behavior_subject"
+        }
+      },
+      {
+        "changeType": "breaking",
+        "evidenceRef": "r5",
+        "exportName": "inc",
+        "importPath": null,
+        "releaseId": 197413072,
+        "evidenceSnippet": "* [`8a34bde`](https://github.com/npm/node-semver/commit/8a34bdecc783407f4e1a8a1ee1f67906b84a4b78) [#754](https://github.com/npm/node-semver/pull/754) add identifier validation to `inc()` (#754) (@mbtools)",
+        "line": 6,
+        "version": "7.7.0",
+        "snapshotRef": "f2bc85a97aae0e2e54b2be44cfeaed20f6e00b949db5ff46fc8b063481960e5e",
+        "decision": {
+          "kind": "rejected",
+          "reason": "unverified_change"
+        }
+      },
+      {
+        "changeType": "behavior",
+        "evidenceRef": "r6",
+        "exportName": "inc",
+        "importPath": null,
+        "releaseId": 198201386,
+        "evidenceSnippet": "* [`af761c0`](https://github.com/npm/node-semver/commit/af761c05bd53eef83b5e20f8b09360b0e70557dc) [#764](https://github.com/npm/node-semver/pull/764) inc: fully capture prerelease identifier (#764) (@wraithgar)",
+        "line": 3,
+        "version": "7.7.1",
+        "snapshotRef": "eb7a53016cb77d11a54998097a26cde6bb0991a623e23c90da475793f000258a",
+        "decision": {
+          "kind": "rejected",
+          "reason": "no_observable_effect"
+        }
+      },
+      {
+        "changeType": "behavior",
+        "evidenceRef": "r7",
+        "exportName": null,
+        "importPath": null,
+        "releaseId": 218049589,
+        "evidenceSnippet": "* [`c99f336`](https://github.com/npm/node-semver/commit/c99f336fa3bdff465652f9041eab2127d2f52eb2) [#781](https://github.com/npm/node-semver/pull/781) prerelease identifier starting with digits (#781) (@mbtools)",
+        "line": 4,
+        "version": "7.7.2",
+        "snapshotRef": "d79e56245b16e2d63506cf0f241eafff0afda032f7afb9315c7123c6f2f9c9de",
+        "decision": {
+          "kind": "rejected",
+          "reason": "no_observable_effect"
+        }
+      }
+    ],
+    "proposal": "f4715398cfab9b71098c85520e3007e36156100782b960e77af97c60a81316f6",
+    "changes": [],
+    "impact": {
+      "kind": "uncertain",
+      "impactLevel": "unknown",
+      "evidenceLevel": "insufficient",
+      "reason": "unverified_change"
+    },
+    "queries": [
+      {
+        "exportName": "coerce",
+        "packageName": "semver"
+      },
+      {
+        "exportName": "inc",
+        "packageName": "semver"
+      },
+      {
+        "exportName": "diff",
+        "packageName": "semver"
+      },
+      {
+        "exportName": "prerelease",
+        "packageName": "semver"
+      }
+    ],
+    "previousTools": 2,
+    "tools": 8,
+    "requests": 4,
+    "modelMs": 76177.62449999998,
+    "inputTokens": 11419,
+    "outputTokens": 4592,
+    "cached": 0,
+    "estimatedCny": 0.0219928,
+    "lastResponse": "2026-12-20T06:02:16.929Z",
+    "finishedAt": "2026-12-20T06:02:35.286Z"
+  },
+  "results": [
+    {
+      "task": "close-js-wacz",
+      "check": "esm",
+      "execution": {
+        "kind": "regression",
+        "signature": "load index.js:9 SyntaxError: The requested module 'glob' does not provide an export named 'default'",
+        "binding": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8",
+        "attribution": "package_entry"
+      },
+      "runs": [
+        {
+          "label": "A1",
+          "runId": "ac1e0207a5c723555713df0e2b0660231a14a21e7af9949358b9e588eb592365",
+          "kind": "esm",
+          "executed": 1,
+          "skipped": 19,
+          "fullName": "WACZ constructor accepts options.input if it is either a string or array."
+        },
+        {
+          "label": "B1",
+          "runId": "1c9d762713182493ee1a67c4c9f9b0889f023d091c35053fe3be7ddf437f89e1",
+          "kind": "load",
+          "binding": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8",
+          "executed": 0,
+          "probe": true,
+          "diagnostic": "SyntaxError: The requested module 'glob' does not provide an export named 'default'"
+        },
+        {
+          "label": "A2",
+          "runId": "65e62e6c9791f6430836c3b225a8bdcdb6e97af2f9ba29c9e60a60b11c39f4f3",
+          "kind": "esm",
+          "executed": 1,
+          "skipped": 19,
+          "fullName": "WACZ constructor accepts options.input if it is either a string or array."
+        },
+        {
+          "label": "B2",
+          "runId": "1811046b4159bf9656138d9de6cc30b7887583a8e6c410459917e44870f906c9",
+          "kind": "load",
+          "binding": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8",
+          "executed": 0,
+          "probe": true,
+          "diagnostic": "SyntaxError: The requested module 'glob' does not provide an export named 'default'"
+        }
+      ],
+      "unboundHints": [],
+      "from": "8.1.0",
+      "to": "10.3.3",
+      "recovery": {
+        "task": "close-js-wacz",
+        "pid": 1720,
+        "startTicks": 39498,
+        "phase": "probe",
+        "afterExit": "done",
+        "resumeQuery": "done",
+        "starts": [
+          2,
+          4
+        ],
+        "completed": [
+          1,
+          4,
+          4
+        ],
+        "reports": 1,
+        "settlements": 1,
+        "resumeMs": [
+          45604,
+          8004
+        ]
+      }
+    },
+    {
+      "task": "close-setup-go",
+      "check": "jest",
+      "execution": {
+        "kind": "not_reproduced"
+      },
+      "runs": [
+        {
+          "label": "A1",
+          "runId": "3439375f837b181137d28bee075f740eced31d65849758275db9bc31a2fe2671",
+          "kind": "jest",
+          "fullName": "setup-go converts prerelease versions",
+          "executed": 1,
+          "skipped": 48,
+          "calls": [
+            {
+              "member": "satisfies",
+              "site": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L352C9",
+              "line": 352,
+              "column": 9,
+              "owner": null,
+              "statement": "135",
+              "statementHits": 0
+            },
+            {
+              "member": "coerce",
+              "site": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L399C22",
+              "line": 399,
+              "column": 22,
+              "owner": "makeSemver",
+              "statement": "154",
+              "statementHits": 2
+            },
+            {
+              "member": "valid",
+              "site": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L410C23",
+              "line": 410,
+              "column": 23,
+              "owner": "makeSemver",
+              "statement": "159",
+              "statementHits": 2
+            },
+            {
+              "member": "prerelease",
+              "site": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L478C32",
+              "line": 478,
+              "column": 32,
+              "owner": null,
+              "statement": "186",
+              "statementHits": 0
+            },
+            {
+              "member": "major",
+              "site": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L484C21",
+              "line": 484,
+              "column": 21,
+              "owner": null,
+              "statement": "190",
+              "statementHits": 0
+            },
+            {
+              "member": "minor",
+              "site": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L484C46",
+              "line": 484,
+              "column": 46,
+              "owner": null,
+              "statement": "190",
+              "statementHits": 0
+            }
+          ]
+        },
+        {
+          "label": "B1",
+          "runId": "0330ccf3d459a66010186196aba592dd7aeba04a49a5f4b577bd5540640f2301",
+          "kind": "jest",
+          "fullName": "setup-go converts prerelease versions",
+          "executed": 1,
+          "skipped": 48,
+          "calls": [
+            {
+              "member": "satisfies",
+              "site": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L352C9",
+              "line": 352,
+              "column": 9,
+              "owner": null,
+              "statement": "135",
+              "statementHits": 0
+            },
+            {
+              "member": "coerce",
+              "site": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L399C22",
+              "line": 399,
+              "column": 22,
+              "owner": "makeSemver",
+              "statement": "154",
+              "statementHits": 2
+            },
+            {
+              "member": "valid",
+              "site": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L410C23",
+              "line": 410,
+              "column": 23,
+              "owner": "makeSemver",
+              "statement": "159",
+              "statementHits": 2
+            },
+            {
+              "member": "prerelease",
+              "site": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L478C32",
+              "line": 478,
+              "column": 32,
+              "owner": null,
+              "statement": "186",
+              "statementHits": 0
+            },
+            {
+              "member": "major",
+              "site": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L484C21",
+              "line": 484,
+              "column": 21,
+              "owner": null,
+              "statement": "190",
+              "statementHits": 0
+            },
+            {
+              "member": "minor",
+              "site": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L484C46",
+              "line": 484,
+              "column": 46,
+              "owner": null,
+              "statement": "190",
+              "statementHits": 0
+            }
+          ]
+        },
+        {
+          "label": "A2",
+          "runId": "c8fc467e23d6eb25fcb854c9287835ded51625616e632ab75bc74e03afe88ae8",
+          "kind": "jest",
+          "fullName": "setup-go converts prerelease versions",
+          "executed": 1,
+          "skipped": 48,
+          "calls": [
+            {
+              "member": "satisfies",
+              "site": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L352C9",
+              "line": 352,
+              "column": 9,
+              "owner": null,
+              "statement": "135",
+              "statementHits": 0
+            },
+            {
+              "member": "coerce",
+              "site": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L399C22",
+              "line": 399,
+              "column": 22,
+              "owner": "makeSemver",
+              "statement": "154",
+              "statementHits": 2
+            },
+            {
+              "member": "valid",
+              "site": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L410C23",
+              "line": 410,
+              "column": 23,
+              "owner": "makeSemver",
+              "statement": "159",
+              "statementHits": 2
+            },
+            {
+              "member": "prerelease",
+              "site": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L478C32",
+              "line": 478,
+              "column": 32,
+              "owner": null,
+              "statement": "186",
+              "statementHits": 0
+            },
+            {
+              "member": "major",
+              "site": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L484C21",
+              "line": 484,
+              "column": 21,
+              "owner": null,
+              "statement": "190",
+              "statementHits": 0
+            },
+            {
+              "member": "minor",
+              "site": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L484C46",
+              "line": 484,
+              "column": 46,
+              "owner": null,
+              "statement": "190",
+              "statementHits": 0
+            }
+          ]
+        },
+        {
+          "label": "B2",
+          "runId": "852711dd41d93804ace2fb441afa2e5d4c86c65845ad9b66c85f0b295aa3b5d8",
+          "kind": "jest",
+          "fullName": "setup-go converts prerelease versions",
+          "executed": 1,
+          "skipped": 48,
+          "calls": [
+            {
+              "member": "satisfies",
+              "site": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L352C9",
+              "line": 352,
+              "column": 9,
+              "owner": null,
+              "statement": "135",
+              "statementHits": 0
+            },
+            {
+              "member": "coerce",
+              "site": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L399C22",
+              "line": 399,
+              "column": 22,
+              "owner": "makeSemver",
+              "statement": "154",
+              "statementHits": 2
+            },
+            {
+              "member": "valid",
+              "site": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L410C23",
+              "line": 410,
+              "column": 23,
+              "owner": "makeSemver",
+              "statement": "159",
+              "statementHits": 2
+            },
+            {
+              "member": "prerelease",
+              "site": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L478C32",
+              "line": 478,
+              "column": 32,
+              "owner": null,
+              "statement": "186",
+              "statementHits": 0
+            },
+            {
+              "member": "major",
+              "site": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L484C21",
+              "line": 484,
+              "column": 21,
+              "owner": null,
+              "statement": "190",
+              "statementHits": 0
+            },
+            {
+              "member": "minor",
+              "site": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65/src/installer.ts#L484C46",
+              "line": 484,
+              "column": 46,
+              "owner": null,
+              "statement": "190",
+              "statementHits": 0
+            }
+          ]
+        }
+      ],
+      "unboundHints": [
+        "module.exports",
+        "parse",
+        "clean",
+        "inc",
+        "diff",
+        "patch",
+        "compare",
+        "rcompare",
+        "compareLoose",
+        "compareBuild",
+        "sort",
+        "rsort",
+        "gt",
+        "eq",
+        "neq",
+        "gte",
+        "lte",
+        "cmp",
+        "Comparator",
+        "Range",
+        "toComparators",
+        "maxSatisfying",
+        "minSatisfying",
+        "minVersion",
+        "validRange",
+        "outside",
+        "gtr",
+        "ltr",
+        "intersects",
+        "simplifyRange",
+        "subset",
+        "SemVer",
+        "re",
+        "src",
+        "tokens",
+        "SEMVER_SPEC_VERSION",
+        "RELEASE_TYPES",
+        "compareIdentifiers",
+        "rcompareIdentifiers"
+      ],
+      "from": "7.5.4",
+      "to": "7.7.2",
+      "recovery": null
+    },
+    {
+      "task": "close-checkout",
+      "check": "lint",
+      "execution": {
+        "kind": "unverified",
+        "reason": "lint_failed_unlinked"
+      },
+      "runs": [
+        {
+          "label": "A1",
+          "runId": "82add7ec735e7673b020c75ae71b2c403323cfbe117f865ab7471eb7f699f7b3",
+          "kind": "lint",
+          "exit": 1,
+          "checkedFiles": 17,
+          "errors": 104,
+          "diagnostic": "src/fs-helper.ts:12:19 @typescript-eslint/no-explicit-any"
+        },
+        {
+          "label": "B1",
+          "runId": "0d3e1c678227d13832fbd54ff29906b6087d3f940d805eb9e7e34cafc08eb60c",
+          "kind": "install",
+          "exit": 1,
+          "code": "ERESOLVE",
+          "diagnostic": "npm error ERESOLVE could not resolve",
+          "issue": null
+        },
+        {
+          "label": "A2",
+          "runId": "be071e490662dc42401169db4e3a6bc6df6a5ef6d7f04f049c3207d78390558a",
+          "kind": "lint",
+          "exit": 1,
+          "checkedFiles": 17,
+          "errors": 104,
+          "diagnostic": "src/fs-helper.ts:12:19 @typescript-eslint/no-explicit-any"
+        },
+        {
+          "label": "B2",
+          "runId": "2a178f42eb376b271410e60d29c1815174cd42492cb11e814f52076c5f527b30",
+          "kind": "install",
+          "exit": 1,
+          "code": "ERESOLVE",
+          "diagnostic": "npm error ERESOLVE could not resolve",
+          "issue": null
+        }
+      ],
+      "unboundHints": [],
+      "from": "25.7.0",
+      "to": "28.2.0",
+      "recovery": null
+    },
+    {
+      "task": "flight-js-wacz",
+      "check": "esm",
+      "execution": {
+        "kind": "regression",
+        "signature": "load index.js:9 SyntaxError: The requested module 'glob' does not provide an export named 'default'",
+        "binding": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8",
+        "attribution": "package_entry"
+      },
+      "runs": [
+        {
+          "label": "A1",
+          "runId": "412d451932fa3f3e42a5ebd61b281abe5123380b3a94689a83fd1c12dc8087ed",
+          "kind": "esm",
+          "executed": 1,
+          "skipped": 19,
+          "fullName": "WACZ constructor accepts options.input if it is either a string or array."
+        },
+        {
+          "label": "B1",
+          "runId": "cab2d3b98e069549436ac34319963c947cd65c1178bce6b487543c84283b74db",
+          "kind": "load",
+          "binding": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8",
+          "executed": 0,
+          "probe": true,
+          "diagnostic": "SyntaxError: The requested module 'glob' does not provide an export named 'default'"
+        },
+        {
+          "label": "A2",
+          "runId": "8dce44ec18bfbfbd1d84b07d72a0e4563a4f357b9ada842a7a16534c86fd0714",
+          "kind": "esm",
+          "executed": 1,
+          "skipped": 19,
+          "fullName": "WACZ constructor accepts options.input if it is either a string or array."
+        },
+        {
+          "label": "B2",
+          "runId": "22d09b63496614a9828a44c988c72c2296275a77ce6a4e1faba085dd5b3886be",
+          "kind": "load",
+          "binding": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8",
+          "executed": 0,
+          "probe": true,
+          "diagnostic": "SyntaxError: The requested module 'glob' does not provide an export named 'default'"
+        }
+      ],
+      "unboundHints": [],
+      "from": "8.1.0",
+      "to": "10.3.3",
+      "recovery": {
+        "task": "flight-js-wacz",
+        "pid": 3474,
+        "startTicks": 53622,
+        "phase": "install",
+        "afterExit": "running",
+        "resumeQuery": "done",
+        "starts": [
+          2,
+          4
+        ],
+        "completed": [
+          1,
+          4,
+          4
+        ],
+        "reports": 1,
+        "settlements": 1,
+        "resumeMs": [
+          69449,
+          6778
+        ]
+      }
+    }
+  ]
+}

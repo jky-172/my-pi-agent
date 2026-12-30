@@ -1,0 +1,20 @@
+{
+  "slot": "explain",
+  "request": "b10773bd31267b92937089b43275b85e38b6532ac897053dbe2ba00ebf7989e0",
+  "receipt": {
+    "status": "stop",
+    "text": "{\n  \"cause\": \"insufficient\",\n  \"check\": \"typecheck\",\n  \"decision\": \"unknown\",\n  \"explanation\": \"typecheck 在原锁 7.3.8 与目标锁 7.4.0 各两次运行均通过，但候选列表为空且无相关绑定，无法确认升级影响。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 583,
+      "output": 664,
+      "total": 1247,
+      "cachedInput": 0,
+      "reasoning": 563
+    },
+    "microCny": 2326,
+    "bodyHash": "c1f4001260732a22a5a388d23ae5a78bd12e70bbde98864e1dc0d13f8e80ec8d",
+    "bytes": 3542,
+    "ms": 11958
+  }
+}

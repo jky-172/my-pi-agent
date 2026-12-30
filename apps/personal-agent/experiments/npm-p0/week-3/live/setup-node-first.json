@@ -1,0 +1,20 @@
+{
+  "phase": "first",
+  "request": "52f687f07712d3dc34b145dcdb8b7ad881bc35973032e4878cf55d83228d2902",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"insufficient\",\"decision\":\"unknown\",\"explanation\":\"静态排序选中 import 与 call 两处 v4 绑定，但变更列表为空且无发布证据或运行日志，无法确认 uuid 9.0.1→11.1.0 对这些绑定的实际影响。\",\"file\":\"\",\"find_call_usage\":[2],\"ids\":[1,2],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 487,
+      "output": 1109,
+      "total": 1596,
+      "cachedInput": 0,
+      "reasoning": 1025
+    },
+    "microCny": 3495,
+    "bodyHash": "7c2f314a6a7cbc478af9b5cbb8e6a33d01f7ae8688578dfe21abcc6d6daf858a",
+    "bytes": 3055,
+    "ms": 20090
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"所选位置为原编号1（lib/AbstractTokenizer.js 第1行自入口 peek-readable 导入 EndOfStreamError）、原编号2（lib/BufferTokenizer.js 第1行自入口 peek-readable 导入 EndOfStreamError）与原编号3（lib/FileTokenizer.js 第2行自入口 peek-readable 导入 EndOfStreamError），变更记录仅显示入口 peek-readable 的 import 模式且 changes 为空、无发布说明与日志，故这只是静态导入面受潜在影响的判断，不能得出运行时加载或行为结论。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,3],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 640,
+    "output": 1179,
+    "total": 1819,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3814,
+  "bodyHash": "e8ab449c534524ed98f710aac85aef550f478f927a94884e06980a2b031686a5",
+  "strippedHash": "79254916ca291e53c02dfe92f38821dd997e2491b5b6eff04517c961eea2248d",
+  "bytes": 3839,
+  "ms": 21672
+}

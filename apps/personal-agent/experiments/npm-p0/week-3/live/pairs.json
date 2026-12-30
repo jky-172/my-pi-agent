@@ -1,0 +1,2779 @@
+{
+  "pairs": [
+    {
+      "pair": "C/B",
+      "kind": "call",
+      "baseClock": "static",
+      "nextClock": "model",
+      "rows": [
+        {
+          "caseId": "js-wacz",
+          "upstream": "isaacs/node-glob",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "failed",
+          "baseDecision": "risk",
+          "nextDecision": "unknown",
+          "baseTop3": true,
+          "nextTop3": false,
+          "result": "loss",
+          "gainedLines": [],
+          "lostLines": [
+            {
+              "file": "index.js",
+              "line": 222,
+              "column": 28,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            }
+          ],
+          "gainedSites": [],
+          "lostSites": [
+            {
+              "file": "index.js",
+              "line": 222,
+              "column": 28,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            },
+            {
+              "file": "index.test.js",
+              "line": 241,
+              "column": 27,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            }
+          ],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 0,
+          "nextIssues": null,
+          "baseMs": 253.6801999999998,
+          "nextMs": 18650,
+          "deltaMs": null,
+          "baseMicroCny": 0,
+          "nextMicroCny": 3616,
+          "deltaMicroCny": 3616,
+          "deltaModelMs": 18650
+        },
+        {
+          "caseId": "setup-go",
+          "upstream": "npm/node-semver",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [
+            {
+              "file": "src/installer.ts",
+              "line": 478,
+              "column": 32,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "prerelease"
+              ]
+            }
+          ],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 88.84970000000021,
+          "nextMs": 39198,
+          "deltaMs": null,
+          "baseMicroCny": 0,
+          "nextMicroCny": 9857,
+          "deltaMicroCny": 9857,
+          "deltaModelMs": 39198
+        },
+        {
+          "caseId": "checkout",
+          "upstream": "jest-community/eslint-plugin-jest",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 152.7428,
+          "nextMs": 41550,
+          "deltaMs": null,
+          "baseMicroCny": 0,
+          "nextMicroCny": 9297,
+          "deltaMicroCny": 9297,
+          "deltaModelMs": 41550
+        },
+        {
+          "caseId": "setup-python",
+          "upstream": "npm/node-semver",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [
+            {
+              "file": "src/utils.ts",
+              "line": 68,
+              "column": 47,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "validRange"
+              ]
+            }
+          ],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 112.3445999999999,
+          "nextMs": 58562,
+          "deltaMs": null,
+          "baseMicroCny": 0,
+          "nextMicroCny": 14416,
+          "deltaMicroCny": 14416,
+          "deltaModelMs": 58562
+        },
+        {
+          "caseId": "setup-node",
+          "upstream": "uuidjs/uuid",
+          "tsNamed": true,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "failed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": true,
+          "nextTop3": false,
+          "result": "loss",
+          "gainedLines": [],
+          "lostLines": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 175,
+              "column": 40,
+              "kind": "call",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "gainedSites": [],
+          "lostSites": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 175,
+              "column": 40,
+              "kind": "call",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": null,
+          "baseMs": 133.76249999999982,
+          "nextMs": 41615,
+          "deltaMs": null,
+          "baseMicroCny": 0,
+          "nextMicroCny": 8449,
+          "deltaMicroCny": 8449,
+          "deltaModelMs": 41615
+        },
+        {
+          "caseId": "stale",
+          "upstream": "npm/node-semver",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 269.9104000000002,
+          "nextMs": 39235,
+          "deltaMs": null,
+          "baseMicroCny": 0,
+          "nextMicroCny": 7396,
+          "deltaMicroCny": 7396,
+          "deltaModelMs": 39235
+        }
+      ],
+      "planned": {
+        "cases": 6,
+        "bothCompleted": 4,
+        "eligible": 2,
+        "wins": 0,
+        "ties": 0,
+        "losses": 2,
+        "net": -2,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 4,
+        "baseMs": 1011.2901999999999,
+        "nextMs": 238810,
+        "deltaMs": null,
+        "deltaMicroCny": 53031,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": -1
+        },
+        "baseCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "nextCoverage": {
+          "completed": 4,
+          "total": 6,
+          "value": 0.6666666666666666
+        },
+        "baseHits": 2,
+        "nextHits": 0,
+        "gainedLines": 1,
+        "lostLines": 2,
+        "baseMicroCny": 0,
+        "nextMicroCny": 53031,
+        "deltaModelMs": 238810
+      },
+      "common": {
+        "cases": 6,
+        "bothCompleted": 4,
+        "eligible": 2,
+        "wins": 0,
+        "ties": 0,
+        "losses": 2,
+        "net": -2,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 4,
+        "baseMs": 1011.2901999999999,
+        "nextMs": 238810,
+        "deltaMs": null,
+        "deltaMicroCny": 53031,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": -1
+        },
+        "baseCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "nextCoverage": {
+          "completed": 4,
+          "total": 6,
+          "value": 0.6666666666666666
+        },
+        "baseHits": 2,
+        "nextHits": 0,
+        "gainedLines": 1,
+        "lostLines": 2,
+        "baseMicroCny": 0,
+        "nextMicroCny": 53031,
+        "deltaModelMs": 238810
+      },
+      "tsNamed": null
+    },
+    {
+      "pair": "C-first/B",
+      "kind": "call",
+      "baseClock": "static",
+      "nextClock": "model",
+      "rows": [
+        {
+          "caseId": "js-wacz",
+          "upstream": "isaacs/node-glob",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "failed",
+          "baseDecision": "risk",
+          "nextDecision": "unknown",
+          "baseTop3": true,
+          "nextTop3": false,
+          "result": "loss",
+          "gainedLines": [],
+          "lostLines": [
+            {
+              "file": "index.js",
+              "line": 222,
+              "column": 28,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            }
+          ],
+          "gainedSites": [],
+          "lostSites": [
+            {
+              "file": "index.js",
+              "line": 222,
+              "column": 28,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            },
+            {
+              "file": "index.test.js",
+              "line": 241,
+              "column": 27,
+              "kind": "call",
+              "entry": "glob",
+              "exportName": "default",
+              "members": [
+                "sync"
+              ]
+            }
+          ],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 0,
+          "nextIssues": null,
+          "baseMs": 253.6801999999998,
+          "nextMs": 18650,
+          "deltaMs": null,
+          "baseMicroCny": 0,
+          "nextMicroCny": 3616,
+          "deltaMicroCny": 3616,
+          "deltaModelMs": 18650
+        },
+        {
+          "caseId": "setup-go",
+          "upstream": "npm/node-semver",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [
+            {
+              "file": "src/installer.ts",
+              "line": 478,
+              "column": 32,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "prerelease"
+              ]
+            }
+          ],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 88.84970000000021,
+          "nextMs": 39198,
+          "deltaMs": null,
+          "baseMicroCny": 0,
+          "nextMicroCny": 9857,
+          "deltaMicroCny": 9857,
+          "deltaModelMs": 39198
+        },
+        {
+          "caseId": "checkout",
+          "upstream": "jest-community/eslint-plugin-jest",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 152.7428,
+          "nextMs": 41550,
+          "deltaMs": null,
+          "baseMicroCny": 0,
+          "nextMicroCny": 9297,
+          "deltaMicroCny": 9297,
+          "deltaModelMs": 41550
+        },
+        {
+          "caseId": "setup-python",
+          "upstream": "npm/node-semver",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [
+            {
+              "file": "src/utils.ts",
+              "line": 68,
+              "column": 47,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "validRange"
+              ]
+            }
+          ],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 112.3445999999999,
+          "nextMs": 40194,
+          "deltaMs": null,
+          "baseMicroCny": 0,
+          "nextMicroCny": 10516,
+          "deltaMicroCny": 10516,
+          "deltaModelMs": 40194
+        },
+        {
+          "caseId": "setup-node",
+          "upstream": "uuidjs/uuid",
+          "tsNamed": true,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": true,
+          "nextTop3": true,
+          "result": "tie",
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 133.76249999999982,
+          "nextMs": 41615,
+          "deltaMs": null,
+          "baseMicroCny": 0,
+          "nextMicroCny": 8449,
+          "deltaMicroCny": 8449,
+          "deltaModelMs": 41615
+        },
+        {
+          "caseId": "stale",
+          "upstream": "npm/node-semver",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 269.9104000000002,
+          "nextMs": 39235,
+          "deltaMs": null,
+          "baseMicroCny": 0,
+          "nextMicroCny": 7396,
+          "deltaMicroCny": 7396,
+          "deltaModelMs": 39235
+        }
+      ],
+      "planned": {
+        "cases": 6,
+        "bothCompleted": 5,
+        "eligible": 2,
+        "wins": 0,
+        "ties": 1,
+        "losses": 1,
+        "net": -1,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 4,
+        "baseMs": 1011.2901999999999,
+        "nextMs": 220442,
+        "deltaMs": null,
+        "deltaMicroCny": 49131,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": -0.5
+        },
+        "baseCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "nextCoverage": {
+          "completed": 5,
+          "total": 6,
+          "value": 0.8333333333333334
+        },
+        "baseHits": 2,
+        "nextHits": 1,
+        "gainedLines": 1,
+        "lostLines": 1,
+        "baseMicroCny": 0,
+        "nextMicroCny": 49131,
+        "deltaModelMs": 220442
+      },
+      "common": {
+        "cases": 6,
+        "bothCompleted": 5,
+        "eligible": 2,
+        "wins": 0,
+        "ties": 1,
+        "losses": 1,
+        "net": -1,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 4,
+        "baseMs": 1011.2901999999999,
+        "nextMs": 220442,
+        "deltaMs": null,
+        "deltaMicroCny": 49131,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": -0.5
+        },
+        "baseCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "nextCoverage": {
+          "completed": 5,
+          "total": 6,
+          "value": 0.8333333333333334
+        },
+        "baseHits": 2,
+        "nextHits": 1,
+        "gainedLines": 1,
+        "lostLines": 1,
+        "baseMicroCny": 0,
+        "nextMicroCny": 49131,
+        "deltaModelMs": 220442
+      },
+      "tsNamed": null
+    },
+    {
+      "pair": "C/C-first",
+      "kind": "call",
+      "baseClock": "model",
+      "nextClock": "model",
+      "rows": [
+        {
+          "caseId": "js-wacz",
+          "upstream": "isaacs/node-glob",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "failed",
+          "nextStatus": "failed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": false,
+          "nextTop3": false,
+          "result": "tie",
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": null,
+          "nextIssues": null,
+          "baseMs": 18650,
+          "nextMs": 18650,
+          "deltaMs": 0,
+          "baseMicroCny": 3616,
+          "nextMicroCny": 3616,
+          "deltaMicroCny": 0,
+          "deltaModelMs": 0
+        },
+        {
+          "caseId": "setup-go",
+          "upstream": "npm/node-semver",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 39198,
+          "nextMs": 39198,
+          "deltaMs": 0,
+          "baseMicroCny": 9857,
+          "nextMicroCny": 9857,
+          "deltaMicroCny": 0,
+          "deltaModelMs": 0
+        },
+        {
+          "caseId": "checkout",
+          "upstream": "jest-community/eslint-plugin-jest",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 41550,
+          "nextMs": 41550,
+          "deltaMs": 0,
+          "baseMicroCny": 9297,
+          "nextMicroCny": 9297,
+          "deltaMicroCny": 0,
+          "deltaModelMs": 0
+        },
+        {
+          "caseId": "setup-python",
+          "upstream": "npm/node-semver",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 40194,
+          "nextMs": 58562,
+          "deltaMs": 18368,
+          "baseMicroCny": 10516,
+          "nextMicroCny": 14416,
+          "deltaMicroCny": 3900,
+          "deltaModelMs": 18368
+        },
+        {
+          "caseId": "setup-node",
+          "upstream": "uuidjs/uuid",
+          "tsNamed": true,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "failed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": true,
+          "nextTop3": false,
+          "result": "loss",
+          "gainedLines": [],
+          "lostLines": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 175,
+              "column": 40,
+              "kind": "call",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "gainedSites": [],
+          "lostSites": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 175,
+              "column": 40,
+              "kind": "call",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": null,
+          "baseMs": 41615,
+          "nextMs": 41615,
+          "deltaMs": 0,
+          "baseMicroCny": 8449,
+          "nextMicroCny": 8449,
+          "deltaMicroCny": 0,
+          "deltaModelMs": 0
+        },
+        {
+          "caseId": "stale",
+          "upstream": "npm/node-semver",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 39235,
+          "nextMs": 39235,
+          "deltaMs": 0,
+          "baseMicroCny": 7396,
+          "nextMicroCny": 7396,
+          "deltaMicroCny": 0,
+          "deltaModelMs": 0
+        }
+      ],
+      "planned": {
+        "cases": 6,
+        "bothCompleted": 4,
+        "eligible": 2,
+        "wins": 0,
+        "ties": 1,
+        "losses": 1,
+        "net": -1,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 4,
+        "baseMs": 220442,
+        "nextMs": 238810,
+        "deltaMs": 18368,
+        "deltaMicroCny": 3900,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": -0.5
+        },
+        "baseCoverage": {
+          "completed": 5,
+          "total": 6,
+          "value": 0.8333333333333334
+        },
+        "nextCoverage": {
+          "completed": 4,
+          "total": 6,
+          "value": 0.6666666666666666
+        },
+        "baseHits": 1,
+        "nextHits": 0,
+        "gainedLines": 0,
+        "lostLines": 1,
+        "baseMicroCny": 49131,
+        "nextMicroCny": 53031,
+        "deltaModelMs": 18368
+      },
+      "common": {
+        "cases": 6,
+        "bothCompleted": 4,
+        "eligible": 2,
+        "wins": 0,
+        "ties": 1,
+        "losses": 1,
+        "net": -1,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 4,
+        "baseMs": 220442,
+        "nextMs": 238810,
+        "deltaMs": 18368,
+        "deltaMicroCny": 3900,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": -0.5
+        },
+        "baseCoverage": {
+          "completed": 5,
+          "total": 6,
+          "value": 0.8333333333333334
+        },
+        "nextCoverage": {
+          "completed": 4,
+          "total": 6,
+          "value": 0.6666666666666666
+        },
+        "baseHits": 1,
+        "nextHits": 0,
+        "gainedLines": 0,
+        "lostLines": 1,
+        "baseMicroCny": 49131,
+        "nextMicroCny": 53031,
+        "deltaModelMs": 18368
+      },
+      "tsNamed": null
+    },
+    {
+      "pair": "E/C",
+      "kind": "call",
+      "baseClock": "model",
+      "nextClock": "model",
+      "rows": [
+        {
+          "caseId": "js-wacz",
+          "upstream": "isaacs/node-glob",
+          "tsNamed": false,
+          "common": false,
+          "baseStatus": "failed",
+          "nextStatus": "not_run",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": false,
+          "nextTop3": false,
+          "result": "tie",
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": null,
+          "nextIssues": null,
+          "baseMs": 18650,
+          "nextMs": 18650,
+          "deltaMs": 0,
+          "baseMicroCny": 3616,
+          "nextMicroCny": 3616,
+          "deltaMicroCny": 0,
+          "deltaModelMs": 0
+        },
+        {
+          "caseId": "setup-go",
+          "upstream": "npm/node-semver",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "passed",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 39198,
+          "nextMs": 58569,
+          "deltaMs": 19371,
+          "baseMicroCny": 9857,
+          "nextMicroCny": 13722,
+          "deltaMicroCny": 3865,
+          "deltaModelMs": 19371
+        },
+        {
+          "caseId": "checkout",
+          "upstream": "jest-community/eslint-plugin-jest",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 41550,
+          "nextMs": 60319,
+          "deltaMs": 18769,
+          "baseMicroCny": 9297,
+          "nextMicroCny": 12746,
+          "deltaMicroCny": 3449,
+          "deltaModelMs": 18769
+        },
+        {
+          "caseId": "setup-python",
+          "upstream": "npm/node-semver",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 58562,
+          "nextMs": 78001,
+          "deltaMs": 19439,
+          "baseMicroCny": 14416,
+          "nextMicroCny": 18372,
+          "deltaMicroCny": 3956,
+          "deltaModelMs": 19439
+        },
+        {
+          "caseId": "setup-node",
+          "upstream": "uuidjs/uuid",
+          "tsNamed": true,
+          "common": false,
+          "baseStatus": "failed",
+          "nextStatus": "not_run",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": false,
+          "nextTop3": false,
+          "result": "tie",
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": null,
+          "nextIssues": null,
+          "baseMs": 41615,
+          "nextMs": 41615,
+          "deltaMs": 0,
+          "baseMicroCny": 8449,
+          "nextMicroCny": 8449,
+          "deltaMicroCny": 0,
+          "deltaModelMs": 0
+        },
+        {
+          "caseId": "stale",
+          "upstream": "npm/node-semver",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 39235,
+          "nextMs": 55552,
+          "deltaMs": 16317,
+          "baseMicroCny": 7396,
+          "nextMicroCny": 10107,
+          "deltaMicroCny": 2711,
+          "deltaModelMs": 16317
+        }
+      ],
+      "planned": {
+        "cases": 6,
+        "bothCompleted": 4,
+        "eligible": 2,
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 4,
+        "baseMs": 238810,
+        "nextMs": 312706,
+        "deltaMs": 73896,
+        "deltaMicroCny": 13981,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "baseCoverage": {
+          "completed": 4,
+          "total": 6,
+          "value": 0.6666666666666666
+        },
+        "nextCoverage": {
+          "completed": 4,
+          "total": 6,
+          "value": 0.6666666666666666
+        },
+        "baseHits": 0,
+        "nextHits": 0,
+        "gainedLines": 0,
+        "lostLines": 0,
+        "baseMicroCny": 53031,
+        "nextMicroCny": 67012,
+        "deltaModelMs": 73896
+      },
+      "common": {
+        "cases": 4,
+        "bothCompleted": 4,
+        "eligible": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "net": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 2,
+        "baseMs": 178545,
+        "nextMs": 252441,
+        "deltaMs": 73896,
+        "deltaMicroCny": 13981,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 0,
+          "value": null
+        },
+        "baseCoverage": {
+          "completed": 4,
+          "total": 4,
+          "value": 1
+        },
+        "nextCoverage": {
+          "completed": 4,
+          "total": 4,
+          "value": 1
+        },
+        "baseHits": 0,
+        "nextHits": 0,
+        "gainedLines": 0,
+        "lostLines": 0,
+        "baseMicroCny": 40966,
+        "nextMicroCny": 54947,
+        "deltaModelMs": 73896
+      },
+      "tsNamed": null
+    },
+    {
+      "pair": "E/D",
+      "kind": "diagnostic",
+      "baseClock": "execution",
+      "nextClock": "model",
+      "rows": [
+        {
+          "caseId": "js-wacz",
+          "upstream": "isaacs/node-glob",
+          "tsNamed": false,
+          "common": false,
+          "baseStatus": "completed",
+          "nextStatus": "not_run",
+          "baseDecision": "regression",
+          "nextDecision": "unknown",
+          "baseTop3": true,
+          "nextTop3": false,
+          "result": "loss",
+          "gainedLines": [],
+          "lostLines": [
+            {
+              "file": "index.js",
+              "line": 9,
+              "column": 8,
+              "kind": "diagnostic",
+              "entry": "",
+              "exportName": "",
+              "members": []
+            }
+          ],
+          "gainedSites": [],
+          "lostSites": [
+            {
+              "file": "index.js",
+              "line": 9,
+              "column": 8,
+              "kind": "diagnostic",
+              "entry": "",
+              "exportName": "",
+              "members": []
+            }
+          ],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 0,
+          "nextIssues": null,
+          "baseMs": 40501,
+          "nextMs": 18650,
+          "deltaMs": null,
+          "baseMicroCny": 0,
+          "nextMicroCny": 3616,
+          "deltaMicroCny": 3616,
+          "deltaModelMs": 18650
+        },
+        {
+          "caseId": "setup-go",
+          "upstream": "npm/node-semver",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "passed",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 145802,
+          "nextMs": 58569,
+          "deltaMs": null,
+          "baseMicroCny": 0,
+          "nextMicroCny": 13722,
+          "deltaMicroCny": 13722,
+          "deltaModelMs": 58569
+        },
+        {
+          "caseId": "checkout",
+          "upstream": "jest-community/eslint-plugin-jest",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 77604,
+          "nextMs": 60319,
+          "deltaMs": null,
+          "baseMicroCny": 0,
+          "nextMicroCny": 12746,
+          "deltaMicroCny": 12746,
+          "deltaModelMs": 60319
+        },
+        {
+          "caseId": "setup-python",
+          "upstream": "npm/node-semver",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 144354,
+          "nextMs": 78001,
+          "deltaMs": null,
+          "baseMicroCny": 0,
+          "nextMicroCny": 18372,
+          "deltaMicroCny": 18372,
+          "deltaModelMs": 78001
+        },
+        {
+          "caseId": "setup-node",
+          "upstream": "uuidjs/uuid",
+          "tsNamed": true,
+          "common": false,
+          "baseStatus": "completed",
+          "nextStatus": "not_run",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": null,
+          "baseMs": 128500,
+          "nextMs": 41615,
+          "deltaMs": null,
+          "baseMicroCny": 0,
+          "nextMicroCny": 8449,
+          "deltaMicroCny": 8449,
+          "deltaModelMs": 41615
+        },
+        {
+          "caseId": "stale",
+          "upstream": "npm/node-semver",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 146777,
+          "nextMs": 55552,
+          "deltaMs": null,
+          "baseMicroCny": 0,
+          "nextMicroCny": 10107,
+          "deltaMicroCny": 10107,
+          "deltaModelMs": 55552
+        }
+      ],
+      "planned": {
+        "cases": 6,
+        "bothCompleted": 4,
+        "eligible": 1,
+        "wins": 0,
+        "ties": 0,
+        "losses": 1,
+        "net": -1,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 1,
+        "baseMs": 683538,
+        "nextMs": 312706,
+        "deltaMs": null,
+        "deltaMicroCny": 67012,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 1,
+          "value": -1
+        },
+        "baseCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "nextCoverage": {
+          "completed": 4,
+          "total": 6,
+          "value": 0.6666666666666666
+        },
+        "baseHits": 1,
+        "nextHits": 0,
+        "gainedLines": 0,
+        "lostLines": 1,
+        "baseMicroCny": 0,
+        "nextMicroCny": 67012,
+        "deltaModelMs": 312706
+      },
+      "common": {
+        "cases": 4,
+        "bothCompleted": 4,
+        "eligible": 0,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0,
+        "net": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 0,
+        "baseMs": 514537,
+        "nextMs": 252441,
+        "deltaMs": null,
+        "deltaMicroCny": 54947,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 0,
+          "value": null
+        },
+        "baseCoverage": {
+          "completed": 4,
+          "total": 4,
+          "value": 1
+        },
+        "nextCoverage": {
+          "completed": 4,
+          "total": 4,
+          "value": 1
+        },
+        "baseHits": 0,
+        "nextHits": 0,
+        "gainedLines": 0,
+        "lostLines": 0,
+        "baseMicroCny": 0,
+        "nextMicroCny": 54947,
+        "deltaModelMs": 252441
+      },
+      "tsNamed": null
+    },
+    {
+      "pair": "B/A",
+      "kind": "import",
+      "baseClock": "model",
+      "nextClock": "static",
+      "rows": [
+        {
+          "caseId": "js-wacz",
+          "upstream": "isaacs/node-glob",
+          "tsNamed": false,
+          "common": false,
+          "baseStatus": "unsupported",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "risk",
+          "baseTop3": false,
+          "nextTop3": true,
+          "result": "win",
+          "gainedLines": [
+            {
+              "file": "index.js",
+              "line": 9,
+              "column": 8,
+              "kind": "import",
+              "entry": "glob",
+              "exportName": "default",
+              "members": []
+            },
+            {
+              "file": "index.test.js",
+              "line": 9,
+              "column": 8,
+              "kind": "import",
+              "entry": "glob",
+              "exportName": "default",
+              "members": []
+            }
+          ],
+          "lostLines": [],
+          "gainedSites": [
+            {
+              "file": "index.js",
+              "line": 9,
+              "column": 8,
+              "kind": "import",
+              "entry": "glob",
+              "exportName": "default",
+              "members": []
+            },
+            {
+              "file": "index.test.js",
+              "line": 9,
+              "column": 8,
+              "kind": "import",
+              "entry": "glob",
+              "exportName": "default",
+              "members": []
+            }
+          ],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": null,
+          "nextIssues": 0,
+          "baseMs": 0,
+          "nextMs": 253.6801999999998,
+          "deltaMs": null,
+          "baseMicroCny": 0,
+          "nextMicroCny": 0,
+          "deltaMicroCny": 0,
+          "deltaModelMs": 0
+        },
+        {
+          "caseId": "setup-go",
+          "upstream": "npm/node-semver",
+          "tsNamed": false,
+          "common": false,
+          "baseStatus": "unsupported",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [
+            {
+              "file": "src/installer.ts",
+              "line": 4,
+              "column": 13,
+              "kind": "import",
+              "entry": "semver",
+              "exportName": "*",
+              "members": []
+            }
+          ],
+          "lostLines": [],
+          "gainedSites": [
+            {
+              "file": "src/installer.ts",
+              "line": 4,
+              "column": 13,
+              "kind": "import",
+              "entry": "semver",
+              "exportName": "*",
+              "members": []
+            }
+          ],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": null,
+          "nextIssues": 1,
+          "baseMs": 19922,
+          "nextMs": 88.84970000000021,
+          "deltaMs": null,
+          "baseMicroCny": 6085,
+          "nextMicroCny": 0,
+          "deltaMicroCny": -6085,
+          "deltaModelMs": -19922
+        },
+        {
+          "caseId": "checkout",
+          "upstream": "jest-community/eslint-plugin-jest",
+          "tsNamed": false,
+          "common": false,
+          "baseStatus": "unsupported",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": null,
+          "nextIssues": 1,
+          "baseMs": 22443,
+          "nextMs": 152.7428,
+          "deltaMs": null,
+          "baseMicroCny": 5874,
+          "nextMicroCny": 0,
+          "deltaMicroCny": -5874,
+          "deltaModelMs": -22443
+        },
+        {
+          "caseId": "setup-python",
+          "upstream": "npm/node-semver",
+          "tsNamed": false,
+          "common": false,
+          "baseStatus": "unsupported",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [
+            {
+              "file": "src/utils.ts",
+              "line": 6,
+              "column": 13,
+              "kind": "import",
+              "entry": "semver",
+              "exportName": "*",
+              "members": []
+            }
+          ],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": null,
+          "nextIssues": 1,
+          "baseMs": 19790,
+          "nextMs": 112.3445999999999,
+          "deltaMs": null,
+          "baseMicroCny": 5393,
+          "nextMicroCny": 0,
+          "deltaMicroCny": -5393,
+          "deltaModelMs": -19790
+        },
+        {
+          "caseId": "setup-node",
+          "upstream": "uuidjs/uuid",
+          "tsNamed": true,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": false,
+          "nextTop3": true,
+          "result": "win",
+          "gainedLines": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 1,
+              "column": 9,
+              "kind": "import",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "lostLines": [],
+          "gainedSites": [
+            {
+              "file": "src/distributions/base-distribution.ts",
+              "line": 1,
+              "column": 9,
+              "kind": "import",
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            }
+          ],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 21525,
+          "nextMs": 133.76249999999982,
+          "deltaMs": null,
+          "baseMicroCny": 4954,
+          "nextMicroCny": 0,
+          "deltaMicroCny": -4954,
+          "deltaModelMs": -21525
+        },
+        {
+          "caseId": "stale",
+          "upstream": "npm/node-semver",
+          "tsNamed": false,
+          "common": false,
+          "baseStatus": "unsupported",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": null,
+          "nextIssues": 1,
+          "baseMs": 17984,
+          "nextMs": 269.9104000000002,
+          "deltaMs": null,
+          "baseMicroCny": 4024,
+          "nextMicroCny": 0,
+          "deltaMicroCny": -4024,
+          "deltaModelMs": -17984
+        }
+      ],
+      "planned": {
+        "cases": 6,
+        "bothCompleted": 1,
+        "eligible": 2,
+        "wins": 2,
+        "ties": 0,
+        "losses": 0,
+        "net": 2,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 4,
+        "baseMs": 101664,
+        "nextMs": 1011.2901999999999,
+        "deltaMs": null,
+        "deltaMicroCny": -26330,
+        "microCnyPerNetHit": -13165,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 1
+        },
+        "baseCoverage": {
+          "completed": 1,
+          "total": 6,
+          "value": 0.16666666666666666
+        },
+        "nextCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "baseHits": 0,
+        "nextHits": 2,
+        "gainedLines": 4,
+        "lostLines": 0,
+        "baseMicroCny": 26330,
+        "nextMicroCny": 0,
+        "deltaModelMs": -101664
+      },
+      "common": {
+        "cases": 1,
+        "bothCompleted": 1,
+        "eligible": 1,
+        "wins": 1,
+        "ties": 0,
+        "losses": 0,
+        "net": 1,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 1,
+        "baseMs": 21525,
+        "nextMs": 133.76249999999982,
+        "deltaMs": null,
+        "deltaMicroCny": -4954,
+        "microCnyPerNetHit": -4954,
+        "macroNetRate": {
+          "upstreams": 1,
+          "value": 1
+        },
+        "baseCoverage": {
+          "completed": 1,
+          "total": 1,
+          "value": 1
+        },
+        "nextCoverage": {
+          "completed": 1,
+          "total": 1,
+          "value": 1
+        },
+        "baseHits": 0,
+        "nextHits": 1,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "baseMicroCny": 4954,
+        "nextMicroCny": 0,
+        "deltaModelMs": -21525
+      },
+      "tsNamed": {
+        "cases": 1,
+        "bothCompleted": 1,
+        "eligible": 1,
+        "wins": 1,
+        "ties": 0,
+        "losses": 0,
+        "net": 1,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 1,
+        "baseMs": 21525,
+        "nextMs": 133.76249999999982,
+        "deltaMs": null,
+        "deltaMicroCny": -4954,
+        "microCnyPerNetHit": -4954,
+        "macroNetRate": {
+          "upstreams": 1,
+          "value": 1
+        },
+        "baseCoverage": {
+          "completed": 1,
+          "total": 1,
+          "value": 1
+        },
+        "nextCoverage": {
+          "completed": 1,
+          "total": 1,
+          "value": 1
+        },
+        "baseHits": 0,
+        "nextHits": 1,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "baseMicroCny": 4954,
+        "nextMicroCny": 0,
+        "deltaModelMs": -21525
+      }
+    },
+    {
+      "pair": "R/B",
+      "kind": "call",
+      "baseClock": "static",
+      "nextClock": "static",
+      "rows": [
+        {
+          "caseId": "js-wacz",
+          "upstream": "isaacs/node-glob",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "risk",
+          "nextDecision": "risk",
+          "baseTop3": true,
+          "nextTop3": true,
+          "result": "tie",
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 0,
+          "nextIssues": 0,
+          "baseMs": 253.6801999999998,
+          "nextMs": 253.70339999999987,
+          "deltaMs": 0.02320000000008804,
+          "baseMicroCny": 0,
+          "nextMicroCny": 0,
+          "deltaMicroCny": 0,
+          "deltaModelMs": 0
+        },
+        {
+          "caseId": "setup-go",
+          "upstream": "npm/node-semver",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [
+            {
+              "file": "src/installer.ts",
+              "line": 478,
+              "column": 32,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "prerelease"
+              ]
+            }
+          ],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 88.84970000000021,
+          "nextMs": 89.36210000000028,
+          "deltaMs": 0.5124000000000706,
+          "baseMicroCny": 0,
+          "nextMicroCny": 0,
+          "deltaMicroCny": 0,
+          "deltaModelMs": 0
+        },
+        {
+          "caseId": "checkout",
+          "upstream": "jest-community/eslint-plugin-jest",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 152.7428,
+          "nextMs": 153.18489999999974,
+          "deltaMs": 0.4420999999997548,
+          "baseMicroCny": 0,
+          "nextMicroCny": 0,
+          "deltaMicroCny": 0,
+          "deltaModelMs": 0
+        },
+        {
+          "caseId": "setup-python",
+          "upstream": "npm/node-semver",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": null,
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 112.3445999999999,
+          "nextMs": 112.64199999999983,
+          "deltaMs": 0.29739999999992506,
+          "baseMicroCny": 0,
+          "nextMicroCny": 0,
+          "deltaMicroCny": 0,
+          "deltaModelMs": 0
+        },
+        {
+          "caseId": "setup-node",
+          "upstream": "uuidjs/uuid",
+          "tsNamed": true,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": true,
+          "nextTop3": true,
+          "result": "tie",
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 133.76249999999982,
+          "nextMs": 133.91589999999997,
+          "deltaMs": 0.15340000000014697,
+          "baseMicroCny": 0,
+          "nextMicroCny": 0,
+          "deltaMicroCny": 0,
+          "deltaModelMs": 0
+        },
+        {
+          "caseId": "stale",
+          "upstream": "npm/node-semver",
+          "tsNamed": false,
+          "common": true,
+          "baseStatus": "completed",
+          "nextStatus": "completed",
+          "baseDecision": "unknown",
+          "nextDecision": "unknown",
+          "baseTop3": null,
+          "nextTop3": null,
+          "result": null,
+          "gainedLines": [],
+          "lostLines": [],
+          "gainedSites": [],
+          "lostSites": [],
+          "addedErrors": [],
+          "extraFalseConfirmation": false,
+          "baseIssues": 1,
+          "nextIssues": 1,
+          "baseMs": 269.9104000000002,
+          "nextMs": 270.02660000000014,
+          "deltaMs": 0.11619999999993524,
+          "baseMicroCny": 0,
+          "nextMicroCny": 0,
+          "deltaMicroCny": 0,
+          "deltaModelMs": 0
+        }
+      ],
+      "planned": {
+        "cases": 6,
+        "bothCompleted": 6,
+        "eligible": 2,
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 4,
+        "baseMs": 1011.2901999999999,
+        "nextMs": 1012.8348999999998,
+        "deltaMs": 1.5446999999999207,
+        "deltaMicroCny": 0,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "baseCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "nextCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "baseHits": 2,
+        "nextHits": 2,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "baseMicroCny": 0,
+        "nextMicroCny": 0,
+        "deltaModelMs": 0
+      },
+      "common": {
+        "cases": 6,
+        "bothCompleted": 6,
+        "eligible": 2,
+        "wins": 0,
+        "ties": 2,
+        "losses": 0,
+        "net": 0,
+        "extraFalseConfirmations": 0,
+        "addedErrors": 0,
+        "errorsScored": 4,
+        "baseMs": 1011.2901999999999,
+        "nextMs": 1012.8348999999998,
+        "deltaMs": 1.5446999999999207,
+        "deltaMicroCny": 0,
+        "microCnyPerNetHit": null,
+        "macroNetRate": {
+          "upstreams": 2,
+          "value": 0
+        },
+        "baseCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "nextCoverage": {
+          "completed": 6,
+          "total": 6,
+          "value": 1
+        },
+        "baseHits": 2,
+        "nextHits": 2,
+        "gainedLines": 1,
+        "lostLines": 0,
+        "baseMicroCny": 0,
+        "nextMicroCny": 0,
+        "deltaModelMs": 0
+      },
+      "tsNamed": null
+    }
+  ],
+  "ranking": [
+    {
+      "caseId": "js-wacz",
+      "poolSize": 6,
+      "distinctLines": 4,
+      "top": [
+        {
+          "kind": "import",
+          "file": "index.js",
+          "line": 9,
+          "column": 8,
+          "entry": "glob",
+          "exportName": "default",
+          "members": []
+        },
+        {
+          "kind": "call",
+          "file": "index.js",
+          "line": 222,
+          "column": 28,
+          "entry": "glob",
+          "exportName": "default",
+          "members": [
+            "sync"
+          ]
+        },
+        {
+          "kind": "import",
+          "file": "index.test.js",
+          "line": 9,
+          "column": 8,
+          "entry": "glob",
+          "exportName": "default",
+          "members": []
+        }
+      ],
+      "first": null,
+      "final": null,
+      "addedToPool": null
+    },
+    {
+      "caseId": "setup-go",
+      "poolSize": 16,
+      "distinctLines": 8,
+      "top": [
+        {
+          "kind": "import",
+          "file": "src/installer.ts",
+          "line": 4,
+          "column": 13,
+          "entry": "semver",
+          "exportName": "*",
+          "members": []
+        },
+        {
+          "kind": "call",
+          "file": "src/installer.ts",
+          "line": 352,
+          "column": 9,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/installer.ts",
+          "line": 399,
+          "column": 22,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        }
+      ],
+      "first": [
+        {
+          "site": {
+            "kind": "call",
+            "file": "src/installer.ts",
+            "line": 352,
+            "column": 9,
+            "entry": "semver",
+            "exportName": "*",
+            "members": [
+              "satisfies"
+            ]
+          },
+          "bindingRank": 2,
+          "lineRank": 2
+        },
+        {
+          "site": {
+            "kind": "call",
+            "file": "src/installer.ts",
+            "line": 399,
+            "column": 22,
+            "entry": "semver",
+            "exportName": "*",
+            "members": [
+              "coerce"
+            ]
+          },
+          "bindingRank": 4,
+          "lineRank": 3
+        },
+        {
+          "site": {
+            "kind": "call",
+            "file": "src/main.ts",
+            "line": 49,
+            "column": 11,
+            "entry": "semver",
+            "exportName": "*",
+            "members": [
+              "lt"
+            ]
+          },
+          "bindingRank": 15,
+          "lineRank": 8
+        }
+      ],
+      "final": [
+        {
+          "site": {
+            "kind": "call",
+            "file": "src/installer.ts",
+            "line": 352,
+            "column": 9,
+            "entry": "semver",
+            "exportName": "*",
+            "members": [
+              "satisfies"
+            ]
+          },
+          "bindingRank": 2,
+          "lineRank": 2
+        },
+        {
+          "site": {
+            "kind": "call",
+            "file": "src/installer.ts",
+            "line": 399,
+            "column": 22,
+            "entry": "semver",
+            "exportName": "*",
+            "members": [
+              "coerce"
+            ]
+          },
+          "bindingRank": 4,
+          "lineRank": 3
+        },
+        {
+          "site": {
+            "kind": "call",
+            "file": "src/main.ts",
+            "line": 49,
+            "column": 11,
+            "entry": "semver",
+            "exportName": "*",
+            "members": [
+              "lt"
+            ]
+          },
+          "bindingRank": 15,
+          "lineRank": 8
+        }
+      ],
+      "addedToPool": []
+    },
+    {
+      "caseId": "checkout",
+      "poolSize": 1,
+      "distinctLines": 1,
+      "top": [
+        {
+          "kind": "config",
+          "file": ".eslintrc.json",
+          "line": 2,
+          "column": 16,
+          "entry": "eslint-plugin-jest",
+          "exportName": "jest",
+          "members": []
+        }
+      ],
+      "first": [
+        {
+          "site": {
+            "kind": "config",
+            "file": ".eslintrc.json",
+            "line": 2,
+            "column": 16,
+            "entry": "eslint-plugin-jest",
+            "exportName": "jest",
+            "members": []
+          },
+          "bindingRank": 1,
+          "lineRank": 1
+        }
+      ],
+      "final": [
+        {
+          "site": {
+            "kind": "config",
+            "file": ".eslintrc.json",
+            "line": 2,
+            "column": 16,
+            "entry": "eslint-plugin-jest",
+            "exportName": "jest",
+            "members": []
+          },
+          "bindingRank": 1,
+          "lineRank": 1
+        }
+      ],
+      "addedToPool": []
+    },
+    {
+      "caseId": "setup-python",
+      "poolSize": 76,
+      "distinctLines": 45,
+      "top": [
+        {
+          "kind": "import",
+          "file": "src/find-graalpy.ts",
+          "line": 10,
+          "column": 13,
+          "entry": "semver",
+          "exportName": "*",
+          "members": []
+        },
+        {
+          "kind": "call",
+          "file": "src/find-graalpy.ts",
+          "line": 104,
+          "column": 39,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "import",
+          "file": "src/find-pypy.ts",
+          "line": 14,
+          "column": 13,
+          "entry": "semver",
+          "exportName": "*",
+          "members": []
+        }
+      ],
+      "first": [
+        {
+          "site": {
+            "kind": "call",
+            "file": "src/find-graalpy.ts",
+            "line": 104,
+            "column": 39,
+            "entry": "semver",
+            "exportName": "*",
+            "members": [
+              "satisfies"
+            ]
+          },
+          "bindingRank": 2,
+          "lineRank": 2
+        },
+        {
+          "site": {
+            "kind": "call",
+            "file": "src/install-graalpy.ts",
+            "line": 140,
+            "column": 19,
+            "entry": "semver",
+            "exportName": "*",
+            "members": [
+              "coerce"
+            ]
+          },
+          "bindingRank": 13,
+          "lineRank": 9
+        },
+        {
+          "site": {
+            "kind": "call",
+            "file": "src/utils.ts",
+            "line": 68,
+            "column": 47,
+            "entry": "semver",
+            "exportName": "*",
+            "members": [
+              "validRange"
+            ]
+          },
+          "bindingRank": 53,
+          "lineRank": 30
+        }
+      ],
+      "final": [
+        {
+          "site": {
+            "kind": "call",
+            "file": "src/find-graalpy.ts",
+            "line": 104,
+            "column": 39,
+            "entry": "semver",
+            "exportName": "*",
+            "members": [
+              "satisfies"
+            ]
+          },
+          "bindingRank": 2,
+          "lineRank": 2
+        },
+        {
+          "site": {
+            "kind": "call",
+            "file": "src/install-graalpy.ts",
+            "line": 140,
+            "column": 19,
+            "entry": "semver",
+            "exportName": "*",
+            "members": [
+              "coerce"
+            ]
+          },
+          "bindingRank": 13,
+          "lineRank": 9
+        },
+        {
+          "site": {
+            "kind": "call",
+            "file": "src/utils.ts",
+            "line": 68,
+            "column": 47,
+            "entry": "semver",
+            "exportName": "*",
+            "members": [
+              "validRange"
+            ]
+          },
+          "bindingRank": 53,
+          "lineRank": 30
+        }
+      ],
+      "addedToPool": []
+    },
+    {
+      "caseId": "setup-node",
+      "poolSize": 2,
+      "distinctLines": 2,
+      "top": [
+        {
+          "kind": "import",
+          "file": "src/distributions/base-distribution.ts",
+          "line": 1,
+          "column": 9,
+          "entry": "uuid",
+          "exportName": "v4",
+          "members": []
+        },
+        {
+          "kind": "call",
+          "file": "src/distributions/base-distribution.ts",
+          "line": 175,
+          "column": 40,
+          "entry": "uuid",
+          "exportName": "v4",
+          "members": []
+        }
+      ],
+      "first": [
+        {
+          "site": {
+            "kind": "import",
+            "file": "src/distributions/base-distribution.ts",
+            "line": 1,
+            "column": 9,
+            "entry": "uuid",
+            "exportName": "v4",
+            "members": []
+          },
+          "bindingRank": 1,
+          "lineRank": 1
+        },
+        {
+          "site": {
+            "kind": "call",
+            "file": "src/distributions/base-distribution.ts",
+            "line": 175,
+            "column": 40,
+            "entry": "uuid",
+            "exportName": "v4",
+            "members": []
+          },
+          "bindingRank": 2,
+          "lineRank": 2
+        }
+      ],
+      "final": null,
+      "addedToPool": null
+    },
+    {
+      "caseId": "stale",
+      "poolSize": 0,
+      "distinctLines": 0,
+      "top": [],
+      "first": [],
+      "final": [],
+      "addedToPool": []
+    }
+  ],
+  "pool": {
+    "completed": 4,
+    "added": 0
+  },
+  "tools": {
+    "rows": [
+      {
+        "caseId": "js-wacz",
+        "lookups": 0,
+        "state": "failed",
+        "changed": null,
+        "firstStatus": "failed",
+        "finalStatus": "failed",
+        "reason": "invalid_choice",
+        "ms": 0,
+        "microCny": 0
+      },
+      {
+        "caseId": "setup-go",
+        "lookups": 0,
+        "state": "no_lookup",
+        "changed": false,
+        "firstStatus": "completed",
+        "finalStatus": "completed",
+        "reason": "abstain",
+        "ms": 0,
+        "microCny": 0
+      },
+      {
+        "caseId": "checkout",
+        "lookups": 0,
+        "state": "no_lookup",
+        "changed": false,
+        "firstStatus": "completed",
+        "finalStatus": "completed",
+        "reason": "abstain",
+        "ms": 0,
+        "microCny": 0
+      },
+      {
+        "caseId": "setup-python",
+        "lookups": 3,
+        "state": "unchanged",
+        "changed": false,
+        "firstStatus": "completed",
+        "finalStatus": "completed",
+        "reason": "unsupported_static",
+        "ms": 18368,
+        "microCny": 3900
+      },
+      {
+        "caseId": "setup-node",
+        "lookups": 0,
+        "state": "failed",
+        "changed": null,
+        "firstStatus": "completed",
+        "finalStatus": "failed",
+        "reason": "lookup_refused",
+        "ms": 0,
+        "microCny": 0
+      },
+      {
+        "caseId": "stale",
+        "lookups": 0,
+        "state": "no_lookup",
+        "changed": false,
+        "firstStatus": "completed",
+        "finalStatus": "completed",
+        "reason": "abstain",
+        "ms": 0,
+        "microCny": 0
+      }
+    ],
+    "lookups": 3,
+    "counts": {
+      "notRun": 0,
+      "failed": 2,
+      "noLookup": 3,
+      "unchanged": 1,
+      "changed": 0
+    }
+  },
+  "cost": {
+    "rows": [
+      {
+        "caseId": "js-wacz",
+        "proposal": {
+          "ms": 0,
+          "microCny": 0
+        },
+        "firstRanking": {
+          "ms": 18650,
+          "microCny": 3616
+        },
+        "afterFirst": {
+          "ms": 0,
+          "microCny": 0
+        },
+        "explanation": {
+          "ms": 0,
+          "microCny": 0
+        },
+        "model": {
+          "ms": 18650,
+          "microCny": 3616
+        },
+        "staticMs": 253.6801999999998,
+        "ruleExtraMs": 0.02320000000008804,
+        "executionMs": 40501
+      },
+      {
+        "caseId": "setup-go",
+        "proposal": {
+          "ms": 19922,
+          "microCny": 6085
+        },
+        "firstRanking": {
+          "ms": 19276,
+          "microCny": 3772
+        },
+        "afterFirst": {
+          "ms": 0,
+          "microCny": 0
+        },
+        "explanation": {
+          "ms": 19371,
+          "microCny": 3865
+        },
+        "model": {
+          "ms": 58569,
+          "microCny": 13722
+        },
+        "staticMs": 88.84970000000021,
+        "ruleExtraMs": 0.5124000000000706,
+        "executionMs": 145802
+      },
+      {
+        "caseId": "checkout",
+        "proposal": {
+          "ms": 22443,
+          "microCny": 5874
+        },
+        "firstRanking": {
+          "ms": 19107,
+          "microCny": 3423
+        },
+        "afterFirst": {
+          "ms": 0,
+          "microCny": 0
+        },
+        "explanation": {
+          "ms": 18769,
+          "microCny": 3449
+        },
+        "model": {
+          "ms": 60319,
+          "microCny": 12746
+        },
+        "staticMs": 152.7428,
+        "ruleExtraMs": 0.4420999999997548,
+        "executionMs": 77604
+      },
+      {
+        "caseId": "setup-python",
+        "proposal": {
+          "ms": 19790,
+          "microCny": 5393
+        },
+        "firstRanking": {
+          "ms": 20404,
+          "microCny": 5123
+        },
+        "afterFirst": {
+          "ms": 18368,
+          "microCny": 3900
+        },
+        "explanation": {
+          "ms": 19439,
+          "microCny": 3956
+        },
+        "model": {
+          "ms": 78001,
+          "microCny": 18372
+        },
+        "staticMs": 112.3445999999999,
+        "ruleExtraMs": 0.29739999999992506,
+        "executionMs": 144354
+      },
+      {
+        "caseId": "setup-node",
+        "proposal": {
+          "ms": 21525,
+          "microCny": 4954
+        },
+        "firstRanking": {
+          "ms": 20090,
+          "microCny": 3495
+        },
+        "afterFirst": {
+          "ms": 0,
+          "microCny": 0
+        },
+        "explanation": {
+          "ms": 0,
+          "microCny": 0
+        },
+        "model": {
+          "ms": 41615,
+          "microCny": 8449
+        },
+        "staticMs": 133.76249999999982,
+        "ruleExtraMs": 0.15340000000014697,
+        "executionMs": 128500
+      },
+      {
+        "caseId": "stale",
+        "proposal": {
+          "ms": 17984,
+          "microCny": 4024
+        },
+        "firstRanking": {
+          "ms": 21251,
+          "microCny": 3372
+        },
+        "afterFirst": {
+          "ms": 0,
+          "microCny": 0
+        },
+        "explanation": {
+          "ms": 16317,
+          "microCny": 2711
+        },
+        "model": {
+          "ms": 55552,
+          "microCny": 10107
+        },
+        "staticMs": 269.9104000000002,
+        "ruleExtraMs": 0.11619999999993524,
+        "executionMs": 146777
+      }
+    ],
+    "total": {
+      "proposal": {
+        "ms": 101664,
+        "microCny": 26330
+      },
+      "firstRanking": {
+        "ms": 118778,
+        "microCny": 22801
+      },
+      "afterFirst": {
+        "ms": 18368,
+        "microCny": 3900
+      },
+      "explanation": {
+        "ms": 73896,
+        "microCny": 13981
+      },
+      "model": {
+        "ms": 312706,
+        "microCny": 67012
+      },
+      "staticMs": 1011.2901999999999,
+      "ruleExtraMs": 1.5446999999999207,
+      "executionMs": 683538
+    }
+  },
+  "notes": [
+    "计划保留全部题。共同支持要求两侧均尝试，含失败和超时。命中题胜负只计相应类型标注完整的正例，已知行增减也列部分标注。",
+    "C 只能从 B 池选择至多三个不同源码行。gainedLines 和 lostLines 比较前三，gainedSites 和 lostSites 比较输出集合。未选中不代表从索引删除。池外 ID 拒绝。",
+    "A、C 首排、C 终答、E 是同一模型任务累计。阶段按差值归账，未跑阶段沿用之前累计。补查后的增量含终答，无法单独识别工具的因果效应。",
+    "B 和 R 是静态处理时间，D 是隔离执行时间。E 复用 D 日志。deltaModelMs 只比较模型时间，异类时钟的 deltaMs 留空。费用按传入的微元记录，未知为 null。"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "anchor": "c92b5c6fbbb8972758cb5eadc76b236a9819c9c12a2cfd50dabad172c9a521ee",
+  "expected": {
+    "id": "fields-3-original",
+    "request": "3312c516b9a94af691e32de516c7a779c72fd87db3141d0720212c92243f209a",
+    "body": "99dac6075e07f6a7f1749271492022502ba6a36c54f295c90d8aa571b3bff70d",
+    "bytes": 3420
+  },
+  "hold": 149914,
+  "spent": 13358
+}

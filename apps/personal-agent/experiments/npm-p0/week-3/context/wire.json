@@ -1,0 +1,812 @@
+{
+  "rejected": [
+    {
+      "client": "http-errors",
+      "reason": "tar_type"
+    },
+    {
+      "client": "camelcase-keys",
+      "reason": "registry_failed"
+    },
+    {
+      "client": "to-regex-range",
+      "reason": "range"
+    }
+  ],
+  "freeze": "1ca117704c2f66c3c961dba7cf535f24fdfb09fa579bf23537b03593885b76ed",
+  "code": {
+    "source.ts": "c770d8f5df98c7f7feaf6041bc8f48356596bfbcbe8d99be87907aeb0519c135",
+    "cases.ts": "28d890a6fd3d46a3ab0a4d4017d01bb27786d8bdbecf48165a0fe64083d2fd79",
+    "dispatch.ts": "7a39f0fef29d2e95535c5e7bbae681a338086f8f23652beb28eeea19caa46c10",
+    "../registry.ts": "cb1bea2aac8083d2fbec8b0b385fa37e0cf4a8b191aaa38dc0c20db920c59b48",
+    "../../evaluation/flash-budget.ts": "ed28bf95a2210980d990ffb17798ce9a60e79f29f6b8ee0768d06bc1a4455c66",
+    "../../../src/agent/model.ts": "faaddcb56b65be9a11d1443f66b4efc78ccc0432c0286867740e678be7e0c7ba",
+    "../../../src/analysis/frozen-program.ts": "b350717d606535098578924e37152607ef427fbd0d03b6399adf458d55f818e9"
+  },
+  "exclude": {
+    "packages": [
+      "npm-run-path",
+      "path-key",
+      "is-wsl",
+      "is-docker",
+      "proxy-addr",
+      "ipaddr.js",
+      "string-width",
+      "emoji-regex",
+      "color",
+      "color-convert",
+      "parent-module",
+      "callsites",
+      "is-binary-path",
+      "binary-extensions",
+      "normalize-package-data",
+      "hosted-git-info",
+      "css-select",
+      "css-what",
+      "aggregate-error",
+      "clean-stack",
+      "redent",
+      "strip-indent",
+      "validate-npm-package-name",
+      "builtins"
+    ],
+    "repositories": [
+      "sindresorhus/npm-run-path",
+      "sindresorhus/path-key",
+      "sindresorhus/is-wsl",
+      "sindresorhus/is-docker",
+      "jshttp/proxy-addr",
+      "whitequark/ipaddr.js",
+      "sindresorhus/string-width",
+      "mathiasbynens/emoji-regex",
+      "qix-/color",
+      "qix-/color-convert",
+      "sindresorhus/parent-module",
+      "sindresorhus/callsites",
+      "sindresorhus/is-binary-path",
+      "sindresorhus/binary-extensions",
+      "npm/normalize-package-data",
+      "npm/hosted-git-info",
+      "fb55/css-select",
+      "fb55/css-what",
+      "sindresorhus/aggregate-error",
+      "sindresorhus/clean-stack",
+      "sindresorhus/redent",
+      "sindresorhus/strip-indent",
+      "npm/validate-npm-package-name",
+      "juliangruber/builtins"
+    ],
+    "screenedNames": [
+      "string-width",
+      "normalize-package-data",
+      "hosted-git-info",
+      "css-select",
+      "css-what",
+      "validate-npm-package-name"
+    ]
+  },
+  "sources": [
+    {
+      "caseId": "context-1",
+      "client": "npm-run-path",
+      "version": "4.0.1",
+      "packageName": "path-key",
+      "range": "^3.0.0",
+      "from": "3.1.1",
+      "to": "4.0.0",
+      "downstream": {
+        "name": "npm-run-path",
+        "version": "4.0.1",
+        "registry": "https://registry.npmjs.org/npm-run-path/4.0.1",
+        "tarball": "https://registry.npmjs.org/npm-run-path/-/npm-run-path-4.0.1.tgz",
+        "integrity": "sha512-S48WzZW777zhNIrn7gxOlISNAqi9ZC/uQFnRdbeIHhZhCA6UqpkOT8T1G7BvfdgP4Er8gF4sUbaS0i7QvIfCWw==",
+        "sha256": "d2fc2934a397c337eacddb6f03e08255cd948bdd011fd473ef351cde4b8e1084",
+        "metadataSha256": "e74e8f245a0eff861e76e23e888b34174befb9addba1cb0f8d0588bc79c785c0",
+        "collectedAt": "2026-12-20T14:03:54.560Z",
+        "repo": "sindresorhus/npm-run-path"
+      },
+      "before": {
+        "name": "path-key",
+        "version": "3.1.1",
+        "registry": "https://registry.npmjs.org/path-key/3.1.1",
+        "tarball": "https://registry.npmjs.org/path-key/-/path-key-3.1.1.tgz",
+        "integrity": "sha512-ojmeN0qd+y0jszEtoY48r0Peq5dwMEkIlCOu6Q5f41lfkswXuKtYrhgoTpLnyIcHm24Uhqx+5Tqm2InSwLhE6Q==",
+        "sha256": "4b8999acb914830edcd3c5b8fec632b32c6bc759ac3edc86336f5a9e08ba7b92",
+        "metadataSha256": "50dfac7e1cb79491c33567c4ebac66f2414ef0ec7ea9a8507d9b84df1a25d9b8",
+        "collectedAt": "2026-12-20T14:03:56.360Z",
+        "repo": "sindresorhus/path-key"
+      },
+      "after": {
+        "name": "path-key",
+        "version": "4.0.0",
+        "registry": "https://registry.npmjs.org/path-key/4.0.0",
+        "tarball": "https://registry.npmjs.org/path-key/-/path-key-4.0.0.tgz",
+        "integrity": "sha512-haREypq7xkM7ErfgIyA0z+Bj4AGKlMSdlQE2jvJo6huWD1EdkKYV+G/T4nq0YEF2vgTT8kqMFKo1uHn950r4SQ==",
+        "sha256": "aea29a2c9a0986a2eadb6d872c4e5537995612ea9babcbd8da3c2d74b3f049a7",
+        "metadataSha256": "5c6c7d3bf4f6d7fbde996d99ec84106e7c957090569eb6e863705ec898f67c7a",
+        "collectedAt": "2026-12-20T14:03:57.674Z",
+        "repo": "sindresorhus/path-key"
+      },
+      "files": [
+        "index.js"
+      ],
+      "pool": 3,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "caseId": "context-2",
+      "client": "is-wsl",
+      "version": "2.2.0",
+      "packageName": "is-docker",
+      "range": "^2.0.0",
+      "from": "2.2.1",
+      "to": "3.0.0",
+      "downstream": {
+        "name": "is-wsl",
+        "version": "2.2.0",
+        "registry": "https://registry.npmjs.org/is-wsl/2.2.0",
+        "tarball": "https://registry.npmjs.org/is-wsl/-/is-wsl-2.2.0.tgz",
+        "integrity": "sha512-fKzAra0rGJUUBwGBgNkHZuToZcn+TtXHpeCgmkMJMMYx1sQDYaCSyjJBSCa2nH1DGm7s3n1oBnohoVTBaN7Lww==",
+        "sha256": "8c79cc7a7f393fbdc802a52f9c2cfea9e2d5630584c570e5c10028c252657438",
+        "metadataSha256": "5499795db03a361a86bde846ee40e7e735104f170720f78f2dbddc9d21324041",
+        "collectedAt": "2026-12-20T14:03:58.495Z",
+        "repo": "sindresorhus/is-wsl"
+      },
+      "before": {
+        "name": "is-docker",
+        "version": "2.2.1",
+        "registry": "https://registry.npmjs.org/is-docker/2.2.1",
+        "tarball": "https://registry.npmjs.org/is-docker/-/is-docker-2.2.1.tgz",
+        "integrity": "sha512-F+i2BKsFrH66iaUFc0woD8sLy8getkwTwtOBjvs56Cx4CgJDeKQeqfz8wAYiSb8JOprWhHH5p77PbmYCvvUuXQ==",
+        "sha256": "4816d000f42fb8bbe0eba6ba9a233174e1c8b806e1863ae4121e9bc536eb41ac",
+        "metadataSha256": "7b871001c624799519946adf41d8cba285d1f84f8332e92747f5e3c72050dd8e",
+        "collectedAt": "2026-12-20T14:03:59.282Z",
+        "repo": "sindresorhus/is-docker"
+      },
+      "after": {
+        "name": "is-docker",
+        "version": "3.0.0",
+        "registry": "https://registry.npmjs.org/is-docker/3.0.0",
+        "tarball": "https://registry.npmjs.org/is-docker/-/is-docker-3.0.0.tgz",
+        "integrity": "sha512-eljcgEDlEns/7AXFosB5K/2nCM4P7FQPkGc/DWLy5rmFEWvZayGrik1d9/QIY5nJ4f9YsVvBkA6kJpHn9rISdQ==",
+        "sha256": "1a230b0b25c81eff06bdee3856a742fd17260169b0bf958de9368c4b3ce2ddee",
+        "metadataSha256": "228954c2f7790a6a1dff8d3cd24b90b0a92eb9b6a874839b14cc03c358386061",
+        "collectedAt": "2026-12-20T14:04:00.028Z",
+        "repo": "sindresorhus/is-docker"
+      },
+      "files": [
+        "index.js"
+      ],
+      "pool": 3,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "caseId": "context-3",
+      "client": "proxy-addr",
+      "version": "2.0.7",
+      "packageName": "ipaddr.js",
+      "range": "1.9.1",
+      "from": "1.9.1",
+      "to": "2.2.0",
+      "downstream": {
+        "name": "proxy-addr",
+        "version": "2.0.7",
+        "registry": "https://registry.npmjs.org/proxy-addr/2.0.7",
+        "tarball": "https://registry.npmjs.org/proxy-addr/-/proxy-addr-2.0.7.tgz",
+        "integrity": "sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==",
+        "sha256": "a0d1b6f34f6d4e733429ba95f7adb7833c8ceab916ba574a93f8a8476bee46d9",
+        "metadataSha256": "1119f5d68b98b2024bd973ff5c343707e46a2e4e874ca63dbf46309bb0b99595",
+        "collectedAt": "2026-12-20T14:04:03.334Z",
+        "repo": "jshttp/proxy-addr"
+      },
+      "before": {
+        "name": "ipaddr.js",
+        "version": "1.9.1",
+        "registry": "https://registry.npmjs.org/ipaddr.js/1.9.1",
+        "tarball": "https://registry.npmjs.org/ipaddr.js/-/ipaddr.js-1.9.1.tgz",
+        "integrity": "sha512-0KI/607xoxSToH7GjN1FfSbLoU0+btTicjsQSWQlh/hZykN8KpmMf7uYwPW3R+akZ6R/w18ZlXSHBYXiYUPO3g==",
+        "sha256": "7441d9623f67fe4160eccfd82ae9a404dcd55e1e4f1b68e06e2374dade4e8fee",
+        "metadataSha256": "7f54cca4aa1404d04eef89fe6ce9f244936ad5ffc77771040dabc4630a61a40c",
+        "collectedAt": "2026-12-20T14:04:05.090Z",
+        "repo": "whitequark/ipaddr.js"
+      },
+      "after": {
+        "name": "ipaddr.js",
+        "version": "2.2.0",
+        "registry": "https://registry.npmjs.org/ipaddr.js/2.2.0",
+        "tarball": "https://registry.npmjs.org/ipaddr.js/-/ipaddr.js-2.2.0.tgz",
+        "integrity": "sha512-Ag3wB2o37wslZS19hZqorUnrnzSkpOVy+IiiDEiTqNubEYpYuHWIf6K4psgN2ZWKExS4xhVCrRVfb/wfW8fWJA==",
+        "sha256": "effc21a40acab3802e61b4a869821eef549d4d9bd5a6ad6f643bacaaf11aa71a",
+        "metadataSha256": "53f16c45257942e95c1451e2b2f397f9e1aa361c4cf2f8e1e332784ecfed7d5a",
+        "collectedAt": "2026-12-20T14:04:07.057Z",
+        "repo": "whitequark/ipaddr.js"
+      },
+      "files": [
+        "index.js"
+      ],
+      "pool": 3,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "caseId": "context-4",
+      "client": "string-width",
+      "version": "5.1.2",
+      "packageName": "emoji-regex",
+      "range": "^9.2.2",
+      "from": "9.2.2",
+      "to": "10.3.0",
+      "downstream": {
+        "name": "string-width",
+        "version": "5.1.2",
+        "registry": "https://registry.npmjs.org/string-width/5.1.2",
+        "tarball": "https://registry.npmjs.org/string-width/-/string-width-5.1.2.tgz",
+        "integrity": "sha512-HnLOCR3vjcY8beoNLtcjZ5/nxn2afmME6lhrDrebokqMap+XbeW8n9TXpPDOqdGK5qcI3oT0GKTW6wC7EMiVqA==",
+        "sha256": "410911a1bdcb8aa0825dce92f74bf749fc08ddaa95b9be7dcbe795436014f437",
+        "metadataSha256": "e33856ebdd0e0dde18ae93241107eac8778f3bb3797812a6924c1899721df912",
+        "collectedAt": "2026-12-20T14:04:07.719Z",
+        "repo": "sindresorhus/string-width"
+      },
+      "before": {
+        "name": "emoji-regex",
+        "version": "9.2.2",
+        "registry": "https://registry.npmjs.org/emoji-regex/9.2.2",
+        "tarball": "https://registry.npmjs.org/emoji-regex/-/emoji-regex-9.2.2.tgz",
+        "integrity": "sha512-L18DaJsXSUk2+42pv8mLs5jJT2hqFkFE4j21wOmgbUqsZ2hL72NsUU785g9RXgo3s0ZNgVl42TiHp3ZtOv/Vyg==",
+        "sha256": "1dc78dfa80b23abd0ca36501eaa3241ce1440c2478b2a9da20718a26bc67ae7e",
+        "metadataSha256": "a24a4a0c906ff715dafc11640d149d8ecd40e093c209b14fb8a6123ba1480b28",
+        "collectedAt": "2026-12-20T14:04:09.170Z",
+        "repo": "mathiasbynens/emoji-regex"
+      },
+      "after": {
+        "name": "emoji-regex",
+        "version": "10.3.0",
+        "registry": "https://registry.npmjs.org/emoji-regex/10.3.0",
+        "tarball": "https://registry.npmjs.org/emoji-regex/-/emoji-regex-10.3.0.tgz",
+        "integrity": "sha512-QpLs9D9v9kArv4lfDEgg1X/gN5XLnf/A6l9cs8SPZLRZR3ZkY9+kwIQTxm+fsSej5UMYGE8fdoaZVIBlqG0XTw==",
+        "sha256": "33c73c564409a3247a693eddeaf0de401933c9b7fcb24d8ffcaa78c99ab0ef22",
+        "metadataSha256": "da825f798b33b1a0554ff6295af76cbcf7c2d01cb5443b85e44128dbfbeeab43",
+        "collectedAt": "2026-12-20T14:04:09.969Z",
+        "repo": "mathiasbynens/emoji-regex"
+      },
+      "files": [
+        "index.js"
+      ],
+      "pool": 2,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset"
+      ]
+    },
+    {
+      "caseId": "context-5",
+      "client": "color",
+      "version": "4.2.3",
+      "packageName": "color-convert",
+      "range": "^2.0.1",
+      "from": "2.0.1",
+      "to": "3.0.1",
+      "downstream": {
+        "name": "color",
+        "version": "4.2.3",
+        "registry": "https://registry.npmjs.org/color/4.2.3",
+        "tarball": "https://registry.npmjs.org/color/-/color-4.2.3.tgz",
+        "integrity": "sha512-1rXeuUUiGGrykh+CeBdu5Ie7OJwinCgQY0bc7GCRxy5xVHy+moaqkpL/jqQq0MtQOeYcrqEz4abc5f0KtU7W4A==",
+        "sha256": "a9aca115dd43bdb24b902dc67795a664841968a73838e06d4f156eac4e563bad",
+        "metadataSha256": "466b92a1fc9b587b74e534029baec58fb3f9f6873ca2c612e9942c5b768f6ef9",
+        "collectedAt": "2026-12-20T14:04:10.785Z",
+        "repo": "qix-/color"
+      },
+      "before": {
+        "name": "color-convert",
+        "version": "2.0.1",
+        "registry": "https://registry.npmjs.org/color-convert/2.0.1",
+        "tarball": "https://registry.npmjs.org/color-convert/-/color-convert-2.0.1.tgz",
+        "integrity": "sha512-RRECPsj7iu/xb5oKYcsFHSppFNnsj/52OVTRKb4zP5onXwVF3zVmmToNcOfGC+CRDpfK/U584fMg38ZHCaElKQ==",
+        "sha256": "920fa43538c019a085dbbf04cb6f72cc337624e5f5217519f0e7b2ef784e7ce1",
+        "metadataSha256": "87a8bb66bf16fa8df97e12775f7d5348d361ea904b77e153069777328ca4475a",
+        "collectedAt": "2026-12-20T14:04:11.964Z",
+        "repo": "qix-/color-convert"
+      },
+      "after": {
+        "name": "color-convert",
+        "version": "3.0.1",
+        "registry": "https://registry.npmjs.org/color-convert/3.0.1",
+        "tarball": "https://registry.npmjs.org/color-convert/-/color-convert-3.0.1.tgz",
+        "integrity": "sha512-5kQah2eolfQV7HCrxtsBBArPfT5dwaKYMCXeMQsdRO7ihTO/cuNLGjd50ITCDn+ZU/YbS0Go64SjP9154eopxg==",
+        "sha256": "fd4b1b55f9f176b9698bebc95a362c9b2effa51dbf4142b88ff9ffc638656732",
+        "metadataSha256": "7f097b860ca3ad8758fadf9af21592ed0427912ffaeb2a1c1872adfe76e355f6",
+        "collectedAt": "2026-12-20T14:04:13.434Z",
+        "repo": "qix-/color-convert"
+      },
+      "files": [
+        "index.js"
+      ],
+      "pool": 1,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "caseId": "context-6",
+      "client": "parent-module",
+      "version": "1.0.1",
+      "packageName": "callsites",
+      "range": "^3.0.0",
+      "from": "3.1.0",
+      "to": "4.0.0",
+      "downstream": {
+        "name": "parent-module",
+        "version": "1.0.1",
+        "registry": "https://registry.npmjs.org/parent-module/1.0.1",
+        "tarball": "https://registry.npmjs.org/parent-module/-/parent-module-1.0.1.tgz",
+        "integrity": "sha512-GQ2EWRpQV8/o+Aw8YqtfZZPfNRWZYkbidE9k5rpl/hC3vtHHBfGm2Ifi6qWV+coDGkrUKZAxE3Lot5kcsRlh+g==",
+        "sha256": "607e83127ea471fdf079c501148a17936cb4137ec779ce6ec52f083f149ae407",
+        "metadataSha256": "12a7b2d0dd2a4d49d0d86ce81c1f443c94059471f87778d368c3caf4215331d9",
+        "collectedAt": "2026-12-20T14:04:16.295Z",
+        "repo": "sindresorhus/parent-module"
+      },
+      "before": {
+        "name": "callsites",
+        "version": "3.1.0",
+        "registry": "https://registry.npmjs.org/callsites/3.1.0",
+        "tarball": "https://registry.npmjs.org/callsites/-/callsites-3.1.0.tgz",
+        "integrity": "sha512-P8BjAsXvZS+VIDUI11hHCQEv74YT67YUi5JJFNWIqL235sBmjX4+qx9Muvls5ivyNENctx46xQLQ3aTuE7ssaQ==",
+        "sha256": "170242bd32bf6e70c8521caeaa375209ce9585273d346ac6245aecbe84e3c89d",
+        "metadataSha256": "84010286387d217782be325e57736b9c6b0d405368fceb8b416099e3639e083a",
+        "collectedAt": "2026-12-20T14:04:17.183Z",
+        "repo": "sindresorhus/callsites"
+      },
+      "after": {
+        "name": "callsites",
+        "version": "4.0.0",
+        "registry": "https://registry.npmjs.org/callsites/4.0.0",
+        "tarball": "https://registry.npmjs.org/callsites/-/callsites-4.0.0.tgz",
+        "integrity": "sha512-y3jRROutgpKdz5vzEhWM34TidDU8vkJppF8dszITeb1PQmSqV3DTxyV8G/lyO/DNvtE1YTedehmw9MPZsCBHxQ==",
+        "sha256": "cc313c750da480a6e8ae7155cba4f964cecd1f02876f239e3e11666ab4531ec3",
+        "metadataSha256": "9a860559aef537e8e8f3d2f33b8765afc8445ca3abaa77aa62788a56cb305ab1",
+        "collectedAt": "2026-12-20T14:04:18.571Z",
+        "repo": "sindresorhus/callsites"
+      },
+      "files": [
+        "index.js"
+      ],
+      "pool": 2,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "caseId": "context-7",
+      "client": "is-binary-path",
+      "version": "2.1.0",
+      "packageName": "binary-extensions",
+      "range": "^2.0.0",
+      "from": "2.3.0",
+      "to": "3.0.0",
+      "downstream": {
+        "name": "is-binary-path",
+        "version": "2.1.0",
+        "registry": "https://registry.npmjs.org/is-binary-path/2.1.0",
+        "tarball": "https://registry.npmjs.org/is-binary-path/-/is-binary-path-2.1.0.tgz",
+        "integrity": "sha512-ZMERYes6pDydyuGidse7OsHxtbI7WVeUEozgR/g7rd0xUimYNlvZRE/K2MgZTjWy725IfelLeVcEM97mmtRGXw==",
+        "sha256": "a076b203c5bd01082c17de903fd872d282d223aca47830047183228010c64def",
+        "metadataSha256": "66493feeaffebd5382e8a096719104c65a25f39adae8bb272a3f4fc85848f5c4",
+        "collectedAt": "2026-12-20T14:04:19.243Z",
+        "repo": "sindresorhus/is-binary-path"
+      },
+      "before": {
+        "name": "binary-extensions",
+        "version": "2.3.0",
+        "registry": "https://registry.npmjs.org/binary-extensions/2.3.0",
+        "tarball": "https://registry.npmjs.org/binary-extensions/-/binary-extensions-2.3.0.tgz",
+        "integrity": "sha512-Ceh+7ox5qe7LJuLHoY0feh3pHuUDHAcRUeyL2VYghZwfpkNIy/+8Ocg0a3UuSoYzavmylwuLWQOf3hl0jjMMIw==",
+        "sha256": "c661f6ad0f10b0c5d6de1630276a3958786dc474b39c9c7caac1507272770114",
+        "metadataSha256": "f85fba49a8a4895979704a90eddc8333ff5610d8f28b61b060a8150fa6eacc3b",
+        "collectedAt": "2026-12-20T14:04:20.823Z",
+        "repo": "sindresorhus/binary-extensions"
+      },
+      "after": {
+        "name": "binary-extensions",
+        "version": "3.0.0",
+        "registry": "https://registry.npmjs.org/binary-extensions/3.0.0",
+        "tarball": "https://registry.npmjs.org/binary-extensions/-/binary-extensions-3.0.0.tgz",
+        "integrity": "sha512-X0RfwMgXPEesg6PCXzytQZt9Unh9gtc4SfeTNJvKifUL//Oegcc/Yf31z6hThNZ8dnD3Ir3wkHVN0eWrTvP5ww==",
+        "sha256": "8aa1a70d01b9af4b5f8e135a212bbdd4bd0efc30b41793577b20244a4f86dc6c",
+        "metadataSha256": "35452923f15d612bddb5a0ea740a8e79f5b41db6f3f1b643d9bc5873099b546a",
+        "collectedAt": "2026-12-20T14:04:22.498Z",
+        "repo": "sindresorhus/binary-extensions"
+      },
+      "files": [
+        "index.js"
+      ],
+      "pool": 1,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "caseId": "context-8",
+      "client": "normalize-package-data",
+      "version": "3.0.3",
+      "packageName": "hosted-git-info",
+      "range": "^4.0.1",
+      "from": "4.1.0",
+      "to": "7.0.2",
+      "downstream": {
+        "name": "normalize-package-data",
+        "version": "3.0.3",
+        "registry": "https://registry.npmjs.org/normalize-package-data/3.0.3",
+        "tarball": "https://registry.npmjs.org/normalize-package-data/-/normalize-package-data-3.0.3.tgz",
+        "integrity": "sha512-p2W1sgqij3zMMyRC067Dg16bfzVH+w7hyegmpIvZ4JNjqtGOVAIvLmjBx3yP7YTe9vKJgkoNOPjwQGogDoMXFA==",
+        "sha256": "1e6cbcb11782f7f37e51ed1cf5a04c6eca1a88c56ba0923ac6077a3a0f1c5492",
+        "metadataSha256": "5e4732e25a75d1fa41bda39bc8671800eb523bbc39602e308864b51b913c8227",
+        "collectedAt": "2026-12-20T14:04:23.404Z",
+        "repo": "npm/normalize-package-data"
+      },
+      "before": {
+        "name": "hosted-git-info",
+        "version": "4.1.0",
+        "registry": "https://registry.npmjs.org/hosted-git-info/4.1.0",
+        "tarball": "https://registry.npmjs.org/hosted-git-info/-/hosted-git-info-4.1.0.tgz",
+        "integrity": "sha512-kyCuEOWjJqZuDbRHzL8V93NzQhwIB71oFWSyzVo+KPZI+pnQPPxucdkrOZvkLRnrf5URsQM+IJ09Dw29cRALIA==",
+        "sha256": "b8fff4cbcf8a1f9abecbe1ccf717e6018cdd4123e2d5a1705db77c9b14ae5fde",
+        "metadataSha256": "a54667440869f310d445a574a86286c63e771f2632d85139a87425a3ed7e316a",
+        "collectedAt": "2026-12-20T14:04:24.076Z",
+        "repo": "npm/hosted-git-info"
+      },
+      "after": {
+        "name": "hosted-git-info",
+        "version": "7.0.2",
+        "registry": "https://registry.npmjs.org/hosted-git-info/7.0.2",
+        "tarball": "https://registry.npmjs.org/hosted-git-info/-/hosted-git-info-7.0.2.tgz",
+        "integrity": "sha512-puUZAUKT5m8Zzvs72XWy3HtvVbTWljRE66cP60bxJzAqf2DgICo7lYTY2IHUmLnNpjYvw5bvmoHvPc0QO2a62w==",
+        "sha256": "67733a371fcdcaeb55286e78ea485bd8779af5bb4866a984a0d0cd435732da2a",
+        "metadataSha256": "449cd25fec57960039284d0be5a79e2220d08df908adf6a9d53603cec9ce5feb",
+        "collectedAt": "2026-12-20T14:04:24.733Z",
+        "repo": "npm/hosted-git-info"
+      },
+      "files": [
+        "lib/extract_description.js",
+        "lib/fixer.js",
+        "lib/make_warning.js",
+        "lib/normalize.js",
+        "lib/safe_format.js"
+      ],
+      "pool": 9,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "caseId": "context-9",
+      "client": "css-select",
+      "version": "5.1.0",
+      "packageName": "css-what",
+      "range": "^6.1.0",
+      "from": "6.1.0",
+      "to": "7.0.0",
+      "downstream": {
+        "name": "css-select",
+        "version": "5.1.0",
+        "registry": "https://registry.npmjs.org/css-select/5.1.0",
+        "tarball": "https://registry.npmjs.org/css-select/-/css-select-5.1.0.tgz",
+        "integrity": "sha512-nwoRF1rvRRnnCqqY7updORDsuqKzqYJ28+oSMaJMMgOauh3fvwHqMS7EZpIPqK8GL+g9mKxF1vP/ZjSeNjEVHg==",
+        "sha256": "9ea328ea35f9062201497dbe10284d34e967fbe6f4ad5dac5b6c535e59bbaf75",
+        "metadataSha256": "f67ec84895f276f7063db9fae8f31f63e40c9cfc927b6148c8d4f6af736420fc",
+        "collectedAt": "2026-12-20T14:04:25.581Z",
+        "repo": "fb55/css-select"
+      },
+      "before": {
+        "name": "css-what",
+        "version": "6.1.0",
+        "registry": "https://registry.npmjs.org/css-what/6.1.0",
+        "tarball": "https://registry.npmjs.org/css-what/-/css-what-6.1.0.tgz",
+        "integrity": "sha512-HTUrgRJ7r4dsZKU6GjmpfRK1O76h97Z8MfS1G0FozR+oF2kG6Vfe8JE6zwrkbxigziPHinCJ+gCPjA9EaBDtRw==",
+        "sha256": "804de9b8da30b3f1cf5c6e91c9cfd0a850459afdea2da058c9812c422ae7d7bf",
+        "metadataSha256": "918afd7bf092ce0c25aecbaac49655e7ae100a2dd71502770bab033cf56a98d3",
+        "collectedAt": "2026-12-20T14:04:26.326Z",
+        "repo": "fb55/css-what"
+      },
+      "after": {
+        "name": "css-what",
+        "version": "7.0.0",
+        "registry": "https://registry.npmjs.org/css-what/7.0.0",
+        "tarball": "https://registry.npmjs.org/css-what/-/css-what-7.0.0.tgz",
+        "integrity": "sha512-wD5oz5xibMOPHzy13CyGmogB3phdvcDaB5t0W/Nr5Z2O/agcB8YwOz6e2Lsp10pNDzBoDO9nVa3RGs/2BttpHQ==",
+        "sha256": "e731ee3fe56f196edd6dc46e8ad25d4e19a7fb1e350f5b99195334318f86df2c",
+        "metadataSha256": "2a4e7644cdfe4597d322f10ddd1fc64d0e7d6b0cfb3303193d44a85012b018be",
+        "collectedAt": "2026-12-20T14:04:27.663Z",
+        "repo": "fb55/css-what"
+      },
+      "files": [
+        "lib/esm/pseudo-selectors/aliases.js",
+        "lib/pseudo-selectors/aliases.js",
+        "lib/attributes.js",
+        "lib/esm/attributes.js",
+        "lib/compile.js",
+        "lib/esm/compile.js",
+        "lib/esm/pseudo-selectors/filters.js",
+        "lib/pseudo-selectors/filters.js",
+        "lib/esm/general.js",
+        "lib/general.js",
+        "lib/esm/index.js",
+        "lib/esm/pseudo-selectors/index.js",
+        "lib/index.js",
+        "lib/pseudo-selectors/index.js",
+        "lib/esm/pseudo-selectors/pseudos.js",
+        "lib/pseudo-selectors/pseudos.js",
+        "lib/esm/sort.js",
+        "lib/sort.js",
+        "lib/esm/pseudo-selectors/subselects.js",
+        "lib/pseudo-selectors/subselects.js",
+        "lib/esm/types.js",
+        "lib/types.js"
+      ],
+      "pool": 78,
+      "risks": 0,
+      "gaps": [
+        "module_mode",
+        "published_js_subset",
+        "reexport",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "caseId": "context-10",
+      "client": "aggregate-error",
+      "version": "4.0.1",
+      "packageName": "clean-stack",
+      "range": "^4.0.0",
+      "from": "4.2.0",
+      "to": "5.2.0",
+      "downstream": {
+        "name": "aggregate-error",
+        "version": "4.0.1",
+        "registry": "https://registry.npmjs.org/aggregate-error/4.0.1",
+        "tarball": "https://registry.npmjs.org/aggregate-error/-/aggregate-error-4.0.1.tgz",
+        "integrity": "sha512-0poP0T7el6Vq3rstR8Mn4V/IQrpBLO6POkUSrN7RhyY+GF/InCFShQzsQ39T25gkHhLgSLByyAz+Kjb+c2L98w==",
+        "sha256": "02ad39e8fd0f140e0a004c308f8c90a451a596f37323ca91353d0035f727e53a",
+        "metadataSha256": "85a89246d09197b9675a941445aa9d3aee1c2ae3a29eaaf9d7984c4f0fb396b6",
+        "collectedAt": "2026-12-20T14:04:28.440Z",
+        "repo": "sindresorhus/aggregate-error"
+      },
+      "before": {
+        "name": "clean-stack",
+        "version": "4.2.0",
+        "registry": "https://registry.npmjs.org/clean-stack/4.2.0",
+        "tarball": "https://registry.npmjs.org/clean-stack/-/clean-stack-4.2.0.tgz",
+        "integrity": "sha512-LYv6XPxoyODi36Dp976riBtSY27VmFo+MKqEU9QCCWyTrdEPDog+RWA7xQWHi6Vbp61j5c4cdzzX1NidnwtUWg==",
+        "sha256": "c0e08578641bbc81b58e77c46d91982ab86c828d553a101d1402cd0245fce2d1",
+        "metadataSha256": "57c96609bc70a5bb25f2ec227cee486907874860febf03aec6d39400ea76f263",
+        "collectedAt": "2026-12-20T14:04:29.126Z",
+        "repo": "sindresorhus/clean-stack"
+      },
+      "after": {
+        "name": "clean-stack",
+        "version": "5.2.0",
+        "registry": "https://registry.npmjs.org/clean-stack/5.2.0",
+        "tarball": "https://registry.npmjs.org/clean-stack/-/clean-stack-5.2.0.tgz",
+        "integrity": "sha512-TyUIUJgdFnCISzG5zu3291TAsE77ddchd0bepon1VVQrKLGKFED4iXFEDQ24mIPdPBbyE16PK3F8MYE1CmcBEQ==",
+        "sha256": "682c1c8f53d49f6a61d0f2c4391b0c2fd6e4b4abcecb042dd07cc88741140085",
+        "metadataSha256": "13993e83ba3f13e8eae320e14378dbeac8e1edd394932fb11be4f652b9627bbc",
+        "collectedAt": "2026-12-20T14:04:30.367Z",
+        "repo": "sindresorhus/clean-stack"
+      },
+      "files": [
+        "index.js"
+      ],
+      "pool": 2,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset"
+      ]
+    },
+    {
+      "caseId": "context-11",
+      "client": "redent",
+      "version": "3.0.0",
+      "packageName": "strip-indent",
+      "range": "^3.0.0",
+      "from": "3.0.0",
+      "to": "4.0.0",
+      "downstream": {
+        "name": "redent",
+        "version": "3.0.0",
+        "registry": "https://registry.npmjs.org/redent/3.0.0",
+        "tarball": "https://registry.npmjs.org/redent/-/redent-3.0.0.tgz",
+        "integrity": "sha512-6tDA8g98We0zd0GvVeMT9arEOnTw9qM03L9cJXaCjrip1OO764RDBLBfrB4cwzNGDj5OA5ioymC9GkizgWJDUg==",
+        "sha256": "d8d324d73d21b0847b7b22936e23685a1b27e25ca1c1566861be00134f5f2896",
+        "metadataSha256": "5948abeee7e3333f615ce4c6deb8d07130559871c83ee7c847cc716fde875b5b",
+        "collectedAt": "2026-12-20T14:04:31.370Z",
+        "repo": "sindresorhus/redent"
+      },
+      "before": {
+        "name": "strip-indent",
+        "version": "3.0.0",
+        "registry": "https://registry.npmjs.org/strip-indent/3.0.0",
+        "tarball": "https://registry.npmjs.org/strip-indent/-/strip-indent-3.0.0.tgz",
+        "integrity": "sha512-laJTa3Jb+VQpaC6DseHhF7dXVqHTfJPCRDaEbid/drOhgitgYku/letMUqOXFoWV0zIIUbjpdH2t+tYj4bQMRQ==",
+        "sha256": "e5957205b9664935858a2d2e2049118bf577b3afa64a83d513b99184ee7c247f",
+        "metadataSha256": "eaff3a71d3e944d50eab83301df6f2f5e9acf0ee5f127cc26850c9236aebea73",
+        "collectedAt": "2026-12-20T14:04:32.213Z",
+        "repo": "sindresorhus/strip-indent"
+      },
+      "after": {
+        "name": "strip-indent",
+        "version": "4.0.0",
+        "registry": "https://registry.npmjs.org/strip-indent/4.0.0",
+        "tarball": "https://registry.npmjs.org/strip-indent/-/strip-indent-4.0.0.tgz",
+        "integrity": "sha512-mnVSV2l+Zv6BLpSD/8V87CW/y9EmmbYzGCIavsnsI6/nwn26DwffM/yztm30Z/I2DY9wdS3vXVCMnHDgZaVNoA==",
+        "sha256": "f4068435be311b6dc652a9944744435b4e7dfa0462be041d67f67f75b5a9d0b5",
+        "metadataSha256": "42554ab446d84ff46c5cef70aeb003981715886b1de5da20b5d1ca38f82d2d7c",
+        "collectedAt": "2026-12-20T14:04:32.923Z",
+        "repo": "sindresorhus/strip-indent"
+      },
+      "files": [
+        "index.js"
+      ],
+      "pool": 2,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "caseId": "context-12",
+      "client": "validate-npm-package-name",
+      "version": "3.0.0",
+      "packageName": "builtins",
+      "range": "^1.0.3",
+      "from": "1.0.3",
+      "to": "5.1.0",
+      "downstream": {
+        "name": "validate-npm-package-name",
+        "version": "3.0.0",
+        "registry": "https://registry.npmjs.org/validate-npm-package-name/3.0.0",
+        "tarball": "https://registry.npmjs.org/validate-npm-package-name/-/validate-npm-package-name-3.0.0.tgz",
+        "integrity": "sha512-M6w37eVCMMouJ9V/sdPGnC5H4uDr73/+xdq0FBLO3TFFX1+7wiUY6Es328NN+y43tmY+doUdN9g9J21vqB7iLw==",
+        "sha256": "c74211e7c28e5d644f8b51fe30a3f4d9fcd666848fa30ed48b648124336d75ed",
+        "metadataSha256": "f4465cd4d319aad6cda81922ffcc9794c25658cd272b9796287f14eb29633114",
+        "collectedAt": "2026-12-20T14:04:35.638Z",
+        "repo": "npm/validate-npm-package-name"
+      },
+      "before": {
+        "name": "builtins",
+        "version": "1.0.3",
+        "registry": "https://registry.npmjs.org/builtins/1.0.3",
+        "tarball": "https://registry.npmjs.org/builtins/-/builtins-1.0.3.tgz",
+        "integrity": "sha512-uYBjakWipfaO/bXI7E8rq6kpwHRZK5cNYrUv2OzZSI/FvmdMyXJ2tG9dKcjEC5YHmHpUAwsargWIZNWdxb/bnQ==",
+        "sha256": "7d641f65f6cd9f3ee04249f09a02dc07951f8c056f9e48ad4b5bee3781d18eaf",
+        "metadataSha256": "6c317a4d1f1c3332f5d969bd61446a2c94586eb44a6d99d536df26853474a65d",
+        "collectedAt": "2026-12-20T14:04:36.471Z",
+        "repo": "juliangruber/builtins"
+      },
+      "after": {
+        "name": "builtins",
+        "version": "5.1.0",
+        "registry": "https://registry.npmjs.org/builtins/5.1.0",
+        "tarball": "https://registry.npmjs.org/builtins/-/builtins-5.1.0.tgz",
+        "integrity": "sha512-SW9lzGTLvWTP1AY8xeAMZimqDrIaSdLQUcVr9DMef51niJ022Ri87SwRRKYm4A6iHfkPaiVUu/Duw2Wc4J7kKg==",
+        "sha256": "eea31da37d32bbdf9356938200afcb6432c5470f922b732f201c3c45d8b54e71",
+        "metadataSha256": "06f6b559514a45edd89dc6f15c37aa08f4a2c72669df9d7db9f180942b8763c4",
+        "collectedAt": "2026-12-20T14:04:37.271Z",
+        "repo": "juliangruber/builtins"
+      },
+      "files": [
+        "index.js",
+        "test/index.js"
+      ],
+      "pool": 3,
+      "risks": 0,
+      "gaps": [
+        "published_js_subset",
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "id": "context-1",
+      "request": "16defbdd535dd3cd12e635bf14b907ee6669fc5b27e70573f992e367da734814",
+      "body": "9015ead5aa25136cdb499abe1100c1dde28361741466d65f89e9b6ca1d303b3d",
+      "bytes": 3356
+    },
+    {
+      "id": "context-2",
+      "request": "acc4aedd0876b90bbaa53448787742dc9523c2b6fa6c56c7ebe02e90dbb3c8f2",
+      "body": "60d3714444cf4724934395edf115f4ecc5ac5733268468e2d464b3e45b8265ec",
+      "bytes": 3360
+    },
+    {
+      "id": "context-3",
+      "request": "75abcb7ad5680d732df34c686e59f9c94baf2dc08366f89419d0d600464f6f06",
+      "body": "d4ecab2ee06fb6d39bfa52ece307e7cbd9b041f1225541cc4a19327dce56a33f",
+      "bytes": 3387
+    },
+    {
+      "id": "context-4",
+      "request": "16f94635b4aaa8536e5ac41fa4430afdda1bece52126b664f4088d9e6d9283c2",
+      "body": "1fb0c9eddcd7338f8f3dbe43c7833891e57bd00dcbc76b5a76f1de69d168056f",
+      "bytes": 3210
+    },
+    {
+      "id": "context-5",
+      "request": "57b72ec4ec149117d85889cc13cc51762aeec01a9176170d9ebcc3bafb6bc70d",
+      "body": "5b7ed3d964ac43e101b2825cfabbdde2f912bbbd4950f16e32318f1c383099d3",
+      "bytes": 3190
+    },
+    {
+      "id": "context-6",
+      "request": "1f8f0d147ee880bafbe5f293e53a3d63a57a9b70c3e72f12395884256f36e3c4",
+      "body": "38445f4242a0b263d3c12ea471e7c8b0337631f5807600ae5a3fe0dce85f891e",
+      "bytes": 3269
+    },
+    {
+      "id": "context-7",
+      "request": "b14ab90a4c99b88e050b2e868a423e222e2f9efa47ae84789ff0c6621864f5ed",
+      "body": "3037fd46725da4be58f08992c870b0703a7f92198ef4fdd039d04835bf8647e7",
+      "bytes": 3202
+    },
+    {
+      "id": "context-8",
+      "request": "c29925d3a7356dbc5068108b6bc7caa18159f4aae5216ac41a8f4fbf97347a49",
+      "body": "d82564aada044e8b549fc38e139ea4c103ac88cc5c35e6009cc78fc8b8d5e609",
+      "bytes": 4102
+    },
+    {
+      "id": "context-9",
+      "request": "702e2e5502f8f0290e912e1b6d68de19a3b81a7cec0f0f28af28d65c67df300a",
+      "body": "94ea2c9997d991cc308993245b2a1c05b23b1e707da233b38a343d2617953349",
+      "bytes": 11972
+    },
+    {
+      "id": "context-10",
+      "request": "f50c1e6e8b65b5ceff86ea1446afbcba18ba84e82b0cb9372adc9c785c6ba86f",
+      "body": "4ce8e31487ecabc82c2c921095539c4748368c3a0856b30c60ab06e8049bdf0f",
+      "bytes": 3209
+    },
+    {
+      "id": "context-11",
+      "request": "200cda053cc6171364ead65336fa3123d4732adcabd4efbaf559638c83f75131",
+      "body": "e537f465d97ec790942ed2d1679e0b303338cdc47a33cb5b0393282b4729d2ed",
+      "bytes": 3281
+    },
+    {
+      "id": "context-12",
+      "request": "1ad88133b00c50d635a6fff260401a4bdeb0948fda12600545ec1e6a3daa7131",
+      "body": "dfc5d2c6e5a1c4ea776c62b944aaccc64c9f53ed9a7a65df847d95e73bc45252",
+      "bytes": 3376
+    }
+  ]
+}

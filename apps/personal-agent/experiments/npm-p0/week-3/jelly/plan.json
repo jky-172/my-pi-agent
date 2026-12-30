@@ -1,0 +1,30 @@
+{
+  "version": "jelly-dev-1",
+  "tool": "@cs-au-dk/jelly",
+  "docsCommit": "62e60eb4fd5b991c5bf4cfc992f018984f560ea4",
+  "license": "BSD-3-Clause",
+  "versionRequested": "0.13.0",
+  "flags": [
+    "--ignore-dependencies",
+    "--basedir",
+    "/case/client"
+  ],
+  "score": "Compare old-source call start file, line and column, including tests. No credit for imports, members or other entries. Only report checked sites, without estimating precision or recall.",
+  "measure": "One fresh process per tool and case, no client installation, report elapsed time including bootstrap and Node process peak RSS (KiB). Failed or unavailable measurements are null.",
+  "jobs": [
+    {
+      "projectId": "js-wacz",
+      "input": "4a25fba743dcbd7e749ea3fbe88af38fa0938865d986a3cebfb177e7f300dcff",
+      "entry": "glob",
+      "member": "sync",
+      "pattern": "call <glob>.sync"
+    },
+    {
+      "projectId": "setup-go",
+      "input": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65",
+      "entry": "semver",
+      "member": "coerce",
+      "pattern": "call <semver>.coerce"
+    }
+  ]
+}

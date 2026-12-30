@@ -1,0 +1,20 @@
+{
+  "slot": "control",
+  "request": "d8b8d15ca80be4eb760ea745597322c4647e544c34263a42c391a6f825afc16a",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"无检查日志，changes 中 entry semver 无具体变更，已核实的 release 提案涉及 inc 但候选中无对应绑定，故证据不足。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[2,5,8],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 2596,
+      "output": 1098,
+      "total": 3694,
+      "cachedInput": 0,
+      "reasoning": 1025
+    },
+    "microCny": 5152,
+    "bodyHash": "4254fcfd668dbf23b493b0d306a279ebcee5ec1be8e55767c1f758e3c3a5eac1",
+    "bytes": 10648,
+    "ms": 18337
+  }
+}

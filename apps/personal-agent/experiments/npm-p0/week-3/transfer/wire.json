@@ -1,0 +1,471 @@
+{
+  "emptyPreflight": "00e063568d63b42464c85870c67129b06b666097a00c38e24d17db6f43e28662",
+  "freeze": "cd0849f09dd54baa06a0ce699cc9ddd627365aa746db0972a1f09da76904cb66",
+  "pins": "383b246f6f2f86ad3dcba93f8404b4067c064ab05d59244a9da55c8b1aac224e",
+  "code": {
+    "source.ts": "f5cf4c0cffcdf56be0d3305754b874d15dd10d548866b916b0b385da072e858b",
+    "cases.ts": "c35010bff5f684c0083bf80bb22e3269ed1c0ebb2806e4143bd90b6c9a47cdf5",
+    "commonjs.ts": "6c3fe58614c378526210307c8ac6ace9f80ccd25e351299a64185182b993c4cf",
+    "../../../src/analysis/frozen-program.ts": "b350717d606535098578924e37152607ef427fbd0d03b6399adf458d55f818e9",
+    "dispatch.ts": "2372e276babb8bd5dd40e4048eb269460e3ace10e466d549c3f493f83f1225f4",
+    "../registry.ts": "cb1bea2aac8083d2fbec8b0b385fa37e0cf4a8b191aaa38dc0c20db920c59b48",
+    "../../evaluation/flash-budget.ts": "ed28bf95a2210980d990ffb17798ce9a60e79f29f6b8ee0768d06bc1a4455c66",
+    "../../../src/agent/model.ts": "faaddcb56b65be9a11d1443f66b4efc78ccc0432c0286867740e678be7e0c7ba"
+  },
+  "sources": [
+    {
+      "caseId": "npm-1",
+      "client": "proper-lockfile",
+      "version": "4.1.2",
+      "packageName": "signal-exit",
+      "range": "^3.0.2",
+      "from": "3.0.7",
+      "to": "4.1.0",
+      "downstream": {
+        "name": "proper-lockfile",
+        "version": "4.1.2",
+        "role": "locked",
+        "registry": "https://registry.npmjs.org/proper-lockfile/4.1.2",
+        "tarball": "https://registry.npmjs.org/proper-lockfile/-/proper-lockfile-4.1.2.tgz",
+        "integrity": "sha512-TjNPblN4BwAWMXU8s9AEz4JmQxnD1NNL7bNOY/AKUzyamc379FWASUhc/K1pL2noVb+XmZKLL68cjzLsiOAMaA==",
+        "sha256": "fd78914ba57caecbedbb928fb369510b01fa32e1c0fbca7b63ca16623a7a8968",
+        "metadataSha256": "4ae3f46f7778a544847a6775cd0560f20aba38e24fff6833a19e1e7f869ca15b",
+        "collectedAt": "2026-12-20T12:46:28.740Z"
+      },
+      "before": {
+        "name": "signal-exit",
+        "version": "3.0.7",
+        "role": "locked",
+        "registry": "https://registry.npmjs.org/signal-exit/3.0.7",
+        "tarball": "https://registry.npmjs.org/signal-exit/-/signal-exit-3.0.7.tgz",
+        "integrity": "sha512-wnD2ZE+l+SPC/uoS0vXeE9L1+0wuaMqKlfz9AMUo38JsyLSBWSFcHR1Rri62LZc12vLr1gb3jl7iwQhgwpAbGQ==",
+        "sha256": "439623fa6aab91600615ec757eaa137fcab40d3b35dda38df7444c15678f20a8",
+        "metadataSha256": "2c4943019d7c1792cd2ef2241f8329fe22b26c984def4648c1305ebd2165219b",
+        "collectedAt": "2026-12-20T12:46:29.729Z"
+      },
+      "after": {
+        "name": "signal-exit",
+        "version": "4.1.0",
+        "role": "proposed",
+        "registry": "https://registry.npmjs.org/signal-exit/4.1.0",
+        "tarball": "https://registry.npmjs.org/signal-exit/-/signal-exit-4.1.0.tgz",
+        "integrity": "sha512-bzyZ1e88w9O1iNJbKnOlvYTrWPDl46O1bG0D3XInv+9tkPrxrN8jUUTiFlDkkmKWgn1M6CfIA13SuGqOa9Korw==",
+        "sha256": "9d3b58a811ecf6a641537387289274cd14f5bb912a27e4f1f2a74182bca8b795",
+        "metadataSha256": "1b8069549117be9ac5a68ecca3ab87934c283e59157de78eb4ade128423b63b8",
+        "collectedAt": "2026-12-20T12:46:30.924Z"
+      },
+      "files": [
+        {
+          "file": "lib/adapter.js",
+          "hash": "c95e2408b91b70e02c625a9b1a42e0c793140dbe6c1bff8cc183bb88bc267c6c"
+        },
+        {
+          "file": "index.js",
+          "hash": "c11869aa340b61757c2e7a6739a1d423495fe627ac0a54cb44f8c47c393e2fdd"
+        },
+        {
+          "file": "lib/lockfile.js",
+          "hash": "c517a976f7a31c8b1768cb8e7ac9936aee70299ae762548495016a79d64a6434"
+        },
+        {
+          "file": "lib/mtime-precision.js",
+          "hash": "eb5adf91a21715b50f39438cdcda52043d551ccb5fe530681364c474c7206218"
+        }
+      ],
+      "scanned": 4,
+      "pool": 2,
+      "gaps": [
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "caseId": "npm-2",
+      "client": "rc",
+      "version": "1.2.8",
+      "packageName": "ini",
+      "range": "~1.3.0",
+      "from": "1.3.8",
+      "to": "5.0.0",
+      "downstream": {
+        "name": "rc",
+        "version": "1.2.8",
+        "role": "locked",
+        "registry": "https://registry.npmjs.org/rc/1.2.8",
+        "tarball": "https://registry.npmjs.org/rc/-/rc-1.2.8.tgz",
+        "integrity": "sha512-y3bGgqKj3QBdxLbLkomlohkvsA8gdAiUQlSBJnBhfn+BPxg4bc62d8TcBW15wavDfgexCgccckhcZvywyQYPOw==",
+        "sha256": "03a5fae485203eb424dd3e9b1c4cf9ce3d04c03b154cb4fb6604497815cae93b",
+        "metadataSha256": "6cf6c5b43695ab8dab56ae401da89532dc344f104de958d0264745d5029a7d35",
+        "collectedAt": "2026-12-20T12:46:32.795Z"
+      },
+      "before": {
+        "name": "ini",
+        "version": "1.3.8",
+        "role": "locked",
+        "registry": "https://registry.npmjs.org/ini/1.3.8",
+        "tarball": "https://registry.npmjs.org/ini/-/ini-1.3.8.tgz",
+        "integrity": "sha512-JV/yugV2uzW5iMRSiZAyDtQd+nxtUnjeLt0acNdw98kKLrvuRVyB80tsREOE7yvGVgalhZ6RNXCmEHkUKBKxew==",
+        "sha256": "fd9e1145104d8594ba4ee70596feecb2fe2957f998dc18a2a643e858ee12695a",
+        "metadataSha256": "e567cc296f4b2c6ed6317b71755dcbaf4f66d5bd03fbe5d59ad4d8996a82149d",
+        "collectedAt": "2026-12-20T12:46:33.997Z"
+      },
+      "after": {
+        "name": "ini",
+        "version": "5.0.0",
+        "role": "proposed",
+        "registry": "https://registry.npmjs.org/ini/5.0.0",
+        "tarball": "https://registry.npmjs.org/ini/-/ini-5.0.0.tgz",
+        "integrity": "sha512-+N0ngpO3e7cRUWOJAS7qw0IZIVc6XPrW4MlFBdD066F2L4k1L6ker3hLqSq7iXxU5tgS4WGkIUElWn5vogAEnw==",
+        "sha256": "24528c4a937243c4251889a968ec0e3bd180e061a4538d450c777c392f474986",
+        "metadataSha256": "1ec4899860eebbed616e9940956d9ff914bbfd47cd9eb144aafae3188a23cda5",
+        "collectedAt": "2026-12-20T12:46:34.709Z"
+      },
+      "files": [
+        {
+          "file": "browser.js",
+          "hash": "6c04801604d01bcc3c9b6db980749bdbd543205af5fef979e6adfc4a835b66c5"
+        },
+        {
+          "file": "cli.js",
+          "hash": "82383f5748af5f9380dbcde8f0166088614bf024e25bdbe073bb87cd385336ba"
+        },
+        {
+          "file": "index.js",
+          "hash": "7a4c19d1025d2669723dd2a939ced7d556d815eedfff62bf288970365b8b26dc"
+        },
+        {
+          "file": "lib/utils.js",
+          "hash": "3eba35eafd078a2c4843a11000c06443b5d8b2fea3b682aae20daeea5be66cd2"
+        },
+        {
+          "file": "test/ini.js",
+          "hash": "de40b4f5d4f8d7dfeeaae96d767c512e3cc3a4bfeee8780e608306ac36284a6d"
+        },
+        {
+          "file": "test/nested-env-vars.js",
+          "hash": "5b00a5b450b52b4c5d4432093665c20e62ad39126aed8da24cddc3e6c7871919"
+        },
+        {
+          "file": "test/test.js",
+          "hash": "1e277a1cdda596747a7d3d7d7995b43eb104901ce9f0ecf234dc6e625e2ebe6b"
+        }
+      ],
+      "scanned": 7,
+      "pool": 6,
+      "gaps": [
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "caseId": "npm-3",
+      "client": "tar-fs",
+      "version": "2.1.4",
+      "packageName": "chownr",
+      "range": "^1.1.1",
+      "from": "1.1.4",
+      "to": "3.0.0",
+      "downstream": {
+        "name": "tar-fs",
+        "version": "2.1.4",
+        "role": "locked",
+        "registry": "https://registry.npmjs.org/tar-fs/2.1.4",
+        "tarball": "https://registry.npmjs.org/tar-fs/-/tar-fs-2.1.4.tgz",
+        "integrity": "sha512-mDAjwmZdh7LTT6pNleZ05Yt65HC3E+NiQzl672vQG38jIrehtJk/J3mNwIg+vShQPcLF/LV7CMnDW6vjj6sfYQ==",
+        "sha256": "6c4846e9c440e865506ec6ff6ee7454136cb71b9355b15964afcdba7766b139f",
+        "metadataSha256": "014a6ec21a12df319af645f9c3df4038a8afe3191d3f3bfff01262b41e0858cb",
+        "collectedAt": "2026-12-20T12:46:35.380Z"
+      },
+      "before": {
+        "name": "chownr",
+        "version": "1.1.4",
+        "role": "locked",
+        "registry": "https://registry.npmjs.org/chownr/1.1.4",
+        "tarball": "https://registry.npmjs.org/chownr/-/chownr-1.1.4.tgz",
+        "integrity": "sha512-jJ0bqzaylmJtVnNgzTeSOs8DPavpbYgEr/b0YL8/2GO3xJEhInFmhKMUnEJQjZumK7KXGFhUy89PrsJWlakBVg==",
+        "sha256": "72863e05d34d031def689cbc3609aff0443fab0c64e0e6e81bf86d885d59833e",
+        "metadataSha256": "120896cdaa7c4012a81c7ae7e247d38da2a40ca0f5a4641d7009d0fe48683f1e",
+        "collectedAt": "2026-12-20T12:46:36.091Z"
+      },
+      "after": {
+        "name": "chownr",
+        "version": "3.0.0",
+        "role": "proposed",
+        "registry": "https://registry.npmjs.org/chownr/3.0.0",
+        "tarball": "https://registry.npmjs.org/chownr/-/chownr-3.0.0.tgz",
+        "integrity": "sha512-+IxzY9BZOQd/XuYPRmrvEVjF/nqj5kgT4kEq7VofrDoM1MxoRjEWkrCC3EtLi59TVawxTAn+orJwFQcrqEN1+g==",
+        "sha256": "4c24f5daa630142252da89de655f7df090ea479450a8825897751d78321b1360",
+        "metadataSha256": "92dee7be64fa47e62902b2c1d40e2ed555c8dcf5987e38ebd7afe471884f0794",
+        "collectedAt": "2026-12-20T12:46:36.770Z"
+      },
+      "files": [
+        {
+          "file": "index.js",
+          "hash": "da81ec3068e18e900e814afcd5690f50a331fc439ba01d33e89743fcf8f9572c"
+        },
+        {
+          "file": "test/index.js",
+          "hash": "9050ca5d16307d5faca83150bdb0917af90c122a04dce481372f4f3e067266c1"
+        }
+      ],
+      "scanned": 2,
+      "pool": 2,
+      "gaps": [
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "caseId": "npm-4",
+      "client": "tar-stream",
+      "version": "2.2.0",
+      "packageName": "bl",
+      "range": "^4.0.3",
+      "from": "4.1.0",
+      "to": "6.0.0",
+      "downstream": {
+        "name": "tar-stream",
+        "version": "2.2.0",
+        "role": "locked",
+        "registry": "https://registry.npmjs.org/tar-stream/2.2.0",
+        "tarball": "https://registry.npmjs.org/tar-stream/-/tar-stream-2.2.0.tgz",
+        "integrity": "sha512-ujeqbceABgwMZxEJnk2HDY2DlnUZ+9oEcb1KzTVfYHio0UE6dG71n60d8D2I4qNvleWrrXpmjpt7vZeF1LnMZQ==",
+        "sha256": "3a8f83dfd74e9b401ba679e18d7917830c04deed3e2346e9fbca17fab4a1395b",
+        "metadataSha256": "cbebc745c52aadee408c32aeb764a1cda37eb72504d94a0c129c51cd345a544f",
+        "collectedAt": "2026-12-20T12:46:37.448Z"
+      },
+      "before": {
+        "name": "bl",
+        "version": "4.1.0",
+        "role": "locked",
+        "registry": "https://registry.npmjs.org/bl/4.1.0",
+        "tarball": "https://registry.npmjs.org/bl/-/bl-4.1.0.tgz",
+        "integrity": "sha512-1W07cM9gS6DcLperZfFSj+bWLtaPGSOHWhPiGzXmvVJbRLdG82sH/Kn8EtW1VqWVA54AKf2h5k5BbnIbwF3h6w==",
+        "sha256": "83deb909ad1829ca990e5b0852810dd1f4402fa5e3a00978fb16a05c49a5a7cb",
+        "metadataSha256": "8597afa6c610b4e3323c47f8b52132495f7e4250e425967d6e988a03d311d645",
+        "collectedAt": "2026-12-20T12:46:38.374Z"
+      },
+      "after": {
+        "name": "bl",
+        "version": "6.0.0",
+        "role": "proposed",
+        "registry": "https://registry.npmjs.org/bl/6.0.0",
+        "tarball": "https://registry.npmjs.org/bl/-/bl-6.0.0.tgz",
+        "integrity": "sha512-Ik9BVIMdcWzSOCpzDv2XpQ4rJ4oZBuk3ck6MgiOv0EopdgtohN2uSCrrLlkH1Jf0KnpZZMBA3D0bUMbCdj/jgA==",
+        "sha256": "65c25d7b8c475f74bc343c8b3dd104d03baabdb234027d6db31d92309d3f77a9",
+        "metadataSha256": "ccbb9b8c4a9865b2f45d96f1b6c022663529433b8b70023852cbc4e9ad973273",
+        "collectedAt": "2026-12-20T12:46:39.153Z"
+      },
+      "files": [
+        {
+          "file": "extract.js",
+          "hash": "6b5edd072ee880c1c23c540d92089d105ea342f9dcbacbf04fda934c090b8a0d"
+        },
+        {
+          "file": "headers.js",
+          "hash": "3bcd61e952038c935c2ea17a891f223b218b3a08decc75c4ea5dec9123ae38a9"
+        },
+        {
+          "file": "index.js",
+          "hash": "0db9eceef5224dbc34c224c398b50eef4b99f937c80c81f660928615a248ed4f"
+        },
+        {
+          "file": "pack.js",
+          "hash": "dfa9a306e8edf3c8b0445d5cc772e6a0a74382dfcbf19ebd3be06e8f31fbf94e"
+        },
+        {
+          "file": "sandbox.js",
+          "hash": "08c242a5ff86e63801840b6cd6524102f9d044c83369e5245f140bc9994622e9"
+        }
+      ],
+      "scanned": 5,
+      "pool": 2,
+      "gaps": [
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "caseId": "npm-5",
+      "client": "shebang-command",
+      "version": "2.0.0",
+      "packageName": "shebang-regex",
+      "range": "^3.0.0",
+      "from": "3.0.0",
+      "to": "4.0.0",
+      "downstream": {
+        "name": "shebang-command",
+        "version": "2.0.0",
+        "role": "locked",
+        "registry": "https://registry.npmjs.org/shebang-command/2.0.0",
+        "tarball": "https://registry.npmjs.org/shebang-command/-/shebang-command-2.0.0.tgz",
+        "integrity": "sha512-kHxr2zZpYtdmrN1qDjrrX/Z1rR1kG8Dx+gkpK1G4eXmvXswmcE1hTWBWYUzlraYw1/yZp6YuDY77YtvbN0dmDA==",
+        "sha256": "9acba5bd18a51e9cdf5898380e4df63f803e1844def64ae1a46f88cff86d556e",
+        "metadataSha256": "b0181b869517aead3f1d6537e9f5e862895d56d01244806079f7bceac0ade01b",
+        "collectedAt": "2026-12-20T12:46:40.271Z"
+      },
+      "before": {
+        "name": "shebang-regex",
+        "version": "3.0.0",
+        "role": "locked",
+        "registry": "https://registry.npmjs.org/shebang-regex/3.0.0",
+        "tarball": "https://registry.npmjs.org/shebang-regex/-/shebang-regex-3.0.0.tgz",
+        "integrity": "sha512-7++dFhtcx3353uBaq8DDR4NuxBetBzC7ZQOhmTQInHEd6bSrXdiEyzCvG07Z44UYdLShWUyXt5M/yhz8ekcb1A==",
+        "sha256": "fedbabaa6db26c6be0183f82777dfa852d59a62f8885de93bd32ebc28758958f",
+        "metadataSha256": "cb7e026237b62e925eff3417060824dcce2c2553f30c8d41ba6885c81151f21c",
+        "collectedAt": "2026-12-20T12:46:41.942Z"
+      },
+      "after": {
+        "name": "shebang-regex",
+        "version": "4.0.0",
+        "role": "proposed",
+        "registry": "https://registry.npmjs.org/shebang-regex/4.0.0",
+        "tarball": "https://registry.npmjs.org/shebang-regex/-/shebang-regex-4.0.0.tgz",
+        "integrity": "sha512-YSKeSljCliLkWidW84GWL1HCguI0iEqhnBOLhrVXw/fN9he9ngekCy8zqJ1jXTPYmJ3Xkf3gLuNDVHQWdRqinw==",
+        "sha256": "cd48bab77135016978a68350beac587c322b9b1b733a2ccbf7333d8f0b4be847",
+        "metadataSha256": "3256faf820f50b5d677b45d2e0f0d13699c0d8255bde878551976588bf690515",
+        "collectedAt": "2026-12-20T12:46:42.950Z"
+      },
+      "files": [
+        {
+          "file": "index.js",
+          "hash": "d98c3aa373c72016e990a723e919af495423bc4ac1daa0736c5f45fac0418d7f"
+        }
+      ],
+      "scanned": 1,
+      "pool": 1,
+      "gaps": [
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    },
+    {
+      "caseId": "npm-6",
+      "client": "decompress-response",
+      "version": "6.0.0",
+      "packageName": "mimic-response",
+      "range": "^3.1.0",
+      "from": "3.1.0",
+      "to": "4.0.0",
+      "downstream": {
+        "name": "decompress-response",
+        "version": "6.0.0",
+        "role": "locked",
+        "registry": "https://registry.npmjs.org/decompress-response/6.0.0",
+        "tarball": "https://registry.npmjs.org/decompress-response/-/decompress-response-6.0.0.tgz",
+        "integrity": "sha512-aW35yZM6Bb/4oJlZncMH2LCoZtJXTRxES17vE3hoRiowU2kWHaJKFkSBDnDR+cm9J+9QhXmREyIfv0pji9ejCQ==",
+        "sha256": "d57e4c5b047bcea4c47cb4cabc14f360d3399389a14ef5a7ce524d181d2a3b4f",
+        "metadataSha256": "30add6164f78c49e2969636ad4f934453d83708dace332eee0358b6a5bf96f99",
+        "collectedAt": "2026-12-20T12:46:44.004Z"
+      },
+      "before": {
+        "name": "mimic-response",
+        "version": "3.1.0",
+        "role": "locked",
+        "registry": "https://registry.npmjs.org/mimic-response/3.1.0",
+        "tarball": "https://registry.npmjs.org/mimic-response/-/mimic-response-3.1.0.tgz",
+        "integrity": "sha512-z0yWI+4FDrrweS8Zmt4Ej5HdJmky15+L2e6Wgn3+iK5fWzb6T3fhNFq2+MeTRb064c6Wr4N/wv0DzQTjNzHNGQ==",
+        "sha256": "321e9b7c155cd47183de9d9cdbd6c37bca8187e15b11a42443883330c063dd54",
+        "metadataSha256": "ec0787c4592a56f1a7d790278740c01e7bc84cc399d453d8dedfce4f9e507070",
+        "collectedAt": "2026-12-20T12:46:44.796Z"
+      },
+      "after": {
+        "name": "mimic-response",
+        "version": "4.0.0",
+        "role": "proposed",
+        "registry": "https://registry.npmjs.org/mimic-response/4.0.0",
+        "tarball": "https://registry.npmjs.org/mimic-response/-/mimic-response-4.0.0.tgz",
+        "integrity": "sha512-e5ISH9xMYU0DzrT+jl8q2ze9D6eWBto+I8CNpe+VI+K2J/F/k3PdkdTdz4wvGVH4NTpo+NRYTVIuMQEMMcsLqg==",
+        "sha256": "0d930f4d7e6aaef418ba89732b8bddd1c31992c224e593a811d5b77494074ceb",
+        "metadataSha256": "99bbedc9ecdbdefde3936c6526f8f79e41d4f6c28491d0c9b22999ef3a376fda",
+        "collectedAt": "2026-12-20T12:46:45.524Z"
+      },
+      "files": [
+        {
+          "file": "index.js",
+          "hash": "682e0812a9f4f7e4cee568a94f3b51ba0d9e5aec3fb0ec3042d9d5444cf892cf"
+        }
+      ],
+      "scanned": 1,
+      "pool": 2,
+      "gaps": [
+        "require",
+        "partial_commonjs_direct_bindings_only"
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "id": "npm-1-original",
+      "request": "38cdedaf31140447efa1ec30e76a11c33575526e217060fbcedef2e4cb508446",
+      "body": "5dcb2b7098efea1ff8fa4087d5de078a869cc1d1fe3b52e70f25db58a3d5aed3",
+      "bytes": 3268
+    },
+    {
+      "id": "npm-1-detail",
+      "request": "80533bf89f0c13a9fdacc7103576fed2bafb30c8b427a116eb230b8039d8dff5",
+      "body": "f3cf330a30e57411a5cb4b5ba4c45bfc8ae758cc4f90f81b5ad3fa18d8fe87ab",
+      "bytes": 3469
+    },
+    {
+      "id": "npm-2-original",
+      "request": "573c296587d5924f54d1fbca195c258f8391456ff17ca352307304a3ba19aac1",
+      "body": "708a51e12b43b3bcbd9005c457aecf01750df74ef0a359603d1191d1a599a1b4",
+      "bytes": 3607
+    },
+    {
+      "id": "npm-2-detail",
+      "request": "273ac3f53b770382a86cf416845a54d37b3f9ac18b2ced4069a19ad37d963203",
+      "body": "77d8c0e136746ac9e0d7b4d2c8ac5f72f0bae126ea08950a8ff0ef2fbf719618",
+      "bytes": 3808
+    },
+    {
+      "id": "npm-3-original",
+      "request": "e3bad1f77a82b0230b919aad49bc5738a827bf0799670a06a6655c43bdaded68",
+      "body": "2006b7565c6dd025442a7d84d8281886a2c232f2809dfa74f2f99a54fa198b67",
+      "bytes": 3234
+    },
+    {
+      "id": "npm-3-detail",
+      "request": "dcc03e0a8de16668efeeca9b85426deb3624c4da468ca736ca4127c3400cbe62",
+      "body": "edabe54860ea7f4601b16153c995ac1d0514ed5fb8c70ff5b27ab5329ef90646",
+      "bytes": 3435
+    },
+    {
+      "id": "npm-4-original",
+      "request": "950aa1d6f2b4287d5ac7925b277417b152f815731838a8346e1303e00979ac3b",
+      "body": "e7e16d85bf816ca4ec470e9c9fbca5654b3759cb37618fe06951483b1737d57d",
+      "bytes": 3222
+    },
+    {
+      "id": "npm-4-detail",
+      "request": "aedae7037affaae9ab1425cde3f50f1ee3a50001206c1bb4928614cbd339f991",
+      "body": "947937cb44c87f27aac0b0ede9a367be95bd26773f49642fd775063e60e0186c",
+      "bytes": 3423
+    },
+    {
+      "id": "npm-5-original",
+      "request": "e24777d3d8f98f3d13b65eb9f43c05e7af1ba144bbdb0f8bd1844ebc62709a1d",
+      "body": "e3eff5667791b46abd2f129313ab8312f6ed88e2d52abd3e24ae98991c1945da",
+      "bytes": 3166
+    },
+    {
+      "id": "npm-5-detail",
+      "request": "9c28e39695863924bc7ce2e1e8e2155c0ffe54a01ff7bddaf439551d9875b36b",
+      "body": "419ae8a20dbacca41ce10fbec20b7123a2b38c033c9f09a4ec71de90a555c835",
+      "bytes": 3367
+    },
+    {
+      "id": "npm-6-original",
+      "request": "dc8d2852ac91afd7917fb6a4e787b96b212cd7db0728213a8192d2f1bb2666b1",
+      "body": "08284e5ba5891b062cf210bc200258f07ec0729992bdb45e524cd0e88f40bf4f",
+      "bytes": 3265
+    },
+    {
+      "id": "npm-6-detail",
+      "request": "bb828dbb9ad1ac4000c0a96bbf7f13396d1006ffd849ce1c1a66401a42400496",
+      "body": "83a0397a5a5f737c2158be062ca1f2f857eb77472cd5e5f13a6cbf10b0f0b96b",
+      "bytes": 3466
+    }
+  ]
+}

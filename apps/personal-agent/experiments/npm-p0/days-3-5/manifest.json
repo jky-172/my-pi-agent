@@ -1,0 +1,218 @@
+{
+  "schema": 1,
+  "node": "v24.23.0",
+  "python": "3.11.15",
+  "platform": "win32",
+  "arch": "x64",
+  "developmentOnly": true,
+  "authorization": {
+    "tasks": 1,
+    "id": "go-flash",
+    "requests": 4,
+    "capMicroCny": 600000
+  },
+  "runs": [
+    {
+      "id": "go-public",
+      "mode": "faux",
+      "path": "faux/go-public",
+      "status": "completed",
+      "config": {
+        "provider": "faux",
+        "start": "prepared",
+        "promptVersion": "upgrade-4",
+        "modelId": "faux-1",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 45000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "verifier": "clauses-3",
+      "grant": {
+        "kind": "project",
+        "projectId": "setup-go",
+        "repo": "actions/setup-go",
+        "sha": "0c52d547c9bc32b1aa3301fd7a9cb496313a4491",
+        "packageName": "semver",
+        "targetVersion": "7.7.2",
+        "manifest": "5542f0118f730d563151ef6163f766977f3c9c3cd163a2e9c48f92f63582b55d",
+        "lock": "c45344bdc8e82ee4aee9e28c922df6faacbc84905aa31b90cfb1b59aead7152a"
+      },
+      "source": {
+        "url": "https://codeload.github.com/actions/setup-go/zip/0c52d547c9bc32b1aa3301fd7a9cb496313a4491",
+        "collectedAt": "2026-12-19T07:47:05.837Z",
+        "sha256": "6bd2285fc55fc0ed9f9cc187a7d3a9d98563f05e1f8e6023b97519c2b6629205"
+      },
+      "projectSnapshotRef": "76f89cca4c25ab63e8d4533b5296a82d09fc103907042e34901244819675441a",
+      "runSha256": "c1091f300d5a16b7b78a37fcd948f7440add07deae2f8b5cae773e8bb9bdb3bf",
+      "checksumsSha256": "93dbee68b8e2ca41a3163ee10e7ea2c5ec638fb893fea369f57f1fa5e03494f2"
+    },
+    {
+      "id": "js-public",
+      "mode": "faux",
+      "path": "faux/js-public",
+      "status": "completed",
+      "config": {
+        "provider": "faux",
+        "start": "prepared",
+        "promptVersion": "upgrade-4",
+        "modelId": "faux-1",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 45000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "verifier": "clauses-3",
+      "grant": {
+        "kind": "project",
+        "projectId": "js-wacz",
+        "repo": "harvard-lil/js-wacz",
+        "sha": "167febc84b6183c4c971e5aec743e79406a4f847",
+        "packageName": "glob",
+        "targetVersion": "10.3.3",
+        "manifest": "e79227eb463fbdb883ef257cf4253019da3c1f4b0698805ed2035bf51fef6118",
+        "lock": "10e7dbe49d854b657351169ad0d353a624c22eefbf477b17ede522b144eff432"
+      },
+      "source": {
+        "url": "https://codeload.github.com/harvard-lil/js-wacz/zip/167febc84b6183c4c971e5aec743e79406a4f847",
+        "collectedAt": "2026-12-19T07:47:37.553Z",
+        "sha256": "83298ce217a143323722e12ec6ded85d9f67cda06877b3aaef5f1b1927fd6ba3"
+      },
+      "projectSnapshotRef": "1622c7f70a745a68471792d9fed51ec6f2eae62e780d27d773915e49c8319064",
+      "runSha256": "56df53c6c10b6556d3903f16187a75dd38dd827ecb4daaea9bc8a7b84161f94d",
+      "checksumsSha256": "2ddc0c5b7982143ea8348a5b18cd5ee58a4b82e5f40c39fd15aa085959089415"
+    },
+    {
+      "id": "pi-offline",
+      "mode": "faux",
+      "path": "faux/pi-offline",
+      "status": "completed",
+      "config": {
+        "provider": "faux",
+        "start": "prepared",
+        "promptVersion": "upgrade-4",
+        "modelId": "faux-1",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 45000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "verifier": "clauses-3",
+      "grant": {
+        "kind": "excerpt",
+        "projectId": "pi",
+        "repo": "earendil-works/pi",
+        "sha": "867444aa64f64a5dd69efe74a620530fa5fd37ea",
+        "packageName": "yaml",
+        "targetVersion": "2.9.1",
+        "releaseIds": [
+          "yaml-291"
+        ]
+      },
+      "source": null,
+      "projectSnapshotRef": "c59a6cc4d3acbac3cf2a3bc678c2626fc60b3db41f3f0f7f9bd5dcb35c62f4be",
+      "runSha256": "d3806c5885e09391297b2a6077ee73bb13e50f85aef1848fe49e726253341add",
+      "checksumsSha256": "87044862cc44f566dacf057c6abd53b49a4ce9cf3ebead616aa3cc0d8d46eada"
+    },
+    {
+      "id": "go-flash",
+      "mode": "live",
+      "path": "live/go-flash",
+      "status": "failed",
+      "config": {
+        "provider": "siliconflow",
+        "start": "prepared",
+        "promptVersion": "upgrade-4",
+        "modelId": "zai-org/GLM-5.3-Flash",
+        "glmPolicy": "optimized",
+        "flashSchema": "semantic",
+        "maxModelAttempts": 4,
+        "maxToolCalls": 8,
+        "maxOutputTokens": 2048,
+        "requestTimeoutMs": 90000,
+        "toolTimeoutMs": 30000,
+        "taskTimeoutMs": 300000
+      },
+      "verifier": "clauses-8",
+      "grant": {
+        "kind": "project",
+        "projectId": "setup-go",
+        "repo": "actions/setup-go",
+        "sha": "0c52d547c9bc32b1aa3301fd7a9cb496313a4491",
+        "packageName": "semver",
+        "targetVersion": "7.7.2",
+        "manifest": "5542f0118f730d563151ef6163f766977f3c9c3cd163a2e9c48f92f63582b55d",
+        "lock": "c45344bdc8e82ee4aee9e28c922df6faacbc84905aa31b90cfb1b59aead7152a"
+      },
+      "source": {
+        "url": "https://codeload.github.com/actions/setup-go/zip/0c52d547c9bc32b1aa3301fd7a9cb496313a4491",
+        "collectedAt": "2026-12-19T07:48:22.817Z",
+        "sha256": "6bd2285fc55fc0ed9f9cc187a7d3a9d98563f05e1f8e6023b97519c2b6629205"
+      },
+      "projectSnapshotRef": "76f89cca4c25ab63e8d4533b5296a82d09fc103907042e34901244819675441a",
+      "runSha256": "59eba1fd26e698ed3d4e48d99e222c2c88ee4d0f80eff304b4b0499e9c5e8259",
+      "checksumsSha256": "6aa373e5f26c4c57e85bc4af1b048d0b91cdc79a0790f8765b9acce012341173"
+    }
+  ],
+  "code": {
+    "src/agent/analysis-agent.ts": "092394f25ec5ac512c070a54f7116222b23b4a0658c99b0e9760f5e1b940636d",
+    "src/agent/budget.ts": "e95c796b3b9d739228470169fbaaceb5bb8c1a0d2c5a95bd6a83bf69ea25594f",
+    "src/agent/candidate-payload.ts": "7e91f060784a97c2494ec58eb04b97e284ac30b2a5676148e3377accc09a6fc5",
+    "src/agent/context.ts": "c95de076b7c968919db9ee42d9b5056ed7f21b52fa3fac168c632fea41a5b916",
+    "src/agent/faux.ts": "1597cfc9c641b72429f32b1d50562ca1f85d8f8e12d104a893033ba9b99bfee4",
+    "src/agent/grounded.ts": "2cd9318af0f88807ecb327958060a107b372edbd96afc7055e8a76b9924733b1",
+    "src/agent/intent.ts": "f6a07e97aee5bdb7131200387337aa7b4a55b9b4abadaa2c6ec51927616ffabd",
+    "src/agent/line-evidence.ts": "0112dd90230532873eb502749e4b2c980e18bb362e20d6143209351a99a07c1a",
+    "src/agent/model.ts": "523f8ff1d83da9cd5ef8cb4925962b213edcc535821ed51ed9273019fa08a89c",
+    "src/agent/natural-clauses.ts": "f2dfe90388dd4a21a88a04344fdc16a61a929ec7a7b3e196e334df42ec0a48e5",
+    "src/agent/release-facts.ts": "f983acbe2fba70c1ffa39a90a50375786b0286b88be5e4c08fcbc50e826809aa",
+    "src/agent/removals.ts": "8196b388c42c95ab974883ea2a00265006f302b58b43ff6dff23f2d3eb0fe0c2",
+    "src/agent/semantic.ts": "25f595eafbedc5e25b605b5dfa44c759dd5eb279179249779ce660498eb2396e",
+    "src/agent/verification.ts": "129b4e7296f2e5b8ac57b9363e70bee2c3def5c4fefd417d4c57bc4118cc6876",
+    "src/analysis/agent-phase.ts": "9d2f85c795800ab79598236933832fff32978c699c04e992a6a7c1e495d4f34c",
+    "src/analysis/execution.ts": "849c73723cf5d10b68b5abb5585d865b8324c04340d7da717b54dff6e1ea39e5",
+    "src/analysis/impact.ts": "7ecc32c9e68c193db337ef95b6c13e6499fea7b7bb5b781b8ccbaf28a05d9983",
+    "src/analysis/import-index.ts": "fcfb951f51f3e61ce384024dfe2c32129b81c9c22a9641af29ad9b8b6a3bcb4e",
+    "src/analysis/report.ts": "9edda386421c7e9a21c19539bbc9eccaa131bdd8db7b6e255a416298daa828b5",
+    "src/analysis/requests.ts": "098218bdf95c92b06de3fc8133e696bb601e282d8f47df4680f56fa8eeb4ca70",
+    "src/analysis/snapshots.ts": "edb19528d34ff31cf7dbf1a2434add683f01a69dc4ef7abfcde62c6731787403",
+    "src/analysis/store.ts": "34e8ac037f148cafce70e948a091f0a57e4b6592137d4723297d8c64dd2e0e7e",
+    "src/analysis/task.ts": "c4d2fed6d77d81050db1705ffea1af5924b0adde252435e118749fb5f880aeca",
+    "src/analysis/trace.ts": "93bf66f0187166a86ba5e10120f4945d21b87316a9be241d9cef097310e8d454",
+    "src/tools/agent-tools.ts": "c3e298e5dc971c3f24dba0e5b5a00ca1cd7a02c3b8a91518fec766208d5a7907",
+    "src/tools/fetch-release-range.ts": "f967f72d96183b35430d966bf57a761b5fdae6f09a1ec66da8fab8b06aa1bcc6",
+    "src/tools/find-symbol-usage.ts": "0713542b0ecf89dc744cc37634ab1320f285698fcc4b30f2bfb6970b6f9c7de2",
+    "src/tools/project.ts": "bdf9b8bfe0616734ec58b2f341751057278f45710946a2d76eb3ad1794202826",
+    "src/tools/protocol.ts": "ef58f98494cf11e74a27b137b8f2e730b3135395131111335539db581c21c978",
+    "src/tools/read-dependency.ts": "1ec1ef39ebdda0e5741569b19a1b14454cfc6c21e7bd010298b1e8689b37c841",
+    "src/tools/trace.ts": "99c105014e863939d1f9dea387d9a8e16889cf7bf2b614420453f41481c74fde",
+    "src/connectors/github-releases.ts": "ae3ce926a4f5b7a4aa04ebf8cc13ffbba4cd5295dc27738f1524503f9eab9c84",
+    "scripts/npm-p0/case.py": "acfa40da3ccc6c15d60c9f3b7872b5630712b00fa964d1c34006d4c995654e9a",
+    "scripts/npm-p0/decision.ts": "4dc520155b0ee1705d62676ba0f54003b631f9eb0174bfef2e8a13e22f9a4de8",
+    "scripts/npm-p0/isolate.py": "bca7e3254bbdfbd1ba19b47376da00f77793008d2fdd466bef98fddb87158a81",
+    "scripts/npm-p0/prepare.py": "7173ff609a0c08625ae93408cff71560ff93690cfc78c42a2183e9a89f1ae074",
+    "scripts/npm-p0/project.ts": "b3e6d9334a7096f3efbb39d41fd8c8913c5cf0304fc4528bc70abdb8a42ba213",
+    "scripts/npm-p0/projects.ts": "a4275318d64f7cd92da85838be06b11857640263ee38d37b301cb2399dbd3b08",
+    "scripts/npm-p0/recompute.ts": "8c4d55244e81b48c7d3f8a60ba5b91fae15af3b1755ab7ff68b5dd37623f07aa",
+    "scripts/npm-p0/replay.ts": "6779d48f09a45ba3441e2c69ef8e1166785357b17396e37a645fcf170ef8021e",
+    "scripts/npm-p0/run.py": "fd94090f26d2856a5c819969d255328404d0c72165701b27fd348b9ad7e7adbb",
+    "scripts/npm-p0/session.ts": "90d600c396ceea1661a2ca602a7b70cb2176b5499ba76078de2f37316e06fd32",
+    "scripts/npm-p0/source.py": "9684e603f25a92693234b4a61ae38bd6d452b3d0f7efffe4f3c087ee9e6dbdcf",
+    "scripts/npm-p0/transport.ts": "6036c3805481e81fe028f6055be895736f8e76b9958121374a1c2e1d11b38ea5"
+  },
+  "previousCandidate": {
+    "id": "D-setup-go-semver",
+    "sha": "0c52d547c9bc32b1aa3301fd7a9cb496313a4491",
+    "manifest": "5542f0118f730d563151ef6163f766977f3c9c3cd163a2e9c48f92f63582b55d",
+    "lock": "c45344bdc8e82ee4aee9e28c922df6faacbc84905aa31b90cfb1b59aead7152a",
+    "installedVersion": "7.5.4",
+    "targetReleaseId": 218049589,
+    "matched": true
+  }
+}

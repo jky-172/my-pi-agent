@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"变更列表为空且无已核实发布说明，仅有 src/index.js 两处生产绑定的候选位置，不足以判定 lowercase-keys 2.0.0→3.0.0 的影响。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 512,
+    "output": 981,
+    "total": 1493,
+    "cachedInput": 0,
+    "reasoning": 899
+  },
+  "microCny": 3157,
+  "bodyHash": "d3dfb7a114294c654671ab55cbcae00ca1df9df9477e29008cb140842f08e1f0",
+  "strippedHash": "26050283d84a82525144febff717548648b4731a519411a8b05269aa1afaf77f",
+  "bytes": 3298,
+  "ms": 19626
+}

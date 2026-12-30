@@ -1,0 +1,343 @@
+{
+  "settlement": {
+    "task": "ab-setup-go",
+    "receipts": [
+      "9324fde5df392d0ad82e7ab1c053226995dd22ed0c8423a2c723b6b2238cc24f",
+      "3210c37894b687ffb5eb8d9f47f1d63c03527e30723badede86e42d062bdbf4a",
+      "90ce89f18b4fdd72030ea681d64b19e627adb4ee59e3afc2553da8a631ccf568",
+      "f3cd82a9643b52b30365bf718ddf74b2247b64f9d784fcd38e4b924c09f9c454"
+    ]
+  },
+  "result": {
+    "task": "ab-setup-go",
+    "static": "located",
+    "sites": [
+      "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L4C13",
+      "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L352C9",
+      "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L352C16",
+      "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L399C22",
+      "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L399C29",
+      "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L410C23",
+      "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L410C30",
+      "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L478C32",
+      "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L478C39",
+      "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C21",
+      "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C28",
+      "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C46",
+      "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C53",
+      "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/main.ts#L4C13",
+      "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/main.ts#L49C11",
+      "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/main.ts#L49C18"
+    ],
+    "configRef": null,
+    "runs": [
+      {
+        "label": "A1",
+        "runId": "3ef6b62aa1446861c74cb3c31854398d9acb1b0d761f1dba679b5dad258a27e0",
+        "log": "ab-setup-go-A1.json",
+        "elapsedMs": 19529,
+        "exit": [
+          [
+            "isolation",
+            0
+          ],
+          [
+            "npm",
+            0
+          ],
+          [
+            "generate",
+            0
+          ],
+          [
+            "install",
+            0
+          ],
+          [
+            "tree",
+            0
+          ],
+          [
+            "test",
+            0
+          ]
+        ],
+        "executed": 1,
+        "skipped": 48,
+        "version": "7.5.4",
+        "entry": "/case/node_modules/semver/index.js",
+        "installed": 482,
+        "absent": [
+          "node_modules/fsevents"
+        ],
+        "calls": [
+          {
+            "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L352C9",
+            "member": "satisfies",
+            "statementHits": 0
+          },
+          {
+            "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L399C22",
+            "member": "coerce",
+            "statementHits": 2
+          },
+          {
+            "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L410C23",
+            "member": "valid",
+            "statementHits": 2
+          },
+          {
+            "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L478C32",
+            "member": "prerelease",
+            "statementHits": 0
+          },
+          {
+            "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C21",
+            "member": "major",
+            "statementHits": 0
+          },
+          {
+            "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C46",
+            "member": "minor",
+            "statementHits": 0
+          }
+        ],
+        "passed": [
+          "setup-go converts prerelease versions"
+        ],
+        "state": "pass"
+      },
+      {
+        "label": "B1",
+        "runId": "ecb3f3616dd908368a431547063537f44c8b36fe53dee2c72d9d6078f9020dd9",
+        "log": "ab-setup-go-B1.json",
+        "elapsedMs": 21031,
+        "exit": [
+          [
+            "isolation",
+            0
+          ],
+          [
+            "npm",
+            0
+          ],
+          [
+            "generate",
+            0
+          ],
+          [
+            "install",
+            0
+          ],
+          [
+            "tree",
+            0
+          ],
+          [
+            "test",
+            0
+          ]
+        ],
+        "executed": 1,
+        "skipped": 48,
+        "version": "7.7.2",
+        "entry": "/case/node_modules/semver/index.js",
+        "installed": 482,
+        "absent": [
+          "node_modules/fsevents"
+        ],
+        "calls": [
+          {
+            "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L352C9",
+            "member": "satisfies",
+            "statementHits": 0
+          },
+          {
+            "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L399C22",
+            "member": "coerce",
+            "statementHits": 2
+          },
+          {
+            "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L410C23",
+            "member": "valid",
+            "statementHits": 2
+          },
+          {
+            "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L478C32",
+            "member": "prerelease",
+            "statementHits": 0
+          },
+          {
+            "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C21",
+            "member": "major",
+            "statementHits": 0
+          },
+          {
+            "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C46",
+            "member": "minor",
+            "statementHits": 0
+          }
+        ],
+        "passed": [
+          "setup-go converts prerelease versions"
+        ],
+        "state": "pass"
+      },
+      {
+        "label": "A2",
+        "runId": "8c1a5e8d1d654d01a2e9a662001aa07daa53f5a2bbddf47ef554891f6a15f21d",
+        "log": "ab-setup-go-A2.json",
+        "elapsedMs": 19101,
+        "exit": [
+          [
+            "isolation",
+            0
+          ],
+          [
+            "npm",
+            0
+          ],
+          [
+            "generate",
+            0
+          ],
+          [
+            "install",
+            0
+          ],
+          [
+            "tree",
+            0
+          ],
+          [
+            "test",
+            0
+          ]
+        ],
+        "executed": 1,
+        "skipped": 48,
+        "version": "7.5.4",
+        "entry": "/case/node_modules/semver/index.js",
+        "installed": 482,
+        "absent": [
+          "node_modules/fsevents"
+        ],
+        "calls": [
+          {
+            "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L352C9",
+            "member": "satisfies",
+            "statementHits": 0
+          },
+          {
+            "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L399C22",
+            "member": "coerce",
+            "statementHits": 2
+          },
+          {
+            "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L410C23",
+            "member": "valid",
+            "statementHits": 2
+          },
+          {
+            "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L478C32",
+            "member": "prerelease",
+            "statementHits": 0
+          },
+          {
+            "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C21",
+            "member": "major",
+            "statementHits": 0
+          },
+          {
+            "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C46",
+            "member": "minor",
+            "statementHits": 0
+          }
+        ],
+        "passed": [
+          "setup-go converts prerelease versions"
+        ],
+        "state": "pass"
+      },
+      {
+        "label": "B2",
+        "runId": "5bfc34f9bad19a91c817cd3d6a6eee8e514b1cbf9e28fec801061c06b2ae9875",
+        "log": "ab-setup-go-B2.json",
+        "elapsedMs": 19469,
+        "exit": [
+          [
+            "isolation",
+            0
+          ],
+          [
+            "npm",
+            0
+          ],
+          [
+            "generate",
+            0
+          ],
+          [
+            "install",
+            0
+          ],
+          [
+            "tree",
+            0
+          ],
+          [
+            "test",
+            0
+          ]
+        ],
+        "executed": 1,
+        "skipped": 48,
+        "version": "7.7.2",
+        "entry": "/case/node_modules/semver/index.js",
+        "installed": 482,
+        "absent": [
+          "node_modules/fsevents"
+        ],
+        "calls": [
+          {
+            "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L352C9",
+            "member": "satisfies",
+            "statementHits": 0
+          },
+          {
+            "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L399C22",
+            "member": "coerce",
+            "statementHits": 2
+          },
+          {
+            "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L410C23",
+            "member": "valid",
+            "statementHits": 2
+          },
+          {
+            "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L478C32",
+            "member": "prerelease",
+            "statementHits": 0
+          },
+          {
+            "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C21",
+            "member": "major",
+            "statementHits": 0
+          },
+          {
+            "site": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C46",
+            "member": "minor",
+            "statementHits": 0
+          }
+        ],
+        "passed": [
+          "setup-go converts prerelease versions"
+        ],
+        "state": "pass"
+      }
+    ],
+    "execution": {
+      "kind": "not_reproduced"
+    }
+  }
+}

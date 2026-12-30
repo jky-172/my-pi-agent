@@ -1,0 +1,4649 @@
+{
+  "at": "2026-12-16T12:26:30.511Z",
+  "summary": {
+    "history": {
+      "repositories": 874,
+      "packages": 712,
+      "owners": 534,
+      "releaseIds": 1817,
+      "bodies": 1789,
+      "templates": 422,
+      "similarityReferences": 264
+    },
+    "selected": 200,
+    "maxHistorical": 0.6,
+    "maxWithin": 0.6
+  },
+  "outcomes": {
+    "no_short_note": 193,
+    "eligible": 202,
+    "no_verified_interval": 20,
+    "releases_unavailable": 24,
+    "releases_http_404": 9
+  },
+  "rows": [
+    {
+      "repository": "stoeffel/babel-plugin-array-includes",
+      "packageName": "babel-plugin-array-includes",
+      "rank": "00011bd66142aa7ccd9263dd0ac3e6428fa7a9793795256218419fe230217cc6",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "alangpierce/sucrase",
+      "packageName": "sucrase",
+      "rank": "001c1282c408245c7a1a5506a7221e17362ed2c864a5afd88b37bdbe8eab666b",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "unshiftio/requires-port",
+      "packageName": "requires-port",
+      "rank": "002eaaa09b72f963064417ea21983650582dd78fe5739a461101d1ff6573d6ec",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "mysqljs/sql-escaper",
+      "packageName": "sql-escaper",
+      "rank": "004b3301a758cce4f324df4dd37e32ac28388019351509b4da9a731a6efac1bd",
+      "outcome": "eligible",
+      "hashes": [
+        "20bbdfb4c04fc32d8d361d095d7ad83453f91e14745baa9a58fa31555724a307",
+        "f449236264ac0f932af0e758c6f40d4267fd32f8b4d15ded6ec49e85a5376403",
+        "17f31c4f81a3af9169831f94a38d4efe521d7e2fab50e4f969fa05d29676db7d",
+        "5cab7ec380e096ab790ed929b9a574cb3bce654ebe91e4d2e24ddac5b33de41e",
+        "ef44bed0da179eab7883e551ff26465293b96a597f5d6f53e0746d85cfb43eb1"
+      ],
+      "selected": "G001"
+    },
+    {
+      "repository": "sonicdoe/css-color-keywords",
+      "packageName": "css-color-keywords",
+      "rank": "004c1d37476f68d0ec6fd4f8b34c73cd81a1d5a19bf26271d5040aa4fb09212b",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "oedotme/generouted",
+      "packageName": "generouted",
+      "rank": "00699f9003a33254fb8b95bfb93fc1c8d6743709e3476ca5a77357a425bf327d",
+      "outcome": "eligible",
+      "hashes": [
+        "6db1dfd33f7835a53842390ca9b59871d763faeaa9d98f6292f26ec709bfd44a",
+        "86aa2cb7cfaaf3f117fe95572a29a021f093b190a00b7f46a9de4410d8a82fa3",
+        "e206122804801a346c84d7254d1a6cb509cb4ab3f46328fa93d697f1982e244f",
+        "9c23a6f5b18c953818ace4c746647027f6dc34c2fd546d152b0f138b0a2fc49d",
+        "48e885fac69a400bcbb6a69d56a6e857e10194845f6c74f95a6961b4ec7c8c31"
+      ],
+      "selected": "G002"
+    },
+    {
+      "repository": "comunica/comunica",
+      "packageName": "@comunica/core",
+      "rank": "0072b169b942a0cec6d26502143532564baaefbc6c52d34a9683344eb3e85a6b",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "haversnail/inquirer-date-prompt",
+      "packageName": "inquirer-date-prompt",
+      "rank": "008b21d52ba1313259258bd5496d7fbb2cab62679e4ec72646dc49573e5b8e59",
+      "outcome": "eligible",
+      "hashes": [
+        "3210c24a2798b21dd8e4d99fb9ce8c387bea1e7fb4a9802d6126cc0982c641e2",
+        "08a74b73d6fec83881c3cfd829e89c0aa74bd40250fa4902bf46a1361b1928e7"
+      ],
+      "selected": "G003"
+    },
+    {
+      "repository": "survivejs/webpack-merge",
+      "packageName": "webpack-merge",
+      "rank": "00a4880258ecd6570cf5d7a2e4d38f49e01cd886255e76530d1e46cf1d86921c",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "codama-idl/codama",
+      "packageName": "@codama/node-types",
+      "rank": "00bc3546d4066813c5d545d862c66782adf6834af941f16d5479836bfc86447f",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "typicaljoe/taffydb",
+      "packageName": "taffydb",
+      "rank": "00c3e1a9bdbc8e91a2cfeff7540d860eb0c3cb5da1e08f41768973d0c338a85a",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "gergelyke/express-security.txt",
+      "packageName": "express-security.txt",
+      "rank": "00f97b9738248ab99d02af84fc3d6b5983e73cdbf7e84be30d8a7f8bb07835e1",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "pwnall/node-xhr2",
+      "packageName": "xhr2",
+      "rank": "0101e47584f72036c1bb657013fb563165ad8018649ceb897b416a8b95f8f73d",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "sergi/jsftp",
+      "packageName": "jsftp",
+      "rank": "010d7805d7f4b152657cd80debdfbee3cd8c2d62182ab3ca69f0f4e35a2c19f8",
+      "outcome": "eligible",
+      "hashes": [
+        "3bbc661c9865f0937b5922c3d83013c94774a13e1244e5f2cc82b49067ff316e"
+      ],
+      "selected": "G004"
+    },
+    {
+      "repository": "dlemstra/magick-wasm",
+      "packageName": "@imagemagick/magick-wasm",
+      "rank": "011a8a5f3ad1c6e4ad3e3789a7225ee7f1c484bd60d7981bc3187efbd4a1178f",
+      "outcome": "eligible",
+      "hashes": [
+        "450f07d31fbe6032ad0a2ff24396976a6887b05cd0c27a3cb13eaea41914ec9d",
+        "01fcbdd7c0a94433e253987a2c6cea18772c8eab817612651f8f096ef1c949c7",
+        "d07ecff69bb45c482b4f302a33914557a6eeb24d679eb06ae4f79e8181d8f982",
+        "91834dd04f7688e6ce545ebdb1fa427631d5af1803aa763f3991b449f1926cfd",
+        "daf987ee4191ac5f43cdbd0dc170f90ba95abb19babed23385df0921c2f40233"
+      ],
+      "selected": "G005"
+    },
+    {
+      "repository": "jalaali/jalaali-js",
+      "packageName": "jalaali-js",
+      "rank": "01330f37b788106bd42bf2091a8fb4b1f5d7973e37af956b69a9b24d49a12cb0",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "Hexagon/croner",
+      "packageName": "croner",
+      "rank": "019632ece0dc08c0e01bb8fe7e7b372969c1fd6df2e6f42a0457a88468fc1b2e",
+      "outcome": "eligible",
+      "hashes": [
+        "722621e6b60f3105a14cfeb07cae33f53961ef464c5a2e6ae5a7a141ab15da51",
+        "f9d121d874fef92704c8e72ff52321373567896b736d07904a5f9d6fd8b74bce",
+        "c10fd94d3c248ee7728477c7543ec031946375f360a457b007cc992001d32920",
+        "85d4ab15037087da516e3ec5e7990d4696c3d92ad49f0a9fd47d7f0364f9c332",
+        "1c8bc52e70816840e05dce9f62056bc688ab0a095ca548416d7a2f616cdb02a6"
+      ],
+      "selected": "G006"
+    },
+    {
+      "repository": "ahmadnassri/har-schema",
+      "packageName": "har-schema",
+      "rank": "01c2fccacc8c02c6214f8609f39c1acd911d78cd3d0e9dbe6d1f23f7cf7efaee",
+      "outcome": "eligible",
+      "hashes": [
+        "6f1578ac00d16a87652391da74b00e9dc600bbb5b187477333367e945c24583a",
+        "9740beb63c0fde6abab18488418d3e7332bfc228763008c32b33e38d7ed50dac",
+        "b1b2c6ef42c5a11c0e259ad634f992d7bbeac1571c8c0b45662993b086e4d1bd",
+        "5344e9b03beffdf7c812aac2681784ca737585c9de606812dad02baf37347db2",
+        "5613f293e131f4ec56cc9168ae6959808156d846a7e215ad735da307c9dd2e5c"
+      ],
+      "selected": "G007"
+    },
+    {
+      "repository": "pkuczynski/jest-date",
+      "packageName": "jest-date",
+      "rank": "01c72275e54a81eb8ac3af5c67c2028abc068b28a32b45f20f3c3a94d251baec",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "elgatosf/streamdeck",
+      "packageName": "@elgato/streamdeck",
+      "rank": "01c7649e7923af4fc04db338f0a68598a684832477fb0607fce69f1f69557d59",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "thomasrovayaz/react-router-animated",
+      "packageName": "react-router-animated",
+      "rank": "01db614ac81f1aee10edc492dbad6bfacadd7f1f360c85a54256c524a294bba4",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "vadimdemedes/ink",
+      "packageName": "ink",
+      "rank": "01df683d8dcd64a21747362c6f56f841e4879812057d636006a1c96d0a487a6f",
+      "outcome": "eligible",
+      "hashes": [
+        "61b2bfbaa54676fa88611af90dda0680b51cbb1f7c2e039c63c1eee3da813b50",
+        "000c2d2a209ea6eec8aadfb22a8956a3405f335df63bf37abe73965d0bc4cf28",
+        "0d663c3596b68788a55ac2b222051e6e9541d0b1ee3ac6ac3c19ffab3b6e4c3b",
+        "c945354802fbeed58e0d9e973a6ff27df1c1399599fd618b7ad2c3e154dd913f",
+        "67ccfca162ccb05496248e9fe148a6fb81540e541da17d2883ee8ff527400962"
+      ],
+      "selected": "G008"
+    },
+    {
+      "repository": "thinkjs/thinkjs",
+      "packageName": "thinkjs",
+      "rank": "021a81fe07d99e0fe2d50bc415c927d0d2a66e9c81b48e51e6ad7c782cd69dad",
+      "outcome": "no_verified_interval",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "aws-powertools/powertools-lambda-typescript",
+      "packageName": "@aws-lambda-powertools/parser",
+      "rank": "02390b23e41389714537490e52a542f6391af2e2260379ef375863395e75d700",
+      "outcome": "no_verified_interval",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "davesag/mock-req-res",
+      "packageName": "mock-req-res",
+      "rank": "025e3e321c9f37463b7d1db3d088994d99af935aacbf9075c8c4f41102bc9494",
+      "outcome": "eligible",
+      "hashes": [
+        "0a0583afa7def3c3470f87332682481a575b41690cca4cd8cf21ed008d062a26",
+        "552cc1b51e423137a4d6c252fce5867424a6c7fcf05c7ee2ec4872445960d1a5",
+        "41855a0e55c329a482fc010a219533f4ade1c222d9a5ba281e3e73298c6c98dd",
+        "2ca88596822ff8f30d521dd53ab2909b97592a9e5c26196fc4947a8fd8d78038",
+        "2f0a4b9dd8a522fa1c8e8501e70bf990497143384e517d3846bca1ca273f1384"
+      ],
+      "selected": "G009"
+    },
+    {
+      "repository": "ipikuka/next-mdx-remote-client",
+      "packageName": "next-mdx-remote-client",
+      "rank": "02971f134a52f383f24e4b8f4891529862e04ed029c4af55c9be7b4cc14e614b",
+      "outcome": "eligible",
+      "hashes": [
+        "052bd4d4e613a65cd73e74cbf4f82afc5598c2d72551508428989c6b0feea13a",
+        "fde2136720cf5c671717145df28edc3ae4225056b5e2ab9be85dc1418bb7c78f",
+        "bdd9fd573466b11b6b85ada73109c8b7652f375ac1bf28d5c25b3ac35f1c8d72",
+        "a9ff1c6dc72527169172b686719463eaad26842608b5526e4ce60398695acaeb",
+        "a9ff1c6dc72527169172b686719463eaad26842608b5526e4ce60398695acaeb"
+      ],
+      "selected": "G010"
+    },
+    {
+      "repository": "nuxt-hub/core",
+      "packageName": "@nuxthub/core",
+      "rank": "02aa280c325ce6d5f2c85f44c60a3a0b37f49e32f9330d3e3568350d60f2c2a9",
+      "outcome": "eligible",
+      "hashes": [
+        "17bc2d4ec419c941bddd249d59a62c2fb7e59c5c2dfe2229ec82561f0f1bde96",
+        "87e825e9df1f1b3ad1ba5bafdee5699238b0c100b99e65ab1a36c73a50152219",
+        "03219d6489343294b1f438757e8e305a2308d7653214bc222939d183526d6be8",
+        "6427c837d0dfdf551f11fb9368349ee5f03354c703c22ac3cb4574747435a435",
+        "42bafd810ae1b2823e0c80890be284b273a619c5c3a42beed7a6178415e28980"
+      ],
+      "selected": "G011"
+    },
+    {
+      "repository": "yusukeshibata/express-fingerprint",
+      "packageName": "express-fingerprint",
+      "rank": "02ab5f4909e14c58cf1e51ee28187b4e5e810c14a2864daa03de4cbf9fe4261d",
+      "outcome": "releases_unavailable",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "assistant-ui/assistant-ui",
+      "packageName": "@assistant-ui/react",
+      "rank": "02bb747930b8636ca75d0b2aaec4406e8e33bf63419e0273f13eb40dee261cec",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "wxt-dev/wxt",
+      "packageName": "wxt",
+      "rank": "02c26e69a414c92d1e43a083906203eef89ee42fd0c859161fee258f4314e784",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "iamolegga/express-ctx",
+      "packageName": "express-ctx",
+      "rank": "02cb614eda36549c5808bd571d298a8fb889e03b43311a111eefd556e6bee89a",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "callstack/react-native-testing-library",
+      "packageName": "@testing-library/react-native",
+      "rank": "02d001190a90510d0bc295318bf7afd7d40dd6a020ea495109f5e2b0449836af",
+      "outcome": "eligible",
+      "hashes": [
+        "ffa4755fec47f93f5ba6d46a5b2a447d6eb627e5f6ca374ba7cf3328ebf86331",
+        "eb204e6c45ac7bb7ed6895a2d60f72ffc264fb69cb2a76e3dbdaecb3b4c42356",
+        "cd344821304691eb916aca42cc2624a16bd0f36296ee5628204b9f77fad42089",
+        "d99db4170320b57d99d122a58b3156e3dcb863ee7410305e7933b38c63d3555b",
+        "8f53f4fff9bbd7314c73917a3cdf37fb0faa4cdaea494925df8811296c6f40bf"
+      ],
+      "selected": "G012"
+    },
+    {
+      "repository": "es-shims/String.prototype.trimEnd",
+      "packageName": "string.prototype.trimend",
+      "rank": "0347dace957ad7142a1fad6478d98ec48950b2566a902c51b88f521bfda734a8",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "anvaka/ngraph.graph",
+      "packageName": "ngraph.graph",
+      "rank": "035e7e8696831ec67ccef529cc9f6230c47ceea2282d017e18115cdf4114771f",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "qq15725/modern-screenshot",
+      "packageName": "modern-screenshot",
+      "rank": "037593088ac72c924e9bbd034402e3b72958662c370312221c4712c55476321b",
+      "outcome": "eligible",
+      "hashes": [
+        "527ec41eeb00307e26aaa88dea891077c2b1db98a9801130280f9d7d0af89db4",
+        "24984516b1f3daea51fa5e5f7f7bcb77cf24759ad338c6d66c584ea44fe104ac",
+        "ab7db9d7ce0288edcc4487567904cd2adf6f09ced8a13f7605fb7b99d3c13c25",
+        "ce7c3fb3dc4a52f2c1f9e3097f3b40acf374d4d0a77fb372b0f979db16b806e9",
+        "105f15c20036c449163b3004e92b96db3a6557b5db3fb693c30f4a01b2f665bf"
+      ],
+      "selected": ""
+    },
+    {
+      "repository": "webpro-nl/knip",
+      "packageName": "knip",
+      "rank": "038ad14b8840d1b4837a94068fa3c9b22a90ddb1f41b2117e4a2c6a136aa2959",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "flite/winston-graylog2",
+      "packageName": "winston-graylog2",
+      "rank": "03bded01aa0f42b9382fd835a852121ea4498199c8fbefec303f006b9f740372",
+      "outcome": "releases_unavailable",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "bomsy/grunt-regex-replace",
+      "packageName": "grunt-regex-replace",
+      "rank": "04305a543066d65b7e19665ddc02fc98eab97559a525436c53e37b7628590b83",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "moroshko/shallow-equal",
+      "packageName": "shallow-equal",
+      "rank": "043a49a93fa20ef1ce036328054054a0dd33d1a5b39b142a34e8817d4a5efdb7",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "kmalakoff/response-iterator",
+      "packageName": "response-iterator",
+      "rank": "045cb98ea39225964cb9a46192a558a5f01b832f6e97e9d5da0cd8adf97c92d1",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "amilajack/eslint-plugin-compat",
+      "packageName": "eslint-plugin-compat",
+      "rank": "04813dab198b748842f3c3faefff4477c268ef9988616ef471c87e0656bf8cf9",
+      "outcome": "eligible",
+      "hashes": [
+        "72d502f9aee23780ef5f2fccc394b4e59f72714b999f99be3598ccf5e7454cb1",
+        "3a356196d6536592c797f7944c16216c3b46d9a8970e160dd058567cbfe74d7b",
+        "c567cf7474b3bceabca4b98aa41564bacc59fc21401fea9de2a1600a5a73bc2b",
+        "bb0b9c5153f33855145d8be9d422e82e90380edde0b20116f04e7da1f9d1400d",
+        "0f67a923a179b2ad646c1159739cc65b928e5c5b817d330d4071e59df8502875"
+      ],
+      "selected": "G013"
+    },
+    {
+      "repository": "visualfanatic/vue-svg-loader",
+      "packageName": "vue-svg-loader",
+      "rank": "048a9392d57492b13be562645b77cc68a0a8dc453328b055a213d9fe81ea097d",
+      "outcome": "releases_unavailable",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "confuser/graphql-constraint-directive",
+      "packageName": "graphql-constraint-directive",
+      "rank": "049988442ce421c8784497863dc3025d3616f023a4363ed32f122782ea839b79",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "drwpow/html-aria",
+      "packageName": "html-aria",
+      "rank": "04abd60c50a76a71be8c01fdc2b3fb030fd6f9e185ca2e72d27aa97a52b2de98",
+      "outcome": "eligible",
+      "hashes": [
+        "d150afe8cf4c57b8f46fa6f39568e3bb509de16abf1d97a35081467ff8cbb80e",
+        "fc9d4efb45afe6a0b5a61fd4eefa4c25c78609536c6b81704a136b85876f5e2a",
+        "ef642b75e633f7ca7442439325f87896422a9fe70a2bb22a38b57d403622be3c",
+        "e167e72d2fd60aaa1749fedc8b88535a30db41b6de749f566e75fb45e25cfc42",
+        "31240c402a88b61028b05e0f0db5d27ef95c6196c2ce575fc27398e7c9596acb"
+      ],
+      "selected": "G014"
+    },
+    {
+      "repository": "artembatura/modify-source-webpack-plugin",
+      "packageName": "modify-source-webpack-plugin",
+      "rank": "04c8433a3f9d0f1683854862de76ef0d93cbd06ebbacf9b829a22911ce165483",
+      "outcome": "eligible",
+      "hashes": [
+        "970261837b38cd08e452fde3b4255731e1d8bad6f10c48252e1c406f6547823c"
+      ],
+      "selected": "G015"
+    },
+    {
+      "repository": "unovue/reka-ui",
+      "packageName": "reka-ui",
+      "rank": "04ccfd80062fb439cba2d948d309eff42dc8e02d73c73365903c9c8b76a5c543",
+      "outcome": "eligible",
+      "hashes": [
+        "00019a81f45004ed5989c1568995365c8788d2ffba6b656c4888a59c026a26ab",
+        "b926d877070a5c8c49b2cb94c06cd0b35db0f05184f64ba0b699203abcb92374",
+        "c930aa9ba8edb17a7489870f6b1f88635fc08ca1ca3777e6690ff755b3d87a35",
+        "2d1bec7bcb5404bc9eab905a48e77d72d82f3ebf2ad7345bab8bba8a5ae4fea6",
+        "0939eea2e59787812d0cb63a69a0c0828226311601054aefc7899cd8b2b0cd99"
+      ],
+      "selected": "G016"
+    },
+    {
+      "repository": "publishlab/node-acme-client",
+      "packageName": "acme-client",
+      "rank": "04e03735cd3f765d24fdf32fe1a305b0442c660ad233e5ce25979f937f57f397",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "taoqf/node-html-parser",
+      "packageName": "node-html-parser",
+      "rank": "04ee586cc36b0bf94e082971779c89627c8c42b5d7f78019659cf6f7cbe40fd8",
+      "outcome": "eligible",
+      "hashes": [
+        "3aadce00386b2ff2bc4356cfcc0f820df837c9dda2a09b66fa5d7aecaf3732b7",
+        "fe455ded915db497e2ace1e4b323e4c178d55e82c61d9b8bf91086fdbd574f0f",
+        "9505502a9aa51b89ad80b573019de67590c945d122de9e5a0a0df6340a1fe762",
+        "139cc3cd963a0e023f818750b6b3d294312195377809cd46cdcc9fd0e9304490",
+        "fa579ae89d68c8c9601c08f31195d575c5affcd27657d5152021281946507a2d"
+      ],
+      "selected": "G017"
+    },
+    {
+      "repository": "photopea/UTIF.js",
+      "packageName": "utif2",
+      "rank": "04f5d6ca730aa67fddf359c7322edd3de511e80f7e015f20aa7774305872fc87",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "rxaviers/cldrjs",
+      "packageName": "cldrjs",
+      "rank": "04fc09af28fa54b13e2aa05256a4bc16c67f026ce53917d1643e671f7a33fbdb",
+      "outcome": "no_verified_interval",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "sindilevich/connection-string-parser",
+      "packageName": "connection-string-parser",
+      "rank": "0506d4f974180fd2b49270855a6e3b7935939271b55099c95d838f0a3ec5c146",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "sweepline/eslint-plugin-unused-imports",
+      "packageName": "eslint-plugin-unused-imports",
+      "rank": "0509af97443ad9a4aa6a885f604bc4ec902f82567489ac3a36878f10ad6c6d00",
+      "outcome": "eligible",
+      "hashes": [
+        "eda967b5668279796e06fb6fc0701f6f8f8fd7a694bc6594d60889ba4d526ea7"
+      ],
+      "selected": ""
+    },
+    {
+      "repository": "alasql/alasql",
+      "packageName": "alasql",
+      "rank": "051e81eefc93962803669d5eff157c0d52719b06ed5830bedd4b548a12f6ebf5",
+      "outcome": "eligible",
+      "hashes": [
+        "a8b093c75c54cc1071cab138b03d5d0db8781d06211ec1dc731f810a7104d116",
+        "dc5482377101cf499b8cb2fd546fd75224a9cbd06ba3d0510578ea67c1efd564",
+        "3e6381fe6f5ecadb634a508f145ef01e40c862b9707c845c832b9e30bca838e9",
+        "7f208d6fe95f3e936714469c0c266ac0bf36fc34354b520d5ec26d5922c1461d",
+        "7826a39941a8bf8bda8fddc89a10704a99439c68409e40412b67995d8c108014"
+      ],
+      "selected": "G018"
+    },
+    {
+      "repository": "pydantic/genai-prices",
+      "packageName": "@pydantic/genai-prices",
+      "rank": "053309287f580f1b92493f1e450bee757c7c6b0d3663ac1652c14a8d21ed934e",
+      "outcome": "eligible",
+      "hashes": [
+        "500bbfd0678e412ef8cef9465c7b542187d698be91db23e244ddc616c8610536",
+        "e04c97719909a61f9d43587983fc22ae148a47267d4575e8761fdeb3a99eacf5",
+        "907d5de9a57556ca2ea1af2f4b09df866d773f02f49e0174cd77e8960f9d18f0",
+        "591b78a7a2d82acd0f5028267925db5664f51ed6a84e2838bd9a71646111bce4",
+        "b60d910f8aa909bb4ad9c96c25543483a80648bbd0c9ecb63c3068a5c7afe7c5"
+      ],
+      "selected": "G019"
+    },
+    {
+      "repository": "tidbcloud/serverless-js",
+      "packageName": "@tidbcloud/serverless",
+      "rank": "05770b8edd51f228b6226ddc621b8d3edc670b34737a667572aea426794f93fa",
+      "outcome": "eligible",
+      "hashes": [
+        "81ec7e27456f41170230d584629c8f342b6b00a9f6fcb4857aa3d049a223f332",
+        "b52960fcb583a6406dbd403016767b1bcf6a7f4d386281ba3d833bec9d37d649",
+        "080c5bd5b2f19d712b917717f5390c16e46e5dfe542250d04bc71da5e0694d4a",
+        "ae3231bb59a9bd711fd69dd30fb762b74073080f9b2cacafd88325a1e0cec548",
+        "68d2494a87b1236d36eaf89bd368ead15933c662e00c3921a51ffff3133528bd"
+      ],
+      "selected": "G020"
+    },
+    {
+      "repository": "MinJieLiu/react-photo-view",
+      "packageName": "react-photo-view",
+      "rank": "057aa823b677de1c12f50d0bcb1d4fd55237bf290212d3501f51354f0be32b00",
+      "outcome": "eligible",
+      "hashes": [
+        "807a102827b6b89e86e40f613a3341713ce871d465cf929a02f2f232f6d15cb5",
+        "eb4343f183a4bbbf281fc7f1fe53ec7ef2e6cc9883351040c105f15aabd9d47e"
+      ],
+      "selected": "G021"
+    },
+    {
+      "repository": "wobsoriano/vitest-canvas-mock",
+      "packageName": "vitest-canvas-mock",
+      "rank": "0580de95cd78f78317b48c866de404c6db3f683fb16b8dd69ebc5994c8d1cfd4",
+      "outcome": "eligible",
+      "hashes": [
+        "e462cf0de9f64a34ddd61a24a8aa028d22b72f0388b73c15d572c634f4b9dce1",
+        "f651c0afaefcd530919d81b4c26eef49df20903b6e4672f6a0126049e509ebdf",
+        "891cd3fdce0eb298bbeea51982bbf6eea2c9557421c67bcdb769dd9d0a8d02e9",
+        "e39ffb7d6dd663269d68a94ef49fa37dd0473e410b718d49a57e6e7bd45e7779",
+        "d8b49a996bf58d987638f8cda670ef8cc3188f438bcaa901e13d374982a350bd"
+      ],
+      "selected": "G022"
+    },
+    {
+      "repository": "slorber/responsive-loader",
+      "packageName": "@docusaurus/responsive-loader",
+      "rank": "059a2bb4b6619c9ed9f65cf3338a85b0730c1648600c2892f8f0c58817f69b1c",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "icambron/twix.js",
+      "packageName": "twix",
+      "rank": "05e5ee769e765fc6d24fd64ca27df384dcbb92a1e38ae4f44d8e3933aa522134",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "jhiesey/stream-http",
+      "packageName": "stream-http",
+      "rank": "05fc2c61d27c89f63b9cd557735270801ff5ddab33bc40d0536a3a8bf15b22d4",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "eadmundo/redux-seamless-immutable",
+      "packageName": "redux-seamless-immutable",
+      "rank": "060fb3d1ab6402d274353e4b1de569e17a4617f3eb92768d17cee3ff52c1d3b0",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "un-ts/eslint-plugin-import-x",
+      "packageName": "eslint-plugin-import-x",
+      "rank": "064edce28ec44437b09510387ffbb85f150a4e57884907cd08f2aacd8ddcd695",
+      "outcome": "eligible",
+      "hashes": [
+        "92726d973a20f1d4fbd54ea7ee27a8579943fd944d87f0a779d0fc6f9170d2a4",
+        "3c4a548a7d4a3b2738fd11ebe0f4bc51000c7a7f8d40663dbc1542335f51c002",
+        "57c03542cf542590ffc56c11a98a0924655e8a7cdb004a0a0619cd1788d07633",
+        "710b1eb5cc57b2101686687e017c23788fc186bb72db1d23cda0409852aec1f7",
+        "0ab82416b4e071f84d7c956827491eb215a00addecdba8b77ec7baa0bcf0a0db"
+      ],
+      "selected": "G023"
+    },
+    {
+      "repository": "streetsidesoftware/cspell-dicts",
+      "packageName": "@cspell/dict-css",
+      "rank": "06841a4b0f8810c30d5441c1eeb52f754740583baaa633ff0ce2707a9f3c113b",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "dmmulroy/better-result",
+      "packageName": "better-result",
+      "rank": "0687411de736688577a232c9128dca4090ad46d0f660d4f993a958698c706afe",
+      "outcome": "eligible",
+      "hashes": [
+        "17868aff45dbae511efe092186f196548ed10633c900173a881b6801a9f0974e",
+        "0a07a6366b1b148c008c323bea09e9a999351935ea725947e04df31892abc19e",
+        "0d606b41d3309ba6d30e2d54437fe0578d4ed7493113eb31284fb282d2e3f6fb",
+        "23986b04043d5574f6d851ffa9062de1116011fcb888dbb5b389ee8c281f6548",
+        "b8e6f72f93af4b39d06d9b2cf5bd430956775396e8bffb5123810b7fc438ce53"
+      ],
+      "selected": "G024"
+    },
+    {
+      "repository": "Nozbe/WatermelonDB",
+      "packageName": "@nozbe/watermelondb",
+      "rank": "06bfc9f4fc0980261c254aabcf450cfe30ce6acf8682333d7a6addd42edc2e8c",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "danfry1/vitest-native",
+      "packageName": "vitest-native",
+      "rank": "06e405c5f23f7e603b3f48016d702f08390fcd6d2f4287bd7940ba17d8fb34d0",
+      "outcome": "eligible",
+      "hashes": [
+        "5539d7c3c6ed60ac147a35c36b2f8022a362ed8486a9488646524a8f563951f5",
+        "960739dc8cc6c9bd31f96a64d26c4637139630b4476bb8ec4ff60353117c4a43"
+      ],
+      "selected": "G025"
+    },
+    {
+      "repository": "thedillonb/http-shutdown",
+      "packageName": "http-shutdown",
+      "rank": "06f4e670e325560c2910a4ad4565d4d1709bbf7fa0436c3014aff0ad081fe5fc",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "sveltech/ssr",
+      "packageName": "@roxi/ssr",
+      "rank": "06fee027bad9420552444a9380f095a2ebca110ecfbff5c42d98ee55dc73dfe1",
+      "outcome": "releases_unavailable",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "lukemorales/query-key-factory",
+      "packageName": "@lukemorales/query-key-factory",
+      "rank": "07107c027a17edcbce01046fd408475eac9276f25c6c9238e33b337e01877723",
+      "outcome": "eligible",
+      "hashes": [
+        "1f3d5942f97fcf6a910bff13bb25810d1ec5cecf90de5ca7d5259a2fe0a5a530",
+        "28bd8653c669a9ecd2e9b976f370ad08dccfb4f115ac562e6622832044062a9b",
+        "c35057ce3085e736d663c6210e435e6312d93621d4db28aa2cbbd3564769482c",
+        "37a1dded61b558bfa34464d0825840eedc63466ecfd79f56fc88cd8dbdde96f9",
+        "58d21bfb6dd0a60593615788ebd9a53f893b901bc4f9702d530aa24237af2e15"
+      ],
+      "selected": "G026"
+    },
+    {
+      "repository": "thomwright/postgres-migrations",
+      "packageName": "postgres-migrations",
+      "rank": "0723a8e433868773fef270e45b314e99e740c067789921eb74700b7eba3f9e3f",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "emberjs/simple-html-tokenizer",
+      "packageName": "simple-html-tokenizer",
+      "rank": "073c3a60e062b96a370be26b52dfd110b5235eddbe92c4645cea22358ccc328e",
+      "outcome": "no_verified_interval",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "ZhouHansen/objectnotnull",
+      "packageName": "objectorarray",
+      "rank": "078950a2f7c7d70f1eb4cb5ce9423a913f15f8788e4bc0ad97a701fa75a0da68",
+      "outcome": "releases_unavailable",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "smrq/babel-plugin-require-context-hook",
+      "packageName": "babel-plugin-require-context-hook",
+      "rank": "07a248eb6ac382c9e32bf1ee9dc29afe1005061e2eb4a860c5963ff39db74147",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "sodatea/friendly-errors-webpack-plugin",
+      "packageName": "@soda/friendly-errors-webpack-plugin",
+      "rank": "07a3dcec5301de872d6ee2cc514af6e44b66ada1adb53437367a97c0b6c041cd",
+      "outcome": "releases_unavailable",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "garybernhardt/static-path",
+      "packageName": "static-path",
+      "rank": "07ac4920eef6030f90633ec7ecbce0e865c9c3ed3ae9211662c9990a3607298f",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "bsidelinger912/isomorphic-cookie",
+      "packageName": "isomorphic-cookie",
+      "rank": "07b96fbc6fb170581e1be6a7768999406e9c05cb80d007765b8bee6a2ae292c7",
+      "outcome": "eligible",
+      "hashes": [
+        "8c3e14e1d900cabf979eb5412dbcdaacca71d8b578ddb4c279a276eabdae5a54"
+      ],
+      "selected": "G027"
+    },
+    {
+      "repository": "jaames/iro.js",
+      "packageName": "@jaames/iro",
+      "rank": "07d6df30fe0a365ab857d3bf3a578ba88622f0936d29724028f2f961ead5b084",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "pompelmi/pompelmi",
+      "packageName": "pompelmi",
+      "rank": "07d952059be7b707852897af54bcc64e2d1372e738c75c2361c03a91df2dd4c9",
+      "outcome": "eligible",
+      "hashes": [
+        "5d0e1d98269403ef4df50254926b19f2568a0cd347119d289f9a296f303d7b26",
+        "55608a08390f565152b5bfe0163842af0eb5e9c0ac4bc30827bf7587c0eeef22"
+      ],
+      "selected": "G028"
+    },
+    {
+      "repository": "caching-tools/next-shared-cache",
+      "packageName": "@neshca/cache-handler",
+      "rank": "0818a930b15b9f2b9abe2f87d06b3ececc23246d8f06afcda53bf96931a5f433",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "norskeld/unindent",
+      "packageName": "@nrsk/unindent",
+      "rank": "081a741c7a44d448c8614704fdb087ef6583c38638be55ab9fa8cb2c4cdf22b6",
+      "outcome": "releases_http_404",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "eggjs/egg",
+      "packageName": "egg",
+      "rank": "08457dd0e9a2648d1dc7077939d455a3bb645321eb12c0f84549b73da3792341",
+      "outcome": "eligible",
+      "hashes": [
+        "2bff9206e153f57505ebd3353c4f0cbccc0725c518406bd7f729a67a4988b948",
+        "ae8b016696c1ae60ca57956f55ecb56a766c20fe2dad708d5db736f8ad7ace81",
+        "d1ab7e24207f96127292717cc10f4cbfac0a0e28b5d638f2df43225b5572c910",
+        "46b6d8434ecae249d12caee53eec8553ace5dca4c90abb49082169bcdb7a06cd",
+        "47c581bf2808f19a7770a2bae817d821e501b047e042c5ec35070aba310e82eb"
+      ],
+      "selected": "G029"
+    },
+    {
+      "repository": "RFS-ADRENO/zca-js",
+      "packageName": "zca-js",
+      "rank": "0853633d181b71b7b230b41db316be21fc602459d3d421fccdf975948e1edcea",
+      "outcome": "eligible",
+      "hashes": [
+        "cdf753891283552932c9cd54afb386da4913acd00bf30a3429398115cc29635c",
+        "0c9776330933380856dc60198c11a29fab4854c3d02a5c5340719266d38383f0",
+        "d10aefc343aaf744be1b310ac6c95c49211b032b5cdfe8cff3eeaa47cfbb1884",
+        "5b9b2a5ff83c3e7db691e88cceda34989d5cfdc50db374c73a7fa30322a6b7e6",
+        "5c51d3ae13053aca37e14ca355db185fe5c70aeb7b8c0a1c59ddc0606af9b23d"
+      ],
+      "selected": "G030"
+    },
+    {
+      "repository": "johannes-lindgren/pure-parse",
+      "packageName": "pure-parse",
+      "rank": "086d6804dfbfb622b6cc78d26f1f87b0b113e11854951cf41625b68291f68d4b",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "style-dictionary/style-dictionary",
+      "packageName": "style-dictionary",
+      "rank": "087d0963664ecbb5c4ace952a75399f99900fabcee7af1bed1b24221df1689a9",
+      "outcome": "eligible",
+      "hashes": [
+        "8d4ada6fe5fd58e98fc3bf2d7a87faa7e3c98c71f467373b647d287a009c9c61",
+        "7b51c128b06d2d5a7d7d6b22937f1f63cd8b0cc85f83013269eb04c7f2b4f475",
+        "9c4dbcd2d55f7f282c0007c88304de2a19fe7fe0a27209b1385ffd43ea35b749",
+        "04c53050b26ce251242a62a2e3c3e935a8fa24a3c3788b76e6e5aa955c96daaf",
+        "b9a8280c31b5b1b927f42fd8c0c5c5c02400ca41a5db5786699bd6d3fa850740"
+      ],
+      "selected": "G031"
+    },
+    {
+      "repository": "yobacca/natural-orderby",
+      "packageName": "natural-orderby",
+      "rank": "088a04e7abe7afb517eee0a6cbb74ce4306ec1fe43195da9618be826b5ae2dee",
+      "outcome": "eligible",
+      "hashes": [
+        "6413e1fab187f37d0cb94d2c637df979fa6f4609c687ef55f5206085e7f4e10f",
+        "82c8413233dea64b0a1ede8006e48f60b60e80050bfb920035278ea4ec51555d",
+        "5db7612ff873977a4a5047fbc360be73eead22cfdc9bb8c1bde7665021b7e96f",
+        "effb3a3bda4361a67d3168d1837f3c91ee0580e9ba3ca2fae29dec080218e744",
+        "49051e4f65f0408cceb0fda21cd2c47465d91e638d13d7d7d412a2e9fc1e9c50"
+      ],
+      "selected": "G032"
+    },
+    {
+      "repository": "levz0r/gmail-tester",
+      "packageName": "gmail-tester",
+      "rank": "08ac546dfac58576bc1f8730d239c42dfa30af59fd91e7ffadf33470b18effa2",
+      "outcome": "eligible",
+      "hashes": [
+        "cac3c9a9e17eed19fb48ab60f6d93adbfdccaa8d1214e7612c7fd2634e5a63ee",
+        "829dddf8e038e38b3ae11604a894cdef5b548669cac2b9f930592d0fa2f81535",
+        "cd678dbfc4ef7670b8988f7962f4c3a262f6e4a31821944b1a8a0509c81d2a3e"
+      ],
+      "selected": "G033"
+    },
+    {
+      "repository": "ethers-io/ethers.js",
+      "packageName": "@ethersproject/strings",
+      "rank": "08c74f3d8e7497e0d2b172ece8c8435192ee6cd2faa01544c3f6e689dad60f12",
+      "outcome": "no_verified_interval",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "NodeRedis/redis-errors",
+      "packageName": "redis-errors",
+      "rank": "08d1ffc24de6bf194ce08e98d0de83dfb896139eaafd041ac27970f487105389",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "architgarg/html-webpack-injector",
+      "packageName": "html-webpack-injector",
+      "rank": "08efe8761598060cdd07b64408af7b7b945e3a734706745e1f67f0a4536d0e7d",
+      "outcome": "no_verified_interval",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "openapistack/openapi-client-axios",
+      "packageName": "openapi-client-axios",
+      "rank": "0913d81e039d34526463364839948f0d72010352ef73d55dec187ea80d07e598",
+      "outcome": "no_verified_interval",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "lostpebble/generate-package-json-webpack-plugin",
+      "packageName": "generate-package-json-webpack-plugin",
+      "rank": "09187c4c20c347a8d1cc9143d7a7cf9ce51a8119fcb7ed88927e2afacfbc3529",
+      "outcome": "eligible",
+      "hashes": [
+        "0e387082f04cad030682fad68f1e780c083a790b6fece5af6558931c9982f7c4",
+        "7993e5fed56f50ac199a768fe5b97ba65c0bfbfbdab9ef12a15ef2bbc5a89034",
+        "06dcd491c8e796b9081b2e14ba9925d8f6bb4e3bc5130cb05bb6bcebf389e285",
+        "191bad663d960cdae5c08a022d7c782529a2d5a478c70c6c8e4be38d87cb1347",
+        "9b6af2dc60b4666e6faf0e0f1532043dd96ee3aa62f4682f09e0798a2ca35908"
+      ],
+      "selected": "G034"
+    },
+    {
+      "repository": "karnthis/make-random",
+      "packageName": "make-random",
+      "rank": "09324dfbc331f9332738c09095e88d18afe536f1b37622dfebe9147cfac48eec",
+      "outcome": "eligible",
+      "hashes": [
+        "0e8937a998b5987f3e6163557ae9309fa9dd96426637e23a1648f2fb25d0a24a",
+        "9f73a0de0f9e3c51e0b6753e6f2e2ee62755653d7662831eddf2d74445704923",
+        "6a9ac37b9b11e532b1ed2dc91131d93eebd4186685bfe9784b8178b479cd1957",
+        "7f6471a63eab4544787ab7ae361972bcefa4140feadfedaddcd883fea2830dca",
+        "b259b2a434f1d8471949d2103fd92b85d84cceb96869b27ad39fd76e18427e5d"
+      ],
+      "selected": "G035"
+    },
+    {
+      "repository": "ntedgi/express-body-parser-error-handler",
+      "packageName": "express-body-parser-error-handler",
+      "rank": "094f06ae760287cd7fe1183d664fbf96fbbbb99f54acdfd526161c6da08c5f4f",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "messageformat/messageformat",
+      "packageName": "@messageformat/parser",
+      "rank": "096ef2fe3f1a7ff92bbcff06ef4782cebb1e50d5d6f4f6872aa709a591e19e43",
+      "outcome": "no_verified_interval",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "scijs/get-pixels",
+      "packageName": "get-pixels",
+      "rank": "097a9d82567d34566dfe25eef6ab45c75c1ead9176628e23b8340d58126739f8",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "kriasoft/node-sqlite",
+      "packageName": "sqlite",
+      "rank": "097e74212547b259535551f58d011d01d2e01d50698c1a9ed9963c0f68127208",
+      "outcome": "releases_unavailable",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "rhinobase/hono-rate-limiter",
+      "packageName": "hono-rate-limiter",
+      "rank": "097e94c382adb0106eca1ca5264f7c29d3eea37c85879dee6e1d6e05124bf29b",
+      "outcome": "eligible",
+      "hashes": [
+        "218c053bd5b5bd1e60ca4106b56d49258faa5e59d65146ef0141ae951cb72226",
+        "0b407766942da9505b87d5d7afa9978cd1cb78acec218137b289966fc26ef6cb",
+        "d1932bc765f198d0821a819f5dc0100565a0fa3d5fc9c19719ff6611bcb29bee"
+      ],
+      "selected": "G036"
+    },
+    {
+      "repository": "standard-things/esm",
+      "packageName": "esm",
+      "rank": "098b40cdc27c2274d947f681aab10ef18550f7303fd6f7f2dcc16fd6105e05a8",
+      "outcome": "eligible",
+      "hashes": [
+        "966f945cde23e534f355db8f02b9a83eed9d73b61153d0443bedc901e0e0e289",
+        "b6fe78f4f9a1ef864d25047cb1901e7d69bb08c29893119a57d93f4103ea9731",
+        "60dfd79d7f7d8a851c5a31ca1d892f3534a837516634b8a9badaed6199c6991a",
+        "b14abec367d8242805b4bde8f7bbd92e7db5d9a987cfbaf7a086a3b28c2a5a30",
+        "3597eb5ba8ea7b6825e75fd7c102fc528b6b4974f8a42c1a1db83f882df3390a"
+      ],
+      "selected": "G037"
+    },
+    {
+      "repository": "systemjs/babel-plugin-transform-global-system-wrapper",
+      "packageName": "babel-plugin-transform-global-system-wrapper",
+      "rank": "099645335cd54ee59654c7537a759d30b47751aa60afdf13b6bb16e91eb97b15",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "rnw-community/rnw-community",
+      "packageName": "@rnw-community/log-decorator",
+      "rank": "09f83f6332974aec1a24a83aadb0a3d1e60bf5c305363f5d377c80bba9e94495",
+      "outcome": "eligible",
+      "hashes": [
+        "26b26522c519f10bf1c6f7f63e95de8c186d82ea7b5468e83c78cfd7211a993d",
+        "9c44a0ebdfe49cb9c7bb112037dfe18e392d316c87dfe120f9ff43fd341d28a4",
+        "d42c9b456b7e4724aa793d2ee44108a7cf360690a75f34d8e0066274a2f92839",
+        "b3c8c48ab075bc070b26b073cb74d298b73b47d426a32f4674117b352f7d1e75",
+        "fd6793fc15a558795c65ee4776214a402ce76396ec00d694dad7afb23a82998b"
+      ],
+      "selected": "G038"
+    },
+    {
+      "repository": "dmno-dev/varlock",
+      "packageName": "@varlock/vite-integration",
+      "rank": "0a0215f9e9c94f923d9a865e462f21fce48698916be15a536c9f442de6d9a375",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "p0vidl0/nestjs-real-ip",
+      "packageName": "nestjs-real-ip",
+      "rank": "0a0893cfdb7e238f5a86eefd8acca8aa17d6189d7ef52ba3d8faca17fb147401",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "comarkdown/markdown-it-comark",
+      "packageName": "@comark/markdown-it",
+      "rank": "0a3a979b2233586d2d178dccb992ffecdd517d13dcd3a9e247a15810f7d2b092",
+      "outcome": "eligible",
+      "hashes": [
+        "496c2b83badb34d7bc4bd52b67f24533b692de5c269b7d08c7eed1b996471efb",
+        "d54ba522c5650bbf7d78227a48635c76ae342678d82c64ae75931320f5672f42",
+        "4eb60d95733aa140ebf848550e4c6c6d7461731693bba89e994e272a695f75fc",
+        "5a3dfab84a97da004bee388d7aff106c9764a39e464c2eb561e000718acfa0f2",
+        "58dd108ac7e31b67139ca77b27ab05301c3f45bffeb0884a7ee3c56fdb8c40a6"
+      ],
+      "selected": "G039"
+    },
+    {
+      "repository": "codepunkt/webpack-license-plugin",
+      "packageName": "webpack-license-plugin",
+      "rank": "0a4bdf1c03934729c9757350e230e7af34e2c8a0b4d7c6592abd887006a79d88",
+      "outcome": "eligible",
+      "hashes": [
+        "b1a69b49a0b0409a3348f117df1e3bfa2da05db8c38fcb7142ae8a0dbb8804a4",
+        "10b9faf4a90afba18dacb745645765c3537ee871145a21aa81245dd99a99e1c0",
+        "292d394545987d5dac712df9f5600c370657311e54a31ef74026ad7f4456ac88",
+        "43c5f95edc58f7087a0bc4867e739d93487a3d80d99c494f90a0a0e4887e8c65",
+        "966ec2af8cfa41410b6790368b92ce1699cf9c61c26e16a37a7f95692fd483b3"
+      ],
+      "selected": "G040"
+    },
+    {
+      "repository": "birdofpreyru/csurf",
+      "packageName": "@dr.pogodin/csurf",
+      "rank": "0a656fbb286371b5e76651655e39395d994ed0d1c6fba5ed457cc8d3272ba6a3",
+      "outcome": "eligible",
+      "hashes": [
+        "36e6441e00441c399cf1a6753f9df8aac0804df88561518566179104b9ba3267",
+        "f13ec1c69af1db78f0cc22aecb325180ba7cf47a29d35c296b01f2e96522754a",
+        "714cc14b51ac513d903307e4bb05fd498fdf8e306dcd1fd87e37de2e7a315442",
+        "0fbd724ba9f8e4f0f445c6a83b0c2383a6fea701ae765e64fc9cc089fa85c5a0",
+        "6ecf3b6a91fe06421bd0e8a55fd833e72c3403a7951e3d4c18f68727c56deead"
+      ],
+      "selected": "G041"
+    },
+    {
+      "repository": "jedmao/location",
+      "packageName": "@jedmao/location",
+      "rank": "0a6db27c15a0e324eda8749e79703443c5fc231a04147725977171bb84f0cf40",
+      "outcome": "releases_unavailable",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "ShaderFrog/glsl-parser",
+      "packageName": "@shaderfrog/glsl-parser",
+      "rank": "0ad931cf87af41ec2954bd4fc72d5fdbb8c5235bf8bcc261e6570842f17c7097",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "theupdateframework/tuf-js",
+      "packageName": "@tufjs/canonical-json",
+      "rank": "0ae9c87f7bf297d158941c8f303c4b39c732559c0dc9d9b406b96e3c6f3e79e0",
+      "outcome": "no_verified_interval",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "havsar/node-ts-cache",
+      "packageName": "node-ts-cache",
+      "rank": "0af1a93eb6ec7eba4176204f5f7f187605fc5b3ad46a1e2eb56c04212dd2069c",
+      "outcome": "eligible",
+      "hashes": [
+        "a4c7e5244fad2e8b4930902d42512eeee78009e958d6620ec1a62d73261a210d",
+        "1253342f3215738cba7ee2fcc7bd245c02c01583bd3dd74fce807dab93e06dbe",
+        "d719ad5abaadccb51bd310ea7dd4b6e05aab77b0d33f54fccf7d17480532f832"
+      ],
+      "selected": "G042"
+    },
+    {
+      "repository": "igrlk/storybook-addon-test-codegen",
+      "packageName": "storybook-addon-test-codegen",
+      "rank": "0b05305fc71ed4ebf6902156ccfef6180b92c2eb9e6b4516818eb9bce0700738",
+      "outcome": "eligible",
+      "hashes": [
+        "d6216a473aa11b30bfa074f25b36251c80514587d8039fe15e592f4cb349b808",
+        "cb0056a0982aa279f78b157cad1d3acd241a184a01124e6839df7d8eab5f80a5",
+        "17c26d3efd13f9bda510b2bc21abe109b225eab8d2069570571e4570a26c403d",
+        "9a3ca5d91b100da562870e02c3ecccb90c0aecad544228733ebc58933faf0886",
+        "b95eedf39aa2e7357a73ff38f60ec37e1146d29b31a8a146bde7373138f148cc"
+      ],
+      "selected": "G043"
+    },
+    {
+      "repository": "Dwlad90/stylex-swc-plugin",
+      "packageName": "@stylexswc/rs-compiler",
+      "rank": "0b1d37117b9bda8706f2432a81897c47399dd04550e1cc8cd4769124537244af",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "benjreinhart/secure-password-utilities",
+      "packageName": "secure-password-utilities",
+      "rank": "0b6b113453273e29141573e64176d2f6489be4827a32cddc62f1ae92a35c607c",
+      "outcome": "eligible",
+      "hashes": [
+        "718685376bf0da326a4a431f3d66e63aa3e2e6699b96cf4f4e3737bfec0b350e"
+      ],
+      "selected": "G044"
+    },
+    {
+      "repository": "palashmon/acronymer",
+      "packageName": "acronymer",
+      "rank": "0b72d4993a85040991e2dc8b3d1ab0ad78daa5143006afdd0577b15c17bc6f5a",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "agirorn/yardman",
+      "packageName": "yardman",
+      "rank": "0b7c99c96398ffbb5d338e1d9b572dc5a0761b2212ab9ccfb09a34aa7f1970fa",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "puruvj/neoconfetti",
+      "packageName": "@neoconfetti/react",
+      "rank": "0c3c808c901c571eb1f710b93fd592ae53f2ff471d04dbf3bb21344a2da85ba2",
+      "outcome": "eligible",
+      "hashes": [
+        "01ef754204e4078a110483551679d1335e0d5aa41874b0309b4f45c70471ef5a"
+      ],
+      "selected": "G045"
+    },
+    {
+      "repository": "racker/node-elementtree",
+      "packageName": "elementtree",
+      "rank": "0c43f01eeddedcfa89dc35222c23d88caba03d58fd995e98cc816db3e122d998",
+      "outcome": "releases_http_404",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "moshest/next-client-cookies",
+      "packageName": "next-client-cookies",
+      "rank": "0c5e7096f94fecc92b54846d60f23afc8890b106b40119798aafaf54a33dcd9c",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "antithesishq/bombadil",
+      "packageName": "@antithesishq/bombadil",
+      "rank": "0c60668f2c02ff9e0124a6a2f71a436d59528a52b9d5235c9c06105765edba52",
+      "outcome": "eligible",
+      "hashes": [
+        "4c0cf5e5343a2f2518a34c12c8f971c437e4f988bb406b3c7ed8985babd67e0a",
+        "a4494fa0b911d96f680c5f1af101c0cc33bcbf725f6ddc94d67aa8d1615afa34",
+        "37764de3492e18c2f78969ff0e8c1d86eeed49f4fd67fd7da96a99a3ceeae1c5",
+        "1c24eab6ec7ded8013e2970ee6c2cd86c2f958c8d033efdc18d613da581660c2",
+        "3fd9fed1aba5e7f2a17fad43187bbc45e43f6d6477f0c0575e5657abf974c650"
+      ],
+      "selected": "G046"
+    },
+    {
+      "repository": "skratchdot/react-bootstrap-daterangepicker",
+      "packageName": "react-bootstrap-daterangepicker",
+      "rank": "0cb91da5afe8f5cae973491f1c56a171139cae68fd984d07190c3dcaf8974e49",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "pkosiec/mongo-seeding",
+      "packageName": "mongo-seeding",
+      "rank": "0ce1175b737d3e7afabe13407fa06fc543f6abc8c0b429b9ec4994e145416e2d",
+      "outcome": "eligible",
+      "hashes": [
+        "83d38965cecc60c158ade6c8ba97bdb49cdf0b63eea40d97716bdda978d6e272",
+        "9aa1e7ea31fd90eb0c660b14afee416d90e44e33f6cd98dacc5f211f6654f238",
+        "d9178100f12f1d21216b666d30cc64e084c681ff6a20951861839c5f414fc04d",
+        "15ac9bcb45dc7c3aacff0b74d9bcccacbbb9433fbfecc451b3ed6dcaea804a21",
+        "3e43e6392aa21a9c6360ee6c17305c24e167f3ba1db5be901a778c23fc500baf"
+      ],
+      "selected": "G047"
+    },
+    {
+      "repository": "pbojinov/request-ip",
+      "packageName": "request-ip",
+      "rank": "0d1d79106e5b6ac6d4ba557f7e0cfcdaec07a63a8eec8e50b3bc0fd3854fe626",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "abetwothree/tolki",
+      "packageName": "@tolki/str",
+      "rank": "0d2bf5c777e0cabf28517d5bbaeb0c6cdbf58db6c9ba1f18ea4bc47999aad6d2",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "sators/react-password-checklist",
+      "packageName": "react-password-checklist",
+      "rank": "0d4977529fa878d3e42ce18d636d76d4a90b12be96e4e8938e4a8a24bb4d06e0",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "natesilva/snowflake-promise",
+      "packageName": "snowflake-promise",
+      "rank": "0d5010c333d251f2955cdd8b066dac6dcaea9884df041f99765c05496556277d",
+      "outcome": "eligible",
+      "hashes": [
+        "863db2d4c4e83f85e00ec5465a2982a9c943e0eedefdf362910c3a61828d9ca9",
+        "f8f2f9cf3430a50fc33e5cc2393fd0fae79adabe5c79208594e0b5fc1eff2185",
+        "d606ce46c29b0bbfee4ed88e4a6fdc1d6b59b2d6ae33a54181b60e4eebc0c694",
+        "1796dfc4fcca9a6f65cca23e805d3f0fa438bd26aa5856801cb233881fc5fc1d",
+        "fcbc34427f6aaa67963d269e6bc3782fb0c417cb1bf6dde1856a42e89d95aa78"
+      ],
+      "selected": "G048"
+    },
+    {
+      "repository": "wavded/winston-mail",
+      "packageName": "winston-mail",
+      "rank": "0daa48bcff91b5fbd25ef51207ab28c7d8e681c36312e00fad3175feba2dbc44",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "bendrucker/postgres-array",
+      "packageName": "postgres-array",
+      "rank": "0df46d4538a66736c80989cd0e80168fb359a5401e3b180bffb5962ccad274ad",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "krakenjs/beaver-logger",
+      "packageName": "beaver-logger",
+      "rank": "0df820dc528682ed2b166a370f187d344fc6c145a531f0227efbfc39bb6f66aa",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "bcomnes/npm-run-all2",
+      "packageName": "npm-run-all2",
+      "rank": "0e17c4a5843523bd122967599e34292514da86fc77184518ddf2320ce40bd630",
+      "outcome": "eligible",
+      "hashes": [
+        "452a95842d931641e899d996edddf776725c0a2aa2ad33cedce5333b11b2dc9c",
+        "89947270eb5d1da51f66b3ca5affb1a48afbf21054113a3264c716be9aa4bb30",
+        "573dc8b401357a3a7189900a5c96329131acdac9b6426e24e56154b3b672e68a",
+        "59114127bb9005d3ce19ac12999c4430c9dd07f9764f0574295715579ae8e3cf",
+        "9e317f3a814528ad9e20e5bbeca97a4fa5c95b656a73c89b84d0c8cf10b1dea0"
+      ],
+      "selected": "G049"
+    },
+    {
+      "repository": "devframes/devframe",
+      "packageName": "@devframes/hub-ui",
+      "rank": "0e1fedf7aef97a41eaddca22585197a6924189d136b1146f551faa2aa7ca478b",
+      "outcome": "eligible",
+      "hashes": [
+        "9cf625a65806727302f0f1213c1efc4fcabbad483c331fc2fbaaef4c579cada6",
+        "ed9e6dd0107352b213744e4acd7688a0c381efd6f90bf14abcc4e384d1d059e8",
+        "9f161b6856407228650c69545bc660f8735012faeffa7522eeb042e7976373e9",
+        "2678e9732025606cc8b99fde9501bb696475fd3371237d396bd95187c6821245",
+        "1ffd810d4f6413f6d382d6a95ae02aece4072efc53102a525a35403494467a8f"
+      ],
+      "selected": "G050"
+    },
+    {
+      "repository": "LinbuduLab/esbuild-plugins",
+      "packageName": "esbuild-plugin-copy",
+      "rank": "0e2119e139248b838ab4f60d8240167d1b8d1d61f82572d0c4d63933615628d4",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "keroloszakaria/wakeb-utils",
+      "packageName": "wakeb-utils",
+      "rank": "0e2289f310ac4edfa0ad86601a4c37a85676f792f7a3ef07383406fc21a7ad75",
+      "outcome": "releases_http_404",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "palantir/blueprint",
+      "packageName": "@blueprintjs/core",
+      "rank": "0e22c9efdd2622df8dd014cb9e00b813d77afd183b518f365410761e78b62e17",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "hyper-expanse/parse-repository-url",
+      "packageName": "@hutson/parse-repository-url",
+      "rank": "0e2f93ffd061d9fc7b2a799c8970fa2bcb4868a145c3eb2c8d4882a29ed77f73",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "mhart/fetch-to-node",
+      "packageName": "fetch-to-node",
+      "rank": "0e3424c0a1b17ec51e365d9d659406cf3fbb2342cbeb108ad2b511b509295edc",
+      "outcome": "eligible",
+      "hashes": [
+        "7acc66196db83e7344f29b98a97a61803c60006a893aa7cc48702d159c8bd808"
+      ],
+      "selected": "G051"
+    },
+    {
+      "repository": "proteriax/node-fetch-cjs",
+      "packageName": "node-fetch-commonjs",
+      "rank": "0e502c26af017a7026c5d83567ca39c2ea45f32f69550bd317ff34b7dcaa471f",
+      "outcome": "releases_unavailable",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "inspect-js/hasOwn",
+      "packageName": "hasown",
+      "rank": "0e50739996eebd0ab3eca05a549aca0a94f4266d7f5d3eaef80bc5eef8a7bbda",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "rharkor/caching-for-turbo",
+      "packageName": "@rharkor/caching-for-turbo",
+      "rank": "0e71e941df009e1c47d5829398506ec9f98f748d994f63b84c7861f25772fb64",
+      "outcome": "eligible",
+      "hashes": [
+        "55fbcea8596e4306852ef1d3a3a59b2d1e1d0109cdbe947c0287cd5f04304e4f",
+        "42bd1557a195e3face0c39011eccde3c8e9a714ac34d41e8ae34ad96d630b114",
+        "419ae8294ee08a1c5ba66ae33e9c67b287bd1d7cc926317302edab61112df0e0",
+        "66d26b84711616d572f0b984119000631ed1ae4af15f4a56021aca443695f15c",
+        "e9405bc9b532f36bfb9c3ccbd34393cfeb279178d55ff8b7f4561febfd8fdd11"
+      ],
+      "selected": "G052"
+    },
+    {
+      "repository": "OpenAPITools/openapi-generator-cli",
+      "packageName": "@openapitools/openapi-generator-cli",
+      "rank": "0e901793018bb2fe021292b80814b6a7711fd84f19f49b60b946eb226a57beec",
+      "outcome": "eligible",
+      "hashes": [
+        "487d0eb3de63c29e08165037b4cfab50ce6e5be18de530947def09b53bbf9995",
+        "f09e36ac381e0244fbb93bd7872e0ee21a610febf5bc229d432fa3de98fe51fe",
+        "9a60db06ca1258a4c350fb509c41099b473009d182aeb27824e7461a3cd2ca3b",
+        "c5a8e47f08baa37fd501826a4b8e7b1b851e90c20c8b98c2f1637b5f1706ff95",
+        "fa8eb8aedeb2e299eeeb04c5903e18f17870dbda175aed9cf0885a4754dd9579"
+      ],
+      "selected": "G053"
+    },
+    {
+      "repository": "mozilla-frontend-infra/react-lazylog",
+      "packageName": "react-lazylog",
+      "rank": "0ecb062df82cedf5986a66323637efd816a458d16dfd1624b4c175273ae448a8",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "Inist-CNRS/ezs",
+      "packageName": "@ezs/strings",
+      "rank": "0ecdb0704b0c99fb4139f12efb85088998be904ac6a0263104ce9408cf058e10",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "pascalorg/lingo",
+      "packageName": "@pascal-app/lingo",
+      "rank": "0ecfd2be3d0a6e544616887af94451df5480815328871d3306a46fafeb413979",
+      "outcome": "eligible",
+      "hashes": [
+        "ba2bfbae674871bf8144c2150db8ad0ac9546130a2509d20cfdd8417981afad7",
+        "736c33f2f2e7af0708481a9156a39c97228d976e9264b7103d7ab98dc7d53212"
+      ],
+      "selected": "G054"
+    },
+    {
+      "repository": "ota-meshi/eslint-compat-utils",
+      "packageName": "eslint-compat-utils",
+      "rank": "0ef8ba889336c93f5087a9a7a55320c8f8e67c2335c7f7860f7014bd9192b72f",
+      "outcome": "eligible",
+      "hashes": [
+        "0296a93f3106b68a419e75d08c80fb40ab0832875e3d3e461da6efedc76b3ce5",
+        "98ce6d88bba0ec9abb29c9222e52807266d065973cfc27e3929baf9af5b77e1a",
+        "1d3620201188bc15c8827b9305eb49439e73e367dcd14108f476dbb33da160ec",
+        "315a84bb98989eeb43c576bdb82cdeb6f2a4ef4624e62b35fd33af3bb7bda62d",
+        "e4c33c851edda58b8f314975bcabfd0524a19d595abde4cb759790c325511fa9"
+      ],
+      "selected": "G055"
+    },
+    {
+      "repository": "pact-foundation/pact-js-core",
+      "packageName": "@pact-foundation/pact-core",
+      "rank": "0f13cd88c629bc0e34cd147aea46a09dcdf35f4c7934c7211a876f67da047056",
+      "outcome": "eligible",
+      "hashes": [
+        "dc0dae9cea229068298df7a7e8b0fae3f0c432c5b743996d9eba3cf26b01ceae",
+        "520a01007e6b921a424667d72cb5d3b91cca86eb3f8d7d5bfbf1c851404d2fc9",
+        "053bc2254f5f39966cca7517c74d724c554c7924f05703fe488868fb2bd31c03",
+        "861df68dc6c65ea0062c52eaa6529fb2937dbb76b51cd38d48f28414aab89ef5",
+        "969ce5a06279a475611e4a50ad48d44ef439340967870af3261d0106dbf36ec6"
+      ],
+      "selected": "G056"
+    },
+    {
+      "repository": "aelbore/esbuild-jest",
+      "packageName": "esbuild-jest",
+      "rank": "0f42d958ea7ac58fc16815c87f6ae5c0879e77cdec3b06af1e91a4828a2d1093",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "e18e/eslint-plugin",
+      "packageName": "@e18e/eslint-plugin",
+      "rank": "0f45b03e45992c92ed32d18877ed4b1fae9635f2630e4856dcdedc599ce3986c",
+      "outcome": "eligible",
+      "hashes": [
+        "a3dfa032e359d1b6044c84bd3bc3f596301fdce6ce6e7e509c02e5f18727d3a8",
+        "36af75dd000b8b5cfb811e92ef8ca92c090091d91476e66ab8c48c91ba4a30cd",
+        "c1006dd087bb7d2e1c29105201574b8514b9771884aa1664c1539d57f8b2a6e4",
+        "2557334add6e0a4be2976a4adbf3fe2a35d853ad3088cec291ade722ec47989c",
+        "2857ab2bd3756259dc8ab90ea6321e64ddaee5ea62a74b17a10595bc25701f3b"
+      ],
+      "selected": "G057"
+    },
+    {
+      "repository": "decaporg/decap-cms",
+      "packageName": "decap-cms-widget-datetime",
+      "rank": "0f5b7aa3de0a584ab2e412e065761f7e4300bc2ee0395de44a04655c6d00ebde",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "shakyShane/tfunk",
+      "packageName": "tfunk",
+      "rank": "0f68620c3555d07b5c67460b51cc767c2f81c604b5ba0fcd19e3293a09cff30b",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "gildas-lormeau/zip.js",
+      "packageName": "@zip.js/zip.js",
+      "rank": "0f8ce64363a6bfcdf1a87e967e026a6fcea3cd8b5cd341c728a24818ae433a81",
+      "outcome": "eligible",
+      "hashes": [
+        "30a9dab3348a20ba245d676e9232d9c9a8dff94c5c8fc8a10a69adf144307e12",
+        "9eaf1fe682a7558b3aa42b79ae24bf55f9a7c2c354459c4e24c759bd329a42c8",
+        "5b717a5ae19b826658ca73ee3008659a84ad9a675a39ea0f68caabbc25b9c64c",
+        "7a63dbce7bd2ad23ea33bd519f53a4cd4a20c45ddd510a8a8d6dc216eb5f5288",
+        "4f901d90f5d1cbf329284f749a80861e7d020a2f9cd7a00bcc402e763d90dee1"
+      ],
+      "selected": "G058"
+    },
+    {
+      "repository": "formkit/auto-animate",
+      "packageName": "@formkit/auto-animate",
+      "rank": "0f8d378a9e5f20b9ac3dea4aace1cb7ad0bd030f9b088d7b1d891f969e037f3a",
+      "outcome": "eligible",
+      "hashes": [
+        "35e695cf910e05688a9bd56d01a3b5347cc6e704ae978fa7006f129503c6ea3e",
+        "5f8659a21aee6b6e202cdaf5d2d84e417a5720b1cea2e62a6934b40a45665281",
+        "b2244d767d549dffe3ceabf7cc7b546aa145bfefdec95340411dd5853144411f"
+      ],
+      "selected": "G059"
+    },
+    {
+      "repository": "barbajs/barba",
+      "packageName": "@barba/core",
+      "rank": "0fb11bef8a2cc0e1a5fec583222b0da2bbf2a28d6431c73b00e6e063e6739c9f",
+      "outcome": "no_verified_interval",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "xn1cklas/tokenlens",
+      "packageName": "@tokenlens/fetch",
+      "rank": "0fb44b5988ce2ddc9e28adbb939f04579b532d88889deaafb4f0fa798069db86",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "hoangvvo/next-connect",
+      "packageName": "next-connect",
+      "rank": "0fd1bd9d2ed63809ebdcf0142c2d90a9dfbfdfec083ce9f62491c0cb20c309fa",
+      "outcome": "eligible",
+      "hashes": [
+        "a228ba3027cf56367c3ae4436feca493a2ae0e1e14edc3b3564ac6eca7342a62",
+        "5a7c76129a9b66b7d809bf294df96bcd5ef0ce335f1588a082daec5b5bc49eae",
+        "804bd42c2d6b1dbbb6316e64c1125968493fd994bd7c36fa9e3451d12e0740eb",
+        "1610f6136617082846e3d3257f815a5fb42cce7a56d79ce536fcb54c912cc12e",
+        "05c08f1d6616770f0fd5dacaa26d6d580f37e9bddad96f6bd1c47e2cb4bef3f3"
+      ],
+      "selected": "G060"
+    },
+    {
+      "repository": "dword-design/package-name-regex",
+      "packageName": "package-name-regex",
+      "rank": "10253731f60423b0c8a0802f74d3d3150b42be0cf620230c0f39d5f2c14386c5",
+      "outcome": "eligible",
+      "hashes": [
+        "b329d480f0002c48c5707a5e96404b278cc252ae2304413849bce6d6d1acefda",
+        "542efa7b08fba3401e91a6d92ea91cbac666327517bc52275f439b6fa913b2dc",
+        "96711abaa9214b9c5a36462adddb667ecb3b57f0a9235e8cd274078948fade07",
+        "1eb8bfe4b0298078c0b38110d3af4919ca248d5d23cb429bc6b0c1c9b1f2a8a5",
+        "951e34b8a5b01947a90f2bc7bded49b8b7c5b57f58c1c3a8330573f2dc4b78b8"
+      ],
+      "selected": "G061"
+    },
+    {
+      "repository": "googlemaps/google-maps-services-js",
+      "packageName": "@googlemaps/google-maps-services-js",
+      "rank": "1050461d3dc899a36c7b2e41c20bbd15b108aa8fb9853208b6a716a42774e3e4",
+      "outcome": "eligible",
+      "hashes": [
+        "bc7ea60acb8fda42578005d85dabc053a8af53a209d57daff1d7662a24ff78ca",
+        "ba5963dc91623425149a6e77a6ae9cb64e84f245e4c26473ff0fbae61e803288",
+        "4428cecd4adc47e70e9ccdb3808ebff09ba463cbda156ec5c1a4829c8ce33685",
+        "86e9943fdb5ba93bdc3f031025ca067496a04344b4e74c159f01f213110644b1",
+        "7098be6c78748d92c252b2748c2e88259577549bfb2039421fadb15806c69009"
+      ],
+      "selected": "G062"
+    },
+    {
+      "repository": "ForbesLindesay/character-parser",
+      "packageName": "character-parser",
+      "rank": "1055f496b44b33d3e3bed777c9d16d947f651824a56e44e494629432c2e27da5",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "hunterloftis/stoppable",
+      "packageName": "stoppable",
+      "rank": "106e7942d0b3d632fe2f8328b867c0bac37b93a46b3ee80e3bc898e02c6910e1",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "zitterorg/illo-hic-voluptatem",
+      "packageName": "@zitterorg/illo-hic-voluptatem",
+      "rank": "109a97d4b8ecc9b51ac56e19f4d2d471d29296c21dd5bbca7ce4cd4ec683bc69",
+      "outcome": "releases_http_404",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "duckdb/duckdb-wasm",
+      "packageName": "@duckdb/duckdb-wasm",
+      "rank": "109b2466aff19d83826c05906513746af06ff6275372b9e42075631578574b18",
+      "outcome": "eligible",
+      "hashes": [
+        "c8b65b5e3c85f7dbda5e9952d291745b5baec9c06decaa79effdabdc6377ed19"
+      ],
+      "selected": "G063"
+    },
+    {
+      "repository": "kryops/rollup-plugin-gzip",
+      "packageName": "rollup-plugin-gzip",
+      "rank": "10a0237ac9d5315a68d01cc13d8995ed77a40792d63817e56e9a5080eaecf5ac",
+      "outcome": "eligible",
+      "hashes": [
+        "34de2ec0803e10ad9ed1c24e388a2a251bfaf9430309a2e0b36456060ade500b",
+        "a971ce44ebebb38bef09be8e0661aeae8396dc84d55d119ad545f56ebdf9bc1f",
+        "3a5a8614365c7faf9123a2ee6e3054b935b55eead1c21a119ac41013d394d913",
+        "e0ec7f5ca233c573d0eee4f0145dab6ba6b08c83b31bf356a4e4e3e9e290d2ba",
+        "946df886440f6e57ecfae281be47f11ccd468f77a05169e17ed3f5cdff2ba0f9"
+      ],
+      "selected": "G064"
+    },
+    {
+      "repository": "starak/node-console-stamp",
+      "packageName": "console-stamp",
+      "rank": "10a80bb21932fd70b1789aa3725e07c1cb2f858297dedac838b08a78872fae0b",
+      "outcome": "eligible",
+      "hashes": [
+        "a9387896ef8e942c8aa781ae402bf9d7785d9c88794e33cc93d5477fd00b0f31",
+        "0c1865e150da0a973929465d9c17b8db5e912e07ecd4927ad12f4bce3a246487",
+        "463819a46828e74f97c56649cebf65868442483ea63ed5a3cac8bc7271865178",
+        "7bb236f3ec152d4fba4bbcd0dd2af7a7545f3481b87fd4246573f8de31ed1eee",
+        "923811068de9511270af7c7fbff6ef44a49c6df29557642dceea1e895fdd23cb"
+      ],
+      "selected": "G065"
+    },
+    {
+      "repository": "fiznool/express-mongo-sanitize",
+      "packageName": "express-mongo-sanitize",
+      "rank": "10c11552a01e97b014fea87c07ce0804fb9c0111694e2505b21290497199b5ab",
+      "outcome": "eligible",
+      "hashes": [
+        "1a3987509858331879a0bb0fcc1e4b930a2777f48d66069b2b9bbb21768b06fb",
+        "34c487a8fc61d1bd82f4ca108daee9f8808ecdf1daedb00bdb4933c32c6e0f42",
+        "21aab3ad1fe96c7d06c016cb1cab39448d3b6ef803747a24746ce6d3d5fa167c",
+        "9cc2a6a13cbce52c8c3f198fb49f0d97ebb965d25ddc73c9e62821cc0c0a1dee",
+        "cb0ddbcb9af88989291cfc6d0f1769abeda484c28b39be2445538fbb223fd0f4"
+      ],
+      "selected": "G066"
+    },
+    {
+      "repository": "koodikulma-fi/dom-types",
+      "packageName": "dom-types",
+      "rank": "10d789a9eb22092eef330b35ccfeac58c43b67b05e561e0c8b75e00a201f58c4",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "aklinker1/webext-core",
+      "packageName": "@webext-core/fake-browser",
+      "rank": "10ed7fc63bacd5fd241701e636ba6554a511abd02ac058237161876f9c580b29",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "kyldvs/ast-types-flow",
+      "packageName": "ast-types-flow",
+      "rank": "10eefd0abe55897902b27006656e50ba2b810e76e62926951db6bab5e5d431b7",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "craftzdog/react-native-buffer",
+      "packageName": "@craftzdog/react-native-buffer",
+      "rank": "10f08042ef7097654976a9cd41401b3efcaedbeec75d2cebe0355f4577ef03eb",
+      "outcome": "eligible",
+      "hashes": [
+        "6d220cfabebb7cc677349a08d7b68ff90f5fd27e297e7c33a649cc2b6bcbdbee",
+        "42e1ccba983fe88524a08915a5ec4a2964500ef853cc7b283072c37fe36b3e5d"
+      ],
+      "selected": "G067"
+    },
+    {
+      "repository": "kuitos/axios-extensions",
+      "packageName": "axios-extensions",
+      "rank": "10ff403ffb7c8a63b040f2ff38988f923474fe67fe6fa71bd82d0b079b5b6096",
+      "outcome": "eligible",
+      "hashes": [
+        "302ebe76c2bc09dbe986788e178f9ccff1f91446effc535178dfbe67d55c543b",
+        "6d109721c9c6b5f226266c04be5555b55e3ef9c3a79a9561c52112262bd22191",
+        "dbf8aab63421245fc0b45b31a134c7942b82609bfbcc06c65c127a7f7ec9dbc0",
+        "cec63e5f7fcaa2737b9ed1e3a20d696226bbf67f07bc392825b52da9fac131b2",
+        "c0ce3ea0cdd3a6cbc1d4aa1f18a31766ef17868089a3a3afb406f4fb948002b8"
+      ],
+      "selected": "G068"
+    },
+    {
+      "repository": "dreamyguy/validate-color",
+      "packageName": "validate-color",
+      "rank": "1105be951f4cd85773650ec87d3cad89786216e2d67e42fd51eee042151ef71a",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "RSeidelsohn/license-checker-rseidelsohn",
+      "packageName": "license-checker-rseidelsohn",
+      "rank": "1113074f60b14b9d8b9bdd0130272952ed828536729d636c5eb7406b07b5b994",
+      "outcome": "eligible",
+      "hashes": [
+        "ed34ea7d975e491aae1004e46b094c3cd32175a466de5a66d7465ce2f12d08dc",
+        "af7b8bfb73446955138a4e899b9a22fcd9760e13a095721b2e87b7bd7847729e",
+        "25ec13ee732d820f5e1cfeac1f23efe1a2755a1899aab4212dd05ae8def22548",
+        "0502c270808e1dda77fcce9e5a7c63ece876e6419f1093c977fccbaaa9d7bec6",
+        "9e6a78d1eaabfdcc2548ca90616464cf9185d27557acf58600b10850c54473b0"
+      ],
+      "selected": "G069"
+    },
+    {
+      "repository": "netlify/build",
+      "packageName": "@netlify/zip-it-and-ship-it",
+      "rank": "112e2ca83c5b122a75c50054762e6816c9ac7bc3b7b3790d255e5cbb656ecd4e",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "invertase/react-native-firebase",
+      "packageName": "@react-native-firebase/app",
+      "rank": "117a96d876fcab16b5c9f79c88530d966d4c5461fb741b9f9465b151cff12a3f",
+      "outcome": "eligible",
+      "hashes": [
+        "324fbd3b578b8e14e5e292a2d14976a46121be68f31ab5eecf7828c6825cc22d"
+      ],
+      "selected": "G070"
+    },
+    {
+      "repository": "metadevpro/openapi3-ts",
+      "packageName": "openapi3-ts",
+      "rank": "117f1dcb84aaf9e683fd710efaa03a72023dee5387858cfd39be19597ee4e2f6",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "bevry/domain-browser",
+      "packageName": "domain-browser",
+      "rank": "11896aaaf9b280a15b50c6c6ee416c2e5458ea0e9ab4663e553f7c2da39bb4a1",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "Psifi-Solutions/csrf-csrf",
+      "packageName": "csrf-csrf",
+      "rank": "11aaef581f3c0f7643bc6a21e77a5c8d67b5a3092a670bf8824a1375898ad516",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "digitalbazaar/forge",
+      "packageName": "node-forge",
+      "rank": "11c7e8fd675f538d1ac60e17843712c9fd1befb8c8f75f2c33a29b8659e7f701",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "WalletConnect/walletconnect-utils",
+      "packageName": "@walletconnect/logger",
+      "rank": "11c98f873822c78ce13822513b3b8d57e55e7784ad12950339c1bc12d74af417",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "framework7io/framework7",
+      "packageName": "framework7",
+      "rank": "11ca21339781ab9f3b44dac71509047ed888f0e9f08e6c246c14615ba4f51669",
+      "outcome": "eligible",
+      "hashes": [
+        "abcbcb389b8cbda70f54118181cf0db09d09263e89dd707cc0edf5feea64b658",
+        "2f39dfdc5a85835946a122c5b4457761a438b08edcda03c3f4e527757d18d869",
+        "5ae6762ae6cc34b8ca67575fc43227531a73ea7175f4ca38d08234a8e79cbaba",
+        "b8ea8435c2ce7123a84ca60d554483a438ac87fc38e3b0c44c9e6cf5a48b9527",
+        "a12a4daed81456cc294096312f2545b3fadf35ee321691124df20942ce850a62"
+      ],
+      "selected": "G071"
+    },
+    {
+      "repository": "emilkowalski/sonner",
+      "packageName": "sonner",
+      "rank": "11cb07a240a17232d7f5126d5d75ccff81509e9fdbab1f4a17298aab586258b7",
+      "outcome": "eligible",
+      "hashes": [
+        "8cb14b7cdaa38bab4ed0a61b8074fb77165220bb5bdd351b527ea5feabc7117c",
+        "4e7fbb45e3734b94b7f6b9abce4241a5d3b8d07118cb14bdb184f532066e187e",
+        "9d2347b15947c0d3dd6c3f5ce307f377baed9800b978b2e31bff9e53b5ee194d",
+        "2389be864d1f7ea9b972c5b48d5729161ce0c3eb33da0883369c72151d690b8b",
+        "d124270e1b095da226482aa50153b0030c989e37a36b445002672a2bfe28c90f"
+      ],
+      "selected": "G072"
+    },
+    {
+      "repository": "tonix-tuft/moment-utl",
+      "packageName": "moment-utl",
+      "rank": "11cc9e365feae05e9b724af56f09707b1047c2eb4c89340c6eb474eedcff430d",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "jackmoore/autosize",
+      "packageName": "autosize",
+      "rank": "11ce195d0d82130857db6d0019690404572156e0745597c093a5e283d731e66d",
+      "outcome": "eligible",
+      "hashes": [
+        "7d020f45e5503226c46ba70b9d2273acd6f73c361185f45293864d18c9dcbedc"
+      ],
+      "selected": "G073"
+    },
+    {
+      "repository": "Benzinga/lz4js",
+      "packageName": "lz4js",
+      "rank": "11d292e5d203ab9d563370653ecc364efec48c99751e34219928c66d96d0fcf8",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "xnimorz/use-debounce",
+      "packageName": "use-debounce",
+      "rank": "11e8998aa45737db663f2ac86e2187edf94a321de64d7655f1124dc48bf51ba9",
+      "outcome": "eligible",
+      "hashes": [
+        "9de1eb2eb633fffaddd621d4d1e8c5db6e942539fac99833b86c879e4abe2bd9",
+        "4cb970a31cbca3b4979d9712f2e5aaf39a57ca605f27c40036f966075b11a6bb",
+        "b41f9b5884b8abea6afec76fff0d9a72e2b3c93caa490f7c5271481dd0e8dbc0",
+        "1d3a23da0005af50c01170192bc77b3cdffca9af4f7068a0a205a0518c385eba",
+        "604eb39110fffd0eb9aa8f82edfebf51955f719e26e02d27c1867004c47fea49"
+      ],
+      "selected": "G074"
+    },
+    {
+      "repository": "jercle/yargonaut",
+      "packageName": "@jercle/yargonaut",
+      "rank": "11f518cd3d59e73309764fb035937591aa34576aba63ee0dd58c52ed3567b5a8",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "bitcoinjs/uint8array-tools",
+      "packageName": "uint8array-tools",
+      "rank": "12309d88b871cd80d7215fa8a50fd8baa200f22a7642ec2ea854f25ae236a42d",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "aleclarson/quick-lru",
+      "packageName": "@alloc/quick-lru",
+      "rank": "124db53d5e0ea2b53f1aa2e3147f22f1c1a8d9196213509aa96d61e7d29703bb",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "jiangfengming/url-router",
+      "packageName": "url-router",
+      "rank": "126b2e72ab12787c0604c7a5f31966f1fec5825c5346dc15005ddaecb9e66de3",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "vladshcherbin/rollup-plugin-copy",
+      "packageName": "rollup-plugin-copy",
+      "rank": "1274aeaeaf96478c38b8c3c59a54e31f6ef7def49f705b4af66b661b4236abef",
+      "outcome": "eligible",
+      "hashes": [
+        "55d35f3cfd0cb27d78c77c736a24be8844e23d539bfa9f0645069e73d55eb521",
+        "db90b26f79d36fcc3152c81ad42244dfa487fb65d2b73236f57fffac39d30e15",
+        "f15babc8d37b20b9f93bf3b43f302a75d9138a1bacc94223aa9660fb4eab98c2",
+        "5c3e5bbb46d945f5a7b7fa7319b76c945a2c85f36a6a8700eb5340b0bb599d1b",
+        "453d1b9f422eea054397f8561d5c624236bb53d4fc856faf9814fdacec4b2091"
+      ],
+      "selected": "G075"
+    },
+    {
+      "repository": "rkotze/joinable",
+      "packageName": "joinable",
+      "rank": "127fa5528f9f8ea0ee77a0bc4e3ca57da1aa134f0da4602e5506185b13a0f92c",
+      "outcome": "no_verified_interval",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "convex/convex-backend",
+      "packageName": "convex",
+      "rank": "12954a6f9ca2a279d2f99a8cf4d26495df4440e8e256904837236cd725d14a86",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "actionably/dashbot",
+      "packageName": "dashbot",
+      "rank": "12a232622585c08e1f533e15bfe3d5f2c83ab6778af951abdff631720902c3cd",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "WaniWani-AI/sdk",
+      "packageName": "@waniwani/sdk",
+      "rank": "12a6a67113e979cc65bcd6dd9a1e4892be0c0d67dc0152f85b7930bbc1fd5a18",
+      "outcome": "eligible",
+      "hashes": [
+        "ba394b08ccf66be1cf82839ec744e894381dd6dfdda65f5e544b9e66aef92e27",
+        "569483f6252a4432badad6525672937b990a515879b5ac63c22df5f2c43ff0f4",
+        "4bd7154ec13c77a1c98c5adb52696cc2d849925c5e185dcc893e45c51cec6403",
+        "c3693deae2f9fed09e59fa78fa885a38bd95051fac7426d2a5f67d2f4781b2e7",
+        "f28805ba3b8425fe0211a2ba962849fb26686b0f232081f66d77b658b7d45ec3"
+      ],
+      "selected": "G076"
+    },
+    {
+      "repository": "twoslashes/twoslash",
+      "packageName": "twoslash-vue",
+      "rank": "12b9c31139eeb8ca1dc12f3f6a645e5910404733933d192f62d34a3a926a17d8",
+      "outcome": "eligible",
+      "hashes": [
+        "00a43cea4ecbb9b92ce452c455add654bff63af5b4f6e986447a8958c4ad5667",
+        "1cf7673ee8e694c3a824dff2b5dfd02aa8dcfcf1038a96060259474646b33ac6",
+        "c82e794038d473e60ae876ed153fe2e6447d778d8938e21b0b53d7c0615bb0af",
+        "ef585bdb1d51527cebaa438fd7f37119106cc70a1556e0d602623ddcc91c0cfe",
+        "c8bde91de4ecb052ed8e821ba64a3d8f1d790e712b81c58c204d7ee08ca0deea"
+      ],
+      "selected": "G077"
+    },
+    {
+      "repository": "ortexx/express-form-data",
+      "packageName": "express-form-data",
+      "rank": "12bc5fcfe67e73f4add0a31ca0c2c4908e36a3a3fee408c6ccbec1e3e4bfe074",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "browserbase/stagehand",
+      "packageName": "@browserbasehq/stagehand",
+      "rank": "12ec5d8b3cc73365ecbbb10d0bd4d9735e26e0f428c6647ef6fb3959b8e1d710",
+      "outcome": "eligible",
+      "hashes": [
+        "0dc8b3630c48ecfdf2ad82594ac4074ae1d03bf10a2a602e7d9a00d3332306a8",
+        "d7c8aff7a2bcbd648686aa903cd788fd99bdeff561ffe7e76a238d3d116d0cde",
+        "4e4e35a14df3605d8a2ec3b8671b95b866ed3ecddf31939f3a6f910b5f6f58e4",
+        "c1446050d621e82ae58d08f9f7d35e0a32411a3c7a7bd60d3659b2757650fbc7",
+        "290561798f70d43828e23a511824698d6404aef1cc0e67cc0a82e1ae753875ed"
+      ],
+      "selected": "G078"
+    },
+    {
+      "repository": "RonaldTinashe/escape-split",
+      "packageName": "escape-split",
+      "rank": "12f881f317f9c9b35b19e60e9eee13aba1b94ecf035f835cb49d78485bdd8569",
+      "outcome": "releases_http_404",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "Rcomian/bunyan-rotating-file-stream",
+      "packageName": "bunyan-rotating-file-stream",
+      "rank": "1303831ff133bf847ab08038b46b40dae0c99bafe789caa854faf22a3e1ac3e6",
+      "outcome": "eligible",
+      "hashes": [
+        "97637aea53b7a77f45cac9910c3e3949175d054a4dc9994d2ef9fd396b1d9298",
+        "96c2fe6d63e93a73f276dda05d4f0b609f7cb619e44f79e7b8bc3d9ebce83469",
+        "84a44783ca353fdf3118af6a118a9537a192d2f4739f9679f70c6ed5ea83d9c1",
+        "29d619f6c50af7e81d0217e3e6c337fc461533a0d9202d1a8e591a27f694541f",
+        "bf072ab13cc5170b2ab943f0c4814b7fdbfd51ce58c403e42fd8e3f7d67227ba"
+      ],
+      "selected": "G079"
+    },
+    {
+      "repository": "tolgee/tolgee-js",
+      "packageName": "@tolgee/web",
+      "rank": "130660a6d153a72c7c4af239c3a130e55f47d4c87c46d9f79f7a220ecff5273f",
+      "outcome": "eligible",
+      "hashes": [
+        "91a2024f477a8d885d8e429dea6da3aaf72a2f5b614681f0a04e2643ae4ac130",
+        "801cbab0c9d3366fc3bf630f0185f299a98fb65885b67838bb81388394859238",
+        "c3c2442afc9fed17e1213dd3e82be64485324b2e759b65ba364e448393a3a59a",
+        "4bb4eeadd51d13446073230aeec5b9498d1b00c9a9f5abdd211c2fd646c57011",
+        "57e1cae817073a1e97612aecef55c815c240f00e42059ae8ecacd296f892e1a5"
+      ],
+      "selected": "G080"
+    },
+    {
+      "repository": "webdriverio/webdriverio",
+      "packageName": "@wdio/cli",
+      "rank": "13103bf359ecbc1095eea6eb0a197adc776d9a8e6e303572be84a923af734a1b",
+      "outcome": "eligible",
+      "hashes": [
+        "ead68aa4b7647b2e0fc8e38c550724d3f37ed1113396c476212ebf6adcadc946",
+        "69f003cfca0bc97b3580387520f54f3772b341801ecceddf4d18aea21f7dbb04",
+        "c7c555fea85fcbcdba2fe04a4a213767ab48a660f712d673ea9e58682e382330",
+        "99efd1d589c200a0207f5c8e4c5b376bc7b2d49d7c535eedd75f7d0ddd04b7e8",
+        "a6c67e00105f10a3c703d42be3b1d74f653b751a761550d42f53e227d1be9d45"
+      ],
+      "selected": "G081"
+    },
+    {
+      "repository": "chrisguttandin/standardized-audio-context",
+      "packageName": "standardized-audio-context",
+      "rank": "13256a765b2d02f254b6d723e41192c32d8e09daa91e3de6e5679c9983974891",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "withfig/autocomplete-tools",
+      "packageName": "@fig/complete-commander",
+      "rank": "132814c89c998941b89d37ef963cbc9cf328a693afdfc2ad5565e8ba9e29bcc8",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "SamVerschueren/listr",
+      "packageName": "listr",
+      "rank": "133ef8d45033651cf1a2a81a61138e4f9b74b25b1a2f6e98343c37ae1137ae76",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "lukeautry/tsoa",
+      "packageName": "@tsoa/runtime",
+      "rank": "13560a2b57f12f02abd0029f2a3d336a72a1b30adf8f5e043606cbc03d5170b0",
+      "outcome": "eligible",
+      "hashes": [
+        "26b9ab1caf6b8b8d12eb1cf9360ed70b0e3a85a489fe692bc47b64c5cb11f181",
+        "57de3d54bec90f6d85adee427a6d3419a736d3254eda35aade276ec3937c650e",
+        "95c097bb5bbc47bf1775126d74e955c43a3e0f7cd9945cabd922fd2fc8018105",
+        "64eeb8f711e038236f597e15db80e7d7c4f3a2042abd82c53c88ec1368dd3159",
+        "d7aa0ab17031bf5900057eaabc1dbdeb378b73acc3b8945c593314373f5920d6"
+      ],
+      "selected": "G082"
+    },
+    {
+      "repository": "darraghoriordan/eslint-plugin-nestjs-typed",
+      "packageName": "@darraghor/eslint-plugin-nestjs-typed",
+      "rank": "135dba4587a6245d11eb17281a2d9ce6e4168d027c0361391424d7acaba3835a",
+      "outcome": "eligible",
+      "hashes": [
+        "19b8b5bee1e9f23220df484b06d825f898b0628b86739c73078c25c4df731ad9",
+        "30a30af290bc516844d5fe236336c2c79d7b6f9024d05e87ad30c78e4b1ddbbd",
+        "3dfe2b2356db8df53a5c4133a3bced663fbedf841eb7398c9359f17988c6da4e",
+        "ca883eee95f855ef448a62d8edfb7a84a58d1f128160052ecfa2708db3bbdae9",
+        "9d84d88c7312e30c8e8b0ff4a3123c2add64d86dc5b8f4a202699d50313a34a0"
+      ],
+      "selected": "G083"
+    },
+    {
+      "repository": "Kong/httpsnippet",
+      "packageName": "httpsnippet",
+      "rank": "13638d96b3d3d0dbad74b613c162cba93ae2d1c73f9b0abd11400cbb0c90e6ba",
+      "outcome": "eligible",
+      "hashes": [
+        "9189783c2295a1a07e6e8cab37ca9384cba55801d1dacd9dba5c6896d6616331",
+        "e562cb5f08e93d16599791605f5ee0a3f01943eb9a727ebb54144d2bceb3f984",
+        "c196c1d1b66c31004cccde1c4d7fca6dc16fe2ab3d9c8dec5d4858e3c8af0286",
+        "4101b7ccb073ccb75dacf70e47eaa8f98af11fa1eee2ee8397e276f101580fdd"
+      ],
+      "selected": "G084"
+    },
+    {
+      "repository": "x-extends/xe-utils",
+      "packageName": "xe-utils",
+      "rank": "138b229209b171e46b77890154a630d61e2fc46cf3f8b2f282b16ac7111a00e7",
+      "outcome": "eligible",
+      "hashes": [
+        "b83e38c67d2e44e7962a570698be4bd0c9667e1d4c0bd5c77f51b3c24ee45bf8",
+        "9d92e99a5c7a10aee66eb3ec9c9706c2a16a218b436f60b491d1f787f09873c5",
+        "301175c2fbdafd99460b56e8ecde9b5efc1301d1d21d98a4a5aa0881134e4321",
+        "9b63429d105b4c99c20bfe8fa95212322401fac0f888665cd4d496035677976b",
+        "38921aec78fee67c6dd5e1a6f93118b1fdaec72f6313aaa54ecba205f595e11f"
+      ],
+      "selected": "G085"
+    },
+    {
+      "repository": "Daninet/hash-wasm",
+      "packageName": "hash-wasm",
+      "rank": "139860204e2e559abf904ba9f4d5438bbae8103e356233d4a620cd2397f65640",
+      "outcome": "eligible",
+      "hashes": [
+        "a5c1dd8890c8d57eb4a185a6f0f97c5805b36c4fbb527ab617e80205ecc5480a",
+        "a04d529952ae5523aca72b750839de4646388ebd380e374ab83056098d5a9b86",
+        "68736c5255cfd543e7e884cc721cee471a2e39c8d4e075fc85f438d59ce5fc58",
+        "b5f7c1f6b8245dd0ae7b1cc97846ec515eff78318f05ec5f548a9ae0b08d39bf",
+        "ae7ef8f6abc8e56aa22395da99b5936e33000e0e60160d35af031b1d45b049c4"
+      ],
+      "selected": "G086"
+    },
+    {
+      "repository": "47ng/nuqs",
+      "packageName": "nuqs",
+      "rank": "13d20e9c02e1749b20d668a91e7d9c75b917e87164bfaa74a1f9f5cf54b648cc",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "temporalio/sdk-typescript",
+      "packageName": "@temporalio/client",
+      "rank": "13dd6196ef6d4002141b235265933c9b03895a320c3915ac2d6c90861db69d0b",
+      "outcome": "eligible",
+      "hashes": [
+        "4197d06c7bc8cc0f4e3f5c736769cd8b1bd5e842b64449e446f670c1fb9adcc2",
+        "ec35123aa7d8c4224207a06ccaf3f3396020d242db8920c78f829c7807dba4da",
+        "dace480afdcc836541e71c9d6d2257beacfaee5b1a6291055e1803b4a3fe091a",
+        "3b8c96428dd7e44df713dfbaf299d76ab7c892aa482f02694028495109be698b",
+        "3b8c96428dd7e44df713dfbaf299d76ab7c892aa482f02694028495109be698b"
+      ],
+      "selected": "G087"
+    },
+    {
+      "repository": "tsparticles/tsparticles",
+      "packageName": "@tsparticles/engine",
+      "rank": "13e4e95ef0fa060d3e8c96d17fe06602a9933eab2c37343676121a4afb17a575",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "marionettejs/backbone.marionette",
+      "packageName": "backbone.marionette",
+      "rank": "140137880e923c4569d15865b3f4f86bc9a34b9777ea2014a1b86583dfbf60b1",
+      "outcome": "releases_unavailable",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "bushong1/split-ca",
+      "packageName": "split-ca",
+      "rank": "141df09a44d6a7c41fb24047dc371e23004efff1719e68de801f6c83bfef0df7",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "anycable/anycable-client",
+      "packageName": "@anycable/core",
+      "rank": "142f9f77d4d92ad4051d16237810a5697e187bcd7b5219c256752e0ebc932729",
+      "outcome": "eligible",
+      "hashes": [
+        "a9f70450c28150d465809d1935af37979e664323fe48ede6570c05ec5e0f2ef0",
+        "85f48ff4ea6f0a7565e09cce8d1367ebb940a83aeba78c7bd60c28f5080315b5"
+      ],
+      "selected": "G088"
+    },
+    {
+      "repository": "mobily/ts-belt",
+      "packageName": "@mobily/ts-belt",
+      "rank": "144627684287afca03c51549dba442f963a98ef868a1ecc1100c19eae143263d",
+      "outcome": "eligible",
+      "hashes": [
+        "233cf8fa16dc652d53748a895a95172fc1eea3257af08c665ea13006c152f5d2",
+        "4948e5eb45881804f7355768b59061dc23f5864d2b5045bb93db23e8c8034bdf",
+        "db62449fc25533b5348ae4c470e3e411225472fad2115eb0466c17b8976c7c9c",
+        "e2e28139d98d085314d70592438bd54e4df6c2b90c10c08ed756912bde2855e1",
+        "0fb4df1843943c3b5d1922f1c383d7831171fe4f0849e4eed0ba72cdda68d83f"
+      ],
+      "selected": "G089"
+    },
+    {
+      "repository": "rgov/node-shlex",
+      "packageName": "shlex",
+      "rank": "1471f4b5404bbdbc53e348d68e318e6932815fa73a39ec4e446b07ce5f1c875b",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "MaddHacker/string-utilz",
+      "packageName": "string-utilz",
+      "rank": "147cfcc8f0fbd088de7e13130b25165bb771b3367b60a78af9a433620edd233d",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "agent-sh/agnix",
+      "packageName": "agnix",
+      "rank": "149bcfa15fd2b77abb2b40e186c443dceac4ff333cf50d9512b7150f204391ce",
+      "outcome": "eligible",
+      "hashes": [
+        "a714555bea71e72e6393b9159c1a045fe2dc59801e7b14dc0d5557ae525ff037",
+        "b9d78c4756b03639769ef6c7b00f7a737ea20c1292b4d0ea9fe7edcfc9300c62",
+        "2cde10d99ebb02ceb2c175ad1a49fdfb030143c51d7fc70de28c1e70845f7285",
+        "0f74a15068b2cdf74564876340b71ddbc1fac4586bcfc11013153256b02c8b78",
+        "aa6fe8a698508c34b487800a51ffcae81ca78135f598e4ca697760e31bbcbe12"
+      ],
+      "selected": "G090"
+    },
+    {
+      "repository": "fi3ework/vite-plugin-checker",
+      "packageName": "vite-plugin-checker",
+      "rank": "14c54e847d719903ef5d94c640334933b54413ccd1acd502e020533f7f5dbc2d",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "leo/args",
+      "packageName": "args",
+      "rank": "14d70c70c5a49adc101fe339e82a95bc05564dd27115b8fbfc022a0f2069e4d1",
+      "outcome": "eligible",
+      "hashes": [
+        "f8f1e19a53b5ebaa8e1733a8c4d047b0b8ff6db3ec4a14fa016630b2dbda8ebd",
+        "4f008a55b4f4c0d3a5f0d14e68216d1f4fb24811de452733a8bc1f44c09b2c93",
+        "4ee2b593b54679d983eb27ae3b8374aee5eb8a932b97dca2462e6d1c1982109f",
+        "cf451374b82baa8d7395ff248896ef9fb222553fa4cfa3f23e0e27b08dacd489",
+        "eb308d0d6b0504fd799dcf893c7dafca8ec13780716e60d0d0236d7a12590ede"
+      ],
+      "selected": "G091"
+    },
+    {
+      "repository": "onefinestay/react-daterange-picker",
+      "packageName": "react-daterange-picker",
+      "rank": "150038db9bbf59c2381c95cc4467683f9c8760f38979949365469972af97dccf",
+      "outcome": "eligible",
+      "hashes": [
+        "c910e2415cc4f446591d547a4c645d01d731903368c6760d960d9dfbc8136740",
+        "89f3791bfd82a6c48f0936786e483872fa0225cfef385fb857e7f4b3719016a0",
+        "f5fedcdfe9e22ed54f6b90b651740935be9ebb3f9663dd957765d36f7466fc75",
+        "f68497a8d9ea66f72826dc21bcd9638de04823e288032db2b090b989d37e6583",
+        "bba2752541a094094a0752978d26564e8105c058b407beccf842edd25afb55e5"
+      ],
+      "selected": "G092"
+    },
+    {
+      "repository": "jodyheavener/circle-client",
+      "packageName": "circle-client",
+      "rank": "151feaf555276da20240f2b219be58c867ff4408fe3e9157c72e4943915d8924",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "molecule-dev/molecule",
+      "packageName": "@molecule/app-routing",
+      "rank": "1541d1f75d372a74d6d3071056406559cb9cd87654627048e34c3913a09c661a",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "rzcoder/node-rsa",
+      "packageName": "node-rsa",
+      "rank": "1548c219fd7b5dd4eb935e9418043751b20fda8c9c2dfa9df87f5a8e7431ffdf",
+      "outcome": "eligible",
+      "hashes": [
+        "6387d69d123189226428a99d1bcb0b03efbabd18df5f12093207520fa7802609",
+        "5c2eb891bf4824180a50e5250cb164fdd140af06601c49d5c2f42a3ad1993474",
+        "7779c443e90355584e74297626daa727481acb14346f8a8703ceaa6eb1ae2d86",
+        "807e7d14c6347c73186b8a1c5e3948fb62b6a33e8938d44089ccd3149e86bacc",
+        "52a7b2d2a5aa076ae0233fdf79003fcb8909ff2fcad1c26e2a7d9e58910f318d"
+      ],
+      "selected": "G093"
+    },
+    {
+      "repository": "juliangruber/balanced-match",
+      "packageName": "balanced-match",
+      "rank": "15814b0327a1e2806536623b349756c4a2b076c74f5babd2f2e5ad94512bbaee",
+      "outcome": "eligible",
+      "hashes": [
+        "361b75eba46c676edefb34f5b5753bf058d980be29c8fc4df57a099f2cd3d850",
+        "e841433b82fe49c75ce362b7c35dcb5df10b91e31705ba1a267f3f7bfa4ccf35"
+      ],
+      "selected": "G094"
+    },
+    {
+      "repository": "marvinhagemeister/xhr-mocklet",
+      "packageName": "xhr-mocklet",
+      "rank": "15a0ae7ea09690e617cd9717f8baa2208c82c941090fab759df94a16e2147615",
+      "outcome": "eligible",
+      "hashes": [
+        "e3fcc2a8f2527cb4250f0ee9a7c63202104b7e3262b64aa9c9881ddc629d2728",
+        "4f180a8fb2418457e2c61be571bf2bec14db89fdddefcfcaf9e2f2d3cd5a63c2",
+        "407301be1883aabe819ef58983ddaf762e7417dbc155c4a4750234e0ba2ec92f",
+        "5d0f9246d5c740142beee36aa40b3cabfe85522133431075303fea6e224c6fc3",
+        "905b19719d7be92c87bf4e46f0df66b25c3c421aea4b0e73cec176e7e8a9d363"
+      ],
+      "selected": "G095"
+    },
+    {
+      "repository": "noraesae/express-formidable",
+      "packageName": "express-formidable",
+      "rank": "15bce99c2b46605d5d12a37cc48ec2e15a61b46e5e35d0dd394c45a78dc8085f",
+      "outcome": "releases_unavailable",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "tunnckoCore/opensource",
+      "packageName": "parse-function",
+      "rank": "15c58df9e6966b96f53504ba280996efdacbc3e674e138c16fae38175c4f9e7a",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "hemanth/blns",
+      "packageName": "blns",
+      "rank": "15cb506a5424144d9c7a29a7eccf148187752d9cb0b28060b2231031c9c8d5cd",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "GetStream/stream-chat-js",
+      "packageName": "stream-chat",
+      "rank": "15cc063c8dd79c692ebf50a90c521b45b6d83905cc666950080b9c18c879b56c",
+      "outcome": "no_verified_interval",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "jcgertig/date-input-polyfill",
+      "packageName": "date-input-polyfill",
+      "rank": "15cde47db8cb586267d99483f682f8eabfbded71bfc214b255adc37f2a8b869c",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "infctr/eslint-plugin-typescript-sort-keys",
+      "packageName": "eslint-plugin-typescript-sort-keys",
+      "rank": "15e1ff569515a2af6f805581c292aeeadd42ae0b5dad8d7a8fdf5300c3e28e23",
+      "outcome": "eligible",
+      "hashes": [
+        "d9ec82046ad6df2fb312070c68db72fb32b4cc84d3cb3019d0554091e0138bf1",
+        "430b6a03dfb3b20ea6c3c0683916b0f90ce82228ea7c7bb81c071e907e046f8e",
+        "cd060522cc454c62120a92ecd4dc97557ec6dc9607d6cfe99d55b244299b2020",
+        "b8b730185dd58ac66962919609e661184aee417680493efe714646f914aceb99",
+        "eac8d277ef96f97963cd41d659dec62c2f3472167a38515563542b52f36514be"
+      ],
+      "selected": "G096"
+    },
+    {
+      "repository": "kane50613/takumi",
+      "packageName": "@takumi-rs/helpers",
+      "rank": "16015c4bc0ebb67ab108ab430ade21e6b69a67448548a05addfdfef5485fe6f2",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "TechInSite/readable-stream",
+      "packageName": "vite-compatible-readable-stream",
+      "rank": "161c07a04382c57c182fb122d199887b1ba2931fc4f190b6747cfd2d97519ec1",
+      "outcome": "releases_unavailable",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "a8m/angular-filter",
+      "packageName": "angular-filter",
+      "rank": "161e88124b10b490106da44a3735a7a4524a7b2599fc72f3102487c1e71a3bdc",
+      "outcome": "eligible",
+      "hashes": [
+        "7c342d5310ee5844daf982280b43983847a6328139b006f09cb259caca930303"
+      ],
+      "selected": "G097"
+    },
+    {
+      "repository": "nfrasser/linkifyjs",
+      "packageName": "linkifyjs",
+      "rank": "1634e05a8a9569a958cd7cbf58112467f047134a68ac9e29e903a2525a8383c9",
+      "outcome": "eligible",
+      "hashes": [
+        "a3645a940b127bb1f5264fb440da2ee6f41a13d3883771131be4eeb85fb71be0",
+        "738e86405cded1d49e93eac87a53e667ddee31e83bc3cd6896c9a99c225dff03",
+        "3f35183f897bfed5ca21d838b53a2443574469e7a87f5fb708fbe87fd2881658",
+        "383d66a523254dced038659c70840b5fc576a5c32684fe0533d80a1ac5734b24"
+      ],
+      "selected": "G098"
+    },
+    {
+      "repository": "nfriedly/set-cookie-parser",
+      "packageName": "set-cookie-parser",
+      "rank": "163f4d53934160cb230a3ccef3d0265c88c05f10d00fcf1c3680db65ae737bc0",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "mmckegg/json-query",
+      "packageName": "json-query",
+      "rank": "164b207d9cae44258f7b532752b314104e4f65c1c95bc61442508758dd155d99",
+      "outcome": "releases_http_404",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "eldargab/easy-table",
+      "packageName": "easy-table",
+      "rank": "1665d387c061a435d40aee4c6b400149017aa0c3de0cab70c66f6f84bb997474",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "mmig/libflac.js",
+      "packageName": "libflacjs",
+      "rank": "16742f0c392f690116dae87e77f51eb30ea68c309cbe0c9a9906e5daada9a60a",
+      "outcome": "eligible",
+      "hashes": [
+        "1520ea19a58bfcadf4b94cadd03fbbf0a2a785d7421692ff22d735213c3006c8"
+      ],
+      "selected": "G099"
+    },
+    {
+      "repository": "bpmn-io/min-dash",
+      "packageName": "min-dash",
+      "rank": "1676a165b783d58fe2df57ada3471340e720fc56a8b2bcf8acc7216c1ef6b69b",
+      "outcome": "eligible",
+      "hashes": [
+        "7a30d78c4a8c190084f48ce81b46c715bc4246c24ece5872f9c201b81165259b",
+        "86df1970b82fa61c3aaa6e3145e160ac5d90522fb57df80342b4bc704b90c4b3"
+      ],
+      "selected": "G100"
+    },
+    {
+      "repository": "xojs/eslint-config-xo",
+      "packageName": "eslint-config-xo",
+      "rank": "1683d06119ac80ac728b11cfe53e20518ffec31dd8614e4ca3853b12f119e8ba",
+      "outcome": "eligible",
+      "hashes": [
+        "839315f2bea778dd5fc993720877aac674f01f60a69925f1ea5a0b3597f1bf19",
+        "e5eab9e06e17f6574cf706cda409d170774b29228f90aedd5a7161f60ab31f2f",
+        "96412b1cb3fa86f1f4516f71582c14f455a187c60e496045607339698d0e30c7",
+        "a057fdd2e0428d8144d7e244f976707d5380372d25ccc3a4621750074cb22490",
+        "8da8b5dc48a59fde909038f95f528dbb09d6e007ac315b7c407a3bf7d19ac60a"
+      ],
+      "selected": "G101"
+    },
+    {
+      "repository": "strapi/strapi",
+      "packageName": "@strapi/strapi",
+      "rank": "16844aae24560acea10cc90b51fcdbf6934bd758b058dd5daee19d19a1ee05fc",
+      "outcome": "no_verified_interval",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "bestiejs/json3",
+      "packageName": "json3",
+      "rank": "16a38a3cc2da206df12bcfc8e2ca5420c233ea1dd5a47f445fa00751c1201d86",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "Hazyzh/jest-html-reporters",
+      "packageName": "jest-html-reporters",
+      "rank": "16d55ee823298853e7432536e8be9a4a8c2f68f2e2c333f6ee7c7352523fc52a",
+      "outcome": "eligible",
+      "hashes": [
+        "2fce9d651564f52f2f1c4a441b6205678ac4bdb632a9a44bc3f332963bcef23b",
+        "f9a709354cb567e1b757d6d364a063172c8fba90a264fde00964d949c2ad2d31",
+        "75e7a176e2533ed58032e93fd1ef5d382724450f659a48c23541f4d744aa1992",
+        "c0688cdfc0a308cb357f2329d489b4588ddcabdc7b60b140625d5b10e25d90fc",
+        "86130837cf914a8f7d6b245c7703549b96d1d6884195a782b9ee68c978264014"
+      ],
+      "selected": "G102"
+    },
+    {
+      "repository": "uber/react-digraph",
+      "packageName": "react-digraph",
+      "rank": "16e6448519bd9a028c96bac8bfec6669030ab2c4a0bc60ed19ec49139aea7809",
+      "outcome": "eligible",
+      "hashes": [
+        "9d64f396975cdbf9c1aa2aaeb9b88d34ff5102e1af2aac62398824cf6f37d73e"
+      ],
+      "selected": "G103"
+    },
+    {
+      "repository": "yume-chan/ya-webadb",
+      "packageName": "@yume-chan/stream-extra",
+      "rank": "16e9be98a6f1b24701fbf4c6a9cffc3959a6c3bb5ff57744de25d93c75a8bef2",
+      "outcome": "eligible",
+      "hashes": [
+        "3862079959196f6dc53e6dd072036e6c2a3e7863019d7234f9d4abec0ed4f4b7",
+        "39a9317c98ad02a8cf89f9b861f6d69d86f6ad9e8f1840adf53878304b16339e",
+        "14267eedecf0d09a5f305d5e12f6b7b4346a2245983f728f956f537dc9237f64"
+      ],
+      "selected": "G104"
+    },
+    {
+      "repository": "golevelup/nestjs",
+      "packageName": "@golevelup/ts-vitest",
+      "rank": "16ecf6e115c37bfaa00589b194ffc9b5c24c02137962b869e8d234bf67ecea98",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "AgentDeskAI/browser-tools-mcp",
+      "packageName": "@agentdeskai/browser-tools-mcp",
+      "rank": "1719265b58cada89a4db5c38795bd2dde801041c75a3bc576d91bfe1b499f228",
+      "outcome": "no_verified_interval",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "shubhadip/vuejs3-datepicker",
+      "packageName": "vuejs3-datepicker",
+      "rank": "173e6027cf749cc511bb156e44eab5fa8216ad7bc546a6df4ca0cf680a258936",
+      "outcome": "no_verified_interval",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "olup/zenstack-trpc",
+      "packageName": "zenstack-trpc",
+      "rank": "17477802654b2205ffa8b8ec951e7897d1b9b1f2f5d416ad6a5e7cea8dde5ecc",
+      "outcome": "eligible",
+      "hashes": [
+        "e64843ca635278b614a9ce00745fcb5da78fe34196f93ddb2a74e14b2581da33"
+      ],
+      "selected": "G105"
+    },
+    {
+      "repository": "heineiuo/isomorphic-ws",
+      "packageName": "isomorphic-ws",
+      "rank": "1779d66f04d4c8e4c63092e10d641201f8fab986530c8d62e3b46cb753e1bbb9",
+      "outcome": "eligible",
+      "hashes": [
+        "aba931e0f650cf567e00415d94536be5d7f49810cd9c495119b79f145d906fbd"
+      ],
+      "selected": "G106"
+    },
+    {
+      "repository": "intervolga/optimize-cssnano-plugin",
+      "packageName": "@intervolga/optimize-cssnano-plugin",
+      "rank": "17868f4183110527e94e084336e946ae4ad7da175cf4102361e729f25c0a04ef",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "rauschma/openurl",
+      "packageName": "openurl",
+      "rank": "179999c8bb0159ce42a8c7f9f4f47eadb9b9c11aa6112d97ba230508c54dbdbc",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "dmtrKovalenko/date-io",
+      "packageName": "@date-io/core",
+      "rank": "17ad236f1a524d737c0835309c980d67711ce74fe045d5527eef70c925a76ac8",
+      "outcome": "eligible",
+      "hashes": [
+        "75c30a2b04d723cc8b52d333a29c703528df48798dfafe24366df4c04f029a39",
+        "2bbb625aedbeccd026e479dab1012fe9d07e59c714b3c0135feb34bc8e880eee",
+        "11d1b7bb05de6e8a534301cce4ec18a15dbd602354b71a1bfe5c0b59a03b1a9a",
+        "8d0854cbdb05816f5834463bd4d2972928d75c9c4bc9de91c297a7dd8a50f59b",
+        "3705251c087e02a42bb9ee12816ae610ee39c467761bbd06ac781dd40afaaacb"
+      ],
+      "selected": "G107"
+    },
+    {
+      "repository": "aduth/memize",
+      "packageName": "memize",
+      "rank": "17b36675f73773a7aa8be901e5a238d405c66db1adb063c778cc97bf4e08a086",
+      "outcome": "eligible",
+      "hashes": [
+        "573e9a6c8d42e04c49b8951a751aa363b055698a699c756d40d7369b26616ce7",
+        "eb0bff29b24f5b6161f6f24d062f8b74406eb2f6bd64f40d745f4b82818c5c39",
+        "663ad6ceb34fbe0942c5edbb8f8f85728abc5f9939e4152b8e76342375aa9eb7"
+      ],
+      "selected": "G108"
+    },
+    {
+      "repository": "mhr3/unzip-stream",
+      "packageName": "unzip-stream",
+      "rank": "17c32ea826161dcc8ba6ccf6e0ba6614c00b8e1a0a198deb8bde6087d602c88b",
+      "outcome": "eligible",
+      "hashes": [
+        "811d06a6cd0141ac97d4b95429765fa569d243ee9e6a0977aca75e666ee3e94c"
+      ],
+      "selected": "G109"
+    },
+    {
+      "repository": "serpapi/serpapi-javascript",
+      "packageName": "serpapi",
+      "rank": "17e74ec99dae4ade1147550bc48f830364054084ce703140abf07568ec9c2657",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "anncwb/vite-plugin-compression",
+      "packageName": "vite-plugin-compression",
+      "rank": "18160c7430bd92b769fee46299181b5c0d360f7f86010b389eb72b72c97b057a",
+      "outcome": "releases_unavailable",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "Yqnn/node-readdir-glob",
+      "packageName": "readdir-glob",
+      "rank": "183bd54ef4ab981ab1e3aaa24814f1979ba007473e0e2f726d35961a8cfb8ef3",
+      "outcome": "eligible",
+      "hashes": [
+        "02966f9a74549d6d49c2260d7bbc9b0716e999e454f4730c5291e29617cc71ed",
+        "15180cd0c1884594f3f79c375246c387ac4665c9ca96ba477827f8dd3ba9a75c",
+        "5fe4301fab78be85acdb974c72bbadaf0c55a293674cc377478d5905b464dc50"
+      ],
+      "selected": "G110"
+    },
+    {
+      "repository": "vvpvvp/momentjs",
+      "packageName": "moment-js",
+      "rank": "1842e2243d9d0c264ccedd43f0c3ea3c5f7b72da914aca79829db8fac125bb0e",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "hustcc/jest-canvas-mock",
+      "packageName": "jest-canvas-mock",
+      "rank": "1858ceec4d6d4656f4f9521068893e585c9f4239287dfc5489906fb02bc62c6f",
+      "outcome": "eligible",
+      "hashes": [
+        "ca0ef4d05da9f7aa01cf6f685b04a696a7901c6055e1beb93b6f25d752e04303",
+        "840a35a5e217bb0e41c9fb76bb33b61338c7405c22432893a47d3b925f13ca0d",
+        "0cdd109b27a008949341f43f7b19a52d2d2af6f5c717674ba837258e17e3f94d"
+      ],
+      "selected": "G111"
+    },
+    {
+      "repository": "standard-schema/standard-schema",
+      "packageName": "@standard-schema/spec",
+      "rank": "185efb910d06c71e15fa8807dd89f27278fb27feae76284c805ddb5ebbea923f",
+      "outcome": "eligible",
+      "hashes": [
+        "36d321eec38653ced4c93991913cd4b246497835ca68150e6e8b383ea8efcacf"
+      ],
+      "selected": "G112"
+    },
+    {
+      "repository": "hasezoey/new-find-package-json",
+      "packageName": "new-find-package-json",
+      "rank": "1878ba47a8b4445acbb2a95c41918832df034daa8c60660b807758a795e56597",
+      "outcome": "eligible",
+      "hashes": [
+        "4d467808b463535c892e33e8a0919f2686255a2d523994d07c881a336454f865",
+        "7b0f93c243bbcbb5b422720f2858571b88c12912c28e24bc95f62485165f905a"
+      ],
+      "selected": "G113"
+    },
+    {
+      "repository": "midday-ai/ai-sdk-tools",
+      "packageName": "@ai-sdk-tools/cache",
+      "rank": "1886460413d92af03955264d555ef52da4b6fe171be4aa879c74d97fc9d06ce2",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "melloware/react-logviewer",
+      "packageName": "@melloware/react-logviewer",
+      "rank": "18b9838e0d697b3f62faa10e5a745de1866bf8acb1f4cb030244d8eed329bf4c",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "tsayen/dom-to-image",
+      "packageName": "dom-to-image",
+      "rank": "18cb7394c2a6ef7f75a67798d81aef0e080d9c8b5a96aa54e3685ac9c40fb5ba",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "vbuch/node-signpdf",
+      "packageName": "@signpdf/signpdf",
+      "rank": "18d02742fb1f5c1e7a9509ffd706dc863eccbeaa8c7a0746fd83de07c4a7d770",
+      "outcome": "eligible",
+      "hashes": [
+        "dd98d0d11fbd00ec3c7531d6791c3a19daea4ca15dd88d50afc0ea5d582396b3",
+        "009918b502bc4a9d0fd6f51c67a4f23fceafa7877e798c2ad7640e85a56751ff",
+        "2861b1c9c95180e3c16b5ac398a523e40fbb7e11b613edfec0400f1b47f04d66",
+        "7a24893d3f35a0745f617822dd934073e49d8b49653cbc70d6d5504875851939",
+        "28bc5ef6b2b7fedaf3d305edd1eb519deb879aea513cec0f7f7ecb941dd12f6d"
+      ],
+      "selected": "G114"
+    },
+    {
+      "repository": "feross/buffer",
+      "packageName": "buffer",
+      "rank": "190f058b0e325c5cd62180e133d51740e1072801e18f89c8be93e6f8f6415a4a",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "EmilTholin/svelte-routing",
+      "packageName": "svelte-routing",
+      "rank": "191c02adddb4c6a34c2b09a6bae631ff385f4738f69dfd86ee21eba1dc0af7e0",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "msrose/babel-plugin-transform-amd-to-commonjs",
+      "packageName": "babel-plugin-transform-amd-to-commonjs",
+      "rank": "1945260963d5eaf454e7d892ea61a282f3ff9b9e72a9879afcc61abd18f4047b",
+      "outcome": "eligible",
+      "hashes": [
+        "650143ce49d1c6885f848be0599f3bf9684f424bbd06857bd01664f5813a39a7",
+        "22feb309e06aa436d4463e92fec54eb70020cc0a3a870bd28b2fe9c80e745c92",
+        "7c57870c9df4242e6c2c41c5794e0d5e593cc6dd6e7516b6ed6c55cc90cfabf1",
+        "6c885d3c41a11ac809e3fa03e8b8a9100e61dc095aca37fffe696529d6501663",
+        "6d0020685ed31daecf3766557c079c43644018eb005aea7d2bec76ddf736026e"
+      ],
+      "selected": "G115"
+    },
+    {
+      "repository": "lobehub/lobe-chat",
+      "packageName": "@lobehub/chat",
+      "rank": "1956b1add9f9bc5ab91db7d5cda5c3fb50c4d609db1e4575e39e79791a0b708a",
+      "outcome": "releases_unavailable",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "ts-rest/ts-rest",
+      "packageName": "@ts-rest/core",
+      "rank": "1969a43351196469d5f12a60c87386dafd459d3fb37c44e9ded60b81bba62a38",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "words-with-agents/vite-doctor",
+      "packageName": "vite-doctor",
+      "rank": "1975635ee844db6a0e870198c82e09c1799eb9ca926a39a6e3829a6ff9299064",
+      "outcome": "no_verified_interval",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "magicismight/react-native-root-toast",
+      "packageName": "react-native-root-toast",
+      "rank": "19899d0f34486d12ddb6b683d9756f89e3b6f7b6eafb0e207c4ec06a24c4429b",
+      "outcome": "eligible",
+      "hashes": [
+        "268756edd6bf2b846ef9530e1117b7e51a62abee2ffc23fc7fff5f220ef0434b"
+      ],
+      "selected": "G116"
+    },
+    {
+      "repository": "scottcorgan/pushstate-server",
+      "packageName": "pushstate-server",
+      "rank": "19a208a460c930dfb8b5fb1ae1e080fcad29a28c981fc396467d8112bf1b45f1",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "duhu2000/dsh-mcp-connector",
+      "packageName": "dsh-mcp-connector",
+      "rank": "19b8e2c7c872ca188e729e7b6f293ee621f8ed7d551290e13c5c2f5405a3b024",
+      "outcome": "eligible",
+      "hashes": [
+        "fae20c57826b2c8cc9a801747a58055bdd7d248a29cf5bf2ffd662db98304b49",
+        "f74af2e1e54c422bc0b867011bf374b61e78a154d9821cf96d7e168936ae0db8",
+        "4775888774b940eae13a7c0fee174ff57a1a4d04a3a9156d2d8ee9e0dd0f6fe2",
+        "588be6862c9014417a32f896ed2db60c5b7eb0790114ba746b4eb7e792c0fb36",
+        "bd1d5f58ff3e526b8b37b6bdba32ab95c59411a56fa17d1e77e4ae2d046d588b"
+      ],
+      "selected": "G117"
+    },
+    {
+      "repository": "flare-im/flare-im-design",
+      "packageName": "@flareim/design-strings",
+      "rank": "19beba21c02dd7a4f4086949bf94fd537f475261d6b083a917ea9b0f2a4b7512",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "trapcodeio/vite-plugin-ejs",
+      "packageName": "vite-plugin-ejs",
+      "rank": "19d30b37e69318e053131d3cd7fc1941584091e4347076bd654905598837d824",
+      "outcome": "eligible",
+      "hashes": [
+        "deff81a8b6defbb76f5d8d502277bce15afbcb4633ab827633817bda0c4dccaa",
+        "677886b6421cfa088f9b93f5ab6b2972a98b779f396f0a2adafa017147f3c2d0",
+        "983a2ccddb6b8d9ad6550c508bde3754e74157ac012aa1648bbf9c64e74ebd9a"
+      ],
+      "selected": "G118"
+    },
+    {
+      "repository": "ItsBenCodes/cookies",
+      "packageName": "universal-cookie-express",
+      "rank": "19f5abdb09d8831512eaeb6da18e920f4b58a16d30b2e3f334c3c2cc7c1d962a",
+      "outcome": "no_verified_interval",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "nevware21/ts-utils",
+      "packageName": "@nevware21/ts-utils",
+      "rank": "1a514ff659f6ea349da0f1e9a15032df24b0a014457a5d28e1688fa7beb34964",
+      "outcome": "eligible",
+      "hashes": [
+        "3e6321dff9d92d21cf5ffbb1e2fcd3f8ed673630eff64d4eefa91ad91dc623f3",
+        "a4f253fe21dcf136ea173fbdde223532695e77a90871b3d9bd456b4603d6f948",
+        "4e97571fb0f4377c75caabd390a13131369d3963f48d2175eb101502448adba4",
+        "2c70a6a1cdecaf7870486a0c61fc99aa482cb3b6de420426e33d0b703f876b4b",
+        "85e7632b3168a03aab60023f005f07768e4b894f96025e17282984dd35de6705"
+      ],
+      "selected": "G119"
+    },
+    {
+      "repository": "clearbit/clearbit-node",
+      "packageName": "clearbit",
+      "rank": "1a5cf7731f78cae86e49fb7235ee57ea64e876a19aec8a644243019a4f91bc42",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "bradoyler/route-cache",
+      "packageName": "route-cache",
+      "rank": "1a6c84d792de4288ac5fba4801987c535b4576ea9c6b831becd3b1d3cf9a870e",
+      "outcome": "eligible",
+      "hashes": [
+        "5035c1c25567cde884c160715375012a0ab17e8d2ec97e5bb04e54b7564c2a5f"
+      ],
+      "selected": "G120"
+    },
+    {
+      "repository": "realm/realm-js",
+      "packageName": "realm",
+      "rank": "1a761913475cde4cef9d6a88d2847e91b5e9fb3869effd6d09090f4ebd57be46",
+      "outcome": "eligible",
+      "hashes": [
+        "bb4a6de4093219ef1a5f29ea0056bc0a4519b65c158887afa104d9aed4bd1b1f",
+        "a7d7f9d9d8b644368d4934b551055546c52cb064d274e9b408d822a3ad064f4a",
+        "d6b343ff11646c2d81f2e40c6fb220ae1520e94d0e7e3a42b6667aa75fa1f100",
+        "e9fe5c89a515a9e32e8113d6b49dcc29512f683f83524edaa51484f8f3f6887e"
+      ],
+      "selected": "G121"
+    },
+    {
+      "repository": "brandonroberts/angular-router-loader",
+      "packageName": "angular-router-loader",
+      "rank": "1a7c25944230e1852fe1d1389d4fc1ec5fc40824e8c016a295a44dff9c15ac33",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "stephenplusplus/stream-events",
+      "packageName": "stream-events",
+      "rank": "1ac04b409ecb5b2e5dc90dc68902281b6bd8870b696b52383ba861e02bc88e48",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "electron-vite/vite-plugin-electron",
+      "packageName": "vite-plugin-electron",
+      "rank": "1ac064fd4bd48e6e058bc26e5cb97842134f8c0e1fcab2bb828a65a6291ac436",
+      "outcome": "eligible",
+      "hashes": [
+        "14ba5a6d4bace642d3d205f89f353cecd8c0886a3871051f250db6e862363db2",
+        "d3e2d9c79cf0bac886fcebebd390bb7e01796a950fd1a0133f681bd37e7c6f2e",
+        "f42c0d0b17151c5d7e08feaa6e6e51505f2d6cf786b314532f4b4319085ab514",
+        "13381ab4f978d5f7cb32e8b0481db7a1dd86ea07f41f8768b478728d3b1cabbd",
+        "edcb260e02ba2a2e47f106c6c3c87ed3b562b690bd89681da242e7f032ba7292"
+      ],
+      "selected": "G122"
+    },
+    {
+      "repository": "piotrwitek/utility-types",
+      "packageName": "utility-types",
+      "rank": "1ae1b38bb335ebd8a5142a1086c4694080f44e0af50af284cf2112582f2d89cf",
+      "outcome": "eligible",
+      "hashes": [
+        "91c44b955faed0fcd76e42f80d25b6fea75f29a09f8f532166c9a15a4b893572",
+        "75b707b084bc3dcd614fd7516a0e40f876510f9e4cb5c51efb397c6de8015ead",
+        "4e6b9092a906116df18087349b1511987f7c58f197169ad678af4ff6c61abb2a",
+        "e07da215d42c01a4921061eb052080243658699da4f70d5a37afc09ecbd74230",
+        "11368a5362ec194ce25b2cf5d1d7d78d26995929dbd71377c1f633aad4d89260"
+      ],
+      "selected": "G123"
+    },
+    {
+      "repository": "adamrisberg/react-image-magnifiers",
+      "packageName": "react-image-magnifiers",
+      "rank": "1b14e0edd8695b333fba0dccd93b3d031d70f3e744557c0e33a9bff49198b634",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "richardtallent/vite-plugin-singlefile",
+      "packageName": "vite-plugin-singlefile",
+      "rank": "1b443e4dfc9ecde8709b226d72ca32a90c9a1918e757235d1d577f513d6c4066",
+      "outcome": "eligible",
+      "hashes": [
+        "02680a478a7d3a4e8f05e00ef52c4424f0c3837c0380b9814e946030d0dcffd1",
+        "02680a478a7d3a4e8f05e00ef52c4424f0c3837c0380b9814e946030d0dcffd1",
+        "942dad4dc5ecd016db10f4c0a3b24750edc3ca1842d1871936e98c223e1423be"
+      ],
+      "selected": "G124"
+    },
+    {
+      "repository": "ericnorris/striptags",
+      "packageName": "striptags",
+      "rank": "1b835a91eca8af4083fac926a3ea0a6044e9a7b5dde8dcfa56f19111215aafa5",
+      "outcome": "eligible",
+      "hashes": [
+        "bce64b8b5719a46600bb7edc5acb7efd05b271a6e225c02df428001557b49d9b",
+        "f7bab7820a1ac44b9a52a7b2f5f55cc2b6109c598c1b2a8559c800505d6bc5f5",
+        "875a35d6bd588d5f1ba35211d4d7cca4bc16313c3a650ea0d3f6e022c97f7a5b",
+        "ed911040641afc1cc3345f02fb4caf89bf31cad28faaa84343c07f94f4f88f3b",
+        "0b89b25efbf3ae8579598a50c868a5283c3961050e40e3875bdec78a29a4866b"
+      ],
+      "selected": "G125"
+    },
+    {
+      "repository": "leo-buneev/eslint-plugin-sort-keys-fix",
+      "packageName": "eslint-plugin-sort-keys-fix",
+      "rank": "1b8817ecca815b35138c614593758527669d5935de9543c040b9ce135bc172ab",
+      "outcome": "eligible",
+      "hashes": [
+        "7b84b5d6a15e3566ab8330bb26536d323b357d74abc13d891481d93d04692179"
+      ],
+      "selected": "G126"
+    },
+    {
+      "repository": "cloudflare/workers-sdk",
+      "packageName": "wrangler",
+      "rank": "1b9285424b2e9dc8c4fefe9c3b84bd94db23183a92df69ae238c866c427e33fe",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "alexeyten/qr-image",
+      "packageName": "qr-image",
+      "rank": "1b941722731a08850a4214d0e11961d052a880c8458362169fb38bb14ba5d80a",
+      "outcome": "eligible",
+      "hashes": [
+        "7b146a00ba531cb4482eff3b6f1f742c3f052bc642393c43caaf778bfdbee58a",
+        "843b4b1cc0a53dfccc56cfbf3a37dec189ba5e06910da4fc4923499f43f30b37",
+        "081b953162259e59e5a1ef04f8b2f92560d95f6a0a3d12f998f1beb529f46dcc",
+        "9a825c6a7bcc805a9e9224eb03db450cbe4b4857450724267319dee0c30b332c",
+        "9e047d5245a9470d9721556dd98f29692f3a1092223de57f736c78e4168fa316"
+      ],
+      "selected": "G127"
+    },
+    {
+      "repository": "CodeGenieApp/serverless-express",
+      "packageName": "@codegenie/serverless-express",
+      "rank": "1bcde54463113827ad04a92ee58e13cd911b4503151092ab3e288f32ddd8895f",
+      "outcome": "eligible",
+      "hashes": [
+        "0f9d9f8bc985d38962d3f2b1d55abbe04d54fdbf40277e5dc380c4af012c277d",
+        "e4171285470e7e46117d88b500e119ecb1c1c4336cd7fee5829a3b8d134e7c3c",
+        "c196a113709011c1dcd0cd01dfd077edf0e032e8c8e9f935c9022910ab3333f1",
+        "697431783a8b759275e3d4cefe2e24550ab9c44e00948be5bd5707a8ed83ecbb",
+        "99fa99fffd7b900194bd90cda6e1d390346f9dbf76aa8d4e30402cbeb7121d41"
+      ],
+      "selected": "G128"
+    },
+    {
+      "repository": "alexbrazier/react-native-network-logger",
+      "packageName": "react-native-network-logger",
+      "rank": "1be4193a884dbe1819f04a7fac00e360785b75f3e01a1fe28a6ccd5de2804ba2",
+      "outcome": "eligible",
+      "hashes": [
+        "d750ac2a55adfaa8ce8ffbc9d83687146bfc8d9d960836e20640952fe7c87a0f",
+        "60d4c78c68b90bc1d4f29689f158d45c77e96a49a63ca5b35b9162af174a5e1b",
+        "45ff80194a5ac102f9f50956a8da1d1965d6fe56332e701415d4160a261076d3",
+        "5a6b8663d2b9b329c394a1f1000b0227bdc157d8b01652109eb89db1ed9c5578",
+        "e752875c1f9fb22aa5b7acd479582167c3938a522e1cb169881ffa32ce9d3e49"
+      ],
+      "selected": "G129"
+    },
+    {
+      "repository": "bae-sh/tiptap-extension-resize-image",
+      "packageName": "tiptap-extension-resize-image",
+      "rank": "1bf40d89d2deb08e8726596c000b71ff32f7e855a51a5426e83c580edf70afc3",
+      "outcome": "eligible",
+      "hashes": [
+        "d3b03bb04ba2fc307dbb3aaffbc125f5680076cc2cae88d1a6193a91aa18e550",
+        "9939717ac91aee39b710c9db272fde1a2d95f0802f130162fcfb458f20982351",
+        "4827ab4a8469ec27ced7ecb27519d37f3567ab45b979a345351b6b46c0f19c4a",
+        "36ef31eddd1bbdbfacf0ab3b97ce46e0538f647dedc00f9a9856b0eac2c7b457",
+        "7e559ba6407acc813898d593d5c518357dbec6448eb4ec9932c5ed1b53a37e89"
+      ],
+      "selected": "G130"
+    },
+    {
+      "repository": "ni-c/mcp-tool-allowlist",
+      "packageName": "mcp-tool-allowlist",
+      "rank": "1c2797ebfa9ff94ecc7bdad49b5fe63a71d4bdf4354d1beea013627e8b4fced2",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "tx-stripe/stripe-sync-engine",
+      "packageName": "stripe-replit-sync",
+      "rank": "1c3ccd774573d2398f00bfc8268eece517765a5ae0b4573294e889c602ef7935",
+      "outcome": "releases_unavailable",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "rosswarren/babel-plugin-rewire-ts",
+      "packageName": "babel-plugin-rewire-ts",
+      "rank": "1c4a5743f5a3a676411e45df73c4dd8ef77d81cdee02e2128fdec818d17ba626",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "uhop/stream-chain",
+      "packageName": "stream-chain",
+      "rank": "1c810223b8a5fa9c0aa6497c4112b97d620384b9c7447a10b02141598c87d7e3",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "mdn/data",
+      "packageName": "mdn-data",
+      "rank": "1c8d09b7014ed447906078d3a21b7476c26de45e93574e6b7af15f499ff16b37",
+      "outcome": "eligible",
+      "hashes": [
+        "d287b248afefb91b26cce129fbdbc53f880e1a177433ec62bb43a761bc957e9b",
+        "af229a1b2b3820451e59cb2c288d719434afa3519fa4b94dcbbc801f41bd511c",
+        "f09ba39acd03f40f80b5817d5756a1150211ffacbc80db2da873d4d70ca18a54",
+        "71c7b361fdf189944abc597ff67bd6dfda4020c0b798f7bf829767f6acdefbe3",
+        "a4c8dc44f0471a309d7783d375c29a0125cec3a16377784edb386d59d45a5291"
+      ],
+      "selected": "G131"
+    },
+    {
+      "repository": "TimDaub/better-sqlite3-session-store",
+      "packageName": "better-sqlite3-session-store",
+      "rank": "1cac80a97e251239cf36575786c609ae0c6c429b29d3520cb153fe41b956ec1b",
+      "outcome": "releases_unavailable",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "gillstrom/is-firefox",
+      "packageName": "is-firefox",
+      "rank": "1cbb796c6b49437ee80418047930862674c21261d29069039d1d9b449ba7bba4",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "tapio/live-server",
+      "packageName": "live-server",
+      "rank": "1cd32b3048402dd6be49dbd5f11203da42c3c7ff5f56eb5c3e83657013e008b7",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "Daniel15/babel-standalone",
+      "packageName": "babel-standalone",
+      "rank": "1ceafe46f4d637385f2bb79d93bc0198e1013245230d3158a4217055fbf21330",
+      "outcome": "releases_unavailable",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "sh33dafi/jest-sonar",
+      "packageName": "jest-sonar",
+      "rank": "1d0735f85207f33f055b5d36101f52a606fcb98a5374ba90fdbdcf7c1b7e02c5",
+      "outcome": "eligible",
+      "hashes": [
+        "180a7cb52880d88eca21fc0d0eba1c2a071462dd4edda6ef22bdfd44e294f42d"
+      ],
+      "selected": "G132"
+    },
+    {
+      "repository": "ZaralDev/native-request",
+      "packageName": "native-request",
+      "rank": "1d0f342e9ece099da0c81b943a6b3b08096c9757c26af3feda65fe8705ea11ad",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "lddubeau/xmlchars",
+      "packageName": "xmlchars",
+      "rank": "1d29dd30e9e346cb33a04c3bfc4fb5e2fe38fa2b591727e9306ba9bc295f2c2e",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "jest-express/jest-express",
+      "packageName": "jest-express",
+      "rank": "1d42c8a97dadd5929c85b5d3680fb0c35ece9875d5ccb80257db21e848de5ebf",
+      "outcome": "no_verified_interval",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "kamicane/slick",
+      "packageName": "slick",
+      "rank": "1d43469cec06ec7b8c1b052a6e1a765cf8a6215853d44476d3492397029bdd92",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "darkroomengineering/lenis",
+      "packageName": "lenis",
+      "rank": "1d43ccd68a947589d3b7881f55a4e4973fe4f9b02ab331a00faed7a29120328c",
+      "outcome": "eligible",
+      "hashes": [
+        "b267da6922776d8ad9eb70eba44b3443e8e4e60e7f35f0f8fc4eb6fd8ede1e0b",
+        "a2e4b99996a00efb20a6b0581820e68fffb8e618e9ba49d4c98c9c4cafaf448b",
+        "35a9b7af40de3395e1c19c4d4040912b9d21aecd2ff3f4fa6f6a3f923a1c516b",
+        "dcf91eb74c2efddb3e35bdb1968efe7cdddcf6972dd7c004a2132401c1b5e159",
+        "38879a5050931abc03604c8b3edf112b0931fc68fbb91ffead2abbaf69dfa549"
+      ],
+      "selected": "G133"
+    },
+    {
+      "repository": "iansan5653/unraw",
+      "packageName": "unraw",
+      "rank": "1d699e4e19f18737528da04fee2da89b383c89bce57758089ba68084f7241d3b",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "frappe/quill-image-resize-module",
+      "packageName": "frappe-quill-image-resize",
+      "rank": "1d7de00f33e2953bf5e7d4516af8d147431794c007931aef4783ca595309de7b",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "borisirota/webworkify-webpack",
+      "packageName": "webworkify-webpack",
+      "rank": "1d9ef320f0c76844940cc7ffa7a4c5d1c58afd4ec17ab988e1f0e2f15af3e4b7",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "usmanyunusov/nanospinner",
+      "packageName": "nanospinner",
+      "rank": "1da49a73392b0806b29c065a924c8dddfadff9ef74be24d53822e31977b204a8",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "jshemas/openGraphScraper",
+      "packageName": "open-graph-scraper",
+      "rank": "1dadb0c17f48fd3999ad5be4145b8448108861838cb98129c84743307f4b7e76",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "AbdallahAHO/lokalise-mcp",
+      "packageName": "lokalise-mcp",
+      "rank": "1dbf6c8ffb5a31ca7919524fd1f9d99e1739272ba4d0354409391ed53bc38fc5",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "AppThreat/node-sqlite3",
+      "packageName": "@appthreat/sqlite3",
+      "rank": "1de84628fdbe1ebf49497f773493052b0cb34e641912a27eaaedadf0a4430f45",
+      "outcome": "eligible",
+      "hashes": [
+        "143afbb35b73a22c249d78313c155eb779afd75707625558e9bbde7aa1cce7a7",
+        "590bde7bd087c23d8c4258cdef8bdfd0bd364677b7f536d9ebc566d9e7ca9ee7",
+        "495e6655a48bf51aee793dc5b0bcd6bcc2309496365f31b8fe5830c698a379cf",
+        "2b41063362eb90abd37c2d595047c3be3099cd3fe79b8f1727c7d670295dd101",
+        "d0647a4d4c72eb7abe4b4f9b3c0c35e4a90fcefb7a1da7ab4c8f1ff2c45bb461"
+      ],
+      "selected": "G134"
+    },
+    {
+      "repository": "bigstickcarpet/readdir-enhanced",
+      "packageName": "@mrmlnc/readdir-enhanced",
+      "rank": "1dfb5a8215e7e91645f65dba83cda49b2eaeab5588214335c6a3b91fa55b8e28",
+      "outcome": "releases_unavailable",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "rcruzper/express-actuator",
+      "packageName": "express-actuator",
+      "rank": "1dff81a3c05f18c9a68721bc04593e1ac4b3275c87adfb4bf53bb564c2a8636e",
+      "outcome": "eligible",
+      "hashes": [
+        "e2efaf7a49ae9eb1f5140bcbe8fdab7925f729b294620e90138a256b54665d54",
+        "029ea0dc7f25a80691db1710b07a898d0fd1bcf062652a85e70b69d23321dae8"
+      ],
+      "selected": "G135"
+    },
+    {
+      "repository": "cojs/co-body",
+      "packageName": "co-body",
+      "rank": "1e1c1a88fc7702f0d79a42bcc10d1ec2d74083d7a5e571cf4c615d1361865071",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "segmentio/new-date",
+      "packageName": "new-date",
+      "rank": "1e45b4ee7c7b8b6bd2c3be304d86130f9105e4020cd259b19b7c698bf91802ca",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "hyparam/hyparquet",
+      "packageName": "hyparquet",
+      "rank": "1e47c98dc910743742eccd2bf63c040ed2f3df4a5fd25ce0c18d8a0ca38cfa4c",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "rosiejs/rosie",
+      "packageName": "rosie",
+      "rank": "1e5b1502044654957573c9e638ca8d7eba6e4d58d63efce1593ffeacb7d1933f",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "dominictobias/react-image-crop",
+      "packageName": "react-image-crop",
+      "rank": "1e5c214751bac2a292965c917bac1d856ddcec3dfebd4d71abde8b4edcca2854",
+      "outcome": "eligible",
+      "hashes": [
+        "e5ae660d63af76472e4584fc5cd9de2e011b8fd67512e6b39fb6034f15534927",
+        "a3be8e345f07743e980229120bd00767e113c4584a5977a0c96e33b7cfff72cc",
+        "4d2bf2fbf1a3e555836a6eb8ecb17ab6c40c8c6be24389caa8de737db67c7a3a",
+        "25362a2a01c57e6c37ab1e2a3bad5d948a5432cf48ba7fe18bfd6f41d4b2ffe0",
+        "16b1d980d675dcc0dd4ee0bdbde80bda23f49a18186cbdb622f985296c558831"
+      ],
+      "selected": "G136"
+    },
+    {
+      "repository": "que-etc/resize-observer-polyfill",
+      "packageName": "resize-observer-polyfill",
+      "rank": "1e7b044d1168b05ee9120403e9e649d1510f8000c055d67582c8e43cc1f7e389",
+      "outcome": "eligible",
+      "hashes": [
+        "7cea4cdc3ac910f03af1978d56e324c85248ec00f08d4bb1ff2077fecfc74441",
+        "6063d1e1420e5ad07a280ebe149a97b7a459d90173d69776c7b26faaa9333126",
+        "76cc6f334455a0c914f4cb32649968db3f4c096924f40b78bc944509c3b5a625",
+        "5ec0c2c07d1ca8fff79be1ed31f9ea98769fab9b734735f925217b1e78f1722e",
+        "047b5e6ba433d84bd83186beb51933db7e57c5981b571bf7b122d62172af1cbb"
+      ],
+      "selected": "G137"
+    },
+    {
+      "repository": "chancejs/chancejs",
+      "packageName": "chance",
+      "rank": "1e8c4f90e15f2f9abbbfe6eee75809e5deb00b2a45fc0196fe407952a35d1230",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "buschtoens/ember-link",
+      "packageName": "ember-link",
+      "rank": "1e977f8a9690c64d5c387599749d25c02014d7d06fb0531feeb6fa06cfca909c",
+      "outcome": "eligible",
+      "hashes": [
+        "e55a9048f889e9386af2dddd7fe18fc640a98cc61c1b9e72070c88b911359733",
+        "4d9e5df05d1fed83fc0e08f237a784f567008f2cac1613f301eacdb6715214dd",
+        "918e7f3ef68cf1d439bbfff882168c9773daf03a4f114176455a5e9590c23f9c",
+        "30f82412b15662cd4d05add29aa8fd8dd2ae2db037fca439065430f5bb9dfa48",
+        "03be4cbbb551a921274d6aba2f42ab1c51db5c4e255cedd0d82ae628c0a4ec36"
+      ],
+      "selected": "G138"
+    },
+    {
+      "repository": "jpkleemans/vite-svg-loader",
+      "packageName": "vite-svg-loader",
+      "rank": "1e99d190a554f97bc008743cc0e046a613bca1dfb71fa88459a359877777d589",
+      "outcome": "eligible",
+      "hashes": [
+        "32a81f6556782c8c05f86fcd62188949ff0973fe4aa81cd7696da938f8742d8b",
+        "b250deca3b87f6f98e54b5b4f3727514d790f587b8ebf4865f2234f67808c0b3",
+        "35ade7273e8b612853051d9e79819f8f417d284b69774c55ff1a4979ec57f3ca",
+        "aa58e09c0f80a9ba81bdfc51a0f220cb57e865a33b58901abd80312d24e7ca5b",
+        "a3027ab2a4ce41c21bef9eddb4751c0b131e55d2b56e918f9e35849e5c313fca"
+      ],
+      "selected": "G139"
+    },
+    {
+      "repository": "vimeo/player.js",
+      "packageName": "@vimeo/player",
+      "rank": "1ec09540d58c1f72abfd6a2596544ffceb56a0a2d719aff05534cce807e4ddfc",
+      "outcome": "eligible",
+      "hashes": [
+        "7f863959488070573ce2660f7f1568ffe1a0011cd3a1f66394395f66ccf87e61",
+        "b8c0549374912669ee5496410f43dd5233b707d2cb47d135da4466d14dfecf79",
+        "e28d1535917b5bd779d4188fa382063d74be612333d1184c0bb32321ce3035d9",
+        "62aeebe2556090541e62ca26cabbabc23475461c8ac3d22a91264745e6a0e6de",
+        "c9b89228d1f3e662039f00379d419460fd6737951b3fb1e1c626df747ee9085b"
+      ],
+      "selected": "G140"
+    },
+    {
+      "repository": "BrightspaceUI/intl",
+      "packageName": "@brightspace-ui/intl",
+      "rank": "1eca0f1161fb4cd5ccc9ac2200cbae75ef10289343346581151eb12d85dfcde1",
+      "outcome": "eligible",
+      "hashes": [
+        "28e0ae71646cc9db67fd86046023126a1147b9495b68cfedc19bc5ba81103e42",
+        "7b9db2b887f12d3a5d160dd587d16572d23c67bd9bdddb0994fa23190416276c",
+        "9dc2337760996fec51b9f797497e5f14f56d6327939a948e99c9aca05b021f14",
+        "e3921f58fdae88abce5096a1387d111dfb22eb2659b41a15bc73951156cb9a2f",
+        "55676aff64ae7d77eea54733064b30076132336fd66ec1ed5cbffc722caedcb9"
+      ],
+      "selected": "G141"
+    },
+    {
+      "repository": "QuiiBz/sherif",
+      "packageName": "sherif",
+      "rank": "1ecb6b8e0929133cc9076f5c081fa57400344aebe46e600241296be8f8f7bfc5",
+      "outcome": "eligible",
+      "hashes": [
+        "86b06187079c9ce2f2d233610f7f06a8d046bb00662d9fb03b53511af30eeda2",
+        "fb3f9df2e9148d0a7c7633cf284964aad9b9cfb71b27293074a0a8aa3880df13",
+        "42da3f7abac4c1bbf8806d2807325eff4e2d21ec47826b361f591040ad38ea66",
+        "dcf43b120887a658aa2f440d8c9cf532940de546a4697886bbbf4ff2e76214ad",
+        "022783d3cfe97de50fc385eb688cb94fe11be94988bda15f28149ab72e2c6d8f"
+      ],
+      "selected": "G142"
+    },
+    {
+      "repository": "sveltinio/ts-utils",
+      "packageName": "@sveltinio/ts-utils",
+      "rank": "1eebb0a9d55ff260787f11fd14a4d57e4992c32095910290294ff8aa3ff7efcc",
+      "outcome": "eligible",
+      "hashes": [
+        "a817653c084d22eb1b99b5b8a2c17c203388112c43fb2cf9b95cd51e8add8acb",
+        "5681c58415c6e9c946accd23c3b6d7f1c732997a62386d15de2aac8f3f14a880",
+        "9f810365fcbc1aa85faa21a270792bb6ac28aa81f49bbf5adac511b66076ee1a",
+        "1403cd99730238a0828e1b844347dff168aa514d0bd959b674e46e0c335cbc7a",
+        "383b33c6bc7dceee64058f365d03aa598f1351ca03ed411c210db4fc88642a4a"
+      ],
+      "selected": "G143"
+    },
+    {
+      "repository": "reakit/reakit",
+      "packageName": "reakit",
+      "rank": "1eed75f3a335eb5a3780b639371b734a8f7b691ffd8fdfa2821b8696b164972e",
+      "outcome": "releases_unavailable",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "ihordiachenko/eslint-plugin-chai-friendly",
+      "packageName": "eslint-plugin-chai-friendly",
+      "rank": "1f0526e062b5edbd83f5463f56c3081486b12da7e502950bb9fea4522066e2c3",
+      "outcome": "eligible",
+      "hashes": [
+        "0a8c4de726ed79118d7c0d7ec6abeed272bbe52895d2ccef1847192873d7fe47",
+        "96d00fcc8cc39f5ce19cf8a8b7691d09a5408ed1fd5418b7265bc89fdc4ef53d",
+        "8c83815650b9e56b671cf80ff8e5ce5324b8d5f1341510d070e8256a51ccba79",
+        "ce6ccc5c2397b2cb5ac45aaa5c2d9a4f01c4fedf908b4284ab5ad02d62682085",
+        "f6a851fef78966d74c9157da38210bc446db30c3ac1e29a22aa46290922baf92"
+      ],
+      "selected": "G144"
+    },
+    {
+      "repository": "activeguild/vite-plugin-sass-dts",
+      "packageName": "vite-plugin-sass-dts",
+      "rank": "1f1a114673ef43864088ad82b665e7bd62c62b60daf37877f336ba6d926dc6ac",
+      "outcome": "eligible",
+      "hashes": [
+        "e8d3c620325847eda595490742b98c7fa900acce0a849f1261a7f660931e2a9e",
+        "fcff76a013a0e0c5b4a785ae5bac6d00743da1c36939c8fd896999ab51eb521f",
+        "d102d55a20d97b13e57bb307788cb693da194cbb5fae1c4274f5427a53032c9b"
+      ],
+      "selected": "G145"
+    },
+    {
+      "repository": "paulomcnally/node-heroku-ssl-redirect",
+      "packageName": "heroku-ssl-redirect",
+      "rank": "1f3add9e3300929e17017c8637204ddef6575c085602ecef9c5f96dcf138c3fa",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "raphinesse/with-open-file",
+      "packageName": "with-open-file",
+      "rank": "1f58cf4291ef66bcccc67a8cdfc37c35415281d3334d2c7502fabdcace55616a",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "datastax/astra-db-ts",
+      "packageName": "@datastax/astra-db-ts",
+      "rank": "1f5d7955d6bfec156b69d2e603702d4aa6b815aeea9514e7523cef655314c170",
+      "outcome": "eligible",
+      "hashes": [
+        "1d552fe2e0a5dafde1f42c4565ee749bac006e4e42bc245d3a1fc51b927e2ae7",
+        "adbd846c2959c379209a95eae4627da4b2c958ee01b00f0a471675905fc523ee",
+        "4a25d242c8b4f84396150074f30e6d5e0e7d441d6ee9489c159733adc44d93b2",
+        "e6928bf47fdcbb99e60220aa8ffde968da374da5af0d9f61dd43cd36c763006b",
+        "b0d50b484e3502da389b3b2c1f57fd6a1248407c229965a42d4d9957a18f594b"
+      ],
+      "selected": "G146"
+    },
+    {
+      "repository": "gsantiago/subtitle.js",
+      "packageName": "subtitle",
+      "rank": "1f6038063cf1aaa84a62262a782a56ae544bbb659ad8e6b22926abfd20c27005",
+      "outcome": "eligible",
+      "hashes": [
+        "33d555cea44784c179af62b0832783471c0ca64d29142cf3b84fcaa01e4a79c1",
+        "7c81c1d623c1893ec53a446e8ee53419e43f7db75fdf89cd3836e2c25173e3ec",
+        "4791c60540b3358819079172aff31bf98cdb278b2da1fda91f965698301ca487",
+        "db0a3c4f28fec3f340bbb694a24cc8bc36bb9ccfc4bb0f3f207418aba1dee5f7"
+      ],
+      "selected": "G147"
+    },
+    {
+      "repository": "timoxley/to-factory",
+      "packageName": "to-factory",
+      "rank": "1f793001d151d27bfaa1b3fac6b36e623bd5aa1965abe18a1444990809dde6cf",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "puzpuzpuz/cls-rtracer",
+      "packageName": "cls-rtracer",
+      "rank": "1f94609d48f47eaa040cf76182ef486c665bd7852182351976ddc5d9de543a55",
+      "outcome": "eligible",
+      "hashes": [
+        "bbfb905bf37b2d866108257de096dc58c2c1d6d71638d8499f45b44ee40a3950",
+        "a160e987bec94994bf3f2e832c0048ada5ddb2d82aeac2ef1180cf71f7c4a6b1",
+        "7b7e1c38b8529a56658a8a35fa49c0828645db944741f12a505d021deaf2185a",
+        "1e7f53ebaf1bd48ca620873aa8e49dd4a9cf604972006a1593172b487caf1d02",
+        "2bb583d070e1fa33264a244921b50cd0adece0af513656b96ced884baabada29"
+      ],
+      "selected": "G148"
+    },
+    {
+      "repository": "download/ulog",
+      "packageName": "ulog",
+      "rank": "1f9bea3dfd39d58ab98e5bd205d227af303d992f37a4bb9e0ad4cb6f3bdc5a14",
+      "outcome": "eligible",
+      "hashes": [
+        "5280670258300e8cfacf749a25bfcf40dfb1cac6e0aca3b42f18a497a6c3392f",
+        "c3268dfca59c60e67a7e1a572f4741d7ee30973dfef9bcecd073867cd0e8f58c"
+      ],
+      "selected": "G149"
+    },
+    {
+      "repository": "shrpne/postcss-page-break",
+      "packageName": "postcss-page-break",
+      "rank": "1fae244f04f817cdebdf0e31348863aa61f774a0b1e165cd5e46ba2290e949e7",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "noeldelgado/parse-css-color",
+      "packageName": "parse-css-color",
+      "rank": "1fb2db0389de72ea3b3b5bc182f3ac8dc6f66ecabe8b1bdc27ddb06115f4c341",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "s3u/JSONPath",
+      "packageName": "jsonpath-plus",
+      "rank": "1fc7b2d35248e187708c56a5c0ec12f2e63631aaf247e7884ed2c6a4ea557b0e",
+      "outcome": "releases_unavailable",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "nathanreyes/v-calendar",
+      "packageName": "v-calendar",
+      "rank": "1fcf394346f10fadcdf25bf5e8ef14d3ccc0619bb6b2dc9e6258cbacbf9aff0d",
+      "outcome": "eligible",
+      "hashes": [
+        "05498dfef3dd7d830b16ab7a48230a805555c5d46398a7f1247e09788d6e626d",
+        "cb77896efb7a193f22f354e05afa1a13d1f03ba0e67cbba16c18f53075644246",
+        "1a916db32bb967d6390690db24d68fb16e927ecf99ae6112b2fe08870e1e8f12",
+        "ca81f23029787b8757f881ee6c2807086ca8219448636347a59eb02cb52cf315",
+        "3dfa32649b466f37a6c2c176b77f103b9a2e4084ea5b15a4f004993df7ffeeb2"
+      ],
+      "selected": "G150"
+    },
+    {
+      "repository": "oculus42/short-uuid",
+      "packageName": "short-uuid",
+      "rank": "1fd9c699581f814b2a5547142a603e3cdd22ac3534048e6ac5fdfaf3c88dc801",
+      "outcome": "eligible",
+      "hashes": [
+        "a037e194a216610e5d5b05d40fc5b7c589666111e04aee7092e0e52ac1c24fe4",
+        "235af94d56ddc64ad570efd2ff0186ab16c56a12c9c88eb35bd1f84d7f69d561",
+        "ab44457cae483eeb02bce34adc695d32ed8abf70837fc0c080ded4cc9022b039",
+        "c989537e03c555a08354f79c87cf4c6b81576466565babcb9904ace84320947d",
+        "76375a8aeff452f9362dbf3e8ca3c5ef9be17056614bb085ec199b89e56de280"
+      ],
+      "selected": "G151"
+    },
+    {
+      "repository": "c15t/c15t",
+      "packageName": "@c15t/schema",
+      "rank": "1ff6e68f397d236d98fcfabc14e1282951d88f184b208efb5c5b1e969aaf54d2",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "watson/ci-info",
+      "packageName": "ci-info",
+      "rank": "20124b847b5f56b81ba269e96e50345877e70f0d214c72bee12b41c94471c4e7",
+      "outcome": "eligible",
+      "hashes": [
+        "87c011db5d93cad228612a07dafd4cc7adafd42615ecbac83c50415941c26b86",
+        "532f6683c8b885959762ca65f2820f0d365d330084870b5fb15d0c01cc699514",
+        "9224d3ddaf0ecc2e45023dae938ca55349d95c971a6394e67663601b235acfb0",
+        "72008fb5286843fe4be94bd2deea889ccf2f7ca63dbb9de8ba4a153bdc25d72c",
+        "abcf92289add9284657fac2f2f0970f21f56e2391910483d982f9a5a46daa9de"
+      ],
+      "selected": "G152"
+    },
+    {
+      "repository": "chialab/rna",
+      "packageName": "@chialab/esbuild-plugin-babel",
+      "rank": "201ffa85b5dbb03f3db8675aed0ddea55235b8c91cecc7a55f0d76a330a0329a",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "fullstack-build/tslog",
+      "packageName": "tslog",
+      "rank": "202d813a701eeb2d76cae4c95fb5a96b25c51ad9fde088e3031f8f718f568628",
+      "outcome": "eligible",
+      "hashes": [
+        "66851a44530f767db1dc0917d512ef83ea4d971cccd871f3bde82b0ee61bee4e",
+        "f151718745a4d29c7e874a3b7dff76b66b5fd81cfc71f243730fc74f9c13a833",
+        "7b798a2aea8377c12cdcdfce52099fae3c141fc5b56bcf305a3d1190143696d9",
+        "9e3299f36e78a460b3cfb02ac14fc1b07c0eea9c123605866096dd823d244aab",
+        "43ecf0c8210b47c727ae3daaf6c936a73ca31c19aa4e492de64d318b82423137"
+      ],
+      "selected": "G153"
+    },
+    {
+      "repository": "ericclemmons/start-server-webpack-plugin",
+      "packageName": "start-server-webpack-plugin",
+      "rank": "203ae471e2fd18ba99337dc5361326693b5886aaf2fd31936ea5ea81b82410e4",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "Aeolun/react-diff-viewer-continued",
+      "packageName": "react-diff-viewer-continued",
+      "rank": "20954d40563a3b3e68fe6caced6d08f1c52b4575206bf20dc08cf8f2a347f38e",
+      "outcome": "eligible",
+      "hashes": [
+        "b882aa12d697baa04c8a09c5d875b079978116391822b7efbbd920de2347f3ee",
+        "1ca21bb462cbd03df55f4093ec28a6c542d737c359f33428b2f715bafb9cfef1",
+        "9e458ebda06dde9c8553e01943e0dd2e7dcee5bcaac9215e2384dc11586b6454",
+        "78c068b6539496e770657de065bf3dac8630bc83d531129c6316f167e9f83520",
+        "9b705da88c0c3695e44583c57a3784e3b019613447d2449c91434981e1d0b9e1"
+      ],
+      "selected": "G154"
+    },
+    {
+      "repository": "Bunlong/react-papaparse",
+      "packageName": "react-papaparse",
+      "rank": "20bf36dbc68b990523e7db2fc0c355ff35addd62ed40f1eab6801b5bf812aeba",
+      "outcome": "eligible",
+      "hashes": [
+        "7e7b86621ae067898ed194fcd256b80c868320a51f7dce19743a312842d9b3af",
+        "4092ed6e5cd8f0246a1b480ca9fc08cc70d7033df222369f5a308ea87b7c2790",
+        "a11c96b32bdb3da0075a17744d5d3dedf6b1031a75a52852f40e1958c85a7c68",
+        "0f80252140c80036744baf616fc4d02cbfe4982354badfa3b42d0d22f9989aa0",
+        "3db0432b690b280e38bab5a18d8ddfae6c0ead368b4e9fdcdae3a63494ca4f98"
+      ],
+      "selected": "G155"
+    },
+    {
+      "repository": "pnp/sp-dev-fx-controls-react",
+      "packageName": "@pnp/spfx-controls-react",
+      "rank": "20ea2e3e4457a9146e413669983fcbbc01223ed75edb2a89dd6f51ce2df3b9ee",
+      "outcome": "eligible",
+      "hashes": [
+        "e5962eb0efe86dec511b4d77dcd8785f92c2b2dd165464e4afa716d1410f7b29",
+        "b1338d29062337ec3d05c4c0d171aeb10784f176ce85ab9d5b56535b5bc26f9e",
+        "e4835a5700e83611975cbe452650c130b52bd7d59a006ed84620a94a5a20f29e",
+        "daf091fbb0b1460fa64e58492b4d750ad0cf1ac02f4538d436cff1bc44de6913",
+        "2b28aba3e768325daa5ee53abbb664423a397007095fdf61ac3c007b0bff7287"
+      ],
+      "selected": "G156"
+    },
+    {
+      "repository": "phosphor-icons/react",
+      "packageName": "@phosphor-icons/react",
+      "rank": "20f36d741148fbb8dbd162d938234befddb33fac521496d50510f7f4338325f4",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "help-me-mom/ng-mocks",
+      "packageName": "ng-mocks",
+      "rank": "2101ee81815725b87a7a2f1651d242a1eeae787319351b5d6aaccdf22541f9fc",
+      "outcome": "eligible",
+      "hashes": [
+        "a269beefa25a08a5c6cde522e59b70080c3834283b2077c966f6b0c6e3465546",
+        "27938acfe6fde167ef6a4e0e825994db19c5b7a91c3b3034b28cd47a172879b4",
+        "c6d1eef98e1dc9984d7894af4fc1c3b9f83d04559367e98777c77d410f6f2467",
+        "960d118f1d0a5c06d0da32c4ea24d4d509970becccc3a9b951dc23cf6c96e24c",
+        "ee8ef2c9258049af6cf78cfda6c8c6035ab6f08968851c051578b519c12444fc"
+      ],
+      "selected": "G157"
+    },
+    {
+      "repository": "ArnaudBarre/eslint-plugin-react-refresh",
+      "packageName": "eslint-plugin-react-refresh",
+      "rank": "2106621f35e7d0abd655c3e218b21de81f69909d84c85bc4885d2ce39ec915e4",
+      "outcome": "eligible",
+      "hashes": [
+        "6e5698c5c704b3312a8728e76603f7208f376371ecc46b4ca0143f36b3f6b669",
+        "3514a2aad868e9b2fd3fc4f5202c4949cfb7af5ed8ce89c59c10d4af1bc3b3dd",
+        "e502757804ffd982c9d15bb7b6302db2d7d8464dfc95c3cfc6433d86ada71433",
+        "d082210b9ac46b7ca0e9eacdae7fee87ddc711251e72af3900b42b041941af5a",
+        "8a9dd57d7dfe807e47beca88e5d3d24c75af1f2d4e6f44ac8d082364526fc74b"
+      ],
+      "selected": "G158"
+    },
+    {
+      "repository": "dan-lee/timescape",
+      "packageName": "timescape",
+      "rank": "2108326729da4210dbe48233ef3f10a987efe83733c2a765636d93683663cb78",
+      "outcome": "eligible",
+      "hashes": [
+        "60ed76477732f575aaa60105a5f2f9ed6a967cf392233495c7708052d76a59ff"
+      ],
+      "selected": "G159"
+    },
+    {
+      "repository": "geotiffjs/geotiff.js",
+      "packageName": "geotiff",
+      "rank": "2109b7f3b76f3fe194029f302d1f58cc3a840bd4d220abfdf8d0fb1150595ef2",
+      "outcome": "eligible",
+      "hashes": [
+        "616036e666c2937ec9e8ac473405585ebc5f1ad8fde21068602b63227cd37524",
+        "a3c897f0f43403111b428ce41e8c9a3b1f3339f64b5ce1a24f4d4ebf1978db38",
+        "73fa5d8ab4837d75702dbcc24d8cd4e4a170321f97af1f4626c28542d11adcbd",
+        "9a1bb6fb4d4262eb30c872fe45489248967251d63cfd1c7c97b69d5152e08f8c",
+        "17e44ef9728b7334a9430a3d446be16a274288cfe2b66a45cdab7428f4f57161"
+      ],
+      "selected": "G160"
+    },
+    {
+      "repository": "editor-js/image",
+      "packageName": "@editorjs/image",
+      "rank": "21428e2333ff66eecfee6ccf814f9c19b8718623e530e326a93c9b25f58b444b",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "tkoenig89/express-static-gzip",
+      "packageName": "express-static-gzip",
+      "rank": "214c391e241325f06311410c6e64a55b4b8b46d767722c3233f1942c5dcd6bca",
+      "outcome": "eligible",
+      "hashes": [
+        "d545d5b0cdb4eb25336615d2ec26eac14f7a3bdf823198c3cbbe2af0a13b6d3f",
+        "ccfdc3884d0a626c0f2dacbeb1b2fb5767ad12622a7aea2777fc2fa8b02f1930",
+        "80df12c39ebc41f99acabf6327f177c4b01f503a07676e8c259963cff63fcfe9",
+        "05c62f69e96c41dfdb20f86dce059cc067c31cc19e6eda4562fae2da8c7bd980",
+        "3f69966417f0af698bc058f5a21654b476aba4ef0770f8b67f780a3d6563fac3"
+      ],
+      "selected": "G161"
+    },
+    {
+      "repository": "Quramy/decode-tiff",
+      "packageName": "decode-tiff",
+      "rank": "21abd24f48e28e0a02dbb435a64a5a9e73994c93bd044cf96ec8c453bd0e0a5e",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "astahmer/openapi-zod-client",
+      "packageName": "openapi-zod-client",
+      "rank": "21cfc8c3bb9acc50baf1757ee656fd533053e45f041af2237c65e0e613496288",
+      "outcome": "eligible",
+      "hashes": [
+        "60eeef683c494506f24aa34c32c12755a7e0fca23a39d5b64845a5b9b9ac0aa6",
+        "117fe3328831d6dd9e2a20eac0c83e9b6fab9d7a5f4724b2f06f45980b2a6dea",
+        "8e28de899532da010c13f0b741fa8881dcf7db55dfdf5949c6641b47b2fdb01f",
+        "16c674db7bbd10a9d9b02a0ba105830e5708ae94a6d41a79fcc10b5e68cf3657",
+        "e1ab2de756a927c0b7930ec9e3240847c35931b199185f7a2bad2c71c5c05672"
+      ],
+      "selected": "G162"
+    },
+    {
+      "repository": "hypequery/hypequery",
+      "packageName": "@hypequery/agent",
+      "rank": "21d041834c3ad01b5a53331791386356684186662c1badc3ed6b2901701de046",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "alexcorvi/heic2any",
+      "packageName": "heic2any",
+      "rank": "21e004e349d9a256de765fa1d95f9fba737865a8bfad87aa2e483b8ad4130368",
+      "outcome": "eligible",
+      "hashes": [
+        "a79791b7a05bcb6bb906ef04ecbf76b4eeaf4c14d9225739d7bdb8a00577d394"
+      ],
+      "selected": "G163"
+    },
+    {
+      "repository": "zazuko/rdf-validate-shacl",
+      "packageName": "rdf-validate-shacl",
+      "rank": "221c61ac481a9063108b9f33d73e3479d2ce04d56b363d0b619d20b0456c9c40",
+      "outcome": "eligible",
+      "hashes": [
+        "aa77987e00952cc3bcbefac74adec8880c7d6a3016795d9adc3a7ea1b5222050",
+        "1c967f25e544b53eb029f80d026989beb60cf103f07208eeb1cf0dbc9a556d30",
+        "1f576b6c8e6a9fec93b08e84506d3eeca8a432aeb44f32f2ae5eb896c222f76a",
+        "99a0a94d172a8a04ea1328444794adaed3207cd0d78679968569e4718e54f7a1",
+        "c0553f317ebcf1eb08fa3641e8ad5d0329154fd0dbd94754c72e4b191ad37b89"
+      ],
+      "selected": "G164"
+    },
+    {
+      "repository": "dahlia/logtape",
+      "packageName": "@logtape/logtape",
+      "rank": "222fb0b50bc0a6eb8da3a20059d612215d2db8eaaaf9bb8eb54de5137127efd9",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "dreamdata-io/analytics-next",
+      "packageName": "@dreamdata/analytics-next",
+      "rank": "223152d65ee3a3403792462c4070f00b5bd526102701dc1766bea26960a1c540",
+      "outcome": "releases_http_404",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "colinlienard/sv-router",
+      "packageName": "sv-router",
+      "rank": "22369e79b7f76b6b330dfb950c1419eb7cfddc3eaea5d5644f4b6da3471c3237",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "capawesome-team/capacitor-firebase",
+      "packageName": "@capacitor-firebase/messaging",
+      "rank": "22408ed6ccf83ae1ea12338703e0300ca60704807708937efc6db30a991b6c45",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "alexgorbatchev/gulp-print",
+      "packageName": "gulp-print",
+      "rank": "224c02fd0adea2c99cf24ed17b95ee6cadd3b0ed2ef3a1727f2255b97f9bf3e4",
+      "outcome": "eligible",
+      "hashes": [
+        "11a6e73cd65d716ddfdd661ef7d425ec932cb0d4daa2b7b697d42a7247ee44ca",
+        "629bc9861f3e5bf6d61c7bbe63dc246a2c249f401f739ddc9868e1e0d376fecc",
+        "d0cac0e526b79689b428cf909ac31b5e7dd648a669b50ab6f2ede0bd28e441c3"
+      ],
+      "selected": "G165"
+    },
+    {
+      "repository": "corsairdev/corsair",
+      "packageName": "@corsair-dev/mastra",
+      "rank": "225cd654f522cac38ff5950ea32367d7472699036071578ed6248f064df7a46b",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "clerk/javascript",
+      "packageName": "@clerk/react",
+      "rank": "2268ba4dd9d5cc2d40f7184c71371d6d295839f206a878e5c9939ef205578cf3",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "bigeasy/timezone",
+      "packageName": "timezone",
+      "rank": "2278e59edc25c750190fe661105fea5659d5ed5e66240df49df9d23efed5e074",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "michelonsouza/encrypt-storage",
+      "packageName": "encrypt-storage",
+      "rank": "22860568ff4b9af07532e3e342a8dc9a59b0046d612cb0ca88c713131931e852",
+      "outcome": "eligible",
+      "hashes": [
+        "fbcb41a3e234b85e29729b1b3df1abf48720e63fa8fa46e689dea0ff3f5fda8e",
+        "755fb983ca6bbb8b7eeae9969912a71ffb4becb96f5dc700fd7a5e063e6936d3",
+        "36af6f702a1245ff838b32e70decbadccc6a56748bd3cc9913c4a827d25d9cd6",
+        "1913a81092d40e512d9d47736e0b35c881ae8eb2f35a4e645c4d139ee6c9a61c",
+        "c7e1620dab6620d836626bbb9148a3e6fac4d17260c591c5bb7d6d5eab2c84b2"
+      ],
+      "selected": "G166"
+    },
+    {
+      "repository": "mefechoel/svelte-navigator",
+      "packageName": "svelte-navigator",
+      "rank": "22940444e350c76720edc792db7a1d89c1f029af1b287c3d5fd5a78e04a1d71c",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "octet-stream/form-data",
+      "packageName": "formdata-node",
+      "rank": "2298fc54ac1fad6648b3c5d2f2c35ea40dda5b52bf559a0138dbf08a44e1c626",
+      "outcome": "eligible",
+      "hashes": [
+        "e14aa7009944e737710c63be1eeb3286ff63dfbf1fde4f619d6e70e73769f5e1",
+        "58a0a5d0a139d0eef0550b1299b33ec665857056377ebbbe2e031d9017df98e0",
+        "b9a45069bcbd7bd8c4392e37b6a72212e1f1d3afe46c23a7ec7c2b9fef31abcf",
+        "09fe5a81e1db703e0d07ebae490e606debf5f409940cff411e6429c03f6c32a5",
+        "6d6bc329902c00d9a0819be68b03aa28af00ada714de482943d5aed6b761904c"
+      ],
+      "selected": "G167"
+    },
+    {
+      "repository": "sapphi-red/vite-plugin-static-copy",
+      "packageName": "vite-plugin-static-copy",
+      "rank": "229edb3935f81b37366a759d39d0e70c20668244daac8738476d80a06cf1006f",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "mathisonian/command-exists",
+      "packageName": "command-exists",
+      "rank": "22a4a5c009315fd01ff9868f141f5c2db7836d2e0c3dbfcf542a82540ebe9db3",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "tkhq/sdk",
+      "packageName": "@turnkey/api-key-stamper",
+      "rank": "22f19f2311ce10721bd4d25b2da7f46146c44a577dfde9a152e81ef40307f921",
+      "outcome": "no_verified_interval",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "dramaorg/delectus-culpa-reprehenderit",
+      "packageName": "@dramaorg/delectus-culpa-reprehenderit",
+      "rank": "23039df47e96eb3e192bb6717ed6f342282d398cc7234cf7013af382fc9c7361",
+      "outcome": "releases_http_404",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "AryaLabsHQ/bunli",
+      "packageName": "@bunli/core",
+      "rank": "23203eae4bebdbd2a02260bf171461728a8f5c8b91991d238c729680a113cbdd",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "koblas/stdnum-js",
+      "packageName": "stdnum",
+      "rank": "23255397312a7784dc74919747440aab2bf00f9d661b5391db097ce18ba01a54",
+      "outcome": "eligible",
+      "hashes": [
+        "54f097cc54de48eb84052f199162c4761f825e131a5dc0668e738bf1159fa56a",
+        "35e50535337e42e6ca76fbc31a1c3463feae0588121ebe8a0ea482f424b3791f",
+        "4f52878f9a8e8d66920b9a10b2a392a4d8ec004387b429a564fefa4ea92f9cd0",
+        "844f7fc9d61bdf3b1e1a20d8e06c549ba76eb8870f7722ab9730e31b11c83008",
+        "d9bca4029d03547cf4ade40f462cf1502f990cafd77633ebf08e9ed92931caf4"
+      ],
+      "selected": "G168"
+    },
+    {
+      "repository": "nonzzz/vite-bundle-analyzer",
+      "packageName": "vite-bundle-analyzer",
+      "rank": "235a4951fabd9ec7c0cb2ed02230bdde0efed0a8a8fc524642af9c3ebf6c02fc",
+      "outcome": "eligible",
+      "hashes": [
+        "77bbea176984a9716c3cd70b888fcff1c4f843bca7efcc37c254240501525d73",
+        "47fc731d0fec83bf6516955e8b6dfa07ffa7a62d6b204f5f2a4dc9d09ecdd7d9",
+        "687074056864a10e72754e23f9ecb537371b4d967c167041f311fb7125df3ca4",
+        "8fc0d835a81ead6ea9a42c8912060f811fbf95b421f020d9a90d2678d659d66e",
+        "8183a74eb381f8a17346ecd91619414fc32318231dc07de2cafc2cf36aad956f"
+      ],
+      "selected": "G169"
+    },
+    {
+      "repository": "jwalton/node-events-listener",
+      "packageName": "events-listener",
+      "rank": "2365c1021d01dad6c139e5834e0dfcd35c69adaee9ef1b8de489eaf7d5eb8c7e",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "uber-common/react-vis",
+      "packageName": "react-vis",
+      "rank": "23881aeaa5950825e3249a04cfb25067fa0638a54d5eaf8141ec479e6e39ce92",
+      "outcome": "releases_unavailable",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "Miyaneee/rollup-plugin-json5",
+      "packageName": "@miyaneee/rollup-plugin-json5",
+      "rank": "23897826a0725d5cf808d90da2ed647bc4861d077d5164fe65a610b4347403cf",
+      "outcome": "eligible",
+      "hashes": [
+        "3920f010a3f01b8733a7a9a8cebc88e218882d0b76a81bf53a925ad81e2f9f98",
+        "27c777221753298b629069173e9bf65c2e61f01361524a33c8d5e4359b0a1513",
+        "4c5c771f5c91e282da0c0a5c2eaef0f67aaddd7cbc14fd841bbbd097db90c352"
+      ],
+      "selected": "G170"
+    },
+    {
+      "repository": "doowb/ansi-colors",
+      "packageName": "ansi-colors",
+      "rank": "23e6944ecb2e7db32858673ea30ee0010cee471d7517d0785d7194350aadfe7b",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "webfansplz/vite-plugin-vue-inspector",
+      "packageName": "vite-plugin-vue-inspector",
+      "rank": "2405acfde09629e0365079fc18164fe974d3fb594149adc64b6d44cbbf448cde",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "mrrama/node-bunyan-prettystream",
+      "packageName": "bunyan-prettystream",
+      "rank": "2425cc74bf1cfc67759367b836e682daacf4eee8f788a384cea17ac5fd3f01f1",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "thaibault/clientnode",
+      "packageName": "clientnode",
+      "rank": "2426179acaa05635d6297abe4c4e62a36df1de02db119ed37ab91b7be6a6a9ae",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "DevExpress/testcafe",
+      "packageName": "testcafe",
+      "rank": "2429aa5cdc56b1173ef962a877f811a2bccd5202a35c6717a4918a59354ea024",
+      "outcome": "eligible",
+      "hashes": [
+        "acd2f585ff43f14b3355991aa0e3acd5615e1f4aeb5442423860709e94aa770b",
+        "08eed534b840d77c3a5ccfcf35dc1663b4231f24e23585c6b913a9ec5e7c465e",
+        "5572542549d6449bd16590988e49d96ce3ca9628b56ee0a1a0c8bee6376518db",
+        "04cd1b18eff325d8df2e757ab940f198acb1191d1a6e9fd91792e24f27cce407",
+        "472ddcae0414bf5deb12931b1f9c924c1f6871222332ce477c7859e40e1cb9d9"
+      ],
+      "selected": "G171"
+    },
+    {
+      "repository": "Foliotek/Croppie",
+      "packageName": "croppie",
+      "rank": "243abaa0474f2ba6f4430dfb918c55d60ab66887d290c1677e7ea34dfba5d628",
+      "outcome": "eligible",
+      "hashes": [
+        "130864cbab393164eae33ce9e3dc489d71e979ecb7bfc21be02327400ad46e0b",
+        "f51487d9448a5537f2e265ffb41a3da0ea0ad422be965912e38071f772683913",
+        "64a577e35d30bfd0f2427abba723e9e68b346b39c9e1bcf2ef2987b951efcd3a",
+        "6b84d29716f14b55ad6036dc26d5ae49945acad19445f7bb6133e8aa517b4d8d",
+        "1986b53e4763058e58daa4811c405fcb65e10036640d52e387abccbb40ae1acd"
+      ],
+      "selected": "G172"
+    },
+    {
+      "repository": "guess-js/guess",
+      "packageName": "guess-parser",
+      "rank": "245b2d2e6b94282d3da8b7598a250036097a65d3936c2812c31d9b2e580f2491",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "uNmAnNeR/imaskjs",
+      "packageName": "imask",
+      "rank": "248778c31fc173e4980496e9f2bc97c941cca4ef62558418af9bc86c46b5f4ed",
+      "outcome": "eligible",
+      "hashes": [
+        "e22f31df2b8108461991d8963f0db66466d6303cc4edd1a08c66b130b7760710",
+        "d7e62289027e839a1bc5c9bb13a84729e34ffe0fc04558f62611491be3fbee8e",
+        "7e7e65b3f9ab3bf9077f61cb689705b52d760bbdf789633123e5a612d0939df0",
+        "4ac2dd65230cced5d8578a8da93c40e81d9aca8dba9ea2507661f3a93c48fa8b",
+        "39bb25d35dd8ef9567c0cae39f5dd9bd585b9e0802049d83d776b9e3c6ca1d8f"
+      ],
+      "selected": "G173"
+    },
+    {
+      "repository": "bokub/gradient-string",
+      "packageName": "gradient-string",
+      "rank": "24c2f875bbdce88b7e309b812a5fe377d43f56439c9fa6de187529ab2652f920",
+      "outcome": "eligible",
+      "hashes": [
+        "8bfdf1946dbaf04a47827f86e09973d387d32e3f5c6ce094f26f3dcec4b7f870",
+        "fb0e1d68a351939f29bf5d98b542349b23142917d33d5b1d2bce45d536d5b525",
+        "fa26f9f054c27dea2db6d3d2f32136d895c6c2a643c8b3ff871c66121eb035c5"
+      ],
+      "selected": "G174"
+    },
+    {
+      "repository": "lquixada/cross-fetch",
+      "packageName": "cross-fetch",
+      "rank": "24e5729accf77a3dbcd63cc1882109114b3d71395df362e39e30e0f58e7ce864",
+      "outcome": "eligible",
+      "hashes": [
+        "ee5c07b449767861f5d84294a4383a991d2639696364deaf2b077c7b3123814d",
+        "5a387bdeb83779e1c00d945ef3ba05bb3771e5da3c56c1c8dcb2d86332551aae",
+        "b86df8edf67ea521c61a47cc984e410d8f1cde41de56c9665c2c571120446c4d",
+        "e032540edaa13d5d5df598be2adb5939926d6f3e0aa186459a9a540d020980fd",
+        "bc4b9afb366e4495b32b78c017ee7516ded9b1848c2aa488040d11bfd0acc9cc"
+      ],
+      "selected": "G175"
+    },
+    {
+      "repository": "ExiaSR/better-opn",
+      "packageName": "better-opn",
+      "rank": "24ec688ea972fa324f7db0e3ab663922a0e12c5919513a059555d3e8253dec33",
+      "outcome": "releases_unavailable",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "Matt-Esch/http-hash",
+      "packageName": "http-hash",
+      "rank": "253b822bfd9916bd3e1da1d930ad6c8f7fc53c00b887e18da1f49a0e4b930745",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "willmcpo/body-scroll-lock",
+      "packageName": "body-scroll-lock",
+      "rank": "255afc8b34933832f23fd82d38d1b01aec3f1c5de3eaabedde59b47c1e08db26",
+      "outcome": "eligible",
+      "hashes": [
+        "90175eb48630bbf3429cd837b98364985a77316e34fe628f261d80331c2ae565",
+        "1fc49a194dfd7b2a38277ecf1e6d63c83859ce856e40b00b4f0abd7c1b35ed17",
+        "17bd01dac9a754aff345cc0cacb7eff3272582cad49ce0344e400ba807dd325d",
+        "bc70335d5e8c952fa586bec9c65b23c393efeb84b653ba0d59d9848b5e3c4a45",
+        "c75276102530f4c4684379230def7034dca33ad00ce61358f83f03d92f273fd4"
+      ],
+      "selected": "G176"
+    },
+    {
+      "repository": "ngneat/cashew",
+      "packageName": "@ngneat/cashew",
+      "rank": "25676b97b3a1834a3cbd4bbbf947304a07a956413ab5afd946d39adaa814cc76",
+      "outcome": "releases_http_404",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "ilyamixaltik/swagger-themes",
+      "packageName": "swagger-themes",
+      "rank": "256c4780226075e03c2997b009a4b0d8c5763b43e885e83550c6654fbc1e7993",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "skriptfabrik/elements-cli",
+      "packageName": "@skriptfabrik/elements-cli",
+      "rank": "2574fbe311873df4c33c08054300490db5be1c53642ea57fbe890ad798a3be7a",
+      "outcome": "eligible",
+      "hashes": [
+        "ee89e54888ca74f48fa89b0a09a17b04126689ab3bd82c0b53ee069fac9c594b",
+        "339a345739997a1c87b0fd5fa1d2c9619617cf6f5cce9e290b4d9a81ff0ee2ff",
+        "f32c32873a4bbb12c8379d7546db973fb09f603f89bfc10830c17671c35599ca",
+        "e1666132e35eb64358bf045c11d6ebf72bb0b8bbdc9a1e61c875707070321499",
+        "65423fc738db331a153e1a137b079adf9ee8a3e5a39d327c858d0fa9e6dcb5db"
+      ],
+      "selected": "G177"
+    },
+    {
+      "repository": "stacktracejs/error-stack-parser",
+      "packageName": "error-stack-parser",
+      "rank": "2582f2c77252d68ee2475626601a27e04142c647d217ee0848e48feba49f881c",
+      "outcome": "eligible",
+      "hashes": [
+        "cefe72392cb39c168b2d38236722809f64e0162e8f0617d333e0157e2319db79",
+        "e9a72a2bc33188a812a155ab84aec388b51afff924529d3b1c11480d8442720b"
+      ],
+      "selected": "G178"
+    },
+    {
+      "repository": "malijs/mali-call-types",
+      "packageName": "@malijs/call-types",
+      "rank": "25909078a2e943c42a0fc770abb4826ff00faaebd6ef29fb16871c8fc660f26c",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "lucaArchidiacono/stryngz",
+      "packageName": "stryngz",
+      "rank": "25a406af5ffbe69259ec045881a35c0e6579b6f0f57f79d580e24c76707a35e2",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "JonasKruckenberg/imagetools",
+      "packageName": "imagetools-core",
+      "rank": "25cb874cd4f176cd3289f05ba5d1e5fc8af2d80104542a561711032dd07dc922",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "gl-vis/text-cache",
+      "packageName": "text-cache",
+      "rank": "25dd01fdcaa6d3cd1bc8fe818b29e01d8fd67a62a1e4df72d2897906d5305ca5",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "lenchv/jks-js",
+      "packageName": "jks-js",
+      "rank": "25f0d0486a497237ce9f53484852865d23e20b07d342e3c9dc0db6bb1e73d3ec",
+      "outcome": "eligible",
+      "hashes": [
+        "ce5b279e3aa9167d66b160a05a7abc68eb9923aa3010b14c6a77a1803a2dfd1a",
+        "1abf9ff0a3d15c3bb55612382532dad6a712cebdf33d34e741da4c918fb838d8",
+        "dbfcba2c52ee6312f28d1aaf1c61259dc727346a6a168d377943682e2182f239",
+        "c844ef897602471c6f75319bcfe88da9c27f18bc0ff82042a3b1f750801a5886",
+        "bc4dd94c10d406435a5a91ad05bc499f9643ef5926137c6a065410cb07938d10"
+      ],
+      "selected": "G179"
+    },
+    {
+      "repository": "theisel/astro-portabletext",
+      "packageName": "astro-portabletext",
+      "rank": "25f278c2bb879555b30b82cf3a70988d1cb972e35aca1fb51d85ee0a38df5899",
+      "outcome": "eligible",
+      "hashes": [
+        "2b9305086f1f0bbb5ef6ff6ea00166ac1bf6c78754e62f36a29284b77a00abb6"
+      ],
+      "selected": "G180"
+    },
+    {
+      "repository": "creativetimofficial/material-tailwind",
+      "packageName": "@material-tailwind/react",
+      "rank": "25f9d284c20ff927546d95e8b7091b82f7e39c7fd5900f0b6bc7aaf34e6c1068",
+      "outcome": "eligible",
+      "hashes": [
+        "f22da450a0bb3bfb7e43f83bba0ca3add191769f26533da7c78093c2a3a21629",
+        "5968d5fd6b0cdca2118e681eae55492561467b839e5e329c7af344bfd72b2f85",
+        "9ac9679cbe3decc96ed6e4f7f0b56be361ee2489e5497d7e2489211bfce7e8e7",
+        "acd5d5c8b50c74dc9213939074773b2d5153a2adf97f2402323bf1907270b5bc",
+        "8b953cdee172dfad086900768e095b886ffbc26a5141637973b20b5c94d155eb"
+      ],
+      "selected": "G181"
+    },
+    {
+      "repository": "rdlabo-dev/ionic-theme-utils",
+      "packageName": "@rdlabo/ionic-theme-utils",
+      "rank": "25fcac2dae7e13a817252945eaef8753c7efaf5444a294d9f392087e0ff20446",
+      "outcome": "releases_unavailable",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "nbluis/static-server",
+      "packageName": "static-server",
+      "rank": "260411cc8143d36d82e9c1bcb1cf15f4248f743abe86985742a1a7acac726fd4",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "lywzx/lodash-humps-ts",
+      "packageName": "lodash-humps-ts",
+      "rank": "262cea1f4c803dfa7adc36143778805d1818b622e5db4b691f5cc749e116faaa",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "thejoshwolfe/yauzl",
+      "packageName": "yauzl",
+      "rank": "2636b9c610b4feb8aac4298e40a5b5fb576cb5e6cac3d7cebd192c795e08a2a5",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "frux/csp",
+      "packageName": "express-csp-header",
+      "rank": "264e1ddbff8d52267192342a8b34344affe756a8f3a64a615b48dfe16d849bbc",
+      "outcome": "eligible",
+      "hashes": [
+        "3eb2c6ec058f7585a084aa44369ef57271ec67775880f2db59b9dc6f0540a076",
+        "ec2be911d43f61d0d13a063ce60985495d852ebc92645187f5bc58229f604b34",
+        "0accaabb22cf1b00478066a74460b0c53e62388898247d16dcc486569d65648f",
+        "eaf7f3678fbc35799b197efff9511fe0fac94de66f8831a421e3644c3a1e59a6",
+        "300392cd4a3068b6872d0f2e3befb036324f209822a0663d1846e9a44ce2f172"
+      ],
+      "selected": "G182"
+    },
+    {
+      "repository": "polarsource/polar",
+      "packageName": "@polar-sh/sdk",
+      "rank": "266ec7ed309d83672ba8021e5b11c67dee81771dda0077b9735969bc8c7dcffb",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "Rel1cx/eslint-react",
+      "packageName": "eslint-plugin-react-x",
+      "rank": "2680d86d1fd4da2b6f7b59ddc0d8c09e9a679a1970294c827605254284e607fd",
+      "outcome": "eligible",
+      "hashes": [
+        "d54f590d38cb5d7cdf755089c793ba0d62960a406e6d77de7e49c7fe24e89bcd",
+        "4433631e4ad963fb0a9e7f54a459117bf66446d909f3e8a57134cdc29043e425",
+        "0681c0f124f734a57ef9ed2ab46f41abab9cfbe99b6bf359d0d49779f7611d9d",
+        "157a2dd0328281be8e012420ec3c931ff916437d6a99543c4b62d0109416af8d",
+        "645ee7c7b99b35855dcc4a742f997869b0061172b017e9ffe48c806a7ada635b"
+      ],
+      "selected": "G183"
+    },
+    {
+      "repository": "RaeesBhatti/strip-ansi-control-characters",
+      "packageName": "strip-ansi-control-characters",
+      "rank": "2687fb6cdd70378daed53117f71d169371f04cb012e8809a82ee497fa610b5e9",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "gaearon/react-hot-loader",
+      "packageName": "react-hot-loader",
+      "rank": "268d2781b15591ebb906c20fbf505a4f7a3f62ca5c23cf565831b8b8de0bff3c",
+      "outcome": "eligible",
+      "hashes": [
+        "4d5bb712b19c6e502c334b67826a8df948f6c4ff5647e3bdfa972af4d1040a22",
+        "a88191fbcf3105d863a0f2da693b1beb6f78260657c18d56890a9ace24e80cee",
+        "556fd59b6a52e15ca6f8fe88c57ccb4ffdda9b0123d10c3a319114fa02ba5858",
+        "cbaa0610a405ff7c7ae84a143cc980ac118d6f5e9ec5432b8a534add0c793a6d",
+        "ded449565d6becc5cf76193f653d0f231083ee3273ad9592ac071bef42adaa42"
+      ],
+      "selected": "G184"
+    },
+    {
+      "repository": "LinkupPlatform/linkup-js-sdk",
+      "packageName": "linkup-sdk",
+      "rank": "269c1df4ceee66ccd7312e9a9956c1a77f1f034c79bfbe43243ffbffedf27670",
+      "outcome": "eligible",
+      "hashes": [
+        "fba7c0ad2dffca36b98897387c88d4f29995479bc0229bb0744ecfd1f0c82dca",
+        "e6f817ca45ab16e3c0244982f0b43bb8a13812c679e9ade47e02b1556c3d823b",
+        "b1fdb76d271b25dad774a8870134f88d54c9edbcf25debbbb59c94646aaab826",
+        "cda13f72d5daf29d0a8543ae50c13b21dad95bb1c30a625ed384016d9b6df52b",
+        "b9909a0b3c1a0df00eff4cd5c099c046aad4f5f6e92ad8cf0541133609f0bb18"
+      ],
+      "selected": "G185"
+    },
+    {
+      "repository": "salesforce/eslint-plugin-lwc",
+      "packageName": "@lwc/eslint-plugin-lwc",
+      "rank": "26ae4f73434bf0beea51c38e2a8aceb78d2d2ecbd969cdded7ea31a2647ee145",
+      "outcome": "eligible",
+      "hashes": [
+        "68c50469719ec4ab480506ae28f2a5e43847911c7743ef1bb58b00e651717bcb",
+        "4b19df4a579dd598e92e34354e672254ba634b90e7fe260c156495cc9ae01dbb",
+        "9554208235cf32743f265e651c5920a1d0d89639c66dd9328c5d61aa325e838c",
+        "7e21dc97d38e60b71fd3f41cc10ed78544ab73353d0dad9204c3ded2da6fabc0",
+        "ecd619e67677bc757042985b34b4c3608c970424fe48fcf4a8f2b0bc2d9fbb0e"
+      ],
+      "selected": "G186"
+    },
+    {
+      "repository": "mrhooray/ttl",
+      "packageName": "ttl",
+      "rank": "26cc4fc097cff6b7f4d76e3a073a573f8c260a21d57d6407815f96c92ed42b77",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "pushtell/react-bootstrap-date-picker",
+      "packageName": "react-bootstrap-date-picker",
+      "rank": "26d63db0e772ab544e5e708479566cdd9c2aeb7cdaed033ba7a8858c34ec99d9",
+      "outcome": "eligible",
+      "hashes": [
+        "a876f4b425b1d4ea672fb4da92a67a57fe15c8c94dd488ed5212e0bae734ea42"
+      ],
+      "selected": "G187"
+    },
+    {
+      "repository": "j9t/html-minifier",
+      "packageName": "html-minifier",
+      "rank": "272af24c569b898ae45590f661f3f5bdc4eb4989f7a9144924f9bb5a435cdf06",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "18F/us-federal-holidays",
+      "packageName": "@18f/us-federal-holidays",
+      "rank": "272fa121420ecc4e7b596474a54f75b6714a2f65682659c5e0b1de933ee25a2b",
+      "outcome": "eligible",
+      "hashes": [
+        "4bd221880a0f7985bf3e96c7050279bd8128e11de997c3a060f233593c3c4a65",
+        "4793729ebb03c2c5b80078108e762b212f504de834f86050cd5bf7751cfedd2c",
+        "b8f5f8a3ae0018d822910975eae8d5490719ee950897a064997238b08555e425",
+        "a14e7c683d12dc3f25df88c20286e3ca105de7cf7f9b1954fcc84a8557501a33",
+        "88944ac004ed2ee35d68cbfc1fdf129e7b210015f62d33552c8282fa6e919ff9"
+      ],
+      "selected": "G188"
+    },
+    {
+      "repository": "aashari/mcp-server-atlassian-jira",
+      "packageName": "@aashari/mcp-server-atlassian-jira",
+      "rank": "2732906ba09048eba7e45d9114415b0994fdae151322ee1e94bb86ecb2799bfd",
+      "outcome": "eligible",
+      "hashes": [
+        "9588170c3a9c7bfa45d1e5b2ee148440480da6eeb4268c12f2bd462e47588aa1",
+        "c94ab32ba6caff15031bcbb5e76b2b5f3bdc47798abe7444fd4f2b7ec1b26bf5",
+        "918484b368ee559b5e44577ad81c6cc20979a5043cebd0ee4cc46e2e31f29486",
+        "7d35b5e6db501012b8aecbd808f2aa9a2fac17934a33fbbedfc1b278fda6e530",
+        "7e8472f86af0c379a8b94408677a824eba2c70248a2f7d2638a4d1825aa3dd5d"
+      ],
+      "selected": "G189"
+    },
+    {
+      "repository": "dotenvx/react-native-dotenv",
+      "packageName": "react-native-dotenv",
+      "rank": "27595226963c46f145bde87863f7e30830db9eda68f96c6017e7fe9d4813f8b7",
+      "outcome": "no_verified_interval",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "zemirco/json2csv",
+      "packageName": "json2csv",
+      "rank": "27776f692fa91acfc5115957c1cb971775d28c7c85e83a520fd4ec058e8d346f",
+      "outcome": "eligible",
+      "hashes": [
+        "d4f16f3d411a09980ecbab2abf786671de5cc333c0b151c4679482e5d70cb20f",
+        "65becb710ad342d119b40d5489c187f03f28187babc3820556ce8ebdab5d47f1",
+        "ab369b5342e2107c9d0eb8dc4ad0b0d0c697eabd7c273276c8f2ff06b3c41e68",
+        "e71fe31f38354b327084077d2cca8d4a1073cbc6e5099d8c5a31776538690998",
+        "7b191ec773b49dd71c189efbd9297fb028a0192f515b8941282461daa56f2c63"
+      ],
+      "selected": "G190"
+    },
+    {
+      "repository": "binaryminds/react-native-sse",
+      "packageName": "react-native-sse",
+      "rank": "278c797c8f92846efddbf0e4b6bd9f17c888c8dcc47c9e22f4bf93a838a70731",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "bpampuch/pdfmake",
+      "packageName": "pdfmake",
+      "rank": "279218f0536f2268e57d09a7b15564684e5a8286281ccd17a664bb1ce3854d41",
+      "outcome": "eligible",
+      "hashes": [
+        "36d1e046bdfc49234b312335dcb3f79919dc63aa3b7c9f6e6ef39e4d7914a52b",
+        "3eddb7aa5b8ef3dfd919f42e979e4f46f0d702446b8a8b8d231b39885dce56e8",
+        "98e09a52f235ae49e554e77443efb556eeef65be55be2ba2cb8afb8358636aa9",
+        "7faf1868c44240f1741a1e07a5b33a37ea49d0d42731d1ddfd7f220208f2b564",
+        "19531858fbf5060ed37e5be7a40e03d6911759c806cad3ea49e2cc0d9efbfc14"
+      ],
+      "selected": "G191"
+    },
+    {
+      "repository": "coreui/coreui",
+      "packageName": "@coreui/coreui",
+      "rank": "279f8f19d0852f4f010ccfa682a4fac7c7dde21674e9dfda4fc37c6827d0c560",
+      "outcome": "eligible",
+      "hashes": [
+        "2adb02b4bad245e3e283f9e89bea5ff2c4dbd16bf363a54a10e1cde7f35dd0e8",
+        "cf2fd1825f3667edd6f33b48534c5167267f36114a393aa8999a17d24259e88b",
+        "e483ea9b633e305e37f17bc973daa9c5540db2203894c1951da0e9673d263ab9",
+        "c624e15b6fc632e901b62164ffc449e7ad5404373ee200c6239c9e57e5491e67",
+        "167579891d725b8bbee6cafb0242f7ffe1127e3a64da887df2b8276f676cfc61"
+      ],
+      "selected": "G192"
+    },
+    {
+      "repository": "dotansimha/graphql-code-generator",
+      "packageName": "@graphql-codegen/core",
+      "rank": "27b394fc6e7bd830284c7562f11a2e365287fd0bb14058869e396d5bbf034ef6",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "hanford/remark-slate",
+      "packageName": "remark-slate",
+      "rank": "285f067bfb38ccddd2db4757ce6ecff1959c350c32afda0672779613a3cfedf7",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "regexps/hex-color-regex",
+      "packageName": "hex-color-regex",
+      "rank": "28651cfc6e360bd0af1fa6fd33dad8466f9b69a3e4f63b4c887b303c21892212",
+      "outcome": "releases_unavailable",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "naver/egjs-imready",
+      "packageName": "@egjs/imready",
+      "rank": "28a9a2612bb94caafa456c089c6ae4e33279620b557d31bf04984a5f833bb97e",
+      "outcome": "eligible",
+      "hashes": [
+        "fa4412ebf7b0a2c2518b7a21620a9b7ab8ab082d14cf2a763b3294e742449bc3",
+        "3346a2f3e2c35730df45577f6d40a1778b9028ff87fb0e2af3a09d82ed4ffd77",
+        "f52df38ea9508d3ba2e4369d7c5a6e1c130769ba2b52e2f545c85b61da28ec2e",
+        "f3ab5671cd94936d35234b656d4ea640f809d5a55468aa53a3ab22e1bd9c5553",
+        "1f567c416f2ff9832794301b7bc2807adb5e2f98e23186c3707bb2f9c91a4e4b"
+      ],
+      "selected": "G193"
+    },
+    {
+      "repository": "KyleRoss/node-lambda-log",
+      "packageName": "lambda-log",
+      "rank": "28b174187c3910164a63420d302c7b2644231c7634ea875add8e31073d693501",
+      "outcome": "eligible",
+      "hashes": [
+        "c8c02a8c08b451bf2b9fbd52a575686f58a43566863f786a09aaa13220a33ee7",
+        "c2c9e9d76448e55594fce7d05afda80359ad345c04832ab58a21125291f10776",
+        "5f1529f5b7451016509a1a32df72c0d48530b08540932a9463df1aabf9ef032d",
+        "624afb142994e2d9ac42654822dd609fbc2ec4a64fcba48518a89ad21c226d07",
+        "0e23126ae12bb3a1e345534fc1f72663fc4da0a229336727c6831efa0af4fa31"
+      ],
+      "selected": "G194"
+    },
+    {
+      "repository": "souvikinator/notion-to-md",
+      "packageName": "notion-to-md",
+      "rank": "28b2706b654e9c09f117dd62de857d63dfbee3a1236840a26efbfa36f7949236",
+      "outcome": "eligible",
+      "hashes": [
+        "e64a5b04d029618a20afcfebe0bf848bc929cc2358922ca7b9d0d0bacfa68a86",
+        "a9408fdb64728ba947c841dd3f80c7152ae6441e116ab1ff55d65f3a6a1daeeb",
+        "c319a594c32fb85445383a95f18b3532fa119539c66c6bd106c981ff6be85720",
+        "6f113ca5c426aff0ddae4009c61d42d3945d2a3ca47af8ac0e2310c5203f6389",
+        "4693fec853859cd57580f2f7cc4b3aa8bcfc582624d51978c1f67328df98fe2a"
+      ],
+      "selected": "G195"
+    },
+    {
+      "repository": "facebookincubator/infima",
+      "packageName": "infima",
+      "rank": "28b8597b3abb8c4a3a7ecdcbeca49deb1293792a97823d18869d398e67fbc076",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "JesusTheHun/storybook-addon-remix-react-router",
+      "packageName": "storybook-addon-remix-react-router",
+      "rank": "28c0c511c3f845a72eb7099ab02a6fc7b3999376c8537aea9fb33397902d2121",
+      "outcome": "eligible",
+      "hashes": [
+        "9e4dc6e22dd843318391326da6b32665a1c1fe1932b0cc2c50f3d1e5d5965753",
+        "ef4d8c50d8e0f6bcdd61d4d03e0f42f99f195ad4c4dd4b9b1fea62ff02234225",
+        "f552d0dac46ae94f364665f7d3968d6942012596d43911ac86f48f442f355371",
+        "6a92dc9b306658c80547a7b130479a3cc0fd7756911dd6f21e68b0de47a30d30",
+        "209f4846bc5c9ad5edb4ecbbc219f095d64cf0da7c1577fba7ffa2a8cf3fbd19"
+      ],
+      "selected": "G196"
+    },
+    {
+      "repository": "itaymendel/oxlint-plugin-complexity",
+      "packageName": "oxlint-plugin-complexity",
+      "rank": "28e1748dd9582cdcf51ae885fb9b4d186a40a7247370b6b42114294b62daaa4f",
+      "outcome": "eligible",
+      "hashes": [
+        "cf24e6602ad2802fa240490dc3983fe038f726fa7fb9c4c8de97841bfa744ffd",
+        "a3ddb69e832c358b5144c8514a90f9cb2acc92e484be2de6f6e7296cc68a2552",
+        "10796e8c1bc84c5dce4dd54575112cc630d8741907bc9619a2010290f3478e35",
+        "1f29f0c842008fc41c1839395bceb66ca3733d8106221bc5220402385dfd4ad0",
+        "ddcbd32bfbcca6d6680791e203297402c516ee8c31f419c3d0aeaaaf2fda1e4f"
+      ],
+      "selected": "G197"
+    },
+    {
+      "repository": "strongloop/loopback",
+      "packageName": "loopback",
+      "rank": "28ef5c6b926c25fbb6b210f91cf8d80a69966bc0ba10df9f2193671080052e87",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "magicbell/magicbell-js",
+      "packageName": "magicbell-js",
+      "rank": "28f0938dc345dd04aca1f305b5884a68ac0e79bf43e182ad0e87dd01fce69888",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "pivanov/pivanov-utils",
+      "packageName": "@pivanov/utils",
+      "rank": "2945ee804383f26fa3f57e200e75818b5818666655c287643cee69cb93c5340a",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "delvedor/hpagent",
+      "packageName": "hpagent",
+      "rank": "294c7f299f87b70389d52c37bf4011e3102c634332e6d609cc9c511ec36f1495",
+      "outcome": "eligible",
+      "hashes": [
+        "6fe96228b02728ca490f302bd7541dc973780d1b195c8e288f6fddaa39e766eb",
+        "cfde81ea97a07945e6373616f5d7b556498355a74b41ad1010ec7a70916b98f0",
+        "2d1c8f8b06af6902eea4c84a68e6b3b48d3ca2d38827191341707b5cae15724a"
+      ],
+      "selected": "G198"
+    },
+    {
+      "repository": "tiny-agent-company/opencommerce",
+      "packageName": "@agent-cards/commerce-sdk",
+      "rank": "2950d41a2a6063b9bc5e224ec3c79abeb761eaf02f0a279151fd2e5eed737ac0",
+      "outcome": "no_short_note",
+      "hashes": [],
+      "selected": ""
+    },
+    {
+      "repository": "numandev1/react-native-compressor",
+      "packageName": "react-native-compressor",
+      "rank": "295546bdeb0e8bf2cc62caa92e38c62937b675fcd9ac8db07853794a5d6fe390",
+      "outcome": "eligible",
+      "hashes": [
+        "35b471ebaf5c94b021ca3f631a8c544793265ab4a617e230b1ee6bc30e11ae00",
+        "d0277087946ad839e31dfc17df035a9f2b85889d1346eb81905ee1d02f68bdd3",
+        "dfd62c087e5a8503abc212121421ee409686bc62fa7770d083285a458289ed8f",
+        "3588063269733fce694a24c8cfdf6269748d9111641cce07b9dbb9ff0db95e0d",
+        "2d6d5dad30c23207844ed3272f84b7b3f24cd2c045724bb58331572680839444"
+      ],
+      "selected": "G199"
+    },
+    {
+      "repository": "ModyQyW/vite-plugin-stylelint",
+      "packageName": "vite-plugin-stylelint",
+      "rank": "295640007f1eaacfd1ff64790266cf84db3e2f51433b629f53cbb294667896ae",
+      "outcome": "eligible",
+      "hashes": [
+        "3128fe2afb6c8d183a5d509e62b9dd5eea58cb84bc72b7e8b53eda6acc8631a5",
+        "9a90c47b2eeb5a1aaf87794bacdd42da6ec9e0143a58e42af67fed478f4efd00",
+        "cb9f27a8d321a4bb17f39c7c174776e2e6e9348fa153d36ddeb0fb5250ef9e27",
+        "567c3c198b00a4b2e902f9900373d3098ad95950f491e69fe7a21e8d8aad75b7",
+        "8cafeabaa996cf52d8ca9f2345f8cc22807e1ba98137cea822a66a5073c2c178"
+      ],
+      "selected": "G200"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "phase": "first",
+  "request": "d18ab432e9ed2a27f804f0ef3dd8a5f4f3822d8c26e20e4f2170b56dfa8d40d9",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"insufficient\",\"decision\":\"unknown\",\"explanation\":\"变更记录中 eslint-plugin-jest 的 require 入口 changes 为空，无具体变更及对应绑定，且无日志验证，故无法判定风险。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 467,
+      "output": 1089,
+      "total": 1556,
+      "cachedInput": 0,
+      "reasoning": 1025
+    },
+    "microCny": 3423,
+    "bodyHash": "1287d196f64e2188063f7d1953cdcfc6e7c2022d7a6df1dcdfb3db36587c7757",
+    "bytes": 2972,
+    "ms": 19107
+  }
+}

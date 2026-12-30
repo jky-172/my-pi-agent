@@ -1,0 +1,2197 @@
+[
+  {
+    "task": "ab-js-wacz",
+    "grant": {
+      "kind": "project",
+      "projectId": "js-wacz",
+      "repo": "harvard-lil/js-wacz",
+      "sha": "167febc84b6183c4c971e5aec743e79406a4f847",
+      "packageName": "glob",
+      "targetVersion": "10.3.3",
+      "manifest": "e79227eb463fbdb883ef257cf4253019da3c1f4b0698805ed2035bf51fef6118",
+      "lock": "10e7dbe49d854b657351169ad0d353a624c22eefbf477b17ede522b144eff432"
+    },
+    "input": "4a25fba743dcbd7e749ea3fbe88af38fa0938865d986a3cebfb177e7f300dcff",
+    "check": "esm",
+    "version": "paired-1",
+    "order": [
+      "A1",
+      "B1",
+      "A2",
+      "B2"
+    ],
+    "from": "8.1.0",
+    "to": "10.3.3",
+    "targetSource": "857cbdec952f14b9116c093b89aa62034ae6aa23",
+    "lockB": "22fa93c44aa21c51d111009ac3722b89db94d5ea5da3acbdc30cc84858fe17df",
+    "delta": [
+      {
+        "path": "node_modules/@isaacs/cliui",
+        "before": null,
+        "after": "8.0.2"
+      },
+      {
+        "path": "node_modules/@isaacs/cliui/node_modules/ansi-regex",
+        "before": null,
+        "after": "6.0.1"
+      },
+      {
+        "path": "node_modules/@isaacs/cliui/node_modules/ansi-styles",
+        "before": null,
+        "after": "6.2.1"
+      },
+      {
+        "path": "node_modules/@isaacs/cliui/node_modules/emoji-regex",
+        "before": null,
+        "after": "9.2.2"
+      },
+      {
+        "path": "node_modules/@isaacs/cliui/node_modules/string-width",
+        "before": null,
+        "after": "5.1.2"
+      },
+      {
+        "path": "node_modules/@isaacs/cliui/node_modules/strip-ansi",
+        "before": null,
+        "after": "7.1.0"
+      },
+      {
+        "path": "node_modules/@isaacs/cliui/node_modules/wrap-ansi",
+        "before": null,
+        "after": "8.1.0"
+      },
+      {
+        "path": "node_modules/@pkgjs/parseargs",
+        "before": null,
+        "after": "0.11.0"
+      },
+      {
+        "path": "node_modules/eastasianwidth",
+        "before": null,
+        "after": "0.2.0"
+      },
+      {
+        "path": "node_modules/foreground-child",
+        "before": null,
+        "after": "3.1.1"
+      },
+      {
+        "path": "node_modules/glob",
+        "before": "8.1.0",
+        "after": "10.3.3"
+      },
+      {
+        "path": "node_modules/glob/node_modules/minimatch",
+        "before": null,
+        "after": "9.0.3"
+      },
+      {
+        "path": "node_modules/jackspeak",
+        "before": null,
+        "after": "2.2.2"
+      },
+      {
+        "path": "node_modules/minipass",
+        "before": null,
+        "after": "7.0.2"
+      },
+      {
+        "path": "node_modules/path-scurry",
+        "before": null,
+        "after": "1.10.1"
+      },
+      {
+        "path": "node_modules/path-scurry/node_modules/lru-cache",
+        "before": null,
+        "after": "10.0.0"
+      },
+      {
+        "path": "node_modules/signal-exit",
+        "before": null,
+        "after": "4.1.0"
+      },
+      {
+        "path": "node_modules/string-width-cjs",
+        "before": null,
+        "after": "4.2.3"
+      },
+      {
+        "path": "node_modules/strip-ansi-cjs",
+        "before": null,
+        "after": "6.0.1"
+      },
+      {
+        "path": "node_modules/wrap-ansi-cjs",
+        "before": null,
+        "after": "7.0.0"
+      }
+    ],
+    "origin": {
+      "id": "js-public",
+      "parentDigest": "2ddc0c5b7982143ea8348a5b18cd5ee58a4b82e5f40c39fd15aa085959089415",
+      "grant": {
+        "kind": "project",
+        "projectId": "js-wacz",
+        "repo": "harvard-lil/js-wacz",
+        "sha": "167febc84b6183c4c971e5aec743e79406a4f847",
+        "packageName": "glob",
+        "targetVersion": "10.3.3",
+        "manifest": "e79227eb463fbdb883ef257cf4253019da3c1f4b0698805ed2035bf51fef6118",
+        "lock": "10e7dbe49d854b657351169ad0d353a624c22eefbf477b17ede522b144eff432"
+      },
+      "projectSnapshotRef": "1622c7f70a745a68471792d9fed51ec6f2eae62e780d27d773915e49c8319064",
+      "locked": "8.1.0",
+      "entry": "node_modules/glob",
+      "lockDigest": "10e7dbe49d854b657351169ad0d353a624c22eefbf477b17ede522b144eff432"
+    },
+    "release": {
+      "coverage": {
+        "status": "incomplete",
+        "source": "github",
+        "requests": 1,
+        "pagesFetched": 1,
+        "records": 10,
+        "gaps": [
+          "no_release_evidence",
+          "missing_target"
+        ],
+        "versionHistory": "unverified",
+        "skipped": {
+          "draft": 0,
+          "prerelease": 0,
+          "otherPackage": 0,
+          "invalidTag": 0,
+          "outside": 10
+        }
+      },
+      "refs": []
+    },
+    "api": {
+      "before": {
+        "name": "glob",
+        "version": "8.1.0",
+        "role": "locked",
+        "registry": "https://registry.npmjs.org/glob/8.1.0",
+        "tarball": "https://registry.npmjs.org/glob/-/glob-8.1.0.tgz",
+        "integrity": "sha512-r8hpEjiQEYlF2QU0df3dS+nxxSIreXQS1qRhMJM0Q5NDdR386C7jb7Hwwod8Fgiuex+k0GFjgft18yvxm5XoCQ==",
+        "sha256": "a095be0cf8347121285097b1e96f35b29273a38b26ad7eae152ec216e3cfa8ba",
+        "metadataSha256": "49bc9feb89a989e1bb8b6dd7d34072dd3c8b276c84d38c781ecc6474a3dbd8df",
+        "collectedAt": "2026-12-19T09:15:39.937Z"
+      },
+      "after": {
+        "name": "glob",
+        "version": "10.3.3",
+        "role": "proposed",
+        "registry": "https://registry.npmjs.org/glob/10.3.3",
+        "tarball": "https://registry.npmjs.org/glob/-/glob-10.3.3.tgz",
+        "integrity": "sha512-92vPiMb/iqpmEgsOoIDvTjc50wf9CCCvMzsi6W0JLPeUKE8TWP1a73PgqSrqy7iAZxaSD1YdzU7QZR5LF51MJw==",
+        "sha256": "64bccedb996b12e42a918c4de3c266240d0f50615ec70b4dcbaafcea06e132e6",
+        "metadataSha256": "1d7b831e706efaa0ed2a8d80588c845663091b071025b32a4b9f5647af0b5f2e",
+        "collectedAt": "2026-12-19T09:15:40.645Z"
+      },
+      "entries": [
+        {
+          "packageName": "glob",
+          "entry": "glob",
+          "mode": "import",
+          "before": {
+            "target": {
+              "kind": "resolved",
+              "file": "glob.js"
+            },
+            "route": [
+              "main"
+            ],
+            "declarations": [],
+            "format": "commonjs",
+            "exports": [
+              {
+                "name": "default",
+                "sites": [
+                  {
+                    "file": "glob.js",
+                    "line": 1,
+                    "column": 1
+                  }
+                ],
+                "basis": "node_default"
+              }
+            ],
+            "unresolved": [],
+            "open": true,
+            "hints": [
+              {
+                "name": "module.exports",
+                "site": {
+                  "file": "glob.js",
+                  "line": 41,
+                  "column": 1
+                }
+              },
+              {
+                "name": "glob.sync",
+                "site": {
+                  "file": "glob.js",
+                  "line": 75,
+                  "column": 1
+                }
+              },
+              {
+                "name": "glob.glob",
+                "site": {
+                  "file": "glob.js",
+                  "line": 79,
+                  "column": 1
+                }
+              },
+              {
+                "name": "glob.hasMagic",
+                "site": {
+                  "file": "glob.js",
+                  "line": 94,
+                  "column": 1
+                }
+              },
+              {
+                "name": "glob.Glob",
+                "site": {
+                  "file": "glob.js",
+                  "line": 115,
+                  "column": 1
+                }
+              },
+              {
+                "name": "Glob.prototype._finish",
+                "site": {
+                  "file": "glob.js",
+                  "line": 185,
+                  "column": 1
+                }
+              },
+              {
+                "name": "Glob.prototype._realpath",
+                "site": {
+                  "file": "glob.js",
+                  "line": 197,
+                  "column": 1
+                }
+              },
+              {
+                "name": "Glob.prototype._realpathSet",
+                "site": {
+                  "file": "glob.js",
+                  "line": 217,
+                  "column": 1
+                }
+              },
+              {
+                "name": "Glob.prototype._mark",
+                "site": {
+                  "file": "glob.js",
+                  "line": 251,
+                  "column": 1
+                }
+              },
+              {
+                "name": "Glob.prototype._makeAbs",
+                "site": {
+                  "file": "glob.js",
+                  "line": 255,
+                  "column": 1
+                }
+              },
+              {
+                "name": "Glob.prototype.abort",
+                "site": {
+                  "file": "glob.js",
+                  "line": 259,
+                  "column": 1
+                }
+              },
+              {
+                "name": "Glob.prototype.pause",
+                "site": {
+                  "file": "glob.js",
+                  "line": 264,
+                  "column": 1
+                }
+              },
+              {
+                "name": "Glob.prototype.resume",
+                "site": {
+                  "file": "glob.js",
+                  "line": 271,
+                  "column": 1
+                }
+              },
+              {
+                "name": "Glob.prototype._process",
+                "site": {
+                  "file": "glob.js",
+                  "line": 295,
+                  "column": 1
+                }
+              },
+              {
+                "name": "Glob.prototype._processReaddir",
+                "site": {
+                  "file": "glob.js",
+                  "line": 368,
+                  "column": 1
+                }
+              },
+              {
+                "name": "Glob.prototype._processReaddir2",
+                "site": {
+                  "file": "glob.js",
+                  "line": 375,
+                  "column": 1
+                }
+              },
+              {
+                "name": "Glob.prototype._emitMatch",
+                "site": {
+                  "file": "glob.js",
+                  "line": 454,
+                  "column": 1
+                }
+              },
+              {
+                "name": "Glob.prototype._readdirInGlobStar",
+                "site": {
+                  "file": "glob.js",
+                  "line": 492,
+                  "column": 1
+                }
+              },
+              {
+                "name": "Glob.prototype._readdir",
+                "site": {
+                  "file": "glob.js",
+                  "line": 525,
+                  "column": 1
+                }
+              },
+              {
+                "name": "Glob.prototype._readdirEntries",
+                "site": {
+                  "file": "glob.js",
+                  "line": 559,
+                  "column": 1
+                }
+              },
+              {
+                "name": "Glob.prototype._readdirError",
+                "site": {
+                  "file": "glob.js",
+                  "line": 581,
+                  "column": 1
+                }
+              },
+              {
+                "name": "Glob.prototype._processGlobStar",
+                "site": {
+                  "file": "glob.js",
+                  "line": 623,
+                  "column": 1
+                }
+              },
+              {
+                "name": "Glob.prototype._processGlobStar2",
+                "site": {
+                  "file": "glob.js",
+                  "line": 631,
+                  "column": 1
+                }
+              },
+              {
+                "name": "Glob.prototype._processSimple",
+                "site": {
+                  "file": "glob.js",
+                  "line": 671,
+                  "column": 1
+                }
+              },
+              {
+                "name": "Glob.prototype._processSimple2",
+                "site": {
+                  "file": "glob.js",
+                  "line": 679,
+                  "column": 1
+                }
+              },
+              {
+                "name": "Glob.prototype._stat",
+                "site": {
+                  "file": "glob.js",
+                  "line": 710,
+                  "column": 1
+                }
+              },
+              {
+                "name": "Glob.prototype._stat2",
+                "site": {
+                  "file": "glob.js",
+                  "line": 769,
+                  "column": 1
+                }
+              }
+            ],
+            "gaps": [
+              "commonjs_dynamic_members"
+            ]
+          },
+          "after": {
+            "target": {
+              "kind": "resolved",
+              "file": "dist/mjs/index.js"
+            },
+            "route": [
+              "exports",
+              ".",
+              "import",
+              "default"
+            ],
+            "declarations": [
+              {
+                "path": "./dist/mjs/index.d.ts",
+                "present": true
+              }
+            ],
+            "format": "esm",
+            "exports": [
+              {
+                "name": "globStreamSync",
+                "sites": [
+                  {
+                    "file": "dist/mjs/index.js",
+                    "line": 4,
+                    "column": 17
+                  }
+                ],
+                "basis": "explicit"
+              },
+              {
+                "name": "globStream",
+                "sites": [
+                  {
+                    "file": "dist/mjs/index.js",
+                    "line": 7,
+                    "column": 17
+                  }
+                ],
+                "basis": "explicit"
+              },
+              {
+                "name": "globSync",
+                "sites": [
+                  {
+                    "file": "dist/mjs/index.js",
+                    "line": 10,
+                    "column": 17
+                  }
+                ],
+                "basis": "explicit"
+              },
+              {
+                "name": "globIterateSync",
+                "sites": [
+                  {
+                    "file": "dist/mjs/index.js",
+                    "line": 16,
+                    "column": 17
+                  }
+                ],
+                "basis": "explicit"
+              },
+              {
+                "name": "globIterate",
+                "sites": [
+                  {
+                    "file": "dist/mjs/index.js",
+                    "line": 19,
+                    "column": 17
+                  }
+                ],
+                "basis": "explicit"
+              },
+              {
+                "name": "streamSync",
+                "sites": [
+                  {
+                    "file": "dist/mjs/index.js",
+                    "line": 23,
+                    "column": 14
+                  }
+                ],
+                "basis": "explicit"
+              },
+              {
+                "name": "stream",
+                "sites": [
+                  {
+                    "file": "dist/mjs/index.js",
+                    "line": 24,
+                    "column": 14
+                  }
+                ],
+                "basis": "explicit"
+              },
+              {
+                "name": "iterateSync",
+                "sites": [
+                  {
+                    "file": "dist/mjs/index.js",
+                    "line": 25,
+                    "column": 14
+                  }
+                ],
+                "basis": "explicit"
+              },
+              {
+                "name": "iterate",
+                "sites": [
+                  {
+                    "file": "dist/mjs/index.js",
+                    "line": 26,
+                    "column": 14
+                  }
+                ],
+                "basis": "explicit"
+              },
+              {
+                "name": "sync",
+                "sites": [
+                  {
+                    "file": "dist/mjs/index.js",
+                    "line": 29,
+                    "column": 14
+                  }
+                ],
+                "basis": "explicit"
+              },
+              {
+                "name": "Glob",
+                "sites": [
+                  {
+                    "file": "dist/mjs/index.js",
+                    "line": 35,
+                    "column": 10
+                  },
+                  {
+                    "file": "dist/mjs/glob.js",
+                    "line": 16,
+                    "column": 14
+                  }
+                ],
+                "basis": "explicit"
+              },
+              {
+                "name": "hasMagic",
+                "sites": [
+                  {
+                    "file": "dist/mjs/index.js",
+                    "line": 36,
+                    "column": 10
+                  },
+                  {
+                    "file": "dist/mjs/has-magic.js",
+                    "line": 13,
+                    "column": 14
+                  }
+                ],
+                "basis": "explicit"
+              },
+              {
+                "name": "glob",
+                "sites": [
+                  {
+                    "file": "dist/mjs/index.js",
+                    "line": 38,
+                    "column": 14
+                  }
+                ],
+                "basis": "explicit"
+              }
+            ],
+            "unresolved": [
+              "escape",
+              "unescape"
+            ],
+            "open": false,
+            "hints": [],
+            "gaps": [
+              "external_reexport:'minimatch'"
+            ]
+          },
+          "changes": [
+            {
+              "kind": "default_unavailable",
+              "exportName": "default"
+            }
+          ]
+        }
+      ]
+    },
+    "ranked": [
+      {
+        "file": "index.js",
+        "line": 9,
+        "column": 8,
+        "entry": "glob",
+        "mode": "import",
+        "exportName": "default",
+        "localName": "glob",
+        "group": "production",
+        "snapshot": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70",
+        "id": "28c6bb10d5b34ea2270dfcbb",
+        "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8",
+        "kind": "import",
+        "members": [],
+        "risk": "default_unavailable"
+      },
+      {
+        "file": "index.js",
+        "line": 222,
+        "column": 28,
+        "entry": "glob",
+        "mode": "import",
+        "exportName": "default",
+        "localName": "glob",
+        "group": "production",
+        "snapshot": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70",
+        "id": "d7dea0e2ab8e03cfbc43a573",
+        "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L222C28",
+        "kind": "call",
+        "members": [
+          "sync"
+        ],
+        "risk": "default_unavailable"
+      },
+      {
+        "file": "index.js",
+        "line": 222,
+        "column": 33,
+        "entry": "glob",
+        "mode": "import",
+        "exportName": "default",
+        "localName": "glob",
+        "group": "production",
+        "snapshot": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70",
+        "id": "b78057c55fd4353b90e2da8c",
+        "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L222C33",
+        "kind": "member",
+        "members": [
+          "sync"
+        ],
+        "risk": "default_unavailable"
+      },
+      {
+        "file": "index.test.js",
+        "line": 9,
+        "column": 8,
+        "entry": "glob",
+        "mode": "import",
+        "exportName": "default",
+        "localName": "glob",
+        "group": "test",
+        "snapshot": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70",
+        "id": "12c7429629eca47ea6b2905e",
+        "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.test.js#L9C8",
+        "kind": "import",
+        "members": [],
+        "risk": "default_unavailable"
+      },
+      {
+        "file": "index.test.js",
+        "line": 241,
+        "column": 27,
+        "entry": "glob",
+        "mode": "import",
+        "exportName": "default",
+        "localName": "glob",
+        "group": "test",
+        "snapshot": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70",
+        "id": "6e2b729fceb65fb305046115",
+        "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.test.js#L241C27",
+        "kind": "call",
+        "members": [
+          "sync"
+        ],
+        "risk": "default_unavailable"
+      },
+      {
+        "file": "index.test.js",
+        "line": 241,
+        "column": 32,
+        "entry": "glob",
+        "mode": "import",
+        "exportName": "default",
+        "localName": "glob",
+        "group": "test",
+        "snapshot": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70",
+        "id": "a9344388f6160dfa84901f61",
+        "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.test.js#L241C32",
+        "kind": "member",
+        "members": [
+          "sync"
+        ],
+        "risk": "default_unavailable"
+      }
+    ],
+    "configRef": null,
+    "scanned": 10,
+    "gaps": [],
+    "status": "located",
+    "jobs": [
+      {
+        "task": "ab-js-wacz",
+        "projectId": "js-wacz",
+        "input": "4a25fba743dcbd7e749ea3fbe88af38fa0938865d986a3cebfb177e7f300dcff",
+        "label": "A1",
+        "runId": "5ad6fbce913265c6e6f477fe4ba156aa4873875768c92e266a1829e02c1b0aa4"
+      },
+      {
+        "task": "ab-js-wacz",
+        "projectId": "js-wacz",
+        "input": "4a25fba743dcbd7e749ea3fbe88af38fa0938865d986a3cebfb177e7f300dcff",
+        "label": "B1",
+        "runId": "1d009bcb76e75cd71b4b876d08484ab51e9eb01c86be94086bcec25b0865c7dd"
+      },
+      {
+        "task": "ab-js-wacz",
+        "projectId": "js-wacz",
+        "input": "4a25fba743dcbd7e749ea3fbe88af38fa0938865d986a3cebfb177e7f300dcff",
+        "label": "A2",
+        "runId": "35e0e2c688859477ba56a9d56f4371854e0e592d694a76c5d145d425da2f3b44"
+      },
+      {
+        "task": "ab-js-wacz",
+        "projectId": "js-wacz",
+        "input": "4a25fba743dcbd7e749ea3fbe88af38fa0938865d986a3cebfb177e7f300dcff",
+        "label": "B2",
+        "runId": "914fd2bda7307b37b4fbc4239918b36a7d4487d1e83c7ff9232cdecc4563d0cd"
+      }
+    ]
+  },
+  {
+    "task": "ab-setup-go",
+    "grant": {
+      "kind": "project",
+      "projectId": "setup-go",
+      "repo": "actions/setup-go",
+      "sha": "0c52d547c9bc32b1aa3301fd7a9cb496313a4491",
+      "packageName": "semver",
+      "targetVersion": "7.7.2",
+      "manifest": "5542f0118f730d563151ef6163f766977f3c9c3cd163a2e9c48f92f63582b55d",
+      "lock": "c45344bdc8e82ee4aee9e28c922df6faacbc84905aa31b90cfb1b59aead7152a"
+    },
+    "input": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65",
+    "check": "jest",
+    "version": "paired-1",
+    "order": [
+      "A1",
+      "B1",
+      "A2",
+      "B2"
+    ],
+    "from": "7.5.4",
+    "to": "7.7.2",
+    "targetSource": "0c52d547c9bc32b1aa3301fd7a9cb496313a4491",
+    "lockB": "824a1cae74567a6cf14ba639f73c9268cb516cc58159f560dd855be54925e93e",
+    "delta": [
+      {
+        "path": "node_modules/semver",
+        "before": "7.5.4",
+        "after": "7.7.2"
+      }
+    ],
+    "origin": {
+      "id": "go-flash-v5",
+      "parentDigest": "bbfa855a609790c347f64c431b3bf30d0f0cff61bfe629a7f04372aecd7fa7f8",
+      "grant": {
+        "kind": "project",
+        "projectId": "setup-go",
+        "repo": "actions/setup-go",
+        "sha": "0c52d547c9bc32b1aa3301fd7a9cb496313a4491",
+        "packageName": "semver",
+        "targetVersion": "7.7.2",
+        "manifest": "5542f0118f730d563151ef6163f766977f3c9c3cd163a2e9c48f92f63582b55d",
+        "lock": "c45344bdc8e82ee4aee9e28c922df6faacbc84905aa31b90cfb1b59aead7152a"
+      },
+      "projectSnapshotRef": "76f89cca4c25ab63e8d4533b5296a82d09fc103907042e34901244819675441a",
+      "locked": "7.5.4",
+      "entry": "node_modules/semver",
+      "lockDigest": "c45344bdc8e82ee4aee9e28c922df6faacbc84905aa31b90cfb1b59aead7152a"
+    },
+    "release": {
+      "coverage": {
+        "status": "complete",
+        "source": "github",
+        "requests": 1,
+        "pagesFetched": 1,
+        "records": 29,
+        "gaps": [],
+        "versionHistory": "unverified",
+        "skipped": {
+          "draft": 0,
+          "prerelease": 0,
+          "otherPackage": 0,
+          "invalidTag": 0,
+          "outside": 22
+        }
+      },
+      "refs": [
+        {
+          "version": "7.6.0",
+          "snapshotRef": "d0b8c8cc6d3c72959c69f1979efc9521108b2c369609cecef19d3c74f57d098e",
+          "releaseId": 139960696
+        },
+        {
+          "version": "7.6.1",
+          "snapshotRef": "f2a22b2170235af6c2a4299112620f28f13702cce22c95ce210fa3aaa67bebc8",
+          "releaseId": 154614816
+        },
+        {
+          "version": "7.6.2",
+          "snapshotRef": "92510d249c982f869207ac3e8c03c394142d45ccdb901a6cc53ebc64fe5b98b5",
+          "releaseId": 154971053
+        },
+        {
+          "version": "7.6.3",
+          "snapshotRef": "5ed7e62a1e843a84b80dd5d7ee86bbfb6afd3598f0d228d5abb4d922a089fbe9",
+          "releaseId": 165737023
+        },
+        {
+          "version": "7.7.0",
+          "snapshotRef": "db4cb7d9b358775987ec2af52bcfdd70adabcee3f9f7a38d89ec0dc98643d3b6",
+          "releaseId": 197413072
+        },
+        {
+          "version": "7.7.1",
+          "snapshotRef": "24bd41f34f8cb7a36e2948965196745e46caeb6a45cdc82c05a09a266834d684",
+          "releaseId": 198201386
+        },
+        {
+          "version": "7.7.2",
+          "snapshotRef": "71a1cc2474951dc9acbb805c33abc5479e9b56ecc25382455755f9296517869a",
+          "releaseId": 218049589
+        }
+      ]
+    },
+    "api": {
+      "before": {
+        "name": "semver",
+        "version": "7.5.4",
+        "role": "locked",
+        "registry": "https://registry.npmjs.org/semver/7.5.4",
+        "tarball": "https://registry.npmjs.org/semver/-/semver-7.5.4.tgz",
+        "integrity": "sha512-1bCSESV6Pv+i21Hvpxp3Dx+pSD8lIPt8uVjRrxAUt/nbswYc+tK6Y2btiULjd4+fnq15PX+nqQDC7Oft7WkwcA==",
+        "sha256": "12678d9c1198f4a2b5892baa8362c6d88b0a95390efaf69ad70490f4199ac1c0",
+        "metadataSha256": "8adff60ddaa16fc7c57d97bce6f6aec23e6ce5318ed4741ace53602413cf0c86",
+        "collectedAt": "2026-12-19T09:15:49.950Z"
+      },
+      "after": {
+        "name": "semver",
+        "version": "7.7.2",
+        "role": "proposed",
+        "registry": "https://registry.npmjs.org/semver/7.7.2",
+        "tarball": "https://registry.npmjs.org/semver/-/semver-7.7.2.tgz",
+        "integrity": "sha512-RF0Fw+rO5AMf9MAyaRXI4AV0Ulj5lMHqVxxdSgiVbixSCXoEmmX/jk0CuJw4+3SqroYO9VoUh+HcuJivvtJemA==",
+        "sha256": "290a29b26644b16ad172c21797c5523788b537a7784ffd175607c4812653504e",
+        "metadataSha256": "08d204b25dd93e13076a71bd158c00adb0b388aa327679120773237e2ddbb9b7",
+        "collectedAt": "2026-12-19T09:15:50.558Z"
+      },
+      "entries": [
+        {
+          "packageName": "semver",
+          "entry": "semver",
+          "mode": "require",
+          "before": {
+            "target": {
+              "kind": "resolved",
+              "file": "index.js"
+            },
+            "route": [
+              "main"
+            ],
+            "declarations": [],
+            "format": "commonjs",
+            "exports": [],
+            "unresolved": [],
+            "open": true,
+            "hints": [
+              {
+                "name": "module.exports",
+                "site": {
+                  "file": "index.js",
+                  "line": 43,
+                  "column": 1
+                }
+              },
+              {
+                "name": "parse",
+                "site": {
+                  "file": "index.js",
+                  "line": 44,
+                  "column": 3
+                }
+              },
+              {
+                "name": "valid",
+                "site": {
+                  "file": "index.js",
+                  "line": 45,
+                  "column": 3
+                }
+              },
+              {
+                "name": "clean",
+                "site": {
+                  "file": "index.js",
+                  "line": 46,
+                  "column": 3
+                }
+              },
+              {
+                "name": "inc",
+                "site": {
+                  "file": "index.js",
+                  "line": 47,
+                  "column": 3
+                }
+              },
+              {
+                "name": "diff",
+                "site": {
+                  "file": "index.js",
+                  "line": 48,
+                  "column": 3
+                }
+              },
+              {
+                "name": "major",
+                "site": {
+                  "file": "index.js",
+                  "line": 49,
+                  "column": 3
+                }
+              },
+              {
+                "name": "minor",
+                "site": {
+                  "file": "index.js",
+                  "line": 50,
+                  "column": 3
+                }
+              },
+              {
+                "name": "patch",
+                "site": {
+                  "file": "index.js",
+                  "line": 51,
+                  "column": 3
+                }
+              },
+              {
+                "name": "prerelease",
+                "site": {
+                  "file": "index.js",
+                  "line": 52,
+                  "column": 3
+                }
+              },
+              {
+                "name": "compare",
+                "site": {
+                  "file": "index.js",
+                  "line": 53,
+                  "column": 3
+                }
+              },
+              {
+                "name": "rcompare",
+                "site": {
+                  "file": "index.js",
+                  "line": 54,
+                  "column": 3
+                }
+              },
+              {
+                "name": "compareLoose",
+                "site": {
+                  "file": "index.js",
+                  "line": 55,
+                  "column": 3
+                }
+              },
+              {
+                "name": "compareBuild",
+                "site": {
+                  "file": "index.js",
+                  "line": 56,
+                  "column": 3
+                }
+              },
+              {
+                "name": "sort",
+                "site": {
+                  "file": "index.js",
+                  "line": 57,
+                  "column": 3
+                }
+              },
+              {
+                "name": "rsort",
+                "site": {
+                  "file": "index.js",
+                  "line": 58,
+                  "column": 3
+                }
+              },
+              {
+                "name": "gt",
+                "site": {
+                  "file": "index.js",
+                  "line": 59,
+                  "column": 3
+                }
+              },
+              {
+                "name": "lt",
+                "site": {
+                  "file": "index.js",
+                  "line": 60,
+                  "column": 3
+                }
+              },
+              {
+                "name": "eq",
+                "site": {
+                  "file": "index.js",
+                  "line": 61,
+                  "column": 3
+                }
+              },
+              {
+                "name": "neq",
+                "site": {
+                  "file": "index.js",
+                  "line": 62,
+                  "column": 3
+                }
+              },
+              {
+                "name": "gte",
+                "site": {
+                  "file": "index.js",
+                  "line": 63,
+                  "column": 3
+                }
+              },
+              {
+                "name": "lte",
+                "site": {
+                  "file": "index.js",
+                  "line": 64,
+                  "column": 3
+                }
+              },
+              {
+                "name": "cmp",
+                "site": {
+                  "file": "index.js",
+                  "line": 65,
+                  "column": 3
+                }
+              },
+              {
+                "name": "coerce",
+                "site": {
+                  "file": "index.js",
+                  "line": 66,
+                  "column": 3
+                }
+              },
+              {
+                "name": "Comparator",
+                "site": {
+                  "file": "index.js",
+                  "line": 67,
+                  "column": 3
+                }
+              },
+              {
+                "name": "Range",
+                "site": {
+                  "file": "index.js",
+                  "line": 68,
+                  "column": 3
+                }
+              },
+              {
+                "name": "satisfies",
+                "site": {
+                  "file": "index.js",
+                  "line": 69,
+                  "column": 3
+                }
+              },
+              {
+                "name": "toComparators",
+                "site": {
+                  "file": "index.js",
+                  "line": 70,
+                  "column": 3
+                }
+              },
+              {
+                "name": "maxSatisfying",
+                "site": {
+                  "file": "index.js",
+                  "line": 71,
+                  "column": 3
+                }
+              },
+              {
+                "name": "minSatisfying",
+                "site": {
+                  "file": "index.js",
+                  "line": 72,
+                  "column": 3
+                }
+              },
+              {
+                "name": "minVersion",
+                "site": {
+                  "file": "index.js",
+                  "line": 73,
+                  "column": 3
+                }
+              },
+              {
+                "name": "validRange",
+                "site": {
+                  "file": "index.js",
+                  "line": 74,
+                  "column": 3
+                }
+              },
+              {
+                "name": "outside",
+                "site": {
+                  "file": "index.js",
+                  "line": 75,
+                  "column": 3
+                }
+              },
+              {
+                "name": "gtr",
+                "site": {
+                  "file": "index.js",
+                  "line": 76,
+                  "column": 3
+                }
+              },
+              {
+                "name": "ltr",
+                "site": {
+                  "file": "index.js",
+                  "line": 77,
+                  "column": 3
+                }
+              },
+              {
+                "name": "intersects",
+                "site": {
+                  "file": "index.js",
+                  "line": 78,
+                  "column": 3
+                }
+              },
+              {
+                "name": "simplifyRange",
+                "site": {
+                  "file": "index.js",
+                  "line": 79,
+                  "column": 3
+                }
+              },
+              {
+                "name": "subset",
+                "site": {
+                  "file": "index.js",
+                  "line": 80,
+                  "column": 3
+                }
+              },
+              {
+                "name": "SemVer",
+                "site": {
+                  "file": "index.js",
+                  "line": 81,
+                  "column": 3
+                }
+              },
+              {
+                "name": "re",
+                "site": {
+                  "file": "index.js",
+                  "line": 82,
+                  "column": 3
+                }
+              },
+              {
+                "name": "src",
+                "site": {
+                  "file": "index.js",
+                  "line": 83,
+                  "column": 3
+                }
+              },
+              {
+                "name": "tokens",
+                "site": {
+                  "file": "index.js",
+                  "line": 84,
+                  "column": 3
+                }
+              },
+              {
+                "name": "SEMVER_SPEC_VERSION",
+                "site": {
+                  "file": "index.js",
+                  "line": 85,
+                  "column": 3
+                }
+              },
+              {
+                "name": "RELEASE_TYPES",
+                "site": {
+                  "file": "index.js",
+                  "line": 86,
+                  "column": 3
+                }
+              },
+              {
+                "name": "compareIdentifiers",
+                "site": {
+                  "file": "index.js",
+                  "line": 87,
+                  "column": 3
+                }
+              },
+              {
+                "name": "rcompareIdentifiers",
+                "site": {
+                  "file": "index.js",
+                  "line": 88,
+                  "column": 3
+                }
+              }
+            ],
+            "gaps": [
+              "commonjs_dynamic_members"
+            ]
+          },
+          "after": {
+            "target": {
+              "kind": "resolved",
+              "file": "index.js"
+            },
+            "route": [
+              "main"
+            ],
+            "declarations": [],
+            "format": "commonjs",
+            "exports": [],
+            "unresolved": [],
+            "open": true,
+            "hints": [
+              {
+                "name": "module.exports",
+                "site": {
+                  "file": "index.js",
+                  "line": 45,
+                  "column": 1
+                }
+              },
+              {
+                "name": "parse",
+                "site": {
+                  "file": "index.js",
+                  "line": 46,
+                  "column": 3
+                }
+              },
+              {
+                "name": "valid",
+                "site": {
+                  "file": "index.js",
+                  "line": 47,
+                  "column": 3
+                }
+              },
+              {
+                "name": "clean",
+                "site": {
+                  "file": "index.js",
+                  "line": 48,
+                  "column": 3
+                }
+              },
+              {
+                "name": "inc",
+                "site": {
+                  "file": "index.js",
+                  "line": 49,
+                  "column": 3
+                }
+              },
+              {
+                "name": "diff",
+                "site": {
+                  "file": "index.js",
+                  "line": 50,
+                  "column": 3
+                }
+              },
+              {
+                "name": "major",
+                "site": {
+                  "file": "index.js",
+                  "line": 51,
+                  "column": 3
+                }
+              },
+              {
+                "name": "minor",
+                "site": {
+                  "file": "index.js",
+                  "line": 52,
+                  "column": 3
+                }
+              },
+              {
+                "name": "patch",
+                "site": {
+                  "file": "index.js",
+                  "line": 53,
+                  "column": 3
+                }
+              },
+              {
+                "name": "prerelease",
+                "site": {
+                  "file": "index.js",
+                  "line": 54,
+                  "column": 3
+                }
+              },
+              {
+                "name": "compare",
+                "site": {
+                  "file": "index.js",
+                  "line": 55,
+                  "column": 3
+                }
+              },
+              {
+                "name": "rcompare",
+                "site": {
+                  "file": "index.js",
+                  "line": 56,
+                  "column": 3
+                }
+              },
+              {
+                "name": "compareLoose",
+                "site": {
+                  "file": "index.js",
+                  "line": 57,
+                  "column": 3
+                }
+              },
+              {
+                "name": "compareBuild",
+                "site": {
+                  "file": "index.js",
+                  "line": 58,
+                  "column": 3
+                }
+              },
+              {
+                "name": "sort",
+                "site": {
+                  "file": "index.js",
+                  "line": 59,
+                  "column": 3
+                }
+              },
+              {
+                "name": "rsort",
+                "site": {
+                  "file": "index.js",
+                  "line": 60,
+                  "column": 3
+                }
+              },
+              {
+                "name": "gt",
+                "site": {
+                  "file": "index.js",
+                  "line": 61,
+                  "column": 3
+                }
+              },
+              {
+                "name": "lt",
+                "site": {
+                  "file": "index.js",
+                  "line": 62,
+                  "column": 3
+                }
+              },
+              {
+                "name": "eq",
+                "site": {
+                  "file": "index.js",
+                  "line": 63,
+                  "column": 3
+                }
+              },
+              {
+                "name": "neq",
+                "site": {
+                  "file": "index.js",
+                  "line": 64,
+                  "column": 3
+                }
+              },
+              {
+                "name": "gte",
+                "site": {
+                  "file": "index.js",
+                  "line": 65,
+                  "column": 3
+                }
+              },
+              {
+                "name": "lte",
+                "site": {
+                  "file": "index.js",
+                  "line": 66,
+                  "column": 3
+                }
+              },
+              {
+                "name": "cmp",
+                "site": {
+                  "file": "index.js",
+                  "line": 67,
+                  "column": 3
+                }
+              },
+              {
+                "name": "coerce",
+                "site": {
+                  "file": "index.js",
+                  "line": 68,
+                  "column": 3
+                }
+              },
+              {
+                "name": "Comparator",
+                "site": {
+                  "file": "index.js",
+                  "line": 69,
+                  "column": 3
+                }
+              },
+              {
+                "name": "Range",
+                "site": {
+                  "file": "index.js",
+                  "line": 70,
+                  "column": 3
+                }
+              },
+              {
+                "name": "satisfies",
+                "site": {
+                  "file": "index.js",
+                  "line": 71,
+                  "column": 3
+                }
+              },
+              {
+                "name": "toComparators",
+                "site": {
+                  "file": "index.js",
+                  "line": 72,
+                  "column": 3
+                }
+              },
+              {
+                "name": "maxSatisfying",
+                "site": {
+                  "file": "index.js",
+                  "line": 73,
+                  "column": 3
+                }
+              },
+              {
+                "name": "minSatisfying",
+                "site": {
+                  "file": "index.js",
+                  "line": 74,
+                  "column": 3
+                }
+              },
+              {
+                "name": "minVersion",
+                "site": {
+                  "file": "index.js",
+                  "line": 75,
+                  "column": 3
+                }
+              },
+              {
+                "name": "validRange",
+                "site": {
+                  "file": "index.js",
+                  "line": 76,
+                  "column": 3
+                }
+              },
+              {
+                "name": "outside",
+                "site": {
+                  "file": "index.js",
+                  "line": 77,
+                  "column": 3
+                }
+              },
+              {
+                "name": "gtr",
+                "site": {
+                  "file": "index.js",
+                  "line": 78,
+                  "column": 3
+                }
+              },
+              {
+                "name": "ltr",
+                "site": {
+                  "file": "index.js",
+                  "line": 79,
+                  "column": 3
+                }
+              },
+              {
+                "name": "intersects",
+                "site": {
+                  "file": "index.js",
+                  "line": 80,
+                  "column": 3
+                }
+              },
+              {
+                "name": "simplifyRange",
+                "site": {
+                  "file": "index.js",
+                  "line": 81,
+                  "column": 3
+                }
+              },
+              {
+                "name": "subset",
+                "site": {
+                  "file": "index.js",
+                  "line": 82,
+                  "column": 3
+                }
+              },
+              {
+                "name": "SemVer",
+                "site": {
+                  "file": "index.js",
+                  "line": 83,
+                  "column": 3
+                }
+              },
+              {
+                "name": "re",
+                "site": {
+                  "file": "index.js",
+                  "line": 84,
+                  "column": 3
+                }
+              },
+              {
+                "name": "src",
+                "site": {
+                  "file": "index.js",
+                  "line": 85,
+                  "column": 3
+                }
+              },
+              {
+                "name": "tokens",
+                "site": {
+                  "file": "index.js",
+                  "line": 86,
+                  "column": 3
+                }
+              },
+              {
+                "name": "SEMVER_SPEC_VERSION",
+                "site": {
+                  "file": "index.js",
+                  "line": 87,
+                  "column": 3
+                }
+              },
+              {
+                "name": "RELEASE_TYPES",
+                "site": {
+                  "file": "index.js",
+                  "line": 88,
+                  "column": 3
+                }
+              },
+              {
+                "name": "compareIdentifiers",
+                "site": {
+                  "file": "index.js",
+                  "line": 89,
+                  "column": 3
+                }
+              },
+              {
+                "name": "rcompareIdentifiers",
+                "site": {
+                  "file": "index.js",
+                  "line": 90,
+                  "column": 3
+                }
+              }
+            ],
+            "gaps": [
+              "commonjs_dynamic_members"
+            ]
+          },
+          "changes": []
+        }
+      ]
+    },
+    "ranked": [
+      {
+        "file": "src/installer.ts",
+        "line": 4,
+        "column": 13,
+        "entry": "semver",
+        "mode": "require",
+        "exportName": "*",
+        "localName": "semver",
+        "group": "production",
+        "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+        "id": "a461aeed0f04685cc5ef9d80",
+        "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L4C13",
+        "kind": "import",
+        "members": [],
+        "risk": null
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 352,
+        "column": 9,
+        "entry": "semver",
+        "mode": "require",
+        "exportName": "*",
+        "localName": "semver",
+        "group": "production",
+        "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+        "id": "f6a5ea650e24839c248fb266",
+        "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L352C9",
+        "kind": "call",
+        "members": [
+          "satisfies"
+        ],
+        "risk": null
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 352,
+        "column": 16,
+        "entry": "semver",
+        "mode": "require",
+        "exportName": "*",
+        "localName": "semver",
+        "group": "production",
+        "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+        "id": "b69af73c3f9425613e433814",
+        "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L352C16",
+        "kind": "member",
+        "members": [
+          "satisfies"
+        ],
+        "risk": null
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 399,
+        "column": 22,
+        "entry": "semver",
+        "mode": "require",
+        "exportName": "*",
+        "localName": "semver",
+        "group": "production",
+        "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+        "id": "b1fe1faf6e994747f72c2212",
+        "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L399C22",
+        "kind": "call",
+        "members": [
+          "coerce"
+        ],
+        "risk": null
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 399,
+        "column": 29,
+        "entry": "semver",
+        "mode": "require",
+        "exportName": "*",
+        "localName": "semver",
+        "group": "production",
+        "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+        "id": "233ed16be590f72865870e82",
+        "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L399C29",
+        "kind": "member",
+        "members": [
+          "coerce"
+        ],
+        "risk": null
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 410,
+        "column": 23,
+        "entry": "semver",
+        "mode": "require",
+        "exportName": "*",
+        "localName": "semver",
+        "group": "production",
+        "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+        "id": "e2a0f2fa95979f22e5582a08",
+        "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L410C23",
+        "kind": "call",
+        "members": [
+          "valid"
+        ],
+        "risk": null
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 410,
+        "column": 30,
+        "entry": "semver",
+        "mode": "require",
+        "exportName": "*",
+        "localName": "semver",
+        "group": "production",
+        "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+        "id": "be5913c5065283402fbc05e7",
+        "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L410C30",
+        "kind": "member",
+        "members": [
+          "valid"
+        ],
+        "risk": null
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 478,
+        "column": 32,
+        "entry": "semver",
+        "mode": "require",
+        "exportName": "*",
+        "localName": "semver",
+        "group": "production",
+        "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+        "id": "eee998a810160d86e0fc14bd",
+        "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L478C32",
+        "kind": "call",
+        "members": [
+          "prerelease"
+        ],
+        "risk": null
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 478,
+        "column": 39,
+        "entry": "semver",
+        "mode": "require",
+        "exportName": "*",
+        "localName": "semver",
+        "group": "production",
+        "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+        "id": "5b745c9e1037933908f4202f",
+        "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L478C39",
+        "kind": "member",
+        "members": [
+          "prerelease"
+        ],
+        "risk": null
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 484,
+        "column": 21,
+        "entry": "semver",
+        "mode": "require",
+        "exportName": "*",
+        "localName": "semver",
+        "group": "production",
+        "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+        "id": "0b7a7d39b122e4004d35b440",
+        "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C21",
+        "kind": "call",
+        "members": [
+          "major"
+        ],
+        "risk": null
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 484,
+        "column": 28,
+        "entry": "semver",
+        "mode": "require",
+        "exportName": "*",
+        "localName": "semver",
+        "group": "production",
+        "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+        "id": "d0f288026e5df99155b0de0d",
+        "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C28",
+        "kind": "member",
+        "members": [
+          "major"
+        ],
+        "risk": null
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 484,
+        "column": 46,
+        "entry": "semver",
+        "mode": "require",
+        "exportName": "*",
+        "localName": "semver",
+        "group": "production",
+        "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+        "id": "e48b8c141777109b4ac4ea50",
+        "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C46",
+        "kind": "call",
+        "members": [
+          "minor"
+        ],
+        "risk": null
+      },
+      {
+        "file": "src/installer.ts",
+        "line": 484,
+        "column": 53,
+        "entry": "semver",
+        "mode": "require",
+        "exportName": "*",
+        "localName": "semver",
+        "group": "production",
+        "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+        "id": "8536450f811f03c1e6691ea2",
+        "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C53",
+        "kind": "member",
+        "members": [
+          "minor"
+        ],
+        "risk": null
+      },
+      {
+        "file": "src/main.ts",
+        "line": 4,
+        "column": 13,
+        "entry": "semver",
+        "mode": "require",
+        "exportName": "*",
+        "localName": "semver",
+        "group": "production",
+        "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+        "id": "bf37031d49d2dc3083b0fdb1",
+        "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/main.ts#L4C13",
+        "kind": "import",
+        "members": [],
+        "risk": null
+      },
+      {
+        "file": "src/main.ts",
+        "line": 49,
+        "column": 11,
+        "entry": "semver",
+        "mode": "require",
+        "exportName": "*",
+        "localName": "semver",
+        "group": "production",
+        "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+        "id": "9a3415d8ba22061e1960ccb5",
+        "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/main.ts#L49C11",
+        "kind": "call",
+        "members": [
+          "lt"
+        ],
+        "risk": null
+      },
+      {
+        "file": "src/main.ts",
+        "line": 49,
+        "column": 18,
+        "entry": "semver",
+        "mode": "require",
+        "exportName": "*",
+        "localName": "semver",
+        "group": "production",
+        "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+        "id": "22a1b14fdede9f51b210178e",
+        "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/main.ts#L49C18",
+        "kind": "member",
+        "members": [
+          "lt"
+        ],
+        "risk": null
+      }
+    ],
+    "configRef": null,
+    "scanned": 17,
+    "gaps": [
+      "tsconfig_alias"
+    ],
+    "status": "located",
+    "jobs": [
+      {
+        "task": "ab-setup-go",
+        "projectId": "setup-go",
+        "input": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65",
+        "label": "A1",
+        "runId": "3ef6b62aa1446861c74cb3c31854398d9acb1b0d761f1dba679b5dad258a27e0"
+      },
+      {
+        "task": "ab-setup-go",
+        "projectId": "setup-go",
+        "input": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65",
+        "label": "B1",
+        "runId": "ecb3f3616dd908368a431547063537f44c8b36fe53dee2c72d9d6078f9020dd9"
+      },
+      {
+        "task": "ab-setup-go",
+        "projectId": "setup-go",
+        "input": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65",
+        "label": "A2",
+        "runId": "8c1a5e8d1d654d01a2e9a662001aa07daa53f5a2bbddf47ef554891f6a15f21d"
+      },
+      {
+        "task": "ab-setup-go",
+        "projectId": "setup-go",
+        "input": "488fdafd889507649dccd32de8b2a7478d8924cee6a7e2f8deaf6b73f7888c65",
+        "label": "B2",
+        "runId": "5bfc34f9bad19a91c817cd3d6a6eee8e514b1cbf9e28fec801061c06b2ae9875"
+      }
+    ]
+  },
+  {
+    "task": "ab-checkout",
+    "grant": {
+      "kind": "project",
+      "projectId": "checkout",
+      "repo": "actions/checkout",
+      "sha": "9839dc14a02ddc6b6995e69eb3ecb98132fc8b6b",
+      "packageName": "eslint-plugin-jest",
+      "targetVersion": "28.2.0",
+      "manifest": "a466e15c566e8d15e8c56b519bdea9dc16b384a80604b32fa1a0bda7eb4c210f",
+      "lock": "4f2f84940c7cf0c0759c288c9e4a280615fe06fbfec65057ed208608296baa99"
+    },
+    "input": "cfd1b3d4fe1823c76d0c43fd1244732b634731158a8a7ff29ad6fa3465a2e922",
+    "check": "lint",
+    "version": "paired-1",
+    "order": [
+      "A1",
+      "B1",
+      "A2",
+      "B2"
+    ],
+    "from": "25.7.0",
+    "to": "28.2.0",
+    "targetSource": "85c632ae163a07f9f72eca23058919fb2e913ec0",
+    "lockB": "ba6b6a7e122bdeb43e12c47bf8e3994ca7469241986557db2ff3687fd859b18b",
+    "delta": [
+      {
+        "path": "node_modules/@eslint-community/eslint-utils",
+        "before": null,
+        "after": "4.4.0"
+      },
+      {
+        "path": "node_modules/@types/json-schema",
+        "before": "7.0.11",
+        "after": "7.0.15"
+      },
+      {
+        "path": "node_modules/@types/semver",
+        "before": "7.3.13",
+        "after": "7.5.8"
+      },
+      {
+        "path": "node_modules/@typescript-eslint/eslint-plugin/node_modules/semver",
+        "before": "7.3.8",
+        "after": null
+      },
+      {
+        "path": "node_modules/@typescript-eslint/experimental-utils/node_modules/semver",
+        "before": "7.3.8",
+        "after": null
+      },
+      {
+        "path": "node_modules/@typescript-eslint/typescript-estree/node_modules/semver",
+        "before": "7.3.8",
+        "after": null
+      },
+      {
+        "path": "node_modules/@typescript-eslint/utils/node_modules/semver",
+        "before": "7.3.8",
+        "after": null
+      },
+      {
+        "path": "node_modules/eslint-plugin-github/node_modules/semver",
+        "before": "7.3.5",
+        "after": null
+      },
+      {
+        "path": "node_modules/eslint-plugin-jest",
+        "before": "25.7.0",
+        "after": "28.2.0"
+      },
+      {
+        "path": "node_modules/eslint-plugin-jest/node_modules/@typescript-eslint/experimental-utils",
+        "before": "5.1.0",
+        "after": null
+      },
+      {
+        "path": "node_modules/eslint-plugin-jest/node_modules/@typescript-eslint/scope-manager",
+        "before": "5.1.0",
+        "after": "6.21.0"
+      },
+      {
+        "path": "node_modules/eslint-plugin-jest/node_modules/@typescript-eslint/types",
+        "before": "5.1.0",
+        "after": "6.21.0"
+      },
+      {
+        "path": "node_modules/eslint-plugin-jest/node_modules/@typescript-eslint/typescript-estree",
+        "before": "5.1.0",
+        "after": "6.21.0"
+      },
+      {
+        "path": "node_modules/eslint-plugin-jest/node_modules/@typescript-eslint/utils",
+        "before": null,
+        "after": "6.21.0"
+      },
+      {
+        "path": "node_modules/eslint-plugin-jest/node_modules/@typescript-eslint/visitor-keys",
+        "before": "5.1.0",
+        "after": "6.21.0"
+      },
+      {
+        "path": "node_modules/eslint-plugin-jest/node_modules/brace-expansion",
+        "before": null,
+        "after": "2.0.1"
+      },
+      {
+        "path": "node_modules/eslint-plugin-jest/node_modules/minimatch",
+        "before": null,
+        "after": "9.0.3"
+      },
+      {
+        "path": "node_modules/eslint-plugin-jest/node_modules/semver",
+        "before": "7.3.5",
+        "after": null
+      },
+      {
+        "path": "node_modules/eslint-visitor-keys",
+        "before": "3.3.0",
+        "after": "3.4.3"
+      },
+      {
+        "path": "node_modules/eslint/node_modules/semver",
+        "before": "7.3.5",
+        "after": null
+      },
+      {
+        "path": "node_modules/jest-snapshot/node_modules/semver",
+        "before": "7.3.5",
+        "after": null
+      },
+      {
+        "path": "node_modules/semver",
+        "before": null,
+        "after": "7.6.0"
+      },
+      {
+        "path": "node_modules/ts-api-utils",
+        "before": null,
+        "after": "1.3.0"
+      },
+      {
+        "path": "node_modules/ts-jest/node_modules/semver",
+        "before": "7.3.5",
+        "after": null
+      }
+    ],
+    "origin": null,
+    "release": null,
+    "api": null,
+    "ranked": [],
+    "configRef": "cfd1b3d4fe1823c76d0c43fd1244732b634731158a8a7ff29ad6fa3465a2e922/.eslintrc.json#L2",
+    "scanned": 25,
+    "gaps": [],
+    "status": "insufficient",
+    "jobs": [
+      {
+        "task": "ab-checkout",
+        "projectId": "checkout",
+        "input": "cfd1b3d4fe1823c76d0c43fd1244732b634731158a8a7ff29ad6fa3465a2e922",
+        "label": "A1",
+        "runId": "8e854d4b82ec4f1724c2dc4fd0e1eabf2f2c3f72b48e6a6f581e8a33089b451e"
+      },
+      {
+        "task": "ab-checkout",
+        "projectId": "checkout",
+        "input": "cfd1b3d4fe1823c76d0c43fd1244732b634731158a8a7ff29ad6fa3465a2e922",
+        "label": "B1",
+        "runId": "f8973a77daf1a218f8adcfb2a68f94f43282c4820d96c4123c6a8af842134c3d"
+      },
+      {
+        "task": "ab-checkout",
+        "projectId": "checkout",
+        "input": "cfd1b3d4fe1823c76d0c43fd1244732b634731158a8a7ff29ad6fa3465a2e922",
+        "label": "A2",
+        "runId": "50baf9aad81aabe0ff015f856fc5b415b62840ff53335a3e4951914a99693a2a"
+      },
+      {
+        "task": "ab-checkout",
+        "projectId": "checkout",
+        "input": "cfd1b3d4fe1823c76d0c43fd1244732b634731158a8a7ff29ad6fa3465a2e922",
+        "label": "B2",
+        "runId": "17a97e6d850973560b9a66c79ae09a3a85e2b6a4a918a2d77ccf36ef4a7d0b37"
+      }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"package_entry\",\"check\":\"none\",\"decision\":\"risk\",\"explanation\":\"入口变更显示 @multiformats/multiaddr 13.0.1 移除了命名导出 protocols，候选 1/2/3/4 为生产代码中该绑定的导入与调用，但缺少运行日志与已核实发布说明，无法确认实际故障。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,3],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 836,
+    "output": 1124,
+    "total": 1960,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3816,
+  "bodyHash": "b0e45d566bae8572469228c8e51e27669638902242c659a537bac7250501bdc8",
+  "strippedHash": "a9067247b6fc4adbc35d4c107c0e36305d3638038c2a3df3d050f32235f09b08",
+  "bytes": 4553,
+  "ms": 20969
+}

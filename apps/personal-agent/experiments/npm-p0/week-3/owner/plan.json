@@ -1,0 +1,41 @@
+{
+  "kind": "w3-owner-1",
+  "parent": "f87e256de0a10400aabcec6a1b1b125f03e69cb8c4419bfc9a529220e3630d34",
+  "protocol": "efe6f24e39ec7ab55729bb6b371d28c53650a3bb35dc72b396e3083b70b3dfdd",
+  "packets": [
+    {
+      "ticket": "33DFB6",
+      "packet": "e06a06773cb2c6c375e6325b20b64222161b34b6557c8aa8c6c96c3dbb1d1097"
+    },
+    {
+      "ticket": "55CCDB",
+      "packet": "f112bec1017357c81089a6682910da6addeee9c686f5b64bc406e28c31f3d79e"
+    },
+    {
+      "ticket": "665D37",
+      "packet": "fed56520cd8e9e29fe7278fb5a43688b881b7c0319a94ea1de8250192ebca687"
+    },
+    {
+      "ticket": "72EA74",
+      "packet": "25270b1d8e8140980404edf547713a4c0f1792bda56659bba0af5c5371e334e0"
+    },
+    {
+      "ticket": "933FE6",
+      "packet": "c82fb6c7f0001152e00da24885af7e6b0a3c0c74e42364dbc75fc03616f95298"
+    },
+    {
+      "ticket": "EB3978",
+      "packet": "d36f3128378e07ed92198a7da83285182ad55a8fb4e62063d413b00ce6c83f93"
+    },
+    {
+      "ticket": "EFCE61",
+      "packet": "d5e7e752f68da1bc179e601f79b9852d11ff18c0ff2c99dbf1fe83278966f98c"
+    },
+    {
+      "ticket": "F95B97",
+      "packet": "a54a18472a9dd04bf4641abb9a934ef661356b352ca0661c4bf94a9a3c30a223"
+    }
+  ],
+  "sheet": "f9a8c571001faa7e848eaa81f32d8ff15d5e50a7db09137cd65f533719991430",
+  "html": "f44b2eee5239706d08a47c541cde599cc5640ed84a9151f84a8acf5069263e9d"
+}

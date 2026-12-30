@@ -1,0 +1,3230 @@
+{
+  "mode": "posthoc",
+  "modelRequests": 0,
+  "attemptsSha256": {
+    "extraction": "1f3d2bd1b65669a7750bf6bfa3799c5e5a527860b876a5ed9fb6deaedda8d9b6",
+    "diagnostic": "73d0c4bb959e8216517197555460189f8d1e45ee33c494f8975183332e99a5b0"
+  },
+  "diagnostic": [
+    {
+      "version": "clauses-1",
+      "inputs": 9,
+      "parsed": 9,
+      "targets": 20,
+      "raw": {
+        "tp": 16,
+        "fp": 4,
+        "fn": 4,
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8,
+        "fnr": 0.2,
+        "fpr": null,
+        "unscored": 22
+      },
+      "checked": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 18,
+        "precision": 1,
+        "recall": 0.1,
+        "f1": 0.18181818181818182,
+        "fnr": 0.9,
+        "fpr": null,
+        "unscored": 0
+      },
+      "hits": 16,
+      "lost": 14,
+      "falseRejectionRate": 0.875,
+      "groups": [
+        {
+          "name": "development",
+          "inputs": 5,
+          "parsed": 5,
+          "targets": 5,
+          "raw": {
+            "tp": 2,
+            "fp": 2,
+            "fn": 3,
+            "precision": 0.5,
+            "recall": 0.4,
+            "f1": 0.4444444444444444,
+            "fnr": 0.6,
+            "fpr": null,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1,
+            "recall": 0.4,
+            "f1": 0.5714285714285714,
+            "fnr": 0.6,
+            "fpr": null,
+            "unscored": 0
+          },
+          "hits": 2,
+          "lost": 0,
+          "falseRejectionRate": 0
+        },
+        {
+          "name": "public",
+          "inputs": 4,
+          "parsed": 4,
+          "targets": 15,
+          "raw": {
+            "tp": 14,
+            "fp": 2,
+            "fn": 1,
+            "precision": 0.875,
+            "recall": 0.9333333333333333,
+            "f1": 0.9032258064516129,
+            "fnr": 0.06666666666666667,
+            "fpr": null,
+            "unscored": 22
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 15,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "hits": 14,
+          "lost": 14,
+          "falseRejectionRate": 1
+        }
+      ],
+      "rows": [
+        {
+          "id": "200",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 1,
+          "lost": 0
+        },
+        {
+          "id": "110",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 1,
+          "lost": 0
+        },
+        {
+          "id": "120",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "150",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 0,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "387316667",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 2,
+          "raw": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 2,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "urql",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 3,
+          "raw": {
+            "tp": 2,
+            "fp": 2,
+            "fn": 1,
+            "unscored": 11
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "unscored": 0
+          },
+          "hits": 2,
+          "lost": 2
+        },
+        {
+          "id": "rest-hooks",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 11,
+          "raw": {
+            "tp": 11,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 11
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11,
+            "unscored": 0
+          },
+          "hits": 11,
+          "lost": 11
+        },
+        {
+          "id": "clipboardy",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 1,
+          "lost": 1
+        },
+        {
+          "id": "octokit",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 0,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        }
+      ],
+      "locations": [
+        {
+          "id": "urql",
+          "taskId": "JoinColony__colonySDK-@urql-slash-core__^5.0.1",
+          "impact": "uncertain",
+          "reason": "excerpt",
+          "witnesses": 1,
+          "raw": {
+            "hits": 1,
+            "sites": [
+              {
+                "file": "src/graph/index.ts",
+                "line": 3,
+                "column": 3,
+                "importPath": "@urql/core",
+                "exportName": "defaultExchanges",
+                "localName": "defaultExchanges"
+              },
+              {
+                "file": "src/graph/index.ts",
+                "line": 4,
+                "column": 3,
+                "importPath": "@urql/core",
+                "exportName": "subscriptionExchange",
+                "localName": "subscriptionExchange"
+              }
+            ]
+          },
+          "checked": {
+            "hits": 0,
+            "sites": []
+          }
+        },
+        {
+          "id": "octokit",
+          "taskId": "actions__labeler-@octokit-slash-plugin-retry__^7.1.0",
+          "impact": "uncertain",
+          "reason": "excerpt",
+          "witnesses": 0,
+          "raw": {
+            "hits": 0,
+            "sites": []
+          },
+          "checked": {
+            "hits": 0,
+            "sites": []
+          }
+        }
+      ],
+      "sealed": {
+        "planned": 4,
+        "status": "not_run"
+      }
+    },
+    {
+      "version": "clauses-2",
+      "inputs": 9,
+      "parsed": 9,
+      "targets": 20,
+      "raw": {
+        "tp": 16,
+        "fp": 4,
+        "fn": 4,
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8,
+        "fnr": 0.2,
+        "fpr": null,
+        "unscored": 22
+      },
+      "checked": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 17,
+        "precision": 1,
+        "recall": 0.15,
+        "f1": 0.2608695652173913,
+        "fnr": 0.85,
+        "fpr": null,
+        "unscored": 0
+      },
+      "hits": 16,
+      "lost": 13,
+      "falseRejectionRate": 0.8125,
+      "groups": [
+        {
+          "name": "development",
+          "inputs": 5,
+          "parsed": 5,
+          "targets": 5,
+          "raw": {
+            "tp": 2,
+            "fp": 2,
+            "fn": 3,
+            "precision": 0.5,
+            "recall": 0.4,
+            "f1": 0.4444444444444444,
+            "fnr": 0.6,
+            "fpr": null,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1,
+            "recall": 0.4,
+            "f1": 0.5714285714285714,
+            "fnr": 0.6,
+            "fpr": null,
+            "unscored": 0
+          },
+          "hits": 2,
+          "lost": 0,
+          "falseRejectionRate": 0
+        },
+        {
+          "name": "public",
+          "inputs": 4,
+          "parsed": 4,
+          "targets": 15,
+          "raw": {
+            "tp": 14,
+            "fp": 2,
+            "fn": 1,
+            "precision": 0.875,
+            "recall": 0.9333333333333333,
+            "f1": 0.9032258064516129,
+            "fnr": 0.06666666666666667,
+            "fpr": null,
+            "unscored": 22
+          },
+          "checked": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 14,
+            "precision": 1,
+            "recall": 0.06666666666666667,
+            "f1": 0.125,
+            "fnr": 0.9333333333333333,
+            "fpr": null,
+            "unscored": 0
+          },
+          "hits": 14,
+          "lost": 13,
+          "falseRejectionRate": 0.9285714285714286
+        }
+      ],
+      "rows": [
+        {
+          "id": "200",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 1,
+          "lost": 0
+        },
+        {
+          "id": "110",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 1,
+          "lost": 0
+        },
+        {
+          "id": "120",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "150",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 0,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "387316667",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 2,
+          "raw": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 2,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "urql",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 3,
+          "raw": {
+            "tp": 2,
+            "fp": 2,
+            "fn": 1,
+            "unscored": 11
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "unscored": 0
+          },
+          "hits": 2,
+          "lost": 2
+        },
+        {
+          "id": "rest-hooks",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 11,
+          "raw": {
+            "tp": 11,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 11
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11,
+            "unscored": 0
+          },
+          "hits": 11,
+          "lost": 11
+        },
+        {
+          "id": "clipboardy",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 1,
+          "lost": 0
+        },
+        {
+          "id": "octokit",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 0,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        }
+      ],
+      "locations": [
+        {
+          "id": "urql",
+          "taskId": "JoinColony__colonySDK-@urql-slash-core__^5.0.1",
+          "impact": "uncertain",
+          "reason": "excerpt",
+          "witnesses": 1,
+          "raw": {
+            "hits": 1,
+            "sites": [
+              {
+                "file": "src/graph/index.ts",
+                "line": 3,
+                "column": 3,
+                "importPath": "@urql/core",
+                "exportName": "defaultExchanges",
+                "localName": "defaultExchanges"
+              },
+              {
+                "file": "src/graph/index.ts",
+                "line": 4,
+                "column": 3,
+                "importPath": "@urql/core",
+                "exportName": "subscriptionExchange",
+                "localName": "subscriptionExchange"
+              }
+            ]
+          },
+          "checked": {
+            "hits": 0,
+            "sites": []
+          }
+        },
+        {
+          "id": "octokit",
+          "taskId": "actions__labeler-@octokit-slash-plugin-retry__^7.1.0",
+          "impact": "uncertain",
+          "reason": "excerpt",
+          "witnesses": 0,
+          "raw": {
+            "hits": 0,
+            "sites": []
+          },
+          "checked": {
+            "hits": 0,
+            "sites": []
+          }
+        }
+      ],
+      "sealed": {
+        "planned": 4,
+        "status": "not_run"
+      }
+    },
+    {
+      "version": "clauses-3",
+      "inputs": 9,
+      "parsed": 9,
+      "targets": 20,
+      "raw": {
+        "tp": 16,
+        "fp": 4,
+        "fn": 4,
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8,
+        "fnr": 0.2,
+        "fpr": null,
+        "unscored": 22
+      },
+      "checked": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 4,
+        "precision": 1,
+        "recall": 0.8,
+        "f1": 0.8888888888888888,
+        "fnr": 0.2,
+        "fpr": null,
+        "unscored": 0
+      },
+      "hits": 16,
+      "lost": 0,
+      "falseRejectionRate": 0,
+      "groups": [
+        {
+          "name": "development",
+          "inputs": 5,
+          "parsed": 5,
+          "targets": 5,
+          "raw": {
+            "tp": 2,
+            "fp": 2,
+            "fn": 3,
+            "precision": 0.5,
+            "recall": 0.4,
+            "f1": 0.4444444444444444,
+            "fnr": 0.6,
+            "fpr": null,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1,
+            "recall": 0.4,
+            "f1": 0.5714285714285714,
+            "fnr": 0.6,
+            "fpr": null,
+            "unscored": 0
+          },
+          "hits": 2,
+          "lost": 0,
+          "falseRejectionRate": 0
+        },
+        {
+          "name": "public",
+          "inputs": 4,
+          "parsed": 4,
+          "targets": 15,
+          "raw": {
+            "tp": 14,
+            "fp": 2,
+            "fn": 1,
+            "precision": 0.875,
+            "recall": 0.9333333333333333,
+            "f1": 0.9032258064516129,
+            "fnr": 0.06666666666666667,
+            "fpr": null,
+            "unscored": 22
+          },
+          "checked": {
+            "tp": 14,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1,
+            "recall": 0.9333333333333333,
+            "f1": 0.9655172413793104,
+            "fnr": 0.06666666666666667,
+            "fpr": null,
+            "unscored": 0
+          },
+          "hits": 14,
+          "lost": 0,
+          "falseRejectionRate": 0
+        }
+      ],
+      "rows": [
+        {
+          "id": "200",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 1,
+          "lost": 0
+        },
+        {
+          "id": "110",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 1,
+          "lost": 0
+        },
+        {
+          "id": "120",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "150",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 0,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "387316667",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 2,
+          "raw": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 2,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "urql",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 3,
+          "raw": {
+            "tp": 2,
+            "fp": 2,
+            "fn": 1,
+            "unscored": 11
+          },
+          "checked": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 2,
+          "lost": 0
+        },
+        {
+          "id": "rest-hooks",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 11,
+          "raw": {
+            "tp": 11,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 11
+          },
+          "checked": {
+            "tp": 11,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 11,
+          "lost": 0
+        },
+        {
+          "id": "clipboardy",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 1,
+          "lost": 0
+        },
+        {
+          "id": "octokit",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 0,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        }
+      ],
+      "locations": [
+        {
+          "id": "urql",
+          "taskId": "JoinColony__colonySDK-@urql-slash-core__^5.0.1",
+          "impact": "uncertain",
+          "reason": "excerpt",
+          "witnesses": 1,
+          "raw": {
+            "hits": 1,
+            "sites": [
+              {
+                "file": "src/graph/index.ts",
+                "line": 3,
+                "column": 3,
+                "importPath": "@urql/core",
+                "exportName": "defaultExchanges",
+                "localName": "defaultExchanges"
+              },
+              {
+                "file": "src/graph/index.ts",
+                "line": 4,
+                "column": 3,
+                "importPath": "@urql/core",
+                "exportName": "subscriptionExchange",
+                "localName": "subscriptionExchange"
+              }
+            ]
+          },
+          "checked": {
+            "hits": 1,
+            "sites": [
+              {
+                "file": "src/graph/index.ts",
+                "line": 3,
+                "column": 3,
+                "importPath": "@urql/core",
+                "exportName": "defaultExchanges",
+                "localName": "defaultExchanges"
+              }
+            ]
+          }
+        },
+        {
+          "id": "octokit",
+          "taskId": "actions__labeler-@octokit-slash-plugin-retry__^7.1.0",
+          "impact": "uncertain",
+          "reason": "excerpt",
+          "witnesses": 0,
+          "raw": {
+            "hits": 0,
+            "sites": []
+          },
+          "checked": {
+            "hits": 0,
+            "sites": []
+          }
+        }
+      ],
+      "sealed": {
+        "planned": 4,
+        "status": "not_run"
+      }
+    }
+  ],
+  "baseline": [
+    {
+      "version": "clauses-1",
+      "inputs": 10,
+      "parsed": 8,
+      "targets": 30,
+      "raw": {
+        "tp": 0,
+        "fp": 15,
+        "fn": 30,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "fnr": 1,
+        "fpr": null,
+        "unscored": 0
+      },
+      "checked": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 30,
+        "precision": null,
+        "recall": 0,
+        "f1": 0,
+        "fnr": 1,
+        "fpr": null,
+        "unscored": 0
+      },
+      "hits": 0,
+      "lost": 0,
+      "falseRejectionRate": null,
+      "groups": [
+        {
+          "name": "development",
+          "inputs": 5,
+          "parsed": 5,
+          "targets": 5,
+          "raw": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 5,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 5,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0,
+          "falseRejectionRate": null
+        },
+        {
+          "name": "execa",
+          "inputs": 1,
+          "parsed": 1,
+          "targets": 10,
+          "raw": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 10,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 10,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0,
+          "falseRejectionRate": null
+        },
+        {
+          "name": "public",
+          "inputs": 4,
+          "parsed": 2,
+          "targets": 15,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 15,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 15,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0,
+          "falseRejectionRate": null
+        }
+      ],
+      "rows": [
+        {
+          "id": "200",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "110",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "120",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "150",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 0,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "387316667",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 2,
+          "raw": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 2,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "execa",
+          "cohort": "execa",
+          "status": "completed",
+          "targets": 10,
+          "raw": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 10,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 10,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "urql",
+          "cohort": "public",
+          "status": "failed",
+          "targets": 3,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "rest-hooks",
+          "cohort": "public",
+          "status": "failed",
+          "targets": 11,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "clipboardy",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "octokit",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 0,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        }
+      ],
+      "locations": [
+        {
+          "id": "urql",
+          "taskId": "JoinColony__colonySDK-@urql-slash-core__^5.0.1",
+          "impact": "uncertain",
+          "reason": "excerpt",
+          "witnesses": 1,
+          "raw": null,
+          "checked": null
+        },
+        {
+          "id": "octokit",
+          "taskId": "actions__labeler-@octokit-slash-plugin-retry__^7.1.0",
+          "impact": "uncertain",
+          "reason": "excerpt",
+          "witnesses": 0,
+          "raw": {
+            "hits": 0,
+            "sites": []
+          },
+          "checked": {
+            "hits": 0,
+            "sites": []
+          }
+        }
+      ],
+      "sealed": {
+        "planned": 4,
+        "status": "not_run"
+      }
+    },
+    {
+      "version": "clauses-2",
+      "inputs": 10,
+      "parsed": 8,
+      "targets": 30,
+      "raw": {
+        "tp": 0,
+        "fp": 15,
+        "fn": 30,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "fnr": 1,
+        "fpr": null,
+        "unscored": 0
+      },
+      "checked": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 30,
+        "precision": null,
+        "recall": 0,
+        "f1": 0,
+        "fnr": 1,
+        "fpr": null,
+        "unscored": 0
+      },
+      "hits": 0,
+      "lost": 0,
+      "falseRejectionRate": null,
+      "groups": [
+        {
+          "name": "development",
+          "inputs": 5,
+          "parsed": 5,
+          "targets": 5,
+          "raw": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 5,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 5,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0,
+          "falseRejectionRate": null
+        },
+        {
+          "name": "execa",
+          "inputs": 1,
+          "parsed": 1,
+          "targets": 10,
+          "raw": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 10,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 10,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0,
+          "falseRejectionRate": null
+        },
+        {
+          "name": "public",
+          "inputs": 4,
+          "parsed": 2,
+          "targets": 15,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 15,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 15,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0,
+          "falseRejectionRate": null
+        }
+      ],
+      "rows": [
+        {
+          "id": "200",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "110",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "120",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "150",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 0,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "387316667",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 2,
+          "raw": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 2,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "execa",
+          "cohort": "execa",
+          "status": "completed",
+          "targets": 10,
+          "raw": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 10,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 10,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "urql",
+          "cohort": "public",
+          "status": "failed",
+          "targets": 3,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "rest-hooks",
+          "cohort": "public",
+          "status": "failed",
+          "targets": 11,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "clipboardy",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "octokit",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 0,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        }
+      ],
+      "locations": [
+        {
+          "id": "urql",
+          "taskId": "JoinColony__colonySDK-@urql-slash-core__^5.0.1",
+          "impact": "uncertain",
+          "reason": "excerpt",
+          "witnesses": 1,
+          "raw": null,
+          "checked": null
+        },
+        {
+          "id": "octokit",
+          "taskId": "actions__labeler-@octokit-slash-plugin-retry__^7.1.0",
+          "impact": "uncertain",
+          "reason": "excerpt",
+          "witnesses": 0,
+          "raw": {
+            "hits": 0,
+            "sites": []
+          },
+          "checked": {
+            "hits": 0,
+            "sites": []
+          }
+        }
+      ],
+      "sealed": {
+        "planned": 4,
+        "status": "not_run"
+      }
+    },
+    {
+      "version": "clauses-3",
+      "inputs": 10,
+      "parsed": 8,
+      "targets": 30,
+      "raw": {
+        "tp": 0,
+        "fp": 15,
+        "fn": 30,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "fnr": 1,
+        "fpr": null,
+        "unscored": 0
+      },
+      "checked": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 30,
+        "precision": null,
+        "recall": 0,
+        "f1": 0,
+        "fnr": 1,
+        "fpr": null,
+        "unscored": 0
+      },
+      "hits": 0,
+      "lost": 0,
+      "falseRejectionRate": null,
+      "groups": [
+        {
+          "name": "development",
+          "inputs": 5,
+          "parsed": 5,
+          "targets": 5,
+          "raw": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 5,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 5,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0,
+          "falseRejectionRate": null
+        },
+        {
+          "name": "execa",
+          "inputs": 1,
+          "parsed": 1,
+          "targets": 10,
+          "raw": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 10,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 10,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0,
+          "falseRejectionRate": null
+        },
+        {
+          "name": "public",
+          "inputs": 4,
+          "parsed": 2,
+          "targets": 15,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 15,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 15,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0,
+          "falseRejectionRate": null
+        }
+      ],
+      "rows": [
+        {
+          "id": "200",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "110",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "120",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "150",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 0,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "387316667",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 2,
+          "raw": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 2,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "execa",
+          "cohort": "execa",
+          "status": "completed",
+          "targets": 10,
+          "raw": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 10,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 10,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "urql",
+          "cohort": "public",
+          "status": "failed",
+          "targets": 3,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "rest-hooks",
+          "cohort": "public",
+          "status": "failed",
+          "targets": 11,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "clipboardy",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "octokit",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 0,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        }
+      ],
+      "locations": [
+        {
+          "id": "urql",
+          "taskId": "JoinColony__colonySDK-@urql-slash-core__^5.0.1",
+          "impact": "uncertain",
+          "reason": "excerpt",
+          "witnesses": 1,
+          "raw": null,
+          "checked": null
+        },
+        {
+          "id": "octokit",
+          "taskId": "actions__labeler-@octokit-slash-plugin-retry__^7.1.0",
+          "impact": "uncertain",
+          "reason": "excerpt",
+          "witnesses": 0,
+          "raw": {
+            "hits": 0,
+            "sites": []
+          },
+          "checked": {
+            "hits": 0,
+            "sites": []
+          }
+        }
+      ],
+      "sealed": {
+        "planned": 4,
+        "status": "not_run"
+      }
+    }
+  ],
+  "optimized": [
+    {
+      "version": "clauses-1",
+      "inputs": 10,
+      "parsed": 10,
+      "targets": 30,
+      "raw": {
+        "tp": 0,
+        "fp": 65,
+        "fn": 30,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "fnr": 1,
+        "fpr": null,
+        "unscored": 0
+      },
+      "checked": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 30,
+        "precision": null,
+        "recall": 0,
+        "f1": 0,
+        "fnr": 1,
+        "fpr": null,
+        "unscored": 0
+      },
+      "hits": 0,
+      "lost": 0,
+      "falseRejectionRate": null,
+      "groups": [
+        {
+          "name": "development",
+          "inputs": 5,
+          "parsed": 5,
+          "targets": 5,
+          "raw": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 5,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 5,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0,
+          "falseRejectionRate": null
+        },
+        {
+          "name": "execa",
+          "inputs": 1,
+          "parsed": 1,
+          "targets": 10,
+          "raw": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 10,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 10,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0,
+          "falseRejectionRate": null
+        },
+        {
+          "name": "public",
+          "inputs": 4,
+          "parsed": 4,
+          "targets": 15,
+          "raw": {
+            "tp": 0,
+            "fp": 51,
+            "fn": 15,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 15,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0,
+          "falseRejectionRate": null
+        }
+      ],
+      "rows": [
+        {
+          "id": "200",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "110",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "120",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "150",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 0,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "387316667",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 2,
+          "raw": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 2,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "execa",
+          "cohort": "execa",
+          "status": "completed",
+          "targets": 10,
+          "raw": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 10,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 10,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "urql",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 3,
+          "raw": {
+            "tp": 0,
+            "fp": 28,
+            "fn": 3,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "rest-hooks",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 11,
+          "raw": {
+            "tp": 0,
+            "fp": 22,
+            "fn": 11,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "clipboardy",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "octokit",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 0,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        }
+      ],
+      "locations": [
+        {
+          "id": "urql",
+          "taskId": "JoinColony__colonySDK-@urql-slash-core__^5.0.1",
+          "impact": "uncertain",
+          "reason": "excerpt",
+          "witnesses": 1,
+          "raw": {
+            "hits": 1,
+            "sites": [
+              {
+                "file": "src/graph/index.ts",
+                "line": 3,
+                "column": 3,
+                "importPath": "@urql/core",
+                "exportName": "defaultExchanges",
+                "localName": "defaultExchanges"
+              },
+              {
+                "file": "src/graph/index.ts",
+                "line": 4,
+                "column": 3,
+                "importPath": "@urql/core",
+                "exportName": "subscriptionExchange",
+                "localName": "subscriptionExchange"
+              }
+            ]
+          },
+          "checked": {
+            "hits": 0,
+            "sites": []
+          }
+        },
+        {
+          "id": "octokit",
+          "taskId": "actions__labeler-@octokit-slash-plugin-retry__^7.1.0",
+          "impact": "uncertain",
+          "reason": "excerpt",
+          "witnesses": 0,
+          "raw": {
+            "hits": 0,
+            "sites": []
+          },
+          "checked": {
+            "hits": 0,
+            "sites": []
+          }
+        }
+      ],
+      "sealed": {
+        "planned": 4,
+        "status": "not_run"
+      }
+    },
+    {
+      "version": "clauses-2",
+      "inputs": 10,
+      "parsed": 10,
+      "targets": 30,
+      "raw": {
+        "tp": 0,
+        "fp": 65,
+        "fn": 30,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "fnr": 1,
+        "fpr": null,
+        "unscored": 0
+      },
+      "checked": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 30,
+        "precision": null,
+        "recall": 0,
+        "f1": 0,
+        "fnr": 1,
+        "fpr": null,
+        "unscored": 0
+      },
+      "hits": 0,
+      "lost": 0,
+      "falseRejectionRate": null,
+      "groups": [
+        {
+          "name": "development",
+          "inputs": 5,
+          "parsed": 5,
+          "targets": 5,
+          "raw": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 5,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 5,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0,
+          "falseRejectionRate": null
+        },
+        {
+          "name": "execa",
+          "inputs": 1,
+          "parsed": 1,
+          "targets": 10,
+          "raw": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 10,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 10,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0,
+          "falseRejectionRate": null
+        },
+        {
+          "name": "public",
+          "inputs": 4,
+          "parsed": 4,
+          "targets": 15,
+          "raw": {
+            "tp": 0,
+            "fp": 51,
+            "fn": 15,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 15,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0,
+          "falseRejectionRate": null
+        }
+      ],
+      "rows": [
+        {
+          "id": "200",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "110",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "120",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "150",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 0,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "387316667",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 2,
+          "raw": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 2,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "execa",
+          "cohort": "execa",
+          "status": "completed",
+          "targets": 10,
+          "raw": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 10,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 10,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "urql",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 3,
+          "raw": {
+            "tp": 0,
+            "fp": 28,
+            "fn": 3,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "rest-hooks",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 11,
+          "raw": {
+            "tp": 0,
+            "fp": 22,
+            "fn": 11,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "clipboardy",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "octokit",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 0,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        }
+      ],
+      "locations": [
+        {
+          "id": "urql",
+          "taskId": "JoinColony__colonySDK-@urql-slash-core__^5.0.1",
+          "impact": "uncertain",
+          "reason": "excerpt",
+          "witnesses": 1,
+          "raw": {
+            "hits": 1,
+            "sites": [
+              {
+                "file": "src/graph/index.ts",
+                "line": 3,
+                "column": 3,
+                "importPath": "@urql/core",
+                "exportName": "defaultExchanges",
+                "localName": "defaultExchanges"
+              },
+              {
+                "file": "src/graph/index.ts",
+                "line": 4,
+                "column": 3,
+                "importPath": "@urql/core",
+                "exportName": "subscriptionExchange",
+                "localName": "subscriptionExchange"
+              }
+            ]
+          },
+          "checked": {
+            "hits": 0,
+            "sites": []
+          }
+        },
+        {
+          "id": "octokit",
+          "taskId": "actions__labeler-@octokit-slash-plugin-retry__^7.1.0",
+          "impact": "uncertain",
+          "reason": "excerpt",
+          "witnesses": 0,
+          "raw": {
+            "hits": 0,
+            "sites": []
+          },
+          "checked": {
+            "hits": 0,
+            "sites": []
+          }
+        }
+      ],
+      "sealed": {
+        "planned": 4,
+        "status": "not_run"
+      }
+    },
+    {
+      "version": "clauses-3",
+      "inputs": 10,
+      "parsed": 10,
+      "targets": 30,
+      "raw": {
+        "tp": 0,
+        "fp": 65,
+        "fn": 30,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "fnr": 1,
+        "fpr": null,
+        "unscored": 0
+      },
+      "checked": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 30,
+        "precision": null,
+        "recall": 0,
+        "f1": 0,
+        "fnr": 1,
+        "fpr": null,
+        "unscored": 0
+      },
+      "hits": 0,
+      "lost": 0,
+      "falseRejectionRate": null,
+      "groups": [
+        {
+          "name": "development",
+          "inputs": 5,
+          "parsed": 5,
+          "targets": 5,
+          "raw": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 5,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 5,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0,
+          "falseRejectionRate": null
+        },
+        {
+          "name": "execa",
+          "inputs": 1,
+          "parsed": 1,
+          "targets": 10,
+          "raw": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 10,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 10,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0,
+          "falseRejectionRate": null
+        },
+        {
+          "name": "public",
+          "inputs": 4,
+          "parsed": 4,
+          "targets": 15,
+          "raw": {
+            "tp": 0,
+            "fp": 51,
+            "fn": 15,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 15,
+            "precision": null,
+            "recall": 0,
+            "f1": 0,
+            "fnr": 1,
+            "fpr": null,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0,
+          "falseRejectionRate": null
+        }
+      ],
+      "rows": [
+        {
+          "id": "200",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "110",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "120",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "150",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 0,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "387316667",
+          "cohort": "development",
+          "status": "completed",
+          "targets": 2,
+          "raw": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 2,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "execa",
+          "cohort": "execa",
+          "status": "completed",
+          "targets": 10,
+          "raw": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 10,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 10,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "urql",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 3,
+          "raw": {
+            "tp": 0,
+            "fp": 28,
+            "fn": 3,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "rest-hooks",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 11,
+          "raw": {
+            "tp": 0,
+            "fp": 22,
+            "fn": 11,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "clipboardy",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 1,
+          "raw": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        },
+        {
+          "id": "octokit",
+          "cohort": "public",
+          "status": "completed",
+          "targets": 0,
+          "raw": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "checked": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unscored": 0
+          },
+          "hits": 0,
+          "lost": 0
+        }
+      ],
+      "locations": [
+        {
+          "id": "urql",
+          "taskId": "JoinColony__colonySDK-@urql-slash-core__^5.0.1",
+          "impact": "uncertain",
+          "reason": "excerpt",
+          "witnesses": 1,
+          "raw": {
+            "hits": 1,
+            "sites": [
+              {
+                "file": "src/graph/index.ts",
+                "line": 3,
+                "column": 3,
+                "importPath": "@urql/core",
+                "exportName": "defaultExchanges",
+                "localName": "defaultExchanges"
+              },
+              {
+                "file": "src/graph/index.ts",
+                "line": 4,
+                "column": 3,
+                "importPath": "@urql/core",
+                "exportName": "subscriptionExchange",
+                "localName": "subscriptionExchange"
+              }
+            ]
+          },
+          "checked": {
+            "hits": 0,
+            "sites": []
+          }
+        },
+        {
+          "id": "octokit",
+          "taskId": "actions__labeler-@octokit-slash-plugin-retry__^7.1.0",
+          "impact": "uncertain",
+          "reason": "excerpt",
+          "witnesses": 0,
+          "raw": {
+            "hits": 0,
+            "sites": []
+          },
+          "checked": {
+            "hits": 0,
+            "sites": []
+          }
+        }
+      ],
+      "sealed": {
+        "planned": 4,
+        "status": "not_run"
+      }
+    }
+  ]
+}

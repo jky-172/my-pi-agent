@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\n  \"cause\": \"insufficient\",\n  \"check\": \"typecheck\",\n  \"decision\": \"passed\",\n  \"explanation\": \"typecheck 在原锁 9.0.1 与目标锁 11.1.0 下各两次运行均以退出码 0 通过且无错误输出，候选中包含对 uuid v4 的生产调用（id 2），仅表示给定检查通过，不排除其他未运行检查的风险。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [1, 2],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 667,
+    "output": 1150,
+    "total": 1817,
+    "cachedInput": 0,
+    "reasoning": 1020
+  },
+  "microCny": 37536,
+  "bodyHash": "d74db1935374af47743ee50c0cdb9dd7d6cc5cd0313b1e98cf776ed5f504d759",
+  "strippedHash": "dc87f855bfbf38a0214fab2c0aefc918f80a4ba4a5681a8aa69da004d3efda16",
+  "bytes": 3859,
+  "ms": 12382
+}

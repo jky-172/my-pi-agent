@@ -1,0 +1,55 @@
+所有命令从仓库根目录运行，使用 PowerShell、Node 24.23.0 及仓库已锁定的依赖。安装依赖遵守根 AGENTS.md。
+
+一、推荐的只读演示
+
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/project.ts replay close-v1
+
+不启动 WSL、网络、模型或客户端，不读取凭据。输出 59 份文件的核验数量、9 条原文行及判定、模型与计费摘要、三题和另一次恢复实验。核验冻结的 npm 包及源码、发布与候选、安装与实际执行日志、进程台账和报告。报告摘要只能检出漂移，不能证明宿主可信。外部客户进程、GitHub 响应和模型生成不能在此重演。checksums.json 的外部摘要见 report.md。
+
+二、旧批次只读复算
+
+$entry = 'apps/personal-agent/scripts/npm-p0/project.ts'
+node --permission '--allow-fs-read=*' apps/personal-agent/scripts/npm-p0/replay.ts
+node --permission '--allow-fs-read=*' --conditions=source $entry review-api study verify
+node --permission '--allow-fs-read=*' --conditions=source $entry review-retest verify
+node --permission '--allow-fs-read=*' --conditions=source $entry compare go-flash-v5
+node --permission '--allow-fs-read=*' --conditions=source $entry replay ab-v1
+
+三、定向检查
+
+npm run check
+npm run check --workspace apps/personal-agent
+npm run test:analysis --workspace apps/personal-agent
+npm run test:agent --workspace apps/personal-agent
+npm run test:governance --workspace apps/personal-agent
+
+Push-Location apps/personal-agent
+node --conditions=source --test test/npm-p0.test.ts test/npm-p0-live.test.ts test/api-replay.test.ts test/location-review.test.ts test/tool-recovery.test.ts test/paired.test.ts test/close-checks.test.ts test/release-review.test.ts test/closeout.test.ts
+node --permission '--allow-fs-read=*' --conditions=source --test --test-isolation=none test/closeout.test.ts test/close-checks.test.ts
+python -B test/test_checkout_cache.py -v
+wsl.exe -d Ubuntu -u root --exec python3 -B test/test_close_worker.py -v
+Pop-Location
+
+最后一项仅在 Linux 中使用临时目录、文件锁和模拟服务检查重复提交与丢失回执。真实运行记录另见 interruption.jsonl 和 flight.jsonl。
+
+四、本轮实验操作记录，非覆盖式重跑脚本
+
+依赖 days-9-10/commands.txt 中的环境、归档、内容缓存和 WSL2 私有计划。保留旧 jobs 与旧 SQLite。另用 closeout 工作区，按原来的完整输入摘要生成新 ID。以下在 apps/personal-agent 目录执行。
+
+wsl.exe -d Ubuntu -u root --exec python3 -B scripts/npm-p0/checkout_cache.py prefetch
+wsl.exe -d Ubuntu -u root --exec python3 -B scripts/npm-p0/checkout_cache.py diagnose
+node --conditions=source scripts/npm-p0/interrupt.ts
+node --conditions=source scripts/npm-p0/project.ts analyze close-checkout checkout isolated
+node --conditions=source scripts/npm-p0/interrupt.ts flight
+node --conditions=source scripts/npm-p0/project.ts analyze close-setup-go setup-go isolated
+node --conditions=source scripts/npm-p0/project.ts seal close-v1
+
+中断脚本仅允许空任务启动，重复执行会拒绝。第一轮在末尾探针阶段捕获 Node，第二轮按二进制和挂载识别改过进程名的 npm ci。两个运行的进程调度时序不会精确复现。两次均在受控测试子进程中退出，随后重新启动两次。工作进程与子进程不共用生命周期。
+
+setup-go 首次在匿名 GitHub 读取阶段限流，模型请求为 0。保留 live/ 终态后，同一任务 ID 的在线重试在 retry/live/ 写入，重用本次刚下载的 locked.json、target.json，重新读取源码、核价和发布。总额已关闭。当前 CLI 只允许复用已归档的同任务结果，不会再为其请求模型。新实验须独立授权、登记新的运行身份和归档，不可删除旧记录复用 ID。
+
+已有本地 SQLite 时可选用以下命令查看恢复后的发布。新机器请使用第一节。
+node --conditions=source scripts/npm-p0/project.ts resume close-js-wacz
+node --conditions=source scripts/npm-p0/project.ts resume flight-js-wacz
+node --conditions=source scripts/npm-p0/project.ts resume close-checkout
+node --conditions=source scripts/npm-p0/project.ts resume close-setup-go

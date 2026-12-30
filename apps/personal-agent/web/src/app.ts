@@ -16,6 +16,7 @@ import type {
 } from "../../src/web/contracts.ts";
 import { workbenchSessionHeader } from "../../src/web/contracts.ts";
 import { feedbackView, historyView } from "./feedback.ts";
+import { improvementsView } from "./improvements.ts";
 import { proposalView, resume, subscriptionView } from "./subscriptions.ts";
 import { reason, reportView, taskRow, taskView, traceView } from "./tasks.ts";
 import {
@@ -39,7 +40,14 @@ const notice = required("#notice");
 const project = required<HTMLSelectElement>("#projectId");
 const connection = required("#connection");
 const nav = required("nav");
-const pages = { new: "新建分析", tasks: "最近任务", subscriptions: "长期订阅", inbox: "收件箱", pending: "待核实" };
+const pages = {
+	new: "新建分析",
+	tasks: "最近任务",
+	subscriptions: "长期订阅",
+	inbox: "收件箱",
+	pending: "待核实",
+	evolution: "改进记录",
+};
 let projects: Project[] = [];
 let context: Pick<ChatRequest, "packageName" | "targetVersion" | "reportId"> = {};
 let visit = new AbortController();
@@ -637,6 +645,13 @@ function load(mode?: "detailed") {
 				break;
 			case "pending":
 				content.replaceChildren(pendingView(await api<Pending[]>("inbox/pending")));
+				break;
+			case "evolution":
+				content.replaceChildren(
+					current
+						? improvementsView(current, await api(`evolution/${encodeURIComponent(current.projectId)}`))
+						: empty("没有已授权的项目。"),
+				);
 		}
 	});
 }
@@ -662,7 +677,7 @@ reload.title = "刷新工作台";
 required("header").append(reload);
 project.onchange = () => {
 	context = {};
-	go(location.hash === "#subscriptions" ? "subscriptions" : "new");
+	go(location.hash === "#evolution" ? "evolution" : location.hash === "#subscriptions" ? "subscriptions" : "new");
 };
 window.addEventListener("hashchange", () => load());
 window.addEventListener("online", () => load());

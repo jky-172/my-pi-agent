@@ -1,0 +1,153 @@
+{
+  "settlement": {
+    "task": "ab-checkout",
+    "receipts": [
+      "e3ac27e46b2d6eb35bfc92b6fb8acfde1c6fffc32c23405521a94b17302b2148",
+      "c6fdf61358c821860a44c5fe58d6b59de353b9653225bc937a68ad8c1d4a5c16",
+      "77ee021d689c95f6f8e8eb18306f6a7384400004aa7213cd1afe0005bb539243",
+      "fe3791c73f6187a735284d044a0b75517c0dcac76eb13812e09e5712f135c432"
+    ]
+  },
+  "result": {
+    "task": "ab-checkout",
+    "static": "insufficient",
+    "sites": [],
+    "configRef": "cfd1b3d4fe1823c76d0c43fd1244732b634731158a8a7ff29ad6fa3465a2e922/.eslintrc.json#L2",
+    "runs": [
+      {
+        "label": "A1",
+        "runId": "8e854d4b82ec4f1724c2dc4fd0e1eabf2f2c3f72b48e6a6f581e8a33089b451e",
+        "log": "ab-checkout-A1.json",
+        "elapsedMs": 26220,
+        "exit": [
+          [
+            "isolation",
+            0
+          ],
+          [
+            "npm",
+            0
+          ],
+          [
+            "install",
+            0
+          ],
+          [
+            "tree",
+            0
+          ],
+          [
+            "lint",
+            1
+          ]
+        ],
+        "executed": 0,
+        "skipped": 0,
+        "version": "25.7.0",
+        "entry": "/case/node_modules/eslint-plugin-jest/lib/index.js",
+        "installed": 770,
+        "absent": [
+          "node_modules/fsevents"
+        ],
+        "state": "unverified",
+        "reason": "lint_failed_unlinked",
+        "checkedFiles": 0,
+        "diagnostic": "[{\"filePath\":\"/case/src/fs-helper.ts\",\"messages\":[{\"ruleId\":\"@typescript-eslint/no-explicit-any\",\"severity\":2,\"message\":\"Unexpected any. Specify a different type.\",\"line\":12,\"column\":19,\"nodeType\":\"TSAnyKeyword\",\"messageId\":\"unexpectedAny\",\"endLine\":"
+      },
+      {
+        "label": "B1",
+        "runId": "f8973a77daf1a218f8adcfb2a68f94f43282c4820d96c4123c6a8af842134c3d",
+        "log": "ab-checkout-B1.json",
+        "elapsedMs": 4441,
+        "exit": [
+          [
+            "isolation",
+            0
+          ],
+          [
+            "npm",
+            0
+          ],
+          [
+            "install",
+            1
+          ]
+        ],
+        "executed": 0,
+        "skipped": 0,
+        "state": "unverified",
+        "reason": "install",
+        "diagnostic": "npm error code ENOTCACHED"
+      },
+      {
+        "label": "A2",
+        "runId": "50baf9aad81aabe0ff015f856fc5b415b62840ff53335a3e4951914a99693a2a",
+        "log": "ab-checkout-A2.json",
+        "elapsedMs": 27750,
+        "exit": [
+          [
+            "isolation",
+            0
+          ],
+          [
+            "npm",
+            0
+          ],
+          [
+            "install",
+            0
+          ],
+          [
+            "tree",
+            0
+          ],
+          [
+            "lint",
+            1
+          ]
+        ],
+        "executed": 0,
+        "skipped": 0,
+        "version": "25.7.0",
+        "entry": "/case/node_modules/eslint-plugin-jest/lib/index.js",
+        "installed": 770,
+        "absent": [
+          "node_modules/fsevents"
+        ],
+        "state": "unverified",
+        "reason": "lint_failed_unlinked",
+        "checkedFiles": 0,
+        "diagnostic": "[{\"filePath\":\"/case/src/fs-helper.ts\",\"messages\":[{\"ruleId\":\"@typescript-eslint/no-explicit-any\",\"severity\":2,\"message\":\"Unexpected any. Specify a different type.\",\"line\":12,\"column\":19,\"nodeType\":\"TSAnyKeyword\",\"messageId\":\"unexpectedAny\",\"endLine\":"
+      },
+      {
+        "label": "B2",
+        "runId": "17a97e6d850973560b9a66c79ae09a3a85e2b6a4a918a2d77ccf36ef4a7d0b37",
+        "log": "ab-checkout-B2.json",
+        "elapsedMs": 4806,
+        "exit": [
+          [
+            "isolation",
+            0
+          ],
+          [
+            "npm",
+            0
+          ],
+          [
+            "install",
+            1
+          ]
+        ],
+        "executed": 0,
+        "skipped": 0,
+        "state": "unverified",
+        "reason": "install",
+        "diagnostic": "npm error code ENOTCACHED"
+      }
+    ],
+    "execution": {
+      "kind": "unverified",
+      "reason": "lint_failed_unlinked"
+    }
+  }
+}

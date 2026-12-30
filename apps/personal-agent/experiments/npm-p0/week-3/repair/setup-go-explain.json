@@ -1,0 +1,20 @@
+{
+  "slot": "explain",
+  "request": "821188112b32c402acd743f73ff655e38a4cedbd04d541cb54198ed02353a567",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"insufficient\",\"check\":\"typecheck\",\"decision\":\"passed\",\"explanation\":\"typecheck 在 7.5.4 与 7.7.2 的各两次运行（A1/A2/B1/B2）均以退出码 0 通过，且 ids 包含生产调用绑定（satisfies/coerce/lt），但该结果仅表示给定检查通过；已核实的 inc 行为变更无对应生产绑定，未验证运行时行为。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[2,4,15],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 1093,
+      "output": 1147,
+      "total": 2240,
+      "cachedInput": 0,
+      "reasoning": 1025
+    },
+    "microCny": 4086,
+    "bodyHash": "221beea6b793f0e1ef1432a8ffbfc7ee9153198e9e315b6aee9fbcf9fdb6cde1",
+    "bytes": 5417,
+    "ms": 19396
+  }
+}

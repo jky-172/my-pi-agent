@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"入口 builtins 的 require 变更列表为空且无已核实发布说明或日志，无法确认 module.exports 导入及 forEach 调用是否受影响。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 531,
+    "output": 1102,
+    "total": 1633,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3511,
+  "bodyHash": "dfc5d2c6e5a1c4ea776c62b944aaccc64c9f53ed9a7a65df847d95e73bc45252",
+  "strippedHash": "e88996dfa87bd553511850d8bb1bc51970d76c6c859e904527ea4ce42bc26d3b",
+  "bytes": 3376,
+  "ms": 18718
+}

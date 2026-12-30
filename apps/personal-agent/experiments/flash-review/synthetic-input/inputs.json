@@ -1,0 +1,166 @@
+[
+	{
+		"id": "S1",
+		"projectId": "postcard-proof",
+		"packageName": "@ferrule/press",
+		"targetVersion": "7.0.0",
+		"manifest": {
+			"name": "postcard-proof",
+			"sourceType": "synthetic",
+			"version": "0.8.1",
+			"dependencies": {
+				"@ferrule/press": "6.12.4"
+			}
+		},
+		"lock": {
+			"name": "postcard-proof",
+			"version": "0.8.1",
+			"lockfileVersion": 3,
+			"packages": {
+				"": {
+					"version": "0.8.1",
+					"dependencies": {
+						"@ferrule/press": "6.12.4"
+					}
+				},
+				"node_modules/@ferrule/press": {
+					"version": "6.12.4"
+				}
+			}
+		},
+		"file": "src/swatches.ts",
+		"source": "import {\n    rgbToInk as proofColor,\n} from '@ferrule/press/color';\n\nexport function printPalette(colors: string[]) {\n    return colors.map(hex => proofColor(hex));\n}\n",
+		"release": {
+			"repository": "synthetic/ferrule-press",
+			"releaseId": 84219,
+			"tagName": "v7.0.0",
+			"releaseUrl": "https://example.invalid/synthetic/ferrule-press/releases/tag/v7.0.0",
+			"publishedAt": "2026-05-11T16:23:00Z",
+			"collectedAt": "2026-05-12T08:10:00Z",
+			"rawBody": "### Breaking change\n\nWe've removed the named export `rgbToInk` from `@ferrule/press/color`. Its estimates were unreliable on uncoated paper."
+		}
+	},
+	{
+		"id": "S2",
+		"projectId": "branch-hours",
+		"packageName": "tripturn",
+		"targetVersion": "5.0.0",
+		"manifest": {
+			"name": "branch-hours",
+			"sourceType": "synthetic",
+			"version": "1.6.2",
+			"dependencies": {
+				"tripturn": "4.8.3"
+			}
+		},
+		"lock": {
+			"name": "branch-hours",
+			"version": "1.6.2",
+			"lockfileVersion": 3,
+			"packages": {
+				"": {
+					"version": "1.6.2",
+					"dependencies": {
+						"tripturn": "4.8.3"
+					}
+				},
+				"node_modules/tripturn": {
+					"version": "4.8.3"
+				}
+			}
+		},
+		"file": "src/closures.ts",
+		"source": "import { isHoliday } from 'tripturn';\n\nexport const closedDates = (dates: Date[]) => dates.filter(day => day.getDay() === 0 || isHoliday(day));\n",
+		"release": {
+			"repository": "synthetic/tripturn",
+			"releaseId": 86372,
+			"tagName": "v5.0.0",
+			"releaseUrl": "https://example.invalid/synthetic/tripturn/releases/tag/v5.0.0",
+			"publishedAt": "2026-06-22T12:40:00Z",
+			"collectedAt": "2026-06-23T09:00:00Z",
+			"rawBody": "## Calendar utilities\n\nVersion 5 drops the `isHoliday` export from `tripturn/weekends`. That shortcut assumed every region observed the same holidays."
+		}
+	},
+	{
+		"id": "S3",
+		"projectId": "podcast-cue-sheet",
+		"packageName": "choruscribe",
+		"targetVersion": "8.0.0",
+		"manifest": {
+			"name": "podcast-cue-sheet",
+			"sourceType": "synthetic",
+			"version": "2.2.5",
+			"dependencies": {
+				"choruscribe": "7.15.2"
+			}
+		},
+		"lock": {
+			"name": "podcast-cue-sheet",
+			"version": "2.2.5",
+			"lockfileVersion": 3,
+			"packages": {
+				"": {
+					"version": "2.2.5",
+					"dependencies": {
+						"choruscribe": "7.15.2"
+					}
+				},
+				"node_modules/choruscribe": {
+					"version": "7.15.2"
+				}
+			}
+		},
+		"file": "src/chapters.ts",
+		"source": "import { readTimecode } from 'choruscribe/cues';\n\nexport function chapter(row: string) {\n  const [stamp, ...words] = row.trim().split(/\\s+/);\n  return { start: readTimecode(stamp), title: words.join(' ') };\n}\n",
+		"release": {
+			"repository": "synthetic/choruscribe",
+			"releaseId": 87946,
+			"tagName": "v8.0.0",
+			"releaseUrl": "https://example.invalid/synthetic/choruscribe/releases/tag/v8.0.0",
+			"publishedAt": "2026-08-04T08:05:00Z",
+			"collectedAt": "2026-08-04T19:30:00Z",
+			"rawBody": "### API changes\n\n- The deprecated named export `readTimecode` has been removed. It silently rounded fractional seconds."
+		}
+	},
+	{
+		"id": "S4",
+		"projectId": "orchard-bulletin",
+		"packageName": "wildbranch",
+		"targetVersion": "9.0.0",
+		"manifest": {
+			"name": "orchard-bulletin",
+			"sourceType": "synthetic",
+			"version": "0.11.3",
+			"dependencies": {
+				"wildbranch": "8.3.7"
+			}
+		},
+		"lock": {
+			"name": "orchard-bulletin",
+			"version": "0.11.3",
+			"lockfileVersion": 3,
+			"packages": {
+				"": {
+					"version": "0.11.3",
+					"dependencies": {
+						"wildbranch": "8.3.7"
+					}
+				},
+				"node_modules/wildbranch": {
+					"version": "8.3.7"
+				}
+			}
+		},
+		"file": "src/syndication.ts",
+		"source": "export const feedTitle = 'Harvest notes';\n\nexport {\n  writeRssItem,\n} from 'wildbranch/feeds';\n",
+		"release": {
+			"repository": "synthetic/wildbranch",
+			"releaseId": 89163,
+			"tagName": "v9.0.0",
+			"releaseUrl": "https://example.invalid/synthetic/wildbranch/releases/tag/v9.0.0",
+			"publishedAt": "2026-09-17T14:51:00Z",
+			"collectedAt": "2026-09-18T07:22:00Z",
+			"rawBody": "## RSS serialization\n\nThis release removes `writeRssItem` from the public exports of `wildbranch/feeds`. The helper could emit invalid XML for titles containing ampersands."
+		}
+	}
+]

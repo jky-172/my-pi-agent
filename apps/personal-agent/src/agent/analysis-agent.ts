@@ -1,8 +1,9 @@
-// One short-lived Pi Agent per invocation. Only evidence and an attempt log survive a restart.
+// One short-lived Pi Agent per context. Only evidence and an attempt log survive a restart.
 import { createHash, randomUUID } from "node:crypto";
 import { Agent, type AgentEvent } from "@earendil-works/pi-agent-core";
 import { contentText, lazyStream } from "@earendil-works/pi-ai";
 import { compile, int, obj, opt } from "@earendil-works/pi-schema";
+import { requireAccess } from "../analysis/execution.ts";
 import { overridesScope, registeredAgentTools, type ToolFacts, verifyScope } from "../tools/agent-tools.ts";
 import type { ReleaseSource } from "../tools/fetch-release-range.ts";
 import {
@@ -15,9 +16,12 @@ import {
 } from "../tools/protocol.ts";
 import type { ToolTrace } from "../tools/trace.ts";
 import type { Attempt } from "./budget.ts";
-import { analysisPrompt, buildContext } from "./context.ts";
-import type { ModelRuntime, ModelSettings } from "./model.ts";
-import { type CandidateCoverage, requireCandidate } from "./verification.ts";
+import { candidatePayload, usesLines, verifierFor } from "./candidate-payload.ts";
+import { analysisPrompt, buildContext, readNotes } from "./context.ts";
+import { parseLines } from "./line-evidence.ts";
+import { flashModel, type ModelRuntime, type ModelSettings, requestDeadline } from "./model.ts";
+import { type ReviewBatch, reviewBatches } from "./release-review.ts";
+import type { CandidateCoverage } from "./verification.ts";
 
 type Call = {
 	attempt: number;
@@ -129,21 +133,62 @@ export function reportedUsage(raw: unknown) {
 }
 
 export async function runAnalysisAgent(execution: Execution): Promise<string | undefined> {
+	const { context, config, journal } = execution;
+	const executionId = execution.executionId ?? randomUUID();
+	if (config.promptVersion !== "upgrade-5") return runTurns(execution, executionId, config.maxModelAttempts);
+	const { facts } = journal;
+	verifyScope(context.input, facts);
+	if (!facts.dependency || !facts.range) throw new AnalysisError("evidence_missing", "missing_release_evidence");
+	requireAccess(context, !!facts.queries.length);
+	const batches = reviewBatches(readNotes(context.directory, facts.range), config.maxModelAttempts);
+	if (!batches.length) throw new AnalysisError("unavailable", "context_limit");
+	// Never reset reservations on restart. No partial model text is trusted or persisted in the journal.
+	if (config.maxModelAttempts - journal.attempts.length < batches.length)
+		throw new AnalysisError("unavailable", "model_budget_exhausted");
+	const replies: string[] = [];
+	for (const [i, batch] of batches.entries()) {
+		const remaining = config.maxModelAttempts - journal.attempts.length;
+		const ceiling = journal.attempts.length + Math.floor(remaining / (batches.length - i));
+		const reply = await runTurns(execution, executionId, ceiling, batch);
+		if (!reply) return;
+		replies.push(reply);
+		// Leave the original rejection to analyzePhase. Do not pay for another batch after a bad response.
+		if (parseLines(reply, batch.releases).kind === "invalid") break;
+	}
+	return JSON.stringify(replies);
+}
+
+async function runTurns(
+	execution: Execution,
+	executionId: string,
+	ceiling: number,
+	batch?: ReviewBatch,
+): Promise<string | undefined> {
 	const { context, source, runtime, config, journal, persist } = execution;
 	const { facts, attempts, calls } = journal;
-	const executionId = execution.executionId ?? randomUUID();
 	const { model } = runtime;
 	if (model.id !== config.modelId || model.provider !== config.provider)
 		throw new AnalysisError("invalid_input", "model_mismatch");
 	verifyScope(context.input, facts);
 	let current: Attempt | undefined;
 	let started = 0;
-	let timer: ReturnType<typeof setTimeout> | undefined;
+	let timer: ReturnType<typeof requestDeadline> | undefined;
 	let currentCall: Call | undefined;
 	let tool: ToolTrace | undefined;
 	let failure: unknown;
 	let projection: ReturnType<typeof buildContext>["summary"] | undefined;
 	let text: string | undefined;
+	const mode = usesLines(config)
+		? "lines"
+		: config.modelId === flashModel &&
+				config.glmPolicy === "optimized" &&
+				(config.flashSchema === "early" || config.flashSchema === "facts" || config.flashSchema === "grounded") &&
+				config.promptVersion === "upgrade-4"
+			? config.flashSchema
+			: "normal";
+	const submission = mode === "lines" ? "line-submit" : "submit";
+	let draft = false;
+	let structured = false;
 	const tools = registeredAgentTools(
 		context,
 		source,
@@ -166,12 +211,17 @@ export async function runAnalysisAgent(execution: Execution): Promise<string | u
 	let queryIndex = 0;
 	let toolStarted = 0;
 	const agent = new Agent({
-		initialState: { model, systemPrompt: analysisPrompt(config.promptVersion), tools, thinkingLevel: "off" },
+		initialState: {
+			model,
+			systemPrompt: analysisPrompt(config.promptVersion, mode, verifierFor(config)),
+			tools,
+			thinkingLevel: "off",
+		},
 		toolExecution: "sequential",
 		prepareRequest() {
 			const denial = accessFailure();
 			if (denial) journal.stop ??= denial;
-			if (attempts.length >= config.maxModelAttempts) journal.stop ??= "model_budget_exhausted";
+			if (attempts.length >= ceiling) journal.stop ??= "model_budget_exhausted";
 		},
 		async transformContext(messages) {
 			if (failure || journal.stop || context.signal?.aborted) return [];
@@ -179,10 +229,27 @@ export async function runAnalysisAgent(execution: Execution): Promise<string | u
 				const transformed = buildContext(
 					context.directory,
 					facts,
-					config.maxModelAttempts - attempts.length,
-					messages,
+					ceiling - attempts.length,
+					// A free-text stop on a tool turn is not trusted input for the final request.
+					draft ? messages.slice(0, -1) : messages,
 					config.promptVersion,
+					draft ? submission : mode,
+					batch,
+					batch &&
+						config.modelId === flashModel &&
+						config.glmPolicy === "optimized" &&
+						(config.flashSchema === "semantic-9" ||
+							config.flashSchema === "semantic-10" ||
+							config.flashSchema === "semantic-11" ||
+							config.flashSchema === "semantic-12" ||
+							config.flashSchema === "semantic-13")
+						? config.maxToolCalls - journal.preparation.length - calls.length
+						: undefined,
 				);
+				structured =
+					transformed.submit ||
+					((config.promptVersion === "upgrade-3" || config.promptVersion === "upgrade-4") &&
+						attempts.length + 1 === ceiling);
 				projection = transformed.summary;
 				return transformed.messages;
 			} catch (error) {
@@ -197,7 +264,7 @@ export async function runAnalysisAgent(execution: Execution): Promise<string | u
 					guard();
 					const inputBytes = Buffer.byteLength(JSON.stringify(transcript.messages));
 					if (inputBytes > 49152) stop("context_limit");
-					if (!projection || attempts.length >= config.maxModelAttempts) stop("model_budget_exhausted");
+					if (!projection || attempts.length >= ceiling) stop("model_budget_exhausted");
 					const last = attempts.at(-1);
 					const entry: Attempt = {
 						attemptId: randomUUID(),
@@ -221,10 +288,10 @@ export async function runAnalysisAgent(execution: Execution): Promise<string | u
 					current = entry;
 					started = performance.now();
 					guard();
-					timer = setTimeout(() => {
+					timer = requestDeadline(config, () => {
 						journal.stop = "timeout";
 						agent.abort();
-					}, config.requestTimeoutMs);
+					});
 					return runtime.stream(model, transcript, {
 						onSend() {
 							guard();
@@ -234,18 +301,17 @@ export async function runAnalysisAgent(execution: Execution): Promise<string | u
 						maxRetries: 0,
 						timeoutMs: config.requestTimeoutMs,
 						maxTokens: config.maxOutputTokens,
-						onPayload:
-							(config.promptVersion === "upgrade-3" || config.promptVersion === "upgrade-4") &&
-							attempts.length === config.maxModelAttempts
-								? requireCandidate
-								: undefined,
+						onPayload: structured ? candidatePayload(config, batch?.refs) : undefined,
 						onResponse: ({ status }) => {
 							entry.httpStatus = status;
 						},
 						onProviderStreamEvent: (raw) => {
 							// Keep only provider-reported token counts. Pi uses zero placeholders and Faux estimates.
 							const usage = config.provider === "siliconflow" && reportedUsage(raw);
-							if (usage) entry.usage = usage;
+							if (usage) {
+								entry.usage = usage;
+								timer?.progress(usage.output);
+							}
 						},
 					});
 				},
@@ -279,6 +345,20 @@ export async function runAnalysisAgent(execution: Execution): Promise<string | u
 		},
 		finishTurn() {
 			if (journal.stop) return { action: "end" };
+			// An early stop without a lookup (for example, a release without exports)
+			// gets one schema-only submission within the original, persisted attempt limit.
+			if (
+				mode !== "normal" &&
+				!structured &&
+				text !== undefined &&
+				facts.dependency &&
+				facts.range &&
+				attempts.length < ceiling
+			) {
+				draft = true;
+				text = undefined;
+				return { action: "continue" };
+			}
 		},
 	});
 	function stop(reason: string): never {
@@ -323,7 +403,7 @@ export async function runAnalysisAgent(execution: Execution): Promise<string | u
 				const { message } = event;
 				if (message.role === "toolResult" && currentCall) currentCall.returned = message.toolCallId === activeId;
 				if (message.role !== "assistant" || !current) break;
-				clearTimeout(timer);
+				timer?.close();
 				const reason = message.stopReason;
 				current.durationMs = performance.now() - started;
 				current.endedAt = new Date().toISOString();
@@ -347,6 +427,7 @@ export async function runAnalysisAgent(execution: Execution): Promise<string | u
 				const hasCalls = message.content.some((block) => block.type === "toolCall");
 				if (current.status === "error" || current.status === "aborted") journal.stop ??= "model_error";
 				else if (current.status === "length") journal.stop = "output_truncated";
+				else if (mode !== "normal" && structured && hasCalls) journal.stop = "unexpected_tool";
 				else if (!hasCalls && !journal.stop) {
 					if (current.status !== "stop") journal.stop = "premature_end";
 					else text = contentText(message.content.filter((block) => block.type === "text"));
@@ -424,7 +505,8 @@ export async function runAnalysisAgent(execution: Execution): Promise<string | u
 	}
 	guard();
 	markInterrupted(journal);
-	journal.runs++;
+	if (!batch || journal.attempts.at(-1)?.executionId !== executionId) journal.runs++;
+	delete journal.endedAt;
 	const unsubscribe = agent.subscribe(observe);
 	const abort = () => agent.abort();
 	context.signal?.addEventListener("abort", abort, { once: true });
@@ -443,7 +525,7 @@ export async function runAnalysisAgent(execution: Execution): Promise<string | u
 		await save("agent_end");
 		return journal.stop ? undefined : text;
 	} finally {
-		clearTimeout(timer);
+		timer?.close();
 		context.signal?.removeEventListener("abort", abort);
 		unsubscribe();
 		await agent.waitForIdle();

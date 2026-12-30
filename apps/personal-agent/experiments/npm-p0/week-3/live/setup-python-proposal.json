@@ -1,0 +1,20 @@
+{
+  "phase": "proposal",
+  "request": "b6a77878e4346465d78b7eb2e6ba5d896be5fd48411d66f88b2f982ad9d9a12b",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"changes\":[{\"changeType\":\"behavior\",\"evidenceRef\":\"r1\",\"exportName\":\"inc\",\"importPath\":null,\"line\":3},{\"changeType\":\"behavior\",\"evidenceRef\":\"r2\",\"exportName\":\"diff\",\"importPath\":null,\"line\":5},{\"changeType\":\"behavior\",\"evidenceRef\":\"r2\",\"exportName\":\"inc\",\"importPath\":null,\"line\":6}],\"reviewed\":[\"r1\",\"r2\",\"r3\",\"r4\",\"r5\"]}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 2803,
+      "output": 1125,
+      "total": 3928,
+      "cachedInput": 0,
+      "reasoning": 1025
+    },
+    "microCny": 5393,
+    "bodyHash": "4f190c2989861c90c4ed4e1da4042cd16f756b729f4dc5309b4d17c5768cbab3",
+    "bytes": 8864,
+    "ms": 19790
+  }
+}

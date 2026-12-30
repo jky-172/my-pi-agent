@@ -1,0 +1,1091 @@
+{
+  "V1": {
+    "status": "complete",
+    "plan": {
+      "cases": 10,
+      "upgrades": 9
+    },
+    "failed": {
+      "numerator": 0,
+      "denominator": 10,
+      "value": 0
+    },
+    "missing": 0,
+    "notRun": 0,
+    "confusion": {
+      "affected": {
+        "affected": 2,
+        "not_found": 0,
+        "uncertain": 0,
+        "failed": 0,
+        "missing": 0,
+        "not_run": 0
+      },
+      "not_found": {
+        "affected": 1,
+        "not_found": 1,
+        "uncertain": 0,
+        "failed": 0,
+        "missing": 0,
+        "not_run": 0
+      },
+      "uncertain": {
+        "affected": 0,
+        "not_found": 0,
+        "uncertain": 4,
+        "failed": 0,
+        "missing": 0,
+        "not_run": 0
+      },
+      "excluded": {
+        "affected": 0,
+        "not_found": 0,
+        "uncertain": 1,
+        "failed": 0,
+        "missing": 0,
+        "not_run": 0
+      }
+    },
+    "impact": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 0,
+      "precision": {
+        "numerator": 2,
+        "denominator": 3,
+        "value": 0.6666666666666666
+      },
+      "recall": {
+        "numerator": 2,
+        "denominator": 2,
+        "value": 1
+      },
+      "f1": {
+        "numerator": 4,
+        "denominator": 5,
+        "value": 0.8
+      },
+      "fpr": {
+        "numerator": 1,
+        "denominator": 2,
+        "value": 0.5
+      },
+      "fnr": {
+        "numerator": 0,
+        "denominator": 2,
+        "value": 0
+      },
+      "explicitMiss": {
+        "numerator": 0,
+        "denominator": 2,
+        "value": 0
+      },
+      "correctlyExcluded": {
+        "numerator": 1,
+        "denominator": 2,
+        "value": 0.5
+      },
+      "coverage": {
+        "numerator": 4,
+        "denominator": 4,
+        "value": 1
+      },
+      "review": {
+        "numerator": 4,
+        "denominator": 8,
+        "value": 0.5
+      },
+      "weakConfirmed": {
+        "numerator": 0,
+        "denominator": 4,
+        "value": 0
+      }
+    },
+    "locations": {
+      "unit": "line",
+      "exact": {
+        "numerator": 2,
+        "denominator": 2,
+        "value": 1
+      },
+      "first": {
+        "numerator": 2,
+        "denominator": 2,
+        "value": 1
+      },
+      "tp": 2,
+      "fp": 1,
+      "fn": 0,
+      "precision": {
+        "numerator": 2,
+        "denominator": 3,
+        "value": 0.6666666666666666
+      },
+      "recall": {
+        "numerator": 2,
+        "denominator": 2,
+        "value": 1
+      },
+      "f1": {
+        "numerator": 4,
+        "denominator": 5,
+        "value": 0.8
+      }
+    },
+    "notifications": {
+      "expectedSend": 2,
+      "sent": 3,
+      "falseSend": 1,
+      "missed": 0,
+      "reviewToSend": 0,
+      "correct": 8
+    }
+  },
+  "V2": {
+    "status": "complete",
+    "plan": {
+      "cases": 10,
+      "upgrades": 9
+    },
+    "failed": {
+      "numerator": 0,
+      "denominator": 10,
+      "value": 0
+    },
+    "missing": 0,
+    "notRun": 0,
+    "confusion": {
+      "affected": {
+        "affected": 2,
+        "not_found": 0,
+        "uncertain": 0,
+        "failed": 0,
+        "missing": 0,
+        "not_run": 0
+      },
+      "not_found": {
+        "affected": 0,
+        "not_found": 2,
+        "uncertain": 0,
+        "failed": 0,
+        "missing": 0,
+        "not_run": 0
+      },
+      "uncertain": {
+        "affected": 0,
+        "not_found": 0,
+        "uncertain": 4,
+        "failed": 0,
+        "missing": 0,
+        "not_run": 0
+      },
+      "excluded": {
+        "affected": 0,
+        "not_found": 0,
+        "uncertain": 1,
+        "failed": 0,
+        "missing": 0,
+        "not_run": 0
+      }
+    },
+    "impact": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "numerator": 2,
+        "denominator": 2,
+        "value": 1
+      },
+      "recall": {
+        "numerator": 2,
+        "denominator": 2,
+        "value": 1
+      },
+      "f1": {
+        "numerator": 4,
+        "denominator": 4,
+        "value": 1
+      },
+      "fpr": {
+        "numerator": 0,
+        "denominator": 2,
+        "value": 0
+      },
+      "fnr": {
+        "numerator": 0,
+        "denominator": 2,
+        "value": 0
+      },
+      "explicitMiss": {
+        "numerator": 0,
+        "denominator": 2,
+        "value": 0
+      },
+      "correctlyExcluded": {
+        "numerator": 2,
+        "denominator": 2,
+        "value": 1
+      },
+      "coverage": {
+        "numerator": 4,
+        "denominator": 4,
+        "value": 1
+      },
+      "review": {
+        "numerator": 4,
+        "denominator": 8,
+        "value": 0.5
+      },
+      "weakConfirmed": {
+        "numerator": 0,
+        "denominator": 4,
+        "value": 0
+      }
+    },
+    "locations": {
+      "unit": "line",
+      "exact": {
+        "numerator": 2,
+        "denominator": 2,
+        "value": 1
+      },
+      "first": {
+        "numerator": 2,
+        "denominator": 2,
+        "value": 1
+      },
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "numerator": 2,
+        "denominator": 2,
+        "value": 1
+      },
+      "recall": {
+        "numerator": 2,
+        "denominator": 2,
+        "value": 1
+      },
+      "f1": {
+        "numerator": 4,
+        "denominator": 4,
+        "value": 1
+      }
+    },
+    "notifications": {
+      "expectedSend": 2,
+      "sent": 2,
+      "falseSend": 0,
+      "missed": 0,
+      "reviewToSend": 0,
+      "correct": 9
+    }
+  },
+  "groups": [
+    {
+      "repository": "synthetic/example-sdk",
+      "sourceType": "synthetic",
+      "V1": {
+        "status": "complete",
+        "plan": {
+          "cases": 9,
+          "upgrades": 8
+        },
+        "failed": {
+          "numerator": 0,
+          "denominator": 9,
+          "value": 0
+        },
+        "missing": 0,
+        "notRun": 0,
+        "confusion": {
+          "affected": {
+            "affected": 2,
+            "not_found": 0,
+            "uncertain": 0,
+            "failed": 0,
+            "missing": 0,
+            "not_run": 0
+          },
+          "not_found": {
+            "affected": 1,
+            "not_found": 1,
+            "uncertain": 0,
+            "failed": 0,
+            "missing": 0,
+            "not_run": 0
+          },
+          "uncertain": {
+            "affected": 0,
+            "not_found": 0,
+            "uncertain": 3,
+            "failed": 0,
+            "missing": 0,
+            "not_run": 0
+          },
+          "excluded": {
+            "affected": 0,
+            "not_found": 0,
+            "uncertain": 1,
+            "failed": 0,
+            "missing": 0,
+            "not_run": 0
+          }
+        },
+        "impact": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 0,
+          "precision": {
+            "numerator": 2,
+            "denominator": 3,
+            "value": 0.6666666666666666
+          },
+          "recall": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "f1": {
+            "numerator": 4,
+            "denominator": 5,
+            "value": 0.8
+          },
+          "fpr": {
+            "numerator": 1,
+            "denominator": 2,
+            "value": 0.5
+          },
+          "fnr": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          },
+          "explicitMiss": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          },
+          "correctlyExcluded": {
+            "numerator": 1,
+            "denominator": 2,
+            "value": 0.5
+          },
+          "coverage": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1
+          },
+          "review": {
+            "numerator": 3,
+            "denominator": 7,
+            "value": 0.42857142857142855
+          },
+          "weakConfirmed": {
+            "numerator": 0,
+            "denominator": 3,
+            "value": 0
+          }
+        },
+        "locations": {
+          "unit": "line",
+          "exact": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "first": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "tp": 2,
+          "fp": 1,
+          "fn": 0,
+          "precision": {
+            "numerator": 2,
+            "denominator": 3,
+            "value": 0.6666666666666666
+          },
+          "recall": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "f1": {
+            "numerator": 4,
+            "denominator": 5,
+            "value": 0.8
+          }
+        },
+        "notifications": {
+          "expectedSend": 2,
+          "sent": 3,
+          "falseSend": 1,
+          "missed": 0,
+          "reviewToSend": 0,
+          "correct": 7
+        }
+      },
+      "V2": {
+        "status": "complete",
+        "plan": {
+          "cases": 9,
+          "upgrades": 8
+        },
+        "failed": {
+          "numerator": 0,
+          "denominator": 9,
+          "value": 0
+        },
+        "missing": 0,
+        "notRun": 0,
+        "confusion": {
+          "affected": {
+            "affected": 2,
+            "not_found": 0,
+            "uncertain": 0,
+            "failed": 0,
+            "missing": 0,
+            "not_run": 0
+          },
+          "not_found": {
+            "affected": 0,
+            "not_found": 2,
+            "uncertain": 0,
+            "failed": 0,
+            "missing": 0,
+            "not_run": 0
+          },
+          "uncertain": {
+            "affected": 0,
+            "not_found": 0,
+            "uncertain": 3,
+            "failed": 0,
+            "missing": 0,
+            "not_run": 0
+          },
+          "excluded": {
+            "affected": 0,
+            "not_found": 0,
+            "uncertain": 1,
+            "failed": 0,
+            "missing": 0,
+            "not_run": 0
+          }
+        },
+        "impact": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "f1": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1
+          },
+          "fpr": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          },
+          "fnr": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          },
+          "explicitMiss": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          },
+          "correctlyExcluded": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "coverage": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1
+          },
+          "review": {
+            "numerator": 3,
+            "denominator": 7,
+            "value": 0.42857142857142855
+          },
+          "weakConfirmed": {
+            "numerator": 0,
+            "denominator": 3,
+            "value": 0
+          }
+        },
+        "locations": {
+          "unit": "line",
+          "exact": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "first": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "f1": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1
+          }
+        },
+        "notifications": {
+          "expectedSend": 2,
+          "sent": 2,
+          "falseSend": 0,
+          "missed": 0,
+          "reviewToSend": 0,
+          "correct": 8
+        }
+      }
+    },
+    {
+      "repository": "eemeli/yaml",
+      "sourceType": "real",
+      "V1": {
+        "status": "complete",
+        "plan": {
+          "cases": 1,
+          "upgrades": 1
+        },
+        "failed": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0
+        },
+        "missing": 0,
+        "notRun": 0,
+        "confusion": {
+          "affected": {
+            "affected": 0,
+            "not_found": 0,
+            "uncertain": 0,
+            "failed": 0,
+            "missing": 0,
+            "not_run": 0
+          },
+          "not_found": {
+            "affected": 0,
+            "not_found": 0,
+            "uncertain": 0,
+            "failed": 0,
+            "missing": 0,
+            "not_run": 0
+          },
+          "uncertain": {
+            "affected": 0,
+            "not_found": 0,
+            "uncertain": 1,
+            "failed": 0,
+            "missing": 0,
+            "not_run": 0
+          },
+          "excluded": {
+            "affected": 0,
+            "not_found": 0,
+            "uncertain": 0,
+            "failed": 0,
+            "missing": 0,
+            "not_run": 0
+          }
+        },
+        "impact": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "f1": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "fpr": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "fnr": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "explicitMiss": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "correctlyExcluded": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "review": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "weakConfirmed": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          }
+        },
+        "locations": {
+          "unit": "line",
+          "exact": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "first": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "f1": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          }
+        },
+        "notifications": {
+          "expectedSend": 0,
+          "sent": 0,
+          "falseSend": 0,
+          "missed": 0,
+          "reviewToSend": 0,
+          "correct": 1
+        }
+      },
+      "V2": {
+        "status": "complete",
+        "plan": {
+          "cases": 1,
+          "upgrades": 1
+        },
+        "failed": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0
+        },
+        "missing": 0,
+        "notRun": 0,
+        "confusion": {
+          "affected": {
+            "affected": 0,
+            "not_found": 0,
+            "uncertain": 0,
+            "failed": 0,
+            "missing": 0,
+            "not_run": 0
+          },
+          "not_found": {
+            "affected": 0,
+            "not_found": 0,
+            "uncertain": 0,
+            "failed": 0,
+            "missing": 0,
+            "not_run": 0
+          },
+          "uncertain": {
+            "affected": 0,
+            "not_found": 0,
+            "uncertain": 1,
+            "failed": 0,
+            "missing": 0,
+            "not_run": 0
+          },
+          "excluded": {
+            "affected": 0,
+            "not_found": 0,
+            "uncertain": 0,
+            "failed": 0,
+            "missing": 0,
+            "not_run": 0
+          }
+        },
+        "impact": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "f1": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "fpr": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "fnr": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "explicitMiss": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "correctlyExcluded": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "review": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "weakConfirmed": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          }
+        },
+        "locations": {
+          "unit": "line",
+          "exact": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "first": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "f1": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          }
+        },
+        "notifications": {
+          "expectedSend": 0,
+          "sent": 0,
+          "falseSend": 0,
+          "missed": 0,
+          "reviewToSend": 0,
+          "correct": 1
+        }
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "caseId": "D01",
+      "truth": "not_found",
+      "expectedNotification": "skip",
+      "uniqueUpgrade": true,
+      "status": "completed",
+      "V1": "affected",
+      "V2": "not_found",
+      "suggestionV1": "send",
+      "suggestionV2": "skip",
+      "expectedReason": null,
+      "reason": "no_matching_import",
+      "reasonMatches": null,
+      "expectedLevels": [
+        "path_verified"
+      ],
+      "observedLevels": [
+        "path_verified"
+      ],
+      "excluded": null,
+      "hostAgrees": true
+    },
+    {
+      "caseId": "D02",
+      "truth": "affected",
+      "expectedNotification": "send",
+      "uniqueUpgrade": true,
+      "status": "completed",
+      "V1": "affected",
+      "V2": "affected",
+      "suggestionV1": "send",
+      "suggestionV2": "send",
+      "expectedReason": null,
+      "reason": "exact_match",
+      "reasonMatches": null,
+      "expectedLevels": [
+        "path_verified"
+      ],
+      "observedLevels": [
+        "path_verified"
+      ],
+      "excluded": null,
+      "hostAgrees": true
+    },
+    {
+      "caseId": "D03",
+      "truth": "affected",
+      "expectedNotification": "send",
+      "uniqueUpgrade": true,
+      "status": "completed",
+      "V1": "affected",
+      "V2": "affected",
+      "suggestionV1": "send",
+      "suggestionV2": "send",
+      "expectedReason": null,
+      "reason": "exact_match",
+      "reasonMatches": null,
+      "expectedLevels": [
+        "path_verified"
+      ],
+      "observedLevels": [
+        "path_verified"
+      ],
+      "excluded": null,
+      "hostAgrees": true
+    },
+    {
+      "caseId": "D04",
+      "truth": "uncertain",
+      "expectedNotification": "review",
+      "uniqueUpgrade": true,
+      "status": "completed",
+      "V1": "uncertain",
+      "V2": "uncertain",
+      "suggestionV1": "review",
+      "suggestionV2": "review",
+      "expectedReason": "missing_import_path",
+      "reason": "missing_import_path",
+      "reasonMatches": true,
+      "expectedLevels": [
+        "symbol_only"
+      ],
+      "observedLevels": [
+        "symbol_only"
+      ],
+      "excluded": null,
+      "hostAgrees": true
+    },
+    {
+      "caseId": "D05",
+      "truth": "uncertain",
+      "expectedNotification": "review",
+      "uniqueUpgrade": true,
+      "status": "completed",
+      "V1": "uncertain",
+      "V2": "uncertain",
+      "suggestionV1": "review",
+      "suggestionV2": "review",
+      "expectedReason": "missing_change",
+      "reason": "missing_change",
+      "reasonMatches": true,
+      "expectedLevels": [
+        "insufficient"
+      ],
+      "observedLevels": [
+        "insufficient"
+      ],
+      "excluded": null,
+      "hostAgrees": true
+    },
+    {
+      "caseId": "D06",
+      "truth": "excluded",
+      "expectedNotification": "skip",
+      "uniqueUpgrade": true,
+      "status": "completed",
+      "V1": "uncertain",
+      "V2": "uncertain",
+      "suggestionV1": "review",
+      "suggestionV2": "review",
+      "expectedReason": null,
+      "reason": "missing_change",
+      "reasonMatches": null,
+      "expectedLevels": [
+        "path_verified"
+      ],
+      "observedLevels": [],
+      "excluded": true,
+      "hostAgrees": true
+    },
+    {
+      "caseId": "D07",
+      "truth": "not_found",
+      "expectedNotification": "skip",
+      "uniqueUpgrade": true,
+      "status": "completed",
+      "V1": "not_found",
+      "V2": "not_found",
+      "suggestionV1": "skip",
+      "suggestionV2": "skip",
+      "expectedReason": null,
+      "reason": "no_matching_import",
+      "reasonMatches": null,
+      "expectedLevels": [
+        "path_verified"
+      ],
+      "observedLevels": [
+        "path_verified"
+      ],
+      "excluded": null,
+      "hostAgrees": true
+    },
+    {
+      "caseId": "D08",
+      "truth": "uncertain",
+      "expectedNotification": "review",
+      "uniqueUpgrade": true,
+      "status": "completed",
+      "V1": "uncertain",
+      "V2": "uncertain",
+      "suggestionV1": "review",
+      "suggestionV2": "review",
+      "expectedReason": "incomplete_scan",
+      "reason": "incomplete_scan",
+      "reasonMatches": true,
+      "expectedLevels": [
+        "path_verified"
+      ],
+      "observedLevels": [
+        "path_verified"
+      ],
+      "excluded": null,
+      "hostAgrees": true
+    },
+    {
+      "caseId": "D09",
+      "truth": "uncertain",
+      "expectedNotification": "review",
+      "uniqueUpgrade": true,
+      "status": "completed",
+      "V1": "uncertain",
+      "V2": "uncertain",
+      "suggestionV1": "review",
+      "suggestionV2": "review",
+      "expectedReason": "missing_export_name",
+      "reason": "missing_change",
+      "reasonMatches": false,
+      "expectedLevels": [
+        "insufficient",
+        "insufficient"
+      ],
+      "observedLevels": [],
+      "excluded": null,
+      "hostAgrees": true
+    },
+    {
+      "caseId": "D10",
+      "truth": "affected",
+      "expectedNotification": "skip",
+      "uniqueUpgrade": false,
+      "status": "completed",
+      "V1": "affected",
+      "V2": "affected",
+      "suggestionV1": "skip",
+      "suggestionV2": "skip",
+      "expectedReason": null,
+      "reason": "exact_match",
+      "reasonMatches": null,
+      "expectedLevels": [
+        "path_verified"
+      ],
+      "observedLevels": [
+        "path_verified"
+      ],
+      "excluded": null,
+      "hostAgrees": true
+    }
+  ],
+  "wins": {
+    "V1": 0,
+    "V2": 1,
+    "tied": 7,
+    "incomplete": 0
+  },
+  "validPairs": 10,
+  "hostAgrees": 10
+}

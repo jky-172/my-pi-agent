@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\n  \"cause\": \"insufficient\",\n  \"check\": \"none\",\n  \"decision\": \"unknown\",\n  \"explanation\": \"入口确有 resolvers、MultiaddrFilter、fromNodeAddress、fromTuples、fromStringTuples、isName、protocols 七个具名导出移除，但三个候选生产位置均仅使用未移除的 multiaddr 绑定，且无发布说明证据或与候选绑定对应的受影响入口变更，无法确认升级影响。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [\n    1,\n    2,\n    3\n  ],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 649,
+    "output": 1174,
+    "total": 1823,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3807,
+  "bodyHash": "fd6caeb218ae9d55095609ae9f83f7c7c3675b345aa3ca04c52bdbdd860b4a13",
+  "strippedHash": "aaa6ca42b02ab2ba31f3bdd5c7aa8f068f963bc8e03d61ab8cd5153a59ac620e",
+  "bytes": 3872,
+  "ms": 23888
+}

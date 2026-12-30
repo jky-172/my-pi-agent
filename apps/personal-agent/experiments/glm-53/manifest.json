@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "baseCommit": "880f49ebc2f41edb82511ab0406df48f84d3be61",
+  "workingTree": "uncommitted",
+  "node": "v24.23.0",
+  "model": "zai-org/GLM-5.3",
+  "provider": "siliconflow",
+  "endpoint": "https://api.siliconflow.cn/v1/chat/completions",
+  "requestedThinking": false,
+  "temperature": 0,
+  "maxTokens": 2048,
+  "retries": 0,
+  "scheduled": {
+    "tasks": 6,
+    "arms": [
+      "M0",
+      "M1"
+    ],
+    "extraction": 10,
+    "bfcl": 20,
+    "diagnostic": 9,
+    "holdout": "not_run"
+  },
+  "capCny": 10,
+  "prior": {
+    "requests": 53,
+    "amountCny": 1.43,
+    "source": "owner_reported",
+    "continuationOpeningCny": 1.5
+  },
+  "effective": {
+    "agent": "agent-live",
+    "bfcl": "continuation/bfcl",
+    "extraction": "continuation/extraction",
+    "diagnostic": "continuation/diagnostic"
+  },
+  "historicalBudgetSha256": {
+    "interruption": "9565fd6ffeb1633accde51bf4998f30ddf72068a2152764a6fa2f4ee731b24cb",
+    "timeout": "67cb25b679b68daabd90029eb25be6eb560dd1148c3691a0f6ba3b869a5fd12f",
+    "agent": "87dca34021bfdf310add4878587d22826221efce4a0b9bd571e184e56ac17c8d"
+  },
+  "finalSourceSha256": {
+    "experiments/glm-53/check-ast.py": "a705417ddf669f2e636db5cd00ffa97b90b9445e77e9969170bea61ae99cf0ab",
+    "scripts/evaluation/agent-governance.ts": "a391ffb1dec863af21ba0705c75715fe28fc67b9f684788de67ceb7b578e249f",
+    "scripts/evaluation/agent-report.ts": "0ae526d9bb9997d0cf0bc9250b1c6739f84ffaf7cb2df3b586ca6331c4cf2bad",
+    "scripts/evaluation/agent-runs.ts": "f25780127e437bdb30af5455a015551ac9ce4fb5d2753f81d32cdcb38556758f",
+    "scripts/evaluation/agent-score.ts": "42430f17e3dd311fd3faeabb1f7ad488bfb51b2955ef1d31785950cc8cfe2359",
+    "scripts/evaluation/agent.ts": "3ccd549332c67eaba78694de0fbce2fdc4aa9a5338b3671f1682707f15161c98",
+    "scripts/evaluation/bfcl-score.ts": "aadabb012ddc083719630a539d16e0ae920664dc5a0a650aa837f39264d195f4",
+    "scripts/evaluation/bfcl-source.ts": "9db7bf554a6d6a6ee322b50d3cda9f6a9ef0cf2f7cbda4ee086fb3d6e8431bfb",
+    "scripts/evaluation/bfcl.ts": "10e8809ad200589afc870e5258197937e7c8820a680fb07f4382b4f3a045a17b",
+    "scripts/evaluation/blind.ts": "0971f65282dea1b801022ae54e46e486bc7cc5e5d2b0eb050b52d0f2a8c3ffab",
+    "scripts/evaluation/budget.ts": "92ec090947d92080af6a68f69f978f60ed77430fbe98e512c8d65457c389c6b5",
+    "scripts/evaluation/claims.ts": "148a304964bdc625d05811e49de2d2ab3b681de8ba22d266ba2e7f8eb07ff8e4",
+    "scripts/evaluation/compare-glm.ts": "e885fb10a549ef2cd71d69422a3f122fec23ba39f4aa921c36e8b4c966c011f6",
+    "scripts/evaluation/diagnostic.ts": "31feb3f9cb2b662c5561f55d9ecfee421c9e30f5c94702d821336668ea5853b4",
+    "scripts/evaluation/extract-request.ts": "83f4efbcb87a0db9d46d7c1f97fd332fcf8eaa74681e12819cead87fa01147de",
+    "scripts/evaluation/extraction.ts": "66682b1279748fb5e007be34779761c79f8d60693747a7b3a8b70e9ec7b14c3d",
+    "scripts/evaluation/glm-initial.ts": "57ad18277d7b289f2e247d1a623fca1f31ea2cb407fa08db72f209e6cdb34256",
+    "scripts/evaluation/glm-ledger.ts": "d7294a607065dff3b537ed916ccc4db195c46552b9ddfa239f9c6e96dd1ed647",
+    "scripts/evaluation/inputs.ts": "bd3bebd8ea6f116df8c330c08e2f15aa39c69337982ab436d313da2a8c9313bd",
+    "scripts/evaluation/live.ts": "0e0f3fc5154df97aef9c6a193e0d1a874021eb6a0d07ce16ad4623902c61d107",
+    "scripts/evaluation/path-match.ts": "a3c0bc529e60fe1cf591ddae492a61e9eaa06ff6bf8087f5be6d4bd12abd0806",
+    "scripts/evaluation/path-reference.ts": "95da4868990b02e54ca2b6f36e43f5cf5fdfacccc64dc0a1a3975a76a967b2eb",
+    "scripts/evaluation/path-score.ts": "6eaab54b27d861942a3958d957021ade805b3df75f161c82fa51289230a4a6de",
+    "scripts/evaluation/paths.ts": "6919e321f1d0b3e7c576687e1e7b9acf40cb5ff513006dbe4c72128c3c90d3ae",
+    "scripts/evaluation/score.ts": "27cf07d27e2bc31e570eebd038569b4116ffa43db8241285e581011ac6a1e5a8",
+    "src/agent/model.ts": "5a6e99715d45c475848febb8cdecfafef290410b293b0172767d88cc8e73126d",
+    "src/agent/verification.ts": "0d01124087834f96e98f21f9df01592b569fac76ec1d0542f950f8b1b715f7df"
+  },
+  "baselineChecksums": "25faba1f945935aea5c3f6cbe6e113c58be466d8779b5be70876ce2f5878c233"
+}

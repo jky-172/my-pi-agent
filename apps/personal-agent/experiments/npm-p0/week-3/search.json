@@ -1,0 +1,280 @@
+{
+  "titles": {
+    "actions/artifact": [
+      [
+        "https://github.com/actions/upload-artifact/pull/436",
+        "Bump @actions/artifact version",
+        "2023-09-06T18:37:24Z"
+      ],
+      [
+        "https://github.com/actions/publish-immutable-action/pull/30",
+        "Bump actions/upload-artifact from 3 to 4",
+        "2023-12-14T22:39:11Z"
+      ],
+      [
+        "https://github.com/actions/add-to-project/pull/508",
+        "build(deps): bump actions/upload-artifact from 3 to 4",
+        "2023-12-15T13:14:38Z"
+      ],
+      [
+        "https://github.com/actions/dependency-review-action/pull/642",
+        "Bump actions/upload-artifact from 3 to 4",
+        "2023-12-18T01:55:00Z"
+      ],
+      [
+        "https://github.com/actions/typescript-action/pull/845",
+        "Bump actions/upload-artifact from 3 to 4",
+        "2023-12-18T03:17:34Z"
+      ],
+      [
+        "https://github.com/actions/javascript-action/pull/373",
+        "Bump actions/upload-artifact from 3 to 4",
+        "2023-12-18T09:37:32Z"
+      ],
+      [
+        "https://github.com/actions/container-toolkit-action/pull/28",
+        "Bump actions/upload-artifact from 3 to 4",
+        "2023-12-18T12:45:47Z"
+      ],
+      [
+        "https://github.com/actions/hello-world-javascript-action/pull/78",
+        "Bump actions/upload-artifact from 3 to 4",
+        "2023-12-18T15:39:21Z"
+      ],
+      [
+        "https://github.com/actions/deploy-pages/pull/281",
+        "Bump actions/upload-artifact from 3 to 4",
+        "2023-12-18T18:46:16Z"
+      ],
+      [
+        "https://github.com/actions/deploy-pages/pull/297",
+        "Bump actions/artifact to 2.0.1",
+        "2024-01-11T19:32:53Z"
+      ]
+    ],
+    "actions/github": [
+      [
+        "https://github.com/actions/labeler/pull/696",
+        "Bump @actions/github from 5.1.1 to 6.0.0",
+        "2023-10-11T15:29:09Z"
+      ],
+      [
+        "https://github.com/actions/add-to-project/pull/500",
+        "build(deps): bump @actions/github from 5.1.1 to 6.0.0",
+        "2023-11-02T13:18:57Z"
+      ],
+      [
+        "https://github.com/actions/dependency-review-action/pull/606",
+        "Bump @actions/github from 5.1.1 to 6.0.0",
+        "2023-11-06T01:18:04Z"
+      ],
+      [
+        "https://github.com/actions/dependency-review-action/pull/615",
+        "Bump @actions/github from 5.1.1 to 6.0.0",
+        "2023-11-13T01:27:55Z"
+      ],
+      [
+        "https://github.com/actions/hello-world-javascript-action/pull/58",
+        "Bump @actions/github from 5.1.1 to 6.0.0",
+        "2023-11-16T19:18:06Z"
+      ],
+      [
+        "https://github.com/actions/deploy-pages/pull/261",
+        "Bump @actions/github from 5.1.1 to 6.0.0",
+        "2023-11-27T18:46:47Z"
+      ],
+      [
+        "https://github.com/actions/container-toolkit-action/pull/21",
+        "Bump @actions/github from 5.1.1 to 6.0.0",
+        "2023-12-01T16:13:05Z"
+      ],
+      [
+        "https://github.com/actions/configure-pages/pull/123",
+        "Bump @actions/github from 5.1.1 to 6.0.0",
+        "2023-12-11T10:10:50Z"
+      ],
+      [
+        "https://github.com/actions/setup-node/pull/1111",
+        "Bump Node.js version in GitHub Actions workflow",
+        "2024-07-18T05:39:48Z"
+      ],
+      [
+        "https://github.com/actions/runner/pull/3449",
+        "Bump actions/download-artifact from 1 to 4.1.7 in /.github/workflows",
+        "2024-09-03T20:56:17Z"
+      ]
+    ],
+    "uuid": [
+      [
+        "https://github.com/actions/actions-runner-controller/pull/3170",
+        "Bump github.com/google/uuid from 1.4.0 to 1.5.0",
+        "2023-12-18T22:30:46Z"
+      ],
+      [
+        "https://github.com/actions/actions-runner-controller/pull/3253",
+        "Bump github.com/google/uuid from 1.4.0 to 1.6.0",
+        "2024-01-29T22:37:01Z"
+      ],
+      [
+        "https://github.com/actions/checkout/pull/1881",
+        "Bump uuid and @types/uuid",
+        "2024-09-09T13:59:01Z"
+      ],
+      [
+        "https://github.com/actions/setup-node/pull/1198",
+        "Bump uuid from 9.0.1 to 11.0.5",
+        "2025-01-16T19:32:20Z"
+      ],
+      [
+        "https://github.com/actions/setup-node/pull/1273",
+        "Bump uuid from 9.0.1 to 11.1.0",
+        "2025-04-07T08:27:32Z"
+      ],
+      [
+        "https://github.com/actions/setup-node/pull/1367",
+        "Bump uuid from 11.1.0 to 13.0.0",
+        "2025-09-15T07:37:47Z"
+      ]
+    ],
+    "actions/core": [
+      [
+        "https://github.com/actions/cache/pull/1162",
+        "Bump actions/core to 1.10.0",
+        "2023-04-27T16:13:47Z"
+      ],
+      [
+        "https://github.com/actions/github-script/pull/376",
+        "Bump @actions/core to 1.10.0 for v2",
+        "2023-04-28T11:31:53Z"
+      ],
+      [
+        "https://github.com/actions/labeler/pull/672",
+        "Bump @actions/core from 1.10.0 to 1.10.1",
+        "2023-09-11T15:25:43Z"
+      ],
+      [
+        "https://github.com/actions/typescript-action/pull/765",
+        "Bump @actions/core from 1.10.0 to 1.10.1",
+        "2023-09-12T03:49:56Z"
+      ],
+      [
+        "https://github.com/actions/javascript-action/pull/329",
+        "Bump @actions/core from 1.10.0 to 1.10.1",
+        "2023-09-12T09:31:14Z"
+      ],
+      [
+        "https://github.com/actions/add-to-project/pull/470",
+        "build(deps): bump @actions/core from 1.10.0 to 1.10.1",
+        "2023-09-15T13:36:59Z"
+      ],
+      [
+        "https://github.com/actions/add-to-project/pull/489",
+        "build(deps): bump @actions/core from 1.10.0 to 1.10.1",
+        "2023-10-22T23:25:54Z"
+      ],
+      [
+        "https://github.com/actions/dependency-review-action/pull/603",
+        "Bump @actions/core from 1.10.0 to 1.10.1",
+        "2023-11-06T01:17:32Z"
+      ],
+      [
+        "https://github.com/actions/deploy-pages/pull/269",
+        "Bump @actions/core from 1.10.0 to 1.10.1",
+        "2023-12-04T18:59:49Z"
+      ],
+      [
+        "https://github.com/actions/configure-pages/pull/121",
+        "Bump @actions/core from 1.10.0 to 1.10.1",
+        "2023-12-11T10:10:29Z"
+      ]
+    ],
+    "semver": [
+      [
+        "https://github.com/actions/stale/pull/993",
+        "build(deps): bump semver from 7.3.8 to 7.4.0",
+        "2023-04-17T11:57:07Z"
+      ],
+      [
+        "https://github.com/actions/stale/pull/999",
+        "build(deps): bump semver from 7.3.8 to 7.5.0",
+        "2023-04-24T11:57:24Z"
+      ],
+      [
+        "https://github.com/actions/stale/pull/1011",
+        "build(deps): bump semver and @types/semver",
+        "2023-05-15T11:58:32Z"
+      ],
+      [
+        "https://github.com/actions/setup-node/pull/790",
+        "Bump semver from 6.1.2 to 7.5.2",
+        "2023-06-23T17:14:16Z"
+      ],
+      [
+        "https://github.com/actions/toolkit/pull/1454",
+        "Bump semver from 6.3.0 to 7.5.2 in /packages/tool-cache",
+        "2023-06-25T09:32:54Z"
+      ],
+      [
+        "https://github.com/actions/setup-python/pull/692",
+        "Bump semver from 7.3.8 to 7.5.2",
+        "2023-06-25T17:27:47Z"
+      ],
+      [
+        "https://github.com/actions/setup-java/pull/502",
+        "Bump semver from 7.3.8 to 7.5.2",
+        "2023-06-25T19:39:57Z"
+      ],
+      [
+        "https://github.com/actions/publish-action/pull/33",
+        "Bump semver from 7.3.8 to 7.5.2",
+        "2023-07-10T09:38:30Z"
+      ],
+      [
+        "https://github.com/actions/setup-node/pull/807",
+        "Bump semver from 6.1.2 to 6.3.1",
+        "2023-07-11T00:27:04Z"
+      ],
+      [
+        "https://github.com/actions/toolkit/pull/1461",
+        "Bump semver from 6.3.0 to 6.3.1 in /packages/tool-cache",
+        "2023-07-11T01:00:15Z"
+      ]
+    ]
+  },
+  "selected": [
+    {
+      "repo": "actions/setup-node",
+      "n": 1198,
+      "sha": "10a0b97ffeba7c7ac684a526adfe3caca4dd7a1e",
+      "created": "2025-01-16T19:32:20Z",
+      "changed": 2,
+      "count": 1,
+      "files": [
+        "package-lock.json",
+        "package.json"
+      ],
+      "parent": [
+        "40337cb8f758cccdfe3475af609daa63f81c7e23"
+      ],
+      "tree": "dd911e539d0ace008e345b676b77578a917dd756",
+      "oldTree": "0fc6169ca6fd34f12878b203484c3a0ea4ba1b68"
+    },
+    {
+      "repo": "actions/stale",
+      "n": 993,
+      "sha": "77cf17d69443982e8709a512beb3c2810289e94a",
+      "created": "2023-04-17T11:57:07Z",
+      "changed": 2,
+      "count": 1,
+      "files": [
+        "package-lock.json",
+        "package.json"
+      ],
+      "parent": [
+        "03af7c36d33f4905e618fac0a1bb7e6d05f0d41b"
+      ],
+      "tree": "199ad3c409ed86368a9394531d835a4353bab3bf",
+      "oldTree": "4900f827ce740cd83bd33d4cdbf7d2b5838b86c7"
+    }
+  ]
+}

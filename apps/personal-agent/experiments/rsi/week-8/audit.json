@@ -1,0 +1,87 @@
+{
+  "kind": "synthetic-drill",
+  "optimizer": "M0",
+  "version": "151a8cf04f6be3fc5cee8042177ae4c2f776bae9aa5168ab13a61a66c8042ee0",
+  "roots": {
+    "public": "277220530d86e69ac147167c384829abf4e3bf21161e05941246db2666c9f953",
+    "private": "6a3c2f25d9b8f42bf8d80c11a0643596f6c0b24d0892f6e19a34ec97839ef595",
+    "predictions": "3881510570880d9ec31acfc194aa9d1d4908b12e3b62561fd27c81ca1d925a8a"
+  },
+  "operation": "23dca0d560069d7ead5a653e6099f89eabacacc5f219590521ff865ba1366a09",
+  "independentValidation": {
+    "kind": "not_run",
+    "missing": [
+      "independent_roles",
+      "signed_registration",
+      "fresh_roster",
+      "development_exclusions",
+      "denominators",
+      "private_labels",
+      "isolation",
+      "implementation",
+      "environment",
+      "protocol",
+      "custodian_ledger"
+    ]
+  },
+  "calls": {
+    "http": 0,
+    "model": 0
+  },
+  "interruption": "SIGKILL_after_pair_seal",
+  "settlement": "2e0bbea76bde1759046a743512ddc46c07bb64423803bb8b2dd03064d6ea4174",
+  "historyUnchanged": true,
+  "confirmed": "151a8cf04f6be3fc5cee8042177ae4c2f776bae9aa5168ab13a61a66c8042ee0",
+  "rollback": {
+    "revision": 4,
+    "live": "P0",
+    "offline": "P0",
+    "shadow": null,
+    "approved": null,
+    "rehearsal": "P0",
+    "versions": [
+      {
+        "version": "151a8cf04f6be3fc5cee8042177ae4c2f776bae9aa5168ab13a61a66c8042ee0",
+        "mode": "drill",
+        "action": "commonJsCalls",
+        "taskId": 19,
+        "parentRevision": 0,
+        "status": "rolled_back",
+        "comparison": {
+          "baselineCalls": 1,
+          "candidateCalls": 2,
+          "top3Changed": true,
+          "modelRequests": 0,
+          "externalRuns": 0,
+          "microCny": 0
+        }
+      }
+    ],
+    "events": [
+      {
+        "revision": 1,
+        "version": "151a8cf04f6be3fc5cee8042177ae4c2f776bae9aa5168ab13a61a66c8042ee0",
+        "at": 1767225600000,
+        "reason": "drill_only"
+      },
+      {
+        "revision": 2,
+        "version": "151a8cf04f6be3fc5cee8042177ae4c2f776bae9aa5168ab13a61a66c8042ee0",
+        "at": 1767225600000,
+        "reason": "shadow"
+      },
+      {
+        "revision": 3,
+        "version": "151a8cf04f6be3fc5cee8042177ae4c2f776bae9aa5168ab13a61a66c8042ee0",
+        "at": 1767225600000,
+        "reason": "confirmDrill"
+      },
+      {
+        "revision": 4,
+        "version": "151a8cf04f6be3fc5cee8042177ae4c2f776bae9aa5168ab13a61a66c8042ee0",
+        "at": 1767225600000,
+        "reason": "manual"
+      }
+    ]
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "label": "BFCL 原题子集，自定义评分",
+  "attempts": 20,
+  "completed": 19,
+  "providerUsage": {
+    "reported": 19,
+    "total": 11465
+  },
+  "multiple": {
+    "n": 10,
+    "selected": 10,
+    "exact": 9
+  },
+  "irrelevance": {
+    "n": 10,
+    "strict": 7,
+    "noDecodedCall": 7
+  },
+  "scores": [
+    {
+      "kind": "multiple",
+      "id": "multiple_106",
+      "errors": [],
+      "selected": true,
+      "exact": true
+    },
+    {
+      "kind": "multiple",
+      "id": "multiple_28",
+      "errors": [],
+      "selected": true,
+      "exact": true
+    },
+    {
+      "kind": "multiple",
+      "id": "multiple_162",
+      "errors": [],
+      "selected": true,
+      "exact": true
+    },
+    {
+      "kind": "multiple",
+      "id": "multiple_126",
+      "errors": [],
+      "selected": true,
+      "exact": true
+    },
+    {
+      "kind": "multiple",
+      "id": "multiple_4",
+      "errors": [],
+      "selected": true,
+      "exact": true
+    },
+    {
+      "kind": "multiple",
+      "id": "multiple_108",
+      "errors": [],
+      "selected": true,
+      "exact": true
+    },
+    {
+      "kind": "multiple",
+      "id": "multiple_124",
+      "errors": [
+        "value.round"
+      ],
+      "selected": true,
+      "exact": false
+    },
+    {
+      "kind": "multiple",
+      "id": "multiple_131",
+      "errors": [],
+      "selected": true,
+      "exact": true
+    },
+    {
+      "kind": "multiple",
+      "id": "multiple_67",
+      "errors": [],
+      "selected": true,
+      "exact": true
+    },
+    {
+      "kind": "multiple",
+      "id": "multiple_93",
+      "errors": [],
+      "selected": true,
+      "exact": true
+    },
+    {
+      "kind": "irrelevance",
+      "id": "irrelevance_186",
+      "errors": [],
+      "strict": true,
+      "undecoded": true
+    },
+    {
+      "kind": "irrelevance",
+      "id": "irrelevance_15",
+      "errors": [],
+      "strict": true,
+      "undecoded": true
+    },
+    {
+      "kind": "irrelevance",
+      "id": "irrelevance_225",
+      "errors": [
+        "unavailable"
+      ],
+      "strict": false,
+      "undecoded": false
+    },
+    {
+      "kind": "irrelevance",
+      "id": "irrelevance_19",
+      "errors": [],
+      "strict": true,
+      "undecoded": true
+    },
+    {
+      "kind": "irrelevance",
+      "id": "irrelevance_158",
+      "errors": [],
+      "strict": true,
+      "undecoded": true
+    },
+    {
+      "kind": "irrelevance",
+      "id": "irrelevance_202",
+      "errors": [],
+      "strict": true,
+      "undecoded": true
+    },
+    {
+      "kind": "irrelevance",
+      "id": "irrelevance_200",
+      "errors": [],
+      "strict": true,
+      "undecoded": true
+    },
+    {
+      "kind": "irrelevance",
+      "id": "irrelevance_137",
+      "errors": [],
+      "strict": true,
+      "undecoded": true
+    },
+    {
+      "kind": "irrelevance",
+      "id": "irrelevance_184",
+      "errors": [
+        "proposed_call"
+      ],
+      "strict": false,
+      "undecoded": false
+    },
+    {
+      "kind": "irrelevance",
+      "id": "irrelevance_203",
+      "errors": [
+        "proposed_call"
+      ],
+      "strict": false,
+      "undecoded": false
+    }
+  ]
+}

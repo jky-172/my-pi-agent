@@ -29,6 +29,7 @@ const paths = {
 	reload: "M20 9a8.5 8.5 0 1 0 0 6m0-11v5h-5",
 	close: "m6 6 12 12M6 18 18 6",
 	trace: "M2 12h5l3-8 4 16 3-8h5",
+	evolution: "M3 4v16h18M6 14l5-5 4 3 6-8m-6 0h6v6",
 	code: "m7 7-5 5 5 5m10 0 5-5-5-5m-3-2-4 14",
 	feedback: "M4 4h16v12h-9l-6 5v-5H4V4Zm4 4h8m-8 4h5",
 	done: "m5 12 5 5L20 7",

@@ -1,0 +1,91 @@
+{
+  "scope": "multiple only, custom JSON decoder + unmodified BFCL Python AST checker",
+  "revision": "f7cf7359b7ac615a0b294831c5ba2bc95ee4a000",
+  "input": {
+    "expected-runs.json": "d1bdf3b94eebe6125bd16d8899d08bf80f24aa3b5a78b579da3052b4df11cdcf",
+    "observations.jsonl": "d4b2f58024dd2e4bd9415fcff387572afd4db86febcf830511d87d90a8c51fd0",
+    "scores.json": "183338f19195ad5d1440a7ff8b86f19ab2219db6f05a9c5ebbc2c335b78a9058"
+  },
+  "upstreamBlobs": {
+    "constants/enums.py": "7400315f045419d4a8a28525f3999c1844f5e9af",
+    "constants/model_config.py": "b1621ec3cd516bdd8db501c4a492ed753eafcf08",
+    "constants/type_mappings.py": "fdbdde48402f8f2812b146f9b7341b6aae9e55b8",
+    "eval_checker/ast_eval/ast_checker.py": "160fd75cfc8b2b7ef9f83a244f81da0fe0244e39",
+    "eval_checker/ast_eval/type_convertor/java_type_converter.py": "7d2b141dfcb8e527df6424893e60a833eb69f3e1",
+    "eval_checker/ast_eval/type_convertor/js_type_converter.py": "4205b92e05af83d2e61a7bf4bd2530718b57acee"
+  },
+  "n": 10,
+  "custom": 9,
+  "ast": 9,
+  "adapterRejected": 0,
+  "differences": [],
+  "rows": [
+    {
+      "id": "multiple_106",
+      "custom": true,
+      "ast": true,
+      "error": null
+    },
+    {
+      "id": "multiple_28",
+      "custom": true,
+      "ast": true,
+      "error": null
+    },
+    {
+      "id": "multiple_162",
+      "custom": true,
+      "ast": true,
+      "error": null
+    },
+    {
+      "id": "multiple_126",
+      "custom": true,
+      "ast": true,
+      "error": null
+    },
+    {
+      "id": "multiple_4",
+      "custom": true,
+      "ast": true,
+      "error": null
+    },
+    {
+      "id": "multiple_108",
+      "custom": true,
+      "ast": true,
+      "error": null
+    },
+    {
+      "id": "multiple_124",
+      "custom": false,
+      "ast": false,
+      "error": "value_error:others"
+    },
+    {
+      "id": "multiple_131",
+      "custom": true,
+      "ast": true,
+      "error": null
+    },
+    {
+      "id": "multiple_67",
+      "custom": true,
+      "ast": true,
+      "error": null
+    },
+    {
+      "id": "multiple_93",
+      "custom": true,
+      "ast": true,
+      "error": null
+    }
+  ],
+  "model": "zai-org/GLM-5.3",
+  "registryMappingSource": "Qwen/Qwen3-8B-FC",
+  "registry": null,
+  "nameMapping": "restore original names from plan, underscore_to_dot=False",
+  "officialModelHandler": false,
+  "baselinePlanSha256": "751edb3de6210001e8ed88f96f819cddb1a46d65dd9b094fff1f8268c42c437d",
+  "adapterSha256": "f9e51149a9c88d7d0246935523eda3633f18280c604d749360559273ad61ba12"
+}

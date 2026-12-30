@@ -1,0 +1,74 @@
+{
+  "kind": "offline_engineering_controls",
+  "notes": [
+    "不调用模型，不计入任一批次的成绩。权限测试复用相同查询。行约束只改变模型能选择的编号，旧重复行仍拒绝，不补写位置。",
+    "字段测试在旧答上人工构造一对正确及错误的 check 值，核查宿主行为。正确值来自公开检查，不能算模型判断。JS 原答来自旧追加对照，Python 来自主批次。"
+  ],
+  "permission": {
+    "caseId": "setup-node",
+    "selectors": [
+      2
+    ],
+    "before": "upstream_denied",
+    "after": [
+      {
+        "query": {
+          "packageName": "uuid",
+          "importPath": "uuid",
+          "exportName": "v4"
+        },
+        "ids": [
+          "07e8ba61c326c2fb642a06ba",
+          "7b3b86212c4b1dcc306ebd1f"
+        ],
+        "attempt": 2,
+        "reused": false
+      }
+    ]
+  },
+  "line": {
+    "caseId": "js-wacz",
+    "invalid": [
+      1,
+      2,
+      3
+    ],
+    "oldAccepted": false,
+    "newAccepted": false,
+    "constrained": {
+      "type": "array",
+      "items": {
+        "enum": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "type": "integer"
+      },
+      "minItems": 3,
+      "maxItems": 3,
+      "uniqueItems": true
+    }
+  },
+  "diagnosis": [
+    {
+      "caseId": "js-wacz",
+      "originalCause": "package_entry",
+      "originalDecision": "regression",
+      "oldAccepted": "unknown",
+      "explicitCheck": "load",
+      "withConstructedCheck": "regression",
+      "wrongCheck": "unknown"
+    },
+    {
+      "caseId": "setup-python",
+      "originalCause": "insufficient",
+      "originalDecision": "passed",
+      "oldAccepted": "unknown",
+      "explicitCheck": "typecheck",
+      "withConstructedCheck": "passed",
+      "wrongCheck": "unknown"
+    }
+  ]
+}

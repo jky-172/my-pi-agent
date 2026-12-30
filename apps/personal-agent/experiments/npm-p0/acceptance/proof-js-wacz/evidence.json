@@ -1,0 +1,412 @@
+{
+  "version": "project-evidence-1",
+  "id": "proof-js-wacz",
+  "grant": {
+    "kind": "project",
+    "projectId": "js-wacz",
+    "repo": "harvard-lil/js-wacz",
+    "sha": "167febc84b6183c4c971e5aec743e79406a4f847",
+    "packageName": "glob",
+    "targetVersion": "10.3.3",
+    "manifest": "e79227eb463fbdb883ef257cf4253019da3c1f4b0698805ed2035bf51fef6118",
+    "lock": "10e7dbe49d854b657351169ad0d353a624c22eefbf477b17ede522b144eff432"
+  },
+  "from": "8.1.0",
+  "to": "10.3.3",
+  "parent": {
+    "task": "close-js-wacz",
+    "digest": "59d3549976d931ec0c6d9bcc58463c41a95f5ce20880b11ce359baa986513cbc",
+    "input": "4a25fba743dcbd7e749ea3fbe88af38fa0938865d986a3cebfb177e7f300dcff"
+  },
+  "origin": {
+    "id": "js-public",
+    "parentDigest": "2ddc0c5b7982143ea8348a5b18cd5ee58a4b82e5f40c39fd15aa085959089415",
+    "grant": {
+      "kind": "project",
+      "projectId": "js-wacz",
+      "repo": "harvard-lil/js-wacz",
+      "sha": "167febc84b6183c4c971e5aec743e79406a4f847",
+      "packageName": "glob",
+      "targetVersion": "10.3.3",
+      "manifest": "e79227eb463fbdb883ef257cf4253019da3c1f4b0698805ed2035bf51fef6118",
+      "lock": "10e7dbe49d854b657351169ad0d353a624c22eefbf477b17ede522b144eff432"
+    },
+    "projectSnapshotRef": "1622c7f70a745a68471792d9fed51ec6f2eae62e780d27d773915e49c8319064",
+    "locked": "8.1.0",
+    "entry": "node_modules/glob",
+    "lockDigest": "10e7dbe49d854b657351169ad0d353a624c22eefbf477b17ede522b144eff432"
+  },
+  "release": {
+    "coverage": {
+      "status": "incomplete",
+      "source": "github",
+      "requests": 1,
+      "pagesFetched": 1,
+      "records": 10,
+      "gaps": [
+        "no_release_evidence",
+        "missing_target"
+      ],
+      "versionHistory": "unverified",
+      "skipped": {
+        "draft": 0,
+        "prerelease": 0,
+        "otherPackage": 0,
+        "invalidTag": 0,
+        "outside": 10
+      }
+    },
+    "refs": []
+  },
+  "online": null,
+  "diff": {
+    "ref": "68e2e41ff9b76da2f27179a1a1fc106cfb6a0e339d2c6099677ba55a4504507d",
+    "key": {
+      "packageName": "glob",
+      "before": "a095be0cf8347121285097b1e96f35b29273a38b26ad7eae152ec216e3cfa8ba",
+      "after": "64bccedb996b12e42a918c4de3c266240d0f50615ec70b4dcbaafcea06e132e6",
+      "analyzer": "node18-1",
+      "typescript": "5.9.3",
+      "conditions": [
+        {
+          "entry": "glob",
+          "mode": "import",
+          "before": [
+            "main"
+          ],
+          "after": [
+            "exports",
+            ".",
+            "import",
+            "default"
+          ]
+        }
+      ],
+      "checker": "ts-declarations-1",
+      "config": null,
+      "library": null,
+      "companion": null,
+      "client": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70"
+    },
+    "types": "unknown",
+    "gaps": [
+      "before:missing_declarations",
+      "missing_tsconfig"
+    ],
+    "addedDiagnostics": null,
+    "candidates": null,
+    "changes": [
+      {
+        "entry": "glob",
+        "mode": "import",
+        "kind": "default_unavailable",
+        "exportName": "default"
+      }
+    ]
+  },
+  "sites": {
+    "version": "lexical-1",
+    "root": ".",
+    "excluded": [],
+    "scanned": 10,
+    "gaps": [],
+    "groups": {
+      "production": 3,
+      "test": 3,
+      "config": 0
+    },
+    "status": "located",
+    "configRef": null,
+    "all": [
+      {
+        "file": "index.js",
+        "line": 9,
+        "column": 8,
+        "entry": "glob",
+        "mode": "import",
+        "exportName": "default",
+        "localName": "glob",
+        "group": "production",
+        "snapshot": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70",
+        "id": "28c6bb10d5b34ea2270dfcbb",
+        "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8",
+        "kind": "import",
+        "members": [],
+        "risk": "default_unavailable",
+        "packageName": "glob",
+        "sourceSha256": "edfb793ba02e8923aba0443d3bbaae453a58fb7389a8af5cfcb80277b544429e",
+        "importRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8"
+      },
+      {
+        "file": "index.js",
+        "line": 222,
+        "column": 28,
+        "entry": "glob",
+        "mode": "import",
+        "exportName": "default",
+        "localName": "glob",
+        "group": "production",
+        "snapshot": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70",
+        "id": "d7dea0e2ab8e03cfbc43a573",
+        "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L222C28",
+        "kind": "call",
+        "members": [
+          "sync"
+        ],
+        "risk": "default_unavailable",
+        "packageName": "glob",
+        "sourceSha256": "edfb793ba02e8923aba0443d3bbaae453a58fb7389a8af5cfcb80277b544429e",
+        "importRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8"
+      },
+      {
+        "file": "index.js",
+        "line": 222,
+        "column": 33,
+        "entry": "glob",
+        "mode": "import",
+        "exportName": "default",
+        "localName": "glob",
+        "group": "production",
+        "snapshot": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70",
+        "id": "b78057c55fd4353b90e2da8c",
+        "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L222C33",
+        "kind": "member",
+        "members": [
+          "sync"
+        ],
+        "risk": "default_unavailable",
+        "packageName": "glob",
+        "sourceSha256": "edfb793ba02e8923aba0443d3bbaae453a58fb7389a8af5cfcb80277b544429e",
+        "importRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8"
+      },
+      {
+        "file": "index.test.js",
+        "line": 9,
+        "column": 8,
+        "entry": "glob",
+        "mode": "import",
+        "exportName": "default",
+        "localName": "glob",
+        "group": "test",
+        "snapshot": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70",
+        "id": "12c7429629eca47ea6b2905e",
+        "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.test.js#L9C8",
+        "kind": "import",
+        "members": [],
+        "risk": "default_unavailable",
+        "packageName": "glob",
+        "sourceSha256": "38bf2e539fcf649eb83763814ea4cada6575a580a58a30b4309e76247dc40374",
+        "importRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.test.js#L9C8"
+      },
+      {
+        "file": "index.test.js",
+        "line": 241,
+        "column": 27,
+        "entry": "glob",
+        "mode": "import",
+        "exportName": "default",
+        "localName": "glob",
+        "group": "test",
+        "snapshot": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70",
+        "id": "6e2b729fceb65fb305046115",
+        "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.test.js#L241C27",
+        "kind": "call",
+        "members": [
+          "sync"
+        ],
+        "risk": "default_unavailable",
+        "packageName": "glob",
+        "sourceSha256": "38bf2e539fcf649eb83763814ea4cada6575a580a58a30b4309e76247dc40374",
+        "importRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.test.js#L9C8"
+      },
+      {
+        "file": "index.test.js",
+        "line": 241,
+        "column": 32,
+        "entry": "glob",
+        "mode": "import",
+        "exportName": "default",
+        "localName": "glob",
+        "group": "test",
+        "snapshot": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70",
+        "id": "a9344388f6160dfa84901f61",
+        "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.test.js#L241C32",
+        "kind": "member",
+        "members": [
+          "sync"
+        ],
+        "risk": "default_unavailable",
+        "packageName": "glob",
+        "sourceSha256": "38bf2e539fcf649eb83763814ea4cada6575a580a58a30b4309e76247dc40374",
+        "importRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.test.js#L9C8"
+      }
+    ],
+    "distinctLines": 4
+  },
+  "review": {
+    "baseline": {
+      "kind": "static",
+      "reason": "not_requested",
+      "sites": [
+        {
+          "id": "28c6bb10d5b34ea2270dfcbb",
+          "file": "index.js",
+          "line": 9,
+          "column": 8,
+          "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8",
+          "reason": "package_change",
+          "explanation": "生产代码中的导入 glob 绑定到 glob 的默认导出。该绑定与 import 条件下的发布包差异 default_unavailable 匹配，实际影响需执行核验。",
+          "release": null
+        },
+        {
+          "id": "d7dea0e2ab8e03cfbc43a573",
+          "file": "index.js",
+          "line": 222,
+          "column": 28,
+          "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L222C28",
+          "reason": "package_change",
+          "explanation": "生产代码中的调用 glob.sync 绑定到 glob 的默认导出。该绑定与 import 条件下的发布包差异 default_unavailable 匹配，实际影响需执行核验。",
+          "release": null
+        },
+        {
+          "id": "12c7429629eca47ea6b2905e",
+          "file": "index.test.js",
+          "line": 9,
+          "column": 8,
+          "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.test.js#L9C8",
+          "reason": "package_change",
+          "explanation": "测试代码中的导入 glob 绑定到 glob 的默认导出。该绑定与 import 条件下的发布包差异 default_unavailable 匹配，实际影响需执行核验。",
+          "release": null
+        }
+      ]
+    },
+    "choice": {
+      "kind": "static",
+      "reason": "not_requested",
+      "sites": [
+        {
+          "id": "28c6bb10d5b34ea2270dfcbb",
+          "file": "index.js",
+          "line": 9,
+          "column": 8,
+          "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8",
+          "reason": "package_change",
+          "explanation": "生产代码中的导入 glob 绑定到 glob 的默认导出。该绑定与 import 条件下的发布包差异 default_unavailable 匹配，实际影响需执行核验。",
+          "release": null
+        },
+        {
+          "id": "d7dea0e2ab8e03cfbc43a573",
+          "file": "index.js",
+          "line": 222,
+          "column": 28,
+          "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L222C28",
+          "reason": "package_change",
+          "explanation": "生产代码中的调用 glob.sync 绑定到 glob 的默认导出。该绑定与 import 条件下的发布包差异 default_unavailable 匹配，实际影响需执行核验。",
+          "release": null
+        },
+        {
+          "id": "12c7429629eca47ea6b2905e",
+          "file": "index.test.js",
+          "line": 9,
+          "column": 8,
+          "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.test.js#L9C8",
+          "reason": "package_change",
+          "explanation": "测试代码中的导入 glob 绑定到 glob 的默认导出。该绑定与 import 条件下的发布包差异 default_unavailable 匹配，实际影响需执行核验。",
+          "release": null
+        }
+      ]
+    },
+    "receipt": null
+  },
+  "execution": {
+    "task": "close-js-wacz",
+    "check": "esm",
+    "execution": {
+      "kind": "regression",
+      "signature": "load index.js:9 SyntaxError: The requested module 'glob' does not provide an export named 'default'",
+      "binding": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8",
+      "attribution": "package_entry"
+    },
+    "runs": [
+      {
+        "label": "A1",
+        "runId": "ac1e0207a5c723555713df0e2b0660231a14a21e7af9949358b9e588eb592365",
+        "kind": "esm",
+        "executed": 1,
+        "skipped": 19,
+        "fullName": "WACZ constructor accepts options.input if it is either a string or array."
+      },
+      {
+        "label": "B1",
+        "runId": "1c9d762713182493ee1a67c4c9f9b0889f023d091c35053fe3be7ddf437f89e1",
+        "kind": "load",
+        "binding": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8",
+        "executed": 0,
+        "probe": true,
+        "diagnostic": "SyntaxError: The requested module 'glob' does not provide an export named 'default'"
+      },
+      {
+        "label": "A2",
+        "runId": "65e62e6c9791f6430836c3b225a8bdcdb6e97af2f9ba29c9e60a60b11c39f4f3",
+        "kind": "esm",
+        "executed": 1,
+        "skipped": 19,
+        "fullName": "WACZ constructor accepts options.input if it is either a string or array."
+      },
+      {
+        "label": "B2",
+        "runId": "1811046b4159bf9656138d9de6cc30b7887583a8e6c410459917e44870f906c9",
+        "kind": "load",
+        "binding": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8",
+        "executed": 0,
+        "probe": true,
+        "diagnostic": "SyntaxError: The requested module 'glob' does not provide an export named 'default'"
+      }
+    ],
+    "unboundHints": [],
+    "from": "8.1.0",
+    "to": "10.3.3",
+    "recovery": {
+      "task": "close-js-wacz",
+      "pid": 1720,
+      "startTicks": 39498,
+      "phase": "probe",
+      "afterExit": "done",
+      "resumeQuery": "done",
+      "starts": [
+        2,
+        4
+      ],
+      "completed": [
+        1,
+        4,
+        4
+      ],
+      "reports": 1,
+      "settlements": 1,
+      "resumeMs": [
+        45604,
+        8004
+      ]
+    }
+  },
+  "executionCost": {
+    "task": "close-js-wacz",
+    "installMs": 27439,
+    "treeMs": 605,
+    "checkMs": 4716,
+    "elapsedMs": 55130,
+    "diskBytes": [
+      42259797,
+      45218607,
+      42259797,
+      45218607
+    ],
+    "receiptBytes": 96777,
+    "modelRequests": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "modelMs": 0,
+    "modelCny": 0
+  }
+}

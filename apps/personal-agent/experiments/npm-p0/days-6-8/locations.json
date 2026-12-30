@@ -1,0 +1,679 @@
+{
+  "version": "lexical-1",
+  "ranking": "entry-production-file-site-1",
+  "projects": [
+    {
+      "projectId": "js-wacz",
+      "snapshot": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70",
+      "excluded": [],
+      "limits": {
+        "exclude": [
+          ".git",
+          "node_modules",
+          "dist",
+          "build",
+          "coverage",
+          "out",
+          ".next",
+          ".cache",
+          ".turbo"
+        ],
+        "files": 1000,
+        "fileBytes": 1048576,
+        "totalBytes": 16777216
+      },
+      "scanned": 10,
+      "moduleName": "",
+      "gaps": [],
+      "ranked": [
+        {
+          "file": "index.js",
+          "line": 9,
+          "column": 8,
+          "entry": "glob",
+          "mode": "import",
+          "exportName": "default",
+          "localName": "glob",
+          "group": "production",
+          "snapshot": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70",
+          "id": "28c6bb10d5b34ea2270dfcbb",
+          "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L9C8",
+          "kind": "import",
+          "members": [],
+          "risk": "default_unavailable"
+        },
+        {
+          "file": "index.js",
+          "line": 222,
+          "column": 28,
+          "entry": "glob",
+          "mode": "import",
+          "exportName": "default",
+          "localName": "glob",
+          "group": "production",
+          "snapshot": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70",
+          "id": "d7dea0e2ab8e03cfbc43a573",
+          "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L222C28",
+          "kind": "call",
+          "members": [
+            "sync"
+          ],
+          "risk": "default_unavailable"
+        },
+        {
+          "file": "index.js",
+          "line": 222,
+          "column": 33,
+          "entry": "glob",
+          "mode": "import",
+          "exportName": "default",
+          "localName": "glob",
+          "group": "production",
+          "snapshot": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70",
+          "id": "b78057c55fd4353b90e2da8c",
+          "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.js#L222C33",
+          "kind": "member",
+          "members": [
+            "sync"
+          ],
+          "risk": "default_unavailable"
+        },
+        {
+          "file": "index.test.js",
+          "line": 9,
+          "column": 8,
+          "entry": "glob",
+          "mode": "import",
+          "exportName": "default",
+          "localName": "glob",
+          "group": "test",
+          "snapshot": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70",
+          "id": "12c7429629eca47ea6b2905e",
+          "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.test.js#L9C8",
+          "kind": "import",
+          "members": [],
+          "risk": "default_unavailable"
+        },
+        {
+          "file": "index.test.js",
+          "line": 241,
+          "column": 27,
+          "entry": "glob",
+          "mode": "import",
+          "exportName": "default",
+          "localName": "glob",
+          "group": "test",
+          "snapshot": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70",
+          "id": "6e2b729fceb65fb305046115",
+          "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.test.js#L241C27",
+          "kind": "call",
+          "members": [
+            "sync"
+          ],
+          "risk": "default_unavailable"
+        },
+        {
+          "file": "index.test.js",
+          "line": 241,
+          "column": 32,
+          "entry": "glob",
+          "mode": "import",
+          "exportName": "default",
+          "localName": "glob",
+          "group": "test",
+          "snapshot": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70",
+          "id": "a9344388f6160dfa84901f61",
+          "evidenceRef": "6c75c71962ee54f8a551f2dd9db5574cc68939c79c90224cceabb6545475bb70/index.test.js#L241C32",
+          "kind": "member",
+          "members": [
+            "sync"
+          ],
+          "risk": "default_unavailable"
+        }
+      ],
+      "top": [
+        "28c6bb10d5b34ea2270dfcbb",
+        "d7dea0e2ab8e03cfbc43a573",
+        "b78057c55fd4353b90e2da8c"
+      ],
+      "baseline": {
+        "old": {
+          "filesScanned": 0,
+          "gaps": [
+            {
+              "reason": "no_typescript_sources"
+            }
+          ]
+        },
+        "tsFiles": 0,
+        "tsGaps": [
+          "no_sources"
+        ],
+        "tsIds": [],
+        "queries": [],
+        "addedJs": [
+          "28c6bb10d5b34ea2270dfcbb",
+          "d7dea0e2ab8e03cfbc43a573",
+          "b78057c55fd4353b90e2da8c",
+          "12c7429629eca47ea6b2905e",
+          "6e2b729fceb65fb305046115",
+          "a9344388f6160dfa84901f61"
+        ]
+      }
+    },
+    {
+      "projectId": "setup-go",
+      "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+      "excluded": [
+        "dist/cache-save/index.js",
+        "dist/setup/index.js"
+      ],
+      "limits": {
+        "exclude": [
+          ".git",
+          "node_modules",
+          "dist",
+          "build",
+          "coverage",
+          "out",
+          ".next",
+          ".cache",
+          ".turbo"
+        ],
+        "files": 1000,
+        "fileBytes": 1048576,
+        "totalBytes": 16777216
+      },
+      "scanned": 17,
+      "moduleName": "commonjs",
+      "gaps": [
+        "tsconfig_alias"
+      ],
+      "ranked": [
+        {
+          "file": "src/installer.ts",
+          "line": 4,
+          "column": 13,
+          "entry": "semver",
+          "mode": "require",
+          "exportName": "*",
+          "localName": "semver",
+          "group": "production",
+          "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+          "id": "a461aeed0f04685cc5ef9d80",
+          "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L4C13",
+          "kind": "import",
+          "members": [],
+          "risk": null
+        },
+        {
+          "file": "src/installer.ts",
+          "line": 352,
+          "column": 9,
+          "entry": "semver",
+          "mode": "require",
+          "exportName": "*",
+          "localName": "semver",
+          "group": "production",
+          "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+          "id": "f6a5ea650e24839c248fb266",
+          "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L352C9",
+          "kind": "call",
+          "members": [
+            "satisfies"
+          ],
+          "risk": null
+        },
+        {
+          "file": "src/installer.ts",
+          "line": 352,
+          "column": 16,
+          "entry": "semver",
+          "mode": "require",
+          "exportName": "*",
+          "localName": "semver",
+          "group": "production",
+          "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+          "id": "b69af73c3f9425613e433814",
+          "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L352C16",
+          "kind": "member",
+          "members": [
+            "satisfies"
+          ],
+          "risk": null
+        },
+        {
+          "file": "src/installer.ts",
+          "line": 399,
+          "column": 22,
+          "entry": "semver",
+          "mode": "require",
+          "exportName": "*",
+          "localName": "semver",
+          "group": "production",
+          "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+          "id": "b1fe1faf6e994747f72c2212",
+          "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L399C22",
+          "kind": "call",
+          "members": [
+            "coerce"
+          ],
+          "risk": null
+        },
+        {
+          "file": "src/installer.ts",
+          "line": 399,
+          "column": 29,
+          "entry": "semver",
+          "mode": "require",
+          "exportName": "*",
+          "localName": "semver",
+          "group": "production",
+          "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+          "id": "233ed16be590f72865870e82",
+          "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L399C29",
+          "kind": "member",
+          "members": [
+            "coerce"
+          ],
+          "risk": null
+        },
+        {
+          "file": "src/installer.ts",
+          "line": 410,
+          "column": 23,
+          "entry": "semver",
+          "mode": "require",
+          "exportName": "*",
+          "localName": "semver",
+          "group": "production",
+          "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+          "id": "e2a0f2fa95979f22e5582a08",
+          "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L410C23",
+          "kind": "call",
+          "members": [
+            "valid"
+          ],
+          "risk": null
+        },
+        {
+          "file": "src/installer.ts",
+          "line": 410,
+          "column": 30,
+          "entry": "semver",
+          "mode": "require",
+          "exportName": "*",
+          "localName": "semver",
+          "group": "production",
+          "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+          "id": "be5913c5065283402fbc05e7",
+          "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L410C30",
+          "kind": "member",
+          "members": [
+            "valid"
+          ],
+          "risk": null
+        },
+        {
+          "file": "src/installer.ts",
+          "line": 478,
+          "column": 32,
+          "entry": "semver",
+          "mode": "require",
+          "exportName": "*",
+          "localName": "semver",
+          "group": "production",
+          "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+          "id": "eee998a810160d86e0fc14bd",
+          "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L478C32",
+          "kind": "call",
+          "members": [
+            "prerelease"
+          ],
+          "risk": null
+        },
+        {
+          "file": "src/installer.ts",
+          "line": 478,
+          "column": 39,
+          "entry": "semver",
+          "mode": "require",
+          "exportName": "*",
+          "localName": "semver",
+          "group": "production",
+          "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+          "id": "5b745c9e1037933908f4202f",
+          "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L478C39",
+          "kind": "member",
+          "members": [
+            "prerelease"
+          ],
+          "risk": null
+        },
+        {
+          "file": "src/installer.ts",
+          "line": 484,
+          "column": 21,
+          "entry": "semver",
+          "mode": "require",
+          "exportName": "*",
+          "localName": "semver",
+          "group": "production",
+          "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+          "id": "0b7a7d39b122e4004d35b440",
+          "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C21",
+          "kind": "call",
+          "members": [
+            "major"
+          ],
+          "risk": null
+        },
+        {
+          "file": "src/installer.ts",
+          "line": 484,
+          "column": 28,
+          "entry": "semver",
+          "mode": "require",
+          "exportName": "*",
+          "localName": "semver",
+          "group": "production",
+          "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+          "id": "d0f288026e5df99155b0de0d",
+          "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C28",
+          "kind": "member",
+          "members": [
+            "major"
+          ],
+          "risk": null
+        },
+        {
+          "file": "src/installer.ts",
+          "line": 484,
+          "column": 46,
+          "entry": "semver",
+          "mode": "require",
+          "exportName": "*",
+          "localName": "semver",
+          "group": "production",
+          "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+          "id": "e48b8c141777109b4ac4ea50",
+          "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C46",
+          "kind": "call",
+          "members": [
+            "minor"
+          ],
+          "risk": null
+        },
+        {
+          "file": "src/installer.ts",
+          "line": 484,
+          "column": 53,
+          "entry": "semver",
+          "mode": "require",
+          "exportName": "*",
+          "localName": "semver",
+          "group": "production",
+          "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+          "id": "8536450f811f03c1e6691ea2",
+          "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/installer.ts#L484C53",
+          "kind": "member",
+          "members": [
+            "minor"
+          ],
+          "risk": null
+        },
+        {
+          "file": "src/main.ts",
+          "line": 4,
+          "column": 13,
+          "entry": "semver",
+          "mode": "require",
+          "exportName": "*",
+          "localName": "semver",
+          "group": "production",
+          "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+          "id": "bf37031d49d2dc3083b0fdb1",
+          "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/main.ts#L4C13",
+          "kind": "import",
+          "members": [],
+          "risk": null
+        },
+        {
+          "file": "src/main.ts",
+          "line": 49,
+          "column": 11,
+          "entry": "semver",
+          "mode": "require",
+          "exportName": "*",
+          "localName": "semver",
+          "group": "production",
+          "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+          "id": "9a3415d8ba22061e1960ccb5",
+          "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/main.ts#L49C11",
+          "kind": "call",
+          "members": [
+            "lt"
+          ],
+          "risk": null
+        },
+        {
+          "file": "src/main.ts",
+          "line": 49,
+          "column": 18,
+          "entry": "semver",
+          "mode": "require",
+          "exportName": "*",
+          "localName": "semver",
+          "group": "production",
+          "snapshot": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399",
+          "id": "22a1b14fdede9f51b210178e",
+          "evidenceRef": "22308a69821e14814e1b9200861e76852a347b2937211dd3bf8fc01a3b9be399/src/main.ts#L49C18",
+          "kind": "member",
+          "members": [
+            "lt"
+          ],
+          "risk": null
+        }
+      ],
+      "top": [
+        "a461aeed0f04685cc5ef9d80",
+        "f6a5ea650e24839c248fb266",
+        "b69af73c3f9425613e433814"
+      ],
+      "baseline": {
+        "old": {
+          "filesScanned": 14,
+          "gaps": [
+            {
+              "reason": "tsconfig_alias"
+            },
+            {
+              "reason": "namespace_import",
+              "importPath": "semver"
+            },
+            {
+              "reason": "namespace_import",
+              "importPath": "semver"
+            }
+          ]
+        },
+        "tsFiles": 14,
+        "tsGaps": [
+          "tsconfig_alias"
+        ],
+        "tsIds": [
+          "a461aeed0f04685cc5ef9d80",
+          "b69af73c3f9425613e433814",
+          "f6a5ea650e24839c248fb266",
+          "233ed16be590f72865870e82",
+          "b1fe1faf6e994747f72c2212",
+          "be5913c5065283402fbc05e7",
+          "e2a0f2fa95979f22e5582a08",
+          "5b745c9e1037933908f4202f",
+          "eee998a810160d86e0fc14bd",
+          "d0f288026e5df99155b0de0d",
+          "0b7a7d39b122e4004d35b440",
+          "8536450f811f03c1e6691ea2",
+          "e48b8c141777109b4ac4ea50",
+          "bf37031d49d2dc3083b0fdb1",
+          "22a1b14fdede9f51b210178e",
+          "9a3415d8ba22061e1960ccb5"
+        ],
+        "queries": [
+          {
+            "query": {
+              "exportName": "coerce",
+              "packageName": "semver"
+            },
+            "old": [],
+            "coverage": {
+              "status": "incomplete",
+              "filesScanned": 14,
+              "filesSkipped": 0,
+              "gaps": [
+                "tsconfig_alias",
+                "namespace_import"
+              ]
+            },
+            "calls": [
+              "b1fe1faf6e994747f72c2212"
+            ],
+            "references": [
+              "233ed16be590f72865870e82"
+            ]
+          },
+          {
+            "query": {
+              "exportName": "diff",
+              "packageName": "semver"
+            },
+            "old": [],
+            "coverage": {
+              "status": "incomplete",
+              "filesScanned": 14,
+              "filesSkipped": 0,
+              "gaps": [
+                "tsconfig_alias",
+                "namespace_import"
+              ]
+            },
+            "calls": [],
+            "references": []
+          },
+          {
+            "query": {
+              "exportName": "inc",
+              "packageName": "semver"
+            },
+            "old": [],
+            "coverage": {
+              "status": "incomplete",
+              "filesScanned": 14,
+              "filesSkipped": 0,
+              "gaps": [
+                "tsconfig_alias",
+                "namespace_import"
+              ]
+            },
+            "calls": [],
+            "references": []
+          },
+          {
+            "query": {
+              "exportName": "Range",
+              "packageName": "semver"
+            },
+            "old": [],
+            "coverage": {
+              "status": "incomplete",
+              "filesScanned": 14,
+              "filesSkipped": 0,
+              "gaps": [
+                "tsconfig_alias",
+                "namespace_import"
+              ]
+            },
+            "calls": [],
+            "references": []
+          },
+          {
+            "query": {
+              "exportName": "prerelease",
+              "packageName": "semver"
+            },
+            "old": [],
+            "coverage": {
+              "status": "incomplete",
+              "filesScanned": 14,
+              "filesSkipped": 0,
+              "gaps": [
+                "tsconfig_alias",
+                "namespace_import"
+              ]
+            },
+            "calls": [
+              "eee998a810160d86e0fc14bd"
+            ],
+            "references": [
+              "5b745c9e1037933908f4202f"
+            ]
+          }
+        ],
+        "addedJs": []
+      }
+    },
+    {
+      "projectId": "pi",
+      "snapshot": "c59a6cc4d3acbac3cf2a3bc678c2626fc60b3db41f3f0f7f9bd5dcb35c62f4be",
+      "excluded": [],
+      "limits": null,
+      "scanned": 1,
+      "moduleName": "",
+      "gaps": [
+        "excerpt",
+        "module_mode"
+      ],
+      "ranked": [
+        {
+          "file": "packages/coding-agent/src/utils/frontmatter.ts",
+          "line": 1,
+          "column": 10,
+          "entry": "yaml",
+          "mode": "unknown",
+          "exportName": "parse",
+          "localName": "parse",
+          "group": "production",
+          "snapshot": "c59a6cc4d3acbac3cf2a3bc678c2626fc60b3db41f3f0f7f9bd5dcb35c62f4be",
+          "id": "e3bf24a387ba5dad6722bd04",
+          "evidenceRef": "c59a6cc4d3acbac3cf2a3bc678c2626fc60b3db41f3f0f7f9bd5dcb35c62f4be/packages/coding-agent/src/utils/frontmatter.ts#L1C10",
+          "kind": "import",
+          "members": [],
+          "risk": null
+        }
+      ],
+      "top": [
+        "e3bf24a387ba5dad6722bd04"
+      ],
+      "baseline": {
+        "old": {
+          "filesScanned": 1,
+          "gaps": [
+            {
+              "reason": "excerpt"
+            }
+          ]
+        },
+        "tsFiles": 1,
+        "tsGaps": [
+          "excerpt",
+          "module_mode"
+        ],
+        "tsIds": [
+          "e3bf24a387ba5dad6722bd04"
+        ],
+        "queries": [],
+        "addedJs": []
+      }
+    }
+  ]
+}

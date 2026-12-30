@@ -1,0 +1,78 @@
+[
+  {
+    "task": "close-js-wacz",
+    "installMs": 27439,
+    "treeMs": 605,
+    "checkMs": 4716,
+    "elapsedMs": 55130,
+    "diskBytes": [
+      42259797,
+      45218607,
+      42259797,
+      45218607
+    ],
+    "receiptBytes": 96777,
+    "modelRequests": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "modelMs": 0,
+    "modelCny": 0
+  },
+  {
+    "task": "close-setup-go",
+    "installMs": 34496,
+    "treeMs": 560,
+    "checkMs": 34928,
+    "elapsedMs": 89618,
+    "diskBytes": [
+      128164129,
+      128168019,
+      128164129,
+      128168019
+    ],
+    "receiptBytes": 212427,
+    "modelRequests": 4,
+    "inputTokens": 11419,
+    "outputTokens": 4592,
+    "modelMs": 76177.62449999998,
+    "modelCny": 0.0219928
+  },
+  {
+    "task": "close-checkout",
+    "installMs": 39584,
+    "treeMs": 391,
+    "checkMs": 26473,
+    "elapsedMs": 95969,
+    "diskBytes": [
+      186263367,
+      1887051,
+      186263367,
+      1887051
+    ],
+    "receiptBytes": 330915,
+    "modelRequests": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "modelMs": 0,
+    "modelCny": 0
+  },
+  {
+    "task": "flight-js-wacz",
+    "installMs": 31287,
+    "treeMs": 776,
+    "checkMs": 6730,
+    "elapsedMs": 66814,
+    "diskBytes": [
+      42259797,
+      45218607,
+      42259797,
+      45218607
+    ],
+    "receiptBytes": 96784,
+    "modelRequests": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "modelMs": 0,
+    "modelCny": 0
+  }
+]

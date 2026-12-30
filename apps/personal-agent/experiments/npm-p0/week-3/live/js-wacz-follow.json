@@ -1,0 +1,20 @@
+{
+  "phase": "follow",
+  "request": "72415817e29b422298ba8b054bf5399bbe0bf39d79435fb577885c57babf4d79",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"package_entry\",\"decision\":\"unknown\",\"explanation\":\"包入口证据显示 glob 10.3.3 不再提供默认导出，index.js:222 的 glob.sync 生产调用及 index.js:9、index.test.js:9 的默认导入绑定将无法解析，但无运行日志，实际影响程度未知。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[2,1,4],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 679,
+      "output": 1117,
+      "total": 1796,
+      "cachedInput": 0,
+      "reasoning": 1025
+    },
+    "microCny": 3671,
+    "bodyHash": "3a110d896318a79ad73313d8f829bff1cc3dff38c4b4cfe14a41f1c1c4a06810",
+    "bytes": 3896,
+    "ms": 20394
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "batch": "w3c-1",
+  "model": "siliconflow/zai-org/GLM-5.3-Flash",
+  "quotedAt": null,
+  "expires": null,
+  "maxInputTokens": null,
+  "inputMicroPerMillion": null,
+  "outputMicroPerMillion": null,
+  "capMicroCny": null
+}

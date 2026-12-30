@@ -1,0 +1,20 @@
+{
+  "phase": "explain",
+  "request": "6e37d1fc7cab3ae0ffe8007c6d61319dcb59aa869b51d612aca187bca94b8c57",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"typecheck\",\"decision\":\"passed\",\"explanation\":\"两次基线与两次目标 typecheck 均以 exit 0 通过且无错误输出，仅表明所给检查通过，未覆盖运行时行为变化。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[2,4,15],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 995,
+      "output": 1096,
+      "total": 2091,
+      "cachedInput": 0,
+      "reasoning": 1025
+    },
+    "microCny": 3865,
+    "bodyHash": "aa774e427722f6b53817bb22bcf9dae12cb847d788b97597d0209027094ce4c5",
+    "bytes": 4931,
+    "ms": 19371
+  }
+}

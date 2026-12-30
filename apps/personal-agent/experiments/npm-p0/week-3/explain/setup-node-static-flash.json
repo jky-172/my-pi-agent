@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"package_entry\",\"check\":\"none\",\"decision\":\"risk\",\"explanation\":\"入口 uuid 以 require 模式列入变更且生产代码 src/distributions/base-distribution.ts 第1行导入、第175行调用 v4 绑定与之对应，但无运行日志核实实际影响。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 519,
+    "output": 1109,
+    "total": 1628,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3521,
+  "bodyHash": "92343b5bf102f00abd824eb8856122c08852b968f676a3e0773b10faed352d92",
+  "strippedHash": "03fb0631e26821e4934879535dd1668ecb9bf507f097d99ecc8473be58e31712",
+  "bytes": 3288,
+  "ms": 20149
+}

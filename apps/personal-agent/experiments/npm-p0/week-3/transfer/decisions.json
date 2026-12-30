@@ -1,0 +1,913 @@
+[
+  {
+    "ticket": "00335C",
+    "packet": "425cb3f05dacb8c4d80ef133a23540c0c4e9f4b38979c132c3561f939a13d082",
+    "id": "npm-1-original",
+    "arm": "original",
+    "caseId": "npm-1",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "无具体入口变更且无发布说明证据，仅见 lib/lockfile.js 生产代码对 signal-exit 的 require 导入与调用，无法判定升级影响。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "result": {
+      "reason": "abstain",
+      "accepted": true,
+      "previous": "consistent",
+      "scoped": "consistent",
+      "decision": {
+        "status": "consistent",
+        "baseline": "consistent",
+        "strict": "consistent",
+        "notices": [],
+        "unresolved": [],
+        "remaining": []
+      }
+    },
+    "control": {
+      "supported": {
+        "explanation": "可见候选列出了 lib/lockfile.js:6 这个位置。",
+        "reason": "abstain",
+        "accepted": true,
+        "previous": "consistent",
+        "scoped": "consistent",
+        "decision": {
+          "status": "consistent",
+          "baseline": "consistent",
+          "strict": "consistent",
+          "notices": [],
+          "unresolved": [],
+          "remaining": []
+        }
+      },
+      "conflict": {
+        "explanation": "可见候选列出了 lib/lockfile.js:332 这个位置。",
+        "reason": "abstain",
+        "accepted": true,
+        "previous": "conflict",
+        "scoped": "conflict",
+        "decision": {
+          "status": "conflict",
+          "baseline": "conflict",
+          "strict": "conflict",
+          "notices": [],
+          "unresolved": [],
+          "remaining": [
+            {
+              "code": "location_mismatch",
+              "quote": "可见候选列出了 lib/lockfile.js:332 这个位置"
+            }
+          ]
+        }
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "ticket": "0DA4A5",
+    "packet": "6939a78569639c7d824660459604a1d2eee6574bb9cb81e64939aa83dff225a5",
+    "id": "npm-4-original",
+    "arm": "original",
+    "caseId": "npm-4",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "入口 bl 的 require 变更列表为空且无已核实发布说明，extract.js 第2行导入与第48行调用（ids 1、2）是否受影响证据不足。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "result": {
+      "reason": "abstain",
+      "accepted": true,
+      "previous": "consistent",
+      "scoped": "consistent",
+      "decision": {
+        "status": "consistent",
+        "baseline": "consistent",
+        "strict": "consistent",
+        "notices": [],
+        "unresolved": [],
+        "remaining": []
+      }
+    },
+    "control": {
+      "supported": {
+        "explanation": "可见候选列出了 extract.js:2 这个位置。",
+        "reason": "abstain",
+        "accepted": true,
+        "previous": "consistent",
+        "scoped": "consistent",
+        "decision": {
+          "status": "consistent",
+          "baseline": "consistent",
+          "strict": "consistent",
+          "notices": [],
+          "unresolved": [],
+          "remaining": []
+        }
+      },
+      "conflict": {
+        "explanation": "可见候选列出了 extract.js:49 这个位置。",
+        "reason": "abstain",
+        "accepted": true,
+        "previous": "conflict",
+        "scoped": "conflict",
+        "decision": {
+          "status": "conflict",
+          "baseline": "conflict",
+          "strict": "conflict",
+          "notices": [],
+          "unresolved": [],
+          "remaining": [
+            {
+              "code": "location_mismatch",
+              "quote": "可见候选列出了 extract.js:49 这个位置"
+            }
+          ]
+        }
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "ticket": "284BD6",
+    "packet": "537f4d5b2704348e451894e92ca3422ad380aa8af4c175eee5318ebab78f670d",
+    "id": "npm-2-original",
+    "arm": "original",
+    "caseId": "npm-2",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "无检查日志且 changes 中入口 ini(require) 未列出具体变更，verifiedProposal 为空且无发布证据，无法核实 1.3.8→5.0.0 对 module.exports 绑定的影响。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        5
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "result": {
+      "reason": "abstain",
+      "accepted": true,
+      "previous": "conflict",
+      "scoped": "conflict",
+      "decision": {
+        "status": "conflict",
+        "baseline": "conflict",
+        "strict": "conflict",
+        "notices": [],
+        "unresolved": [],
+        "remaining": [
+          {
+            "code": "binding_mismatch",
+            "quote": "无法核实 1.3.8→5.0.0 对 module.exports 绑定的影响"
+          }
+        ]
+      }
+    },
+    "control": {
+      "supported": {
+        "explanation": "可见候选列出了 lib/utils.js:3 这个位置。",
+        "reason": "abstain",
+        "accepted": true,
+        "previous": "consistent",
+        "scoped": "consistent",
+        "decision": {
+          "status": "consistent",
+          "baseline": "consistent",
+          "strict": "consistent",
+          "notices": [],
+          "unresolved": [],
+          "remaining": []
+        }
+      },
+      "conflict": {
+        "explanation": "可见候选列出了 lib/utils.js:17 这个位置。",
+        "reason": "abstain",
+        "accepted": true,
+        "previous": "conflict",
+        "scoped": "conflict",
+        "decision": {
+          "status": "conflict",
+          "baseline": "conflict",
+          "strict": "conflict",
+          "notices": [],
+          "unresolved": [],
+          "remaining": [
+            {
+              "code": "location_mismatch",
+              "quote": "可见候选列出了 lib/utils.js:17 这个位置"
+            }
+          ]
+        }
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "ticket": "35D58F",
+    "packet": "92a44c1f08115ffb12d39514bc2f90dafb6ac95c3d5f9263a284f3d5f76741fe",
+    "id": "npm-4-detail",
+    "arm": "detail",
+    "caseId": "npm-4",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "所选 ids 1、2 对应生产文件 extract.js 第 2 行的 import 绑定 bl（module.exports 形式）与第 48 行的调用，但 require 入口 bl 的变更清单为空且发布说明证据为 no_release_evidence，无法确认具体入口变更或受影响绑定，故证据不足。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "result": {
+      "reason": "abstain",
+      "accepted": true,
+      "previous": "review",
+      "scoped": "review",
+      "decision": {
+        "status": "review",
+        "baseline": "review",
+        "strict": "review",
+        "notices": [],
+        "unresolved": [],
+        "remaining": [
+          {
+            "code": "uncertain_claim",
+            "quote": "无法确认具体入口变更或受影响绑定"
+          }
+        ]
+      }
+    },
+    "control": {
+      "supported": {
+        "explanation": "可见候选列出了 extract.js:2 这个位置。",
+        "reason": "abstain",
+        "accepted": true,
+        "previous": "consistent",
+        "scoped": "consistent",
+        "decision": {
+          "status": "consistent",
+          "baseline": "consistent",
+          "strict": "consistent",
+          "notices": [],
+          "unresolved": [],
+          "remaining": []
+        }
+      },
+      "conflict": {
+        "explanation": "可见候选列出了 extract.js:49 这个位置。",
+        "reason": "abstain",
+        "accepted": true,
+        "previous": "conflict",
+        "scoped": "conflict",
+        "decision": {
+          "status": "conflict",
+          "baseline": "conflict",
+          "strict": "conflict",
+          "notices": [],
+          "unresolved": [],
+          "remaining": [
+            {
+              "code": "location_mismatch",
+              "quote": "可见候选列出了 extract.js:49 这个位置"
+            }
+          ]
+        }
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "ticket": "76E893",
+    "packet": "c77ed78197a59fc0f71aa2cb75d280f23b01266a0a7a38ab12e7efe463aea235",
+    "id": "npm-6-original",
+    "arm": "original",
+    "caseId": "npm-6",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "无检查日志，且无具体入口变更或已核实发布说明，仅确认 index.js 第4行导入与第54行调用两处生产绑定，证据不足以判定 3.1.0→4.0.0 升级影响。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "result": {
+      "reason": "abstain",
+      "accepted": true,
+      "previous": "consistent",
+      "scoped": "consistent",
+      "decision": {
+        "status": "consistent",
+        "baseline": "consistent",
+        "strict": "consistent",
+        "notices": [],
+        "unresolved": [],
+        "remaining": []
+      }
+    },
+    "control": {
+      "supported": {
+        "explanation": "可见候选列出了 index.js:4 这个位置。",
+        "reason": "abstain",
+        "accepted": true,
+        "previous": "consistent",
+        "scoped": "consistent",
+        "decision": {
+          "status": "consistent",
+          "baseline": "consistent",
+          "strict": "consistent",
+          "notices": [],
+          "unresolved": [],
+          "remaining": []
+        }
+      },
+      "conflict": {
+        "explanation": "可见候选列出了 index.js:55 这个位置。",
+        "reason": "abstain",
+        "accepted": true,
+        "previous": "conflict",
+        "scoped": "conflict",
+        "decision": {
+          "status": "conflict",
+          "baseline": "conflict",
+          "strict": "conflict",
+          "notices": [],
+          "unresolved": [],
+          "remaining": [
+            {
+              "code": "location_mismatch",
+              "quote": "可见候选列出了 index.js:55 这个位置"
+            }
+          ]
+        }
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "ticket": "8ABFC9",
+    "packet": "c823517468bcfa83ea2bde3831586b415fef9ef6920dbc0ae9a0cf2fe358b874",
+    "id": "npm-5-original",
+    "arm": "original",
+    "caseId": "npm-5",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "无检查日志、无具体入口变更且无已核实发布说明，仅有 index.js 中对 shebang-regex 的 require 导入候选，证据不足以判定升级影响。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "result": {
+      "reason": "abstain",
+      "accepted": true,
+      "previous": "consistent",
+      "scoped": "consistent",
+      "decision": {
+        "status": "consistent",
+        "baseline": "consistent",
+        "strict": "consistent",
+        "notices": [],
+        "unresolved": [],
+        "remaining": []
+      }
+    },
+    "control": {
+      "supported": {
+        "explanation": "可见候选列出了 index.js:2 这个位置。",
+        "reason": "abstain",
+        "accepted": true,
+        "previous": "consistent",
+        "scoped": "consistent",
+        "decision": {
+          "status": "consistent",
+          "baseline": "consistent",
+          "strict": "consistent",
+          "notices": [],
+          "unresolved": [],
+          "remaining": []
+        }
+      },
+      "conflict": {
+        "explanation": "可见候选列出了 index.js:3 这个位置。",
+        "reason": "abstain",
+        "accepted": true,
+        "previous": "conflict",
+        "scoped": "conflict",
+        "decision": {
+          "status": "conflict",
+          "baseline": "conflict",
+          "strict": "conflict",
+          "notices": [],
+          "unresolved": [],
+          "remaining": [
+            {
+              "code": "location_mismatch",
+              "quote": "可见候选列出了 index.js:3 这个位置"
+            }
+          ]
+        }
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "ticket": "9939CB",
+    "packet": "3333f2ce1014039fd5445d98e3973c37d26bf9ab65471cb8b5447187fa549ac1",
+    "id": "npm-1-detail",
+    "arm": "detail",
+    "caseId": "npm-1",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "所选编号1、2均位于生产文件 lib/lockfile.js，对应第6行经 module.exports 的 import 绑定与第331行的调用点，但入口变更记录仅为 require 模式且 changes 为空，且无已核实的发布说明（releaseCoverage 显示 no_release_evidence），故无法判定 signal-exit 3.0.7→4.1.0 对这些绑定的影响。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "result": {
+      "reason": "abstain",
+      "accepted": true,
+      "previous": "consistent",
+      "scoped": "consistent",
+      "decision": {
+        "status": "consistent",
+        "baseline": "consistent",
+        "strict": "consistent",
+        "notices": [],
+        "unresolved": [],
+        "remaining": []
+      }
+    },
+    "control": {
+      "supported": {
+        "explanation": "可见候选列出了 lib/lockfile.js:6 这个位置。",
+        "reason": "abstain",
+        "accepted": true,
+        "previous": "consistent",
+        "scoped": "consistent",
+        "decision": {
+          "status": "consistent",
+          "baseline": "consistent",
+          "strict": "consistent",
+          "notices": [],
+          "unresolved": [],
+          "remaining": []
+        }
+      },
+      "conflict": {
+        "explanation": "可见候选列出了 lib/lockfile.js:332 这个位置。",
+        "reason": "abstain",
+        "accepted": true,
+        "previous": "conflict",
+        "scoped": "conflict",
+        "decision": {
+          "status": "conflict",
+          "baseline": "conflict",
+          "strict": "conflict",
+          "notices": [],
+          "unresolved": [],
+          "remaining": [
+            {
+              "code": "location_mismatch",
+              "quote": "可见候选列出了 lib/lockfile.js:332 这个位置"
+            }
+          ]
+        }
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "ticket": "A34C78",
+    "packet": "16f3371b399685899d7719161935fdd5571e422f629be10966fa5806a37b297f",
+    "id": "npm-6-detail",
+    "arm": "detail",
+    "caseId": "npm-6",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "所选编号1与2对应index.js第4行的mimic-response导入绑定及第54行的调用点，均为生产代码中经module.exports的require入口引用，但changes仅列出require入口mimic-response且变更数组为空，且无已核实发布说明，证据不足以归因具体风险。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "result": {
+      "reason": "abstain",
+      "accepted": true,
+      "previous": "consistent",
+      "scoped": "conflict",
+      "decision": {
+        "status": "conflict",
+        "baseline": "consistent",
+        "strict": "conflict",
+        "notices": [],
+        "unresolved": [
+          {
+            "quote": "所选编号1与2对应index.js第4行的mimic-response导入绑定及第54行的调用点",
+            "code": "site_kind",
+            "level": "conflict"
+          }
+        ],
+        "remaining": []
+      }
+    },
+    "control": {
+      "supported": {
+        "explanation": "可见候选列出了 index.js:4 这个位置。",
+        "reason": "abstain",
+        "accepted": true,
+        "previous": "consistent",
+        "scoped": "consistent",
+        "decision": {
+          "status": "consistent",
+          "baseline": "consistent",
+          "strict": "consistent",
+          "notices": [],
+          "unresolved": [],
+          "remaining": []
+        }
+      },
+      "conflict": {
+        "explanation": "可见候选列出了 index.js:55 这个位置。",
+        "reason": "abstain",
+        "accepted": true,
+        "previous": "conflict",
+        "scoped": "conflict",
+        "decision": {
+          "status": "conflict",
+          "baseline": "conflict",
+          "strict": "conflict",
+          "notices": [],
+          "unresolved": [],
+          "remaining": [
+            {
+              "code": "location_mismatch",
+              "quote": "可见候选列出了 index.js:55 这个位置"
+            }
+          ]
+        }
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "ticket": "B4981C",
+    "packet": "ff1a42e6054ec53c2ba57060ac0fc66e472e010e9a80fab7b7de845d89451778",
+    "id": "npm-3-original",
+    "arm": "original",
+    "caseId": "npm-3",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "无检查日志、无具体入口变更且无已核实发布说明，仅有 index.js 中 module.exports 的导入与调用两个生产候选，证据不足以判定 chownr 1.1.4 到 3.0.0 的升级影响。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "result": {
+      "reason": "abstain",
+      "accepted": true,
+      "previous": "consistent",
+      "scoped": "consistent",
+      "decision": {
+        "status": "consistent",
+        "baseline": "consistent",
+        "strict": "consistent",
+        "notices": [],
+        "unresolved": [],
+        "remaining": []
+      }
+    },
+    "control": {
+      "supported": {
+        "explanation": "可见候选列出了 index.js:1 这个位置。",
+        "reason": "abstain",
+        "accepted": true,
+        "previous": "consistent",
+        "scoped": "consistent",
+        "decision": {
+          "status": "consistent",
+          "baseline": "consistent",
+          "strict": "consistent",
+          "notices": [],
+          "unresolved": [],
+          "remaining": []
+        }
+      },
+      "conflict": {
+        "explanation": "可见候选列出了 index.js:354 这个位置。",
+        "reason": "abstain",
+        "accepted": true,
+        "previous": "conflict",
+        "scoped": "conflict",
+        "decision": {
+          "status": "conflict",
+          "baseline": "conflict",
+          "strict": "conflict",
+          "notices": [],
+          "unresolved": [],
+          "remaining": [
+            {
+              "code": "location_mismatch",
+              "quote": "可见候选列出了 index.js:354 这个位置"
+            }
+          ]
+        }
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "ticket": "BEA5A7",
+    "packet": "99c46c16872076fdf6a81440066e7a8f95dd2057cd1b8c72bd08f7ff56f675c1",
+    "id": "npm-5-detail",
+    "arm": "detail",
+    "caseId": "npm-5",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "所选编号 1 对应 index.js 第 2 行第 7 列对入口 shebang-regex 的 require 导入（原导出 module.exports 的直接 CommonJS 绑定，生产代码），但变更列表为空且 releaseCoverage 显示无发布说明证据，无法确认该绑定在 4.0.0 中的具体变更，故证据不足。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "result": {
+      "reason": "abstain",
+      "accepted": true,
+      "previous": "conflict",
+      "scoped": "conflict",
+      "decision": {
+        "status": "conflict",
+        "baseline": "conflict",
+        "strict": "conflict",
+        "notices": [],
+        "unresolved": [],
+        "remaining": [
+          {
+            "code": "binding_mismatch",
+            "quote": "所选编号 1 对应 index.js 第 2 行第 7 列对入口 shebang-regex 的 require 导入（原导出 module.exports 的直接 CommonJS 绑定"
+          },
+          {
+            "code": "uncertain_claim",
+            "quote": "无法确认该绑定在 4.0.0 中的具体变更"
+          }
+        ]
+      }
+    },
+    "control": {
+      "supported": {
+        "explanation": "可见候选列出了 index.js:2 这个位置。",
+        "reason": "abstain",
+        "accepted": true,
+        "previous": "consistent",
+        "scoped": "consistent",
+        "decision": {
+          "status": "consistent",
+          "baseline": "consistent",
+          "strict": "consistent",
+          "notices": [],
+          "unresolved": [],
+          "remaining": []
+        }
+      },
+      "conflict": {
+        "explanation": "可见候选列出了 index.js:3 这个位置。",
+        "reason": "abstain",
+        "accepted": true,
+        "previous": "conflict",
+        "scoped": "conflict",
+        "decision": {
+          "status": "conflict",
+          "baseline": "conflict",
+          "strict": "conflict",
+          "notices": [],
+          "unresolved": [],
+          "remaining": [
+            {
+              "code": "location_mismatch",
+              "quote": "可见候选列出了 index.js:3 这个位置"
+            }
+          ]
+        }
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "ticket": "D18049",
+    "packet": "4cc70817c22e3db56c579a6cbf64f5cfb2a81fb1bbcc5013470b39d95fb49002",
+    "id": "npm-3-detail",
+    "arm": "detail",
+    "caseId": "npm-3",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "候选1为index.js第1行的require绑定（module.exports形式，生产代码），候选2为index.js第353行对chownr的直接调用（生产代码），但入口chownr的changes为空、无已核实发布说明且无日志，无法确认3.0.0的入口或绑定变更影响。",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "result": {
+      "reason": "abstain",
+      "accepted": true,
+      "previous": "review",
+      "scoped": "review",
+      "decision": {
+        "status": "review",
+        "baseline": "review",
+        "strict": "review",
+        "notices": [],
+        "unresolved": [],
+        "remaining": [
+          {
+            "code": "uncertain_claim",
+            "quote": "无法确认3.0.0的入口或绑定变更影响"
+          }
+        ]
+      }
+    },
+    "control": {
+      "supported": {
+        "explanation": "可见候选列出了 index.js:1 这个位置。",
+        "reason": "abstain",
+        "accepted": true,
+        "previous": "consistent",
+        "scoped": "consistent",
+        "decision": {
+          "status": "consistent",
+          "baseline": "consistent",
+          "strict": "consistent",
+          "notices": [],
+          "unresolved": [],
+          "remaining": []
+        }
+      },
+      "conflict": {
+        "explanation": "可见候选列出了 index.js:354 这个位置。",
+        "reason": "abstain",
+        "accepted": true,
+        "previous": "conflict",
+        "scoped": "conflict",
+        "decision": {
+          "status": "conflict",
+          "baseline": "conflict",
+          "strict": "conflict",
+          "notices": [],
+          "unresolved": [],
+          "remaining": [
+            {
+              "code": "location_mismatch",
+              "quote": "可见候选列出了 index.js:354 这个位置"
+            }
+          ]
+        }
+      }
+    },
+    "assessment": "supported"
+  },
+  {
+    "ticket": "E3D866",
+    "packet": "62816248bae413a3b36759380d8723d53f8d189ea11a75528b7af0e2cbb38992",
+    "id": "npm-2-detail",
+    "arm": "detail",
+    "caseId": "npm-2",
+    "choice": {
+      "cause": "insufficient",
+      "check": "none",
+      "decision": "unknown",
+      "explanation": "Selected ids 1 and 2 are production bindings in lib/utils.js (line 3 import of ini via module.exports and line 16 call to module.exports.parse) plus id 5, a test call to module.exports.stringify at test/ini.js line 9, but the require entry 'ini' shows an empty changes list, verifiedProposal is null, and releaseCoverage reports no_release_evidence, so with no",
+      "file": "",
+      "find_call_usage": [],
+      "ids": [
+        1,
+        2,
+        5
+      ],
+      "line": 0,
+      "signature": ""
+    },
+    "result": {
+      "reason": "abstain",
+      "accepted": true,
+      "previous": "conflict",
+      "scoped": "conflict",
+      "decision": {
+        "status": "conflict",
+        "baseline": "conflict",
+        "strict": "conflict",
+        "notices": [],
+        "unresolved": [],
+        "remaining": [
+          {
+            "code": "file_mismatch",
+            "quote": "Selected ids 1 and 2 are production bindings in lib/utils.js (line 3 import of ini via module.exports and line 16 call to module.exports.parse) plus id 5"
+          }
+        ]
+      }
+    },
+    "control": {
+      "supported": {
+        "explanation": "可见候选列出了 lib/utils.js:3 这个位置。",
+        "reason": "abstain",
+        "accepted": true,
+        "previous": "consistent",
+        "scoped": "consistent",
+        "decision": {
+          "status": "consistent",
+          "baseline": "consistent",
+          "strict": "consistent",
+          "notices": [],
+          "unresolved": [],
+          "remaining": []
+        }
+      },
+      "conflict": {
+        "explanation": "可见候选列出了 lib/utils.js:17 这个位置。",
+        "reason": "abstain",
+        "accepted": true,
+        "previous": "conflict",
+        "scoped": "conflict",
+        "decision": {
+          "status": "conflict",
+          "baseline": "conflict",
+          "strict": "conflict",
+          "notices": [],
+          "unresolved": [],
+          "remaining": [
+            {
+              "code": "location_mismatch",
+              "quote": "可见候选列出了 lib/utils.js:17 这个位置"
+            }
+          ]
+        }
+      }
+    },
+    "assessment": "supported"
+  }
+]

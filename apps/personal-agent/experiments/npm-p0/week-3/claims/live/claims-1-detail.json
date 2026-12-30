@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"package_entry\",\"check\":\"none\",\"decision\":\"risk\",\"explanation\":\"所选位置为 1(dist/serializer/index.js:2 从 entities/lib/escape.js 静态导入 escapeText)、3(dist/serializer/index.js:147 对 escapeAttribute 的生产调用)、5(dist/tokenizer/index.js:4 从 entities/lib/decode.js 静态导入 htmlDecodeTree),三者均指向变更清单中标记 subpath_unavailable 的入口,属静态导入/调用层面的证据;因无运行日志,不能断言这些绑定在 6.0.1 中必然加载失败或行为改变,仅表明存在需复核的入口级风险。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,3,5],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 899,
+    "output": 1186,
+    "total": 2085,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 4040,
+  "bodyHash": "e7d4b6244853edcabbf7f104e603a1bf37117fee927db37bcff84a0c84e52941",
+  "strippedHash": "64e8d58c31a8f6e6758d41c8358f7d5461dcd180ce15a6733c2d94fb9944ca25",
+  "bytes": 4901,
+  "ms": 19045
+}

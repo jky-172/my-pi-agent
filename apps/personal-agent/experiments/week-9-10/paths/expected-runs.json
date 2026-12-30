@@ -1,0 +1,102 @@
+[
+  {
+    "caseId": "D01",
+    "strategy": "V1",
+    "runId": "D01-V1"
+  },
+  {
+    "caseId": "D01",
+    "strategy": "V2",
+    "runId": "D01-V2"
+  },
+  {
+    "caseId": "D02",
+    "strategy": "V1",
+    "runId": "D02-V1"
+  },
+  {
+    "caseId": "D02",
+    "strategy": "V2",
+    "runId": "D02-V2"
+  },
+  {
+    "caseId": "D03",
+    "strategy": "V1",
+    "runId": "D03-V1"
+  },
+  {
+    "caseId": "D03",
+    "strategy": "V2",
+    "runId": "D03-V2"
+  },
+  {
+    "caseId": "D04",
+    "strategy": "V1",
+    "runId": "D04-V1"
+  },
+  {
+    "caseId": "D04",
+    "strategy": "V2",
+    "runId": "D04-V2"
+  },
+  {
+    "caseId": "D05",
+    "strategy": "V1",
+    "runId": "D05-V1"
+  },
+  {
+    "caseId": "D05",
+    "strategy": "V2",
+    "runId": "D05-V2"
+  },
+  {
+    "caseId": "D06",
+    "strategy": "V1",
+    "runId": "D06-V1"
+  },
+  {
+    "caseId": "D06",
+    "strategy": "V2",
+    "runId": "D06-V2"
+  },
+  {
+    "caseId": "D07",
+    "strategy": "V1",
+    "runId": "D07-V1"
+  },
+  {
+    "caseId": "D07",
+    "strategy": "V2",
+    "runId": "D07-V2"
+  },
+  {
+    "caseId": "D08",
+    "strategy": "V1",
+    "runId": "D08-V1"
+  },
+  {
+    "caseId": "D08",
+    "strategy": "V2",
+    "runId": "D08-V2"
+  },
+  {
+    "caseId": "D09",
+    "strategy": "V1",
+    "runId": "D09-V1"
+  },
+  {
+    "caseId": "D09",
+    "strategy": "V2",
+    "runId": "D09-V2"
+  },
+  {
+    "caseId": "D10",
+    "strategy": "V1",
+    "runId": "D10-V1"
+  },
+  {
+    "caseId": "D10",
+    "strategy": "V2",
+    "runId": "D10-V2"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"所选编号1与2对应index.js第4行的mimic-response导入绑定及第54行的调用点，均为生产代码中经module.exports的require入口引用，但changes仅列出require入口mimic-response且变更数组为空，且无已核实发布说明，证据不足以归因具体风险。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 545,
+    "output": 892,
+    "total": 1437,
+    "cachedInput": 0,
+    "reasoning": 786
+  },
+  "microCny": 2934,
+  "bodyHash": "83a0397a5a5f737c2158be062ca1f2f857eb77472cd5e5f13a6cbf10b0f0b96b",
+  "strippedHash": "ca3d22ede50012870b2fb275189ebe3c7730e42acf2127a9d807baee4d2eda02",
+  "bytes": 3466,
+  "ms": 15031
+}

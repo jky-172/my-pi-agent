@@ -1,0 +1,2029 @@
+{
+  "consensus": [
+    {
+      "id": "P01",
+      "complete": true,
+      "targets": [
+        {
+          "releaseId": 12821339,
+          "line": 2,
+          "column": 3,
+          "changeType": "breaking",
+          "exportName": null,
+          "importPath": null,
+          "evidenceLevel": "insufficient"
+        }
+      ],
+      "excluded": [],
+      "pending": []
+    },
+    {
+      "id": "P02",
+      "complete": true,
+      "targets": [
+        {
+          "releaseId": 49922523,
+          "line": 4,
+          "column": 3,
+          "changeType": "deprecation",
+          "exportName": "VisitorKeyMap",
+          "importPath": null,
+          "evidenceLevel": "symbol_only"
+        }
+      ],
+      "excluded": [],
+      "pending": []
+    },
+    {
+      "id": "P03",
+      "complete": true,
+      "targets": [
+        {
+          "releaseId": 103630885,
+          "line": 11,
+          "column": 3,
+          "changeType": "removal",
+          "exportName": "escape",
+          "importPath": null,
+          "evidenceLevel": "symbol_only"
+        }
+      ],
+      "excluded": [],
+      "pending": []
+    },
+    {
+      "id": "P04",
+      "complete": true,
+      "targets": [
+        {
+          "releaseId": 35266584,
+          "line": 1,
+          "column": 3,
+          "changeType": "behavior",
+          "exportName": null,
+          "importPath": null,
+          "evidenceLevel": "insufficient"
+        },
+        {
+          "releaseId": 35266584,
+          "line": 2,
+          "column": 3,
+          "changeType": "behavior",
+          "exportName": null,
+          "importPath": null,
+          "evidenceLevel": "insufficient"
+        }
+      ],
+      "excluded": [],
+      "pending": []
+    },
+    {
+      "id": "P05",
+      "complete": true,
+      "targets": [
+        {
+          "releaseId": 139802090,
+          "line": 6,
+          "column": 3,
+          "changeType": "behavior",
+          "exportName": "useDebouncedCallback",
+          "importPath": null,
+          "evidenceLevel": "symbol_only"
+        }
+      ],
+      "excluded": [],
+      "pending": []
+    },
+    {
+      "id": "P06",
+      "complete": true,
+      "targets": [],
+      "excluded": [],
+      "pending": []
+    },
+    {
+      "id": "P07",
+      "complete": true,
+      "targets": [],
+      "excluded": [],
+      "pending": []
+    },
+    {
+      "id": "P08",
+      "complete": true,
+      "targets": [],
+      "excluded": [],
+      "pending": []
+    }
+  ],
+  "before": {
+    "rows": [
+      {
+        "id": "P01",
+        "repository": "nodejs/readable-stream",
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "pending": 0,
+        "observation": {
+          "A": [],
+          "B": [
+            {
+              "changeType": "behavior",
+              "evidenceRef": "r1",
+              "exportName": null,
+              "importPath": null,
+              "releaseId": 12821339,
+              "evidenceSnippet": "* Update to Node 10.10.0 #363"
+            },
+            {
+              "changeType": "breaking",
+              "evidenceRef": "r1",
+              "exportName": null,
+              "importPath": null,
+              "releaseId": 12821339,
+              "evidenceSnippet": "* Added Node >= 6 to package.json #362  "
+            }
+          ],
+          "C": [],
+          "independent": [],
+          "coverage": {
+            "reviewed": [
+              "r1"
+            ],
+            "missing": [],
+            "unknown": [],
+            "duplicate": [],
+            "complete": true,
+            "omitted": [],
+            "outcome": "unverified"
+          },
+          "issues": [
+            "unverified_change",
+            "unverified_change"
+          ],
+          "upstreamIssues": [
+            "unverified_change",
+            "unverified_change"
+          ]
+        },
+        "A": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": null,
+          "recall": 0,
+          "f1": 0,
+          "fnr": 1,
+          "fpr": null,
+          "marks": [],
+          "missed": [
+            0
+          ],
+          "unscored": 0
+        },
+        "B": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1,
+          "f1": 0.6666666666666666,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "fp",
+              "reason": "extra",
+              "target": null
+            },
+            {
+              "index": 1,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "C": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": null,
+          "recall": 0,
+          "f1": 0,
+          "fnr": 1,
+          "fpr": null,
+          "marks": [],
+          "missed": [
+            0
+          ],
+          "unscored": 0
+        },
+        "effect": {
+          "addedByModel": [
+            0
+          ],
+          "retained": [],
+          "lost": [
+            0
+          ],
+          "wrongRemoved": 1,
+          "wrongIntroduced": 0,
+          "falseRejectionRate": 1,
+          "eliminationRate": 1
+        }
+      },
+      {
+        "id": "P02",
+        "repository": "graphql/graphql-js",
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "pending": 0,
+        "observation": {
+          "A": [],
+          "B": [
+            {
+              "changeType": "deprecation",
+              "evidenceRef": "r1",
+              "exportName": "VisitorKeyMap",
+              "importPath": null,
+              "releaseId": 49922523,
+              "evidenceSnippet": "* [#3267](https://github.com/graphql/graphql-js/pull/3267) Depreacate 'VisitorKeyMap' and backported 'ASTVisitorKeyMap' type ([@IvanGoncharov](https://github.com/IvanGoncharov))"
+            }
+          ],
+          "C": [],
+          "independent": [],
+          "coverage": {
+            "reviewed": [
+              "r1"
+            ],
+            "missing": [],
+            "unknown": [],
+            "duplicate": [],
+            "complete": true,
+            "omitted": [],
+            "outcome": "unverified"
+          },
+          "issues": [
+            "unverified_change"
+          ],
+          "upstreamIssues": [
+            "unverified_change"
+          ]
+        },
+        "A": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": null,
+          "recall": 0,
+          "f1": 0,
+          "fnr": 1,
+          "fpr": null,
+          "marks": [],
+          "missed": [
+            0
+          ],
+          "unscored": 0
+        },
+        "B": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "C": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": null,
+          "recall": 0,
+          "f1": 0,
+          "fnr": 1,
+          "fpr": null,
+          "marks": [],
+          "missed": [
+            0
+          ],
+          "unscored": 0
+        },
+        "effect": {
+          "addedByModel": [
+            0
+          ],
+          "retained": [],
+          "lost": [
+            0
+          ],
+          "wrongRemoved": 0,
+          "wrongIntroduced": 0,
+          "falseRejectionRate": 1,
+          "eliminationRate": null
+        }
+      },
+      {
+        "id": "P03",
+        "repository": "markedjs/marked-highlight",
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "pending": 0,
+        "observation": {
+          "A": [
+            {
+              "releaseId": 103630885,
+              "sourceLocation": {
+                "line": 11,
+                "column": 3
+              },
+              "evidenceSnippet": "Remove `escape` export",
+              "changeType": "removal",
+              "evidenceLevel": "insufficient",
+              "reason": "ambiguous_scope"
+            }
+          ],
+          "B": [
+            {
+              "changeType": "removal",
+              "evidenceRef": "r1",
+              "exportName": "escape",
+              "importPath": null,
+              "releaseId": 103630885,
+              "evidenceSnippet": "* Remove `escape` export"
+            }
+          ],
+          "C": [
+            {
+              "releaseId": 103630885,
+              "sourceLocation": {
+                "line": 11,
+                "column": 3
+              },
+              "evidenceSnippet": "Remove `escape` export",
+              "changeType": "removal",
+              "exportName": "escape",
+              "evidenceLevel": "symbol_only",
+              "reason": "missing_import_path"
+            }
+          ],
+          "independent": [],
+          "coverage": {
+            "reviewed": [
+              "r1"
+            ],
+            "missing": [],
+            "unknown": [],
+            "duplicate": [],
+            "complete": true,
+            "omitted": [],
+            "outcome": "candidates"
+          },
+          "issues": [
+            "missing_usage_query"
+          ],
+          "upstreamIssues": []
+        },
+        "A": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "fnr": 1,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "fp",
+              "reason": "wrong_fields",
+              "target": null
+            }
+          ],
+          "missed": [
+            0
+          ],
+          "unscored": 0
+        },
+        "B": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "C": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "effect": {
+          "addedByModel": [
+            0
+          ],
+          "retained": [
+            0
+          ],
+          "lost": [],
+          "wrongRemoved": 0,
+          "wrongIntroduced": 0,
+          "falseRejectionRate": 0,
+          "eliminationRate": null
+        }
+      },
+      {
+        "id": "P04",
+        "repository": "cheeriojs/cheerio",
+        "status": "completed",
+        "reason": null,
+        "planned": 2,
+        "pending": 0,
+        "observation": {
+          "A": [],
+          "B": [
+            {
+              "changeType": "behavior",
+              "evidenceRef": "r1",
+              "exportName": null,
+              "importPath": null,
+              "releaseId": 35266584,
+              "evidenceSnippet": "- Fixed before(...) & after(...) if there is no parent (Closes Issue: #2)"
+            },
+            {
+              "changeType": "behavior",
+              "evidenceRef": "r1",
+              "exportName": null,
+              "importPath": null,
+              "releaseId": 35266584,
+              "evidenceSnippet": "- Comments now rendered correctly (Closes Issue: #5)"
+            }
+          ],
+          "C": [
+            {
+              "releaseId": 35266584,
+              "sourceLocation": {
+                "line": 1,
+                "column": 3
+              },
+              "evidenceSnippet": "Fixed before(...) & after(...) if there is no parent (Closes Issue: #2)",
+              "changeType": "behavior",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name"
+            },
+            {
+              "releaseId": 35266584,
+              "sourceLocation": {
+                "line": 2,
+                "column": 3
+              },
+              "evidenceSnippet": "Comments now rendered correctly (Closes Issue: #5)",
+              "changeType": "behavior",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name"
+            }
+          ],
+          "independent": [],
+          "coverage": {
+            "reviewed": [
+              "r1"
+            ],
+            "missing": [],
+            "unknown": [],
+            "duplicate": [],
+            "complete": true,
+            "omitted": [],
+            "outcome": "candidates"
+          },
+          "issues": [],
+          "upstreamIssues": []
+        },
+        "A": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": null,
+          "recall": 0,
+          "f1": 0,
+          "fnr": 1,
+          "fpr": null,
+          "marks": [],
+          "missed": [
+            0,
+            1
+          ],
+          "unscored": 0
+        },
+        "B": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            },
+            {
+              "index": 1,
+              "result": "tp",
+              "reason": "exact",
+              "target": 1
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "C": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            },
+            {
+              "index": 1,
+              "result": "tp",
+              "reason": "exact",
+              "target": 1
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "effect": {
+          "addedByModel": [
+            0,
+            1
+          ],
+          "retained": [
+            0,
+            1
+          ],
+          "lost": [],
+          "wrongRemoved": 0,
+          "wrongIntroduced": 0,
+          "falseRejectionRate": 0,
+          "eliminationRate": null
+        }
+      },
+      {
+        "id": "P05",
+        "repository": "react-hookz/web",
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "pending": 0,
+        "observation": {
+          "A": [],
+          "B": [
+            {
+              "changeType": "behavior",
+              "evidenceRef": "r1",
+              "exportName": "useDebouncedCallback",
+              "importPath": null,
+              "releaseId": 139802090,
+              "evidenceSnippet": "* **useDebouncedCallback:** make invoked function to be updated with deps ([#1510](https://github.com/react-hookz/web/issues/1510)) ([12658ee](https://github.com/react-hookz/web/commit/12658ee8176fca60b212af6a1f935f9975239ed1)), closes [#1357](https://github.com/react-hookz/web/issues/1357)"
+            }
+          ],
+          "C": [],
+          "independent": [],
+          "coverage": {
+            "reviewed": [
+              "r1"
+            ],
+            "missing": [],
+            "unknown": [],
+            "duplicate": [],
+            "complete": true,
+            "omitted": [],
+            "outcome": "unverified"
+          },
+          "issues": [
+            "unverified_change"
+          ],
+          "upstreamIssues": [
+            "unverified_change"
+          ]
+        },
+        "A": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": null,
+          "recall": 0,
+          "f1": 0,
+          "fnr": 1,
+          "fpr": null,
+          "marks": [],
+          "missed": [
+            0
+          ],
+          "unscored": 0
+        },
+        "B": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "C": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": null,
+          "recall": 0,
+          "f1": 0,
+          "fnr": 1,
+          "fpr": null,
+          "marks": [],
+          "missed": [
+            0
+          ],
+          "unscored": 0
+        },
+        "effect": {
+          "addedByModel": [
+            0
+          ],
+          "retained": [],
+          "lost": [
+            0
+          ],
+          "wrongRemoved": 0,
+          "wrongIntroduced": 0,
+          "falseRejectionRate": 1,
+          "eliminationRate": null
+        }
+      },
+      {
+        "id": "P06",
+        "repository": "recharts/recharts",
+        "status": "completed",
+        "reason": null,
+        "planned": 0,
+        "pending": 0,
+        "observation": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "independent": [],
+          "coverage": {
+            "reviewed": [
+              "r1"
+            ],
+            "missing": [],
+            "unknown": [],
+            "duplicate": [],
+            "complete": true,
+            "omitted": [],
+            "outcome": "empty"
+          },
+          "issues": [],
+          "upstreamIssues": []
+        },
+        "A": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "B": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "C": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "effect": {
+          "addedByModel": [],
+          "retained": [],
+          "lost": [],
+          "wrongRemoved": 0,
+          "wrongIntroduced": 0,
+          "falseRejectionRate": null,
+          "eliminationRate": null
+        }
+      },
+      {
+        "id": "P07",
+        "repository": "fastify/fastify-cors",
+        "status": "completed",
+        "reason": null,
+        "planned": 0,
+        "pending": 0,
+        "observation": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "independent": [],
+          "coverage": {
+            "reviewed": [
+              "r1"
+            ],
+            "missing": [],
+            "unknown": [],
+            "duplicate": [],
+            "complete": true,
+            "omitted": [],
+            "outcome": "empty"
+          },
+          "issues": [],
+          "upstreamIssues": []
+        },
+        "A": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "B": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "C": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "effect": {
+          "addedByModel": [],
+          "retained": [],
+          "lost": [],
+          "wrongRemoved": 0,
+          "wrongIntroduced": 0,
+          "falseRejectionRate": null,
+          "eliminationRate": null
+        }
+      },
+      {
+        "id": "P08",
+        "repository": "postcss/postcss-load-config",
+        "status": "completed",
+        "reason": null,
+        "planned": 0,
+        "pending": 0,
+        "observation": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "independent": [],
+          "coverage": {
+            "reviewed": [
+              "r1"
+            ],
+            "missing": [],
+            "unknown": [],
+            "duplicate": [],
+            "complete": true,
+            "omitted": [],
+            "outcome": "empty"
+          },
+          "issues": [],
+          "upstreamIssues": []
+        },
+        "A": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "B": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "C": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "effect": {
+          "addedByModel": [],
+          "retained": [],
+          "lost": [],
+          "wrongRemoved": 0,
+          "wrongIntroduced": 0,
+          "falseRejectionRate": null,
+          "eliminationRate": null
+        }
+      }
+    ],
+    "arms": [
+      {
+        "arm": "A",
+        "inputs": 8,
+        "valid": 8,
+        "tp": 0,
+        "fp": 1,
+        "fn": 6,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "fnr": 1,
+        "fpr": null,
+        "unscored": 0,
+        "negatives": 3,
+        "validNegatives": 3,
+        "falseAlarms": 0
+      },
+      {
+        "arm": "B",
+        "inputs": 8,
+        "valid": 8,
+        "tp": 6,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.8571428571428571,
+        "recall": 1,
+        "f1": 0.9230769230769231,
+        "fnr": 0,
+        "fpr": null,
+        "unscored": 0,
+        "negatives": 3,
+        "validNegatives": 3,
+        "falseAlarms": 0
+      },
+      {
+        "arm": "C",
+        "inputs": 8,
+        "valid": 8,
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "fnr": 0.5,
+        "fpr": null,
+        "unscored": 0,
+        "negatives": 3,
+        "validNegatives": 3,
+        "falseAlarms": 0
+      }
+    ],
+    "lost": 3,
+    "falseRejectionRate": 0.5
+  },
+  "after": {
+    "rows": [
+      {
+        "id": "P01",
+        "repository": "nodejs/readable-stream",
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "pending": 0,
+        "observation": {
+          "A": [],
+          "B": [
+            {
+              "changeType": "behavior",
+              "evidenceRef": "r1",
+              "exportName": null,
+              "importPath": null,
+              "releaseId": 12821339,
+              "evidenceSnippet": "* Update to Node 10.10.0 #363"
+            },
+            {
+              "changeType": "breaking",
+              "evidenceRef": "r1",
+              "exportName": null,
+              "importPath": null,
+              "releaseId": 12821339,
+              "evidenceSnippet": "* Added Node >= 6 to package.json #362  "
+            }
+          ],
+          "C": [],
+          "independent": [],
+          "coverage": {
+            "reviewed": [
+              "r1"
+            ],
+            "missing": [],
+            "unknown": [],
+            "duplicate": [],
+            "complete": true,
+            "omitted": [],
+            "outcome": "unverified"
+          },
+          "issues": [
+            "unverified_change",
+            "unverified_change"
+          ],
+          "upstreamIssues": [
+            "unverified_change",
+            "unverified_change"
+          ]
+        },
+        "A": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": null,
+          "recall": 0,
+          "f1": 0,
+          "fnr": 1,
+          "fpr": null,
+          "marks": [],
+          "missed": [
+            0
+          ],
+          "unscored": 0
+        },
+        "B": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1,
+          "f1": 0.6666666666666666,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "fp",
+              "reason": "extra",
+              "target": null
+            },
+            {
+              "index": 1,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "C": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": null,
+          "recall": 0,
+          "f1": 0,
+          "fnr": 1,
+          "fpr": null,
+          "marks": [],
+          "missed": [
+            0
+          ],
+          "unscored": 0
+        },
+        "effect": {
+          "addedByModel": [
+            0
+          ],
+          "retained": [],
+          "lost": [
+            0
+          ],
+          "wrongRemoved": 1,
+          "wrongIntroduced": 0,
+          "falseRejectionRate": 1,
+          "eliminationRate": 1
+        }
+      },
+      {
+        "id": "P02",
+        "repository": "graphql/graphql-js",
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "pending": 0,
+        "observation": {
+          "A": [],
+          "B": [
+            {
+              "changeType": "deprecation",
+              "evidenceRef": "r1",
+              "exportName": "VisitorKeyMap",
+              "importPath": null,
+              "releaseId": 49922523,
+              "evidenceSnippet": "* [#3267](https://github.com/graphql/graphql-js/pull/3267) Depreacate 'VisitorKeyMap' and backported 'ASTVisitorKeyMap' type ([@IvanGoncharov](https://github.com/IvanGoncharov))"
+            }
+          ],
+          "C": [],
+          "independent": [],
+          "coverage": {
+            "reviewed": [
+              "r1"
+            ],
+            "missing": [],
+            "unknown": [],
+            "duplicate": [],
+            "complete": true,
+            "omitted": [],
+            "outcome": "unverified"
+          },
+          "issues": [
+            "unverified_change"
+          ],
+          "upstreamIssues": [
+            "unverified_change"
+          ]
+        },
+        "A": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": null,
+          "recall": 0,
+          "f1": 0,
+          "fnr": 1,
+          "fpr": null,
+          "marks": [],
+          "missed": [
+            0
+          ],
+          "unscored": 0
+        },
+        "B": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "C": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": null,
+          "recall": 0,
+          "f1": 0,
+          "fnr": 1,
+          "fpr": null,
+          "marks": [],
+          "missed": [
+            0
+          ],
+          "unscored": 0
+        },
+        "effect": {
+          "addedByModel": [
+            0
+          ],
+          "retained": [],
+          "lost": [
+            0
+          ],
+          "wrongRemoved": 0,
+          "wrongIntroduced": 0,
+          "falseRejectionRate": 1,
+          "eliminationRate": null
+        }
+      },
+      {
+        "id": "P03",
+        "repository": "markedjs/marked-highlight",
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "pending": 0,
+        "observation": {
+          "A": [
+            {
+              "releaseId": 103630885,
+              "sourceLocation": {
+                "line": 11,
+                "column": 3
+              },
+              "evidenceSnippet": "Remove `escape` export",
+              "changeType": "removal",
+              "evidenceLevel": "insufficient",
+              "reason": "ambiguous_scope"
+            }
+          ],
+          "B": [
+            {
+              "changeType": "removal",
+              "evidenceRef": "r1",
+              "exportName": "escape",
+              "importPath": null,
+              "releaseId": 103630885,
+              "evidenceSnippet": "* Remove `escape` export"
+            }
+          ],
+          "C": [
+            {
+              "releaseId": 103630885,
+              "sourceLocation": {
+                "line": 11,
+                "column": 3
+              },
+              "evidenceSnippet": "Remove `escape` export",
+              "changeType": "removal",
+              "exportName": "escape",
+              "evidenceLevel": "symbol_only",
+              "reason": "missing_import_path"
+            }
+          ],
+          "independent": [],
+          "coverage": {
+            "reviewed": [
+              "r1"
+            ],
+            "missing": [],
+            "unknown": [],
+            "duplicate": [],
+            "complete": true,
+            "omitted": [],
+            "outcome": "candidates"
+          },
+          "issues": [
+            "missing_usage_query"
+          ],
+          "upstreamIssues": []
+        },
+        "A": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "fnr": 1,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "fp",
+              "reason": "wrong_fields",
+              "target": null
+            }
+          ],
+          "missed": [
+            0
+          ],
+          "unscored": 0
+        },
+        "B": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "C": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "effect": {
+          "addedByModel": [
+            0
+          ],
+          "retained": [
+            0
+          ],
+          "lost": [],
+          "wrongRemoved": 0,
+          "wrongIntroduced": 0,
+          "falseRejectionRate": 0,
+          "eliminationRate": null
+        }
+      },
+      {
+        "id": "P04",
+        "repository": "cheeriojs/cheerio",
+        "status": "completed",
+        "reason": null,
+        "planned": 2,
+        "pending": 0,
+        "observation": {
+          "A": [],
+          "B": [
+            {
+              "changeType": "behavior",
+              "evidenceRef": "r1",
+              "exportName": null,
+              "importPath": null,
+              "releaseId": 35266584,
+              "evidenceSnippet": "- Fixed before(...) & after(...) if there is no parent (Closes Issue: #2)"
+            },
+            {
+              "changeType": "behavior",
+              "evidenceRef": "r1",
+              "exportName": null,
+              "importPath": null,
+              "releaseId": 35266584,
+              "evidenceSnippet": "- Comments now rendered correctly (Closes Issue: #5)"
+            }
+          ],
+          "C": [
+            {
+              "releaseId": 35266584,
+              "sourceLocation": {
+                "line": 1,
+                "column": 3
+              },
+              "evidenceSnippet": "Fixed before(...) & after(...) if there is no parent (Closes Issue: #2)",
+              "changeType": "behavior",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name"
+            },
+            {
+              "releaseId": 35266584,
+              "sourceLocation": {
+                "line": 2,
+                "column": 3
+              },
+              "evidenceSnippet": "Comments now rendered correctly (Closes Issue: #5)",
+              "changeType": "behavior",
+              "evidenceLevel": "insufficient",
+              "reason": "missing_export_name"
+            }
+          ],
+          "independent": [],
+          "coverage": {
+            "reviewed": [
+              "r1"
+            ],
+            "missing": [],
+            "unknown": [],
+            "duplicate": [],
+            "complete": true,
+            "omitted": [],
+            "outcome": "candidates"
+          },
+          "issues": [],
+          "upstreamIssues": []
+        },
+        "A": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": null,
+          "recall": 0,
+          "f1": 0,
+          "fnr": 1,
+          "fpr": null,
+          "marks": [],
+          "missed": [
+            0,
+            1
+          ],
+          "unscored": 0
+        },
+        "B": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            },
+            {
+              "index": 1,
+              "result": "tp",
+              "reason": "exact",
+              "target": 1
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "C": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            },
+            {
+              "index": 1,
+              "result": "tp",
+              "reason": "exact",
+              "target": 1
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "effect": {
+          "addedByModel": [
+            0,
+            1
+          ],
+          "retained": [
+            0,
+            1
+          ],
+          "lost": [],
+          "wrongRemoved": 0,
+          "wrongIntroduced": 0,
+          "falseRejectionRate": 0,
+          "eliminationRate": null
+        }
+      },
+      {
+        "id": "P05",
+        "repository": "react-hookz/web",
+        "status": "completed",
+        "reason": null,
+        "planned": 1,
+        "pending": 0,
+        "observation": {
+          "A": [],
+          "B": [
+            {
+              "changeType": "behavior",
+              "evidenceRef": "r1",
+              "exportName": "useDebouncedCallback",
+              "importPath": null,
+              "releaseId": 139802090,
+              "evidenceSnippet": "* **useDebouncedCallback:** make invoked function to be updated with deps ([#1510](https://github.com/react-hookz/web/issues/1510)) ([12658ee](https://github.com/react-hookz/web/commit/12658ee8176fca60b212af6a1f935f9975239ed1)), closes [#1357](https://github.com/react-hookz/web/issues/1357)"
+            }
+          ],
+          "C": [],
+          "independent": [],
+          "coverage": {
+            "reviewed": [
+              "r1"
+            ],
+            "missing": [],
+            "unknown": [],
+            "duplicate": [],
+            "complete": true,
+            "omitted": [],
+            "outcome": "unverified"
+          },
+          "issues": [
+            "unverified_change"
+          ],
+          "upstreamIssues": [
+            "unverified_change"
+          ]
+        },
+        "A": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": null,
+          "recall": 0,
+          "f1": 0,
+          "fnr": 1,
+          "fpr": null,
+          "marks": [],
+          "missed": [
+            0
+          ],
+          "unscored": 0
+        },
+        "B": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "fnr": 0,
+          "fpr": null,
+          "marks": [
+            {
+              "index": 0,
+              "result": "tp",
+              "reason": "exact",
+              "target": 0
+            }
+          ],
+          "missed": [],
+          "unscored": 0
+        },
+        "C": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": null,
+          "recall": 0,
+          "f1": 0,
+          "fnr": 1,
+          "fpr": null,
+          "marks": [],
+          "missed": [
+            0
+          ],
+          "unscored": 0
+        },
+        "effect": {
+          "addedByModel": [
+            0
+          ],
+          "retained": [],
+          "lost": [
+            0
+          ],
+          "wrongRemoved": 0,
+          "wrongIntroduced": 0,
+          "falseRejectionRate": 1,
+          "eliminationRate": null
+        }
+      },
+      {
+        "id": "P06",
+        "repository": "recharts/recharts",
+        "status": "completed",
+        "reason": null,
+        "planned": 0,
+        "pending": 0,
+        "observation": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "independent": [],
+          "coverage": {
+            "reviewed": [
+              "r1"
+            ],
+            "missing": [],
+            "unknown": [],
+            "duplicate": [],
+            "complete": true,
+            "omitted": [],
+            "outcome": "empty"
+          },
+          "issues": [],
+          "upstreamIssues": []
+        },
+        "A": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "B": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "C": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "effect": {
+          "addedByModel": [],
+          "retained": [],
+          "lost": [],
+          "wrongRemoved": 0,
+          "wrongIntroduced": 0,
+          "falseRejectionRate": null,
+          "eliminationRate": null
+        }
+      },
+      {
+        "id": "P07",
+        "repository": "fastify/fastify-cors",
+        "status": "completed",
+        "reason": null,
+        "planned": 0,
+        "pending": 0,
+        "observation": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "independent": [],
+          "coverage": {
+            "reviewed": [
+              "r1"
+            ],
+            "missing": [],
+            "unknown": [],
+            "duplicate": [],
+            "complete": true,
+            "omitted": [],
+            "outcome": "empty"
+          },
+          "issues": [],
+          "upstreamIssues": []
+        },
+        "A": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "B": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "C": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "effect": {
+          "addedByModel": [],
+          "retained": [],
+          "lost": [],
+          "wrongRemoved": 0,
+          "wrongIntroduced": 0,
+          "falseRejectionRate": null,
+          "eliminationRate": null
+        }
+      },
+      {
+        "id": "P08",
+        "repository": "postcss/postcss-load-config",
+        "status": "completed",
+        "reason": null,
+        "planned": 0,
+        "pending": 0,
+        "observation": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "independent": [],
+          "coverage": {
+            "reviewed": [
+              "r1"
+            ],
+            "missing": [],
+            "unknown": [],
+            "duplicate": [],
+            "complete": true,
+            "omitted": [],
+            "outcome": "empty"
+          },
+          "issues": [],
+          "upstreamIssues": []
+        },
+        "A": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "B": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "C": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "fnr": null,
+          "fpr": null,
+          "marks": [],
+          "missed": [],
+          "unscored": 0
+        },
+        "effect": {
+          "addedByModel": [],
+          "retained": [],
+          "lost": [],
+          "wrongRemoved": 0,
+          "wrongIntroduced": 0,
+          "falseRejectionRate": null,
+          "eliminationRate": null
+        }
+      }
+    ],
+    "arms": [
+      {
+        "arm": "A",
+        "inputs": 8,
+        "valid": 8,
+        "tp": 0,
+        "fp": 1,
+        "fn": 6,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "fnr": 1,
+        "fpr": null,
+        "unscored": 0,
+        "negatives": 3,
+        "validNegatives": 3,
+        "falseAlarms": 0
+      },
+      {
+        "arm": "B",
+        "inputs": 8,
+        "valid": 8,
+        "tp": 6,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.8571428571428571,
+        "recall": 1,
+        "f1": 0.9230769230769231,
+        "fnr": 0,
+        "fpr": null,
+        "unscored": 0,
+        "negatives": 3,
+        "validNegatives": 3,
+        "falseAlarms": 0
+      },
+      {
+        "arm": "C",
+        "inputs": 8,
+        "valid": 8,
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "fnr": 0.5,
+        "fpr": null,
+        "unscored": 0,
+        "negatives": 3,
+        "validNegatives": 3,
+        "falseAlarms": 0
+      }
+    ],
+    "lost": 3,
+    "falseRejectionRate": 0.5
+  },
+  "sensitivity": {
+    "first": {
+      "arms": [
+        {
+          "arm": "A",
+          "inputs": 8,
+          "valid": 8,
+          "tp": 0,
+          "fp": 1,
+          "fn": 6,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "fnr": 1,
+          "fpr": null,
+          "unscored": 0,
+          "negatives": 3,
+          "validNegatives": 3,
+          "falseAlarms": 0
+        },
+        {
+          "arm": "B",
+          "inputs": 8,
+          "valid": 8,
+          "tp": 6,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.8571428571428571,
+          "recall": 1,
+          "f1": 0.9230769230769231,
+          "fnr": 0,
+          "fpr": null,
+          "unscored": 0,
+          "negatives": 3,
+          "validNegatives": 3,
+          "falseAlarms": 0
+        },
+        {
+          "arm": "C",
+          "inputs": 8,
+          "valid": 8,
+          "tp": 3,
+          "fp": 0,
+          "fn": 3,
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "fnr": 0.5,
+          "fpr": null,
+          "unscored": 0,
+          "negatives": 3,
+          "validNegatives": 3,
+          "falseAlarms": 0
+        }
+      ],
+      "lost": 3,
+      "falseRejectionRate": 0.5
+    },
+    "second": {
+      "arms": [
+        {
+          "arm": "A",
+          "inputs": 8,
+          "valid": 8,
+          "tp": 0,
+          "fp": 1,
+          "fn": 6,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "fnr": 1,
+          "fpr": null,
+          "unscored": 0,
+          "negatives": 3,
+          "validNegatives": 3,
+          "falseAlarms": 0
+        },
+        {
+          "arm": "B",
+          "inputs": 8,
+          "valid": 8,
+          "tp": 6,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.8571428571428571,
+          "recall": 1,
+          "f1": 0.9230769230769231,
+          "fnr": 0,
+          "fpr": null,
+          "unscored": 0,
+          "negatives": 3,
+          "validNegatives": 3,
+          "falseAlarms": 0
+        },
+        {
+          "arm": "C",
+          "inputs": 8,
+          "valid": 8,
+          "tp": 3,
+          "fp": 0,
+          "fn": 3,
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "fnr": 0.5,
+          "fpr": null,
+          "unscored": 0,
+          "negatives": 3,
+          "validNegatives": 3,
+          "falseAlarms": 0
+        }
+      ],
+      "lost": 3,
+      "falseRejectionRate": 0.5
+    }
+  }
+}

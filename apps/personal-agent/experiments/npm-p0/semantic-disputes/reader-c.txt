@@ -1,0 +1,15 @@
+G012 5:behavior:waitFor 6:behavior | onTimeout 打印出错时清理 waitFor 定时器，TextInput 的 change 事件补上 selection。
+G014 3:behavior | 明确改进名称计算结果的准确性，未给出具体输入。
+G046 4:behavior | 修复自定义动作的可变参数调用，run 的调整明确列为内部改动。
+G053 - | 仅向配置 schema 增加字段，未说明此前有何校验错误。
+G055 3:behavior:LegacyESLint | 明确修正点名的 LegacyESLint 类型，未给出入口。
+G073 1:behavior 2:breaking | 不再使用可能过期的样式缓存值，停止支持 IE。
+G098 2:behavior 3:behavior 4:breaking | 修复部分特殊编码 URL 的解析，邮箱解析结果排除端口，接口和插件要求版本精确匹配。
+G106 3:breaking | 浏览器端切换到 ES 模块，改变模块加载要求。
+G116 3:removal 5:behavior | 移除已弃用的 prop types，修复 react-native-web 上 setNativeProps 无法调用的错误，实例方法不作导出。
+G122 3:breaking | 将 Vite 新列为对等依赖，增加宿主依赖要求，类型改进未说明具体影响。
+G137 1:behavior | 回退时改由 Mutation Events 触发，取代长轮询。
+G154 - | 新增高亮功能，按现有 React 18 支持下限构建声明并补测试，未说明消费者要求变化。
+G160 - | 仅说明为严格导入调整模块解析配置，未说明具体故障或新增的使用要求。
+G164 3:behavior | 更正错误标注，使选项可省略，句首 Options 不足以确认是命名导出。
+G169 1:behavior | 找不到平台工具时给出友好提示并避免崩溃，属于同一条件下的一项修复。

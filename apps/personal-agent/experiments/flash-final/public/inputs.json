@@ -1,0 +1,130 @@
+[
+  {
+    "id": "P01",
+    "packageName": "p-limit",
+    "installedVersion": "3.1.0",
+    "targetVersion": "4.0.0",
+    "repository": "sindresorhus/p-limit",
+    "release": {
+      "releaseId": 47781036,
+      "tagName": "v4.0.0",
+      "releaseUrl": "https://github.com/sindresorhus/p-limit/releases/tag/v4.0.0",
+      "rawBody": "### Breaking\r\n\r\n- Require Node.js 12.20  9e08401\r\n- This package is now pure ESM. Please [read this](https://gist.github.com/sindresorhus/a39789f98801d908bbc7ff3ecc99d99c).\r\n\r\nhttps://github.com/sindresorhus/p-limit/compare/v3.1.0...v4.0.0",
+      "publishedAt": "2021-08-12T23:58:38Z",
+      "collectedAt": "2026-12-16T06:25:12.241Z",
+      "repository": "sindresorhus/p-limit"
+    }
+  },
+  {
+    "id": "P02",
+    "packageName": "ansi-styles",
+    "installedVersion": "6.2.3",
+    "targetVersion": "7.0.0",
+    "repository": "chalk/ansi-styles",
+    "release": {
+      "releaseId": 360044827,
+      "tagName": "v7.0.0",
+      "releaseUrl": "https://github.com/chalk/ansi-styles/releases/tag/v7.0.0",
+      "rawBody": "### Breaking\r\n\r\n- Require Node.js 22  802582c\r\n\r\n### Improvements\r\n\r\n- Add extended underline styles and underline colors  af41a9e\r\n\r\n---\r\n\r\nhttps://github.com/chalk/ansi-styles/compare/v6.2.3...v7.0.0",
+      "publishedAt": "2026-07-26T14:57:49Z",
+      "collectedAt": "2026-12-16T06:25:12.994Z",
+      "repository": "chalk/ansi-styles"
+    }
+  },
+  {
+    "id": "P03",
+    "packageName": "node-fetch",
+    "installedVersion": "2.6.12",
+    "targetVersion": "2.6.13",
+    "repository": "node-fetch/node-fetch",
+    "release": {
+      "releaseId": 117815264,
+      "tagName": "v2.6.13",
+      "releaseUrl": "https://github.com/node-fetch/node-fetch/releases/tag/v2.6.13",
+      "rawBody": "## [2.6.13](https://github.com/bitinn/node-fetch/compare/v2.6.12...v2.6.13) (2023-08-18)\n\n\n### Bug Fixes\n\n* Remove the default connection close header ([#1765](https://github.com/bitinn/node-fetch/issues/1765)) ([65ae25a](https://github.com/bitinn/node-fetch/commit/65ae25a1da2834b046c218685f2085a06f679492)), closes [#1735](https://github.com/bitinn/node-fetch/issues/1735) [#1473](https://github.com/bitinn/node-fetch/issues/1473) [#1736](https://github.com/bitinn/node-fetch/issues/1736)\n\n\n\n",
+      "publishedAt": "2023-08-18T20:24:18Z",
+      "collectedAt": "2026-12-16T06:25:26.081Z",
+      "repository": "node-fetch/node-fetch"
+    }
+  },
+  {
+    "id": "P04",
+    "packageName": "nanoid",
+    "installedVersion": "5.1.16",
+    "targetVersion": "6.0.0",
+    "repository": "ai/nanoid",
+    "release": {
+      "releaseId": 352778595,
+      "tagName": "6.0.0",
+      "releaseUrl": "https://github.com/ai/nanoid/releases/tag/6.0.0",
+      "rawBody": "- Made `nanoid()` and `customAlphabet()` 4 times faster (by @orhanayd).\n- Removed Node.js 18 and 20 support.",
+      "publishedAt": "2026-07-12T15:10:46Z",
+      "collectedAt": "2026-12-16T06:25:13.917Z",
+      "repository": "ai/nanoid"
+    }
+  },
+  {
+    "id": "P05",
+    "packageName": "marked",
+    "installedVersion": "18.0.7",
+    "targetVersion": "18.0.8",
+    "repository": "markedjs/marked",
+    "release": {
+      "releaseId": 364604059,
+      "tagName": "v18.0.8",
+      "releaseUrl": "https://github.com/markedjs/marked/releases/tag/v18.0.8",
+      "rawBody": "## [18.0.8](https://github.com/markedjs/marked/compare/v18.0.7...v18.0.8) (2026-08-04)\n\n\n### Bug Fixes\n\n* fall back to default checkbox renderer when extension returns false ([#4023](https://github.com/markedjs/marked/issues/4023)) ([e1b6139](https://github.com/markedjs/marked/commit/e1b6139fec38345460f0df901723d8cdbade4fbf))\n\n\n\n",
+      "publishedAt": "2026-08-04T03:28:48Z",
+      "collectedAt": "2026-12-16T06:25:14.782Z",
+      "repository": "markedjs/marked"
+    }
+  },
+  {
+    "id": "P06",
+    "packageName": "clsx",
+    "installedVersion": "1.0.1",
+    "targetVersion": "1.0.2",
+    "repository": "lukeed/clsx",
+    "release": {
+      "releaseId": 15340332,
+      "tagName": "v1.0.2",
+      "releaseUrl": "https://github.com/lukeed/clsx/releases/tag/v1.0.2",
+      "rawBody": "## Patches\r\n\r\n- Allow `undefined` in TypeScript definitions (#6): af56fa4\r\n    _Thank you @chulanovskyi!_",
+      "publishedAt": "2019-02-03T20:40:59Z",
+      "collectedAt": "2026-12-16T06:25:15.185Z",
+      "repository": "lukeed/clsx"
+    }
+  },
+  {
+    "id": "P07",
+    "packageName": "commander",
+    "installedVersion": "13.0.0",
+    "targetVersion": "13.1.0",
+    "repository": "tj/commander.js",
+    "release": {
+      "releaseId": 195732962,
+      "tagName": "v13.1.0",
+      "releaseUrl": "https://github.com/tj/commander.js/releases/tag/v13.1.0",
+      "rawBody": "### Added\r\n\r\n- support a pair of long option flags to allow a memorable shortened flag, like `.option('--ws, --workspace')` (#2312)",
+      "publishedAt": "2025-01-20T23:31:01Z",
+      "collectedAt": "2026-12-16T06:25:27.781Z",
+      "repository": "tj/commander.js"
+    }
+  },
+  {
+    "id": "P08",
+    "packageName": "ms",
+    "installedVersion": "2.1.0",
+    "targetVersion": "2.1.1",
+    "repository": "vercel/ms",
+    "release": {
+      "releaseId": 8722684,
+      "tagName": "2.1.1",
+      "releaseUrl": "https://github.com/vercel/ms/releases/tag/2.1.1",
+      "rawBody": "### Patches \n\n- Add full support for negative numbers: #104\n\n### Credits \n\nHuge thanks to @thevtm for helping!",
+      "publishedAt": "2017-11-30T18:30:03Z",
+      "collectedAt": "2026-12-16T06:25:29.056Z",
+      "repository": "vercel/ms"
+    }
+  }
+]

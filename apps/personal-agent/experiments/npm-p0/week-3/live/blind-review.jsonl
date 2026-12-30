@@ -1,0 +1,27 @@
+{"id":"0aaf6fcc3a0517b4","caseId":"setup-go","decision":"unknown","claims":[],"review":"pending","explanation":null}
+{"id":"0bad1f5838b54ad9","caseId":"setup-go","decision":"unknown","claims":[],"review":"pending","explanation":null}
+{"id":"0e21711a7d0afd16","caseId":"setup-go","decision":"passed","claims":[{"from":"7.5.4","to":"7.7.2","site":{"file":"src/installer.ts","line":352,"column":9,"kind":"call","entry":"semver","exportName":"*","members":["satisfies"]},"check":"setup-go/typecheck/823f7b28910f2cb1d3662b01621708023092158f67aabccf015881b0dee4379a","decision":"passed","scope":"tested"}],"review":"pending","explanation":"两次基线与两次目标 typecheck 均以 exit 0 通过且无错误输出，仅表明所给检查通过，未覆盖运行时行为变化。"}
+{"id":"1649067d0bfd565a","caseId":"js-wacz","decision":"risk","claims":[{"from":"8.1.0","to":"10.3.3","site":{"file":"index.js","line":9,"column":8,"kind":"import","entry":"glob","exportName":"default","members":[]},"check":"js-wacz/packages","decision":"risk","scope":"static"}],"review":"pending","explanation":null}
+{"id":"175a295c9ca2d236","caseId":"checkout","decision":"unknown","claims":[],"review":"pending","explanation":"变更记录中 eslint-plugin-jest 的 require 入口 changes 为空，无具体变更及对应绑定，且无日志验证，故无法判定风险。"}
+{"id":"1b25cd47ef570fe5","caseId":"stale","decision":"unknown","claims":[],"review":"pending","explanation":"A1/A2 与 B1/B2 四次检查均通过，但变更列表为空且无任何候选绑定，缺少与升级直接相关的源码绑定证据。"}
+{"id":"4695b4dca47382ba","caseId":"checkout","decision":"unknown","claims":[],"review":"pending","explanation":null}
+{"id":"4f29f0db57a7c4ec","caseId":"setup-python","decision":"unknown","claims":[],"review":"pending","explanation":null}
+{"id":"503314262aa7dd63","caseId":"checkout","decision":"unknown","claims":[],"review":"pending","explanation":null}
+{"id":"6634432f900f97b2","caseId":"js-wacz","decision":"regression","claims":[{"from":"8.1.0","to":"10.3.3","site":{"file":"index.js","line":9,"column":8,"kind":"diagnostic","entry":"","exportName":"","members":[]},"check":"js-wacz/load/2bb48baeb0fbcb1e6f512b02e1a46ee4caa35dd2b35711b8158bd7afe96bf446","decision":"regression","scope":"tested"}],"review":"pending","explanation":null}
+{"id":"703b54a7b33ca618","caseId":"setup-node","decision":"unknown","claims":[],"review":"pending","explanation":null}
+{"id":"70fb2a940ef47b86","caseId":"setup-node","decision":"unknown","claims":[],"review":"pending","explanation":null}
+{"id":"7256d27c316a25ac","caseId":"setup-go","decision":"unknown","claims":[],"review":"pending","explanation":null}
+{"id":"797e256a196d56e3","caseId":"setup-node","decision":"unknown","claims":[],"review":"pending","explanation":null}
+{"id":"8d73cc6a06b2f3ef","caseId":"js-wacz","decision":"risk","claims":[{"from":"8.1.0","to":"10.3.3","site":{"file":"index.js","line":9,"column":8,"kind":"import","entry":"glob","exportName":"default","members":[]},"check":"js-wacz/packages","decision":"risk","scope":"static"}],"review":"pending","explanation":null}
+{"id":"9c1f77cd66045cab","caseId":"stale","decision":"unknown","claims":[],"review":"pending","explanation":null}
+{"id":"9f4c6fd13e242d08","caseId":"setup-go","decision":"unknown","claims":[],"review":"pending","explanation":"无检查日志，且 release 提案仅涉及 inc 而候选绑定均为 satisfies/coerce/valid/prerelease/major/minor/lt，无对应绑定，无法判定回归或通过。"}
+{"id":"c15f76fbb8c14f78","caseId":"stale","decision":"unknown","claims":[],"review":"pending","explanation":null}
+{"id":"c9c345ec5198a2ec","caseId":"setup-python","decision":"unknown","claims":[],"review":"pending","explanation":null}
+{"id":"d41d5028c736c023","caseId":"stale","decision":"unknown","claims":[],"review":"pending","explanation":null}
+{"id":"d7ace6acf516fa3a","caseId":"stale","decision":"unknown","claims":[],"review":"pending","explanation":"无 logs 且变更清单为空，缺少具体变更与对应绑定证据，无法判定风险或回归。"}
+{"id":"dd08305731ae2b71","caseId":"checkout","decision":"unknown","claims":[],"review":"pending","explanation":"原锁 A1/A2 均通过，但目标锁 B1/B2 均因 ENOTCACHED 安装失败，无法获得 28.2.0 的实际加载证据，故无法判定回归或通过。"}
+{"id":"e8b32ef0d0142a2c","caseId":"setup-python","decision":"unknown","claims":[],"review":"pending","explanation":null}
+{"id":"f517cf62fe4905dc","caseId":"checkout","decision":"unknown","claims":[],"review":"pending","explanation":null}
+{"id":"fb0337ac26a73de6","caseId":"setup-python","decision":"unknown","claims":[],"review":"pending","explanation":"typecheck 在 7.6.0 与 7.7.1 两次基线/目标检查均通过（A1/A2/B1/B2 退出码 0），无新增故障，故按已给检查通过处理；release 提案涉及 inc 但代码库未见对应绑定，且无错误签名可归因。"}
+{"id":"fb1e28fb8fcb7da0","caseId":"setup-python","decision":"unknown","claims":[],"review":"pending","explanation":"发布侧提出 inc 行为变更且无日志验证，但现有绑定仅覆盖 satisfies/coerce/validRange，无 inc 调用对应绑定，故仅作风险提示而不预测执行结果。"}
+{"id":"fd5958c7203c2b3f","caseId":"setup-node","decision":"unknown","claims":[],"review":"pending","explanation":null}

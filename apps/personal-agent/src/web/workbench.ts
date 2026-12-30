@@ -1,7 +1,6 @@
 // Route explicit user turns and confirmation clicks through the existing application services.
 import { compile, lit, obj, oneOf, opt, str, union } from "@earendil-works/pi-schema";
 import { canReadEvidence, taskContext } from "../analysis/execution.ts";
-import { feedback } from "../feedback/feedback.ts";
 import type { Agent } from "../runtime/startup.ts";
 import { parsePersonalIntent } from "../subscriptions/intent.ts";
 import { ruleSchema, type Subscription as StoredSubscription } from "../subscriptions/subscription.ts";
@@ -44,7 +43,6 @@ const turn = compile(
 export function workbench(agent: Agent, host: WorkbenchHost, ownerId: string) {
 	const { subscriptions, inbox, directory } = agent;
 	const history = tasks(agent, host.tools, ownerId);
-	const corrections = feedback(agent.harness, directory, host.tools);
 
 	function projects() {
 		return host
@@ -171,7 +169,12 @@ export function workbench(agent: Agent, host: WorkbenchHost, ownerId: string) {
 	return {
 		projects,
 		history,
-		corrections,
+		corrections: agent.feedback,
+		improvements(projectId: string) {
+			const project = projects().find((item) => item.projectId === projectId);
+			if (!project) return;
+			return agent.evolution.records(host.scope(ownerId, projectId, project.packageName));
+		},
 		chat(raw: unknown) {
 			if (!turn.check(raw)) throw new AnalysisError("invalid_input", "invalid_turn");
 			return chat(raw);

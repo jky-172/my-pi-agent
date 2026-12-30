@@ -1,0 +1,1768 @@
+{
+  "batch": "w3c-1",
+  "model": "siliconflow/zai-org/GLM-5.3-Flash",
+  "limits": {
+    "requests": 4,
+    "tools": 8,
+    "outputTokens": 2048,
+    "modelMs": 300000,
+    "roundMs": 600000,
+    "rounds": 4
+  },
+  "cells": [
+    {
+      "caseId": "pr-006",
+      "group": "A",
+      "phase": "static",
+      "fields": [
+        "source",
+        "named",
+        "releases",
+        "proposal"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-006",
+      "group": "B",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-006",
+      "group": "C",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases"
+      ],
+      "tools": [
+        "find_call_usage"
+      ]
+    },
+    {
+      "caseId": "pr-006",
+      "group": "D",
+      "phase": "public",
+      "fields": [
+        "source",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-006",
+      "group": "E",
+      "phase": "public",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-011",
+      "group": "A",
+      "phase": "static",
+      "fields": [
+        "source",
+        "named",
+        "releases",
+        "proposal"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-011",
+      "group": "B",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-011",
+      "group": "C",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases"
+      ],
+      "tools": [
+        "find_call_usage"
+      ]
+    },
+    {
+      "caseId": "pr-011",
+      "group": "D",
+      "phase": "public",
+      "fields": [
+        "source",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-011",
+      "group": "E",
+      "phase": "public",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-022",
+      "group": "A",
+      "phase": "static",
+      "fields": [
+        "source",
+        "named",
+        "releases",
+        "proposal"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-022",
+      "group": "B",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-022",
+      "group": "C",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases"
+      ],
+      "tools": [
+        "find_call_usage"
+      ]
+    },
+    {
+      "caseId": "pr-022",
+      "group": "D",
+      "phase": "public",
+      "fields": [
+        "source",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-022",
+      "group": "E",
+      "phase": "public",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-032",
+      "group": "A",
+      "phase": "static",
+      "fields": [
+        "source",
+        "named",
+        "releases",
+        "proposal"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-032",
+      "group": "B",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-032",
+      "group": "C",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases"
+      ],
+      "tools": [
+        "find_call_usage"
+      ]
+    },
+    {
+      "caseId": "pr-032",
+      "group": "D",
+      "phase": "public",
+      "fields": [
+        "source",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-032",
+      "group": "E",
+      "phase": "public",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-042",
+      "group": "A",
+      "phase": "static",
+      "fields": [
+        "source",
+        "named",
+        "releases",
+        "proposal"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-042",
+      "group": "B",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-042",
+      "group": "C",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases"
+      ],
+      "tools": [
+        "find_call_usage"
+      ]
+    },
+    {
+      "caseId": "pr-042",
+      "group": "D",
+      "phase": "public",
+      "fields": [
+        "source",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-042",
+      "group": "E",
+      "phase": "public",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-043",
+      "group": "A",
+      "phase": "static",
+      "fields": [
+        "source",
+        "named",
+        "releases",
+        "proposal"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-043",
+      "group": "B",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-043",
+      "group": "C",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases"
+      ],
+      "tools": [
+        "find_call_usage"
+      ]
+    },
+    {
+      "caseId": "pr-043",
+      "group": "D",
+      "phase": "public",
+      "fields": [
+        "source",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-043",
+      "group": "E",
+      "phase": "public",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-045",
+      "group": "A",
+      "phase": "static",
+      "fields": [
+        "source",
+        "named",
+        "releases",
+        "proposal"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-045",
+      "group": "B",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-045",
+      "group": "C",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases"
+      ],
+      "tools": [
+        "find_call_usage"
+      ]
+    },
+    {
+      "caseId": "pr-045",
+      "group": "D",
+      "phase": "public",
+      "fields": [
+        "source",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-045",
+      "group": "E",
+      "phase": "public",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-049",
+      "group": "A",
+      "phase": "static",
+      "fields": [
+        "source",
+        "named",
+        "releases",
+        "proposal"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-049",
+      "group": "B",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-049",
+      "group": "C",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases"
+      ],
+      "tools": [
+        "find_call_usage"
+      ]
+    },
+    {
+      "caseId": "pr-049",
+      "group": "D",
+      "phase": "public",
+      "fields": [
+        "source",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-049",
+      "group": "E",
+      "phase": "public",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-2",
+      "group": "A",
+      "phase": "static",
+      "fields": [
+        "source",
+        "named",
+        "releases",
+        "proposal"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-2",
+      "group": "B",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-2",
+      "group": "C",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases"
+      ],
+      "tools": [
+        "find_call_usage"
+      ]
+    },
+    {
+      "caseId": "r1-2",
+      "group": "D",
+      "phase": "public",
+      "fields": [
+        "source",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-2",
+      "group": "E",
+      "phase": "public",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-7",
+      "group": "A",
+      "phase": "static",
+      "fields": [
+        "source",
+        "named",
+        "releases",
+        "proposal"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-7",
+      "group": "B",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-7",
+      "group": "C",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases"
+      ],
+      "tools": [
+        "find_call_usage"
+      ]
+    },
+    {
+      "caseId": "r1-7",
+      "group": "D",
+      "phase": "public",
+      "fields": [
+        "source",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-7",
+      "group": "E",
+      "phase": "public",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-8",
+      "group": "A",
+      "phase": "static",
+      "fields": [
+        "source",
+        "named",
+        "releases",
+        "proposal"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-8",
+      "group": "B",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-8",
+      "group": "C",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases"
+      ],
+      "tools": [
+        "find_call_usage"
+      ]
+    },
+    {
+      "caseId": "r1-8",
+      "group": "D",
+      "phase": "public",
+      "fields": [
+        "source",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-8",
+      "group": "E",
+      "phase": "public",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-12",
+      "group": "A",
+      "phase": "static",
+      "fields": [
+        "source",
+        "named",
+        "releases",
+        "proposal"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-12",
+      "group": "B",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-12",
+      "group": "C",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases"
+      ],
+      "tools": [
+        "find_call_usage"
+      ]
+    },
+    {
+      "caseId": "r1-12",
+      "group": "D",
+      "phase": "public",
+      "fields": [
+        "source",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-12",
+      "group": "E",
+      "phase": "public",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-16",
+      "group": "A",
+      "phase": "static",
+      "fields": [
+        "source",
+        "named",
+        "releases",
+        "proposal"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-16",
+      "group": "B",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-16",
+      "group": "C",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases"
+      ],
+      "tools": [
+        "find_call_usage"
+      ]
+    },
+    {
+      "caseId": "r1-16",
+      "group": "D",
+      "phase": "public",
+      "fields": [
+        "source",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-16",
+      "group": "E",
+      "phase": "public",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-18",
+      "group": "A",
+      "phase": "static",
+      "fields": [
+        "source",
+        "named",
+        "releases",
+        "proposal"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-18",
+      "group": "B",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-18",
+      "group": "C",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases"
+      ],
+      "tools": [
+        "find_call_usage"
+      ]
+    },
+    {
+      "caseId": "r1-18",
+      "group": "D",
+      "phase": "public",
+      "fields": [
+        "source",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-18",
+      "group": "E",
+      "phase": "public",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-20",
+      "group": "A",
+      "phase": "static",
+      "fields": [
+        "source",
+        "named",
+        "releases",
+        "proposal"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-20",
+      "group": "B",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-20",
+      "group": "C",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases"
+      ],
+      "tools": [
+        "find_call_usage"
+      ]
+    },
+    {
+      "caseId": "r1-20",
+      "group": "D",
+      "phase": "public",
+      "fields": [
+        "source",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-20",
+      "group": "E",
+      "phase": "public",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-22",
+      "group": "A",
+      "phase": "static",
+      "fields": [
+        "source",
+        "named",
+        "releases",
+        "proposal"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-22",
+      "group": "B",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-22",
+      "group": "C",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases"
+      ],
+      "tools": [
+        "find_call_usage"
+      ]
+    },
+    {
+      "caseId": "r1-22",
+      "group": "D",
+      "phase": "public",
+      "fields": [
+        "source",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-22",
+      "group": "E",
+      "phase": "public",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-23",
+      "group": "A",
+      "phase": "static",
+      "fields": [
+        "source",
+        "named",
+        "releases",
+        "proposal"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-23",
+      "group": "B",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-23",
+      "group": "C",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases"
+      ],
+      "tools": [
+        "find_call_usage"
+      ]
+    },
+    {
+      "caseId": "r1-23",
+      "group": "D",
+      "phase": "public",
+      "fields": [
+        "source",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-23",
+      "group": "E",
+      "phase": "public",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-27",
+      "group": "A",
+      "phase": "static",
+      "fields": [
+        "source",
+        "named",
+        "releases",
+        "proposal"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-27",
+      "group": "B",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-27",
+      "group": "C",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases"
+      ],
+      "tools": [
+        "find_call_usage"
+      ]
+    },
+    {
+      "caseId": "r1-27",
+      "group": "D",
+      "phase": "public",
+      "fields": [
+        "source",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-27",
+      "group": "E",
+      "phase": "public",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-34",
+      "group": "A",
+      "phase": "static",
+      "fields": [
+        "source",
+        "named",
+        "releases",
+        "proposal"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-34",
+      "group": "B",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-34",
+      "group": "C",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases"
+      ],
+      "tools": [
+        "find_call_usage"
+      ]
+    },
+    {
+      "caseId": "r1-34",
+      "group": "D",
+      "phase": "public",
+      "fields": [
+        "source",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-34",
+      "group": "E",
+      "phase": "public",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-37",
+      "group": "A",
+      "phase": "static",
+      "fields": [
+        "source",
+        "named",
+        "releases",
+        "proposal"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-37",
+      "group": "B",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-37",
+      "group": "C",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases"
+      ],
+      "tools": [
+        "find_call_usage"
+      ]
+    },
+    {
+      "caseId": "r1-37",
+      "group": "D",
+      "phase": "public",
+      "fields": [
+        "source",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-37",
+      "group": "E",
+      "phase": "public",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-43",
+      "group": "A",
+      "phase": "static",
+      "fields": [
+        "source",
+        "named",
+        "releases",
+        "proposal"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-43",
+      "group": "B",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-43",
+      "group": "C",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases"
+      ],
+      "tools": [
+        "find_call_usage"
+      ]
+    },
+    {
+      "caseId": "r1-43",
+      "group": "D",
+      "phase": "public",
+      "fields": [
+        "source",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-43",
+      "group": "E",
+      "phase": "public",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-46",
+      "group": "A",
+      "phase": "static",
+      "fields": [
+        "source",
+        "named",
+        "releases",
+        "proposal"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-46",
+      "group": "B",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-46",
+      "group": "C",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases"
+      ],
+      "tools": [
+        "find_call_usage"
+      ]
+    },
+    {
+      "caseId": "r1-46",
+      "group": "D",
+      "phase": "public",
+      "fields": [
+        "source",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-46",
+      "group": "E",
+      "phase": "public",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-47",
+      "group": "A",
+      "phase": "static",
+      "fields": [
+        "source",
+        "named",
+        "releases",
+        "proposal"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-47",
+      "group": "B",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-47",
+      "group": "C",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases"
+      ],
+      "tools": [
+        "find_call_usage"
+      ]
+    },
+    {
+      "caseId": "r1-47",
+      "group": "D",
+      "phase": "public",
+      "fields": [
+        "source",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-47",
+      "group": "E",
+      "phase": "public",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-63",
+      "group": "A",
+      "phase": "static",
+      "fields": [
+        "source",
+        "named",
+        "releases",
+        "proposal"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-63",
+      "group": "B",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-63",
+      "group": "C",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases"
+      ],
+      "tools": [
+        "find_call_usage"
+      ]
+    },
+    {
+      "caseId": "r1-63",
+      "group": "D",
+      "phase": "public",
+      "fields": [
+        "source",
+        "log"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-63",
+      "group": "E",
+      "phase": "public",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "proposal",
+        "releases",
+        "log"
+      ],
+      "tools": []
+    }
+  ],
+  "rules": [
+    {
+      "caseId": "pr-006",
+      "group": "R",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "releases"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-011",
+      "group": "R",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "releases"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-022",
+      "group": "R",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "releases"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-032",
+      "group": "R",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "releases"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-042",
+      "group": "R",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "releases"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-043",
+      "group": "R",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "releases"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-045",
+      "group": "R",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "releases"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "pr-049",
+      "group": "R",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "releases"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-2",
+      "group": "R",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "releases"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-7",
+      "group": "R",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "releases"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-8",
+      "group": "R",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "releases"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-12",
+      "group": "R",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "releases"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-16",
+      "group": "R",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "releases"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-18",
+      "group": "R",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "releases"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-20",
+      "group": "R",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "releases"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-22",
+      "group": "R",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "releases"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-23",
+      "group": "R",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "releases"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-27",
+      "group": "R",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "releases"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-34",
+      "group": "R",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "releases"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-37",
+      "group": "R",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "releases"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-43",
+      "group": "R",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "releases"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-46",
+      "group": "R",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "releases"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-47",
+      "group": "R",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "releases"
+      ],
+      "tools": []
+    },
+    {
+      "caseId": "r1-63",
+      "group": "R",
+      "phase": "static",
+      "fields": [
+        "source",
+        "packages",
+        "pool",
+        "releases"
+      ],
+      "tools": []
+    }
+  ]
+}

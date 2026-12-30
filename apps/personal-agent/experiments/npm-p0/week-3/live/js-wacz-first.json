@@ -1,0 +1,20 @@
+{
+  "phase": "first",
+  "request": "955a6a21fed847541f96e7926d970e8fd84017a82ec025aff61f27ee897ed42e",
+  "receipt": {
+    "status": "stop",
+    "text": "{\"cause\":\"package_entry\",\"decision\":\"risk\",\"explanation\":\"静态证据显示 glob 8.1.0→10.3.3 移除默认导出，index.js:9 的导入绑定及 index.js:222 的 glob.sync 调用为受影响生产代码，但无运行日志，不预测执行结果。\",\"file\":\"\",\"find_call_usage\":[2],\"ids\":[1,2,3],\"line\":0,\"signature\":\"\"}",
+    "httpStatus": 200,
+    "usage": {
+      "input": 600,
+      "output": 1120,
+      "total": 1720,
+      "cachedInput": 0,
+      "reasoning": 1025
+    },
+    "microCny": 3616,
+    "bodyHash": "24150dcda1b25ebacd2658cf537b73e3c84c52ffbf5b4a572df01864b08d61f7",
+    "bytes": 3540,
+    "ms": 18650
+  }
+}

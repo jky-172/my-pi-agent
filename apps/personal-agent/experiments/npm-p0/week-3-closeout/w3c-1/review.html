@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>npm 升级 · 离线人工复核</title>
+<style>
+*{box-sizing:border-box}body{max-width:900px;margin:auto;background:#f3f6f7;color:#173347;padding:20px;font:16px/1.65 system-ui,sans-serif}
+h1{font-size:26px}h2{font-size:19px}section,article{background:white;border:1px solid #d8e3e6;padding:22px;margin:16px 0;border-radius:12px}
+button,select,input,textarea{font:inherit;color:inherit;padding:7px;border:1px solid #afc4cf;border-radius:6px;max-width:100%}
+textarea,input[type=text]{display:block;width:100%}label{display:block;margin:12px 0}button{background:#12635e;color:#fff;cursor:pointer}
+nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;position:sticky;top:0;padding:12px 0;background:#f3f6f7}
+nav span{margin-right:auto}small,pre{overflow-wrap:anywhere;white-space:pre-wrap}pre{background:#edf4f5;padding:12px}
+#notice{color:#8a3a10;width:100%}fieldset{border:1px solid #d8e3e6}fieldset label{display:inline-block;margin-right:16px}
+</style></head>
+<body><h1>npm 升级 · 离线人工复核</h1>
+<p>仅在独立保管端填写。未选择表示待审。关闭前请下载草稿，页面不保存数据，不要把答案发回开发会话。</p>
+<section><label>1　载入保管端 packets.json，或使用合成示例 <input type="file" id="deck"></label>
+<label>2　续审时载入本题单的草稿 <input type="file" id="resume" disabled></label>
+<button id="demo">打开合成示例</button></section>
+<nav><span id="progress">未载入</span><select aria-label="选择题号" id="jump"></select>
+<button id="save" disabled>下载草稿</button><button id="finish" disabled>导出待签认记录</button>
+<div role="status" id="notice"></div></nav><main></main>
+<script>
+const get=id=>document.getElementById(id),main=document.querySelector('main');
+let packets=[],answers=[],active=0,dirty=false,example=false;
+function report(text){get('notice').textContent=text}
+function blank(p){return {caseId:p.caseId,input:p.input,evidence:p.evidence,versions:'',scope:'',reason:'',counterevidence:'',complete:[],sitesText:'[]',outcome:'',dispute:'',original:'',resolution:'',reviewer:'',at:'',review:'pending'}}
+function ready(a){
+ if(!a.at||a.review!=='signed'||!['none','resolved'].includes(a.dispute)||!a.outcome)return false;
+ if(![a.versions,a.scope,a.reason,a.counterevidence,a.reviewer].every(v=>v.trim()))return false;
+ if(a.dispute==='resolved'&&(!a.original.trim()||!a.resolution.trim()))return false;
+ try{
+  const sites=JSON.parse(a.sitesText);
+  return Array.isArray(sites)&&sites.every(s=>typeof s.file==='string'&&s.file.length&&Number.isSafeInteger(s.line)&&s.line>0&&Number.isSafeInteger(s.column)&&s.column>0&&['import','member','call','config','diagnostic'].includes(s.kind)&&['production','test','config'].includes(s.scope)&&Array.isArray(s.members)&&typeof s.alias==='string'&&typeof s.entry==='string'&&typeof s.exportName==='string')
+ }catch{return false}
+}
+function update(){
+ const count=answers.filter(ready).length;
+ get('progress').textContent=(example?'合成 · ':'')+count+' / '+answers.length+' 已核对';
+ get('finish').disabled=example||count!==answers.length;
+}
+function show(){
+ const p=packets[active],a=answers[active];
+ get('jump').value=String(active);
+ main.replaceChildren();
+ const card=document.createElement('article');main.append(card);
+ function add(tag,text){const el=document.createElement(tag);el.textContent=text;card.append(el);return el}
+ add('h2',p.caseId+'　'+p.package+'　'+p.from+' → '+p.to);
+ add('pre','输入 '+p.input+'\n独立证据 '+p.evidence);
+ add('small','请在隔离环境中按摘要打开原始材料。公开日志不能单独作为依据。导入故障与关联调用分别填写。');
+ function changed(){dirty=true;a.at='';a.review='pending';check.checked=false;report('');update()}
+ function field(key,text,choices){
+  const label=add('label',text);
+  const el=document.createElement(choices?'select':'textarea');
+  if(choices){el.add(new Option('请选择',''));for(const [v,t] of choices)el.add(new Option(t,v))}
+  else el.rows=key==='sitesText'?6:2;
+  el.value=a[key];el.oninput=()=>{a[key]=el.value;changed()};label.append(el);
+ }
+ field('versions','升级事实 · 旧提交、锁定版、目标版、实际安装树及传递变化');
+ field('scope','检查范围 · 检查名称、环境、覆盖用法及未覆盖部分');
+ field('outcome','复核结论',[['regression','可复现回归'],['passed','已测范围通过'],['insufficient','证据不足']]);
+ field('reason','判断理由 · 列出独立检查或其他独立依据的引用');
+ field('counterevidence','反证与证据缺口 · 无反证时说明核对范围');
+ add('small','每个位置一项，使用旧源码 1 起始行列。仅勾选已穷尽的类别。合成格式示例如下。');
+ add('pre',JSON.stringify({file:'src/client.ts',line:22,column:4,kind:'call',entry:p.package,exportName:'default',alias:'lib',members:['sync'],scope:'production'}));
+ field('sitesText','位置数组 JSON · scope 取 production、test 或 config，无位置填 []');
+ const box=add('fieldset','完整标注的类别　');
+ for(const [k,name] of [['import','导入'],['member','成员'],['call','调用'],['config','配置'],['diagnostic','诊断']]){
+ const label=document.createElement('label'),el=document.createElement('input');el.type='checkbox';el.checked=a.complete.includes(k);
+ el.onchange=()=>{a.complete=el.checked?[...a.complete,k]:a.complete.filter(x=>x!==k);changed()};
+ label.append(el,name);box.append(label)}
+ field('dispute','争议状态',[['none','无争议'],['open','仍有争议'],['resolved','已裁定']]);
+ field('original','有争议时填写原判断及出处');field('resolution','裁定依据与复核记录');
+ field('reviewer','独立复核人标识');
+ const check=document.createElement('input');check.type='checkbox';check.checked=a.review==='signed';
+ check.onchange=()=>{dirty=true;a.review=check.checked?'signed':'pending';a.at=check.checked?new Date().toISOString():'';
+ if(check.checked&&!ready(a)){changed();report('请补全必填项，核对位置数组并处理未决争议。')}update()};
+ add('label','本人已独立核对本题，后续修改须重新确认。').prepend(check);
+ add('small','导出后仍需运行保管端校验并完成整批签名。');update()
+}
+function load(rows,demo){
+ if(!Array.isArray(rows)||!rows.length||new Set(rows.map(p=>p.caseId)).size!==rows.length||rows.some(p=>!p.input||!p.evidence||!p.caseId))throw Error('题单无效');
+ if(dirty&&!confirm('离开当前未保存草稿？'))return;
+ packets=rows;example=demo;answers=rows.map(blank);active=0;dirty=false;
+ get('jump').replaceChildren(...rows.map((p,i)=>new Option((i+1)+' · '+p.caseId,i)));
+ get('save').disabled=get('resume').disabled=false;report('');show();return true
+}
+function read(id,fn){
+ get(id).onchange=async e=>{try{const file=e.target.files[0];if(file)fn(JSON.parse(await file.text()))}catch{report('文件无效或材料版本不一致，请核对后重试。')}e.target.value=''}
+}
+read('deck',rows=>load(rows,false));
+read('resume',list=>{
+ if(list.length!==packets.length||list.some((a,i)=>!['caseId','input','evidence'].every(k=>a[k]===packets[i][k])))throw Error();
+ if(dirty&&!confirm('用导入的草稿替换当前内容？'))return;
+ answers=list;dirty=false;report('草稿已载入');show()
+});
+get('jump').onchange=e=>{active=Number(e.target.value);show()};
+function download(name,text){
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'application/octet-stream'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);dirty=false
+}
+get('save').onclick=()=>download('draft.json',JSON.stringify(answers,null,2));
+get('finish').onclick=()=>{if(!example&&answers.length&&answers.every(ready))download('labels.jsonl',answers.map(({sitesText,...a})=>JSON.stringify({...a,sites:JSON.parse(sitesText)})+'\n').join(''))};
+get('demo').onclick=()=>{
+ if(!load([{caseId:'demo',package:'sample-lib',from:'1.0.0',to:'2.0.0',input:'合成输入',evidence:'合成依据'}],true))return;
+ Object.assign(answers[0],{versions:'旧锁 1.0.0，目标锁 2.0.0，安装树一致。',scope:'只验证模块加载。',outcome:'regression',reason:'独立加载探针原锁两次通过，新锁两次在第 3 行失败。',counterevidence:'第 22 行未执行，不能称为故障点。',sitesText:JSON.stringify(['diagnostic','call'].map((kind,i)=>({file:'src/client.ts',line:i?22:3,column:4,kind,entry:'sample-lib',exportName:'default',alias:'lib',members:i?['sync']:[],scope:'production'})),null,2)});
+ show();report('合成示例只用于练习，不能导出正式记录。')
+};
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}};
+</script></body></html>

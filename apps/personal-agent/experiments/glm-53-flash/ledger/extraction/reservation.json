@@ -1,0 +1,17 @@
+{
+  "model": "zai-org/GLM-5.3-Flash",
+  "source": "https://www.siliconflow.cn/pricing",
+  "inputPerMillionCny": 0.8,
+  "cachedInputPerMillionCny": 0.23,
+  "outputPerMillionCny": 2.8,
+  "batch": "extraction",
+  "order": 1,
+  "initialMicroCny": 7906536,
+  "previousMicroCny": 8219566,
+  "capMicroCny": 10000000,
+  "reservePerRequestMicroCny": 149914,
+  "requests": 20,
+  "outputCap": 2048,
+  "pricingHash": "c48e244c6f83a5fca7b314c310773f1fc449e03bcfdd122338a3c23992981bd7",
+  "checkedAt": "2026-12-16T05:57:03.755Z"
+}

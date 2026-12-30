@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"No logs and no verified entry or release evidence for peek-readable 5.0.0→7.0.0, so the four production imports of EndOfStreamError/StreamReader cannot be validated; publish risk is null and gaps (possible_forwarding, published_js_subset, reexport) remain unresolved.\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,3],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 598,
+    "output": 1128,
+    "total": 1726,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3637,
+  "bodyHash": "2184d3fb991b56c5f5efc79266780c0d53c135ef23db0e5ef0cb3b964384d467",
+  "strippedHash": "9bed9d0b33a8eddec2974cac738c270d51f767108936e43987e93616e11073c6",
+  "bytes": 3641,
+  "ms": 18519
+}

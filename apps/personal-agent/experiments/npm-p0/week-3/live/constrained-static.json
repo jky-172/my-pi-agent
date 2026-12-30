@@ -1,0 +1,68 @@
+{
+  "request": "72415817e29b422298ba8b054bf5399bbe0bf39d79435fb577885c57babf4d79",
+  "result": {
+    "query": {
+      "packageName": "glob",
+      "importPath": "glob",
+      "exportName": "sync"
+    },
+    "ids": [
+      "3d63812ab47e8493d836f397",
+      "6a402739c9c25bb1d7b8f19d",
+      "86e7bc73f835bac547ac6941",
+      "073d6bf62ee21ad70609bf5e"
+    ],
+    "attempt": 2,
+    "reused": false
+  },
+  "c": {
+    "cause": "package_entry",
+    "decision": "unknown",
+    "explanation": "包入口证据显示 glob 10.3.3 不再提供默认导出，index.js:222 的 glob.sync 生产调用及 index.js:9、index.test.js:9 的默认导入绑定将无法解析，但无运行日志，实际影响程度未知。",
+    "file": "",
+    "find_call_usage": [],
+    "ids": [
+      2,
+      1,
+      4
+    ],
+    "line": 0,
+    "signature": ""
+  },
+  "verified": {
+    "sites": [
+      {
+        "kind": "call",
+        "file": "index.js",
+        "line": 222,
+        "column": 28,
+        "entry": "glob",
+        "exportName": "default",
+        "members": [
+          "sync"
+        ]
+      },
+      {
+        "kind": "import",
+        "file": "index.js",
+        "line": 9,
+        "column": 8,
+        "entry": "glob",
+        "exportName": "default",
+        "members": []
+      },
+      {
+        "kind": "import",
+        "file": "index.test.js",
+        "line": 9,
+        "column": 8,
+        "entry": "glob",
+        "exportName": "default",
+        "members": []
+      }
+    ],
+    "decision": "unknown",
+    "reason": "abstain",
+    "claims": []
+  }
+}

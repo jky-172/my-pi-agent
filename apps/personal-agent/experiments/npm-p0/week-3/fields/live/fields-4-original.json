@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\n  \"cause\": \"insufficient\",\n  \"check\": \"none\",\n  \"decision\": \"unknown\",\n  \"explanation\": \"无检查日志，且变更条目 changes 为空、无已核实发布说明，仅有 index.js 中两处 module.exports 绑定的生产位置，证据不足以判定 strip-bom 4.0.0 升级到 5.0.0 的影响。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [1, 2],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 510,
+    "output": 671,
+    "total": 1181,
+    "cachedInput": 0,
+    "reasoning": 548
+  },
+  "microCny": 2287,
+  "bodyHash": "cfdaa3528fa9196f4b778d2fa86757dd8368b95b08f784a128255e8430f93c9d",
+  "strippedHash": "6ab28507c52c1bee83f1ec06545a552cc8f6e73a672a30c39fabd80b15079140",
+  "bytes": 3268,
+  "ms": 12517
+}

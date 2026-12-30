@@ -1,0 +1,43 @@
+// Keep the Flash decoding workaround separate from the host's mandatory evidence validation.
+import { requireLines } from "./line-evidence.ts";
+import { flashModel, glmPolicyFor, type ModelSettings } from "./model.ts";
+import { requireCandidate, type VerificationVersion } from "./verification.ts";
+
+export function usesLines(config: ModelSettings) {
+	return config.modelId === flashModel && config.glmPolicy === "optimized" && config.flashSchema === "lines";
+}
+
+export function verifierFor(config?: ModelSettings): VerificationVersion {
+	if (glmPolicyFor(config) === "baseline") return "clauses-1";
+	if (config?.modelId === flashModel && (config.flashSchema === "grounded" || usesLines(config))) return "clauses-6";
+	if (config?.modelId === flashModel && config.flashSchema === "facts") return "clauses-5";
+	if (config?.modelId === flashModel && config.flashSchema === "early") return "clauses-4";
+	if (config?.modelId === flashModel && !config.flashSchema) return "clauses-2";
+	return "clauses-3";
+}
+
+export function candidatePayload(config: ModelSettings) {
+	if (usesLines(config)) return requireLines;
+	return config.modelId === flashModel && config.glmPolicy === "optimized" && config.flashSchema
+		? withoutQuotePattern
+		: requireCandidate;
+}
+
+// Pi types JSON Schema keywords as unknown. This is the frozen candidate wire layout.
+export function quoteField(schema: { readonly [keyword: string]: unknown }) {
+	const properties = schema.properties as {
+		changes: { items: { properties: { evidenceSnippet: { pattern?: string } } } };
+	};
+	return properties.changes.items.properties.evidenceSnippet;
+}
+
+// Change one property of the outgoing copy. parseCandidate always uses the full schema.
+export function withoutQuotePattern(payload: unknown) {
+	const wire = requireCandidate(payload);
+	const schema = structuredClone(wire.response_format.json_schema.schema);
+	delete quoteField(schema).pattern;
+	return {
+		...wire,
+		response_format: { ...wire.response_format, json_schema: { ...wire.response_format.json_schema, schema } },
+	};
+}

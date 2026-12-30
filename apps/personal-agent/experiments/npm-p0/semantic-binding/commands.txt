@@ -1,0 +1,43 @@
+# 仓库根目录，PowerShell 7.7.0、Node v24.23.0、npm 11.21.3，使用已有依赖与本地归档。
+# 不读取模型密钥，无需联网。逐条执行，避免并发检查干扰 SQLite 子进程测试。
+npm run check
+npm run check --workspace apps/personal-agent
+Set-Location apps/personal-agent
+
+# 只读重建旧版两份对照与 C11/C12 对照。三次均应返回 matched。
+node --permission '--allow-fs-read=*' --conditions=source scripts/npm-p0/semantic-recheck.ts replay
+node --permission '--allow-fs-read=*' --conditions=source scripts/npm-p0/coverage-replay.ts replay
+node --permission '--allow-fs-read=*' --conditions=source scripts/npm-p0/semantic-binding.ts replay
+
+# 只读计算当前数据，查看差异。preview 也要求 C11 基线校验全部通过。
+node --permission '--allow-fs-read=*' --conditions=source scripts/npm-p0/semantic-binding.ts preview
+
+# 查看原文、双评、同一发布的全部提案、决策及计分。
+$dir = "experiments/npm-p0/semantic-binding"
+$audit = Get-Content -Raw -Encoding UTF8 "$dir/audit.json" | ConvertFrom-Json
+$audit | Select-Object id,line,kind,resolved
+$audit | Where-Object id -eq G113 | ConvertTo-Json -Depth 12
+$rows = Get-Content -Raw -Encoding UTF8 "$dir/rows.json" | ConvertFrom-Json
+$rows | Where-Object { $_.c12.vsRaw.lost.Count } | Select-Object id,review,@{Name="lost";Expression={$_.c12.vsRaw.lost}} | ConvertTo-Json -Depth 7
+
+# 定向测试。模型请求均使用本地替身或冻结回执。
+node --conditions=source --test --test-concurrency=1 test/verification-semantic.test.ts test/verification-upstream.test.ts test/verification-grounded.test.ts test/verification-natural.test.ts test/verification-facts.test.ts test/line-evidence.test.ts test/release-review.test.ts test/agent-early.test.ts test/analysis-input.test.ts test/npm-p0-live.test.ts test/npm-p0.test.ts test/closeout.test.ts test/semantic-history.test.ts test/semantic-packages.test.ts test/package-api.test.ts test/semantic-recheck.test.ts test/semantic-coverage.test.ts test/release-effects.test.ts test/semantic-binding.test.ts test/qualified-evidence.test.ts test/inbox.test.ts test/web-tasks.test.ts
+
+# 核对历史清单及本次封存结果。
+$ErrorActionPreference = "Stop"
+foreach ($file in Get-ChildItem -Path "experiments/npm-p0/*/checksums.json") {
+    $digests = Get-Content -Raw -LiteralPath $file.FullName -Encoding UTF8 | ConvertFrom-Json -AsHashtable
+    foreach ($key in $digests.Keys) {
+        $item = Join-Path $file.DirectoryName $key
+        if ((Get-FileHash -LiteralPath $item -Algorithm SHA256).Hash -ne $digests[$key]) { throw $item }
+    }
+    Write-Output "$($file.Directory.Name) $($digests.Count) OK"
+}
+
+# 对比当前文件与实验时 20 份代码和测试的字节摘要。改动代码后以 replay 结果检验行为。
+$record = Get-Content -Raw -Encoding UTF8 "$dir/validation.json" | ConvertFrom-Json -AsHashtable
+foreach ($key in $record.codeHashes.Keys) {
+    if ((Get-FileHash -LiteralPath $key -Algorithm SHA256).Hash -ne $record.codeHashes[$key]) { throw $key }
+}
+
+# 初次封存使用 node --conditions=source scripts/npm-p0/semantic-binding.ts seal。已经封存的目录只执行只读复算。

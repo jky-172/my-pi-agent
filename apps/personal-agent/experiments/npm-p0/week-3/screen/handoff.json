@@ -1,0 +1,1004 @@
+{
+  "summary": {
+    "queries": 16,
+    "retrieved": 80,
+    "distinct": 80,
+    "commitsChecked": 57,
+    "sourcesAttempted": 55,
+    "tlsRetries": 41,
+    "pairedArchives": 17,
+    "reasons": {
+      "title_or_subdirectory": 23,
+      "archive_unsupported": 4,
+      "multiple_roots_or_unsupported_config": 15,
+      "curl_63": 7,
+      "eligible": 11,
+      "commit_scope": 2,
+      "curl_22": 9,
+      "lock_mismatch": 1,
+      "license_pending": 1,
+      "check_pending": 3,
+      "lfs": 1,
+      "target_or_old_version": 1,
+      "missing_root": 1,
+      "direct_dependency": 1
+    },
+    "screenedOut": 69,
+    "newPending": 11,
+    "inheritedPending": 1,
+    "history": {
+      "repositories": 1322,
+      "packages": 1160
+    },
+    "pending": 12,
+    "libraries": 8,
+    "missingLibraries": 0,
+    "vacancies": 12,
+    "signed": 0,
+    "frozen": false
+  },
+  "audit": [
+    {
+      "id": "pr-001",
+      "source": "https://github.com/gchq/Bailo/pull/971",
+      "reason": "title_or_subdirectory"
+    },
+    {
+      "id": "pr-002",
+      "source": "https://github.com/chanzuckerberg/single-cell-data-portal/pull/6441",
+      "reason": "title_or_subdirectory"
+    },
+    {
+      "id": "pr-003",
+      "source": "https://github.com/relative-ci/agent-action/pull/300",
+      "reason": "archive_unsupported"
+    },
+    {
+      "id": "pr-004",
+      "source": "https://github.com/equinor/fusion-framework/pull/1855",
+      "reason": "multiple_roots_or_unsupported_config"
+    },
+    {
+      "id": "pr-005",
+      "source": "https://github.com/tmfg/digitraffic-tis-rules-gtfs2netex/pull/50",
+      "reason": "curl_63"
+    },
+    {
+      "id": "pr-006",
+      "source": "https://github.com/SoloSynth1/SoloSynth1/pull/678",
+      "reason": "eligible"
+    },
+    {
+      "id": "pr-007",
+      "source": "https://github.com/localgod/AzureMap/pull/86",
+      "reason": "multiple_roots_or_unsupported_config"
+    },
+    {
+      "id": "pr-008",
+      "source": "https://github.com/Toocheer/Museum-Central762/pull/65",
+      "reason": "multiple_roots_or_unsupported_config"
+    },
+    {
+      "id": "pr-009",
+      "source": "https://github.com/Operation-P-E-A-C-C-E-Robotics/Operation-P-E-A-C-C-E-Robotics.github.io/pull/64",
+      "reason": "curl_63"
+    },
+    {
+      "id": "pr-010",
+      "source": "https://github.com/DekodeInteraktiv/satis-generator/pull/383",
+      "reason": "multiple_roots_or_unsupported_config"
+    },
+    {
+      "id": "pr-011",
+      "source": "https://github.com/syngenta/acai-js/pull/183",
+      "reason": "eligible"
+    },
+    {
+      "id": "pr-012",
+      "source": "https://github.com/PrairieLearn/PrairieLearn/pull/9156",
+      "reason": "curl_63"
+    },
+    {
+      "id": "pr-013",
+      "source": "https://github.com/BspbOrg/smartbirds-web/pull/548",
+      "reason": "archive_unsupported"
+    },
+    {
+      "id": "pr-014",
+      "source": "https://github.com/awesomephant/gdc2018-website/pull/64",
+      "reason": "curl_63"
+    },
+    {
+      "id": "pr-015",
+      "source": "https://github.com/Peace-Research-Institute-Frankfurt/websites/pull/389",
+      "reason": "curl_63"
+    },
+    {
+      "id": "pr-016",
+      "source": "https://github.com/DiamondLightSource/developer-portal/pull/610",
+      "reason": "title_or_subdirectory"
+    },
+    {
+      "id": "pr-017",
+      "source": "https://github.com/matter-labs/hardhat-zksync/pull/638",
+      "reason": "commit_scope"
+    },
+    {
+      "id": "pr-018",
+      "source": "https://github.com/hongaar/semantic-release-yarn/pull/252",
+      "reason": "multiple_roots_or_unsupported_config"
+    },
+    {
+      "id": "pr-019",
+      "source": "https://github.com/JarvusInnovations/hologit/pull/325",
+      "reason": "multiple_roots_or_unsupported_config"
+    },
+    {
+      "id": "pr-020",
+      "source": "https://github.com/PHT-Medic/central/pull/1297",
+      "reason": "multiple_roots_or_unsupported_config"
+    },
+    {
+      "id": "pr-021",
+      "source": "https://github.com/bervProject/gmail-exploration/pull/264",
+      "reason": "multiple_roots_or_unsupported_config"
+    },
+    {
+      "id": "pr-022",
+      "source": "https://github.com/ThomasPohl/ioBroker.google-spreadsheet/pull/51",
+      "reason": "eligible"
+    },
+    {
+      "id": "pr-023",
+      "source": "https://github.com/maddie480/RandomStuffWebsite/pull/727",
+      "reason": "title_or_subdirectory"
+    },
+    {
+      "id": "pr-024",
+      "source": "https://github.com/txpipe/oura/pull/736",
+      "reason": "curl_22"
+    },
+    {
+      "id": "pr-025",
+      "source": "https://github.com/sigstore/fulcio/pull/1511",
+      "reason": "title_or_subdirectory"
+    },
+    {
+      "id": "pr-026",
+      "source": "https://github.com/balintzs/opentelemetry-collector-contrib/pull/6994",
+      "reason": "title_or_subdirectory"
+    },
+    {
+      "id": "pr-027",
+      "source": "https://github.com/balintzs/opentelemetry-collector-contrib/pull/6995",
+      "reason": "title_or_subdirectory"
+    },
+    {
+      "id": "pr-028",
+      "source": "https://github.com/badsyntax/github-action-aws-s3/pull/441",
+      "reason": "multiple_roots_or_unsupported_config"
+    },
+    {
+      "id": "pr-029",
+      "source": "https://github.com/badsyntax/github-action-aws-s3/pull/443",
+      "reason": "multiple_roots_or_unsupported_config"
+    },
+    {
+      "id": "pr-030",
+      "source": "https://github.com/cardsofkeyforge/api/pull/681",
+      "reason": "title_or_subdirectory"
+    },
+    {
+      "id": "pr-031",
+      "source": "https://github.com/jsetton/alexa-assistant/pull/151",
+      "reason": "title_or_subdirectory"
+    },
+    {
+      "id": "pr-032",
+      "source": "https://github.com/dermatologist/medpromptjs/pull/4",
+      "reason": "eligible"
+    },
+    {
+      "id": "pr-033",
+      "source": "https://github.com/michaelbrusegard/personal-website/pull/38",
+      "reason": "title_or_subdirectory"
+    },
+    {
+      "id": "pr-034",
+      "source": "https://github.com/OWASP/wrongsecrets-ctf-party/pull/440",
+      "reason": "title_or_subdirectory"
+    },
+    {
+      "id": "pr-035",
+      "source": "https://github.com/clue2solve/youtube-Spring-Cloud-Starter/pull/9",
+      "reason": "title_or_subdirectory"
+    },
+    {
+      "id": "pr-036",
+      "source": "https://github.com/betagouv/collectif-objets/pull/1074",
+      "reason": "curl_22"
+    },
+    {
+      "id": "pr-037",
+      "source": "https://github.com/tmfg/digitraffic-tis-rules-gtfs2netex/pull/40",
+      "reason": "curl_63"
+    },
+    {
+      "id": "pr-038",
+      "source": "https://github.com/elct9620/rookie-works/pull/42",
+      "reason": "curl_22"
+    },
+    {
+      "id": "pr-039",
+      "source": "https://github.com/kaspernj/active_record_query_fixer/pull/181",
+      "reason": "curl_22"
+    },
+    {
+      "id": "pr-040",
+      "source": "https://github.com/brianc/node-postgres/pull/3116",
+      "reason": "multiple_roots_or_unsupported_config"
+    },
+    {
+      "id": "pr-041",
+      "source": "https://github.com/dhrubo4723/goorli/pull/3",
+      "reason": "multiple_roots_or_unsupported_config"
+    },
+    {
+      "id": "pr-042",
+      "source": "https://github.com/turikhay/tiktok2telegram/pull/76",
+      "reason": "eligible"
+    },
+    {
+      "id": "pr-043",
+      "source": "https://github.com/california444/homebridge-doorbell-telegram-photo/pull/220",
+      "reason": "eligible"
+    },
+    {
+      "id": "pr-044",
+      "source": "https://github.com/ICEI-PUC-Minas-PPLES-TI/plf-es-2023-1-tcci-0393100-dev-gitgrade/pull/339",
+      "reason": "title_or_subdirectory"
+    },
+    {
+      "id": "pr-045",
+      "source": "https://github.com/wuespace/wuespace-telegram-reminder-bot/pull/90",
+      "reason": "eligible"
+    },
+    {
+      "id": "pr-046",
+      "source": "https://github.com/bgord/bgord-node/pull/60",
+      "reason": "archive_unsupported"
+    },
+    {
+      "id": "pr-047",
+      "source": "https://github.com/osbuild/image-builder-frontend/pull/1535",
+      "reason": "lock_mismatch"
+    },
+    {
+      "id": "pr-048",
+      "source": "https://github.com/osbuild/cockpit-composer/pull/1944",
+      "reason": "archive_unsupported"
+    },
+    {
+      "id": "pr-049",
+      "source": "https://github.com/osbuild/image-builder-frontend/pull/1544",
+      "reason": "eligible"
+    },
+    {
+      "id": "pr-050",
+      "source": "https://github.com/BritishYouthBandAssociation/OrgAdmin/pull/374",
+      "reason": "commit_scope"
+    },
+    {
+      "id": "pr-051",
+      "source": "https://github.com/djedai/opensign/pull/9",
+      "reason": "title_or_subdirectory"
+    },
+    {
+      "id": "pr-052",
+      "source": "https://github.com/pythonitalia/pycon/pull/3748",
+      "reason": "title_or_subdirectory"
+    },
+    {
+      "id": "pr-053",
+      "source": "https://github.com/OpenSignLabs/OpenSign/pull/477",
+      "reason": "title_or_subdirectory"
+    },
+    {
+      "id": "pr-054",
+      "source": "https://github.com/OpenSignLabs/OpenSign/pull/527",
+      "reason": "title_or_subdirectory"
+    },
+    {
+      "id": "pr-055",
+      "source": "https://github.com/nrkno/core-icons/pull/281",
+      "reason": "multiple_roots_or_unsupported_config"
+    },
+    {
+      "id": "pr-056",
+      "source": "https://github.com/tldr-pages/tldr-translation-pairs-gen/pull/34",
+      "reason": "eligible"
+    },
+    {
+      "id": "pr-057",
+      "source": "https://github.com/cobbler/cobbler-web/pull/251",
+      "reason": "multiple_roots_or_unsupported_config"
+    },
+    {
+      "id": "pr-058",
+      "source": "https://github.com/Tencent/setup-tencent-kona/pull/2",
+      "reason": "eligible"
+    },
+    {
+      "id": "pr-059",
+      "source": "https://github.com/ithxforyou/setup-java/pull/4",
+      "reason": "license_pending"
+    },
+    {
+      "id": "pr-060",
+      "source": "https://github.com/joshuajtech/Joshua/pull/4",
+      "reason": "eligible"
+    },
+    {
+      "id": "pr-061",
+      "source": "https://github.com/MyEternityOrg/tm_workers/pull/59",
+      "reason": "title_or_subdirectory"
+    },
+    {
+      "id": "pr-062",
+      "source": "https://github.com/MyEternityOrg/timesheet/pull/36",
+      "reason": "title_or_subdirectory"
+    },
+    {
+      "id": "pr-063",
+      "source": "https://github.com/infinispan/infinispan/pull/11643",
+      "reason": "title_or_subdirectory"
+    },
+    {
+      "id": "pr-064",
+      "source": "https://github.com/ITU-BDSA23-GROUP15/Chirp/pull/168",
+      "reason": "curl_22"
+    },
+    {
+      "id": "pr-065",
+      "source": "https://github.com/ITU-BDSA23-GROUP18/Chirp/pull/301",
+      "reason": "curl_22"
+    },
+    {
+      "id": "pr-066",
+      "source": "https://github.com/vh/google-dwd/pull/16",
+      "reason": "check_pending"
+    },
+    {
+      "id": "pr-067",
+      "source": "https://github.com/vh/google-dwd/pull/18",
+      "reason": "check_pending"
+    },
+    {
+      "id": "pr-068",
+      "source": "https://github.com/govuk-one-login/data-analytics-platform/pull/581",
+      "reason": "lfs"
+    },
+    {
+      "id": "pr-069",
+      "source": "https://github.com/neviaumi/made-in-uk/pull/127",
+      "reason": "curl_63"
+    },
+    {
+      "id": "pr-070",
+      "source": "https://github.com/vh/google-dwd/pull/20",
+      "reason": "check_pending"
+    },
+    {
+      "id": "pr-071",
+      "source": "https://github.com/angelotrabuco2013/extensions-mirror/pull/1",
+      "reason": "target_or_old_version"
+    },
+    {
+      "id": "pr-072",
+      "source": "https://github.com/Code-250/codeland-academy-project/pull/3",
+      "reason": "title_or_subdirectory"
+    },
+    {
+      "id": "pr-073",
+      "source": "https://github.com/node-honeycomb/hc-bee/pull/56",
+      "reason": "multiple_roots_or_unsupported_config"
+    },
+    {
+      "id": "pr-074",
+      "source": "https://github.com/acidburn0zzz/iframely/pull/2",
+      "reason": "missing_root"
+    },
+    {
+      "id": "pr-075",
+      "source": "https://github.com/sanjay0661/admin/pull/1",
+      "reason": "title_or_subdirectory"
+    },
+    {
+      "id": "pr-076",
+      "source": "https://github.com/HectorCastelli/website/pull/142",
+      "reason": "direct_dependency"
+    },
+    {
+      "id": "pr-077",
+      "source": "https://github.com/yijiaow/another-reddit/pull/40",
+      "reason": "title_or_subdirectory"
+    },
+    {
+      "id": "pr-078",
+      "source": "https://github.com/daquintero/piel/pull/60",
+      "reason": "curl_22"
+    },
+    {
+      "id": "pr-079",
+      "source": "https://github.com/daquintero/piel/pull/69",
+      "reason": "curl_22"
+    },
+    {
+      "id": "pr-080",
+      "source": "https://github.com/daquintero/piel/pull/78",
+      "reason": "curl_22"
+    }
+  ],
+  "development": [
+    {
+      "id": "js-wacz",
+      "repo": "harvard-lil/js-wacz",
+      "upstream": "isaacs/node-glob",
+      "package": "glob",
+      "from": "8.1.0",
+      "to": "10.3.3",
+      "exposure": "known"
+    },
+    {
+      "id": "setup-go",
+      "repo": "actions/setup-go",
+      "upstream": "npm/node-semver",
+      "package": "semver",
+      "from": "7.5.4",
+      "to": "7.7.2",
+      "exposure": "known"
+    },
+    {
+      "id": "checkout",
+      "repo": "actions/checkout",
+      "upstream": "jest-community/eslint-plugin-jest",
+      "package": "eslint-plugin-jest",
+      "from": "25.7.0",
+      "to": "28.2.0",
+      "exposure": "known"
+    },
+    {
+      "id": "setup-python",
+      "repo": "actions/setup-python",
+      "upstream": "npm/node-semver",
+      "package": "semver",
+      "from": "7.6.0",
+      "to": "7.7.1",
+      "exposure": "known"
+    },
+    {
+      "id": "setup-node",
+      "repo": "actions/setup-node",
+      "upstream": "uuidjs/uuid",
+      "package": "uuid",
+      "from": "9.0.1",
+      "to": "11.1.0",
+      "exposure": "development"
+    },
+    {
+      "id": "stale",
+      "repo": "actions/stale",
+      "upstream": "npm/node-semver",
+      "package": "semver",
+      "from": "7.3.8",
+      "to": "7.4.0",
+      "exposure": "development"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "npm-candidate-001",
+      "repo": "actions/javascript-action",
+      "upstream": "actions/toolkit",
+      "source": "https://github.com/actions/javascript-action/pull/329",
+      "sha": "3377b7aab7f3fb8a4983e67521a994bcab81be19",
+      "upgrade": "680b5419dfbe1a2b57e59ddcfa509658451d3c13",
+      "from": "1.10.0",
+      "to": "1.10.1",
+      "license": "MIT",
+      "direct": "dependencies",
+      "package": "@actions/core",
+      "exposure": "metadata",
+      "cutoff": "2023-09-12T09:31:13Z",
+      "check": "index.test.js",
+      "evidence": "../../registration/source.json"
+    },
+    {
+      "id": "pr-006",
+      "source": "https://github.com/SoloSynth1/SoloSynth1/pull/678",
+      "repo": "SoloSynth1/SoloSynth1",
+      "upstream": "steveukx/git-js",
+      "sha": "28ab1021ccdd30b1b5a3549af4b41ca36fc42d7f",
+      "upgrade": "58def176f9411d2c3edb65580178330d9fd0bad8",
+      "package": "simple-git",
+      "from": "2.38.1",
+      "to": "3.22.0",
+      "direct": "dependencies",
+      "license": "MIT",
+      "check": "tests/ci.test.js",
+      "exposure": "metadata",
+      "evidence": "metadata.jsonl + retry.jsonl",
+      "cutoff": "2024-01-01T00:46:40Z"
+    },
+    {
+      "id": "pr-011",
+      "source": "https://github.com/syngenta/acai-js/pull/183",
+      "repo": "syngenta/acai-js",
+      "upstream": "adaltas/node-csv",
+      "sha": "cb7f0a5e15421b72a498dd6b90daed2cb511d0cf",
+      "upgrade": "73daa3d280054d014026690750b483eda012892d",
+      "package": "csv-parse",
+      "from": "5.5.2",
+      "to": "5.5.3",
+      "direct": "dependencies",
+      "license": "Apache-2.0",
+      "check": "test/src/apigateway/endpoint.test.js",
+      "exposure": "metadata",
+      "evidence": "metadata.jsonl + retry.jsonl",
+      "cutoff": "2024-01-08T21:25:54Z"
+    },
+    {
+      "id": "pr-022",
+      "source": "https://github.com/ThomasPohl/ioBroker.google-spreadsheet/pull/51",
+      "repo": "ThomasPohl/ioBroker.google-spreadsheet",
+      "upstream": "googleapis/google-api-nodejs-client",
+      "sha": "bb0d63fa9a8e7a91335eaed98b2a0aefdde9189d",
+      "upgrade": "ad144de7d726046ed3dad22e536ce60b9a4134ea",
+      "package": "googleapis",
+      "from": "126.0.1",
+      "to": "129.0.0",
+      "direct": "dependencies",
+      "license": "Apache-2.0",
+      "check": "tsconfig.json",
+      "exposure": "metadata",
+      "evidence": "metadata.jsonl + retry.jsonl",
+      "cutoff": "2024-01-01T03:46:00Z"
+    },
+    {
+      "id": "pr-032",
+      "source": "https://github.com/dermatologist/medpromptjs/pull/4",
+      "repo": "dermatologist/medpromptjs",
+      "upstream": "googleapis/google-auth-library-nodejs",
+      "sha": "d9a00cfe878a3ba073a3fc9f23941688a7af59d7",
+      "upgrade": "7e0df42dc3b68d7394e3c231ece454df20d40774",
+      "package": "google-auth-library",
+      "from": "8.9.0",
+      "to": "9.4.1",
+      "direct": "devDependencies",
+      "license": "Apache-2.0",
+      "check": "tsconfig.json",
+      "exposure": "metadata",
+      "evidence": "metadata.jsonl + retry.jsonl",
+      "cutoff": "2024-01-01T02:30:50Z"
+    },
+    {
+      "id": "pr-042",
+      "source": "https://github.com/turikhay/tiktok2telegram/pull/76",
+      "repo": "turikhay/tiktok2telegram",
+      "upstream": "DefinitelyTyped/DefinitelyTyped",
+      "sha": "2b2fe19e2dfffb433abea43e7bfc9332abe8e4db",
+      "upgrade": "abbd61cda9df8b47b4f0eaecac5fad2c7c6f2d96",
+      "package": "@types/node-telegram-bot-api",
+      "from": "0.61.7",
+      "to": "0.64.1",
+      "direct": "devDependencies",
+      "license": "MIT",
+      "check": "tsconfig.json",
+      "exposure": "metadata",
+      "evidence": "metadata.jsonl + retry.jsonl",
+      "cutoff": "2024-01-01T06:51:02Z"
+    },
+    {
+      "id": "pr-043",
+      "source": "https://github.com/california444/homebridge-doorbell-telegram-photo/pull/220",
+      "repo": "california444/homebridge-doorbell-telegram-photo",
+      "upstream": "DefinitelyTyped/DefinitelyTyped",
+      "sha": "b5144550cb8fef5f43002dee6203e4b07dcab2b9",
+      "upgrade": "a303c2ea8357f56f54c40e8ea53bde2367ccc087",
+      "package": "@types/node-telegram-bot-api",
+      "from": "0.61.11",
+      "to": "0.64.1",
+      "direct": "devDependencies",
+      "license": "ISC",
+      "check": "tsconfig.json",
+      "exposure": "metadata",
+      "evidence": "metadata.jsonl + retry.jsonl",
+      "cutoff": "2024-01-01T09:04:51Z"
+    },
+    {
+      "id": "pr-045",
+      "source": "https://github.com/wuespace/wuespace-telegram-reminder-bot/pull/90",
+      "repo": "wuespace/wuespace-telegram-reminder-bot",
+      "upstream": "DefinitelyTyped/DefinitelyTyped",
+      "sha": "9e1724ef808db3b106bd8ad58e997fe24065436d",
+      "upgrade": "5bd005a81be2b5e442664a984a21347ae0e8f2cf",
+      "package": "@types/node-telegram-bot-api",
+      "from": "0.61.7",
+      "to": "0.64.1",
+      "direct": "devDependencies",
+      "license": "MIT",
+      "check": "tsconfig.json",
+      "exposure": "metadata",
+      "evidence": "metadata.jsonl + retry.jsonl",
+      "cutoff": "2024-01-01T15:16:54Z"
+    },
+    {
+      "id": "pr-049",
+      "source": "https://github.com/osbuild/image-builder-frontend/pull/1544",
+      "repo": "osbuild/image-builder-frontend",
+      "upstream": "data-driven-forms/react-forms",
+      "sha": "8ac60d141868aa843639eae12b2639be408a7757",
+      "upgrade": "fdd91fa4f875c7b1e56ee4b0d285be7e824d1123",
+      "package": "@data-driven-forms/react-form-renderer",
+      "from": "3.22.1",
+      "to": "3.22.2",
+      "direct": "dependencies",
+      "license": "Apache-2.0",
+      "check": "tsconfig.json",
+      "exposure": "metadata",
+      "evidence": "metadata.jsonl + retry.jsonl",
+      "cutoff": "2024-01-11T04:04:11Z"
+    },
+    {
+      "id": "pr-056",
+      "source": "https://github.com/tldr-pages/tldr-translation-pairs-gen/pull/34",
+      "repo": "tldr-pages/tldr-translation-pairs-gen",
+      "upstream": "oozcitak/xmlbuilder2",
+      "sha": "2a5122683f508cfd209b1b18a3cfe03a18130311",
+      "upgrade": "172e875ca536d5b788cfe1fd895c39dcafcd18c1",
+      "package": "xmlbuilder2",
+      "from": "3.0.2",
+      "to": "3.1.1",
+      "direct": "dependencies",
+      "license": "MIT",
+      "check": "tsconfig.json",
+      "exposure": "metadata",
+      "evidence": "metadata.jsonl + retry.jsonl",
+      "cutoff": "2024-01-01T18:11:57Z"
+    },
+    {
+      "id": "pr-058",
+      "source": "https://github.com/Tencent/setup-tencent-kona/pull/2",
+      "repo": "Tencent/setup-tencent-kona",
+      "upstream": "oozcitak/xmlbuilder2",
+      "sha": "9f94db8e88427ad0994498d153ff175baaf4e89d",
+      "upgrade": "934e3d7982434bd3f11086028a0d7ddca1559f8d",
+      "package": "xmlbuilder2",
+      "from": "2.4.1",
+      "to": "3.1.1",
+      "direct": "dependencies",
+      "license": "MIT",
+      "check": "tsconfig.json",
+      "exposure": "metadata",
+      "evidence": "metadata.jsonl + retry.jsonl",
+      "cutoff": "2025-03-04T08:03:28Z"
+    },
+    {
+      "id": "pr-060",
+      "source": "https://github.com/joshuajtech/Joshua/pull/4",
+      "repo": "joshuajtech/Joshua",
+      "upstream": "oozcitak/xmlbuilder2",
+      "sha": "f4f1212c880fdec8162ea9a6493f4495191887b4",
+      "upgrade": "fb87ab16055257646042f04676ad7df47cf800ed",
+      "package": "xmlbuilder2",
+      "from": "2.4.1",
+      "to": "3.1.1",
+      "direct": "dependencies",
+      "license": "MIT",
+      "check": "tsconfig.json",
+      "exposure": "metadata",
+      "evidence": "metadata.jsonl + retry.jsonl",
+      "cutoff": "2025-05-25T16:27:21Z"
+    }
+  ],
+  "groups": [
+    {
+      "id": "js-wacz",
+      "group": "js-wacz",
+      "reasons": [
+        "known",
+        "prior_upstream",
+        "prior_package"
+      ],
+      "developmentOnly": true
+    },
+    {
+      "id": "setup-go",
+      "group": "setup-go",
+      "reasons": [
+        "known",
+        "prior_upstream",
+        "prior_package"
+      ],
+      "developmentOnly": true
+    },
+    {
+      "id": "checkout",
+      "group": "checkout",
+      "reasons": [
+        "known"
+      ],
+      "developmentOnly": true
+    },
+    {
+      "id": "setup-python",
+      "group": "setup-go",
+      "reasons": [
+        "known",
+        "prior_upstream",
+        "prior_package"
+      ],
+      "developmentOnly": true
+    },
+    {
+      "id": "setup-node",
+      "group": "setup-node",
+      "reasons": [
+        "development",
+        "prior_upstream",
+        "prior_package"
+      ],
+      "developmentOnly": true
+    },
+    {
+      "id": "stale",
+      "group": "setup-go",
+      "reasons": [
+        "development",
+        "prior_upstream",
+        "prior_package"
+      ],
+      "developmentOnly": true
+    },
+    {
+      "id": "npm-candidate-001",
+      "group": "npm-candidate-001",
+      "reasons": [],
+      "developmentOnly": false
+    },
+    {
+      "id": "pr-006",
+      "group": "pr-006",
+      "reasons": [],
+      "developmentOnly": false
+    },
+    {
+      "id": "pr-011",
+      "group": "pr-011",
+      "reasons": [],
+      "developmentOnly": false
+    },
+    {
+      "id": "pr-022",
+      "group": "pr-022",
+      "reasons": [],
+      "developmentOnly": false
+    },
+    {
+      "id": "pr-032",
+      "group": "pr-032",
+      "reasons": [],
+      "developmentOnly": false
+    },
+    {
+      "id": "pr-042",
+      "group": "pr-042",
+      "reasons": [],
+      "developmentOnly": false
+    },
+    {
+      "id": "pr-043",
+      "group": "pr-042",
+      "reasons": [],
+      "developmentOnly": false
+    },
+    {
+      "id": "pr-045",
+      "group": "pr-042",
+      "reasons": [],
+      "developmentOnly": false
+    },
+    {
+      "id": "pr-049",
+      "group": "pr-049",
+      "reasons": [],
+      "developmentOnly": false
+    },
+    {
+      "id": "pr-056",
+      "group": "pr-056",
+      "reasons": [],
+      "developmentOnly": false
+    },
+    {
+      "id": "pr-058",
+      "group": "pr-056",
+      "reasons": [],
+      "developmentOnly": false
+    },
+    {
+      "id": "pr-060",
+      "group": "pr-056",
+      "reasons": [],
+      "developmentOnly": false
+    }
+  ],
+  "handoff": {
+    "slots": [
+      {
+        "slot": 1,
+        "candidate": {
+          "id": "npm-candidate-001",
+          "group": "npm-candidate-001"
+        }
+      },
+      {
+        "slot": 2,
+        "candidate": {
+          "id": "pr-006",
+          "group": "pr-006"
+        }
+      },
+      {
+        "slot": 3,
+        "candidate": {
+          "id": "pr-011",
+          "group": "pr-011"
+        }
+      },
+      {
+        "slot": 4,
+        "candidate": {
+          "id": "pr-022",
+          "group": "pr-022"
+        }
+      },
+      {
+        "slot": 5,
+        "candidate": {
+          "id": "pr-032",
+          "group": "pr-032"
+        }
+      },
+      {
+        "slot": 6,
+        "candidate": {
+          "id": "pr-042",
+          "group": "pr-042"
+        }
+      },
+      {
+        "slot": 7,
+        "candidate": {
+          "id": "pr-043",
+          "group": "pr-042"
+        }
+      },
+      {
+        "slot": 8,
+        "candidate": {
+          "id": "pr-045",
+          "group": "pr-042"
+        }
+      },
+      {
+        "slot": 9,
+        "candidate": {
+          "id": "pr-049",
+          "group": "pr-049"
+        }
+      },
+      {
+        "slot": 10,
+        "candidate": {
+          "id": "pr-056",
+          "group": "pr-056"
+        }
+      },
+      {
+        "slot": 11,
+        "candidate": {
+          "id": "pr-058",
+          "group": "pr-056"
+        }
+      },
+      {
+        "slot": 12,
+        "candidate": {
+          "id": "pr-060",
+          "group": "pr-056"
+        }
+      },
+      {
+        "slot": 13,
+        "candidate": null
+      },
+      {
+        "slot": 14,
+        "candidate": null
+      },
+      {
+        "slot": 15,
+        "candidate": null
+      },
+      {
+        "slot": 16,
+        "candidate": null
+      },
+      {
+        "slot": 17,
+        "candidate": null
+      },
+      {
+        "slot": 18,
+        "candidate": null
+      },
+      {
+        "slot": 19,
+        "candidate": null
+      },
+      {
+        "slot": 20,
+        "candidate": null
+      },
+      {
+        "slot": 21,
+        "candidate": null
+      },
+      {
+        "slot": 22,
+        "candidate": null
+      },
+      {
+        "slot": 23,
+        "candidate": null
+      },
+      {
+        "slot": 24,
+        "candidate": null
+      }
+    ],
+    "libraries": {
+      "actions/toolkit": 1,
+      "steveukx/git-js": 1,
+      "adaltas/node-csv": 1,
+      "googleapis/google-api-nodejs-client": 1,
+      "googleapis/google-auth-library-nodejs": 1,
+      "definitelytyped/definitelytyped": 3,
+      "data-driven-forms/react-forms": 1,
+      "oozcitak/xmlbuilder2": 3
+    },
+    "filled": 12,
+    "vacancies": 12,
+    "missingLibraries": 0
+  },
+  "formal": {
+    "planned": 24,
+    "minimumLibraries": 8,
+    "maxPerLibrary": 3,
+    "unsigned": {
+      "regressions": 10,
+      "checkedPasses": 10,
+      "insufficient": 4,
+      "completeCallPositives": 8
+    },
+    "pending": [
+      "more_candidates",
+      "independent_custody",
+      "assertion_review",
+      "owner_approval",
+      "budget"
+    ],
+    "frozen": false
+  }
+}

@@ -1,0 +1,1658 @@
+{
+  "origin": "w4-synthetic-1",
+  "groups": [
+    {
+      "group": "A",
+      "planned": 24,
+      "completed": 12,
+      "failed": 0,
+      "timeout": 0,
+      "unsupported": 12,
+      "notRun": 0,
+      "missing": 0,
+      "top3": [
+        {
+          "kind": "import",
+          "rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "strict": null,
+          "partial": {
+            "cases": 24,
+            "knownTop": 0,
+            "known": 0
+          }
+        }
+      ],
+      "strict": null,
+      "impact": {
+        "regression": {
+          "total": 10,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 10
+        },
+        "passed": {
+          "total": 9,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 9
+        },
+        "insufficient": {
+          "total": 4,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 4
+        },
+        "sharedOnly": 1,
+        "coverage": {
+          "numerator": 0,
+          "denominator": 19,
+          "value": 0
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 10,
+          "value": 0
+        },
+        "missed": 10,
+        "falseConfirmations": 0,
+        "forced": 0
+      },
+      "explanations": {
+        "checked": 12,
+        "withoutIssues": 0,
+        "missing": 12,
+        "wrong": 0,
+        "unsupported": 0,
+        "overclaim": 0
+      },
+      "cost": {
+        "ms": 240,
+        "microCny": 4800
+      },
+      "macro": {
+        "upstreams": 8,
+        "kind": "import",
+        "top3": {
+          "upstreams": 0,
+          "value": null
+        },
+        "strictF1": {
+          "upstreams": 0,
+          "value": null
+        },
+        "coverage": {
+          "upstreams": 8,
+          "value": 0
+        },
+        "recall": {
+          "upstreams": 8,
+          "value": 0
+        }
+      }
+    },
+    {
+      "group": "B",
+      "planned": 24,
+      "completed": 24,
+      "failed": 0,
+      "timeout": 0,
+      "unsupported": 0,
+      "notRun": 0,
+      "missing": 0,
+      "top3": [
+        {
+          "kind": "import",
+          "rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "strict": null,
+          "partial": {
+            "cases": 24,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "member",
+          "rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "strict": null,
+          "partial": {
+            "cases": 24,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "call",
+          "rate": {
+            "numerator": 5,
+            "denominator": 10,
+            "value": 0.5
+          },
+          "strict": {
+            "tp": 10,
+            "fp": 20,
+            "fn": 0,
+            "precision": 0.3333333333333333,
+            "recall": 1,
+            "f1": 0.5,
+            "fnr": 0,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 14,
+            "knownTop": 7,
+            "known": 14
+          }
+        },
+        {
+          "kind": "config",
+          "rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "strict": null,
+          "partial": {
+            "cases": 24,
+            "knownTop": 0,
+            "known": 0
+          }
+        }
+      ],
+      "strict": {
+        "tp": 10,
+        "fp": 20,
+        "fn": 0,
+        "precision": 0.3333333333333333,
+        "recall": 1,
+        "f1": 0.5,
+        "fnr": 0,
+        "fpr": null
+      },
+      "impact": {
+        "regression": {
+          "total": 10,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 10
+        },
+        "passed": {
+          "total": 9,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 9
+        },
+        "insufficient": {
+          "total": 4,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 4
+        },
+        "sharedOnly": 1,
+        "coverage": {
+          "numerator": 0,
+          "denominator": 19,
+          "value": 0
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 10,
+          "value": 0
+        },
+        "missed": 10,
+        "falseConfirmations": 0,
+        "forced": 0
+      },
+      "explanations": {
+        "checked": 24,
+        "withoutIssues": 0,
+        "missing": 24,
+        "wrong": 0,
+        "unsupported": 0,
+        "overclaim": 0
+      },
+      "cost": {
+        "ms": 48,
+        "microCny": 0
+      },
+      "macro": {
+        "upstreams": 8,
+        "kind": "call",
+        "top3": {
+          "upstreams": 8,
+          "value": 0.5
+        },
+        "strictF1": {
+          "upstreams": 8,
+          "value": 0.5
+        },
+        "coverage": {
+          "upstreams": 8,
+          "value": 0
+        },
+        "recall": {
+          "upstreams": 8,
+          "value": 0
+        }
+      }
+    },
+    {
+      "group": "C",
+      "planned": 24,
+      "completed": 23,
+      "failed": 1,
+      "timeout": 0,
+      "unsupported": 0,
+      "notRun": 0,
+      "missing": 0,
+      "top3": [
+        {
+          "kind": "import",
+          "rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "strict": null,
+          "partial": {
+            "cases": 24,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "member",
+          "rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "strict": null,
+          "partial": {
+            "cases": 24,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "call",
+          "rate": {
+            "numerator": 4,
+            "denominator": 10,
+            "value": 0.4
+          },
+          "strict": {
+            "tp": 4,
+            "fp": 14,
+            "fn": 6,
+            "precision": 0.2222222222222222,
+            "recall": 0.4,
+            "f1": 0.2857142857142857,
+            "fnr": 0.6,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 14,
+            "knownTop": 7,
+            "known": 7
+          }
+        },
+        {
+          "kind": "config",
+          "rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "strict": null,
+          "partial": {
+            "cases": 24,
+            "knownTop": 0,
+            "known": 0
+          }
+        }
+      ],
+      "strict": {
+        "tp": 4,
+        "fp": 14,
+        "fn": 6,
+        "precision": 0.2222222222222222,
+        "recall": 0.4,
+        "f1": 0.2857142857142857,
+        "fnr": 0.6,
+        "fpr": null
+      },
+      "impact": {
+        "regression": {
+          "total": 10,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 10
+        },
+        "passed": {
+          "total": 9,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 9
+        },
+        "insufficient": {
+          "total": 4,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 4
+        },
+        "sharedOnly": 1,
+        "coverage": {
+          "numerator": 0,
+          "denominator": 19,
+          "value": 0
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 10,
+          "value": 0
+        },
+        "missed": 10,
+        "falseConfirmations": 0,
+        "forced": 0
+      },
+      "explanations": {
+        "checked": 23,
+        "withoutIssues": 0,
+        "missing": 23,
+        "wrong": 0,
+        "unsupported": 0,
+        "overclaim": 0
+      },
+      "cost": {
+        "ms": 720,
+        "microCny": 14472
+      },
+      "macro": {
+        "upstreams": 8,
+        "kind": "call",
+        "top3": {
+          "upstreams": 8,
+          "value": 0.375
+        },
+        "strictF1": {
+          "upstreams": 8,
+          "value": 0.25
+        },
+        "coverage": {
+          "upstreams": 8,
+          "value": 0
+        },
+        "recall": {
+          "upstreams": 8,
+          "value": 0
+        }
+      }
+    },
+    {
+      "group": "D",
+      "planned": 24,
+      "completed": 24,
+      "failed": 0,
+      "timeout": 0,
+      "unsupported": 0,
+      "notRun": 0,
+      "missing": 0,
+      "top3": [
+        {
+          "kind": "diagnostic",
+          "rate": {
+            "numerator": 10,
+            "denominator": 10,
+            "value": 1
+          },
+          "strict": null,
+          "partial": {
+            "cases": 0,
+            "knownTop": 0,
+            "known": 0
+          }
+        }
+      ],
+      "strict": null,
+      "impact": {
+        "regression": {
+          "total": 10,
+          "positive": 10,
+          "negative": 0,
+          "abstain": 0
+        },
+        "passed": {
+          "total": 9,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 9
+        },
+        "insufficient": {
+          "total": 4,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 4
+        },
+        "sharedOnly": 1,
+        "coverage": {
+          "numerator": 10,
+          "denominator": 19,
+          "value": 0.5263157894736842
+        },
+        "recall": {
+          "numerator": 10,
+          "denominator": 10,
+          "value": 1
+        },
+        "missed": 0,
+        "falseConfirmations": 0,
+        "forced": 0
+      },
+      "explanations": {
+        "checked": 24,
+        "withoutIssues": 0,
+        "missing": 24,
+        "wrong": 0,
+        "unsupported": 0,
+        "overclaim": 0
+      },
+      "cost": {
+        "ms": 960,
+        "microCny": 0
+      },
+      "macro": {
+        "upstreams": 8,
+        "kind": "diagnostic",
+        "top3": {
+          "upstreams": 8,
+          "value": 1
+        },
+        "strictF1": {
+          "upstreams": 0,
+          "value": null
+        },
+        "coverage": {
+          "upstreams": 8,
+          "value": 0.5208333333333333
+        },
+        "recall": {
+          "upstreams": 8,
+          "value": 1
+        }
+      }
+    },
+    {
+      "group": "E",
+      "planned": 24,
+      "completed": 23,
+      "failed": 0,
+      "timeout": 0,
+      "unsupported": 0,
+      "notRun": 1,
+      "missing": 0,
+      "top3": [
+        {
+          "kind": "import",
+          "rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "strict": null,
+          "partial": {
+            "cases": 24,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "member",
+          "rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "strict": null,
+          "partial": {
+            "cases": 24,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "call",
+          "rate": {
+            "numerator": 4,
+            "denominator": 10,
+            "value": 0.4
+          },
+          "strict": {
+            "tp": 4,
+            "fp": 14,
+            "fn": 6,
+            "precision": 0.2222222222222222,
+            "recall": 0.4,
+            "f1": 0.2857142857142857,
+            "fnr": 0.6,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 14,
+            "knownTop": 7,
+            "known": 7
+          }
+        },
+        {
+          "kind": "config",
+          "rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "strict": null,
+          "partial": {
+            "cases": 24,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "diagnostic",
+          "rate": {
+            "numerator": 8,
+            "denominator": 10,
+            "value": 0.8
+          },
+          "strict": null,
+          "partial": {
+            "cases": 0,
+            "knownTop": 0,
+            "known": 0
+          }
+        }
+      ],
+      "strict": {
+        "tp": 4,
+        "fp": 14,
+        "fn": 6,
+        "precision": 0.2222222222222222,
+        "recall": 0.4,
+        "f1": 0.2857142857142857,
+        "fnr": 0.6,
+        "fpr": null
+      },
+      "impact": {
+        "regression": {
+          "total": 10,
+          "positive": 8,
+          "negative": 0,
+          "abstain": 2
+        },
+        "passed": {
+          "total": 9,
+          "positive": 0,
+          "negative": 9,
+          "abstain": 0
+        },
+        "insufficient": {
+          "total": 4,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 4
+        },
+        "sharedOnly": 1,
+        "coverage": {
+          "numerator": 17,
+          "denominator": 19,
+          "value": 0.8947368421052632
+        },
+        "recall": {
+          "numerator": 8,
+          "denominator": 10,
+          "value": 0.8
+        },
+        "missed": 2,
+        "falseConfirmations": 0,
+        "forced": 0
+      },
+      "explanations": {
+        "checked": 23,
+        "withoutIssues": 0,
+        "missing": 5,
+        "wrong": 18,
+        "unsupported": 0,
+        "overclaim": 0
+      },
+      "cost": {
+        "ms": 950,
+        "microCny": 19141
+      },
+      "macro": {
+        "upstreams": 8,
+        "kind": "call",
+        "top3": {
+          "upstreams": 8,
+          "value": 0.375
+        },
+        "strictF1": {
+          "upstreams": 8,
+          "value": 0.25
+        },
+        "coverage": {
+          "upstreams": 8,
+          "value": 0.8958333333333333
+        },
+        "recall": {
+          "upstreams": 8,
+          "value": 0.8125
+        }
+      }
+    },
+    {
+      "group": "R",
+      "planned": 24,
+      "completed": 24,
+      "failed": 0,
+      "timeout": 0,
+      "unsupported": 0,
+      "notRun": 0,
+      "missing": 0,
+      "top3": [
+        {
+          "kind": "import",
+          "rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "strict": null,
+          "partial": {
+            "cases": 24,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "member",
+          "rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "strict": null,
+          "partial": {
+            "cases": 24,
+            "knownTop": 0,
+            "known": 0
+          }
+        },
+        {
+          "kind": "call",
+          "rate": {
+            "numerator": 10,
+            "denominator": 10,
+            "value": 1
+          },
+          "strict": {
+            "tp": 10,
+            "fp": 20,
+            "fn": 0,
+            "precision": 0.3333333333333333,
+            "recall": 1,
+            "f1": 0.5,
+            "fnr": 0,
+            "fpr": null
+          },
+          "partial": {
+            "cases": 14,
+            "knownTop": 14,
+            "known": 14
+          }
+        },
+        {
+          "kind": "config",
+          "rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "strict": null,
+          "partial": {
+            "cases": 24,
+            "knownTop": 0,
+            "known": 0
+          }
+        }
+      ],
+      "strict": {
+        "tp": 10,
+        "fp": 20,
+        "fn": 0,
+        "precision": 0.3333333333333333,
+        "recall": 1,
+        "f1": 0.5,
+        "fnr": 0,
+        "fpr": null
+      },
+      "impact": {
+        "regression": {
+          "total": 10,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 10
+        },
+        "passed": {
+          "total": 9,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 9
+        },
+        "insufficient": {
+          "total": 4,
+          "positive": 0,
+          "negative": 0,
+          "abstain": 4
+        },
+        "sharedOnly": 1,
+        "coverage": {
+          "numerator": 0,
+          "denominator": 19,
+          "value": 0
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 10,
+          "value": 0
+        },
+        "missed": 10,
+        "falseConfirmations": 0,
+        "forced": 0
+      },
+      "explanations": {
+        "checked": 24,
+        "withoutIssues": 0,
+        "missing": 24,
+        "wrong": 0,
+        "unsupported": 0,
+        "overclaim": 0
+      },
+      "cost": {
+        "ms": 72,
+        "microCny": 0
+      },
+      "macro": {
+        "upstreams": 8,
+        "kind": "call",
+        "top3": {
+          "upstreams": 8,
+          "value": 1
+        },
+        "strictF1": {
+          "upstreams": 8,
+          "value": 0.5
+        },
+        "coverage": {
+          "upstreams": 8,
+          "value": 0
+        },
+        "recall": {
+          "upstreams": 8,
+          "value": 0
+        }
+      }
+    }
+  ],
+  "language": [
+    {
+      "name": "JS",
+      "tasks": 12,
+      "groups": [
+        {
+          "group": "A",
+          "recall": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "B",
+          "call": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "C",
+          "call": {
+            "numerator": 2,
+            "denominator": 5,
+            "value": 0.4
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "D",
+          "recall": {
+            "numerator": 5,
+            "denominator": 5,
+            "value": 1
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "E",
+          "call": {
+            "numerator": 2,
+            "denominator": 5,
+            "value": 0.4
+          },
+          "recall": {
+            "numerator": 4,
+            "denominator": 5,
+            "value": 0.8
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "R",
+          "call": {
+            "numerator": 5,
+            "denominator": 5,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        }
+      ]
+    },
+    {
+      "name": "TS",
+      "tasks": 12,
+      "groups": [
+        {
+          "group": "A",
+          "recall": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "B",
+          "call": {
+            "numerator": 5,
+            "denominator": 5,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "C",
+          "call": {
+            "numerator": 2,
+            "denominator": 5,
+            "value": 0.4
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "D",
+          "recall": {
+            "numerator": 5,
+            "denominator": 5,
+            "value": 1
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "E",
+          "call": {
+            "numerator": 2,
+            "denominator": 5,
+            "value": 0.4
+          },
+          "recall": {
+            "numerator": 4,
+            "denominator": 5,
+            "value": 0.8
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "R",
+          "call": {
+            "numerator": 5,
+            "denominator": 5,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 5,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    {
+      "name": "demo/fixture-0",
+      "tasks": 3,
+      "groups": [
+        {
+          "group": "A",
+          "recall": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "B",
+          "call": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "C",
+          "call": {
+            "numerator": 1,
+            "denominator": 2,
+            "value": 0.5
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "D",
+          "recall": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "E",
+          "call": {
+            "numerator": 1,
+            "denominator": 2,
+            "value": 0.5
+          },
+          "recall": {
+            "numerator": 1,
+            "denominator": 2,
+            "value": 0.5
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "R",
+          "call": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        }
+      ]
+    },
+    {
+      "name": "demo/fixture-1",
+      "tasks": 3,
+      "groups": [
+        {
+          "group": "A",
+          "recall": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "B",
+          "call": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "C",
+          "call": {
+            "numerator": 1,
+            "denominator": 2,
+            "value": 0.5
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "D",
+          "recall": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "E",
+          "call": {
+            "numerator": 1,
+            "denominator": 2,
+            "value": 0.5
+          },
+          "recall": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "R",
+          "call": {
+            "numerator": 2,
+            "denominator": 2,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        }
+      ]
+    },
+    {
+      "name": "demo/fixture-2",
+      "tasks": 3,
+      "groups": [
+        {
+          "group": "A",
+          "recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "B",
+          "call": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "C",
+          "call": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "D",
+          "recall": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "E",
+          "call": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "recall": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "R",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        }
+      ]
+    },
+    {
+      "name": "demo/fixture-3",
+      "tasks": 3,
+      "groups": [
+        {
+          "group": "A",
+          "recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "B",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "C",
+          "call": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "D",
+          "recall": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "E",
+          "call": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "recall": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "R",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        }
+      ]
+    },
+    {
+      "name": "demo/fixture-4",
+      "tasks": 3,
+      "groups": [
+        {
+          "group": "A",
+          "recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "B",
+          "call": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "C",
+          "call": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "D",
+          "recall": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "E",
+          "call": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "recall": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "R",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        }
+      ]
+    },
+    {
+      "name": "demo/fixture-5",
+      "tasks": 3,
+      "groups": [
+        {
+          "group": "A",
+          "recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "B",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "C",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "D",
+          "recall": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "E",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "R",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        }
+      ]
+    },
+    {
+      "name": "demo/fixture-6",
+      "tasks": 3,
+      "groups": [
+        {
+          "group": "A",
+          "recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "B",
+          "call": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "C",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "D",
+          "recall": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "E",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "R",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        }
+      ]
+    },
+    {
+      "name": "demo/fixture-7",
+      "tasks": 3,
+      "groups": [
+        {
+          "group": "A",
+          "recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "B",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "C",
+          "call": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "D",
+          "recall": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "E",
+          "call": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        },
+        {
+          "group": "R",
+          "call": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1
+          },
+          "recall": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0
+          },
+          "falseConfirmations": 0
+        }
+      ]
+    }
+  ],
+  "execution": {
+    "recall": {
+      "numerator": 8,
+      "denominator": 10,
+      "value": 0.8
+    },
+    "falseConfirmation": {
+      "numerator": 0,
+      "denominator": 9,
+      "value": 0
+    },
+    "coverage": {
+      "numerator": 17,
+      "denominator": 19,
+      "value": 0.8947368421052632
+    },
+    "gaps": 4,
+    "met": null
+  },
+  "targets": [
+    {
+      "group": "B",
+      "met": false
+    },
+    {
+      "group": "C",
+      "met": false
+    },
+    {
+      "group": "E",
+      "met": false
+    },
+    {
+      "group": "R",
+      "met": true
+    }
+  ]
+}

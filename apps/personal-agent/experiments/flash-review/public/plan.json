@@ -1,0 +1,104 @@
+{
+  "data": {
+    "inputs.json": "5257abdc1d01d89ae0348c2d6eb61c326f343a65c077b0c800af06a3f7a5b507",
+    "labels.json": "cbcf716a51a0f4dd0831a4ddb4c4ae53eb233e53707509e018e6c0887f4d9ab0",
+    "review-b.json": "9037a1a7582d33b246cc74c63c3bc274465a565a9e95b423199e8d158072b343",
+    "sources.md": "715ce20cfb1b93d1a0b1cb2787c1695a0927d0ccf48b188096d75d46f26f7c89"
+  },
+  "model": "zai-org/GLM-5.3-Flash",
+  "verifier": "clauses-4",
+  "comparison": "clauses-3",
+  "quote": "host",
+  "policy": "optimized",
+  "rows": [
+    {
+      "id": "P01",
+      "cohort": "public",
+      "repository": "paulmillr/chokidar",
+      "input": "f26f948a4cf39b5b96acb5431c96659e4e2aba5a358b83b93b2b43f9a3ee340c",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P02",
+      "cohort": "public",
+      "repository": "unjs/consola",
+      "input": "d62360669e50958a19822af693bbea56fff47af4332d058821148347d97a4bed",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P03",
+      "cohort": "public",
+      "repository": "pmndrs/zustand",
+      "input": "39afa069ebd670f907cb991676f266ef12ff2c719f906c2d478852318471035e",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P04",
+      "cohort": "public",
+      "repository": "preactjs/preact",
+      "input": "17356562ab999793b3ca8d7cab90d7593cb3e654a2349c4dde60e057fc4106c6",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P05",
+      "cohort": "public",
+      "repository": "reduxjs/reselect",
+      "input": "a5cae0797636902428578dae78287d80f13d6129ca4fec90ae017e12a6a20bd7",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P06",
+      "cohort": "public",
+      "repository": "sindresorhus/type-fest",
+      "input": "80533e3b9f595522c3a372022562ceee333c91bb67d57009b41e6410a5117b06",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P07",
+      "cohort": "public",
+      "repository": "fastify/fast-json-stringify",
+      "input": "f79920c6b192a7d654fc67d19a1978ce69f182afe3175fd8b9f64fd2fe3ae35f",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "P08",
+      "cohort": "public",
+      "repository": "sindresorhus/query-string",
+      "input": "0de69a22a82021b40cc4113642d6998d15c1f5bb32e62dd0206b4f85f8c086d5",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    }
+  ],
+  "disagreements": "pending-by-line"
+}

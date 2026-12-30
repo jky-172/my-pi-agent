@@ -1,0 +1,166 @@
+[
+  {
+    "runId": "82add7ec735e7673b020c75ae71b2c403323cfbe117f865ab7471eb7f699f7b3",
+    "events": [
+      {
+        "event": "accepted",
+        "at": 1797746002252
+      },
+      {
+        "event": "start",
+        "at": 1797746003410,
+        "worker": 1900
+      },
+      {
+        "event": "phase",
+        "at": 1797746009235,
+        "phase": "install"
+      },
+      {
+        "event": "exit",
+        "at": 1797746026482,
+        "phase": "install",
+        "code": 0
+      },
+      {
+        "event": "phase",
+        "at": 1797746026491,
+        "phase": "tree"
+      },
+      {
+        "event": "exit",
+        "at": 1797746026708,
+        "phase": "tree",
+        "code": 0
+      },
+      {
+        "event": "phase",
+        "at": 1797746026719,
+        "phase": "lint"
+      },
+      {
+        "event": "exit",
+        "at": 1797746040193,
+        "phase": "lint",
+        "code": 1
+      },
+      {
+        "event": "finish",
+        "at": 1797746041003,
+        "rows": 5
+      }
+    ]
+  },
+  {
+    "runId": "0d3e1c678227d13832fbd54ff29906b6087d3f940d805eb9e7e34cafc08eb60c",
+    "events": [
+      {
+        "event": "accepted",
+        "at": 1797746044437
+      },
+      {
+        "event": "start",
+        "at": 1797746045616,
+        "worker": 2539
+      },
+      {
+        "event": "phase",
+        "at": 1797746053304,
+        "phase": "install"
+      },
+      {
+        "event": "exit",
+        "at": 1797746057555,
+        "phase": "install",
+        "code": 1
+      },
+      {
+        "event": "finish",
+        "at": 1797746057711,
+        "rows": 3
+      }
+    ]
+  },
+  {
+    "runId": "be071e490662dc42401169db4e3a6bc6df6a5ef6d7f04f049c3207d78390558a",
+    "events": [
+      {
+        "event": "accepted",
+        "at": 1797746060992
+      },
+      {
+        "event": "start",
+        "at": 1797746061952,
+        "worker": 2710
+      },
+      {
+        "event": "phase",
+        "at": 1797746067678,
+        "phase": "install"
+      },
+      {
+        "event": "exit",
+        "at": 1797746085112,
+        "phase": "install",
+        "code": 0
+      },
+      {
+        "event": "phase",
+        "at": 1797746085121,
+        "phase": "tree"
+      },
+      {
+        "event": "exit",
+        "at": 1797746085340,
+        "phase": "tree",
+        "code": 0
+      },
+      {
+        "event": "phase",
+        "at": 1797746085348,
+        "phase": "lint"
+      },
+      {
+        "event": "exit",
+        "at": 1797746098384,
+        "phase": "lint",
+        "code": 1
+      },
+      {
+        "event": "finish",
+        "at": 1797746099172,
+        "rows": 5
+      }
+    ]
+  },
+  {
+    "runId": "2a178f42eb376b271410e60d29c1815174cd42492cb11e814f52076c5f527b30",
+    "events": [
+      {
+        "event": "accepted",
+        "at": 1797746102177
+      },
+      {
+        "event": "start",
+        "at": 1797746102771,
+        "worker": 3070
+      },
+      {
+        "event": "phase",
+        "at": 1797746109077,
+        "phase": "install"
+      },
+      {
+        "event": "exit",
+        "at": 1797746112444,
+        "phase": "install",
+        "code": 1
+      },
+      {
+        "event": "finish",
+        "at": 1797746112596,
+        "rows": 3
+      }
+    ]
+  }
+]

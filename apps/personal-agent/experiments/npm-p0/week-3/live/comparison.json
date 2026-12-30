@@ -1,0 +1,1201 @@
+[
+  {
+    "caseId": "js-wacz",
+    "tsNamed": false,
+    "proposal": {
+      "digest": null,
+      "reason": "no_release_evidence",
+      "shown": 0,
+      "omitted": 0,
+      "proposed": null,
+      "verified": [],
+      "issues": []
+    },
+    "A": {
+      "status": "unsupported",
+      "decision": "unknown",
+      "reason": "no_ts_named_import",
+      "sites": [],
+      "known": []
+    },
+    "B": [
+      "import index.js:9:8",
+      "call index.js:222:28",
+      "import index.test.js:9:8"
+    ],
+    "Cfirst": [],
+    "C": {
+      "status": "failed",
+      "decision": "unknown",
+      "reason": "invalid_choice",
+      "sites": [],
+      "known": [
+        {
+          "kind": "call",
+          "complete": true,
+          "knownTop": []
+        }
+      ]
+    },
+    "D": {
+      "status": "completed",
+      "decision": "regression",
+      "reason": "repeated_new_diagnostic",
+      "sites": [
+        {
+          "kind": "diagnostic",
+          "file": "index.js",
+          "line": 9,
+          "column": 8,
+          "entry": "",
+          "exportName": "",
+          "members": []
+        }
+      ],
+      "known": [
+        {
+          "kind": "diagnostic",
+          "complete": true,
+          "knownTop": [
+            {
+              "file": "index.js",
+              "line": 9,
+              "column": 8,
+              "kind": "diagnostic",
+              "entry": "",
+              "exportName": "",
+              "members": []
+            }
+          ]
+        }
+      ]
+    },
+    "E": {
+      "status": "not_run",
+      "decision": "unknown",
+      "reason": "missing_C",
+      "sites": [],
+      "known": [
+        {
+          "kind": "call",
+          "complete": true,
+          "knownTop": []
+        },
+        {
+          "kind": "diagnostic",
+          "complete": true,
+          "knownTop": []
+        }
+      ]
+    },
+    "lookups": [],
+    "raw": {
+      "first": null,
+      "final": null,
+      "explain": null
+    },
+    "supplemental": {
+      "policy": "none",
+      "repair": true,
+      "requests": 1,
+      "queries": [],
+      "first": null,
+      "final": null,
+      "knownCalls": null,
+      "explain": null,
+      "check": null
+    }
+  },
+  {
+    "caseId": "setup-go",
+    "tsNamed": false,
+    "proposal": {
+      "digest": "356d4eb89066788e1e991ff67efc14e5bb743f46fbc64970232fa369a7717c53",
+      "reason": null,
+      "shown": 6,
+      "omitted": 1,
+      "proposed": 4,
+      "verified": [
+        {
+          "releaseId": 197413072,
+          "sourceLocation": {
+            "line": 6,
+            "column": 3
+          },
+          "evidenceSnippet": "[`8a34bde`](https://github.com/npm/node-semver/commit/8a34bdecc783407f4e1a8a1ee1f67906b84a4b78) [#754](https://github.com/npm/node-semver/pull/754) add identifier validation to `inc()` (#754) (@mbtools)",
+          "changeType": "behavior",
+          "exportName": "inc",
+          "evidenceLevel": "symbol_only",
+          "reason": "missing_import_path"
+        }
+      ],
+      "issues": [
+        "missing_release_review",
+        "unverified_change",
+        "unverified_change",
+        "unverified_change"
+      ]
+    },
+    "A": {
+      "status": "unsupported",
+      "decision": "unknown",
+      "reason": "no_ts_named_import",
+      "sites": [],
+      "known": []
+    },
+    "B": [
+      "import src/installer.ts:4:13",
+      "call src/installer.ts:352:9",
+      "call src/installer.ts:399:22"
+    ],
+    "Cfirst": [
+      "call src/installer.ts:352:9",
+      "call src/installer.ts:399:22",
+      "call src/main.ts:49:11"
+    ],
+    "C": {
+      "status": "completed",
+      "decision": "unknown",
+      "reason": "abstain",
+      "sites": [
+        {
+          "kind": "call",
+          "file": "src/installer.ts",
+          "line": 352,
+          "column": 9,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/installer.ts",
+          "line": 399,
+          "column": 22,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/main.ts",
+          "line": 49,
+          "column": 11,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "lt"
+          ]
+        }
+      ],
+      "known": [
+        {
+          "kind": "call",
+          "complete": false,
+          "knownTop": [
+            {
+              "file": "src/installer.ts",
+              "line": 399,
+              "column": 22,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "coerce"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "D": {
+      "status": "completed",
+      "decision": "unknown",
+      "reason": "no_new_diagnostic",
+      "sites": [],
+      "known": [
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "knownTop": []
+        }
+      ]
+    },
+    "E": {
+      "status": "completed",
+      "decision": "passed",
+      "reason": "public_check_only",
+      "sites": [
+        {
+          "kind": "call",
+          "file": "src/installer.ts",
+          "line": 352,
+          "column": 9,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/installer.ts",
+          "line": 399,
+          "column": 22,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/main.ts",
+          "line": 49,
+          "column": 11,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "lt"
+          ]
+        }
+      ],
+      "known": [
+        {
+          "kind": "call",
+          "complete": false,
+          "knownTop": [
+            {
+              "file": "src/installer.ts",
+              "line": 399,
+              "column": 22,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "coerce"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "knownTop": []
+        }
+      ]
+    },
+    "lookups": [],
+    "raw": {
+      "first": {
+        "cause": "insufficient",
+        "decision": "unknown",
+        "explanation": "无检查日志，且 release 提案仅涉及 inc 而候选绑定均为 satisfies/coerce/valid/prerelease/major/minor/lt，无对应绑定，无法判定回归或通过。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [
+          2,
+          4,
+          15
+        ],
+        "line": 0,
+        "signature": ""
+      },
+      "final": {
+        "cause": "insufficient",
+        "decision": "unknown",
+        "explanation": "无检查日志，且 release 提案仅涉及 inc 而候选绑定均为 satisfies/coerce/valid/prerelease/major/minor/lt，无对应绑定，无法判定回归或通过。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [
+          2,
+          4,
+          15
+        ],
+        "line": 0,
+        "signature": ""
+      },
+      "explain": {
+        "cause": "typecheck",
+        "decision": "passed",
+        "explanation": "两次基线与两次目标 typecheck 均以 exit 0 通过且无错误输出，仅表明所给检查通过，未覆盖运行时行为变化。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [
+          2,
+          4,
+          15
+        ],
+        "line": 0,
+        "signature": ""
+      }
+    },
+    "supplemental": {
+      "policy": "host_forced",
+      "repair": false,
+      "requests": 1,
+      "queries": [
+        {
+          "query": {
+            "packageName": "semver",
+            "importPath": "semver",
+            "exportName": "satisfies"
+          },
+          "ids": [
+            "74f1233fe27b0149cd7ff452",
+            "1012431fd99a4405e0c3f695"
+          ],
+          "attempt": 2,
+          "reused": false
+        }
+      ],
+      "first": [
+        "call src/installer.ts:352:9",
+        "call src/installer.ts:399:22",
+        "call src/main.ts:49:11"
+      ],
+      "final": [
+        "call src/installer.ts:352:9",
+        "call src/installer.ts:399:22",
+        "call src/installer.ts:410:23"
+      ],
+      "knownCalls": [
+        {
+          "kind": "call",
+          "file": "src/installer.ts",
+          "line": 399,
+          "column": 22,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        }
+      ],
+      "explain": null,
+      "check": null
+    }
+  },
+  {
+    "caseId": "checkout",
+    "tsNamed": false,
+    "proposal": {
+      "digest": "f1043c3c6f2de38508d4abdc2500773d1bce2dd5f73818f62f50a53a025a634a",
+      "reason": null,
+      "shown": 8,
+      "omitted": 60,
+      "proposed": 6,
+      "verified": [],
+      "issues": [
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "missing_release_review",
+        "unverified_change",
+        "unverified_change",
+        "unverified_change",
+        "unverified_change",
+        "unverified_change",
+        "unverified_change",
+        "omitted_change",
+        "omitted_change",
+        "omitted_change",
+        "omitted_change"
+      ]
+    },
+    "A": {
+      "status": "unsupported",
+      "decision": "unknown",
+      "reason": "no_ts_named_import",
+      "sites": [],
+      "known": []
+    },
+    "B": [
+      "config .eslintrc.json:2:16"
+    ],
+    "Cfirst": [
+      "config .eslintrc.json:2:16"
+    ],
+    "C": {
+      "status": "completed",
+      "decision": "unknown",
+      "reason": "abstain",
+      "sites": [
+        {
+          "kind": "config",
+          "file": ".eslintrc.json",
+          "line": 2,
+          "column": 16,
+          "entry": "eslint-plugin-jest",
+          "exportName": "jest",
+          "members": []
+        }
+      ],
+      "known": [
+        {
+          "kind": "call",
+          "complete": true,
+          "knownTop": []
+        }
+      ]
+    },
+    "D": {
+      "status": "completed",
+      "decision": "unknown",
+      "reason": "ENOTCACHED",
+      "sites": [],
+      "known": [
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "knownTop": []
+        }
+      ]
+    },
+    "E": {
+      "status": "completed",
+      "decision": "unknown",
+      "reason": "abstain",
+      "sites": [
+        {
+          "kind": "config",
+          "file": ".eslintrc.json",
+          "line": 2,
+          "column": 16,
+          "entry": "eslint-plugin-jest",
+          "exportName": "jest",
+          "members": []
+        }
+      ],
+      "known": [
+        {
+          "kind": "call",
+          "complete": true,
+          "knownTop": []
+        },
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "knownTop": []
+        }
+      ]
+    },
+    "lookups": [],
+    "raw": {
+      "first": {
+        "cause": "insufficient",
+        "decision": "unknown",
+        "explanation": "变更记录中 eslint-plugin-jest 的 require 入口 changes 为空，无具体变更及对应绑定，且无日志验证，故无法判定风险。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [
+          1
+        ],
+        "line": 0,
+        "signature": ""
+      },
+      "final": {
+        "cause": "insufficient",
+        "decision": "unknown",
+        "explanation": "变更记录中 eslint-plugin-jest 的 require 入口 changes 为空，无具体变更及对应绑定，且无日志验证，故无法判定风险。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [
+          1
+        ],
+        "line": 0,
+        "signature": ""
+      },
+      "explain": {
+        "cause": "install",
+        "decision": "unknown",
+        "explanation": "原锁 A1/A2 均通过，但目标锁 B1/B2 均因 ENOTCACHED 安装失败，无法获得 28.2.0 的实际加载证据，故无法判定回归或通过。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [
+          1
+        ],
+        "line": 0,
+        "signature": ""
+      }
+    },
+    "supplemental": {
+      "policy": "none",
+      "repair": false,
+      "requests": 0,
+      "queries": [],
+      "first": null,
+      "final": null,
+      "knownCalls": null,
+      "explain": null,
+      "check": null
+    }
+  },
+  {
+    "caseId": "setup-python",
+    "tsNamed": false,
+    "proposal": {
+      "digest": "995ee180f34af74595b1c89fabb5bc49f778bca3afe9d8cc7cc0a13b9e481cec",
+      "reason": null,
+      "shown": 5,
+      "omitted": 0,
+      "proposed": 3,
+      "verified": [
+        {
+          "releaseId": 197413072,
+          "sourceLocation": {
+            "line": 6,
+            "column": 3
+          },
+          "evidenceSnippet": "[`8a34bde`](https://github.com/npm/node-semver/commit/8a34bdecc783407f4e1a8a1ee1f67906b84a4b78) [#754](https://github.com/npm/node-semver/pull/754) add identifier validation to `inc()` (#754) (@mbtools)",
+          "changeType": "behavior",
+          "exportName": "inc",
+          "evidenceLevel": "symbol_only",
+          "reason": "missing_import_path"
+        }
+      ],
+      "issues": [
+        "unverified_change",
+        "unverified_change"
+      ]
+    },
+    "A": {
+      "status": "unsupported",
+      "decision": "unknown",
+      "reason": "no_ts_named_import",
+      "sites": [],
+      "known": []
+    },
+    "B": [
+      "import src/find-graalpy.ts:10:13",
+      "call src/find-graalpy.ts:104:39",
+      "import src/find-pypy.ts:14:13"
+    ],
+    "Cfirst": [
+      "call src/find-graalpy.ts:104:39",
+      "call src/install-graalpy.ts:140:19",
+      "call src/utils.ts:68:47"
+    ],
+    "C": {
+      "status": "completed",
+      "decision": "unknown",
+      "reason": "unsupported_static",
+      "sites": [
+        {
+          "kind": "call",
+          "file": "src/find-graalpy.ts",
+          "line": 104,
+          "column": 39,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/install-graalpy.ts",
+          "line": 140,
+          "column": 19,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/utils.ts",
+          "line": 68,
+          "column": 47,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "validRange"
+          ]
+        }
+      ],
+      "known": [
+        {
+          "kind": "call",
+          "complete": false,
+          "knownTop": [
+            {
+              "file": "src/utils.ts",
+              "line": 68,
+              "column": 47,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "validRange"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "D": {
+      "status": "completed",
+      "decision": "unknown",
+      "reason": "no_new_diagnostic",
+      "sites": [],
+      "known": [
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "knownTop": []
+        }
+      ]
+    },
+    "E": {
+      "status": "completed",
+      "decision": "unknown",
+      "reason": "unsupported_execution",
+      "sites": [
+        {
+          "kind": "call",
+          "file": "src/find-graalpy.ts",
+          "line": 104,
+          "column": 39,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "satisfies"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/install-graalpy.ts",
+          "line": 140,
+          "column": 19,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "coerce"
+          ]
+        },
+        {
+          "kind": "call",
+          "file": "src/utils.ts",
+          "line": 68,
+          "column": 47,
+          "entry": "semver",
+          "exportName": "*",
+          "members": [
+            "validRange"
+          ]
+        }
+      ],
+      "known": [
+        {
+          "kind": "call",
+          "complete": false,
+          "knownTop": [
+            {
+              "file": "src/utils.ts",
+              "line": 68,
+              "column": 47,
+              "kind": "call",
+              "entry": "semver",
+              "exportName": "*",
+              "members": [
+                "validRange"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "knownTop": []
+        }
+      ]
+    },
+    "lookups": [
+      {
+        "query": {
+          "packageName": "semver",
+          "importPath": "semver",
+          "exportName": "satisfies"
+        },
+        "ids": [
+          "b7e33cde3924e5477233286a",
+          "afc060b93e2ec4e7b15d2343",
+          "7199cbb1e543def0d4c007d8",
+          "28af4c2bdd313db0b942cb5e",
+          "2dc0b110d646a06a88eeee36",
+          "081999bdd2ca767566a15033",
+          "bfed7dad5e84f7ab16a68f14",
+          "a900b9286d1ee90b1fa6ca5c",
+          "87c9979db43099b820f10b5e",
+          "0f23b188eef858eeda2ffef2",
+          "bf3159274e1d26e92520bbe1",
+          "46ea05ecd9b85fdaea6a85e9",
+          "8d7da95516c7cbc31dc9ab59",
+          "6c4e2b540561ac143960a78f",
+          "af01626110cefc7638f9f75f",
+          "c66ea943d102a4770c75d619",
+          "89ce1fd69c3eaaadb2189de5",
+          "81fa46ed44dc152b85df8dd3",
+          "2830e4180e4ddde3a2bd9857",
+          "8876bef9fbc631bd3ca5a9ee",
+          "dbf46d79b16a40429d466749",
+          "bcad3c25edf0340c4a5278d3"
+        ],
+        "attempt": 2,
+        "reused": false
+      },
+      {
+        "query": {
+          "packageName": "semver",
+          "importPath": "semver",
+          "exportName": "coerce"
+        },
+        "ids": [
+          "f3a17474a62702a635f66030",
+          "61ffb928ae57efda70e619b5",
+          "6fcfdcc6d4aea55b891c2aac",
+          "84e1428978267d07f2e72614",
+          "bbf29cf633a78479dbbb3246",
+          "da97f5109959b68c4448ffb2",
+          "e8f0a9fb3e56a59dc5df8dbc",
+          "b2ba1f5526f34967782f9d09",
+          "a1b38178cbf4f325eab2a35b",
+          "5e79b014e355db429d74f7ba",
+          "e1a2995253005f30b710d5c6",
+          "adcba76e5407be6ab2c33252",
+          "ecf6e6b3c4ccf58695911e50",
+          "c00244deb50058ef08f08735",
+          "81ac09abea8b8e04f555e882",
+          "a030916ac4073ee2c33ca3c9",
+          "425ba948bfa569bd1d9db286",
+          "0dcd93a33be893a0c83379ac"
+        ],
+        "attempt": 2,
+        "reused": false
+      },
+      {
+        "query": {
+          "packageName": "semver",
+          "importPath": "semver",
+          "exportName": "validRange"
+        },
+        "ids": [
+          "03caff134c21d52440f4a777",
+          "d6b4b7b47691163ac8464505",
+          "6ef1047a4070b4b0b57d12b6",
+          "0b52242079ce1645ce9769ed"
+        ],
+        "attempt": 2,
+        "reused": false
+      }
+    ],
+    "raw": {
+      "first": {
+        "cause": "insufficient",
+        "decision": "unknown",
+        "explanation": "semver 7.6.0→7.7.1 无具体变更，仅 release 提示 inc 行为变化而生产代码未用 inc，且无安装或测试日志佐证，无法判定回归或通过。",
+        "file": "",
+        "find_call_usage": [
+          2,
+          13,
+          53
+        ],
+        "ids": [
+          2,
+          13,
+          53
+        ],
+        "line": 0,
+        "signature": ""
+      },
+      "final": {
+        "cause": "release",
+        "decision": "risk",
+        "explanation": "发布侧提出 inc 行为变更且无日志验证，但现有绑定仅覆盖 satisfies/coerce/validRange，无 inc 调用对应绑定，故仅作风险提示而不预测执行结果。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [
+          2,
+          13,
+          53
+        ],
+        "line": 0,
+        "signature": ""
+      },
+      "explain": {
+        "cause": "insufficient",
+        "decision": "passed",
+        "explanation": "typecheck 在 7.6.0 与 7.7.1 两次基线/目标检查均通过（A1/A2/B1/B2 退出码 0），无新增故障，故按已给检查通过处理；release 提案涉及 inc 但代码库未见对应绑定，且无错误签名可归因。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [
+          2,
+          13,
+          53
+        ],
+        "line": 0,
+        "signature": ""
+      }
+    },
+    "supplemental": {
+      "policy": "none",
+      "repair": false,
+      "requests": 0,
+      "queries": [],
+      "first": null,
+      "final": null,
+      "knownCalls": null,
+      "explain": null,
+      "check": null
+    }
+  },
+  {
+    "caseId": "setup-node",
+    "tsNamed": true,
+    "proposal": {
+      "digest": "67b770880cdb55bf78ee6f00c94b719b81b41fbb73e2c3d77f9470249600eb35",
+      "reason": null,
+      "shown": 7,
+      "omitted": 0,
+      "proposed": 3,
+      "verified": [],
+      "issues": [
+        "unverified_change",
+        "unverified_change",
+        "unverified_change"
+      ]
+    },
+    "A": {
+      "status": "completed",
+      "decision": "unknown",
+      "reason": "no_verified_named_import",
+      "sites": [],
+      "known": []
+    },
+    "B": [
+      "import src/distributions/base-distribution.ts:1:9",
+      "call src/distributions/base-distribution.ts:175:40"
+    ],
+    "Cfirst": [
+      "import src/distributions/base-distribution.ts:1:9",
+      "call src/distributions/base-distribution.ts:175:40"
+    ],
+    "C": {
+      "status": "failed",
+      "decision": "unknown",
+      "reason": "lookup_refused",
+      "sites": [],
+      "known": [
+        {
+          "kind": "call",
+          "complete": true,
+          "knownTop": []
+        }
+      ]
+    },
+    "D": {
+      "status": "completed",
+      "decision": "unknown",
+      "reason": "no_new_diagnostic",
+      "sites": [],
+      "known": [
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "knownTop": []
+        }
+      ]
+    },
+    "E": {
+      "status": "not_run",
+      "decision": "unknown",
+      "reason": "missing_C",
+      "sites": [],
+      "known": [
+        {
+          "kind": "call",
+          "complete": true,
+          "knownTop": []
+        },
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "knownTop": []
+        }
+      ]
+    },
+    "lookups": [],
+    "raw": {
+      "first": {
+        "cause": "insufficient",
+        "decision": "unknown",
+        "explanation": "静态排序选中 import 与 call 两处 v4 绑定，但变更列表为空且无发布证据或运行日志，无法确认 uuid 9.0.1→11.1.0 对这些绑定的实际影响。",
+        "file": "",
+        "find_call_usage": [
+          2
+        ],
+        "ids": [
+          1,
+          2
+        ],
+        "line": 0,
+        "signature": ""
+      },
+      "final": {
+        "cause": "insufficient",
+        "decision": "unknown",
+        "explanation": "静态排序选中 import 与 call 两处 v4 绑定，但变更列表为空且无发布证据或运行日志，无法确认 uuid 9.0.1→11.1.0 对这些绑定的实际影响。",
+        "file": "",
+        "find_call_usage": [
+          2
+        ],
+        "ids": [
+          1,
+          2
+        ],
+        "line": 0,
+        "signature": ""
+      },
+      "explain": null
+    },
+    "supplemental": {
+      "policy": "none",
+      "repair": false,
+      "requests": 1,
+      "queries": [],
+      "first": null,
+      "final": null,
+      "knownCalls": null,
+      "explain": {
+        "cause": "typecheck",
+        "decision": "passed",
+        "explanation": "typecheck 在原锁 9.0.1 与目标锁 11.1.0 各两次运行均通过，且存在 uuid v4 的生产 import 与 call 绑定，但日志未覆盖运行时行为，结论仅表示已给检查通过。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [
+          1,
+          2
+        ],
+        "line": 0,
+        "signature": ""
+      },
+      "check": {
+        "sites": [
+          {
+            "kind": "import",
+            "file": "src/distributions/base-distribution.ts",
+            "line": 1,
+            "column": 9,
+            "entry": "uuid",
+            "exportName": "v4",
+            "members": []
+          },
+          {
+            "kind": "call",
+            "file": "src/distributions/base-distribution.ts",
+            "line": 175,
+            "column": 40,
+            "entry": "uuid",
+            "exportName": "v4",
+            "members": []
+          }
+        ],
+        "decision": "passed",
+        "reason": "public_check_only",
+        "claims": [
+          {
+            "from": "9.0.1",
+            "to": "11.1.0",
+            "site": {
+              "kind": "call",
+              "file": "src/distributions/base-distribution.ts",
+              "line": 175,
+              "column": 40,
+              "entry": "uuid",
+              "exportName": "v4",
+              "members": []
+            },
+            "check": "setup-node/typecheck/fcc2bd9ac08c96991e4fcde08ad900e2fda6865043bc2e4ee76e0ef6b42faea5",
+            "scope": "tested",
+            "decision": "passed"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "caseId": "stale",
+    "tsNamed": false,
+    "proposal": {
+      "digest": "7528b7bef53aaccf40813a8513efb9b083e777794bc7ce3f65c29de8642ec3c0",
+      "reason": null,
+      "shown": 1,
+      "omitted": 0,
+      "proposed": 2,
+      "verified": [],
+      "issues": [
+        "unverified_change",
+        "unverified_change"
+      ]
+    },
+    "A": {
+      "status": "unsupported",
+      "decision": "unknown",
+      "reason": "no_ts_named_import",
+      "sites": [],
+      "known": []
+    },
+    "B": [],
+    "Cfirst": [],
+    "C": {
+      "status": "completed",
+      "decision": "unknown",
+      "reason": "abstain",
+      "sites": [],
+      "known": [
+        {
+          "kind": "call",
+          "complete": true,
+          "knownTop": []
+        }
+      ]
+    },
+    "D": {
+      "status": "completed",
+      "decision": "unknown",
+      "reason": "no_new_diagnostic",
+      "sites": [],
+      "known": [
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "knownTop": []
+        }
+      ]
+    },
+    "E": {
+      "status": "completed",
+      "decision": "unknown",
+      "reason": "abstain",
+      "sites": [],
+      "known": [
+        {
+          "kind": "call",
+          "complete": true,
+          "knownTop": []
+        },
+        {
+          "kind": "diagnostic",
+          "complete": false,
+          "knownTop": []
+        }
+      ]
+    },
+    "lookups": [],
+    "raw": {
+      "first": {
+        "cause": "insufficient",
+        "decision": "unknown",
+        "explanation": "无 logs 且变更清单为空，缺少具体变更与对应绑定证据，无法判定风险或回归。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [],
+        "line": 0,
+        "signature": ""
+      },
+      "final": {
+        "cause": "insufficient",
+        "decision": "unknown",
+        "explanation": "无 logs 且变更清单为空，缺少具体变更与对应绑定证据，无法判定风险或回归。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [],
+        "line": 0,
+        "signature": ""
+      },
+      "explain": {
+        "cause": "insufficient",
+        "decision": "unknown",
+        "explanation": "A1/A2 与 B1/B2 四次检查均通过，但变更列表为空且无任何候选绑定，缺少与升级直接相关的源码绑定证据。",
+        "file": "",
+        "find_call_usage": [],
+        "ids": [],
+        "line": 0,
+        "signature": ""
+      }
+    },
+    "supplemental": {
+      "policy": "none",
+      "repair": false,
+      "requests": 0,
+      "queries": [],
+      "first": null,
+      "final": null,
+      "knownCalls": null,
+      "explain": null,
+      "check": null
+    }
+  }
+]

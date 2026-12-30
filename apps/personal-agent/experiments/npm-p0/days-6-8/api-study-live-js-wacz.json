@@ -1,0 +1,245 @@
+{
+  "state": {
+    "runId": "api-study-live-js-wacz",
+    "seal": "227c7d1b7e2f57f875e6c413931a383ea2dbce525d692085fd98e67ed27124e5",
+    "config": {
+      "provider": "siliconflow",
+      "start": "prepared",
+      "promptVersion": "upgrade-5",
+      "modelId": "zai-org/GLM-5.3-Flash",
+      "glmPolicy": "optimized",
+      "flashSchema": "semantic-9",
+      "maxModelAttempts": 4,
+      "maxToolCalls": 8,
+      "maxOutputTokens": 2048,
+      "requestTimeoutMs": 90000,
+      "toolTimeoutMs": 30000,
+      "taskTimeoutMs": 300000
+    },
+    "revision": 8,
+    "deadline": 1797672530040,
+    "journal": {
+      "revision": 0,
+      "denied": [],
+      "facts": {
+        "scope": {
+          "ownerId": "demo",
+          "projectId": "js-wacz",
+          "projectSnapshotRef": "1622c7f70a745a68471792d9fed51ec6f2eae62e780d27d773915e49c8319064",
+          "packageName": "glob",
+          "targetVersion": "10.3.3",
+          "source": "github"
+        },
+        "queries": []
+      },
+      "runs": 1,
+      "preparation": [],
+      "attempts": [
+        {
+          "attemptId": "41a87bd4-941b-4988-a8ee-689ba2fab7c9",
+          "executionId": "e9ab2f2d-69b8-427a-9bac-dbd783078555",
+          "run": 1,
+          "number": 1,
+          "startedAt": "2026-12-19T09:23:50.446Z",
+          "inputBytes": 1284,
+          "injected": {
+            "locks": 1,
+            "releases": 0,
+            "queries": 0,
+            "truncated": false,
+            "omitted": 0,
+            "usagePreviewLimited": false
+          },
+          "status": "stop",
+          "settlement": "settled",
+          "delivery": "sent",
+          "usage": {
+            "input": 455,
+            "output": 498,
+            "total": 953,
+            "cachedInput": 0,
+            "reasoning": 444
+          },
+          "durationMs": 10218.2681,
+          "httpStatus": 200,
+          "endedAt": "2026-12-19T09:24:00.684Z"
+        },
+        {
+          "attemptId": "891b87e0-50b8-4a96-9d50-ba7f7d138558",
+          "executionId": "e9ab2f2d-69b8-427a-9bac-dbd783078555",
+          "run": 1,
+          "number": 2,
+          "startedAt": "2026-12-19T09:24:00.687Z",
+          "inputBytes": 1430,
+          "injected": {
+            "locks": 1,
+            "releases": 0,
+            "queries": 0,
+            "truncated": false,
+            "omitted": 0,
+            "usagePreviewLimited": false
+          },
+          "status": "toolUse",
+          "settlement": "settled",
+          "delivery": "sent",
+          "usage": {
+            "input": 837,
+            "output": 1050,
+            "total": 1887,
+            "cachedInput": 0,
+            "reasoning": 1025
+          },
+          "durationMs": 17633.2566,
+          "httpStatus": 200,
+          "endedAt": "2026-12-19T09:24:18.321Z"
+        },
+        {
+          "attemptId": "fa12846d-4c93-4308-a5fb-afb21553bebf",
+          "executionId": "e9ab2f2d-69b8-427a-9bac-dbd783078555",
+          "run": 1,
+          "number": 3,
+          "startedAt": "2026-12-19T09:24:18.326Z",
+          "inputBytes": 1702,
+          "injected": {
+            "locks": 1,
+            "releases": 0,
+            "queries": 1,
+            "truncated": false,
+            "omitted": 0,
+            "usagePreviewLimited": false
+          },
+          "status": "stop",
+          "settlement": "settled",
+          "delivery": "sent",
+          "usage": {
+            "input": 964,
+            "output": 1080,
+            "total": 2044,
+            "cachedInput": 0,
+            "reasoning": 1025
+          },
+          "durationMs": 17919.036600000003,
+          "httpStatus": 200,
+          "endedAt": "2026-12-19T09:24:36.251Z"
+        }
+      ],
+      "calls": [],
+      "issues": [],
+      "startedAt": "2026-12-19T09:23:50.040Z",
+      "endedAt": "2026-12-19T09:24:36.253Z"
+    },
+    "queries": [
+      {
+        "query": {
+          "packageName": "glob",
+          "exportName": "default",
+          "importPath": "glob"
+        },
+        "ids": [
+          "28c6bb10d5b34ea2270dfcbb",
+          "d7dea0e2ab8e03cfbc43a573",
+          "b78057c55fd4353b90e2da8c",
+          "12c7429629eca47ea6b2905e",
+          "6e2b729fceb65fb305046115",
+          "a9344388f6160dfa84901f61"
+        ],
+        "attempt": 2,
+        "reused": false
+      }
+    ],
+    "elapsedMs": 45807.4354,
+    "replies": [
+      {
+        "attempt": 1,
+        "text": "{\"ids\":[\"28c6bb10d5b34ea2270dfcbb\",\"d7dea0e2ab8e03cfbc43a573\",\"b78057c55fd4353b90e2da8c\"]}"
+      },
+      {
+        "attempt": 3,
+        "text": "{\"ids\":[\"28c6bb10d5b34ea2270dfcbb\",\"d7dea0e2ab8e03cfbc43a573\",\"b78057c55fd4353b90e2da8c\"]}"
+      }
+    ],
+    "same": [
+      "28c6bb10d5b34ea2270dfcbb",
+      "d7dea0e2ab8e03cfbc43a573",
+      "b78057c55fd4353b90e2da8c"
+    ],
+    "final": [
+      "28c6bb10d5b34ea2270dfcbb",
+      "d7dea0e2ab8e03cfbc43a573",
+      "b78057c55fd4353b90e2da8c"
+    ]
+  },
+  "wire": [
+    {
+      "at": "2026-12-19T09:23:28.840Z",
+      "kind": "price_get"
+    },
+    {
+      "at": "2026-12-19T09:23:28.896Z",
+      "kind": "price_get"
+    },
+    {
+      "at": "2026-12-19T09:23:28.909Z",
+      "kind": "price_get"
+    },
+    {
+      "at": "2026-12-19T09:23:28.924Z",
+      "kind": "price_get"
+    },
+    {
+      "at": "2026-12-19T09:23:50.040Z",
+      "kind": "price_get"
+    },
+    {
+      "at": "2026-12-19T09:23:50.435Z",
+      "kind": "tariff",
+      "model": "zai-org/GLM-5.3-Flash",
+      "source": "https://www.siliconflow.cn/pricing",
+      "inputPerMillionCny": 0.8,
+      "cachedInputPerMillionCny": 0.23,
+      "outputPerMillionCny": 2.8,
+      "pricingHash": "65c824d02e2fa78ae180fdad1001a5491a8a3f9ad67734d9feaa695acb0bb037",
+      "capMicroCny": 600000,
+      "reserve": 149914
+    },
+    {
+      "at": "2026-12-19T09:23:50.484Z",
+      "kind": "provider_send",
+      "sha256": "0ec49044ae713c8b77fca834f3caaa6138bd05e7ace9d5967ab3c1071d0feb26",
+      "bytes": 2106,
+      "turn": "tools",
+      "reserveMicroCny": 149914
+    },
+    {
+      "at": "2026-12-19T09:23:53.515Z",
+      "kind": "provider_response",
+      "status": 200
+    },
+    {
+      "at": "2026-12-19T09:24:00.691Z",
+      "kind": "provider_send",
+      "sha256": "0c08e851922528fcabb39842d2200a278edc57d1f58ba4154ba4fc35b26448be",
+      "bytes": 2911,
+      "turn": "tools",
+      "reserveMicroCny": 149914
+    },
+    {
+      "at": "2026-12-19T09:24:02.854Z",
+      "kind": "provider_response",
+      "status": 200
+    },
+    {
+      "at": "2026-12-19T09:24:18.337Z",
+      "kind": "provider_send",
+      "sha256": "c97e96c99bae816fd7edaf91021ee20b190be9667a3a9c24af6601c4699ecdf8",
+      "bytes": 3215,
+      "turn": "tools",
+      "reserveMicroCny": 149914
+    },
+    {
+      "at": "2026-12-19T09:24:19.484Z",
+      "kind": "provider_response",
+      "status": 200
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "kind": "w3-owner-1",
+  "scope": "development_only",
+  "state": "pending",
+  "parent": "f87e256de0a10400aabcec6a1b1b125f03e69cb8c4419bfc9a529220e3630d34",
+  "planDigest": "ec65a1790ff6ebb7518423df8a37dc6e8e1443a9697cb0d057bb0ff240815032",
+  "sheet": "f9a8c571001faa7e848eaa81f32d8ff15d5e50a7db09137cd65f533719991430",
+  "priorResponses": 24,
+  "planned": 8,
+  "signed": 0,
+  "unsigned": 8,
+  "independentDenominator": 0,
+  "independentAccuracy": null,
+  "additionalRequests": 0,
+  "additionalMicroCny": 0
+}

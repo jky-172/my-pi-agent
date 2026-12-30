@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"typecheck\",\"decision\":\"passed\",\"explanation\":\"typecheck 在 7.5.4 与 7.7.2 两次运行均通过，且所选 ids 含 satisfies/coerce/lt 生产调用绑定，但仅代表给定检查通过，未验证 inc 行为变更的实际影响。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[2,4,15],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 1093,
+    "output": 1117,
+    "total": 2210,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 4002,
+  "bodyHash": "221beea6b793f0e1ef1432a8ffbfc7ee9153198e9e315b6aee9fbcf9fdb6cde1",
+  "strippedHash": "d6a355519e54a741d119f86ebb56be6a183b2edd6f191a702e1ecc06fe0b757c",
+  "bytes": 5417,
+  "ms": 19126
+}

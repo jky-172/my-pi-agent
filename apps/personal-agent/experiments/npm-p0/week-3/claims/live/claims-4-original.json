@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"入口 make-dir 的变更列表为空且无已核实发布说明，无法确认 5.0.0 对 module.exports 绑定的影响，需人工复核所选生产绑定。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,3],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 556,
+    "output": 1103,
+    "total": 1659,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3534,
+  "bodyHash": "407cb01b40b3b3803cc676bc3406ebeac5cec656de55856ff78dfe2e030bda24",
+  "strippedHash": "127affa8be8cc30f2ef62ba039ee2a9fd47e51c8604e49235a1994ab11471596",
+  "bytes": 3448,
+  "ms": 19336
+}

@@ -1,0 +1,16 @@
+{
+  "model": "zai-org/GLM-5.3",
+  "source": "https://www.siliconflow.cn/pricing",
+  "pricingHash": "6fc840414ca7624faa32d190034cb6501fa47c9747babad8caeb56bd551135ab",
+  "inputPerMillionCny": 8,
+  "cachedInputPerMillionCny": 2,
+  "outputPerMillionCny": 28,
+  "checkedAt": "2026-12-15T14:12:47.279Z",
+  "batch": "bfcl",
+  "capCny": 10,
+  "requests": 20,
+  "outputCap": 2048,
+  "releasedAgentInputMicroCny": 1474560,
+  "previousMicroCny": 7634348,
+  "reservePerRequestMicroCny": 1499136
+}

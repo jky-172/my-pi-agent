@@ -1,0 +1,10 @@
+{
+  "batch": "agent",
+  "freeze": "5822035da47c0dc54e560fe0b4ff6c1bc274b9d2eb3f6d9f1c4aa7ee3cef09bb",
+  "preparedAt": "2026-12-16T06:26:45.966Z",
+  "sources": {
+    "final-freeze.ts": "4c9bbdf505006e3f1c3b33d4b39d23723842ffa8c6a4ea3d0d233f3ea71af3b8",
+    "final-budget.ts": "c9350b848e579b7ea50841c015e93900b64a53aa8d3ac3ea06d05818c71e271e",
+    "final-agent.ts": "9b45e838bc94b1ab06ebdebd7080e4f9ccf1760d3be4ab6e0c2595eb9995a028"
+  }
+}

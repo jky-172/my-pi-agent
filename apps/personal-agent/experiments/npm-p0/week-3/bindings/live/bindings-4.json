@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"package_entry\",\"check\":\"none\",\"decision\":\"risk\",\"explanation\":\"del 7.1.0 入口变更使默认导出不可用，cli.js 第 3 行的默认导入与第 37 行的默认导出调用均受影响，但无运行日志或已核实发布说明佐证实际故障。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 507,
+    "output": 1119,
+    "total": 1626,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3539,
+  "bodyHash": "b6d18a2752a35103901f8bca31b56dcd762c5f3646b8e67539439b89dfa88836",
+  "strippedHash": "ffca76df4980328785c6bf81feed94d943e8a257aba3efa1571c619326f13468",
+  "bytes": 3272,
+  "ms": 24066
+}

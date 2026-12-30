@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"无检查日志、无具体入口变更且无已核实发布说明，仅有 index.js 中对 shebang-regex 的 require 导入候选，证据不足以判定升级影响。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 483,
+    "output": 601,
+    "total": 1084,
+    "cachedInput": 0,
+    "reasoning": 527
+  },
+  "microCny": 2070,
+  "bodyHash": "e3eff5667791b46abd2f129313ab8312f6ed88e2d52abd3e24ae98991c1945da",
+  "strippedHash": "642e508ac9833605def56aa8d4cc99bbd9b124d0ffd37c7d4b7d6d0f0893ccc2",
+  "bytes": 3166,
+  "ms": 11521
+}

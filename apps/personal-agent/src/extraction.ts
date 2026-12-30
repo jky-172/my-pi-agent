@@ -23,18 +23,27 @@ export const changeSchema = union([
 	}),
 	obj({
 		...named,
-		changeType: oneOf([...actions, "behavior"]),
+		changeType: oneOf([...actions, "behavior", "planned_removal"]),
 		evidenceLevel: lit("symbol_only"),
 		reason: lit("missing_import_path"),
 	}),
 	obj({
 		...source,
-		changeType: oneOf([...actions, "behavior", "other"]),
+		changeType: oneOf([...actions, "behavior", "planned_removal", "other"]),
 		evidenceLevel: lit("insufficient"),
+		// Retain the exact second physical line separately from the cited action.
+		qualification: opt(obj({ line: position, column: position, text: str({ minLength: 1, maxLength: 1200 }) })),
 		reason: oneOf(["missing_export_name", "ambiguous_scope", "missing_change"]),
 	}),
 ]);
 export type Change = Static<typeof changeSchema>;
+
+/** Display the full qualified statement without changing the evidence anchor used for scoring. */
+export function evidenceText(change: Change) {
+	return change.evidenceLevel === "insufficient" && change.qualification
+		? `${change.evidenceSnippet}\n${change.qualification.text}`
+		: change.evidenceSnippet;
+}
 
 const verbs = { remove: "removal", deprecate: "deprecation", rename: "rename", breaking: "breaking" } as const;
 

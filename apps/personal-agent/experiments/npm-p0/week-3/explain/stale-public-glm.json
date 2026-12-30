@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\n  \"cause\": \"insufficient\",\n  \"check\": \"typecheck\",\n  \"decision\": \"unknown\",\n  \"explanation\": \"原锁 A1/A2 与目标锁 B1/B2 的 typecheck 均以退出码 0 通过且无错误输出，但候选列表为空、无相关绑定或调用证据可关联该升级，故无法判定为通过。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 583,
+    "output": 817,
+    "total": 1400,
+    "cachedInput": 64,
+    "reasoning": 704
+  },
+  "microCny": 27156,
+  "bodyHash": "1811931993d29d00759ba66f7d55c7731f2f5a35aca86787196874b81757483b",
+  "strippedHash": "d5a01018f9c6700fc261cbc71b16b4e979ee4f76eaf4727de4a5ba839478a62d",
+  "bytes": 3536,
+  "ms": 9080
+}

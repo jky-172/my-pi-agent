@@ -1,0 +1,45 @@
+# 仓库根目录，PowerShell 7，Node v24.23.0，npm 11.21.3，已有工作区依赖。
+# 单条禁网只读演示，不需要 WSL、模型凭据、下游安装目录或本地会话。
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/project.ts replay ab-v1
+
+# 退出、恢复与故障注入。真实子进程、SQLite 和 Durable，模拟执行端与网络。
+Push-Location apps/personal-agent
+node --conditions=source --test test/paired.test.ts
+node --conditions=source --test test/npm-p0.test.ts test/npm-p0-live.test.ts test/api-replay.test.ts test/location-review.test.ts test/tool-recovery.test.ts
+Pop-Location
+
+# 历史回放，开发前后均执行。
+$entry = "apps/personal-agent/scripts/npm-p0/project.ts"
+node --permission '--allow-fs-read=*' apps/personal-agent/scripts/npm-p0/replay.ts
+node --permission '--allow-fs-read=*' --conditions=source $entry review-api study verify
+node --permission '--allow-fs-read=*' --conditions=source $entry review-retest verify
+npm run check
+npm run check --workspace apps/personal-agent
+npm run test:analysis --workspace apps/personal-agent
+npm run test:agent --workspace apps/personal-agent
+npm run test:governance --workspace apps/personal-agent
+
+# 以下为在线预取、封存和执行记录。执行侧为受信本地仓库、WSL2 Ubuntu 24.04 x64，
+# 需要 systemd、cgroup v2、bwrap、curl、Python 3.12。本批已结算，重复启动优先复用。
+# 新机器需为该批使用独立的空输出目录，只复制 inputs 与 manifest，避免覆盖现有证据。
+# 本机复用第 1–2 天 Node、A/B 归档和内容缓存，另下载两个项目 ZIP。
+# 在新执行机上 prefetch 会下载所有缺失文件。客户端代码只在离线非特权命名空间执行。
+wsl.exe -d Ubuntu -u root --exec python3 -B apps/personal-agent/scripts/npm-p0/prefetch.py js-wacz setup-go checkout
+wsl.exe -d Ubuntu -u root --exec python3 -B apps/personal-agent/scripts/npm-p0/ab_inputs.py js-wacz setup-go checkout
+# 用输出的 SHA-256 核对 inputs 下的同名 JSON。lock 生成参数见 inputs/setup-go.json 的 generate。
+# 预取测时与主执行分开，输出 /var/tmp/npm-p0-ab-v1/prefetch.json。
+wsl.exe -d Ubuntu -u root --exec python3 -B apps/personal-agent/scripts/npm-p0/ab_cost.py
+node --conditions=source $entry freeze ab-v1
+node --conditions=source $entry analyze ab-js-wacz js-wacz isolated
+node --conditions=source $entry resume ab-js-wacz
+node --conditions=source $entry analyze ab-setup-go setup-go isolated
+node --conditions=source $entry analyze ab-checkout checkout isolated
+node --conditions=source $entry resume ab-checkout
+# 首次生成 recovery.json 用 node --conditions=source apps/personal-agent/test/paired.test.ts record
+# 该命令仅写入空白记录。现有记录用 --test 重做验证，无需覆盖时钟。
+node --conditions=source $entry seal ab-v1
+
+# 本机已额外只读查询原 B1，得到 done 和 8 条日志。运行 ID 不可任意指定为新输入。
+Push-Location apps/personal-agent
+wsl.exe -d Ubuntu -u root --exec /usr/bin/python3 -B scripts/npm-p0/ab_worker.py query js-wacz B1 4a25fba743dcbd7e749ea3fbe88af38fa0938865d986a3cebfb177e7f300dcff 1d009bcb76e75cd71b4b876d08484ab51e9eb01c86be94086bcec25b0865c7dd | ConvertFrom-Json | ForEach-Object { $old=Get-Content experiments/npm-p0/days-9-10/ab-js-wacz-B1.json -Raw | ConvertFrom-Json; if ($_.kind -ne "done" -or $old.runId -ne $_.receipt.runId -or (Compare-Object $old.rows.sha256 $_.receipt.rows.sha256)) {throw "receipt_conflict"}; $_.receipt.runId; $_.receipt.rows.Count }
+Pop-Location

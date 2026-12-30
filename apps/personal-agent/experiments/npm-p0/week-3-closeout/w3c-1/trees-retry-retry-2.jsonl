@@ -1,0 +1,16 @@
+{"id":"r2-1","errors":["curl_35","curl_63"]}
+{"id":"r2-16","errors":["curl_35","root_files"]}
+{"id":"r2-18","errors":["curl_35","root_files"]}
+{"id":"r2-31","errors":["curl_35","multiple_roots_or_config"]}
+{"id":"r2-32","errors":["root_files"]}
+{"id":"r2-69","errors":["root_files"]}
+{"id":"r2-70","errors":["root_files"]}
+{"id":"r2-71","errors":["multiple_roots_or_config"]}
+{"id":"r2-74","errors":["root_files"]}
+{"id":"r2-79","errors":["multiple_roots_or_config"]}
+{"id":"r2-80","errors":[],"metadata":{"before":{"sha":"b2b5b819fdba0032839583d346ba904be7c5e11d","archive":"e5f38ce3c61486eeae7dadf2d9b9d1056ba97eafd881abb027cf252d5cadef97","files":153,"manifest":"22566972f73a7c76082103049ec7d5214c1cbd7cde47e7946714e7489b9bf625","lock":"6fd36a23b9a65daa3bf808bbfe486ac025ebe49058543b537412f0335bd242a6","lockVersion":2,"version":"7.7.0","integrity":"sha512-5+nApPE9wINBvHSUxwOxkkQqM/IAAaBYoP9hw7WwgDNQPxraruVqHizeTitVtKGiqWCKm2mnjh4XGN3fvFLqaw==","direct":"dependencies","spec":"^7.7.0","check":"api/integration-tests/duels.test.ts","checkDigest":"2ec724f820e5bd2f7456e73b1f34855e8eda92ebc0e0a6c948dcca4ae5d5ba7a","declared":"MIT","licenses":{"LICENSE":["MIT","4227fa2557a1c83ce9e54cdb7057dfc54db31b30c9b705ced3dadce738d3c8dc"]}},"after":{"sha":"014af8f33e948d116ccf23b590fab8899004c780","archive":"5ba586dfdc01ac48db44327418e7a26308897efe64e3d5c471b346786df9c3b8","files":153,"manifest":"f41acc5ccce9e85fcda40491d9004f31f29cd650c7767fc76b94cd1db21cfd66","lock":"392b7162bac4f8ac7d45666f11ec5a277d35c874ccb89e23e42c35dea96b0977","lockVersion":2,"version":"8.1.0","integrity":"sha512-WkE0qwOrJMX9oQ+Xvtl3CdmucD6/iKw6go0VPoPieVlfXc43rbIf91wvtO6m7sKPnzxw3G+8rekBgXibmP4S8Q==","direct":"dependencies","spec":"^8.1.0","check":"api/integration-tests/duels.test.ts","checkDigest":"2ec724f820e5bd2f7456e73b1f34855e8eda92ebc0e0a6c948dcca4ae5d5ba7a","declared":"MIT","licenses":{"LICENSE":["MIT","4227fa2557a1c83ce9e54cdb7057dfc54db31b30c9b705ced3dadce738d3c8dc"]}},"registry":[{"name":"@sendgrid/mail","version":"7.7.0","integrity":"sha512-5+nApPE9wINBvHSUxwOxkkQqM/IAAaBYoP9hw7WwgDNQPxraruVqHizeTitVtKGiqWCKm2mnjh4XGN3fvFLqaw==","repository":"git://github.com/sendgrid/sendgrid-nodejs.git","license":"MIT","digest":"20adebfab16a9ec16c855d18a559f0f201c346e1d28221678b31b4e7de954967"},{"name":"@sendgrid/mail","version":"8.1.0","integrity":"sha512-WkE0qwOrJMX9oQ+Xvtl3CdmucD6/iKw6go0VPoPieVlfXc43rbIf91wvtO6m7sKPnzxw3G+8rekBgXibmP4S8Q==","repository":"git://github.com/sendgrid/sendgrid-nodejs.git","license":"MIT","digest":"0a9a8322b3af27017add7194caf6ae48aacb0562ebf89e2b25bec7c33bda13fe"}],"changed":["package-lock.json","package.json"],"transitive":["node_modules/@sendgrid/client","node_modules/@sendgrid/client/node_modules/axios","node_modules/@sendgrid/helpers","node_modules/deepmerge"]}}
+{"id":"r2-81","errors":["root_files"]}
+{"id":"r2-83","errors":["root_files"]}
+{"id":"r2-84","errors":["check_or_license"]}
+{"id":"r2-89","errors":["check_or_license"]}
+{"id":"r2-90","errors":["check_or_license"]}

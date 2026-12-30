@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"无日志且 changes 为空、无发布证据，仅能确认 index.js 第 3 行对 binary-extensions 的 require 绑定，无法核实 3.0.0 的具体入口变更。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 484,
+    "output": 1104,
+    "total": 1588,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3479,
+  "bodyHash": "3037fd46725da4be58f08992c870b0703a7f92198ef4fdd039d04835bf8647e7",
+  "strippedHash": "453d803ae33e272204abda525de46b67d8e14fea1bd5c4fbf36aca0216b98e50",
+  "bytes": 3202,
+  "ms": 19979
+}

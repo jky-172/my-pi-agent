@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\n  \"cause\": \"insufficient\",\n  \"check\": \"none\",\n  \"decision\": \"unknown\",\n  \"explanation\": \"无运行日志，变更记录中入口 callsites 无具体变更且无已核实发布说明，仅能确认 index.js 第2行 import 与第5行调用两处生产绑定，升级影响无法判定。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [1, 2],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 506,
+    "output": 871,
+    "total": 1377,
+    "cachedInput": 0,
+    "reasoning": 762
+  },
+  "microCny": 2844,
+  "bodyHash": "38445f4242a0b263d3c12ea471e7c8b0337631f5807600ae5a3fe0dce85f891e",
+  "strippedHash": "8792a121b586e7b01080cb1e3b6fe2f761a3bc163cfbad51b80fd1dae054e72e",
+  "bytes": 3269,
+  "ms": 17127
+}

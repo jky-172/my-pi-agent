@@ -1,0 +1,59 @@
+Node v24.23.0, npm 11.21.3. Each block is the measured Node test runner summary. See commands.txt.
+
+npm run test:analysis --workspace apps/personal-agent
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 53861.437
+
+npm run test:agent --workspace apps/personal-agent
+ℹ tests 102
+ℹ suites 0
+ℹ pass 102
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 33336.0693
+
+npm run test:governance --workspace apps/personal-agent
+ℹ tests 42
+ℹ suites 0
+ℹ pass 42
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 64892.31
+
+node --conditions=source --test test/npm-p0.test.ts test/npm-p0-live.test.ts test/api-replay.test.ts test/location-review.test.ts test/tool-recovery.test.ts
+ℹ tests 34
+ℹ suites 0
+ℹ pass 34
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 15257.1405
+
+node --conditions=source --test test/paired.test.ts
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 40278.7352
+
+npm run check (root)  exit 0, 2891 files, no fixes
+
+npm run check --workspace apps/personal-agent  exit 0, 330 files, no fixes
+
+Historical read-only commands  3/3 exit 0, identical stdout before and after
+
+WSL read-only receipt query  1d009bcb76e75cd71b4b876d08484ab51e9eb01c86be94086bcec25b0865c7dd, 8 log digests matched

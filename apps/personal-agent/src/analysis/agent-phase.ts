@@ -1,7 +1,8 @@
 // Bridge the transient Agent loop and the existing five pieces of task evidence.
 import { type AgentCheckpoint, type AgentJournal, newJournal, runAnalysisAgent } from "../agent/analysis-agent.ts";
-import { excerpts, readNotes } from "../agent/context.ts";
-import { parseCandidate, verifyCandidate, verifyUsage } from "../agent/verification.ts";
+import { readNotes } from "../agent/context.ts";
+import { parseReview } from "../agent/release-review.ts";
+import { verifyCandidate, verifyUsage } from "../agent/verification.ts";
 import { verifyScope } from "../tools/agent-tools.ts";
 import type { ReleaseSource } from "../tools/fetch-release-range.ts";
 import { AnalysisError, type ToolContext } from "../tools/protocol.ts";
@@ -62,7 +63,9 @@ export async function analyzePhase(
 		throw new AnalysisError(reason === "scope_denied" || reason === "timeout" ? reason : "unavailable", reason);
 	}
 	requireAccess(context, !!facts.queries.length);
-	const parsed = parseCandidate(text);
+	const { dependency, range, queries } = facts;
+	const releases = range ? readNotes(context.directory, range) : [];
+	const { parsed, truncated } = parseReview(text, releases, config);
 	// Raw proposals are only exposed to the opt-in public fixture experiment, never a trusted record.
 	try {
 		policy.observeCandidate?.(text);
@@ -74,14 +77,12 @@ export async function analyzePhase(
 		await save(journal, "validation_failed");
 		throw new AnalysisError("invalid_input", parsed.reason);
 	}
-	const { dependency, range, queries } = facts;
 	if (!dependency || !range) {
 		journal.stop = dependency ? "missing_release_evidence" : "missing_dependency_evidence";
 		await save(journal, "validation_failed");
 		throw new AnalysisError("evidence_missing", journal.stop);
 	}
 	requireAccess(context, !!queries.length);
-	const releases = readNotes(context.directory, range);
 	const verification = {
 		extractorVersion: input.extractorVersion,
 		packageName: input.packageName,
@@ -91,14 +92,15 @@ export async function analyzePhase(
 		releases,
 		queries,
 	};
-	const checked = verifyCandidate(parsed.value, verification);
+	// A task saved before verification was versioned must keep its original evidence policy on recovery.
+	const checked = verifyCandidate(parsed.value, verification, record.execution?.verificationVersion ?? "clauses-1");
 	const fallback = checked.independentSymbols.length > 0;
 	const changes = fallback ? checked.independentSymbols : checked.changes;
 	const usage = fallback ? verifyUsage(parsed.value, changes, verification, checked.issues) : checked.usage;
 	if (fallback) checked.issues.push("independent_symbol_evidence");
 	journal.issues = [...new Set(checked.issues)];
 	journal.coverage = checked.coverage;
-	if (excerpts(releases, config.promptVersion).truncated) {
+	if (truncated) {
 		journal.issues.push("release_context_truncated");
 		journal.coverage.outcome = "uncovered";
 	}

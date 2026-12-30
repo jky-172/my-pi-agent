@@ -1,0 +1,32 @@
+{
+  "status": "draft",
+  "scope": {
+    "ownerId": null,
+    "projectId": null,
+    "packageName": null,
+    "projectSnapshotRef": null,
+    "targetVersion": null
+  },
+  "reviewerId": null,
+  "ownerPublicKeySpkiPem": null,
+  "reviewerPublicKeySpkiPem": null,
+  "holdout": null,
+  "ledgerId": null,
+  "action": "commonJsCalls",
+  "positives": null,
+  "controls": null,
+  "expiresAt": null,
+  "cases": [],
+  "excluded": [],
+  "artifacts": {
+    "labels": null,
+    "isolation": null,
+    "implementation": null,
+    "environment": null,
+    "protocol": null
+  },
+  "signatures": {
+    "owner": null,
+    "reviewer": null
+  }
+}

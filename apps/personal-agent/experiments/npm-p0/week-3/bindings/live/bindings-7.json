@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\n  \"cause\": \"insufficient\",\n  \"check\": \"none\",\n  \"decision\": \"unknown\",\n  \"explanation\": \"两个入口的变更列表均为空且无已核实的发布说明证据，无法确认 3.0.0 对 dist/index.mjs 中 convertUint8ArrayToBase64、createJsonErrorResponseHandler、postJsonToApi 等生产调用绑定的实际影响。\",\n  \"file\": \"\",\n  \"find_call_usage\": [],\n  \"ids\": [34, 36, 37],\n  \"line\": 0,\n  \"signature\": \"\"\n}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 3341,
+    "output": 930,
+    "total": 4271,
+    "cachedInput": 0,
+    "reasoning": 805
+  },
+  "microCny": 5277,
+  "bodyHash": "d3e03052c69f0dfb8513287660036048d4a2357afb74b7f0173c9299972a3eea",
+  "strippedHash": "9ea3de196177d5045180be676563ccbf9ba05c0b0f520a3ef8190d5a8ae256d0",
+  "bytes": 14463,
+  "ms": 17433
+}

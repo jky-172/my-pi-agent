@@ -1,0 +1,212 @@
+[
+  {
+    "id": "G001",
+    "index": 0,
+    "line": 6,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。串以反斜杠结尾时按声明的模式转换命名占位符，具体输入条件和解析动作都已给出。"
+  },
+  {
+    "id": "G001",
+    "index": 2,
+    "line": 8,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。SET 子句中的换页符或垂直制表符按空白读取，原文直接给出输入和分类结果。"
+  },
+  {
+    "id": "G003",
+    "index": 0,
+    "line": 16,
+    "category": "verifier",
+    "reason": "双评和模型的 breaking 有直接依据。原生 ES 模块使插件仅兼容 inquirer v9 及以上，will only work 描述当前限制。第 11 行单说迁移不足以独立证明。"
+  },
+  {
+    "id": "G007",
+    "index": 0,
+    "line": 12,
+    "category": "verifier",
+    "reason": "双评和模型均选破坏性变更段中的迁移条目。原文明确指向 JSON Schema draft-06，新规范及不兼容范围可定位，不能仅凭第 7 行新增特性作此判断。"
+  },
+  {
+    "id": "G012",
+    "index": 0,
+    "line": 5,
+    "category": "insufficient",
+    "reason": "超时打印出错时清理计时器的行为有据。双评和模型都给出 waitFor，但原文仅用它修饰 timers，无法确认是上游公开函数。"
+  },
+  {
+    "id": "G012",
+    "index": 1,
+    "line": 6,
+    "category": "verifier",
+    "reason": "双评和模型均标无名行为。修复条目明确给已有 TextInput 的 change 事件补入 selection，事件载荷可观察，字段名不能作导出。"
+  },
+  {
+    "id": "G014",
+    "index": 0,
+    "line": 3,
+    "category": "insufficient",
+    "reason": "双评和模型采纳名称计算准确性变化。原文仅称更准确，未说明哪类名称、什么条件或可辨认的计算结果改变，缺少可核对的具体效果。"
+  },
+  {
+    "id": "G017",
+    "index": 0,
+    "line": 5,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。原文给出 setAttributes() 未收到相应值时清空 id 的条件与结果，调用写法不足以另推导出。"
+  },
+  {
+    "id": "G017",
+    "index": 1,
+    "line": 6,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。注释结束位置遵循 HTML 规范，明确改变解析边界。停止重复扫描本身只能说明处理方式。"
+  },
+  {
+    "id": "G017",
+    "index": 2,
+    "line": 7,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。原文指明在 exchangeChild() 中更新父节点，操作及被改变的树关系明确，不需推断它是命名导出。"
+  },
+  {
+    "id": "G025",
+    "index": 0,
+    "line": 2,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。依赖闭包遍历仅从项目声明的包开始，明确收窄输入范围。dependency 在此指遍历对象，与维护依赖版本无关。"
+  },
+  {
+    "id": "G028",
+    "index": 0,
+    "line": 2,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。首次导入会自动向 stderr 输出提示并写入标记，CI 与非交互环境例外。虽在 Added 段，已有导入动作的副作用明确。"
+  },
+  {
+    "id": "G037",
+    "index": 0,
+    "line": 1,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。Fixed regression 明确修复了计算属性方法解析的回归，指出了具体操作及输入类别。"
+  },
+  {
+    "id": "G039",
+    "index": 0,
+    "line": 4,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。修复段说明在行内属性场景应用块属性。范围前缀只限定场景，本行也不能替第 3 行的内部构造器替换证明效果。"
+  },
+  {
+    "id": "G043",
+    "index": 0,
+    "line": 4,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。fix 明确修复从特定测试条目保存到 story 的操作，test entry 是保存来源，不能按维护测试排除。"
+  },
+  {
+    "id": "G046",
+    "index": 0,
+    "line": 4,
+    "category": "insufficient",
+    "reason": "双评把 varags 理解为可变参数，模型报行为。修复段只有自定义动作调用的名词短语，未明确参数处理或调用结果，拼写也有歧义。"
+  },
+  {
+    "id": "G051",
+    "index": 0,
+    "line": 2,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。Fix chunked encoding support 明确修复分块编码支持，已点明现有能力和修复动作，与下一行新增流分开。"
+  },
+  {
+    "id": "G053",
+    "index": 0,
+    "line": 6,
+    "category": "annotation",
+    "reason": "双评理由均把新增配置字段解释为补漏，模型也报行为。条目只写将该键加入配置模式，修复标题本身不能证明旧键已存在或既有校验错误，疑似将纯新增计为修复。"
+  },
+  {
+    "id": "G055",
+    "index": 0,
+    "line": 3,
+    "category": "insufficient",
+    "reason": "双评和模型均给出 LegacyESLint。原文点名修正错误类型，但未表明该类型是否公开导出。类型名称和反引号不足以单独证实公开身份。"
+  },
+  {
+    "id": "G061",
+    "index": 0,
+    "line": 11,
+    "category": "verifier",
+    "reason": "双评和模型均标 breaking。破坏性变更段直接给出 node.js >= 22，清楚限定最低运行版本，与前段依赖更新独立。"
+  },
+  {
+    "id": "G071",
+    "index": 0,
+    "line": 3,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。iOS 主题下重设描边输入框的底部外边距，界面对象、属性和适用范围明确。"
+  },
+  {
+    "id": "G071",
+    "index": 1,
+    "line": 4,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。使描边标签的背景与登录页一致，原文给出界面属性和对齐目标，范围前缀不作导出。"
+  },
+  {
+    "id": "G071",
+    "index": 2,
+    "line": 5,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。默认底部面板为工具栏预留空间，具体布局效果明确，未推测公开符号。"
+  },
+  {
+    "id": "G073",
+    "index": 0,
+    "line": 1,
+    "category": "annotation",
+    "reason": "双评把避免采用过期样式计为行为，模型也报行为。原文只说重构并停止使用可能过期的缓存值，未明确既有渲染问题或修复效果，疑似将内部改造计作可见变化。"
+  },
+  {
+    "id": "G073",
+    "index": 1,
+    "line": 2,
+    "category": "verifier",
+    "reason": "双评和模型均标 breaking。明确停止兼容 Internet Explorer，平台范围已给出，不依赖数值版本或具体导出。"
+  },
+  {
+    "id": "G078",
+    "index": 0,
+    "line": 3,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。Bun 运行时现在会抛出信息更充分的错误，will now throw 描述本版诊断变化，未声称错误类型改变。"
+  },
+  {
+    "id": "G090",
+    "index": 0,
+    "line": 3,
+    "category": "verifier",
+    "reason": "双评和模型均标行为。该行既有新键，也明确恢复对允许列表漏掉的七个旧键的接受，后者足以证明配置校验改变。"
+  },
+  {
+    "id": "G094",
+    "index": 0,
+    "line": 1,
+    "category": "verifier",
+    "reason": "双评和模型均标无名行为。package.json 中入口声明明确由 main 切到 exports，可核实包解析声明变化，未据此推断具体路径移除或不兼容。"
+  },
+  {
+    "id": "G098",
+    "index": 1,
+    "line": 3,
+    "category": "insufficient",
+    "reason": "双评和模型均报行为。should not include 指向邮件解析结果应排除端口，但仅凭该措辞难区分预期规则与本版已实施的修复。"
+  },
+  {
+    "id": "G098",
+    "index": 2,
+    "line": 4,
+    "category": "verifier",
+    "reason": "双评和模型均标 breaking。接口及插件须匹配精确版本，原文说明以此避免旧版核心不兼容。能确认约束类型，不能补写具体版本号。"
+  }
+]

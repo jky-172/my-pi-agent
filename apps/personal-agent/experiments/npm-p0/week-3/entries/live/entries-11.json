@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"package_entry\",\"check\":\"none\",\"decision\":\"risk\",\"explanation\":\"变更记录显示 lib/util/safe.js、track.js、pattern-compile.js 三个深层子路径在新版不可用，对应 lib/index.js 第 21–23 行的生产导入绑定存在加载受阻风险，但无运行日志或已核实发布说明确认实际影响。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,3],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 775,
+    "output": 1124,
+    "total": 1899,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3768,
+  "bodyHash": "7096862f2d956660fe2dc9ebdc91529863aaa598adb3ec680fd13a306f1aa295",
+  "strippedHash": "812029e922ffbc75bcad573af661c8562e2d636bbc536673f06c52d0eed96806",
+  "bytes": 4291,
+  "ms": 19517
+}

@@ -1,0 +1,108 @@
+{
+  "mode": "paired",
+  "modelId": "zai-org/GLM-5.3",
+  "treatment": "omit evidenceSnippet.pattern on the wire only",
+  "originalHash": "1b07df93827929be18d6b03a8b7f62da9fe7cecd96681e178aa889058a0a895f",
+  "schemaHash": "c11fd740bfe0d7e3528c74565ca9a3275d88c4fdf0aeda61acd4519096401a23",
+  "rows": [
+    {
+      "id": "200",
+      "cohort": "development",
+      "repository": "synthetic/example-sdk",
+      "input": "ca763b9f1fe3b67a6490326bd86476f1a2ed6e37a561beda35c402c193cedf90",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "110",
+      "cohort": "development",
+      "repository": "synthetic/example-sdk",
+      "input": "26a14ea68978ba2942313d66c4cee21e1567f9cc8f8f3465b51e13fa9e7f80cc",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "120",
+      "cohort": "development",
+      "repository": "synthetic/example-sdk",
+      "input": "66a3d5a073a235563653622db0a7719ce582d89ebfa358e806eb10e06fefaa56",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "150",
+      "cohort": "development",
+      "repository": "synthetic/example-sdk",
+      "input": "800bee829db89bbc3c1316f671225c370781cbfdf7c588b30c6508d91301a30a",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "387316667",
+      "cohort": "development",
+      "repository": "eemeli/yaml",
+      "input": "4ecceb0480179177bb8eedda16b372f2c899838634c869922458e54e4e51fc49",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "urql",
+      "cohort": "public",
+      "repository": "urql-graphql/urql",
+      "input": "27fbd2e513130752170280d732205b004de893d5425f22c7f7d24cf5d26cd5d2",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "rest-hooks",
+      "cohort": "public",
+      "repository": "reactive/data-client",
+      "input": "027c5e1019d88e67e5d7913f7675e9e9126e9ededf67be2f9c877ef0dd6ac34e",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "clipboardy",
+      "cohort": "public",
+      "repository": "sindresorhus/clipboardy",
+      "input": "d2724c937cb36799e887e2c8f00dfc920d1e644d62d4fca21829a1fffa1e3a62",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    },
+    {
+      "id": "octokit",
+      "cohort": "public",
+      "repository": "octokit/plugin-retry.js",
+      "input": "5e9c15e842e189a885fed5a0199f262198a4b44b48afba8540a60d47b0e239e0",
+      "promptVersion": "single-1",
+      "promptSha256": "e2e2be544b17f991d38812db06dba864f80c9d41b584c3966e174ead3ea137ca",
+      "attempts": 1,
+      "outputCap": 2048,
+      "requestTimeoutMs": 120000
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+[
+  {
+    "id": "P01",
+    "packageName": "readable-stream",
+    "installedVersion": "3.0.2",
+    "targetVersion": "3.0.3",
+    "repository": "nodejs/readable-stream",
+    "release": {
+      "releaseId": 12821339,
+      "tagName": "v3.0.3",
+      "releaseUrl": "https://github.com/nodejs/readable-stream/releases/tag/v3.0.3",
+      "rawBody": "* Update to Node 10.10.0 #363\r\n* Added Node >= 6 to package.json #362  ",
+      "publishedAt": "2018-09-10T17:29:16Z",
+      "collectedAt": "2026-12-16T08:25:33.157Z",
+      "repository": "nodejs/readable-stream"
+    }
+  },
+  {
+    "id": "P02",
+    "packageName": "graphql",
+    "installedVersion": "15.5.3",
+    "targetVersion": "15.6.0",
+    "repository": "graphql/graphql-js",
+    "release": {
+      "releaseId": 49922523,
+      "tagName": "v15.6.0",
+      "releaseUrl": "https://github.com/graphql/graphql-js/releases/tag/v15.6.0",
+      "rawBody": "## v15.6.0 (2021-09-20)\r\n\r\n#### New Feature 🚀\r\n* [#3267](https://github.com/graphql/graphql-js/pull/3267) Depreacate 'VisitorKeyMap' and backported 'ASTVisitorKeyMap' type ([@IvanGoncharov](https://github.com/IvanGoncharov))\r\n\r\n#### Committers: 1\r\n* Ivan Goncharov([@IvanGoncharov](https://github.com/IvanGoncharov))",
+      "publishedAt": "2021-09-20T16:46:03Z",
+      "collectedAt": "2026-12-16T08:27:05.654Z",
+      "repository": "graphql/graphql-js"
+    }
+  },
+  {
+    "id": "P03",
+    "packageName": "marked-highlight",
+    "installedVersion": "1.0.2",
+    "targetVersion": "2.0.0",
+    "repository": "markedjs/marked-highlight",
+    "release": {
+      "releaseId": 103630885,
+      "tagName": "v2.0.0",
+      "releaseUrl": "https://github.com/markedjs/marked-highlight/releases/tag/v2.0.0",
+      "rawBody": "# [2.0.0](https://github.com/markedjs/marked-highlight/compare/v1.0.2...v2.0.0) (2023-05-19)\n\n\n### Bug Fixes\n\n* Add TypeScript declaration file ([#29](https://github.com/markedjs/marked-highlight/issues/29)) ([ee2459f](https://github.com/markedjs/marked-highlight/commit/ee2459feb528f3711035ced3ecddeffe49a19e8a))\n\n\n### BREAKING CHANGES\n\n* Remove `escape` export\n\n\n\n",
+      "publishedAt": "2023-05-19T16:03:24Z",
+      "collectedAt": "2026-12-16T08:27:06.405Z",
+      "repository": "markedjs/marked-highlight"
+    }
+  },
+  {
+    "id": "P04",
+    "packageName": "cheerio",
+    "installedVersion": "0.2.0",
+    "targetVersion": "0.2.1",
+    "repository": "cheeriojs/cheerio",
+    "release": {
+      "releaseId": 35266584,
+      "tagName": "0.2.1",
+      "releaseUrl": "https://github.com/cheeriojs/cheerio/releases/tag/0.2.1",
+      "rawBody": "- Fixed before(...) & after(...) if there is no parent (Closes Issue: #2)\r\n- Comments now rendered correctly (Closes Issue: #5)\r\n",
+      "publishedAt": "2020-12-15T00:35:27Z",
+      "collectedAt": "2026-12-16T08:27:06.606Z",
+      "repository": "cheeriojs/cheerio"
+    }
+  },
+  {
+    "id": "P05",
+    "packageName": "@react-hookz/web",
+    "installedVersion": "24.0.3",
+    "targetVersion": "24.0.4",
+    "repository": "react-hookz/web",
+    "release": {
+      "releaseId": 139802090,
+      "tagName": "v24.0.4",
+      "releaseUrl": "https://github.com/react-hookz/web/releases/tag/v24.0.4",
+      "rawBody": "## [24.0.4](https://github.com/react-hookz/web/compare/v24.0.3...v24.0.4) (2024-02-04)\n\n\n### Bug Fixes\n\n* **useDebouncedCallback:** make invoked function to be updated with deps ([#1510](https://github.com/react-hookz/web/issues/1510)) ([12658ee](https://github.com/react-hookz/web/commit/12658ee8176fca60b212af6a1f935f9975239ed1)), closes [#1357](https://github.com/react-hookz/web/issues/1357)\n\n\n\n",
+      "publishedAt": "2024-02-04T08:19:12Z",
+      "collectedAt": "2026-12-16T08:25:36.883Z",
+      "repository": "react-hookz/web"
+    }
+  },
+  {
+    "id": "P06",
+    "packageName": "recharts",
+    "installedVersion": "3.4.0",
+    "targetVersion": "3.4.1",
+    "repository": "recharts/recharts",
+    "release": {
+      "releaseId": 261026347,
+      "tagName": "v3.4.1",
+      "releaseUrl": "https://github.com/recharts/recharts/releases/tag/v3.4.1",
+      "rawBody": "## What's Changed\r\n\r\nForgot some exports for Z Index in 3.4\r\n\r\n- export `DefaultZIndexes` and `ZIndexLayer` by @ckifer in https://github.com/recharts/recharts/pull/6599\r\n\r\n\r\n**Full Changelog**: https://github.com/recharts/recharts/compare/v3.4.0...v3.4.1",
+      "publishedAt": "2025-11-10T08:01:54Z",
+      "collectedAt": "2026-12-16T08:25:39.248Z",
+      "repository": "recharts/recharts"
+    }
+  },
+  {
+    "id": "P07",
+    "packageName": "fastify-cors",
+    "installedVersion": "1.0.0",
+    "targetVersion": "1.0.1",
+    "repository": "fastify/fastify-cors",
+    "release": {
+      "releaseId": 15786550,
+      "tagName": "v1.0.1",
+      "releaseUrl": "https://github.com/fastify/fastify-cors/releases/tag/v1.0.1",
+      "rawBody": "* Clarify docs about fastify v1 usage",
+      "publishedAt": "2019-02-26T17:20:14Z",
+      "collectedAt": "2026-12-16T08:25:40.042Z",
+      "repository": "fastify/fastify-cors"
+    }
+  },
+  {
+    "id": "P08",
+    "packageName": "postcss-load-config",
+    "installedVersion": "1.1.0",
+    "targetVersion": "1.2.0",
+    "repository": "postcss/postcss-load-config",
+    "release": {
+      "releaseId": 5435048,
+      "tagName": "v1.2.0",
+      "releaseUrl": "https://github.com/postcss/postcss-load-config/releases/tag/v1.2.0",
+      "rawBody": "### `Features`\r\n\r\n- **index:** allow extensions for `.postcssrc` ([0d3bf35](https://github.com/michael-ciniawsky/postcss-load-config/commit/0d3bf35))\r\n",
+      "publishedAt": "2017-02-13T02:22:23Z",
+      "collectedAt": "2026-12-16T08:27:07.780Z",
+      "repository": "postcss/postcss-load-config"
+    }
+  }
+]

@@ -1,0 +1,35 @@
+# PowerShell，仓库根目录。演示与完整只读复算使用同一条命令。
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/project.ts review-api study verify
+
+# 历史基线，开发前后各执行一次
+node apps/personal-agent/scripts/npm-p0/replay.ts
+$entry = "apps/personal-agent/scripts/npm-p0/project.ts"
+node --permission '--allow-fs-read=*' --conditions=source $entry replay go-flash
+node --permission '--allow-fs-read=*' --conditions=source $entry replay go-flash-v5
+node --permission '--allow-fs-read=*' --conditions=source $entry compare go-flash-v5
+node --permission '--allow-fs-read=*' --conditions=source $entry replay js-public
+node --permission '--allow-fs-read=*' --conditions=source $entry replay pi-offline
+
+# 检查与定向回归
+npm run check
+npm run check --workspace apps/personal-agent
+npm run test:tools --workspace apps/personal-agent
+npm run test:agent --workspace apps/personal-agent
+npm run test:governance --workspace apps/personal-agent
+Push-Location apps/personal-agent
+node --conditions=source --test test/npm-p0.test.ts test/npm-p0-live.test.ts test/release-review.test.ts test/verification-semantic.test.ts
+node --conditions=source --test test/location-review.test.ts test/call-index.test.ts test/package-api.test.ts test/api-replay.test.ts
+node --permission '--allow-fs-read=*' --conditions=source --test --test-isolation=none test/location-review.test.ts test/call-index.test.ts test/package-api.test.ts
+node --permission '--allow-fs-read=*' --conditions=source scripts/npm-p0/project.ts review-api study faux
+Pop-Location
+
+# 首次生成记录，以下是实跑过程，不是复算步骤。当前封存目录不可覆盖。
+# 在 apps/personal-agent 内，collect-api 需要 Python 和公开 npm、GitHub，scan-api 只读本机采集结果。
+# node --conditions=source scripts/npm-p0/project.ts collect-api study
+# node --conditions=source scripts/npm-p0/project.ts scan-api study
+# node --permission '--allow-fs-read=*' '--allow-fs-write=*' --conditions=source scripts/npm-p0/project.ts review-api study faux
+# 首次写入时 Node 权限模式禁用 fsync。保留已写入的两个 Faux 会话记录，
+# 通过一次性本地诊断入口调用 compareClients(root,dir,"study",grants,"faux") 完成汇总，随后禁网只读复算。
+# node --conditions=source scripts/npm-p0/project.ts review-api study live
+# 真实命令先在沙箱内核价失败，获准联网后用同一任务执行。此批次付费入口已关闭，不能复用授权。
+# 没有执行新下游安装、构建、测试、修复、订阅或正式留出。

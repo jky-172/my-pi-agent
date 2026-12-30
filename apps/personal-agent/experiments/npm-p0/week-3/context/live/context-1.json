@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"package_entry\",\"check\":\"none\",\"decision\":\"risk\",\"explanation\":\"变更记录列出了具体入口 path-key 的 require 方式变更，且三个候选均为生产代码中对 module.exports 的直接绑定，但无发布说明佐证，故仅能标记入口级风险。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,3],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 531,
+    "output": 1107,
+    "total": 1638,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3525,
+  "bodyHash": "9015ead5aa25136cdb499abe1100c1dde28361741466d65f89e9b6ca1d303b3d",
+  "strippedHash": "f9aef0bd6b19e7023f8112c9ef37c89f908a1144460d46077a7b677e4b3c3503",
+  "bytes": 3356,
+  "ms": 20617
+}

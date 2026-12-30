@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"无检查日志且 changes 为空、无已核实发布说明，故无法判定风险或回归；仅能列出生产调用与绑定候选（lib/esm/compile.js 对 parse 的调用及导入、lib/esm/pseudo-selectors/index.js 对 parse 的调用）供复核。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[13,35,11],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 2821,
+    "output": 1127,
+    "total": 3948,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 5413,
+  "bodyHash": "94ea2c9997d991cc308993245b2a1c05b23b1e707da233b38a343d2617953349",
+  "strippedHash": "a675e8ba130fcc1002c37f5238fbb0b31fa3ca37f794da2c2db7518868b054a4",
+  "bytes": 11972,
+  "ms": 19941
+}

@@ -1,0 +1,11 @@
+{
+  "anchor": "8e55670d3b1d5771ef03b13d66c46fe5153288ced823a1fdf8a5b7504a2f185d",
+  "expected": {
+    "id": "claims-5-original",
+    "request": "aa058832c9a9b9173173f36e2e8959390fff1aff0ee246a6fd14627f75afc4bb",
+    "body": "0f42a972712a59c26f697f1002e1218cd6225a4dfcd40fe440c9a1fa6f2780c0",
+    "bytes": 3367
+  },
+  "hold": 149914,
+  "spent": 29626
+}

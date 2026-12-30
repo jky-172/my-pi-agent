@@ -1,0 +1,17 @@
+{
+  "status": "stop",
+  "text": "{\"cause\":\"insufficient\",\"check\":\"none\",\"decision\":\"unknown\",\"explanation\":\"所选位置均核对无误：ids 1/2/3 对应 index.js 第8行第7列的 make-dir 导入及第33、82行的 require 调用，入口均为 make-dir 且成员链为 module.exports；变更记录中该入口 changes 为空、verifiedProposal 为 null 且无发布说明证据，故仅能确认静态入口存在而无法核实任何具体变更或运行影响。\",\"file\":\"\",\"find_call_usage\":[],\"ids\":[1,2,3],\"line\":0,\"signature\":\"\"}",
+  "httpStatus": 200,
+  "usage": {
+    "input": 598,
+    "output": 1153,
+    "total": 1751,
+    "cachedInput": 0,
+    "reasoning": 1025
+  },
+  "microCny": 3707,
+  "bodyHash": "d448020a92731170426b265f29191542205a6952990af309fba07d4961198bc1",
+  "strippedHash": "b646b3a14e106e3e52b75a68de246fdd866b1216064bd07c06bfe2538bd2fd23",
+  "bytes": 3646,
+  "ms": 20698
+}

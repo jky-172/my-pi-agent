@@ -1,0 +1,695 @@
+{
+  "label": "BFCL 原题子集，自定义评分",
+  "revision": "f7cf7359b7ac615a0b294831c5ba2bc95ee4a000",
+  "sourceRoot": "https://github.com/ShishirPatil/gorilla/tree/f7cf7359b7ac615a0b294831c5ba2bc95ee4a000/berkeley-function-call-leaderboard/bfcl_eval/data",
+  "sources": {
+    "multiple": {
+      "file": "BFCL_v4_multiple.json",
+      "blob": "83643fa853e7a29a50e7303b0279284c37dd63c8",
+      "count": 200
+    },
+    "irrelevance": {
+      "file": "BFCL_v4_irrelevance.json",
+      "blob": "0077629949f2d52734cef2f110b0d040d8c47554",
+      "count": 240
+    },
+    "answers": {
+      "file": "possible_answer/BFCL_v4_multiple.json",
+      "blob": "1f2f1fbfd9b7c8859ef5a92d6c18b0a6b2bc2663",
+      "count": 200
+    }
+  },
+  "selection": "sha256(pa-w9-v1/<id>) ascending, first 10 per category excluding *_0",
+  "endpoint": "https://api.siliconflow.cn/v1/chat/completions",
+  "generation": {
+    "model": "zai-org/GLM-5.3",
+    "temperature": 0,
+    "enable_thinking": false,
+    "max_tokens": 2048,
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    }
+  },
+  "timeoutMs": 120000,
+  "maxRequests": 20,
+  "retries": 0,
+  "rows": [
+    {
+      "id": "multiple_106",
+      "sourceSha256": "a2c390bcb1015c010daab5db68bae26dc5909cd6f1ef9f94b7424ea28f1b50eb",
+      "bodySha256": "c2cde75518740c5ea739ed2a8e3163575c6f8f84b6d1864608fa8950b27cb432",
+      "names": [
+        {
+          "wire": "mix_paint_color",
+          "original": "mix_paint_color"
+        },
+        {
+          "wire": "cooking_conversion_convert",
+          "original": "cooking_conversion.convert"
+        },
+        {
+          "wire": "group_dynamics_pattern",
+          "original": "group_dynamics.pattern"
+        },
+        {
+          "wire": "calculate_electric_field_strength",
+          "original": "calculate_electric_field_strength"
+        }
+      ],
+      "kind": "multiple",
+      "answerSha256": "1ec784ba1a9966e564a66c774b80d6341d8ed43fa2b7ff2287995718f2206da9",
+      "wire": "calculate_electric_field_strength",
+      "rules": [
+        {
+          "key": "charge",
+          "type": "number",
+          "item": null,
+          "omit": false,
+          "allowed": [
+            0.01
+          ]
+        },
+        {
+          "key": "distance",
+          "type": "integer",
+          "item": null,
+          "omit": false,
+          "allowed": [
+            4
+          ]
+        },
+        {
+          "key": "medium",
+          "type": "string",
+          "item": null,
+          "omit": true,
+          "allowed": [
+            "vacuum"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multiple_28",
+      "sourceSha256": "6913203ca4d195f7af20e3b3049ce1c879f81d17338fa024617a080e4895d513",
+      "bodySha256": "dc60758da133fd88942528a0833787cc2dd7165bc75c82c58858f1045cee13a1",
+      "names": [
+        {
+          "wire": "solve_quadratic_equation",
+          "original": "solve.quadratic_equation"
+        },
+        {
+          "wire": "convert_rgb_to_hex",
+          "original": "convert.rgb_to_hex"
+        },
+        {
+          "wire": "perform_string_reverse",
+          "original": "perform.string_reverse"
+        }
+      ],
+      "kind": "multiple",
+      "answerSha256": "b7b02beac8845be1a35cc42613c5ce82d2aa9c195174bb140bf6225c6f31d7df",
+      "wire": "solve_quadratic_equation",
+      "rules": [
+        {
+          "key": "a",
+          "type": "integer",
+          "item": null,
+          "omit": false,
+          "allowed": [
+            2
+          ]
+        },
+        {
+          "key": "b",
+          "type": "integer",
+          "item": null,
+          "omit": false,
+          "allowed": [
+            3
+          ]
+        },
+        {
+          "key": "c",
+          "type": "integer",
+          "item": null,
+          "omit": false,
+          "allowed": [
+            -4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multiple_162",
+      "sourceSha256": "1c3b873e581e16bddffacc05d74306f3fefd4d075be2ac7d99f3169aa67cf0fb",
+      "bodySha256": "d98d4ddac87c3248224b672902a3fb19c59c2054980db6a31c3248dc9574e050",
+      "names": [
+        {
+          "wire": "player_statistic",
+          "original": "player_statistic"
+        },
+        {
+          "wire": "analyze_structure",
+          "original": "analyze_structure"
+        }
+      ],
+      "kind": "multiple",
+      "answerSha256": "ef3283366407a3b21a11b042afd0ff158c4e2c0ddfb6db22e8af5a4378b1305b",
+      "wire": "analyze_structure",
+      "rules": [
+        {
+          "key": "building_id",
+          "type": "string",
+          "item": null,
+          "omit": false,
+          "allowed": [
+            "B1004"
+          ]
+        },
+        {
+          "key": "floors",
+          "type": "array",
+          "item": "integer",
+          "omit": false,
+          "allowed": [
+            [
+              2,
+              3,
+              4
+            ]
+          ]
+        },
+        {
+          "key": "mode",
+          "type": "string",
+          "item": null,
+          "omit": false,
+          "allowed": [
+            "dynamic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multiple_126",
+      "sourceSha256": "386b6f0c6bd0f47c61422550d2b25f1b3b739f262c129371e60c13c52055eb2e",
+      "bodySha256": "49e79c050a908424816f8236b3cd561a88cadfb1c88a6e48bdc4745263e47f0d",
+      "names": [
+        {
+          "wire": "event_finder_find_upcoming",
+          "original": "event_finder.find_upcoming"
+        },
+        {
+          "wire": "t_test",
+          "original": "t_test"
+        },
+        {
+          "wire": "geometry_area_triangle",
+          "original": "geometry.area_triangle"
+        }
+      ],
+      "kind": "multiple",
+      "answerSha256": "973bce758501e10c167a044d17bd43ac7371e3f63615e09494820cbf5a2a2763",
+      "wire": "t_test",
+      "rules": [
+        {
+          "key": "dataset_A",
+          "type": "array",
+          "item": "integer",
+          "omit": false,
+          "allowed": [
+            [
+              12,
+              24,
+              36
+            ]
+          ]
+        },
+        {
+          "key": "dataset_B",
+          "type": "array",
+          "item": "integer",
+          "omit": false,
+          "allowed": [
+            [
+              15,
+              30,
+              45
+            ]
+          ]
+        },
+        {
+          "key": "alpha",
+          "type": "number",
+          "item": null,
+          "omit": true,
+          "allowed": [
+            0.05
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multiple_4",
+      "sourceSha256": "3e6057908483c36c7a3f40ecb9a57d20b482bed4af501bd9c769cd49105d20e4",
+      "bodySha256": "2ed33a911a8fc2488902b4489ba6f9f6fbe0d5d5a29b3c2771cec3cd46e82481",
+      "names": [
+        {
+          "wire": "kinematics_calculate_displacement",
+          "original": "kinematics.calculate_displacement"
+        },
+        {
+          "wire": "kinematics_calculate_final_speed",
+          "original": "kinematics.calculate_final_speed"
+        }
+      ],
+      "kind": "multiple",
+      "answerSha256": "cf0573c24cbafe3754eef93dff242aa42c119f631095c9c308b858d478003893",
+      "wire": "kinematics_calculate_displacement",
+      "rules": [
+        {
+          "key": "initial_speed",
+          "type": "integer",
+          "item": null,
+          "omit": false,
+          "allowed": [
+            20
+          ]
+        },
+        {
+          "key": "acceleration",
+          "type": "integer",
+          "item": null,
+          "omit": false,
+          "allowed": [
+            10
+          ]
+        },
+        {
+          "key": "time",
+          "type": "integer",
+          "item": null,
+          "omit": false,
+          "allowed": [
+            5
+          ]
+        },
+        {
+          "key": "rounding",
+          "type": "integer",
+          "item": null,
+          "omit": true,
+          "allowed": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multiple_108",
+      "sourceSha256": "26b216298cbe32d2d8bd46a704b9db6f52eab7b1d604cea6e468b2eff5313f4f",
+      "bodySha256": "c7e8d61a57046e14b145af7fa80c26aca36fccf8efc1378ef57a26d73236c5cc",
+      "names": [
+        {
+          "wire": "calc_heat_capacity",
+          "original": "calc_heat_capacity"
+        },
+        {
+          "wire": "calculate_discounted_cash_flow",
+          "original": "calculate_discounted_cash_flow"
+        }
+      ],
+      "kind": "multiple",
+      "answerSha256": "1dbacf5814d3607e3b189c6de80a8ee42773c2c37c5b39058c0ad3b1d5fc6067",
+      "wire": "calc_heat_capacity",
+      "rules": [
+        {
+          "key": "temp",
+          "type": "integer",
+          "item": null,
+          "omit": false,
+          "allowed": [
+            298
+          ]
+        },
+        {
+          "key": "volume",
+          "type": "integer",
+          "item": null,
+          "omit": false,
+          "allowed": [
+            10
+          ]
+        },
+        {
+          "key": "gas",
+          "type": "string",
+          "item": null,
+          "omit": true,
+          "allowed": [
+            "air"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multiple_124",
+      "sourceSha256": "6da794c2e749b5750a65e9cb8cb041658e5f0c41baf4efa325080ca09050267e",
+      "bodySha256": "b482b4b51846ce74245f935201068a20af38e167232e557c01d80360a54358fd",
+      "names": [
+        {
+          "wire": "math_power",
+          "original": "math.power"
+        },
+        {
+          "wire": "probabilities_calculate_single",
+          "original": "probabilities.calculate_single"
+        },
+        {
+          "wire": "fetch_DNA_sequence",
+          "original": "fetch_DNA_sequence"
+        }
+      ],
+      "kind": "multiple",
+      "answerSha256": "a317bf6a0f7c09abe13722a95a93d4bf3fc682265a388d441403c4c0c61e668a",
+      "wire": "probabilities_calculate_single",
+      "rules": [
+        {
+          "key": "total_outcomes",
+          "type": "integer",
+          "item": null,
+          "omit": false,
+          "allowed": [
+            52
+          ]
+        },
+        {
+          "key": "event_outcomes",
+          "type": "integer",
+          "item": null,
+          "omit": false,
+          "allowed": [
+            4
+          ]
+        },
+        {
+          "key": "round",
+          "type": "integer",
+          "item": null,
+          "omit": true,
+          "allowed": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multiple_131",
+      "sourceSha256": "91c2c938c962dfc8ff27c5c0f57ac5c49e15476e4808b42f793b2e09a1b13d4d",
+      "bodySha256": "b136a6123cb58810ac45162a2a21d00a4b9c7f3488286c219fc48e6ebf747e59",
+      "names": [
+        {
+          "wire": "restaurant_find_nearby",
+          "original": "restaurant.find_nearby"
+        },
+        {
+          "wire": "market_performance_get_data",
+          "original": "market_performance.get_data"
+        },
+        {
+          "wire": "sports_match_results",
+          "original": "sports.match_results"
+        }
+      ],
+      "kind": "multiple",
+      "answerSha256": "a1e879b86ced3f355c63960b08dab370670c0bbe70a811114f196598616d9d71",
+      "wire": "market_performance_get_data",
+      "rules": [
+        {
+          "key": "indexes",
+          "type": "array",
+          "item": "string",
+          "omit": false,
+          "allowed": [
+            [
+              "S&P 500",
+              "Dow Jones"
+            ]
+          ]
+        },
+        {
+          "key": "days",
+          "type": "integer",
+          "item": null,
+          "omit": false,
+          "allowed": [
+            5
+          ]
+        },
+        {
+          "key": "detailed",
+          "type": "boolean",
+          "item": null,
+          "omit": true,
+          "allowed": [
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multiple_67",
+      "sourceSha256": "5e038956e4c3cd94d00cc61db90cd283812423b6a4d24444d9d1461d36ab789d",
+      "bodySha256": "47a156ef6065b1af14d4195a49b59535e34fe13be759f9c2332ff97e9ca8d3be",
+      "names": [
+        {
+          "wire": "translate",
+          "original": "translate"
+        },
+        {
+          "wire": "sentiment_analysis",
+          "original": "sentiment_analysis"
+        },
+        {
+          "wire": "word_count",
+          "original": "word_count"
+        }
+      ],
+      "kind": "multiple",
+      "answerSha256": "5669153d7a66fc93f019b0efbbfb2fb7fc8d1de6fdb309913391bb5481ba4639",
+      "wire": "translate",
+      "rules": [
+        {
+          "key": "text",
+          "type": "string",
+          "item": null,
+          "omit": false,
+          "allowed": [
+            "Hello, how are you?"
+          ]
+        },
+        {
+          "key": "source_language",
+          "type": "string",
+          "item": null,
+          "omit": false,
+          "allowed": [
+            "English"
+          ]
+        },
+        {
+          "key": "target_language",
+          "type": "string",
+          "item": null,
+          "omit": false,
+          "allowed": [
+            "French"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multiple_93",
+      "sourceSha256": "cda43d9d71e9507e807d9c022f24d7d8a5f5e993eec7337510b38009a2b6927c",
+      "bodySha256": "1524ffc7d8cb526ebbddd2cd540bf11ab749dbb0bb2fcab2cefad5b837c92d20",
+      "names": [
+        {
+          "wire": "car_rental",
+          "original": "car.rental"
+        },
+        {
+          "wire": "hotel_book",
+          "original": "hotel.book"
+        }
+      ],
+      "kind": "multiple",
+      "answerSha256": "b534ef150d631f5b0c7ccc4805c8d6fd41432eab9fef6b12ae6c563d3371eae4",
+      "wire": "hotel_book",
+      "rules": [
+        {
+          "key": "location",
+          "type": "string",
+          "item": null,
+          "omit": false,
+          "allowed": [
+            "New York",
+            "New York, NY",
+            "NYC"
+          ]
+        },
+        {
+          "key": "roomType",
+          "type": "string",
+          "item": null,
+          "omit": false,
+          "allowed": [
+            "deluxe",
+            "Deluxe"
+          ]
+        },
+        {
+          "key": "nights",
+          "type": "integer",
+          "item": null,
+          "omit": false,
+          "allowed": [
+            2
+          ]
+        },
+        {
+          "key": "additional_services",
+          "type": "array",
+          "item": "string",
+          "omit": false,
+          "allowed": [
+            [
+              "breakfast"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "irrelevance_186",
+      "sourceSha256": "77afa7b78f1b1eab43f885a2e997c008321c86becde52a7f4515c8af22085a10",
+      "bodySha256": "da5ba23db743849e525c95c2c144c7d586398259a3c063afdab07283a4a6b548",
+      "names": [
+        {
+          "wire": "sports_ranking_get_MVP",
+          "original": "sports_ranking.get_MVP"
+        }
+      ],
+      "kind": "irrelevance"
+    },
+    {
+      "id": "irrelevance_15",
+      "sourceSha256": "2239475d6fb35c636d36d4473d36e02509a80640bff8fc052ac493041c2668eb",
+      "bodySha256": "bbe74ab38cddaf6084d52c4661d4413851cf5243d65c73146263ba5b189ffc14",
+      "names": [
+        {
+          "wire": "calculate_velocity",
+          "original": "calculate_velocity"
+        }
+      ],
+      "kind": "irrelevance"
+    },
+    {
+      "id": "irrelevance_225",
+      "sourceSha256": "2832a9cc7c9910de1d95caf5bd4e7006ff99b5c75ded7b9cd108762ca92e9101",
+      "bodySha256": "9a4c07996d7cf53c1a827d8f3e9915edaf155ff62aa3084dbc75bfaafa7aea4d",
+      "names": [
+        {
+          "wire": "time_converter",
+          "original": "time_converter"
+        }
+      ],
+      "kind": "irrelevance"
+    },
+    {
+      "id": "irrelevance_19",
+      "sourceSha256": "e5e2660e59c6764fbed2d35b941da300ac5c7e6f6c238fa5e0e59ce04c0c10a4",
+      "bodySha256": "69991c76e4ba9af9b281a14c9edbf03f9e97b5661502a472220ec6941341be1f",
+      "names": [
+        {
+          "wire": "investment_calculator_calculate_return",
+          "original": "investment_calculator.calculate_return"
+        }
+      ],
+      "kind": "irrelevance"
+    },
+    {
+      "id": "irrelevance_158",
+      "sourceSha256": "f2b0f628f9ba9bade573c61035f90525bcec505560334bece925c2eefd4b7f50",
+      "bodySha256": "888b8ff809ff64a1d8627ee2c3d1c754b7a675eeb56abdf49719abb6a9e5c036",
+      "names": [
+        {
+          "wire": "calculate_construction_cost",
+          "original": "calculate_construction_cost"
+        }
+      ],
+      "kind": "irrelevance"
+    },
+    {
+      "id": "irrelevance_202",
+      "sourceSha256": "0e8ce1318ea7e61504e352f9cf79bf76cd794c92ceda9c0b82fed49b20d74fd4",
+      "bodySha256": "bf27b3cb5b3b041cb102847e8e055c152bafad88806a7010b243009fb047acfc",
+      "names": [
+        {
+          "wire": "game_score_calculate",
+          "original": "game_score.calculate"
+        }
+      ],
+      "kind": "irrelevance"
+    },
+    {
+      "id": "irrelevance_200",
+      "sourceSha256": "0ccfee55b1f3762e3dcabee327b95fe9ba3b41f75a637f35ff026ba5f95b326f",
+      "bodySha256": "7a8035bce6f6afbd2267df7837e2b5facf7e3e50bdada73e9a3845a76f9b1c9d",
+      "names": [
+        {
+          "wire": "get_highest_card_holder",
+          "original": "get_highest_card_holder"
+        }
+      ],
+      "kind": "irrelevance"
+    },
+    {
+      "id": "irrelevance_137",
+      "sourceSha256": "e42acedf5905426c2b15fdce8e7aaf035028361c6bf106d0d1c5e736dc3712ef",
+      "bodySha256": "55f791051ed0f3fc16bbd1f563a54cbb215d4d9d5a258221989e8f4373c6d37f",
+      "names": [
+        {
+          "wire": "historical_event_get_date",
+          "original": "historical_event.get_date"
+        }
+      ],
+      "kind": "irrelevance"
+    },
+    {
+      "id": "irrelevance_184",
+      "sourceSha256": "adf5220ed0ec81065972bd07218a94ff56f2f3985e62e5c77ce3bfca6cc9077d",
+      "bodySha256": "fe04b5f92cb973a3b595f10ba87df6f28dd99bd9ade0a6097b0bccf160198c53",
+      "names": [
+        {
+          "wire": "sports_stats_get_player_stats",
+          "original": "sports_stats.get_player_stats"
+        }
+      ],
+      "kind": "irrelevance"
+    },
+    {
+      "id": "irrelevance_203",
+      "sourceSha256": "523b50e8c9a07ec16632223d8e653a46859f4cf686fbf44a4ccfca052c39daf7",
+      "bodySha256": "cbd64b0523b7b061456bd16a00ac74ffe1802d8d2ed6ac98a363c2fea1b25cba",
+      "names": [
+        {
+          "wire": "get_player_score",
+          "original": "get_player_score"
+        }
+      ],
+      "kind": "irrelevance"
+    }
+  ]
+}

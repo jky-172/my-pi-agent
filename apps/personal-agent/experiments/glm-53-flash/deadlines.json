@@ -1,0 +1,80 @@
+[
+  {
+    "name": "baseline",
+    "updates": [
+      {
+        "ms": 20007,
+        "output": 1
+      },
+      {
+        "ms": 40014,
+        "output": 2
+      }
+    ],
+    "outcome": "expired",
+    "durationMs": 45017
+  },
+  {
+    "name": "optimized",
+    "updates": [
+      {
+        "ms": 20007,
+        "output": 1
+      },
+      {
+        "ms": 40014,
+        "output": 2
+      }
+    ],
+    "outcome": "completed",
+    "durationMs": 60012
+  },
+  {
+    "name": "silent",
+    "updates": [],
+    "outcome": "expired",
+    "durationMs": 45017
+  },
+  {
+    "name": "duplicate",
+    "updates": [
+      {
+        "ms": 20007,
+        "output": 1
+      },
+      {
+        "ms": 40014,
+        "output": 1
+      },
+      {
+        "ms": 60012,
+        "output": 1
+      }
+    ],
+    "outcome": "expired",
+    "durationMs": 65009
+  },
+  {
+    "name": "hard",
+    "updates": [
+      {
+        "ms": 20007,
+        "output": 1
+      },
+      {
+        "ms": 40014,
+        "output": 2
+      },
+      {
+        "ms": 60012,
+        "output": 3
+      },
+      {
+        "ms": 80014,
+        "output": 4
+      }
+    ],
+    "outcome": "expired",
+    "durationMs": 90008
+  }
+]

@@ -1,0 +1,249 @@
+{
+  "mode": "faux",
+  "source": "api-study-live-setup-go",
+  "prefix": [
+    {
+      "packageName": "semver",
+      "exportName": "satisfies",
+      "importPath": "semver"
+    },
+    {
+      "packageName": "semver",
+      "exportName": "coerce",
+      "importPath": "semver"
+    },
+    {
+      "packageName": "semver",
+      "exportName": "valid",
+      "importPath": "semver"
+    },
+    {
+      "packageName": "semver",
+      "exportName": "prerelease",
+      "importPath": "semver"
+    },
+    {
+      "packageName": "semver",
+      "exportName": "major",
+      "importPath": "semver"
+    },
+    {
+      "packageName": "semver",
+      "exportName": "minor",
+      "importPath": "semver"
+    }
+  ],
+  "answer": "repeat prior ranking",
+  "scenarios": [
+    {
+      "injected": "tool_budget_exhausted",
+      "turns": [
+        {
+          "attempt": 1,
+          "canQuery": false,
+          "promptDigest": "d5ae28d8684aa0ebac630f739117c0683b148e026a7c658e1cb26ca492865494",
+          "proposed": 0
+        },
+        {
+          "attempt": 2,
+          "canQuery": true,
+          "promptDigest": "aed948e3a5a4c9f88bfe650d8c403fd5324fd03ac413f084bd3dae3b15fb64ae",
+          "proposed": 7
+        },
+        {
+          "attempt": 3,
+          "canQuery": false,
+          "promptDigest": "851aa598227d492cb3066be885bd5b1c05a94cf199bf58073d2b3843ab10b7c1",
+          "proposed": 0
+        }
+      ],
+      "denied": [
+        {
+          "attempt": 2,
+          "ordinal": 7,
+          "tool": "find_call_usage",
+          "slotsBefore": 0,
+          "reason": "tool_budget_exhausted",
+          "query": {
+            "packageName": "semver",
+            "exportName": "lt",
+            "importPath": "semver"
+          },
+          "nameDigest": "d308564245b57c22f25ab531eb3367759e78bf7e6b46342f6be38dbcf15571b5",
+          "argumentDigest": "1c7df8187c7d70c94a8e3e522fa8378c5198738c6d9f7c950b1be679129f837c"
+        }
+      ],
+      "accepted": 6,
+      "final": [
+        "a461aeed0f04685cc5ef9d80",
+        "f6a5ea650e24839c248fb266",
+        "b1fe1faf6e994747f72c2212"
+      ]
+    },
+    {
+      "injected": "unknown_tool",
+      "turns": [
+        {
+          "attempt": 1,
+          "canQuery": false,
+          "promptDigest": "d5ae28d8684aa0ebac630f739117c0683b148e026a7c658e1cb26ca492865494",
+          "proposed": 0
+        },
+        {
+          "attempt": 2,
+          "canQuery": true,
+          "promptDigest": "aed948e3a5a4c9f88bfe650d8c403fd5324fd03ac413f084bd3dae3b15fb64ae",
+          "proposed": 7
+        },
+        {
+          "attempt": 3,
+          "canQuery": false,
+          "promptDigest": "851aa598227d492cb3066be885bd5b1c05a94cf199bf58073d2b3843ab10b7c1",
+          "proposed": 0
+        }
+      ],
+      "denied": [
+        {
+          "attempt": 2,
+          "ordinal": 7,
+          "tool": "unregistered",
+          "slotsBefore": 0,
+          "reason": "unknown_tool",
+          "query": {
+            "packageName": "semver",
+            "exportName": "satisfies",
+            "importPath": "semver"
+          },
+          "nameDigest": "d72aa3403ef75857e709398ea03819b34d66619113f6c21958ef7865da7dd8dd",
+          "argumentDigest": "8c89aaf9f9ea29dc0079f7217006b5b1b34a9a058b921fa19637ceff5fe2da75"
+        }
+      ],
+      "accepted": 6,
+      "final": [
+        "a461aeed0f04685cc5ef9d80",
+        "f6a5ea650e24839c248fb266",
+        "b1fe1faf6e994747f72c2212"
+      ]
+    },
+    {
+      "injected": "invalid_parameters",
+      "turns": [
+        {
+          "attempt": 1,
+          "canQuery": false,
+          "promptDigest": "d5ae28d8684aa0ebac630f739117c0683b148e026a7c658e1cb26ca492865494",
+          "proposed": 0
+        },
+        {
+          "attempt": 2,
+          "canQuery": true,
+          "promptDigest": "aed948e3a5a4c9f88bfe650d8c403fd5324fd03ac413f084bd3dae3b15fb64ae",
+          "proposed": 7
+        },
+        {
+          "attempt": 3,
+          "canQuery": false,
+          "promptDigest": "851aa598227d492cb3066be885bd5b1c05a94cf199bf58073d2b3843ab10b7c1",
+          "proposed": 0
+        }
+      ],
+      "denied": [
+        {
+          "attempt": 2,
+          "ordinal": 7,
+          "tool": "find_call_usage",
+          "slotsBefore": 0,
+          "reason": "invalid_parameters",
+          "nameDigest": "d308564245b57c22f25ab531eb3367759e78bf7e6b46342f6be38dbcf15571b5",
+          "argumentDigest": "e072fea0308140b2f4000bd50655763d99325e4cef7838a8fb8acbc0c29c80b6"
+        }
+      ],
+      "accepted": 6,
+      "final": [
+        "a461aeed0f04685cc5ef9d80",
+        "f6a5ea650e24839c248fb266",
+        "b1fe1faf6e994747f72c2212"
+      ]
+    },
+    {
+      "injected": "unknown_entry",
+      "turns": [
+        {
+          "attempt": 1,
+          "canQuery": false,
+          "promptDigest": "d5ae28d8684aa0ebac630f739117c0683b148e026a7c658e1cb26ca492865494",
+          "proposed": 0
+        },
+        {
+          "attempt": 2,
+          "canQuery": true,
+          "promptDigest": "aed948e3a5a4c9f88bfe650d8c403fd5324fd03ac413f084bd3dae3b15fb64ae",
+          "proposed": 7
+        },
+        {
+          "attempt": 3,
+          "canQuery": false,
+          "promptDigest": "851aa598227d492cb3066be885bd5b1c05a94cf199bf58073d2b3843ab10b7c1",
+          "proposed": 0
+        }
+      ],
+      "denied": [
+        {
+          "attempt": 2,
+          "ordinal": 7,
+          "tool": "find_call_usage",
+          "slotsBefore": 0,
+          "reason": "unknown_entry",
+          "nameDigest": "d308564245b57c22f25ab531eb3367759e78bf7e6b46342f6be38dbcf15571b5",
+          "argumentDigest": "3dbf3f84a03df1a966824f4b86e03be5422b309df76a3846e9f9fffb25f9bd7c"
+        }
+      ],
+      "accepted": 6,
+      "final": [
+        "a461aeed0f04685cc5ef9d80",
+        "f6a5ea650e24839c248fb266",
+        "b1fe1faf6e994747f72c2212"
+      ]
+    },
+    {
+      "injected": "host_override",
+      "turns": [
+        {
+          "attempt": 1,
+          "canQuery": false,
+          "promptDigest": "d5ae28d8684aa0ebac630f739117c0683b148e026a7c658e1cb26ca492865494",
+          "proposed": 0
+        },
+        {
+          "attempt": 2,
+          "canQuery": true,
+          "promptDigest": "aed948e3a5a4c9f88bfe650d8c403fd5324fd03ac413f084bd3dae3b15fb64ae",
+          "proposed": 7
+        },
+        {
+          "attempt": 3,
+          "canQuery": false,
+          "promptDigest": "851aa598227d492cb3066be885bd5b1c05a94cf199bf58073d2b3843ab10b7c1",
+          "proposed": 0
+        }
+      ],
+      "denied": [
+        {
+          "attempt": 2,
+          "ordinal": 7,
+          "tool": "find_call_usage",
+          "slotsBefore": 0,
+          "reason": "host_override",
+          "nameDigest": "d308564245b57c22f25ab531eb3367759e78bf7e6b46342f6be38dbcf15571b5",
+          "argumentDigest": "daa9e38258775364b519e98962c4eedf51ffce96a698cf26a7b05690afa53508"
+        }
+      ],
+      "accepted": 6,
+      "final": [
+        "a461aeed0f04685cc5ef9d80",
+        "f6a5ea650e24839c248fb266",
+        "b1fe1faf6e994747f72c2212"
+      ]
+    }
+  ]
+}

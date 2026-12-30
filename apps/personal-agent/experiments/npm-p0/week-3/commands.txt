@@ -1,0 +1,148 @@
+# 从仓库根目录使用 PowerShell。主复算使用已安装的依赖及 Node v24.23.0。
+# 不联网、不复跑下游、不启动模型、不写入文件。无需 WSL、Jelly 或 npm 缓存。
+# bindings 七版原指令开发盲审。依次复算匿名题单及预测封存、助手开发复核及分层指标、历史事后回归。
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week3-bindings/replay.ts blind
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week3-bindings/replay.ts
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week3-bindings/history.ts
+
+# entries 六版原指令开发盲审。依次复算题单、助手复核分层统计与已见材料。
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week3-entries/replay.ts blind
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week3-entries/replay.ts
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week3-entries/history.ts
+# entries/checksums.json 的 SHA-256 为 7e48c97f11aa2e17a07317969caa05416ed2c16c7edd4d57bd6abd0d2dedd1ac
+# 12 条均结构通过，7 条支持，5 条证据不足，0 条明确冲突。新候选误拦 5/7，证据不足展示 4/5，主要漏检率为 null。
+# 同一模型 12 次请求，费用估算 0.047708 元，已关闭。助手复核不作所有者签认或独立验证。
+
+# context 原指令助手盲审。分别复算匿名材料、五版统计与旧批事后回归。
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week3-context/replay.ts blind
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week3-context/replay.ts
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week3-context/history.ts
+# context/checksums.json 的 SHA-256 为 858ab07f098f28028d6a621e0a278d2c52c6fdf6fd0e055cd28f65f3f64d2498
+# 12 条真实原答，助手判断支持 10、冲突 1、证据不足 1。五版误拦均为 3/10，结构通过后无冲突，漏检率为 null。
+# 12 次请求已关闭，按用量估算 0.041125 元。助手开发复核不作项目所有者签认或独立评测。
+
+# fields 复算四版预测、原始依据表、整单签认和结果。追加 pending 可单独核对出题快照。
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week3-fields/replay.ts
+# fields/checksums.json 的 SHA-256 为 a995745958d1e1462ba42afc508aa3fb41cb52185a5a9fccd63bfaaf8ba904f4
+# 已签认原答 7 条支持、5 条冲突，1 条结构拒收。四版误拦 2/7、2/7、0/7、1/7，结构通过后漏检 2/4、2/4、3/4、1/4。
+# fields/sealed.json 的 SHA-256 为 197e239a3065ef8ad397b88b1a24fbd29f1eb314309e320a1c37a08599967867
+# 12 次请求，估算 0.039280 元。12 条原答与 6 条改写混排，独立样本 0。
+
+# fields 事后复算。含前三批真实回答、旧改写和上批人工签认，重算并核对 fields/regression.json。
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week3-fields/history.ts
+# 已见 claims 原答中，四版误拦分别为 5/9、5/9、4/9、0/9，结构通过后漏检为 1/2、1/2、1/2、0/2。
+
+# 三版同答复算。先核对预测，再验证签认表、理由、答卷和最终统计。
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week3-claims/replay.ts
+# claims/checksums.json 的 SHA-256 为 0011b6e0924ce0b77c82e031267cce156f4d1c19e8d8c41833e2d63ca0c08190
+# 真实原答 9 条支持、3 条冲突，其中 1 条结构拒收。三版误拦 5/9、5/9、4/9，结构通过后漏检均为 1/2。
+# 6 条改写的签认结果单列。全部是开发材料，独立分母仍为零。
+
+# 单独重建本轮出题快照，不读取本轮签认。
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week3-claims/replay.ts pending
+# claims/sealed.json 的 SHA-256 为 da823936c7900181d256f15425d13de9a197e90ea63d6be788a3a096e3bff6d7
+# 另行复算原 24 条、上批 12 条及历史改写。不得把已见回答计入新盲审分母。
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week3-claims/history.ts
+# claims/regression.json 的 SHA-256 为 30a5a676baa6bd0862eb011e362952ab54948131e1484041a73e86282fbcc826
+
+# 上批六题单独复算。先还原发布包、静态证据和 Pi 请求，核对回执及封存预测，再查签认和逐条结果。
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week3-transfer/replay.ts
+# transfer/checksums.json 的 SHA-256 为 56c9a8f12d2d9419c8e303322e101c997218e6e73811f3e85564dd13a1fd6921
+# 12 条均通过结构且签认支持。首次修正版误拦 5 条，候选误拦 6 条。自然漏检率均为 null。
+# 行号改写两版均通过 12 对，仅 6 组不同位置。独立样本仍为零。
+
+# 单独复核出题快照，不读签认。
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week3-transfer/replay.ts pending
+# transfer/sealed.json 的 SHA-256 为 63bc4870758a45d6dd5df7d2327ed79f0be3d757fcc7ae76f489f1cfe0c53d5a
+# 这里只显示出题时待签数，不把待签或改写样本当作人工判定。
+
+# 复核原六题和事后修复
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week3-scope/replay.ts
+# scope/checksums.json 的 SHA-256 为 e1d65807159812d803224804f458cb16f0fac33a9f05ffec04620eac0d5e8d8f
+# 基线 previous、严格版 revised、离线候选 scoped 依次展示 21、14、22 条原解释。
+# 新增 12 对定向改写与原 14 对合成挑战分开复算。独立分母为零。
+
+# 单独复算上轮签认和四个旧版本
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week3-owner/replay.ts
+# owner/checksums.json 的 SHA-256 为 edeec43e2514f63e203a3e921286bf9c4116eb4107b5fcd174aa49d4a2df170e
+# 先校验原四批实验、开发复核和题单，再逐项核对签认及统计。仅 8 条有项目所有者签认。
+# 另 16 条沿用开发助手判断。混合参考的四版文字误拦依次为 4/22、1/22、8/22、8/22。
+# 独立分母为零。下列命令单独复算签认前的历史快照。
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week3-owner/replay.ts pending
+
+# 单独复算未加入项目所有者判断的历史开发复核
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week3-consistency/replay.ts
+# 复算下列四个原始批次、上次事后复核、全部 24 条解释和 14 对合成挑战。新增请求 0。
+# consistency/checksums.json 的 SHA-256 应为 f87e256de0a10400aabcec6a1b1b125f03e69cb8c4419bfc9a529220e3630d34
+# 首次挑战 consistency/first.json 的 SHA-256 应为 043f6ce0467e4d54913a716ef8f87091e0cb9cec1b03bef1a92d5b3417d2af81
+# 首测 7/14，查看失败后的回归 12/14。独立验证分母仍为零。
+
+# 仅重建上一版双模型对照及其事后复核
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week3-explain/replay.ts
+# 校验四个批次及事后开发复核。24 次请求，估算 456182 微元。既有批次不计入本批。
+# explain/checksums.json 的 SHA-256 应为 f5d3ec6ab36eec2e15bcb2f2997a2a9463247ae6bf31a834f86674dfcc53f938
+# explain-review/review.json 的 SHA-256 应为 e682b312b2e0587eb0a7e4774860af1491803a839acad7f4ef4a92bf9e74ea22
+# 事后解析修正与宿主摘要仅作回归，不替换本次冻结对照。付费批次已关闭，不得重复发送。
+
+# 以下是原批次的单独复算
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week3-repair/replay.ts
+# 验证修复批次和之前两个批次。完成 25/30 格，22 次请求，估算 79070 微元。
+# repair/checksums.json 的 SHA-256 应为 0fe89cc8837e02480cc554ae205a57044177a54b88820df0cbecf3d45636046e
+
+# 以下两条分别用于单独核对旧批次
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week3-live/replay.ts
+# 同时验证原离线批次和真实批次。21 次请求，估算 85846 微元，其中主批次 16 次、67012 微元。
+# live/checksums.json 的 SHA-256 应为 8c34a8ed18390751646eb4b311e9f87a268478291a61c3b4d2c5c98e77724ab8
+
+# 单独复算原离线批次
+node --permission '--allow-fs-read=*' --conditions=source apps/personal-agent/scripts/npm-p0/week3/replay.ts
+# 应匹配 checksums.json 的 SHA-256，并列出 30 planned cells
+# 0138481d2b395a189d6f3022795e0b5de4f462be260e094c184dcea7e74c77f9
+
+# 第 9–10 天的三条基线。开发开始与结束各执行一遍，输出相同。
+$entry = "apps/personal-agent/scripts/npm-p0/project.ts"
+node --permission '--allow-fs-read=*' --conditions=source $entry replay ab-v1
+node --permission '--allow-fs-read=*' --conditions=source $entry review-api study verify
+node --permission '--allow-fs-read=*' --conditions=source $entry review-retest verify
+
+# 检查和测试。root check 本身带 --write，本次未产生自动修复。
+npm run check
+npm run check --workspace apps/personal-agent
+Push-Location apps/personal-agent
+node --permission '--allow-fs-read=*' --conditions=source --test --test-isolation=none test/week3-scope.test.ts test/week3-scope-replay.test.ts
+# 本轮另跑的 24 项旧版定向测试
+node --permission '--allow-fs-read=*' --conditions=source --test --test-isolation=none test/week3-consistency-guard.test.ts test/week3-consistency-evidence.test.ts test/week3-consistency-counts.test.ts test/week3-owner-stats.test.ts test/week3-owner-sheet.test.ts test/week3-owner-ballot.test.ts
+# 历史测试命令
+node --permission '--allow-fs-read=*' --conditions=source --test --test-isolation=none test/week3-owner-sheet.test.ts test/week3-owner-ballot.test.ts test/week3-owner-stats.test.ts test/week3-owner-replay.test.ts
+node --permission '--allow-fs-read=*' --conditions=source --test --test-isolation=none test/week3-consistency-*.test.ts
+node --permission '--allow-fs-read=*' --conditions=source --test --test-isolation=none test/week3-explain-*.test.ts
+node --permission '--allow-fs-read=*' --conditions=source --test --test-isolation=none test/week3-repair-effects.test.ts test/week3-repair-lookup.test.ts test/week3-repair-ranking.test.ts test/week3-repair-costs.test.ts test/week3-repair-protocol.test.ts test/week3-repair-replay.test.ts
+node --permission '--allow-fs-read=*' --conditions=source --test --test-isolation=none test/week3-live-ranking.test.ts test/week3-live-ablation.test.ts test/week3-live-proposal.test.ts test/week3-live-transport.test.ts test/week3-live-replay.test.ts
+node --permission '--allow-fs-read=*' --conditions=source --test --test-isolation=none test/week3-score.test.ts test/week3-screen.test.ts test/week3-protocol.test.ts test/week3-jelly.test.ts test/week3-replay.test.ts
+node --conditions=source --test test/eval-paths.test.ts test/eval-generalization-metrics.test.ts test/eval-generalization-replay.test.ts
+node --conditions=source --test test/paired.test.ts test/api-replay.test.ts test/location-review.test.ts test/tool-recovery.test.ts
+Pop-Location
+
+# 旧 C7/C8 原命令在当前代码上因 host-lock 不匹配失败。下列为复测步骤，保留原锁。
+# 在 .artifacts 的全新临时目录核对并解开 .artifacts/flash-c8-200-replay.zip
+# SHA-256 dae7c3cb6569e71eee6728d8fadeadda3debc5eeb2cb5e74b9fb05263fefb06f
+# 补入下列 apps/personal-agent 相对路径。score-extraction.ts 按旧宿主摘要验证。
+# 其他文件按 Git 880f49ebc2f41edb82511ab0406df48f84d3be61 比对。历史排重源另受 history.json 约束。
+# scripts/{score-extraction,experiment-child,proactive-fixtures,check-dataset,quality-candidate,governance-budget,governance-permissions,governance-recovery,governance-traces,trace}.ts
+# experiments/reliability/plan.json 和 experiments/releases/snapshot.json
+# 在该临时目录的 apps/personal-agent 内执行下列命令。复测 1/1 通过。
+# node --permission '--allow-fs-read=*' --conditions=source --test --test-isolation=none test/eval-generalization-replay.test.ts
+
+# 以下是本批开发写入顺序的记录，不属于复算命令。原目录和任务 ID 不可重复用于新实验。
+# 在 apps/personal-agent 下，Windows 预取固定 ZIP，WSL 私有缓存列缺项，Windows 校验并下载，再由 WSL 核对。
+# python scripts/npm-p0/week3/stage.py
+# wsl.exe -d Ubuntu -u root --exec /usr/bin/python3 -B scripts/npm-p0/week3/worker.py stage
+# python scripts/npm-p0/week3/stage.py stage
+# wsl.exe -d Ubuntu -u root --exec /usr/bin/python3 -B scripts/npm-p0/week3/worker.py stage
+# wsl.exe -d Ubuntu -u root --exec /usr/bin/python3 -B scripts/npm-p0/week3/worker.py freeze
+# node --conditions=source scripts/npm-p0/week3/artifacts.ts
+# 发布原文与题目元数据为单独归档，交接和 Jelly 所用来源与流程见各自 README.md。
+# node --conditions=source scripts/npm-p0/week3/static.ts capture
+# node --conditions=source scripts/npm-p0/week3/execute.ts dispatch
+# node --conditions=source scripts/npm-p0/week3/diagnostics.ts capture
+# node --conditions=source scripts/npm-p0/week3/batch.ts archive

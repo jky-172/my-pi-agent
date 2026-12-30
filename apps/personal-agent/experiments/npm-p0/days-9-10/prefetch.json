@@ -1,0 +1,65 @@
+[
+  {
+    "name": "js-wacz",
+    "cold": {
+      "client": "js-wacz",
+      "artifacts": 316,
+      "coldObjects": 316,
+      "legacy": 0,
+      "bytes": 7139163,
+      "ms": 64199
+    },
+    "warm": {
+      "client": "js-wacz",
+      "artifacts": 316,
+      "coldObjects": 0,
+      "legacy": 0,
+      "bytes": 7139163,
+      "ms": 302
+    },
+    "metadata": 0,
+    "archives": 2
+  },
+  {
+    "name": "setup-go",
+    "cold": {
+      "client": "setup-go",
+      "artifacts": 461,
+      "coldObjects": 461,
+      "legacy": 0,
+      "bytes": 24170144,
+      "ms": 24624
+    },
+    "warm": {
+      "client": "setup-go",
+      "artifacts": 461,
+      "coldObjects": 0,
+      "legacy": 0,
+      "bytes": 24170144,
+      "ms": 323
+    },
+    "metadata": 0,
+    "archives": 1
+  },
+  {
+    "name": "checkout",
+    "cold": {
+      "client": "checkout",
+      "artifacts": 554,
+      "coldObjects": 554,
+      "legacy": 52,
+      "bytes": 35088762,
+      "ms": 36528
+    },
+    "warm": {
+      "client": "checkout",
+      "artifacts": 554,
+      "coldObjects": 0,
+      "legacy": 52,
+      "bytes": 35088762,
+      "ms": 292
+    },
+    "metadata": 52,
+    "archives": 2
+  }
+]

@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-19",
+  "scope": "development_sample",
+  "baseline": "../days-3-5/live/go-flash",
+  "baselineChecksumsSha256": "6aa373e5f26c4c57e85bc4af1b048d0b91cdc79a0790f8765b9acce012341173",
+  "retest": "live/go-flash-v5",
+  "retestChecksumsSha256": "bbfa855a609790c347f64c431b3bf30d0f0cff61bfe629a7f04372aecd7fa7f8",
+  "trace": "live/go-flash-v5/events.jsonl",
+  "inputs": "frozen public project and release page",
+  "model": "live",
+  "authorization": {
+    "maxModelRequests": 4,
+    "maxMicroCny": 600000,
+    "project": "setup-go",
+    "modelId": "zai-org/GLM-5.3-Flash"
+  },
+  "usage": {
+    "requests": 4,
+    "estimatedCny": 0.02158,
+    "billedCny": null
+  },
+  "replay": {
+    "baseline": "rejected",
+    "retest": "matched",
+    "network": false
+  },
+  "outcome": {
+    "review": "passed",
+    "semanticVerification": "unverified_change",
+    "accepted": 0,
+    "candidates": 6,
+    "impact": "uncertain"
+  },
+  "checks": {
+    "root": 0,
+    "personalAgent": 0,
+    "tests": [
+      {
+        "suite": "npm-p0, npm-p0-live, release-review",
+        "tests": 25,
+        "suites": 0,
+        "pass": 25,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 42603.8984
+      },
+      {
+        "suite": "agent",
+        "tests": 102,
+        "suites": 0,
+        "pass": 102,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 50946.3902
+      },
+      {
+        "suite": "governance",
+        "tests": 42,
+        "suites": 0,
+        "pass": 42,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 44747.7518
+      },
+      {
+        "suite": "tools",
+        "tests": 94,
+        "suites": 0,
+        "pass": 94,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "duration_ms": 4968.491
+      }
+    ]
+  }
+}

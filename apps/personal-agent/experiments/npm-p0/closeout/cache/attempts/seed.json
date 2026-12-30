@@ -1,0 +1,15 @@
+{
+  "plan": "cfd1b3d4fe1823c76d0c43fd1244732b634731158a8a7ff29ad6fa3465a2e922",
+  "package": "@typescript-eslint/eslint-plugin",
+  "url": "https://registry.npmjs.org/@typescript-eslint%2feslint-plugin",
+  "sha256": "105be23ef5dbafbf1da773c8c972594117dae0c7da7b8d5400c7a6da4c7f6c10",
+  "sri": "sha512-SwtYtvtjSLaoTQFHhk/1g5RwKSHO8gDdA2bjCdXOYC4XOv2d2gdy+rn64yEkfal9AQkhNgN/oEJeGnnaZAAl8w==",
+  "bytes": 10443973,
+  "archive": "packument.json.gz",
+  "prefix": [
+    "node",
+    "-e",
+    "\nconst cp=require('node:child_process');\nconst cacache=require('/runtime/lib/node_modules/npm/node_modules/cacache');\nconst key=require('/runtime/lib/node_modules/npm/node_modules/make-fetch-happen/lib/cache/key.js');\nconst root='/tmp/cache/_cacache';\nconst {url,sri,size}=JSON.parse(process.argv[1]);\nconst accept='application/vnd.npm.install-v1+json; q=1.0, application/json; q=0.8, */*';\nconst metadata={url,reqHeaders:{accept},resHeaders:{'content-type':'application/vnd.npm.install-v1+json'},\n                options:{compress:true},time:Date.now()};\n(async()=>{\n  await cacache.index.insert(root,key({url}),sri,{size,metadata});\n  const entry=await cacache.get(root,key({url}));\n  if(entry.data.length!==size)throw new Error('packument size mismatch');\n  const r=cp.spawnSync(process.argv[2],process.argv.slice(3),{stdio:'inherit'});\n  if(r.error)throw r.error;\n  process.exitCode=r.status??1;\n})();\n",
+    "{\"url\":\"https://registry.npmjs.org/@typescript-eslint%2feslint-plugin\",\"sri\":\"sha512-SwtYtvtjSLaoTQFHhk/1g5RwKSHO8gDdA2bjCdXOYC4XOv2d2gdy+rn64yEkfal9AQkhNgN/oEJeGnnaZAAl8w==\",\"size\":10443973}"
+  ]
+}
